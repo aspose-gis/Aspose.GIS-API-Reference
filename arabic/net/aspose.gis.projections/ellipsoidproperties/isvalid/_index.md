@@ -1,0 +1,21 @@
+---
+title: "EllipsoidProperties.IsValid"
+second_title: "مرجع API لـ Aspose.GIS لـ .NET"
+description: "EllipsoidProperties خاصية."
+type: docs
+weight: 60
+url: /ar/net/aspose.gis.projections/ellipsoidproperties/isvalid/
+---
+## EllipsoidProperties.IsValid property
+
+```csharp
+public bool IsValid { get; }
+```
+
+### انظر أيضًا
+
+* class [EllipsoidProperties](../)
+* namespace [Aspose.Gis.Projections](../../ellipsoidproperties/)
+* assembly [Aspose.GIS](../../../)
+
+
