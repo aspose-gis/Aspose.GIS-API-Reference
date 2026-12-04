@@ -3,6 +3,10 @@ title: Aspose.GIS produktfamilj
 additionalTitle: Aspose API-referenser
 description: Aspose.GIS API:er är designade för att göra det enkelt för utvecklare att arbeta med geospatial data lagrad i olika filformat. Den låter dig skapa, läsa, konvertera geografiska data och rendera kartor utan att behöva installera någon annan GIS-programvara.
 type: docs
+layout: family
+family: gis
+family_translated: [net]
+family_english: ["net/aspose.gis.common", "net/aspose.gis.common.formats.gdbtable", "net/aspose.gis.painting"]
 weight: 10
 url: /sv/
 ---

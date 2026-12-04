@@ -3,6 +3,10 @@ title: Aspose.GIS 제품군
 additionalTitle: Aspose API 참조
 description: Aspose.GIS API는 개발자가 다양한 파일 형식으로 저장된 지리 공간 데이터를 쉽게 사용할 수 있도록 설계되었습니다. 다른 GIS 소프트웨어를 설치하지 않고도 지리 데이터를 생성, 읽기, 변환하고 지도를 렌더링할 수 있습니다.
 type: docs
+layout: family
+family: gis
+family_translated: [net]
+family_english: ["net/aspose.gis.common", "net/aspose.gis.common.formats.gdbtable", "net/aspose.gis.painting"]
 weight: 10
 url: /ko/
 ---
