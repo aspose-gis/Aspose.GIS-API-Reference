@@ -1,0 +1,135 @@
+---
+title: "فئة MifToken"
+type: docs
+weight: 30
+url: /ar/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/
+---
+
+**Summary:** 
+
+**Module:** [aspose.gis.common.formats.mapinfo.interchangeformat](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/)
+
+**Full Name:** aspose.gis.common.formats.mapinfo.interchangeformat.MifToken
+
+**Aspose.PSD Version:** 25.9.0
+
+## **Constructors**
+| **Name** | **Description** |
+| :- | :- |
+| [MifToken()](#MifToken__1) | ينشئ نسخة جديدة من فئة MifToken |
+## **Properties**
+| **Name** | **Type** | **Access** | **Description** |
+| :- | :- | :- | :- |
+| close [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
+| comma [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
+| eof [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
+| newline [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
+| open [static] | [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) | r |    |
+| text | string | r |  |
+| token_type | [MifTokenType](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype) | r |    |
+## **Methods**
+| **Name** | **Description** |
+| :- | :- |
+| [is_keyword(keyword)](#is_keyword_keyword_1) |    |
+| [keyword(text)](#keyword_text_2) |    |
+| [number(text)](#number_text_3) |    |
+| [string(text)](#string_text_4) |    |
+
+
+### Constructor: MifToken() {#MifToken__1}
+
+
+```
+ MifToken() 
+```
+
+ينشئ نسخة جديدة من فئة MifToken
+
+### Method: is_keyword(keyword) {#is_keyword_keyword_1}
+
+
+```
+ is_keyword(keyword) 
+```
+
+  
+
+**Parameters:**
+
+| معامل | نوع | وصف |
+| :- | :- | :- |
+| كلمة مفتاحية | string |  |
+
+**Returns**
+
+| نوع | وصف |
+| :- | :- |
+| bool |  |
+
+
+### Method: keyword(text)  [static] {#keyword_text_2}
+
+
+```
+ keyword(text) 
+```
+
+  
+
+**Parameters:**
+
+| معامل | نوع | وصف |
+| :- | :- | :- |
+| text | string |  |
+
+**Returns**
+
+| نوع | وصف |
+| :- | :- |
+| [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
+
+
+### Method: number(text)  [static] {#number_text_3}
+
+
+```
+ number(text) 
+```
+
+  
+
+**Parameters:**
+
+| معامل | نوع | وصف |
+| :- | :- | :- |
+| text | string |  |
+
+**Returns**
+
+| نوع | وصف |
+| :- | :- |
+| [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
+
+
+### Method: string(text)  [static] {#string_text_4}
+
+
+```
+ string(text) 
+```
+
+  
+
+**Parameters:**
+
+| معامل | نوع | وصف |
+| :- | :- | :- |
+| text | string |  |
+
+**Returns**
+
+| نوع | وصف |
+| :- | :- |
+| [MifToken](/psd/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken) |  |
+
+

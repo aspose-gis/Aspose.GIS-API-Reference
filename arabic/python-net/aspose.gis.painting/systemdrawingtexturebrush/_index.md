@@ -1,0 +1,62 @@
+---
+title: "SystemDrawingTextureBrush فئة"
+type: docs
+weight: 200
+url: /ar/python-net/aspose.gis.painting/systemdrawingtexturebrush/
+---
+
+**Summary:** 
+
+**Module:** [aspose.gis.painting](/psd/python-net/aspose.gis.painting/)
+
+**Full Name:** aspose.gis.painting.SystemDrawingTextureBrush
+
+**Inheritance:** PainterBrush
+
+**Aspose.PSD Version:** 25.9.0
+
+## **Constructors**
+| **Name** | **Description** |
+| :- | :- |
+| [SystemDrawingTextureBrush(brush)](#SystemDrawingTextureBrush_brush_1) | تهيئة نسخة جديدة من فئة SystemDrawingTextureBrush |
+## **Properties**
+| **Name** | **Type** | **Access** | **Description** |
+| :- | :- | :- | :- |
+| فرشاة | System.Drawing.TextureBrush | r |  |
+## **Methods**
+| **Name** | **Description** |
+| :- | :- |
+| [get_hash_code()](#get_hash_code__1) |    |
+
+
+### Constructor: SystemDrawingTextureBrush(brush) {#SystemDrawingTextureBrush_brush_1}
+
+
+```
+ SystemDrawingTextureBrush(brush) 
+```
+
+تهيئة نسخة جديدة من فئة SystemDrawingTextureBrush
+
+**Parameters:**
+
+| معامل | نوع | وصف |
+| :- | :- | :- |
+| فرشاة | System.Drawing.TextureBrush |  |
+
+### Method: get_hash_code() {#get_hash_code__1}
+
+
+```
+ get_hash_code() 
+```
+
+  
+
+**Returns**
+
+| نوع | وصف |
+| :- | :- |
+| int |  |
+
+
