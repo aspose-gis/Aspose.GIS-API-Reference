@@ -3,6 +3,10 @@ title: Οικογένεια προϊόντων Aspose.GIS
 additionalTitle: Aspose API References
 description: Τα Aspose.GIS API έχουν σχεδιαστεί για να διευκολύνουν τους προγραμματιστές να εργάζονται με γεωχωρικά δεδομένα που είναι αποθηκευμένα σε διάφορες μορφές αρχείων. Σας επιτρέπει να δημιουργείτε, να διαβάζετε, να μετατρέπετε γεωγραφικά δεδομένα και να αποδίδετε χάρτες χωρίς να χρειάζεται να εγκαταστήσετε άλλο λογισμικό GIS.
 type: docs
+layout: family
+family: gis
+family_translated: [net, python-net]
+family_english: ["net/aspose.gis.common", "net/aspose.gis.common.formats.gdbtable", "net/aspose.gis.painting"]
 weight: 10
 url: /el/
 ---

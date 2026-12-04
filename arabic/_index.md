@@ -3,6 +3,9 @@ title: عائلة منتجات Aspose.GIS
 additionalTitle: مراجع Aspose API
 description: تم تصميم واجهات برمجة تطبيقات Aspose.GIS لتسهيل عمل المطورين على البيانات الجغرافية المكانية المخزنة في تنسيقات ملفات مختلفة. يتيح لك إنشاء البيانات الجغرافية وقراءتها وتحويلها وعرض الخرائط دون الحاجة إلى تثبيت أي برنامج GIS آخر.
 type: docs
+layout: family
+family: gis
+family_translated: [net, python-net]
 weight: 10
 url: /ar/
 ---

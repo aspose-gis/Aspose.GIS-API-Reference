@@ -3,6 +3,10 @@ title: Семейство продуктов Aspose.GIS
 additionalTitle: Ссылки на API Aspose
 description: API-интерфейсы Aspose.GIS предназначены для того, чтобы разработчики могли легко работать с геопространственными данными, хранящимися в различных форматах файлов. Он позволяет создавать, читать, преобразовывать географические данные и отображать карты без необходимости установки какого-либо другого программного обеспечения ГИС.
 type: docs
+layout: family
+family: gis
+family_translated: [net, python-net]
+family_english: ["net/aspose.gis.common", "net/aspose.gis.common.formats.gdbtable", "net/aspose.gis.painting"]
 weight: 10
 url: /ru/
 ---

@@ -3,6 +3,10 @@ title: Familia de productos Aspose.GIS
 additionalTitle: Referencias de la API de Aspose
 description: Las API de Aspose.GIS están diseñadas para facilitar a los desarrolladores el trabajo con datos geoespaciales almacenados en varios formatos de archivo. Le permite crear, leer, convertir datos geográficos y representar mapas sin tener que instalar ningún otro software GIS.
 type: docs
+layout: family
+family: gis
+family_translated: [net, python-net]
+family_english: ["net/aspose.gis.common", "net/aspose.gis.common.formats.gdbtable", "net/aspose.gis.painting"]
 weight: 10
 url: /es/
 ---

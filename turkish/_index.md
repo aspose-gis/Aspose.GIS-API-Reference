@@ -3,6 +3,10 @@ title: Aspose.GIS Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: Aspose.GIS API'leri, geliştiricilerin çeşitli dosya formatlarında depolanan coğrafi verilerle çalışmasını kolaylaştırmak için tasarlanmıştır. Başka bir CBS yazılımı yüklemenize gerek kalmadan coğrafi verileri oluşturmanıza, okumanıza, dönüştürmenize ve haritalar oluşturmanıza olanak tanır.
 type: docs
+layout: family
+family: gis
+family_translated: [net, python-net]
+family_english: ["net/aspose.gis.common", "net/aspose.gis.common.formats.gdbtable", "net/aspose.gis.painting"]
 weight: 10
 url: /tr/
 ---

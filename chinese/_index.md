@@ -3,6 +3,9 @@ title: Aspose.GIS 产品系列
 additionalTitle: Aspose API 参考
 description: Aspose.GIS API 旨在让开发人员轻松处理以各种文件格式存储的地理空间数据。 它允许您创建、读取、转换地理数据和渲染地图，而无需安装任何其他 GIS 软件。
 type: docs
+layout: family
+family: gis
+family_translated: [net, python-net]
 weight: 10
 url: /zh/
 ---
