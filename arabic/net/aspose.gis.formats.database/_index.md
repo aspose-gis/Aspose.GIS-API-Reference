@@ -1,19 +1,19 @@
 ---
 title: "Aspose.Gis.Formats.Database"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.Database namespace يوفر فئات مساعدة لاستخراج البيانات الجغرافية من قاعدة البيانات"
+description: "مساحة الاسم Aspose.Gis.Formats.Database توفر فئات مساعدة لاستخراج البيانات الجغرافية من قاعدة البيانات"
 type: docs
 weight: 200
 url: /ar/net/aspose.gis.formats.database/
 ---
 `Aspose.Gis.Formats.Database` مساحة الاسم توفر فئات مساعدة لاستخراج البيانات الجغرافية من قاعدة البيانات.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [DatabaseDataSourceBuilder](./databasedatasourcebuilder/) | يوفر القدرة على تكوين كائن مصدر بيانات قاعدة البيانات. |
-| [DatabaseExternalSrsSettingsBuilder](./databaseexternalsrssettingsbuilder/) | يوفر إمكانية تكوين استعلام قاعدة بيانات لاسترجاع قائمة أنظمة الإسناد المكاني المستخدمة. |
+| [DatabaseExternalSrsSettingsBuilder](./databaseexternalsrssettingsbuilder/) | يوفر إمكانية تكوين استعلام قاعدة البيانات لاسترجاع قائمة بأنظمة الإسناد المكاني المستخدمة. |
 | [DatabaseQueryDataSourceBuilder](./databasequerydatasourcebuilder/) | يوفر القدرة على تكوين استعلام لقاعدة البيانات لاستخراج المعلومات الجغرافية المكانية. |
 ## الواجهات
 

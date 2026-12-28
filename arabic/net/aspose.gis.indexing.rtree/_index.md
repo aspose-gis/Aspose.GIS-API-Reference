@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.indexing.rtree/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

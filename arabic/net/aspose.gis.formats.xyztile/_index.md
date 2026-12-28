@@ -6,9 +6,9 @@ type: docs
 weight: 470
 url: /ar/net/aspose.gis.formats.xyztile/
 ---
-مساحة الاسم `Aspose.Gis.Formats.XyzTile` توفر فئات للعمل مع تنسيق XyzTile.
+`Aspose.Gis.Formats.XyzTile` مساحة الأسماء توفر فئات للعمل مع تنسيق XyzTile.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

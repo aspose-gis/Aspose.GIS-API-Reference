@@ -1,14 +1,14 @@
 ---
 title: "Aspose.Gis.Formats.EsriJson"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الأسماء Aspose.Gis.Formats.EsriJson توفر فئات للعمل مع تنسيق EsriJson."
+description: "مساحة الاسم Aspose.Gis.Formats.EsriJson توفر فئات للعمل مع تنسيق EsriJson"
 type: docs
 weight: 240
 url: /ar/net/aspose.gis.formats.esrijson/
 ---
-`Aspose.Gis.Formats.EsriJson` مساحة الاسم توفر فئات للعمل مع صيغة EsriJson.
+`Aspose.Gis.Formats.EsriJson` مساحة الاسم توفر فئات للعمل مع تنسيق EsriJson.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

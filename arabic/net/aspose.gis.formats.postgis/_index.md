@@ -1,14 +1,14 @@
 ---
 title: "Aspose.Gis.Formats.PostGis"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الاسم Aspose.Gis.Formats.PostGis توفر فئات للعمل مع قاعدة بيانات PostGIS"
+description: "مساحة الأسماء Aspose.Gis.Formats.PostGis توفر فئات للعمل مع قاعدة بيانات PostGIS"
 type: docs
 weight: 410
 url: /ar/net/aspose.gis.formats.postgis/
 ---
-مساحة الاسم `Aspose.Gis.Formats.PostGis` توفر فئات للعمل مع قاعدة بيانات PostGIS.
+`Aspose.Gis.Formats.PostGis` مساحة الأسماء توفر فئات للعمل مع قاعدة بيانات PostGIS.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

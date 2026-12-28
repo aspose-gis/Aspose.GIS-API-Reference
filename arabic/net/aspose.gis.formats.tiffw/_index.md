@@ -1,17 +1,17 @@
 ---
 title: "Aspose.Gis.Formats.TiffW"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الأسماء `Aspose.Gis.Formats.JpegW` توفر فئات للعمل مع تنسيق JpegW."
+description: "مساحة الاسم Aspose.Gis.Formats.JpegW توفر فئات للعمل مع تنسيق JpegW."
 type: docs
 weight: 440
 url: /ar/net/aspose.gis.formats.tiffw/
 ---
-`Aspose.Gis.Formats.JpegW` مساحة الاسم توفر فئات للعمل مع صيغة JpegW.
+`Aspose.Gis.Formats.JpegW` مساحة الاسم توفر فئات للعمل مع تنسيق JpegW.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [TiffWDriver](./tiffwdriver/) | محرك لصورة TiffW النقطية. |
+| [TiffWDriver](./tiffwdriver/) | محرك لـ TiffW النقطية. |
 
 

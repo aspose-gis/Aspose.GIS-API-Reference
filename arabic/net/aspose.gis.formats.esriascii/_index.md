@@ -6,13 +6,13 @@ type: docs
 weight: 230
 url: /ar/net/aspose.gis.formats.esriascii/
 ---
-`Aspose.Gis.Formats.EsriAscii` مساحة الاسم توفر فئات للعمل مع صيغة EsriAscii.
+`Aspose.Gis.Formats.EsriAscii` مساحة الاسم توفر فئات للعمل مع تنسيق EsriAscii.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [EsriAsciiDriver](./esriasciidriver/) | محرك لشبكة Esri ASCII Grid. |
+| [EsriAsciiDriver](./esriasciidriver/) | محرك لتنسيق Esri ASCII Grid. |
 | [EsriAsciiOptions](./esriasciioptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق EsriAscii. |
 
 

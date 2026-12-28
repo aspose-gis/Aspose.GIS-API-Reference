@@ -1,19 +1,19 @@
 ---
 title: "Aspose.Gis.Rendering"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الاسم Aspose.Gis.Rendering توفر فئات لتصيير الخرائط"
+description: "مساحة الأسماء Aspose.Gis.Rendering توفر فئات لتصيير الخرائط"
 type: docs
 weight: 660
 url: /ar/net/aspose.gis.rendering/
 ---
-مساحة الاسم `Aspose.Gis.Rendering` توفر فئات لتصيير الخرائط.
+`Aspose.Gis.Rendering` مساحة الأسماء توفر فئات لرسم الخرائط.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [Map](./map/) | الخريطة هي مجموعة من الطبقات يمكن تصييرها فوق بعضها عبر [`Renderer`](../aspose.gis.rendering/renderer/). |
-| [MapLayer](./maplayer/) | `MapLayer` هي فئة أساسية للطبقات داخل الـ [`Map`](../aspose.gis.rendering/map/). |
+| [Map](./map/) | الخريطة هي مجموعة من الطبقات يمكن تصييرها فوق بعضها البعض عبر [`Renderer`](../aspose.gis.rendering/renderer/). |
+| [MapLayer](./maplayer/) | إن `MapLayer` هي فئة أساسية للطبقات داخل الـ [`Map`](../aspose.gis.rendering/map/). |
 | [RasterMapLayer](./rastermaplayer/) | طبقة داخل الـ [`Map`](../aspose.gis.rendering/map/) تمثل بيانات طبقة نقطية. |
 | [RasterMapResampling](./rastermapresampling/) | تصف هذه الفئة كيفية إعادة أخذ عينات لطبقة نقطية عند تصيير خريطة. |
 | [Renderer](./renderer/) | فئة أساسية للمُصَيِّرين. |
@@ -31,7 +31,7 @@ url: /ar/net/aspose.gis.rendering/
 | [CapStyle](./capstyle/) | يحدد كيفية تصيير الخطوط عند نهاياتها. |
 | [FillStyle](./fillstyle/) | يحدد نمط التعبئة. |
 | [LineJoin](./linejoin/) | يحدد كيفية عرض الخطوط عند تقاطعات مقاطع الخط. |
-| [StrokeStyle](./strokestyle/) | يحدد نمط الخط. |
+| [StrokeStyle](./strokestyle/) | يحدد نمط الحد. |
 | [Unit](./unit/) | وحدة قياس. |
 
 

@@ -1,17 +1,17 @@
 ---
 title: "Aspose.Gis.Formats.JpegW"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الأسماء `Aspose.Gis.Formats.JpegW` توفر فئات للعمل مع تنسيق JpegW."
+description: "مساحة الاسم Aspose.Gis.Formats.JpegW توفر فئات للعمل مع تنسيق JpegW."
 type: docs
 weight: 340
 url: /ar/net/aspose.gis.formats.jpegw/
 ---
-`Aspose.Gis.Formats.JpegW` مساحة الاسم توفر فئات للعمل مع صيغة JpegW.
+`Aspose.Gis.Formats.JpegW` مساحة الاسم توفر فئات للعمل مع تنسيق JpegW.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [JpegWDriver](./jpegwdriver/) | برنامج تشغيل لتنسيق JpegW النقطي. |
+| [JpegWDriver](./jpegwdriver/) | محرك لتنسيق JpegW النقطي. |
 
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.topology.graph/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

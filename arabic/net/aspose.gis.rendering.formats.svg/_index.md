@@ -6,9 +6,9 @@ type: docs
 weight: 710
 url: /ar/net/aspose.gis.rendering.formats.svg/
 ---
-مساحة الاسم `Aspose.Gis.Formats.Svg` توفر فئات للعمل مع تنسيق SVG.
+`Aspose.Gis.Formats.Svg` مساحة الأسماء توفر فئات للعمل مع تنسيق SVG.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

@@ -1,14 +1,14 @@
 ---
 title: "Aspose.Gis.Raster.Web"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الأسماء Aspose.Gis.Raster.Web توفر فئات للعمل مع تعديل الويب"
+description: "مساحة الأسماء Aspose.Gis.Raster.Web توفر فئات للعمل مع تشويه الويب"
 type: docs
 weight: 640
 url: /ar/net/aspose.gis.raster.web/
 ---
-مساحة الاسم `Aspose.Gis.Raster.Web` توفر فئات للعمل مع تشويه الويب.
+`Aspose.Gis.Raster.Web` مساحة الأسماء توفر فئات للعمل مع تشويه الويب.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

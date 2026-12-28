@@ -6,9 +6,9 @@ type: docs
 weight: 280
 url: /ar/net/aspose.gis.formats.geojsonseq/
 ---
-`Aspose.Gis.Formats.GeoJsonSeq` مساحة الاسم توفر فئات للعمل مع صيغة GeoJsonSeq.
+`Aspose.Gis.Formats.GeoJsonSeq` مساحة الاسم توفر فئات للعمل مع تنسيق GeoJsonSeq.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

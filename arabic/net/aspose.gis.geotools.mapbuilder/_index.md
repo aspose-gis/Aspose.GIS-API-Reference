@@ -6,13 +6,13 @@ type: docs
 weight: 520
 url: /ar/net/aspose.gis.geotools.mapbuilder/
 ---
-مساحة الاسم `Aspose.Gis.GeoTools` تحتوي على فئات تمثل أدوات جغرافية.
+`Aspose.Gis.GeoTools` مساحة الأسماء تحتوي على فئات تمثل أدوات جغرافية.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | خيارات لإنشاء الأشكال الهندسية على السطح أو المنطقة. |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | خيارات لإنتاج أشكال هندسية على السطح أو المنطقة. |
 | [MapLayersGenerator](./maplayersgenerator/) | مولد طبقات الخريطة |
 
 

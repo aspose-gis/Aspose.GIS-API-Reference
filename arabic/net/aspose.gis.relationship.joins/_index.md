@@ -1,14 +1,14 @@
 ---
 title: "Aspose.Gis.Relationship.Joins"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الاسم Aspose.Gis.Relationship.Joins توفر فئات لدمج الطبقات"
+description: "مساحة الأسماء Aspose.Gis.Relationship.Joins توفر فئات لدمج الطبقات"
 type: docs
 weight: 650
 url: /ar/net/aspose.gis.relationship.joins/
 ---
-مساحة الاسم `Aspose.Gis.Relationship.Joins` توفر فئات لدمج الطبقات.
+`Aspose.Gis.Relationship.Joins` مساحة الأسماء توفر فئات لدمج الطبقات.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

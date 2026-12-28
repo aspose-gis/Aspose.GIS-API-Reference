@@ -6,26 +6,26 @@ type: docs
 weight: 490
 url: /ar/net/aspose.gis.geotools/
 ---
-مساحة الاسم `Aspose.Gis.GeoTools` تحتوي على فئات تمثل أدوات جغرافية.
+`Aspose.Gis.GeoTools` مساحة الأسماء تحتوي على فئات تمثل أدوات جغرافية.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [GeneratorTiles](./generatortiles/) | مولد البلاط |
-| [GeneratorTilesRenderOptions](./generatortilesrenderoptions/) | خيارات عرض البلاط |
+| [GeneratorTiles](./generatortiles/) | مولد البلاطات |
+| [GeneratorTilesRenderOptions](./generatortilesrenderoptions/) | خيارات عرض البلاطات |
 | [GeoGenerator](./geogenerator/) | مولد نقاط وخطوط ومضلعات عشوائية على مستويات محددة. |
 | [GeometryOperations](./geometryoperations/) | فئة عمليات الشكل الهندسي توفر خوارزميات معالجة جغرافية إضافية للأشكال. |
-| [LineGeneratorOptions](./linegeneratoroptions/) | خيارات لإنشاء خطوط على السطح أو المنطقة. |
-| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | خيارات حذف النقاط التي تكون قريبة جدًا من بعضها البعض. |
-| [PointGeneratorOptions](./pointgeneratoroptions/) | خيارات لإنشاء نقاط على السطح أو المنطقة. |
-| [PolygonGeneratorOptions](./polygongeneratoroptions/) | خيارات لإنشاء خطوط على السطح أو المنطقة. |
+| [LineGeneratorOptions](./linegeneratoroptions/) | خيارات لإنتاج خطوط على السطح أو المنطقة. |
+| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | خيارات حذف النقاط التي تكون قريبة جدًا من بعضها. |
+| [PointGeneratorOptions](./pointgeneratoroptions/) | خيارات لإنتاج نقاط على السطح أو المنطقة. |
+| [PolygonGeneratorOptions](./polygongeneratoroptions/) | خيارات لإنتاج خطوط على السطح أو المنطقة. |
 | [SimplifySegmentsOptions](./simplifysegmentsoptions/) | خيارات لـ [`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/). |
 | [StarGeneratorOptions](./stargeneratoroptions/) | خيارات خاصة بالمولد لـ [`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/). |
 ## تعداد
 
 | تعداد | الوصف |
 | --- | --- |
-| [GeneratorPlaces](./generatorplaces/) | يصف مواقع الكائنات باستخدام [`GeoGenerator`](../aspose.gis.geotools/geogenerator/). |
+| [GeneratorPlaces](./generatorplaces/) | يصف أماكن الكائن باستخدام [`GeoGenerator`](../aspose.gis.geotools/geogenerator/). |
 
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

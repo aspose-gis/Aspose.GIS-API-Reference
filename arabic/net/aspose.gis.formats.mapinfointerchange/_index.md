@@ -6,9 +6,9 @@ type: docs
 weight: 370
 url: /ar/net/aspose.gis.formats.mapinfointerchange/
 ---
-`Aspose.Gis.Formats.MapInfoInterchange` مساحة الاسم توفر فئات للعمل مع صيغة MapInfo Interchange.
+`Aspose.Gis.Formats.MapInfoInterchange` مساحة الاسم توفر فئات للعمل مع تنسيق MapInfo Interchange
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

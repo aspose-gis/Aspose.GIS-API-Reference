@@ -6,9 +6,9 @@ type: docs
 weight: 680
 url: /ar/net/aspose.gis.rendering.formats.bmp/
 ---
-مساحة الاسم `Aspose.Gis.Formats.Bmp` توفر فئات للعمل مع تنسيق BMP.
+`Aspose.Gis.Formats.Bmp` مساحة الأسماء توفر فئات للعمل مع تنسيق BMP.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

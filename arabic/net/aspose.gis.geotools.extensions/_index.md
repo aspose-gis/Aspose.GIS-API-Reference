@@ -6,12 +6,12 @@ type: docs
 weight: 500
 url: /ar/net/aspose.gis.geotools.extensions/
 ---
-مساحة الاسم `Aspose.Gis.GeoTools.Extensions` تحتوي على فئات تمثل الامتدادات.
+`Aspose.Gis.GeoTools.Extensions` مساحة الأسماء تحتوي على فئات تمثل الامتدادات.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [VectorLayerExtention](./vectorlayerextention/) | امتداد طبقة المتجه. |
+| [VectorLayerExtention](./vectorlayerextention/) | امتداد الطبقة المتجهية. |
 
 

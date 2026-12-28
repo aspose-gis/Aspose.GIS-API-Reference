@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.common.collections/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

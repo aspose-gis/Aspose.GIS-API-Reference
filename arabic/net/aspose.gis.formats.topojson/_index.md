@@ -6,9 +6,9 @@ type: docs
 weight: 450
 url: /ar/net/aspose.gis.formats.topojson/
 ---
-مساحة الاسم `Aspose.Gis.Formats.TopoJson` توفر فئات للعمل مع تنسيق TopoJSON.
+`Aspose.Gis.Formats.TopoJson` مساحة الأسماء توفر فئات للعمل مع تنسيق TopoJSON.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

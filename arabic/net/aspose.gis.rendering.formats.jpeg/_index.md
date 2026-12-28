@@ -6,12 +6,12 @@ type: docs
 weight: 690
 url: /ar/net/aspose.gis.rendering.formats.jpeg/
 ---
-مساحة الاسم `Aspose.Gis.Formats.Jpeg` توفر فئات للعمل مع تنسيق JPEG.
+`Aspose.Gis.Formats.Jpeg` مساحة الأسماء توفر فئات للعمل مع تنسيق JPEG.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [JpegRenderer](./jpegrenderer/) | أداة [`Renderer`](../aspose.gis.rendering/renderer/) التي تُحوِّل [`Map`](../aspose.gis.rendering/map/) إلى ملف JPEG. |
+| [JpegRenderer](./jpegrenderer/) | مكوّن [`Renderer`](../aspose.gis.rendering/renderer/) الذي يُحوِّل [`Map`](../aspose.gis.rendering/map/) إلى ملف JPEG. |
 
 
