@@ -6,9 +6,9 @@ type: docs
 weight: 390
 url: /ar/net/aspose.gis.formats.osmxml/
 ---
-مساحة الاسم `Aspose.Gis.Formats.OsmXml` توفر فئات للعمل مع تنسيق OSM XML.
+`Aspose.Gis.Formats.OsmXml` مساحة الأسماء توفر فئات للعمل مع تنسيق OSM XML.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

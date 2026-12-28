@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.topology.buffer/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

@@ -6,9 +6,9 @@ type: docs
 weight: 190
 url: /ar/net/aspose.gis.formats.csv/
 ---
-`Aspose.Gis.Formats.Csv` مساحة الاسم توفر فئات للعمل مع صيغة CSV.
+`Aspose.Gis.Formats.Csv` مساحة الاسم توفر فئات للعمل مع تنسيق CSV.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

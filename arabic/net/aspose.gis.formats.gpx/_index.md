@@ -1,14 +1,14 @@
 ---
 title: "Aspose.Gis.Formats.Gpx"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الأسماء Aspose.Gis.Formats.Gpx توفر فئات للعمل مع تنسيق GPX."
+description: "مساحة الاسم Aspose.Gis.Formats.Gpx توفر فئات للعمل مع تنسيق GPX"
 type: docs
 weight: 310
 url: /ar/net/aspose.gis.formats.gpx/
 ---
-`Aspose.Gis.Formats.Gpx` مساحة الاسم توفر فئات للعمل مع صيغة GPX.
+`Aspose.Gis.Formats.Gpx` مساحة الاسم توفر فئات للعمل مع تنسيق GPX.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

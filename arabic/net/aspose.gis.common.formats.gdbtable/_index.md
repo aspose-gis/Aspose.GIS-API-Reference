@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.common.formats.gdbtable/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

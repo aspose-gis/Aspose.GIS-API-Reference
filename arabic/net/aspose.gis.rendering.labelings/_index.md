@@ -1,23 +1,23 @@
 ---
 title: "Aspose.Gis.Rendering.Labelings"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "مساحة الأسماء Aspose.Gis.Rendering.Labelings توفر فئات لتكوين تسمية ميزات المتجهات"
+description: "مساحة الأسماء Aspose.Gis.Rendering.Labelings توفر فئات لتكوين تسمية ميزات المتجهات."
 type: docs
 weight: 720
 url: /ar/net/aspose.gis.rendering.labelings/
 ---
-مساحة الاسم `Aspose.Gis.Rendering.Labelings` توفر فئات لتكوين تسمية ميزات المتجهات.
+`Aspose.Gis.Rendering.Labelings` مساحة الأسماء توفر فئات لتكوين تسمية ميزات المتجه.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [Labeling](./labeling/) | الفئة الجذرية المجردة للتسميات، الفئات التي تصف كيفية وضع التسميات على الميزات. |
 | [LabelingRule](./labelingrule/) | قاعدة معرفة من قبل المستخدم لـ [`RuleBasedLabeling`](../aspose.gis.rendering.labelings/rulebasedlabeling/). |
 | [LabelPlacement](./labelplacement/) | تحديد موضع التسمية يوضح كيفية وضع التسميات بالنسبة لهندسة الميزة. |
-| [LineLabelPlacement](./linelabelplacement/) | موضع تسمية الخط يضع التسميات على طول الخط. |
+| [LineLabelPlacement](./linelabelplacement/) | وضع تسمية الخط يضع التسميات على طول الخط. |
 | [NullLabeling](./nulllabeling/) | الـ [`NullLabeling`](../aspose.gis.rendering.labelings/nulllabeling/) يتخطى تسمية الهندسة التي يُطبق عليها. |
-| [PointLabelPlacement](./pointlabelplacement/) | موضع تسمية النقاط يضع التسميات قرب مراكز الأشكال الهندسية. |
+| [PointLabelPlacement](./pointlabelplacement/) | وضع تسمية النقاط يضع التسميات بالقرب من مراكز الأشكال الهندسية. |
 | [RuleBasedLabeling](./rulebasedlabeling/) | يطبق تسمية على الميزة وفقًا للقواعد المعرفة من قبل المستخدم. |
 | [SimpleLabeling](./simplelabeling/) | تسمية بسيطة تضع التسمية على كل ميزة. |
 ## تعداد

@@ -6,9 +6,9 @@ type: docs
 weight: 260
 url: /ar/net/aspose.gis.formats.gdal/
 ---
-`Aspose.Gis.Formats.GDAL` مساحة الاسم توفر فئات للعمل مع صيغة GDAL.
+`Aspose.Gis.Formats.GDAL` مساحة الاسم توفر فئات للعمل مع تنسيق GDAL.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

@@ -6,13 +6,13 @@ type: docs
 weight: 420
 url: /ar/net/aspose.gis.formats.shapefile/
 ---
-مساحة الاسم `Aspose.Gis.Formats.Shapefile` توفر فئات للعمل مع تنسيق Shapefile.
+`Aspose.Gis.Formats.Shapefile` مساحة الأسماء توفر فئات للعمل مع تنسيق Shapefile.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [ShapefileDriver](./shapefiledriver/) | محرك لتنسيق Shapefile. |
-| [ShapefileOptions](./shapefileoptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق Shapefile. في الوقت الحالي، لا يوفر المحرك أي خيارات قابلة للتخصيص. |
+| [ShapefileOptions](./shapefileoptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق Shapefile. في الوقت الحالي، لا يوفر البرنامج أي خيارات قابلة للتخصيص. |
 
 

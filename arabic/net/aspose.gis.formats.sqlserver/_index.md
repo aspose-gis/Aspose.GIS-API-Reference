@@ -6,13 +6,13 @@ type: docs
 weight: 430
 url: /ar/net/aspose.gis.formats.sqlserver/
 ---
-مساحة الاسم `Aspose.Gis.Formats.SqlServer` توفر فئات للعمل مع SQL Server.
+`Aspose.Gis.Formats.SqlServer` مساحة الأسماء توفر فئات للعمل مع SQL Server.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [SqlServerDriver](./sqlserverdriver/) | محرك لقاعدة بيانات SQL Server. |
-| [SqlServerOptions](./sqlserveroptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق SqlServer. في الوقت الحالي، لا يوفر المحرك أي خيارات قابلة للتخصيص. |
+| [SqlServerOptions](./sqlserveroptions/) | خيارات خاصة ببرنامج التشغيل لتنسيق SqlServer. في الوقت الحالي، لا يوفر البرنامج أي خيارات قابلة للتخصيص. |
 
 

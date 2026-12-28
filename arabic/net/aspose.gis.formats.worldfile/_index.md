@@ -1,17 +1,17 @@
 ---
 title: "Aspose.Gis.Formats.WorldFile"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.WorldFile namespace يوفر فئات للعمل مع صيغ WorldFile"
+description: "مساحة الاسم Aspose.Gis.Formats.WorldFile توفر فئات للعمل مع صيغ WorldFile"
 type: docs
 weight: 460
 url: /ar/net/aspose.gis.formats.worldfile/
 ---
-مساحة الاسم `Aspose.Gis.Formats.WorldFile` توفر فئات للعمل مع تنسيقات WorldFile.
+`Aspose.Gis.Formats.WorldFile` مساحة الأسماء توفر فئات للعمل مع تنسيقات WorldFile.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [WorldRasterDriver](./worldrasterdriver/) | برنامج تشغيل لصيغ الراستر مع ملف WorldFile |
+| [WorldRasterDriver](./worldrasterdriver/) | برنامج تشغيل لصيغ النقطية مع ملف world |
 
 

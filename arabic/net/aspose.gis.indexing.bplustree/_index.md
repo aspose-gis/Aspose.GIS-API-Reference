@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.indexing.bplustree/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

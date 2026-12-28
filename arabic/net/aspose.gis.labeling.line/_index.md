@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.labeling.line/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |

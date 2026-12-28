@@ -6,28 +6,28 @@ type: docs
 weight: 480
 url: /ar/net/aspose.gis.geometries/
 ---
-مساحة الاسم `Aspose.Gis.Geometries` تحتوي على فئات تمثل بيانات الهندسة.
+`Aspose.Gis.Geometries` مساحة الأسماء تحتوي على فئات تمثل بيانات الهندسة.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [CircularString](./circularstring/) | منحنى متعدد الرؤوس مع استيفاء دائري بين النقاط. |
 | [CompoundCurve](./compoundcurve/) | منحنى يمثل تسلسلًا من المنحنيات المتصلة بحيث يتم ربط المنحنيات المتجاورة عند نقاط نهايتها. |
-| [Curve](./curve/) | [`Curve`](../aspose.gis.geometries/curve/) هو تسلسل من النقاط. |
-| [CurvePolygon](./curvepolygon/) | سطح مستوي، يُعرّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية. |
-| [Geometry](./geometry/) | الفئة الجذرية المجردة لتسلسل الهرمية الهندسية. |
-| [GeometryCollection](./geometrycollection/) | [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) هو [`Geometry`](../aspose.gis.geometries/geometry/) يمثل مجموعة من هندسة واحدة أو أكثر. |
-| [LinearRing](./linearring/) | [`LinearRing`](../aspose.gis.geometries/linearring/) هو [`LineString`](../aspose.gis.geometries/linestring/) يكون مغلقًا وبسيطًا. |
+| [Curve](./curve/) | الـ [`Curve`](../aspose.gis.geometries/curve/) هو تسلسل من النقاط. |
+| [CurvePolygon](./curvepolygon/) | سطح مستوي، يُعرَّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية. |
+| [Geometry](./geometry/) | الفئة الجذرية المجردة لهرمية الأشكال الهندسية. |
+| [GeometryCollection](./geometrycollection/) | الـ [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) هو الـ [`Geometry`](../aspose.gis.geometries/geometry/) الذي يمثل مجموعة من شكل أو أكثر. |
+| [LinearRing](./linearring/) | الـ [`LinearRing`](../aspose.gis.geometries/linearring/) هو الـ [`LineString`](../aspose.gis.geometries/linestring/) الذي يكون مغلقًا وبسيطًا. |
 | [LineString](./linestring/) | خط متعدد الرؤوس. |
-| [MultiCurve](./multicurve/) | [`MultiCurve`](../aspose.gis.geometries/multicurve/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`Curve`](../aspose.gis.geometries/curve/). |
-| [MultiLineString](./multilinestring/) | [`MultiLineString`](../aspose.gis.geometries/multilinestring/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`LineString`](../aspose.gis.geometries/linestring/). |
-| [MultiPoint](./multipoint/) | [`MultiPoint`](../aspose.gis.geometries/multipoint/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`Point`](../aspose.gis.geometries/point/). |
-| [MultiPolygon](./multipolygon/) | [`MultiPolygon`](../aspose.gis.geometries/multipolygon/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`Polygon`](../aspose.gis.geometries/polygon/). |
-| [MultiSurface](./multisurface/) | [`MultiSurface`](../aspose.gis.geometries/multisurface/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`ISurface`](../aspose.gis.geometries/isurface/). |
-| [Point](./point/) | [`Point`](../aspose.gis.geometries/point/) يمثل موقعًا واحدًا في فضاء الإحداثيات. |
-| [Polygon](./polygon/) | [`Polygon`](../aspose.gis.geometries/polygon/) هو سطح مستوي، يُعرّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية. |
-| [Surface](./surface/) | [`Surface`](../aspose.gis.geometries/surface/) هو كائن هندسي ثنائي الأبعاد. |
+| [MultiCurve](./multicurve/) | الـ [`MultiCurve`](../aspose.gis.geometries/multicurve/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`Curve`](../aspose.gis.geometries/curve/). |
+| [MultiLineString](./multilinestring/) | الـ [`MultiLineString`](../aspose.gis.geometries/multilinestring/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`LineString`](../aspose.gis.geometries/linestring/). |
+| [MultiPoint](./multipoint/) | الـ [`MultiPoint`](../aspose.gis.geometries/multipoint/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`Point`](../aspose.gis.geometries/point/). |
+| [MultiPolygon](./multipolygon/) | الـ [`MultiPolygon`](../aspose.gis.geometries/multipolygon/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`Polygon`](../aspose.gis.geometries/polygon/). |
+| [MultiSurface](./multisurface/) | الـ [`MultiSurface`](../aspose.gis.geometries/multisurface/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`ISurface`](../aspose.gis.geometries/isurface/). |
+| [Point](./point/) | الـ [`Point`](../aspose.gis.geometries/point/) يمثل موقعًا واحدًا في فضاء الإحداثيات. |
+| [Polygon](./polygon/) | الـ [`Polygon`](../aspose.gis.geometries/polygon/) هو سطح مستوي، يُعرَّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية. |
+| [Surface](./surface/) | الـ [`Surface`](../aspose.gis.geometries/surface/) هو كائن هندسي ثنائي الأبعاد. |
 ## الواجهات
 
 | واجهة | الوصف |
@@ -35,17 +35,17 @@ url: /ar/net/aspose.gis.geometries/
 | [ICircularString](./icircularstring/) | منحنى متعدد الرؤوس مع استيفاء دائري بين النقاط. |
 | [ICompoundCurve](./icompoundcurve/) | منحنى يمثل تسلسلًا من المنحنيات المتصلة بحيث يتم ربط المنحنيات المتجاورة عند نقاط نهايتها. |
 | [ICurve](./icurve/) | واجهة لنوع ICurve [`ICurve`](../aspose.gis.geometries/icurve/) هي تسلسل من النقاط. |
-| [ICurvePolygon](./icurvepolygon/) | سطح مستوي، يُعرّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية. |
+| [ICurvePolygon](./icurvepolygon/) | سطح مستوي، يُعرَّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية. |
 | [IGeometry](./igeometry/) | فئة الجذر للواجهة في تسلسل هرمية الأشكال الهندسية |
-| [IGeometryCollection](./igeometrycollection/) | ‏[`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) هي [`IGeometry`](../aspose.gis.geometries/igeometry/) تمثل مجموعة من شكل هندسي واحد أو أكثر. |
+| [IGeometryCollection](./igeometrycollection/) | ‏[`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) هي [`IGeometry`](../aspose.gis.geometries/igeometry/) تمثل مجموعة من شكل أو أكثر. |
 | [ILinearRing](./ilinearring/) | حلقة متعددة الرؤوس. |
 | [ILineString](./ilinestring/) | منحنى متعدد الرؤوس مع استيفاء خطي بين النقاط. |
-| [IMultiCurve](./imulticurve/) | [`MultiCurve`](../aspose.gis.geometries/multicurve/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`Curve`](../aspose.gis.geometries/curve/). |
-| [IMultiLineString](./imultilinestring/) | [`MultiLineString`](../aspose.gis.geometries/multilinestring/) هو [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) أحادي البعد حيث تكون عناصره من نوع [`LineString`](../aspose.gis.geometries/linestring/). |
-| [IMultiPoint](./imultipoint/) | ‏[`IMultiPoint`](../aspose.gis.geometries/imultipoint/) هو [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) أحادي البعد تكون عناصره هي [`IPoint`](../aspose.gis.geometries/ipoint/)s. |
-| [IMultiPolygon](./imultipolygon/) | ‏[`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/) هو [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) أحادي البعد تكون عناصره هي [`IPolygon`](../aspose.gis.geometries/ipolygon/)s. |
-| [IMultiSurface](./imultisurface/) | ‏[`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/) هو [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) أحادي البعد تكون عناصره هي [`ISurface`](../aspose.gis.geometries/isurface/)s. |
-| [IPoint](./ipoint/) | موقع واحد في فضاء الإحداثيات. |
+| [IMultiCurve](./imulticurve/) | الـ [`MultiCurve`](../aspose.gis.geometries/multicurve/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`Curve`](../aspose.gis.geometries/curve/). |
+| [IMultiLineString](./imultilinestring/) | الـ [`MultiLineString`](../aspose.gis.geometries/multilinestring/) هو مجموعة هندسية أحادية البعد [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) التي عناصرها هي [`LineString`](../aspose.gis.geometries/linestring/). |
+| [IMultiPoint](./imultipoint/) | ‏[`IMultiPoint`](../aspose.gis.geometries/imultipoint/) هي مجموعة هندسية أحادية الأبعاد [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) تكون عناصرها من [`IPoint`](../aspose.gis.geometries/ipoint/)s. |
+| [IMultiPolygon](./imultipolygon/) | ‏[`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/) هي مجموعة هندسية أحادية الأبعاد [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) تكون عناصرها من [`IPolygon`](../aspose.gis.geometries/ipolygon/)s. |
+| [IMultiSurface](./imultisurface/) | ‏[`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/) هي مجموعة هندسية أحادية الأبعاد [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) تكون عناصرها من [`ISurface`](../aspose.gis.geometries/isurface/)s. |
+| [IPoint](./ipoint/) | موقع واحد في الفضاء الإحداثي. |
 | [IPolygon](./ipolygon/) | ‏[`IPolygon`](../aspose.gis.geometries/ipolygon/) التي تُحدَّد حدودها بحلقات خطية. |
 | [ISurface](./isurface/) | ‏[`ISurface`](../aspose.gis.geometries/isurface/) هو كائن هندسي ثنائي الأبعاد. |
 ## تعداد

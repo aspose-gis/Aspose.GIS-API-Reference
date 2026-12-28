@@ -6,14 +6,14 @@ type: docs
 weight: 350
 url: /ar/net/aspose.gis.formats.kml/
 ---
-`Aspose.Gis.Formats.Kml` مساحة الاسم توفر فئات للعمل مع صيغة KML.
+`Aspose.Gis.Formats.Kml` مساحة الاسم توفر فئات للعمل مع تنسيق KML.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [KmlDriver](./kmldriver/) | محرك لتنسيق KML |
-| [KmlOptions](./kmloptions/) | خيارات خاصة بالسائق لتنسيق KML. |
+| [KmlOptions](./kmloptions/) | خيارات خاصة بالمحرك لتنسيق KML. |
 ## تعداد
 
 | تعداد | الوصف |

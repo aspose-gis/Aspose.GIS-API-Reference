@@ -6,14 +6,14 @@ type: docs
 weight: 250
 url: /ar/net/aspose.gis.formats.filegdb/
 ---
-`Aspose.Gis.Formats.FileGdb` مساحة الاسم توفر فئات للعمل مع صيغة قاعدة البيانات الجغرافية للملف ESRI.
+`Aspose.Gis.Formats.FileGdb` مساحة الاسم توفر فئات للعمل مع تنسيق ESRI File Geodatabase.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
 | [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | شبكة دقة إحداثيات داخل طبقة FileGDB. |
 | [FileGdbDriver](./filegdbdriver/) | محرك لتنسيق قاعدة بيانات ESRI File Geodatabase. |
-| [FileGdbOptions](./filegdboptions/) | خيارات خاصة بالسائق لتنسيق FileGDB. |
+| [FileGdbOptions](./filegdboptions/) | خيارات خاصة بالمحرك لتنسيق FileGDB. |
 
 

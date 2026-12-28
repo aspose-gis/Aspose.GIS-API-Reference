@@ -6,12 +6,12 @@ type: docs
 weight: 400
 url: /ar/net/aspose.gis.formats.pngw/
 ---
-مساحة الاسم `Aspose.Gis.Formats.PngW` توفر فئات للعمل مع تنسيق PngW.
+`Aspose.Gis.Formats.PngW` مساحة الأسماء توفر فئات للعمل مع تنسيق PngW.
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
-| [PngWDriver](./pngwdriver/) | محرك لصورة PngW النقطية. |
+| [PngWDriver](./pngwdriver/) | محرك لـ PngW النقطية. |
 
 

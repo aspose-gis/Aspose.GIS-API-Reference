@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.indexing.qixtree/
 ---
 
 
-## الفئات
+## فئات
 
 | فئة | الوصف |
 | --- | --- |
