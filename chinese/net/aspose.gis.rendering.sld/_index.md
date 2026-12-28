@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Gis.Rendering.Sld"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Rendering.Sld 命名空间提供用于配置 SLD 导入的类"
 type: docs
 weight: 730
@@ -12,6 +12,6 @@ url: /zh/net/aspose.gis.rendering.sld/
 
 | 类 | 描述 |
 | --- | --- |
-| [SldImportOptions](./sldimportoptions/) | Styled Layer Descriptor 文件 (Sld) 导入的选项。 |
+| [SldImportOptions](./sldimportoptions/) | 导入样式图层描述文件（Sld）的选项。 |
 
 

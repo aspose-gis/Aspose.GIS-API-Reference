@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Gis.Formats.Kml"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.Kml 命名空间提供用于处理 KML 格式的类"
 type: docs
 weight: 350
