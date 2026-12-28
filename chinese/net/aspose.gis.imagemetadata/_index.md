@@ -1,12 +1,12 @@
 ---
 title: "Aspose.Gis.ImageMetadata"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.ImageMetadata 命名空间提供用于处理图像元数据的实用类"
 type: docs
 weight: 540
 url: /zh/net/aspose.gis.imagemetadata/
 ---
-`Aspose.Gis.ImageMetadata` 命名空间提供用于处理图像元数据的实用类。
+`Aspose.Gis.ImageMetadata` 命名空间提供用于处理图像元数据的实用类
 
 ## 类
 

@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Gis.Formats.Database.FromDefinition"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.Database.FromDefinition 命名空间包含实现使用 LINQ 检索几何数据并存储的能力的类"
 type: docs
 weight: 220

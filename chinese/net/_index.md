@@ -4,7 +4,7 @@ type: docs
 weight: 10
 url: /zh/net/
 keywords: "Aspose.GIS for .NET, Aspose GIS, Aspose API Reference."
-description: "Aspose.GIS for .NET 专为 .NET 开发人员设计，使其能够轻松处理存储在各种文件格式中的地理空间数据。"
+description: "Aspose.GIS for .NET 专为 .NET 开发人员设计，使其轻松处理存储在各种文件格式中的地理空间数据。"
 is_root: true
 ---
 ## 命名空间
@@ -30,7 +30,7 @@ is_root: true
 | [Aspose.Gis.Epsg](./aspose.gis.epsg/) |  |
 | [Aspose.Gis.Formats.BmpW](./aspose.gis.formats.bmpw/) | `Aspose.Gis.Formats.JpegW` 命名空间提供用于处理 JpegW 格式的类。 |
 | [Aspose.Gis.Formats.Csv](./aspose.gis.formats.csv/) | `Aspose.Gis.Formats.Csv` 命名空间提供用于处理 CSV 格式的类。 |
-| [Aspose.Gis.Formats.Database](./aspose.gis.formats.database/) | `Aspose.Gis.Formats.Database` 命名空间提供用于从数据库中提取地理数据的实用类。 |
+| [Aspose.Gis.Formats.Database](./aspose.gis.formats.database/) | `Aspose.Gis.Formats.Database` 命名空间提供用于从数据库提取地理数据的实用类。 |
 | [Aspose.Gis.Formats.Database.DataEditing](./aspose.gis.formats.database.dataediting/) | `Aspose.Gis.Formats.Database.DataEditing` 命名空间提供用于跟踪要素更改并将这些更改保存到数据库的实用类。 |
 | [Aspose.Gis.Formats.Database.FromDefinition](./aspose.gis.formats.database.fromdefinition/) | `Aspose.Gis.Formats.Database.FromDefinition` 命名空间包含实现使用 LINQ 检索几何数据并存储的功能的类。 |
 | [Aspose.Gis.Formats.EsriAscii](./aspose.gis.formats.esriascii/) | `Aspose.Gis.Formats.EsriAscii` 命名空间提供用于处理 EsriAscii 格式的类。 |
@@ -47,7 +47,7 @@ is_root: true
 | [Aspose.Gis.Formats.JpegW](./aspose.gis.formats.jpegw/) | `Aspose.Gis.Formats.JpegW` 命名空间提供用于处理 JpegW 格式的类。 |
 | [Aspose.Gis.Formats.Kml](./aspose.gis.formats.kml/) | `Aspose.Gis.Formats.Kml` 命名空间提供用于处理 KML 格式的类。 |
 | [Aspose.Gis.Formats.Kml.Styles](./aspose.gis.formats.kml.styles/) | `Aspose.Gis.Formats.Kml.Styles` 命名空间提供用于处理 KML 样式的类。 |
-| [Aspose.Gis.Formats.MapInfoInterchange](./aspose.gis.formats.mapinfointerchange/) | `Aspose.Gis.Formats.MapInfoInterchange` 命名空间提供用于处理 MapInfo Interchange 格式的类。 |
+| [Aspose.Gis.Formats.MapInfoInterchange](./aspose.gis.formats.mapinfointerchange/) | `Aspose.Gis.Formats.MapInfoInterchange` 命名空间提供用于处理 MapInfo 交换格式的类。 |
 | [Aspose.Gis.Formats.MapInfoTab](./aspose.gis.formats.mapinfotab/) | `Aspose.Gis.Formats.MapInfoTab` 命名空间提供用于处理 MapInfo Tab 格式的类。 |
 | [Aspose.Gis.Formats.OsmXml](./aspose.gis.formats.osmxml/) | `Aspose.Gis.Formats.OsmXml` 命名空间提供用于处理 OSM XML 格式的类。 |
 | [Aspose.Gis.Formats.PngW](./aspose.gis.formats.pngw/) | `Aspose.Gis.Formats.PngW` 命名空间提供用于处理 PngW 格式的类。 |
@@ -64,7 +64,7 @@ is_root: true
 | [Aspose.Gis.GeoTools.LayersMap](./aspose.gis.geotools.layersmap/) | `Aspose.Gis.GeoTools.LayersMap` 命名空间包含表示地理工具 LayersMap 的类。 |
 | [Aspose.Gis.GeoTools.MapBuilder](./aspose.gis.geotools.mapbuilder/) | `Aspose.Gis.GeoTools` 命名空间包含表示地理工具的类。 |
 | [Aspose.Gis.GeoTools.WayAnalyzer](./aspose.gis.geotools.wayanalyzer/) | `Aspose.Gis.GeoTools.WayAnalyzer` 命名空间包含表示地理工具的类。 |
-| [Aspose.Gis.ImageMetadata](./aspose.gis.imagemetadata/) | `Aspose.Gis.ImageMetadata` 命名空间提供用于处理图像元数据的实用类。 |
+| [Aspose.Gis.ImageMetadata](./aspose.gis.imagemetadata/) | `Aspose.Gis.ImageMetadata` 命名空间提供用于处理图像元数据的实用类 |
 | [Aspose.Gis.Indexing](./aspose.gis.indexing/) |  |
 | [Aspose.Gis.Indexing.BPlusTree](./aspose.gis.indexing.bplustree/) |  |
 | [Aspose.Gis.Indexing.QixTree](./aspose.gis.indexing.qixtree/) |  |
@@ -74,7 +74,7 @@ is_root: true
 | [Aspose.Gis.Painting](./aspose.gis.painting/) |  |
 | [Aspose.Gis.Projections](./aspose.gis.projections/) |  |
 | [Aspose.Gis.Raster](./aspose.gis.raster/) | `Aspose.Gis.Raster` 命名空间提供用于处理栅格格式的类。 |
-| [Aspose.Gis.Raster.Web](./aspose.gis.raster.web/) | `Aspose.Gis.Raster.Web` 命名空间提供用于处理网络变形的类。 |
+| [Aspose.Gis.Raster.Web](./aspose.gis.raster.web/) | `Aspose.Gis.Raster.Web` 命名空间提供用于处理网络扭曲的类。 |
 | [Aspose.Gis.Relationship.Joins](./aspose.gis.relationship.joins/) | `Aspose.Gis.Relationship.Joins` 命名空间提供用于连接图层的类。 |
 | [Aspose.Gis.Rendering](./aspose.gis.rendering/) | `Aspose.Gis.Rendering` 命名空间提供用于渲染地图的类。 |
 | [Aspose.Gis.Rendering.Colorizers](./aspose.gis.rendering.colorizers/) | `Aspose.Gis.Rendering.Colorizers` 命名空间提供用于配置渲染栅格单元的类。 |
@@ -84,7 +84,7 @@ is_root: true
 | [Aspose.Gis.Rendering.Formats.Svg](./aspose.gis.rendering.formats.svg/) | `Aspose.Gis.Formats.Svg` 命名空间提供用于处理 SVG 格式的类。 |
 | [Aspose.Gis.Rendering.Labelings](./aspose.gis.rendering.labelings/) | `Aspose.Gis.Rendering.Labelings` 命名空间提供用于配置矢量要素标注的类。 |
 | [Aspose.Gis.Rendering.Sld](./aspose.gis.rendering.sld/) | `Aspose.Gis.Rendering.Sld` 命名空间提供用于配置 SLD 导入的类。 |
-| [Aspose.Gis.Rendering.Symbolizers](./aspose.gis.rendering.symbolizers/) | `Aspose.Gis.Rendering.Symbolizers` 命名空间提供用于配置渲染矢量要素的类。 |
+| [Aspose.Gis.Rendering.Symbolizers](./aspose.gis.rendering.symbolizers/) | `Aspose.Gis.Rendering.Symbolizers` 命名空间提供用于配置矢量要素渲染的类。 |
 | [Aspose.Gis.SpatialReferencing](./aspose.gis.spatialreferencing/) | `Aspose.Gis.SpatialReferencing` 命名空间提供用于处理空间参考（坐标参考系统）的类。 |
 | [Aspose.Gis.Topology](./aspose.gis.topology/) |  |
 | [Aspose.Gis.Topology.Algorithms](./aspose.gis.topology.algorithms/) |  |

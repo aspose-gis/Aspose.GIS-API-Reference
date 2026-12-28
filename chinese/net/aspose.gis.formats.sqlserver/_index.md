@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Gis.Formats.SqlServer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.SqlServer 命名空间提供用于处理 SQL Server 的类"
 type: docs
 weight: 430
