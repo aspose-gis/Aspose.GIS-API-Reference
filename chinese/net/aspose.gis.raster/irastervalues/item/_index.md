@@ -1,7 +1,7 @@
 ---
 title: "IRasterValues.Item"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 属性。获取波段值为双精度类型"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 属性。获取波段值，类型为 double。"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.raster/irastervalues/item/
@@ -20,11 +20,11 @@ public double this[int bandIndex] { get; }
 
 ### 返回值
 
-转换后的值。
+已转换的值。
 
 ## 备注
 
-如果波段类型为 RawBits，建议使用[`AsRawBits`](../asrawbits/) 方法以避免异常。
+如果波段类型是 RawBits，建议使用[`AsRawBits`](../asrawbits/) 方法以避免异常。
 
 ### 另见
 

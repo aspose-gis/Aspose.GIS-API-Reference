@@ -1,6 +1,6 @@
 ---
 title: "枚举 WktTokenType"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.Formats.Wkt.WktTokenType 枚举。"
 type: docs
 weight: 1060

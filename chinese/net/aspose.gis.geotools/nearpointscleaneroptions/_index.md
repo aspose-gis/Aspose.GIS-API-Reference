@@ -1,7 +1,7 @@
 ---
 title: "类 NearPointsCleanerOptions"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.GeoTools.NearPointsCleanerOptions 类。用于删除彼此过于接近点的选项"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.GeoTools.NearPointsCleanerOptions 类。用于删除彼此过于接近的点的选项"
 type: docs
 weight: 2590
 url: /zh/net/aspose.gis.geotools/nearpointscleaneroptions/
@@ -18,7 +18,7 @@ public class NearPointsCleanerOptions
 
 | 名称 | 描述 |
 | --- | --- |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | 默认使用初始化字段创建实例。 |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | 默认创建一个带有初始化字段的实例。 |
 | [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | 创建 `NearPointsCleanerOptions` 实例的副本。 |
 
 ## 属性

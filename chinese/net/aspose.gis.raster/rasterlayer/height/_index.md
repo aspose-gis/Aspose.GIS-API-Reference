@@ -1,7 +1,7 @@
 ---
 title: "RasterLayer.Height"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterLayer 属性。获取栅格的像素高度，也称为行数"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterLayer 属性。获取栅格的像素高度。它也被称为行数"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.raster/rasterlayer/height/

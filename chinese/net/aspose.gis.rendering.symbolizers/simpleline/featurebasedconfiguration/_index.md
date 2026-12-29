@@ -1,14 +1,14 @@
 ---
 title: "SimpleLine.FeatureBasedConfiguration"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SimpleLine 属性。用于在渲染要素之前配置此符号化器的回调"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SimpleLine 属性。用于在渲染要素之前配置此符号化器的回调函数"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/
 ---
 ## SimpleLine.FeatureBasedConfiguration property
 
-用于在渲染要素之前配置此符号器的回调。
+在渲染要素之前用于配置此符号器的回调函数。
 
 ```csharp
 public Action<Feature, SimpleLine> FeatureBasedConfiguration { get; set; }

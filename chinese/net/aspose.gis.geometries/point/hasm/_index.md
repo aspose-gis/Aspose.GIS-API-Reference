@@ -1,6 +1,6 @@
 ---
 title: "Point.HasM"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Point 属性。获取一个值，指示此实例是否具有 M 坐标"
 type: docs
 weight: 40

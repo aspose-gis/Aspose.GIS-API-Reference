@@ -1,6 +1,6 @@
 ---
 title: "类 DatabaseDriver"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.DatabaseDriver 类。特定基于数据库格式的驱动程序"
 type: docs
 weight: 1410

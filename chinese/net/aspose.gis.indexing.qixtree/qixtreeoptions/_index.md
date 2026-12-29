@@ -1,7 +1,7 @@
 ---
-title: "类 QixTreeOptions"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Indexing.QixTree.QixTreeOptions 类。"
+title: "类 QixTree"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Indexing.QixTree.QixTree 类。"
 type: docs
 weight: 3150
 url: /zh/net/aspose.gis.indexing.qixtree/qixtreeoptions/

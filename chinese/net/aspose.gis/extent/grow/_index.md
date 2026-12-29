@@ -1,6 +1,6 @@
 ---
 title: "Extent.Grow"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Extent 方法。扩展此范围以包含参数。"
 type: docs
 weight: 160
@@ -16,18 +16,18 @@ public void Grow(Extent extent)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 范围 | 范围 | 另一个范围。 |
+| 范围 | 范围 | 其他范围。 |
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
-| ArgumentException | 此范围和参数的[`SpatialReferenceSystem`](../spatialreferencesystem/)均不为 `null` 且彼此不相等。 |
+| ArgumentException | 此范围和参数的 [`SpatialReferenceSystem`](../spatialreferencesystem/) 均不为 `null` 且不相等。 |
 
 ## 备注
 
-如果此 SRS 的 [`SpatialReferenceSystem`](../spatialreferencesystem/) 为 `null`，则会使用参数的 SRS 进行更新。
+如果此 SRS 的 [`SpatialReferenceSystem`](../spatialreferencesystem/) 为 `null`，则使用参数的 SRS 进行更新。
 
 ### 另见
 

@@ -1,14 +1,14 @@
 ---
 title: "RasterMapLayer.Colorizer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterMapLayer 属性。用于渲染栅格单元的 Colorizer"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterMapLayer 属性。用于渲染光栅单元格的颜色器"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.rendering/rastermaplayer/colorizer/
 ---
 ## RasterMapLayer.Colorizer property
 
-用于渲染栅格单元的颜色化器。
+用于渲染栅格单元的 Colorizer。
 
 ```csharp
 public RasterColorizer Colorizer { get; set; }

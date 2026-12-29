@@ -1,6 +1,6 @@
 ---
-title: "MifReader.版本"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MifReader.Version"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MifReader 属性。"
 type: docs
 weight: 90

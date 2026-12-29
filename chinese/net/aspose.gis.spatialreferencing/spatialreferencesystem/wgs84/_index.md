@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.Wgs84"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 属性。WGS 84 EPSG4326 空间参考系统"
 type: docs
 weight: 330

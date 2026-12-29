@@ -1,7 +1,7 @@
 ---
 title: "FileDriver.CreateLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FileDriver 方法。创建图层并打开以追加"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FileDriver 方法。创建图层并以追加方式打开它"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis/filedriver/createlayer/
@@ -16,18 +16,18 @@ public VectorLayer CreateLayer(string path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序无法创建矢量图层（参见 [`CanCreateLayers`](../cancreatelayers/)）。 |
 
@@ -50,18 +50,18 @@ public VectorLayer CreateLayer(AbstractPath path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序无法创建矢量图层（参见 [`CanCreateLayers`](../cancreatelayers/)）。 |
 
@@ -85,12 +85,12 @@ public VectorLayer CreateLayer(string path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -98,7 +98,7 @@ public VectorLayer CreateLayer(string path, DriverOptions options)
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序无法创建矢量图层（参见 [`CanCreateLayers`](../cancreatelayers/)）。 |
 
@@ -122,12 +122,12 @@ public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -135,7 +135,7 @@ public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序无法创建矢量图层（参见 [`CanCreateLayers`](../cancreatelayers/)）。 |
 
@@ -160,19 +160,19 @@ public VectorLayer CreateLayer(string path, SpatialReferenceSystem spatialRefere
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 
@@ -196,19 +196,19 @@ public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatial
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 
@@ -234,13 +234,13 @@ public VectorLayer CreateLayer(string path, DriverOptions options,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -248,7 +248,7 @@ public VectorLayer CreateLayer(string path, DriverOptions options,
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 | NotSupportedException | 驱动程序无法创建矢量图层（参见 [`CanCreateLayers`](../cancreatelayers/)）。 |
@@ -275,13 +275,13 @@ public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -289,7 +289,7 @@ public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 | NotSupportedException | 驱动程序无法创建矢量图层（参见 [`CanCreateLayers`](../cancreatelayers/)）。 |

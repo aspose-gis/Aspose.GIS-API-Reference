@@ -1,14 +1,14 @@
 ---
 title: "类 RasterMapLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Rendering.RasterMapLayer class. Map 中的一个图层，表示栅格图层数据"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Rendering.RasterMapLayer 类。表示地图中代表栅格图层数据的图层"
 type: docs
 weight: 4200
 url: /zh/net/aspose.gis.rendering/rastermaplayer/
 ---
 ## RasterMapLayer class
 
-一个位于 [`Map`](../map/) 内的图层，表示栅格图层数据。
+表示栅格图层数据的图层，位于[`Map`](../map/)内部。
 
 ```csharp
 public class RasterMapLayer : MapLayer
@@ -24,9 +24,9 @@ public class RasterMapLayer : MapLayer
 
 | 名称 | 描述 |
 | --- | --- |
-| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | 用于渲染栅格单元的颜色化器。 |
+| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | 用于渲染栅格单元的 Colorizer。 |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | 图层的不透明度。 |
-| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | 指定图层在地图上的扭曲选项。 |
+| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | 指定地图上图层的变形选项。 |
 
 ## 方法
 

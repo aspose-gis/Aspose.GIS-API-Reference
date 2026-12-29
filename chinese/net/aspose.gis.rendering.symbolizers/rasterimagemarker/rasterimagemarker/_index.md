@@ -1,6 +1,6 @@
 ---
 title: "RasterImageMarker.RasterImageMarker"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "RasterImageMarker 构造函数。初始化 RasterImageMarker 类的新实例"
 type: docs
 weight: 10

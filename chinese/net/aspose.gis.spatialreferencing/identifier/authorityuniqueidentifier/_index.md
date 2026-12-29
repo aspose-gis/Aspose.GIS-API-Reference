@@ -1,7 +1,7 @@
 ---
 title: "Identifier.AuthorityUniqueIdentifier"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Identifier 属性。在 AuthorityName 中表示对象的唯一方式"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Identifier 属性。表示对象在 AuthorityName 中的唯一方式"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.spatialreferencing/identifier/authorityuniqueidentifier/

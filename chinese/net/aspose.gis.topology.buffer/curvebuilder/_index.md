@@ -1,6 +1,6 @@
 ---
 title: "类 CurveBuilder"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Topology.Buffer.CurveBuilder 类。"
 type: docs
 weight: 4820

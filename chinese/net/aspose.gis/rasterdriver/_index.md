@@ -1,14 +1,14 @@
 ---
 title: "类 RasterDriver"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.RasterDriver 类。特定基于栅格的格式的驱动程序"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.RasterDriver 类。特定栅格格式的驱动程序"
 type: docs
 weight: 3900
 url: /zh/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-特定栅格格式的驱动程序。
+一个用于特定基于栅格的格式的驱动程序。
 
 ```csharp
 public abstract class RasterDriver : Driver
@@ -24,10 +24,10 @@ public abstract class RasterDriver : Driver
 
 | 名称 | 描述 |
 | --- | --- |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | 打开该图层进行读取。 |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | 打开该图层进行读取。 |
-| abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | 打开该图层进行读取。 |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | 打开该图层进行读取。 |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | 打开图层进行读取。 |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | 打开图层进行读取。 |
+| abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | 打开图层进行读取。 |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | 打开图层进行读取。 |
 
 ### 另见
 

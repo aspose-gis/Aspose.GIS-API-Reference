@@ -1,6 +1,6 @@
 ---
 title: "类 MapGeneratorOptions"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions 类。用于在表面或区域上生成几何体的选项"
 type: docs
 weight: 2570
@@ -24,8 +24,8 @@ public class MapGeneratorOptions
 
 | 名称 | 描述 |
 | --- | --- |
-| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | 地图的高度（行数）。 |
-| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | 地图的宽度（列数）。 |
+| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | 地图高度（行数）。 |
+| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | 地图宽度（列数）。 |
 
 ## 方法
 

@@ -1,7 +1,7 @@
 ---
 title: "Region.op_Inequality"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Region 方法。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Region 方法."
 type: docs
 weight: 100
 url: /zh/net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/op_inequality/

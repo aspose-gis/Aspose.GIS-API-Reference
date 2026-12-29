@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.IsCompound"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SpatialReferenceSystem 属性。返回此 SRS 是否为复合的，即两个 SRS 的联合。以下复合 SRS 中的 SRS 组合被视为有效：Geographic SRS + Vertical SRS，在这种情况下复合 SRS 的类型为 Geographic。Projected SRS + Vertical SRS，在这种情况下复合 SRS 的类型为 Projected。如果 SRS 的组合类型不同，复合 SRS 的类型将为 Unknown。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SpatialReferenceSystem 属性。返回此 SRS 是否为复合，即两个 SRS 的联合。以下 SRS 组合在复合 SRS 中被视为有效：Geographic SRS + Vertical SRS，在这种情况下复合 SRS 的类型将为 Geographic。Projected SRS + Vertical SRS，在这种情况下复合 SRS 的类型将为 Projected。如果 SRS 的组合不同，复合 SRS 的类型将为 Unknown。"
 type: docs
 weight: 130
 url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/
 ---
 ## SpatialReferenceSystem.IsCompound property
 
-返回此 SRS 是否为复合（两个 SRS 的联合）。在复合 SRS 中，以下 SRS 组合被视为有效：Geographic SRS + Vertical SRS，此时复合 SRS 的类型为 Geographic；Projected SRS + Vertical SRS，此时复合 SRS 的类型为 Projected。如果 SRS 组合不同，复合 SRS 的类型将为 Unknown。
+返回此 SRS 是否为复合（两个 SRS 的联合）。在复合 SRS 中，以下 SRS 组合被视为有效：Geographic SRS + Vertical SRS，此时复合 SRS 的类型为 Geographic。Projected SRS + Vertical SRS，此时复合 SRS 的类型为 Projected。如果 SRS 组合不同，复合 SRS 的类型将为 Unknown。
 
 ```csharp
 public virtual bool IsCompound { get; }
@@ -16,7 +16,7 @@ public virtual bool IsCompound { get; }
 
 ## 备注
 
-在 WKT 中，这表示为 COMPD_CS。
+在 WKT 中，这表示 COMPD_CS。
 
 ### 另见
 

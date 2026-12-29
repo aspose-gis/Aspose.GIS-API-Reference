@@ -1,7 +1,7 @@
 ---
-title: "ProjectionMethodEntry.Name"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectionMethodEntry 属性。"
+title: "ProjectionMethodEntry.名称"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectionMethodEntry 属性."
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.epsg/projectionmethodentry/name/

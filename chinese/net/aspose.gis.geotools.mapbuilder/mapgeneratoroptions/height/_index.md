@@ -1,6 +1,6 @@
 ---
 title: "MapGeneratorOptions.Height"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapGeneratorOptions 属性。地图行数的高度"
 type: docs
 weight: 20
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
 ---
 ## MapGeneratorOptions.Height property
 
-地图的高度（行数）。
+地图高度（行数）。
 
 ```csharp
 public int Height { get; set; }

@@ -1,6 +1,6 @@
 ---
 title: "VectorLayer.Dispose"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "VectorLayer 方法。释放 VectorLayer 使用的资源"
 type: docs
 weight: 120

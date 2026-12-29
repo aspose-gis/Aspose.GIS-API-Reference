@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.CreateGeocentric"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 方法。使用自定义参数创建地心 SRS"
 type: docs
 weight: 350
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentr
 ---
 ## SpatialReferenceSystem.CreateGeocentric method
 
-使用自定义参数创建地心 SRS。
+从自定义参数创建地心 SRS。
 
 ```csharp
 public static GeocentricSpatialReferenceSystem CreateGeocentric(

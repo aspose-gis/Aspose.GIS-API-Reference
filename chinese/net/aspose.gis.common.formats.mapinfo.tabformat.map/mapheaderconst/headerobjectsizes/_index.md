@@ -1,6 +1,6 @@
 ---
-title: "MapHeaderConst.HeaderObjectSizes"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapHeaderConst.头对象大小"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapHeaderConst 字段。"
 type: docs
 weight: 20

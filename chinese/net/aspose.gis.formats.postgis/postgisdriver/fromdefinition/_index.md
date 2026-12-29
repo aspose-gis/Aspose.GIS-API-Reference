@@ -1,14 +1,14 @@
 ---
 title: "PostGisDriver.FromDefinition"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PostGisDriver 方法。允许开始配置数据源 IFromDefinitionDataSource 的过程，以便进一步使用它"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PostGisDriver 方法。允许开始配置数据源 IFromDefinitionDataSource 以便进一步使用。"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.formats.postgis/postgisdriver/fromdefinition/
 ---
 ## PostGisDriver.FromDefinition method
 
-允许开始配置数据源 [`IFromDefinitionDataSource`](../../../aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) 的过程，以便进一步使用它。
+允许开始配置数据源 [`IFromDefinitionDataSource`](../../../aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) 以便进一步使用。
 
 ```csharp
 public FromDefinitionDataSourceBuilder FromDefinition(string tableName)
@@ -16,7 +16,7 @@ public FromDefinitionDataSourceBuilder FromDefinition(string tableName)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tableName | 字符串 | 要提取数据的数据库表的名称 |
+| tableName | 字符串 | 将要提取数据的数据库表的名称 |
 
 ### 返回值
 

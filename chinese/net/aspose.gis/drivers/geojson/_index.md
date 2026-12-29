@@ -1,6 +1,6 @@
 ---
 title: "Drivers.GeoJson"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Drivers 属性。GeoJSON 格式的驱动程序"
 type: docs
 weight: 70
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
 
-用于 GeoJSON 格式的驱动程序。
+GeoJSON 格式的驱动程序。
 
 ```csharp
 public static GeoJsonDriver GeoJson { get; }

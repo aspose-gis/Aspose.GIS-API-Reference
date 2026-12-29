@@ -1,7 +1,7 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.AddProjectionParameter"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystemParameters 方法。向此 SRS 添加投影参数。如果已经添加了同名参数，则更新它。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystemParameters 方法。向此 SRS 添加投影参数。如果已添加具有相同名称的参数，则更新它。"
 type: docs
 weight: 100
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/addprojectionparameter/

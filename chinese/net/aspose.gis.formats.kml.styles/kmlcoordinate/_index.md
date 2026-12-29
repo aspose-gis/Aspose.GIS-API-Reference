@@ -1,6 +1,6 @@
 ---
 title: "类 KmlCoordinate"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.Kml.Styles.KmlCoordinate 类。指定图像坐标系统"
 type: docs
 weight: 2090
@@ -24,10 +24,10 @@ public class KmlCoordinate
 
 | 名称 | 描述 |
 | --- | --- |
-| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | 点的 X 组件。默认值为 0.5。 |
-| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | 指定 X 值的单位。默认值为 Fraction。 |
+| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | 点的 X 分量。默认值为 0.5。 |
+| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | X 值的单位。默认值为 Fraction。 |
 | [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | 点的 Y 分量。默认值为 0.5。 |
-| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | 指定 Y 值的单位。默认值为 Fraction。 |
+| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Y 值的单位。默认值为 Fraction。 |
 
 ### 另见
 

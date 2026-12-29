@@ -1,6 +1,6 @@
 ---
 title: "GeometryCollection.RemoveAt"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeometryCollection 方法。将指定的几何体从集合中移除"
 type: docs
 weight: 180

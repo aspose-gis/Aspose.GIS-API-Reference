@@ -1,14 +1,14 @@
 ---
 title: "GeoGenerator.ProduceStars"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeoGenerator 方法。创建一个星形数组，所有星形都位于给定范围内"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeoGenerator 方法。创建一个星形数组，全部位于给定范围内"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-创建一个星形数组，所有星形都位于给定范围内。
+创建一个星形数组，所有星形均位于给定范围内。
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
@@ -27,9 +27,9 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 星形数量必须大于1。 |
-| NullReferenceException | Extent 必须有值（不能为 NULL） |
-| ArgumentException | 最小长度和最大长度必须不相等且大于 3 |
+| ArgumentOutOfRangeException | 星形数量必须大于一。 |
+| NullReferenceException | 范围必须有值（不能为空） |
+| ArgumentException | 最小长度和最大长度必须不相等且大于3 |
 | ArgumentException | 最大长度必须大于最小长度 |
 
 ### 另见

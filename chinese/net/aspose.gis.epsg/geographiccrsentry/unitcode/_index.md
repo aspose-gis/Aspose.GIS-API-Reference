@@ -1,7 +1,7 @@
 ---
-title: "GeographicCrsEntry.UnitCode"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicCrsEntry 属性。"
+title: "GeographicCrsEntry.单位代码"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicCrsEntry 属性."
 type: docs
 weight: 80
 url: /zh/net/aspose.gis.epsg/geographiccrsentry/unitcode/

@@ -1,6 +1,6 @@
 ---
 title: "Measurement.Millimeters"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Measurement 方法。返回一个新的 Measurement 实例，表示以毫米为单位的长度"
 type: docs
 weight: 60
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-返回一个表示毫米长度的 `Measurement` 新实例。
+返回一个新的 `Measurement` 实例，表示以毫米为单位的长度。
 
 ```csharp
 public static Measurement Millimeters(double value)
@@ -16,7 +16,7 @@ public static Measurement Millimeters(double value)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | Double | 毫米数。 |
+| 值 | Double | 毫米的数量。 |
 
 ### 返回值
 

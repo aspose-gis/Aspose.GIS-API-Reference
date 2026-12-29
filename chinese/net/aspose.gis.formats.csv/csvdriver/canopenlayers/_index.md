@@ -1,7 +1,7 @@
 ---
 title: "CsvDriver.CanOpenLayers"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "CsvDriver 属性。获取一个值，指示此驱动程序是否可以打开矢量图层"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "CsvDriver 属性。获取指示此驱动程序是否可以打开矢量图层的值"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.formats.csv/csvdriver/canopenlayers/

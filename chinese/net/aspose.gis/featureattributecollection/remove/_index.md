@@ -1,7 +1,7 @@
 ---
 title: "FeatureAttributeCollection.Remove"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeatureAttributeCollection 方法。从集合中移除属性"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeatureAttributeCollection 方法。从集合中移除属性。"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis/featureattributecollection/remove/

@@ -1,6 +1,6 @@
 ---
 title: "LineGeneratorOptions.Place"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LineGeneratorOptions 属性。生成单元格中的放置模式"
 type: docs
 weight: 30

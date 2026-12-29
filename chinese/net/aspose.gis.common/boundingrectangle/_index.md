@@ -1,6 +1,6 @@
 ---
 title: "类 BoundingRectangle"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.BoundingRectangle 类。"
 type: docs
 weight: 100

@@ -1,6 +1,6 @@
 ---
 title: "FileGdbDriver.OpenDataset"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FileGdbDriver 方法。打开数据集"
 type: docs
 weight: 80
@@ -16,12 +16,12 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
-| options | FileGdbOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 数据集的路径。 |
+| 选项 | FileGdbOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../../../aspose.gis/dataset/) 的实例。
+[`Dataset`](../../../aspose.gis/dataset/) 的实例。
 
 ### 异常
 
@@ -53,12 +53,12 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 数据集的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../../../aspose.gis/dataset/) 的实例。
+[`Dataset`](../../../aspose.gis/dataset/) 的实例。
 
 ### 异常
 
@@ -91,12 +91,12 @@ public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
-| options | FileGdbOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 数据集的路径。 |
+| 选项 | FileGdbOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../../../aspose.gis/dataset/) 的实例。
+[`Dataset`](../../../aspose.gis/dataset/) 的实例。
 
 ### 异常
 

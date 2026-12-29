@@ -1,6 +1,6 @@
 ---
 title: "Dataset.RenameLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Dataset 方法。重命名数据集中的图层"
 type: docs
 weight: 170

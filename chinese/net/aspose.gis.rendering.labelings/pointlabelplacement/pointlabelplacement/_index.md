@@ -1,7 +1,7 @@
 ---
 title: "PointLabelPlacement.PointLabelPlacement"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PointLabelPlacement 构造函数。创建新实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PointLabelPlacement constructor。创建新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
@@ -32,7 +32,7 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | PointLabelPlacement | 要从中复制数据的另一个 [`PointLabelPlacement`](../)。 |
+| other | PointLabelPlacement | 要从中复制数据的另一个 [`PointLabelPlacement`](../) 。 |
 
 ### 异常
 

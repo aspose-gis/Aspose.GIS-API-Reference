@@ -1,6 +1,6 @@
 ---
 title: "Polygon.ExteriorRing"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Polygon 属性。获取外环"
 type: docs
 weight: 20
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geometries/polygon/exteriorring/
 ---
 ## Polygon.ExteriorRing property
 
-获取外环。
+获取外部环。
 
 ```csharp
 public ILinearRing ExteriorRing { get; set; }
@@ -26,7 +26,7 @@ public ILinearRing ExteriorRing { get; set; }
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentException | 此几何体的[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)和参数的[`SpatialReferenceSystem`](../spatialreferencesystem/)均不为 `null`，且彼此不相等。 |
+| ArgumentException | 此几何体的 [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 与参数的 [`SpatialReferenceSystem`](../spatialreferencesystem/) 均不为 `null` 且不相等。 |
 
 ### 另见
 

@@ -1,6 +1,6 @@
 ---
-title: "DBase.读取数字"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "DBase.ReadNumber"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DBase 方法。"
 type: docs
 weight: 200

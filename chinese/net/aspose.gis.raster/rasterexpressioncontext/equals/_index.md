@@ -1,7 +1,7 @@
 ---
 title: "RasterExpressionContext.Equals"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterExpressionContext 方法。指示当前对象是否等于同一类型的另一个对象。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterExpressionContext 方法。指示当前对象是否等于同类型的另一个对象"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -44,7 +44,7 @@ public override bool Equals(object obj)
 
 ### 返回值
 
-如果 *obj* 与此实例是相同类型并表示相同的值，则为 true；否则为 false。
+如果 *obj* 与此实例属于相同类型且表示相同的值，则为 true；否则为 false。
 
 ### 另见
 

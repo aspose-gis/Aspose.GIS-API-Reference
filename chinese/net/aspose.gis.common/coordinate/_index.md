@@ -1,6 +1,6 @@
 ---
 title: "结构体 Coordinate"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.Coordinate 结构体。"
 type: docs
 weight: 220
@@ -47,7 +47,7 @@ public struct Coordinate : IComparable<Coordinate>, IEquatable<Coordinate>
 | [operator &lt;](../../aspose.gis.common/coordinate/op_lessthan/) |  |
 | [operator &lt;=](../../aspose.gis.common/coordinate/op_lessthanorequal/) |  |
 | [operator *](../../aspose.gis.common/coordinate/op_multiply/) |  |
-| [operator -](../../aspose.gis.common/coordinate/op_subtraction/) | (2 个运算符) |
+| [operator -](../../aspose.gis.common/coordinate/op_subtraction/) | （2 个运算符） |
 
 ### 另见
 

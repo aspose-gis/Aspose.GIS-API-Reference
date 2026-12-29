@@ -1,7 +1,7 @@
 ---
 title: "类 PolygonGeneratorOptions"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.GeoTools.PolygonGeneratorOptions 类。用于在表面或区域上生成线的选项。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.GeoTools.PolygonGeneratorOptions 类。用于在表面或区域上生成线的选项"
 type: docs
 weight: 2610
 url: /zh/net/aspose.gis.geotools/polygongeneratoroptions/
@@ -18,15 +18,15 @@ public class PolygonGeneratorOptions
 
 | 名称 | 描述 |
 | --- | --- |
-| [PolygonGeneratorOptions](polygongeneratoroptions/)() | 默认使用初始化字段创建实例。 |
+| [PolygonGeneratorOptions](polygongeneratoroptions/)() | 默认创建一个带有初始化字段的实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | 要创建的多边形数量。 |
-| [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | 生成多边形的最大长度。 |
-| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | 生成多边形的最小长度。 |
+| [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | 生成的多边形的最大长度。 |
+| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | 生成的多边形的最小长度。 |
 | [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | 生成单元格中的放置模式。 |
 | [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | 用于计算伪随机数序列种子值的数字。 |
 

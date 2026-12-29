@@ -1,6 +1,6 @@
 ---
 title: "License.SetLicense"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "License 方法。为组件授权"
 type: docs
 weight: 20
@@ -62,7 +62,7 @@ License license = new License();
 license.setLicense("MyLicense.lic");
 ```
 
-可以是完整或简短的文件名，或嵌入资源的名称。使用空字符串切换到评估模式。
+可以是完整或短文件名，或嵌入资源的名称。使用空字符串可切换到评估模式。
 
 ### 另见
 

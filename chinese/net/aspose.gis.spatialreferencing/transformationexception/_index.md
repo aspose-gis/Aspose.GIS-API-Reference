@@ -1,7 +1,7 @@
 ---
 title: "类 TransformationException"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.SpatialReferencing.TransformationException 类。转换异常在坐标转换或转换创建期间发生错误时抛出"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.SpatialReferencing.TransformationException 类。转换异常在坐标转换期间或转换创建期间发生错误时抛出。"
 type: docs
 weight: 4730
 url: /zh/net/aspose.gis.spatialreferencing/transformationexception/

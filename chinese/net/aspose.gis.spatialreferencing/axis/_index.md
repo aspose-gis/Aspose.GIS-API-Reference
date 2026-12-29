@@ -1,7 +1,7 @@
 ---
 title: "类 Axis"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.SpatialReferencing.Axis 类。轴描述 SRS 的一个维度。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.SpatialReferencing.Axis 类。轴描述 SRS 的一个维度"
 type: docs
 weight: 4480
 url: /zh/net/aspose.gis.spatialreferencing/axis/

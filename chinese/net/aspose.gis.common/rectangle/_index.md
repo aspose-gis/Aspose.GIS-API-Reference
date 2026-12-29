@@ -1,6 +1,6 @@
 ---
-title: "结构体 Rectangle"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "Rectangle 结构体"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.Rectangle 结构体。"
 type: docs
 weight: 1350
@@ -43,7 +43,7 @@ public struct Rectangle : IEquatable<Rectangle>
 | [Equals](../../aspose.gis.common/rectangle/equals/#equals)(Rectangle) |  |
 | override [GetHashCode](../../aspose.gis.common/rectangle/gethashcode/)() |  |
 | [operator ==](../../aspose.gis.common/rectangle/op_equality/) |  |
-| [implicit operator](../../aspose.gis.common/rectangle/op_implicit/#op_implicit_1) | (2 个运算符) |
+| [implicit operator](../../aspose.gis.common/rectangle/op_implicit/#op_implicit_1) | （2 个运算符） |
 | [operator !=](../../aspose.gis.common/rectangle/op_inequality/) |  |
 
 ### 另见

@@ -1,6 +1,6 @@
 ---
 title: "CompoundSpatialReferenceSystem.AsCompound"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "CompoundSpatialReferenceSystem 属性。返回此对象"
 type: docs
 weight: 10

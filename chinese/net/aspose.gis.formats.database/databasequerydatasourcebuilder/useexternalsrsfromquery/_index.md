@@ -1,7 +1,7 @@
 ---
 title: "DatabaseQueryDataSourceBuilder.UseExternalSrsFromQuery"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "DatabaseQueryDataSourceBuilder 方法。允许您配置数据源以使用第三方空间参考系数据，绕过 Aspose.GIS 库中预装的数据。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "DatabaseQueryDataSourceBuilder 方法。允许您配置数据源使用第三方空间参考系数据，绕过 Aspose.GIS 库中预装的数据。"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.formats.database/databasequerydatasourcebuilder/useexternalsrsfromquery/
@@ -24,7 +24,7 @@ public DatabaseExternalSrsSettingsBuilder UseExternalSrsFromQuery(string srsQuer
 
 ## 备注
 
-需要注意的是，如果在预先从数据库提取的空间参考系列表中缺少主查询中使用的空间参考系，库将尝试使用内置的 srs。查询示例：SELECT auth_srid, srtext FROM spatial_ref_sys WHERE srid = 4284
+需要注意的是，如果在预先从数据库提取的空间参考系列表中缺少主查询中使用的参考系，库将尝试使用内置的空间参考系。查询示例：SELECT auth_srid, srtext FROM spatial_ref_sys WHERE srid = 4284
 
 ### 另见
 

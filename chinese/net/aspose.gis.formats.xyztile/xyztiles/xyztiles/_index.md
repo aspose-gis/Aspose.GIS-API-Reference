@@ -1,6 +1,6 @@
 ---
 title: "XyzTiles.XyzTiles"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "XyzTiles 构造函数。创建 XyzTiles 的实例"
 type: docs
 weight: 10
@@ -16,7 +16,7 @@ public XyzTiles(XyzConnection connection)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 连接 | XyzConnection | 包含网页选项的连接。 |
+| 连接 | XyzConnection | 一个包含网络选项的连接。 |
 
 ### 另见
 

@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.HasCurveGeometry"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 属性。获取一个值，指示此几何体是否是或包含非线性曲线几何"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 属性。获取一个值，指示此几何体是否为曲线或包含非线性几何体"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.geometries/igeometry/hascurvegeometry/

@@ -1,6 +1,6 @@
 ---
 title: "VectorSymbolizer.Null"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "VectorSymbolizer 属性。NullVectorSymbolizer 不绘制任何内容，并有效地跳过对其所应用的几何体的渲染"
 type: docs
 weight: 10

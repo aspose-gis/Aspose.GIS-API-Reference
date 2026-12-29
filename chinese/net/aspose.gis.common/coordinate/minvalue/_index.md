@@ -1,7 +1,7 @@
 ---
 title: "Coordinate.MinValue"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Coordinate property."
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Coordinate 属性。"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.common/coordinate/minvalue/

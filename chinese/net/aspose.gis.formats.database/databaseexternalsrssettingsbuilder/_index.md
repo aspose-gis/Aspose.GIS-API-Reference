@@ -1,6 +1,6 @@
 ---
 title: "类 DatabaseExternalSrsSettingsBuilder"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.Database.DatabaseExternalSrsSettingsBuilder 类。提供配置数据库查询以检索已使用空间参考系统列表的可能性"
 type: docs
 weight: 1740

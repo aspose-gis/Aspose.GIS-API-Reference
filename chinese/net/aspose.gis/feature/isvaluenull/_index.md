@@ -1,6 +1,6 @@
 ---
 title: "Feature.IsValueNull"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Feature 方法。确定指定属性是否已显式设置为 null 值"
 type: docs
 weight: 80
@@ -26,7 +26,7 @@ public bool IsValueNull(string attributeName)
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 该属性未锁定。 |
+| InvalidOperationException | 属性未被锁定。 |
 | ArgumentException | 此图层中不存在具有此名称的属性。 |
 | ArgumentNullException | 属性名称为 `null`。 |
 

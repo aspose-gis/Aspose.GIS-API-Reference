@@ -1,7 +1,7 @@
 ---
 title: "FeatureAttributeCollection.IsLocked"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeatureAttributeCollection 属性。获取一个值，指示此属性集合是否已锁定"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeatureAttributeCollection 属性。获取指示此属性集合是否已锁定的值。"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis/featureattributecollection/islocked/

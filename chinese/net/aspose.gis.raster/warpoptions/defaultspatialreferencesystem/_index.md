@@ -1,7 +1,7 @@
 ---
 title: "WarpOptions.DefaultSpatialReferenceSystem"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "WarpOptions 属性。指定当缺少源空间参考时的值。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "WarpOptions 属性。指定一个值作为源空间参考（如果缺失）"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.raster/warpoptions/defaultspatialreferencesystem/

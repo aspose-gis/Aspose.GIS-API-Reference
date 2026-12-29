@@ -1,6 +1,6 @@
 ---
-title: "MifReader.计数"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MifReader.Count"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MifReader 属性。"
 type: docs
 weight: 60

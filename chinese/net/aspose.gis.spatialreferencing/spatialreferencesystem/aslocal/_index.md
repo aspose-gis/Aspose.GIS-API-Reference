@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.AsLocal"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 属性。返回此 SRS 转换为 LocalSpatialReferenceSystem。使用 Type 以确定是否可以进行转换"
 type: docs
 weight: 60

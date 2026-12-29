@@ -1,6 +1,6 @@
 ---
 title: "VectorLayerExtention.AddFeatures"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "VectorLayerExtention 方法。使用通用列表添加要素"
 type: docs
 weight: 10

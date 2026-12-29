@@ -1,7 +1,7 @@
 ---
-title: "GeographicCrsEntry.ThreeDimensional"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicCrsEntry 属性。"
+title: "GeographicCrsEntry.三维"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicCrsEntry 属性."
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.epsg/geographiccrsentry/threedimensional/

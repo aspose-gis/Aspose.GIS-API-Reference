@@ -1,6 +1,6 @@
 ---
 title: "LabelingRule.CreateFilterRule"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LabelingRule 方法。创建一个新规则，当要素通过过滤器时对其应用标注"
 type: docs
 weight: 20
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.labelings/labelingrule/createfilterrule/
 ---
 ## LabelingRule.CreateFilterRule method
 
-创建新规则，当要素通过过滤时对其应用标注。
+创建新规则，在特征通过过滤器时应用标注。
 
 ```csharp
 public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling labeling)
@@ -16,8 +16,8 @@ public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 过滤器 | Func`2 | 确定何时应使用标注。 |
-| 标注 | 标注 | 要应用的标注。 |
+| 过滤 | Func`2 | 确定何时应使用标记。 |
+| labeling | Labeling | 要应用的标注。 |
 
 ### 返回值
 
@@ -27,7 +27,7 @@ public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | 过滤器为 `null`。 |
+| ArgumentNullException | Filter 为 `null`。 |
 
 ### 另见
 

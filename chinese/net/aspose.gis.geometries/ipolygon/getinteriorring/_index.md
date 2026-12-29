@@ -1,6 +1,6 @@
 ---
 title: "IPolygon.GetInteriorRing"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "IPolygon 方法。按索引获取内部环"
 type: docs
 weight: 20
@@ -16,7 +16,7 @@ public ILinearRing GetInteriorRing(int index)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 索引 | Int32 | 索引。 |
+| 索引 | Int32 | 该索引。 |
 
 ### 返回值
 

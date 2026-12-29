@@ -1,6 +1,6 @@
 ---
 title: "RasterCellSize.Height"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "RasterCellSize 属性。计算像素高度"
 type: docs
 weight: 20

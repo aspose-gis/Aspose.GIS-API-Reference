@@ -1,6 +1,6 @@
 ---
 title: "FeaturesSequence.SaveTo"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FeaturesSequence 方法。将要素序列保存到图层"
 type: docs
 weight: 50
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/featuressequence/saveto/
 ---
 ## SaveTo(string, FileDriver) {#saveto_2}
 
-将特征序列保存到图层。
+将要素序列保存到图层。
 
 ```csharp
 public void SaveTo(string destinationPath, FileDriver destinationDriver)
@@ -23,7 +23,7 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver)
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意参数为 `null`。 |
+| ArgumentNullException | 任何参数为 `null`。 |
 | [GisException](../../gisexception/) | 读取或写入要素到/从文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 从源空间参考系统到目标空间参考系统的要素几何转换失败。 |
@@ -39,7 +39,7 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver)
 
 ## SaveTo(AbstractPath, FileDriver) {#saveto}
 
-将特征序列保存到图层。
+将要素序列保存到图层。
 
 ```csharp
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
@@ -70,7 +70,7 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 
 ## SaveTo(string, FileDriver, SavingOptions) {#saveto_3}
 
-将特征序列保存到图层。
+将要素序列保存到图层。
 
 ```csharp
 public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingOptions options)
@@ -80,7 +80,7 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingO
 | --- | --- | --- |
 | destinationPath | 字符串 | 输出图层的路径。 |
 | destinationDriver | FileDriver | 输出图层的格式驱动程序。 |
-| options | SavingOptions | 保存过程的选项。 |
+| 选项 | SavingOptions | 保存过程的选项。 |
 
 ### 异常
 
@@ -103,7 +103,7 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingO
 
 ## SaveTo(AbstractPath, FileDriver, SavingOptions) {#saveto_1}
 
-将特征序列保存到图层。
+将要素序列保存到图层。
 
 ```csharp
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver, 
@@ -114,7 +114,7 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 | --- | --- | --- |
 | destinationPath | AbstractPath | 输出图层的路径。 |
 | destinationDriver | FileDriver | 输出图层的格式驱动程序。 |
-| options | SavingOptions | 保存过程的选项。 |
+| 选项 | SavingOptions | 保存过程的选项。 |
 
 ### 异常
 

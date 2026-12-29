@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.Difference"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。从此几何体中减去指定几何体"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。从此几何体中减去指定的几何体"
 type: docs
 weight: 170
 url: /zh/net/aspose.gis.geometries/igeometry/difference/
 ---
 ## IGeometry.Difference method
 
-从此几何体中减去指定的几何体。
+从此几何体中减去指定几何体。
 
 ```csharp
 public IGeometry Difference(IGeometry other)
@@ -20,7 +20,7 @@ public IGeometry Difference(IGeometry other)
 
 ### 返回值
 
-表示此几何体与参数之间差异的几何体。结果几何体包含在此几何体中存在但在参数中不存在的点集。
+表示此几何体与参数差异的几何体。结果几何体包含在此几何体中存在但在参数中不存在的点集。
 
 ### 异常
 

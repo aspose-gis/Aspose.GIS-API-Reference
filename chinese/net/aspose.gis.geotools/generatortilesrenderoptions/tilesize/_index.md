@@ -1,7 +1,7 @@
 ---
 title: "GeneratorTilesRenderOptions.TileSize"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeneratorTilesRenderOptions 属性。瓦片大小"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeneratorTilesRenderOptions 属性。瓦片尺寸"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.geotools/generatortilesrenderoptions/tilesize/

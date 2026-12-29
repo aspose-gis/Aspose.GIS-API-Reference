@@ -1,6 +1,6 @@
 ---
 title: "SimpleLine.CapStyle"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SimpleLine 属性。指定线条在端点的渲染方式"
 type: docs
 weight: 20
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.symbolizers/simpleline/capstyle/
 ---
 ## SimpleLine.CapStyle property
 
-指定线条在端点的渲染方式。
+指定线段在端点的渲染方式。
 
 ```csharp
 public CapStyle CapStyle { get; set; }

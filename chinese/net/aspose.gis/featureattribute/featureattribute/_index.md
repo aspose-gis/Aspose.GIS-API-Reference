@@ -1,7 +1,7 @@
 ---
 title: "FeatureAttribute.FeatureAttribute"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeatureAttribute 构造函数。初始化 FeatureAttribute 类的新实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeatureAttribute 构造函数。初始化 FeatureAttribute 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis/featureattribute/featureattribute/

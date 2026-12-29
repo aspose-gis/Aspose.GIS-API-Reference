@@ -1,7 +1,7 @@
 ---
 title: "ImageMetadataReader.GetReader"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ImageMetadataReader 方法。创建一个用于 EXIF 标签的读取器实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ImageMetadataReader 方法。创建一个用于 EXIF 标记的读取器实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.imagemetadata/imagemetadatareader/getreader/

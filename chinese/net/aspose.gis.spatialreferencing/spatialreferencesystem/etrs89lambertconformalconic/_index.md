@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.Etrs89LambertConformalConic"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 属性。ETRS 89 / Lambert Conformal Conic EPSG3034 空间参考系统"
 type: docs
 weight: 270

@@ -1,6 +1,6 @@
 ---
 title: "GeoJsonSeqDriver.CanOpenLayers"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeoJsonSeqDriver 属性。获取一个值，指示此驱动程序是否可以打开矢量图层"
 type: docs
 weight: 30

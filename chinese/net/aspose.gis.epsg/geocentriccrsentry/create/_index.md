@@ -1,7 +1,7 @@
 ---
-title: "GeocentricCrsEntry.Create"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeocentricCrsEntry 方法。"
+title: "GeocentricCrsEntry.创建"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeocentricCrsEntry 方法."
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.epsg/geocentriccrsentry/create/

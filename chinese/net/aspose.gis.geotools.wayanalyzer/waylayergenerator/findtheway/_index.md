@@ -1,14 +1,14 @@
 ---
 title: "WayLayerGenerator.FindTheWay"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "WayLayerGenerator 方法。查找从起始点到目标的路径"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "WayLayerGenerator 方法。从起始点找到通往目标的路径"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.geotools.wayanalyzer/waylayergenerator/findtheway/
 ---
 ## WayLayerGenerator.FindTheWay method
 
-寻找从起点到目标的路径
+从起点找到通往目标的路径
 
 ```csharp
 public LineString FindTheWay(Point startPoint, Point goalPoint, double radius = 0m)
@@ -18,7 +18,7 @@ public LineString FindTheWay(Point startPoint, Point goalPoint, double radius = 
 | --- | --- | --- |
 | startPoint | Point | 起始点 |
 | goalPoint | Point | 目标点 |
-| radius | Double | 要查找的半径 |
+| 半径 | Double | 要查找的半径 |
 
 ### 返回值
 

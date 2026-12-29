@@ -1,6 +1,6 @@
 ---
 title: "BinaryConverter.ToUInt64"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "BinaryConverter 方法。"
 type: docs
 weight: 140

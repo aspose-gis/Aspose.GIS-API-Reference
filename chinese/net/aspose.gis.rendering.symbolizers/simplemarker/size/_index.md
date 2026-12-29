@@ -1,6 +1,6 @@
 ---
 title: "SimpleMarker.Size"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SimpleMarker 属性。指定标记的大小。"
 type: docs
 weight: 80

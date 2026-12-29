@@ -1,7 +1,7 @@
 ---
 title: "Geometry.Null"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Geometry 属性。获取空几何的实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 属性。获取一个空几何体实例。"
 type: docs
 weight: 460
 url: /zh/net/aspose.gis.geometries/geometry/null/

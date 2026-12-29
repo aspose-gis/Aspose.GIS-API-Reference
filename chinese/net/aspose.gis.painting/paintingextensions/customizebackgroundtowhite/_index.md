@@ -1,6 +1,6 @@
 ---
 title: "PaintingExtensions.CustomizeBackgroundToWhite"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "PaintingExtensions 方法。"
 type: docs
 weight: 10

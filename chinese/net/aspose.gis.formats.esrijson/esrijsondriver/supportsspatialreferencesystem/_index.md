@@ -1,14 +1,14 @@
 ---
 title: "EsriJsonDriver.SupportsSpatialReferenceSystem"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "EsriJsonDriver 方法。确定指定的空间参考系统是否受此驱动程序支持"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "EsriJsonDriver 方法。确定指定的空间参考系统是否受驱动程序支持"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.formats.esrijson/esrijsondriver/supportsspatialreferencesystem/
 ---
 ## EsriJsonDriver.SupportsSpatialReferenceSystem method
 
-确定指定的空间参考系统是否受此驱动程序支持。
+确定指定的空间参考系统是否受驱动程序支持。
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -20,7 +20,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 ### 返回值
 
-布尔值，指示指定的空间参考系统是否受到驱动程序支持。
+布尔值，指示指定的空间参考系统是否受驱动程序支持。
 
 ## 备注
 

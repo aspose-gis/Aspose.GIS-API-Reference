@@ -1,6 +1,6 @@
 ---
 title: "MapLayersGenerator.GetListOfLayers"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapLayersGenerator 方法。获取图层列表 roadLayer buildingLayer parkLayer parkRoadLayer industrialLayer"
 type: docs
 weight: 20
@@ -16,11 +16,11 @@ public static List<VectorLayer> GetListOfLayers(MapGeneratorOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| options | MapGeneratorOptions | 地图生成器选项。 |
+| 选项 | MapGeneratorOptions | 地图生成器选项。 |
 
 ### 返回值
 
-带有生成几何体的图层列表。
+带有生成几何的图层列表。
 
 ### 另见
 

@@ -1,6 +1,6 @@
 ---
 title: "枚举 AltitudeModes"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.Kml.AltitudeModes 枚举。KML 几何体的高度模式"
 type: docs
 weight: 2030
@@ -19,9 +19,9 @@ public enum AltitudeModes
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | None | `0` | 无高度模式。 |
-| RelativeToGround | `1` | 将海拔解释为地面以上的米值。 |
-| ClampToGround | `2` | 对于相机，此设置还将相机放置在 relativeToGround，因为将相机恰好放在地形高度会导致视线与地形相交（视图将被遮挡）。 |
-| Absolute | `3` | 将海拔解释为海平面以上的米值。 |
+| RelativeToGround | `1` | 将海拔解释为地面以上的米数值。 |
+| ClampToGround | `2` | 对于相机，此设置还会将相机放置在 relativeToGround，因为将相机恰好放在地形高度会导致视线与地形相交（视图将被遮挡）。 |
+| Absolute | `3` | 将海拔解释为海平面以上的米数值。 |
 
 ### 另见
 

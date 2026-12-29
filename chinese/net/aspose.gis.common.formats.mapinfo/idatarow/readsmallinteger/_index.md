@@ -1,6 +1,6 @@
 ---
 title: "IDataRow.ReadSmallInteger"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "IDataRow 方法。"
 type: docs
 weight: 120

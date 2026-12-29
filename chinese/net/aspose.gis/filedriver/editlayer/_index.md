@@ -1,6 +1,6 @@
 ---
 title: "FileDriver.EditLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FileDriver 方法。打开图层进行编辑"
 type: docs
 weight: 70
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/filedriver/editlayer/
 ---
 ## EditLayer(string, DriverOptions) {#editlayer_1}
 
-以编辑模式打开图层。
+以编辑方式打开图层。
 
 ```csharp
 public VectorLayer EditLayer(string path, DriverOptions options = null)
@@ -16,12 +16,12 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -44,7 +44,7 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-以编辑模式打开图层。
+以编辑方式打开图层。
 
 ```csharp
 public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
@@ -52,12 +52,12 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -71,7 +71,7 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 
 ## 备注
 
-驱动程序会创建一个包含所有要素的内部图层。但我们可以选择使用磁盘空间而不是 RAM。存在用于更优化资源使用的驱动程序（参见特定驱动程序文档）。此外，如果驱动程序能够创建和打开图层，它也可以编辑图层。
+驱动程序创建一个包含所有要素的内部图层。但我们可以选择使用磁盘空间而不是 RAM。存在用于更优化资源使用的驱动程序（参见特定驱动程序文档）。如果驱动程序能够创建并打开图层，它也可以编辑图层。
 
 ### 另见
 

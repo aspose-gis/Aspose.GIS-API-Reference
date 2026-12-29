@@ -1,7 +1,7 @@
 ---
-title: "GeographicCrsEntry.DatumCode"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicCrsEntry 属性。"
+title: "GeographicCrsEntry.基准代码"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicCrsEntry 属性."
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.epsg/geographiccrsentry/datumcode/

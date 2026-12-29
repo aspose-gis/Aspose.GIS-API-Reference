@@ -1,6 +1,6 @@
 ---
 title: "Projection.ToProjected"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Projection 方法。"
 type: docs
 weight: 30

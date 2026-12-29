@@ -1,7 +1,7 @@
 ---
 title: "GeoGenerator.ProducePoints"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeoGenerator 方法。创建一个点数组，属于指定区域"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeoGenerator 方法。创建一个属于指定区域的点数组"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.geotools/geogenerator/producepoints/
@@ -16,12 +16,12 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rect | Extent | 指定区域（参见 [`Extent`](../../../aspose.gis/extent/)）。 |
-| options | PointGeneratorOptions | 点创建选项（参见 [`PointGeneratorOptions`](../../pointgeneratoroptions/)）。 |
+| rect | Extent | 指定区域（参见[`Extent`](../../../aspose.gis/extent/)）。 |
+| options | PointGeneratorOptions | 点创建选项（参见[`PointGeneratorOptions`](../../pointgeneratoroptions/)）。 |
 
 ### 返回值
 
-点数组（参见 [`IGeometry`](../../../aspose.gis.geometries/igeometry/) 的枚举）。
+点数组（参见[`IGeometry`](../../../aspose.gis.geometries/igeometry/)的枚举）。
 
 ### 异常
 

@@ -1,7 +1,7 @@
 ---
 title: "类 RasterCellSize"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Raster.RasterCellSize 类。描述地图上栅格单元格的尺寸比例和旋转。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Raster.RasterCellSize 类。描述地图上栅格单元的尺寸比例和旋转。"
 type: docs
 weight: 3810
 url: /zh/net/aspose.gis.raster/rastercellsize/
@@ -25,7 +25,7 @@ public class RasterCellSize : IRasterCellSize
 | 名称 | 描述 |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | 计算像素高度。 |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | 获取或设置像素宽度的 x 分量（x 比例）。 |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | 获取或设置像素宽度的 x 分量（x 缩放）。 |
 | [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | 获取或设置像素高度的 y 分量（y 缩放），通常为负。 |
 | [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | 获取或设置像素高度的 x 分量（x 偏斜）。 |
 | [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | 获取或设置像素宽度的 y 分量（y 偏斜）。 |

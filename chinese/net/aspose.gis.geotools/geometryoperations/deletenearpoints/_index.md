@@ -1,6 +1,6 @@
 ---
 title: "GeometryOperations.DeleteNearPoints"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeometryOperations 方法。删除彼此过于接近的点"
 type: docs
 weight: 40
@@ -17,7 +17,7 @@ public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOp
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 几何体 | IGeometry | 用于删除最近点的几何。 |
-| options | NearPointsCleanerOptions | 删除最近点的选项。 |
+| 选项 | NearPointsCleanerOptions | 删除最近点的选项。 |
 
 ### 返回值
 

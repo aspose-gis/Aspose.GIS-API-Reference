@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.StartPoint"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "CompoundCurve 属性。返回曲线起点的副本"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "CompoundCurve 属性。返回曲线起始点的副本"
 type: docs
 weight: 110
 url: /zh/net/aspose.gis.geometries/compoundcurve/startpoint/
@@ -18,7 +18,7 @@ public override IPoint StartPoint { get; }
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 几何为空。 |
+| InvalidOperationException | 该几何为空。 |
 
 ### 另见
 

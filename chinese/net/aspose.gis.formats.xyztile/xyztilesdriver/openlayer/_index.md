@@ -1,6 +1,6 @@
 ---
 title: "XyzTilesDriver.OpenLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "XyzTilesDriver 方法。打开瓦片集合"
 type: docs
 weight: 20
@@ -16,17 +16,17 @@ public XyzTiles OpenLayer(XyzConnection connection)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 连接 | XyzConnection | XyzTiles 格式的连接。 |
+| 连接 | XyzConnection | 用于 XyzTiles 格式的连接。 |
 
 ### 返回值
 
-[`XyzTiles`](../../xyztiles/) 的实例。
+一个实例 [`XyzTiles`](../../xyztiles/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | 连接为 `null`。 |
+| ArgumentNullException | 连接是 `null`。 |
 
 ### 另见
 

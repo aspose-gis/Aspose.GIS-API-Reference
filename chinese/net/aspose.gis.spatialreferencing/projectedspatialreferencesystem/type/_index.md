@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.Type"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystem 属性。返回 Projected"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystem property. 返回 Projected"
 type: docs
 weight: 100
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-返回 Projected。
+返回投影。
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }

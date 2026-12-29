@@ -1,7 +1,7 @@
 ---
 title: "Extent.Clone"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Extent 方法。克隆此实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Extent 方法。克隆此实例。"
 type: docs
 weight: 110
 url: /zh/net/aspose.gis/extent/clone/

@@ -1,6 +1,6 @@
 ---
 title: "Dataset.GetLayerName"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Dataset 方法。获取指定索引处图层的名称"
 type: docs
 weight: 110

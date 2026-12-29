@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.YAxis"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystemParameters 属性。描述 Y 竖直维度的轴。默认是指向北方的轴。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystemParameters property. 描述 Y 竖直维度的轴。默认是指向北的轴。"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.YAxis property
 
-描述 Y（垂直）维度的轴。默认使用指向北方的轴。
+描述 Y（垂直）维度的轴。默认是指向北的轴。
 
 ```csharp
 public Axis YAxis { get; set; }

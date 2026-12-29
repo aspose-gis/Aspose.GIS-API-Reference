@@ -1,14 +1,14 @@
 ---
 title: "Feature.IsValueSet"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Feature 方法。检查此特性中是否已设置属性值"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Feature 方法。检查此要素中属性值是否已设置"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-检查此特性中是否已设置属性值。
+检查此要素中是否已设置属性值。
 
 ```csharp
 public bool IsValueSet(string attributeName)
@@ -26,7 +26,7 @@ public bool IsValueSet(string attributeName)
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 该属性未锁定。 |
+| InvalidOperationException | 属性未被锁定。 |
 | ArgumentException | 此图层中不存在具有此名称的属性。 |
 | ArgumentNullException | 属性名称为 `null`。 |
 

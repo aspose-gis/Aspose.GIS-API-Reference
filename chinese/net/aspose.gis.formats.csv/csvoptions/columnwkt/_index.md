@@ -1,14 +1,14 @@
 ---
 title: "CsvOptions.ColumnWkt"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "CsvOptions 属性。获取或设置包含用于表示几何的 WellKnown Text 的列名。默认值为 null"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "CsvOptions 属性。获取或设置包含用于表示几何的 WellKnown Text 的列的名称。默认值为 null"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.formats.csv/csvoptions/columnwkt/
 ---
 ## CsvOptions.ColumnWkt property
 
-获取或设置包含 Well-Known Text 用于表示几何体的列名。默认值为 `null`。
+获取或设置用于表示几何体的 Well-Known Text 所在列的名称。默认值为 `null`。
 
 ```csharp
 public string ColumnWkt { get; set; }

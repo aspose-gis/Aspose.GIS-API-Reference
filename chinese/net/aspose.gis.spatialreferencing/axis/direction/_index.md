@@ -1,6 +1,6 @@
 ---
 title: "Axis.Direction"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Axis 属性。此轴的方向"
 type: docs
 weight: 20

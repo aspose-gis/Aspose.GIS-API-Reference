@@ -1,7 +1,7 @@
 ---
 title: "PointLabelPlacement.Clone"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PointLabelPlacement 方法。克隆此实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PointLabelPlacement method。克隆此实例"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.rendering.labelings/pointlabelplacement/clone/

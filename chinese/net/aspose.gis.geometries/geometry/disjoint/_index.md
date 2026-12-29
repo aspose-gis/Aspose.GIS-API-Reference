@@ -1,14 +1,14 @@
 ---
 title: "Geometry.Disjoint"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Geometry 方法。确定此几何体是否与指定几何体不相交"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 方法。确定此几何体是否与指定几何体不相交。"
 type: docs
 weight: 190
 url: /zh/net/aspose.gis.geometries/geometry/disjoint/
 ---
 ## Geometry.Disjoint method
 
-确定此几何体是否与指定的几何体不相交。
+确定此几何体是否与指定几何体不相交。
 
 ```csharp
 public bool Disjoint(IGeometry other)
@@ -20,7 +20,7 @@ public bool Disjoint(IGeometry other)
 
 ### 返回值
 
-`true` 如果此几何体在空间上与另一个几何体不相交。`false` 否则。
+`true` 如果此几何体在空间上“未相交”另一个几何体。`false` 否则。
 
 ### 异常
 
@@ -28,7 +28,7 @@ public bool Disjoint(IGeometry other)
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
 | ArgumentException | 其中一个几何体无效，导致操作无法完成。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 的几何体空间参考系统不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
 
 ## 备注
 

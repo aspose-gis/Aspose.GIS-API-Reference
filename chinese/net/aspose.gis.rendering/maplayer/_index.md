@@ -1,14 +1,14 @@
 ---
 title: "类 MapLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Rendering.MapLayer 类。MapLayer 是 Map 中图层的基类"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Rendering.MapLayer 类。MapLayer 是地图内部图层的基类。"
 type: docs
 weight: 4180
 url: /zh/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-`MapLayer` 是 [`Map`](../map/) 中图层的基类。
+`MapLayer` 是地图内部图层的基类，位于 [`Map`](../map/) 中。
 
 ```csharp
 public abstract class MapLayer : IDisposable

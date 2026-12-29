@@ -1,6 +1,6 @@
 ---
 title: "LayeredSymbolizer.Item"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LayeredSymbolizer 属性。获取指定索引处的符号化器"
 type: docs
 weight: 30
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
 ---
 ## LayeredSymbolizer indexer
 
-获取指定索引处的符号器。
+获取指定索引处的符号化器。
 
 ```csharp
 public VectorSymbolizer this[int index] { get; }

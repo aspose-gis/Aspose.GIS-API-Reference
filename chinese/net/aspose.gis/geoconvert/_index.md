@@ -1,6 +1,6 @@
 ---
 title: "类 GeoConvert"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.GeoConvert 类。将坐标在不同格式之间相互转换"
 type: docs
 weight: 2430

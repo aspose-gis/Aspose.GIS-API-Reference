@@ -1,14 +1,14 @@
 ---
 title: "FromDefinitionDataSourceBuilder.Build"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FromDefinitionDataSourceBuilder 方法。该方法检索 IFromDefinitionDataSource 的实现"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FromDefinitionDataSourceBuilder 方法。该方法检索 IFromDefinitionDataSource 的实现。"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder/build/
 ---
 ## FromDefinitionDataSourceBuilder.Build method
 
-该方法检索 [`IFromDefinitionDataSource`](../../ifromdefinitiondatasource/) 的实现
+该方法检索 [`IFromDefinitionDataSource`](../../ifromdefinitiondatasource/) 的实现。
 
 ```csharp
 public IFromDefinitionDataSource Build()

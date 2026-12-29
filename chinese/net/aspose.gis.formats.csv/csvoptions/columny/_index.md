@@ -1,14 +1,14 @@
 ---
 title: "CsvOptions.ColumnY"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "CsvOptions 属性。获取或设置包含 Y 坐标值的列名。默认值为 null"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "CsvOptions 属性。获取或设置包含 Y 坐标值的列的名称。默认值为 null"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.formats.csv/csvoptions/columny/
 ---
 ## CsvOptions.ColumnY property
 
-获取或设置包含 Y 坐标值的列名。默认值为 `null`。
+获取或设置包含 Y 坐标值的列名称。默认值为 `null`。
 
 ```csharp
 public string ColumnY { get; set; }

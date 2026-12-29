@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsDouble"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 方法。将指定波段数据转换为双精度值"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 方法。将指定波段的数据转换为 double 值"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.raster/irastervalues/asdouble/
 ---
 ## IRasterValues.AsDouble method
 
-将指定波段数据转换为 `double` 值。
+将指定的波段数据转换为 `double` 值。
 
 ```csharp
 public double AsDouble(int bandIndex = 0)

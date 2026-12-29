@@ -1,6 +1,6 @@
 ---
 title: "类 ToWgs84Entry"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Epsg.ToWgs84Entry 类。"
 type: docs
 weight: 1570

@@ -1,7 +1,7 @@
 ---
 title: "RasterLayer.GetBand"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterLayer 方法。按指定索引获取波段"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterLayer 方法。通过指定的索引获取波段"
 type: docs
 weight: 130
 url: /zh/net/aspose.gis.raster/rasterlayer/getband/
@@ -20,11 +20,11 @@ public abstract IRasterBand GetBand(int index = 0)
 
 ### 返回值
 
-返回关于栅格波段的基本元数据。
+返回有关栅格波段的基本元数据。
 
 ## 备注
 
-如果栅格不包含波段，则会抛出错误。
+如果栅格不包含任何波段，则会抛出错误。
 
 ### 另见
 

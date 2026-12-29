@@ -1,6 +1,6 @@
 ---
-title: "MapReader.Item"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapReader.项"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapReader 属性。"
 type: docs
 weight: 50

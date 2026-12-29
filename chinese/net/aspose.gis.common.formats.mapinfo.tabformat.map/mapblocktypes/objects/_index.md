@@ -1,6 +1,6 @@
 ---
 title: "MapBlockTypes.Objects"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapBlockTypes 字段。"
 type: docs
 weight: 40

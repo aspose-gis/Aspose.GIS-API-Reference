@@ -1,6 +1,6 @@
 ---
 title: "LayeredSymbolizer.Add"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LayeredSymbolizer 方法。添加指定的符号化器"
 type: docs
 weight: 50
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
 ---
 ## LayeredSymbolizer.Add method
 
-添加指定的符号器。
+添加指定的符号化器。
 
 ```csharp
 public void Add(VectorSymbolizer symbolizer)
@@ -16,7 +16,7 @@ public void Add(VectorSymbolizer symbolizer)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 符号化器 | VectorSymbolizer | 要添加的符号化器。 |
+| symbolizer | VectorSymbolizer | 要添加的符号化器。 |
 
 ### 另见
 

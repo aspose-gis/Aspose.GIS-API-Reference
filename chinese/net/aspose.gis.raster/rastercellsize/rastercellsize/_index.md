@@ -1,6 +1,6 @@
 ---
 title: "RasterCellSize.RasterCellSize"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "RasterCellSize 构造函数。创建 RasterCellSize 的实例"
 type: docs
 weight: 10
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.raster/rastercellsize/rastercellsize/
 ---
 ## RasterCellSize constructor
 
-创建 [`RasterCellSize`](../) 的实例。
+创建一个 [`RasterCellSize`](../) 的实例。
 
 ```csharp
 public RasterCellSize()

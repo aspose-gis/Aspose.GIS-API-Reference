@@ -1,6 +1,6 @@
 ---
 title: "FeatureAttribute.HasCustomDefaultValue"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FeatureAttribute 属性。获取一个值，指示此属性的预定义默认值是否已被自定义值覆盖"
 type: docs
 weight: 60

@@ -1,6 +1,6 @@
 ---
 title: "FileDriver.CreateDataset"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FileDriver 方法。创建数据集"
 type: docs
 weight: 50
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/filedriver/createdataset/
 ---
 ## CreateDataset(string) {#createdataset_2}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public Dataset CreateDataset(string path)
@@ -16,7 +16,7 @@ public Dataset CreateDataset(string path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
+| 路径 | 字符串 | 数据集的路径。 |
 
 ### 返回值
 
@@ -43,7 +43,7 @@ public Dataset CreateDataset(string path)
 
 ## CreateDataset(AbstractPath) {#createdataset}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public Dataset CreateDataset(AbstractPath path)
@@ -51,7 +51,7 @@ public Dataset CreateDataset(AbstractPath path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
+| 路径 | AbstractPath | 数据集的路径。 |
 
 ### 返回值
 
@@ -79,7 +79,7 @@ public Dataset CreateDataset(AbstractPath path)
 
 ## CreateDataset(string, DriverOptions) {#createdataset_3}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public Dataset CreateDataset(string path, DriverOptions options)
@@ -87,8 +87,8 @@ public Dataset CreateDataset(string path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 数据集的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
@@ -117,7 +117,7 @@ public Dataset CreateDataset(string path, DriverOptions options)
 
 ## CreateDataset(AbstractPath, DriverOptions) {#createdataset_1}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
@@ -125,8 +125,8 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 数据集的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 

@@ -1,14 +1,14 @@
 ---
 title: "GeocentricSpatialReferenceSystemParameters.Name"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeocentricSpatialReferenceSystemParameters 属性。地心 SRS 的名称。默认值为 Unnamed"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeocentricSpatialReferenceSystemParameters 属性。地心 SRS 的名称。默认是 Unnamed"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-地心 SRS 的名称。默认是 "Unnamed"。
+地心空间参考系统的名称。默认是 "Unnamed"。
 
 ```csharp
 public string Name { get; set; }

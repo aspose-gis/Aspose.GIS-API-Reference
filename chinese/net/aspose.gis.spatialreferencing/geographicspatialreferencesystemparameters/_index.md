@@ -1,6 +1,6 @@
 ---
 title: "类 GeographicSpatialReferenceSystemParameters"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters 类。用于创建地理 SRS 的参数。这些参数具有合理的默认值，因此您只需分配其中的一部分。如果对任何参数赋值为 null，将使用默认值。"
 type: docs
 weight: 4590
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparam
 ---
 ## GeographicSpatialReferenceSystemParameters class
 
-用于创建地理 SRS 的参数。这些参数具有合理的默认值，因此您只需分配其中的一部分。如果将 `null` 分配给任何参数，将使用默认值。
+用于创建地理 SRS 的参数。这些参数有合理的默认值，因此您只需为其中部分参数赋值。如果将任意参数赋为 `null`，将使用默认值。
 
 ```csharp
 public class GeographicSpatialReferenceSystemParameters
@@ -24,13 +24,13 @@ public class GeographicSpatialReferenceSystemParameters
 
 | 名称 | 描述 |
 | --- | --- |
-| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | 此 SRS 使用的单位。默认是 [`Degree`](../unit/degree/)。 |
+| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | 此 SRS 中使用的单位。默认是 [`Degree`](../unit/degree/)。 |
 | [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | 轴的顺序。默认是 LongitudeLatitude。 |
-| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | 地理 SRS 的基准面。默认是 [`Wgs84`](../geographicdatum/wgs84/)。 |
+| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | 地理 SRS 的基准。默认是 [`Wgs84`](../geographicdatum/wgs84/)。 |
 | [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | 描述纬度的轴。默认是指向北方的轴。 |
 | [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | 描述经度的轴。默认是指向东方的轴。 |
 | [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | 地理 SRS 的名称。默认是 "Unnamed"。 |
-| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | 此 SRS 的本初子午线。默认是 [`Greenwich`](../primemeridian/greenwich/)。 |
+| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | 此空间参考系统的本初子午线。默认是 [`Greenwich`](../primemeridian/greenwich/)。 |
 
 ### 另见
 

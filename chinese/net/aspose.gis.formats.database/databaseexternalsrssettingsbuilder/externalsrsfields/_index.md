@@ -1,7 +1,7 @@
 ---
 title: "DatabaseExternalSrsSettingsBuilder.ExternalSrsFields"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "DatabaseExternalSrsSettingsBuilder 方法。指定用于读取额外请求的空间参考系统信息的特殊字段名称。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "DatabaseExternalSrsSettingsBuilder 方法。指定用于读取额外请求的空间参考系统信息的特殊字段名称"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.formats.database/databaseexternalsrssettingsbuilder/externalsrsfields/
@@ -26,7 +26,7 @@ public DatabaseExternalSrsSettingsBuilder ExternalSrsFields(string authSridField
 
 ## 备注
 
-如果您的字段已使用默认名称 auth_srid 和 srtext，则无需设置。
+如果您的字段使用默认名称 auth_srid 和 srtext，则无需设置。
 
 ### 另见
 

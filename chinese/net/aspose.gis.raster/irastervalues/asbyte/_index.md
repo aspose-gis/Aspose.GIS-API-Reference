@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsByte"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 方法。将指定波段数据转换为字节值"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 方法。将指定波段的数据转换为 byte 值"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.raster/irastervalues/asbyte/
 ---
 ## IRasterValues.AsByte method
 
-将指定波段数据转换为 `byte` 值。
+将指定的波段数据转换为 `byte` 值。
 
 ```csharp
 public byte AsByte(int bandIndex = 0)

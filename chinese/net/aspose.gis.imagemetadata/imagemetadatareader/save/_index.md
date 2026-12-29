@@ -1,6 +1,6 @@
 ---
 title: "ImageMetadataReader.Save"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "ImageMetadataReader 方法。保存到新文件，因为原文件已被锁定，无法更改"
 type: docs
 weight: 40
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.imagemetadata/imagemetadatareader/save/
 ---
 ## Save(string) {#save_2}
 
-保存到新文件，因为原文件已锁定，无法更改
+保存到新文件，因为原文件已锁定，无法进行更改
 
 ```csharp
 public void Save(string fileName)
@@ -28,7 +28,7 @@ public void Save(string fileName)
 
 ## Save(string, ImageFormat) {#save_3}
 
-保存到新文件，因为原文件已锁定，无法更改
+保存到新文件，因为原文件已锁定，无法进行更改
 
 ```csharp
 public void Save(string fileName, ImageFormat format)
@@ -50,7 +50,7 @@ public void Save(string fileName, ImageFormat format)
 
 ## Save(Stream) {#save}
 
-将更改保存到单独的流
+将更改保存到单独的流中
 
 ```csharp
 public void Save(Stream stream)
@@ -70,7 +70,7 @@ public void Save(Stream stream)
 
 ## Save(Stream, ImageFormat) {#save_1}
 
-将更改保存到单独的流
+将更改保存到单独的流中
 
 ```csharp
 public void Save(Stream stream, ImageFormat format)

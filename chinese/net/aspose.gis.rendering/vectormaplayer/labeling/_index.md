@@ -1,7 +1,7 @@
 ---
 title: "VectorMapLayer.Labeling"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorMapLayer 属性。指定地图图层的扭曲选项"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorMapLayer 属性。 指定地图图层的变形选项"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.rendering/vectormaplayer/labeling/

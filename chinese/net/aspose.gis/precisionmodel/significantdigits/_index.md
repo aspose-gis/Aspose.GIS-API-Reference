@@ -1,7 +1,7 @@
 ---
 title: "PrecisionModel.SignificantDigits"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PrecisionModel 属性。获取在四舍五入精度模型中的有效数字数量"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PrecisionModel 属性。获取精度模型在四舍五入时的有效数字位数"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis/precisionmodel/significantdigits/
@@ -16,7 +16,7 @@ public abstract int SignificantDigits { get; }
 
 ### Property Value
 
-如果这是四舍五入精度模型，则为有效数字的数量；如果这是精确精度模型，则为 -1。
+如果这是一个四舍五入的精度模型，则为有效数字的位数；如果这是一个精确的精度模型，则为 -1。
 
 ### 另见
 

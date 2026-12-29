@@ -1,7 +1,7 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystemParameters 属性。轴的顺序。默认是 XY。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystemParameters property. 轴的顺序。默认是 XY。"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/

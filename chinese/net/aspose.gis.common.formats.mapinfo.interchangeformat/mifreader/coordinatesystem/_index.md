@@ -1,6 +1,6 @@
 ---
-title: "MifReader.坐标系统"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MifReader.CoordinateSystem"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MifReader 属性。"
 type: docs
 weight: 50

@@ -1,14 +1,14 @@
 ---
 title: "GeometryCollection.AddRange"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeometryCollection method. 将指定的几何体添加到集合中"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeometryCollection 方法。将指定的几何体添加到集合中"
 type: docs
 weight: 120
 url: /zh/net/aspose.gis.geometries/geometrycollection/addrange/
 ---
 ## GeometryCollection.AddRange method
 
-将指定的多个几何体添加到集合中。
+将指定的多个几何对象添加到集合中。
 
 ```csharp
 public void AddRange(IEnumerable<IGeometry> geometries)
@@ -23,7 +23,7 @@ public void AddRange(IEnumerable<IGeometry> geometries)
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
-| ArgumentException | 此集合不接受此类型的几何体。 |
+| ArgumentException | 该集合不接受此类型的几何体。 |
 
 ### 另见
 

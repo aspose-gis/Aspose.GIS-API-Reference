@@ -1,7 +1,7 @@
 ---
 title: "KmlListStyle.MaxSnippetLines"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "KmlListStyle 属性。指定列表视图中显示的最大行数。默认值为 2"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "KmlListStyle 属性。指定在列表视图中显示的最大行数。默认值为 2"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/

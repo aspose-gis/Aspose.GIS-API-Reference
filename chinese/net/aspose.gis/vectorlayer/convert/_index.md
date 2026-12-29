@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.Convert"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorLayer 方法。将图层转换为不同的格式。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorLayer 方法。将图层转换为不同的格式"
 type: docs
 weight: 220
 url: /zh/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
 
-将图层转换为不同的格式。
+将图层转换为其他格式。
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -17,9 +17,9 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sourcePath | 字符串 | 要转换的图层的路径。 |
+| sourcePath | 字符串 | 将被转换的图层路径。 |
 | sourceDriver | FileDriver | 源图层的格式驱动程序。 |
-| destinationPath | 字符串 | 转换后创建的图层的路径。 |
+| destinationPath | 字符串 | 转换后将创建的图层路径。 |
 | destinationDriver | FileDriver | 目标图层的格式驱动程序。 |
 
 ### 异常
@@ -39,7 +39,7 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver) {#convert}
 
-将图层转换为不同的格式。
+将图层转换为其他格式。
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -48,9 +48,9 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sourcePath | AbstractPath | 要转换的图层的路径。 |
+| sourcePath | AbstractPath | 将被转换的图层路径。 |
 | sourceDriver | FileDriver | 源图层的格式驱动程序。 |
-| destinationPath | AbstractPath | 转换后创建的图层的路径。 |
+| destinationPath | AbstractPath | 转换后将创建的图层路径。 |
 | destinationDriver | FileDriver | 目标图层的格式驱动程序。 |
 
 ### 异常
@@ -71,7 +71,7 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 ## Convert(string, FileDriver, string, FileDriver, ConversionOptions) {#convert_3}
 
-将图层转换为不同的格式。
+将图层转换为其他格式。
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -80,11 +80,11 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sourcePath | 字符串 | 要转换的图层的路径。 |
+| sourcePath | 字符串 | 将被转换的图层路径。 |
 | sourceDriver | FileDriver | 源图层的格式驱动程序。 |
-| destinationPath | 字符串 | 转换后创建的图层的路径。 |
+| destinationPath | 字符串 | 转换后将创建的图层路径。 |
 | destinationDriver | FileDriver | 目标图层的格式驱动程序。 |
-| options | ConversionOptions | 转换过程的选项。 |
+| 选项 | ConversionOptions | 转换过程的选项。 |
 
 ### 异常
 
@@ -109,7 +109,7 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver, ConversionOptions) {#convert_1}
 
-将图层转换为不同的格式。
+将图层转换为其他格式。
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -118,11 +118,11 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sourcePath | AbstractPath | 要转换的图层的路径。 |
+| sourcePath | AbstractPath | 将被转换的图层路径。 |
 | sourceDriver | FileDriver | 源图层的格式驱动程序。 |
-| destinationPath | AbstractPath | 转换后创建的图层的路径。 |
+| destinationPath | AbstractPath | 转换后将创建的图层路径。 |
 | destinationDriver | FileDriver | 目标图层的格式驱动程序。 |
-| options | ConversionOptions | 转换过程的选项。 |
+| 选项 | ConversionOptions | 转换过程的选项。 |
 
 ### 异常
 

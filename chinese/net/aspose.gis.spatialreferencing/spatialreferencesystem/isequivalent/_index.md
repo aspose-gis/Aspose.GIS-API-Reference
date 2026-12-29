@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.IsEquivalent"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SpatialReferenceSystem 方法。检测此 SRS 是否等价于其他 SRS。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SpatialReferenceSystem 方法。检测此 SRS 是否等价于另一个 SRS。"
 type: docs
 weight: 220
 url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-检测此 SRS 是否等价于其他 SRS。
+检测此 SRS 是否等价于另一个 SRS。
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
@@ -45,7 +45,7 @@ public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSys
 
 ### 返回值
 
-布尔值，指示两个 SRS 是否等价。
+bool 值，指示两个 SRS 是否等价。
 
 ### 另见
 

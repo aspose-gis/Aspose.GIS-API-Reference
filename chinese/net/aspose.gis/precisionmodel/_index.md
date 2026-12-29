@@ -1,7 +1,7 @@
 ---
 title: "类 PrecisionModel"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.PrecisionModel 类。PrecisionModel 指定坐标中的有效数字位数"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.PrecisionModel 类。PrecisionModel 指定坐标中的有效数字位数。"
 type: docs
 weight: 3700
 url: /zh/net/aspose.gis/precisionmodel/
@@ -30,13 +30,13 @@ public abstract class PrecisionModel : IEquatable<PrecisionModel>
 | static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | 返回一个四舍五入的精度模型。根据四舍五入的精度模型，只有有限数量的数字是有效的。 |
 | override [Equals](../../aspose.gis/precisionmodel/equals/#equals_1)(object) | 指示当前对象是否等于同类型的另一个对象。 |
 | [Equals](../../aspose.gis/precisionmodel/equals/#equals)(PrecisionModel) | 指示当前对象是否等于同类型的另一个对象。 |
-| override [GetHashCode](../../aspose.gis/precisionmodel/gethashcode/)() | 用作默认的哈希函数。 |
+| override [GetHashCode](../../aspose.gis/precisionmodel/gethashcode/)() | 作为默认的哈希函数。 |
 | [operator ==](../../aspose.gis/precisionmodel/op_equality/) | 实现运算符 ==。 |
 | [operator !=](../../aspose.gis/precisionmodel/op_inequality/) | 实现运算符 !=。 |
 
 ## 备注
 
-PrecisionModel 有两种类型：精确 `PrecisionModel`（所有数字都是有效的）；四舍五入 `PrecisionModel`（部分数字是有效的）。可以通过 [`DriverOptions`](../driveroptions/) 将 `PrecisionModel` 设置到 [`VectorLayer`](../vectorlayer/)，以在写入或读取几何体时对坐标进行四舍五入。
+PrecisionModel 有两种类型：精确 `PrecisionModel`（所有数字都是有效的）；四舍五入 `PrecisionModel`（某些数字是有效的）。可以通过 [`DriverOptions`](../driveroptions/) 将 `PrecisionModel` 设置到 [`VectorLayer`](../vectorlayer/)，以在写入或读取几何体时对坐标进行四舍五入。
 
 ### 另见
 

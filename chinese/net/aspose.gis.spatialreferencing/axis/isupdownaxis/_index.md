@@ -1,7 +1,7 @@
 ---
 title: "Axis.IsUpDownAxis"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Axis 属性。检测轴的方向是否为上或下"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "轴属性。检测轴的方向是向上还是向下"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.spatialreferencing/axis/isupdownaxis/

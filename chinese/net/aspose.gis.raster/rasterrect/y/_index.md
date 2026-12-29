@@ -1,7 +1,7 @@
 ---
 title: "RasterRect.Y"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterRect 属性。获取起始行的 y 坐标"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterRect 属性。获取起始行的 y 坐标。"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.raster/rasterrect/y/

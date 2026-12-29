@@ -1,6 +1,6 @@
 ---
 title: "MarkerCluster.MarkerCluster"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MarkerCluster 构造函数。初始化 MarkerCluster 类的新实例"
 type: docs
 weight: 10
@@ -16,7 +16,7 @@ public MarkerCluster(Measurement distance)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| distance | 测量 | 指定收集最近点的距离。 |
+| distance | Measurement | 指定收集最近点的距离。 |
 
 ### 异常
 

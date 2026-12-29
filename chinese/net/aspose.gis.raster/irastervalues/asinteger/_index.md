@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsInteger"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 方法。将指定波段数据转换为整数值"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 方法。将指定的波段数据转换为 int 值。"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.raster/irastervalues/asinteger/
 ---
 ## IRasterValues.AsInteger method
 
-将指定波段数据转换为 `int` 值。
+将指定的波段数据转换为 `int` 值。
 
 ```csharp
 public int AsInteger(int bandIndex = 0)

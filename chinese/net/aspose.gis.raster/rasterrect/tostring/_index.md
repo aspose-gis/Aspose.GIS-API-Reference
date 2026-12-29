@@ -1,7 +1,7 @@
 ---
 title: "RasterRect.ToString"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterRect 方法。返回表示当前对象的字符串"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterRect 方法。返回表示当前对象的字符串。"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.raster/rasterrect/tostring/

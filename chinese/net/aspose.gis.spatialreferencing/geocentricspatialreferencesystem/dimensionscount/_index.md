@@ -1,14 +1,14 @@
 ---
 title: "GeocentricSpatialReferenceSystem.DimensionsCount"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeocentricSpatialReferenceSystem 属性。返回 3，因为地心 SRS 总是三维的"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeocentricSpatialReferenceSystem 属性。返回 3，因为地心 SRS 始终是三维的"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/dimensionscount/
 ---
 ## GeocentricSpatialReferenceSystem.DimensionsCount property
 
-返回 3，因为 geocentric SRS 始终是三维的。
+返回 3，因为地心 SRS 始终是三维的。
 
 ```csharp
 public override int DimensionsCount { get; }

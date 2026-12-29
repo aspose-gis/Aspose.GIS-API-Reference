@@ -1,6 +1,6 @@
 ---
 title: "ValuesFilter1.Value"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "ValuesFilter 属性。"
 type: docs
 weight: 30

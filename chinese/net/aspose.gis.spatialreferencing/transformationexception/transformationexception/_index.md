@@ -1,6 +1,6 @@
 ---
 title: "TransformationException.TransformationException"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "TransformationException 构造函数。创建新实例"
 type: docs
 weight: 10
@@ -32,7 +32,7 @@ public TransformationException(string message)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | 字符串 | 错误信息。 |
+| 消息 | 字符串 | 错误信息。 |
 
 ### 另见
 
@@ -52,8 +52,8 @@ public TransformationException(string message, Exception inner)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | 字符串 | 错误信息。 |
-| inner | Exception | 内部异常 |
+| 消息 | 字符串 | 错误信息。 |
+| 内部 | 异常 | 内部异常 |
 
 ### 另见
 

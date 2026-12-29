@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsLong"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 方法。将指定波段的数据转换为 long 值。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 方法。将指定波段的数据转换为 long 值"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.raster/irastervalues/aslong/
 ---
 ## IRasterValues.AsLong method
 
-将指定波段数据转换为 `long` 值。
+将指定的波段数据转换为 `long` 值。
 
 ```csharp
 public long AsLong(int bandIndex = 0)

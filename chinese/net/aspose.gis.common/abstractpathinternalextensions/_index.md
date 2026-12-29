@@ -1,6 +1,6 @@
 ---
-title: "类 AbstractPathInternalExtensions"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "AbstractPathInternalExtensions 类"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.AbstractPathInternalExtensions 类。"
 type: docs
 weight: 60

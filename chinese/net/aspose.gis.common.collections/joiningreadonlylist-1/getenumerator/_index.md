@@ -1,6 +1,6 @@
 ---
 title: "JoiningReadOnlyList1.GetEnumerator"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "JoiningReadOnlyList 方法。"
 type: docs
 weight: 40

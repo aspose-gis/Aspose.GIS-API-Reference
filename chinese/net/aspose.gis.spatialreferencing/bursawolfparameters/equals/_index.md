@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.Equals"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "BursaWolfParameters 方法。确定指定的对象是否等于当前对象"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "BursaWolfParameters 方法。 确定指定的对象是否等于当前对象"
 type: docs
 weight: 110
 url: /zh/net/aspose.gis.spatialreferencing/bursawolfparameters/equals/

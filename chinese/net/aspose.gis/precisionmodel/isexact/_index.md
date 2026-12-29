@@ -1,7 +1,7 @@
 ---
 title: "PrecisionModel.IsExact"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PrecisionModel 属性。获取一个值，指示此精度模型是否为精确模型"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PrecisionModel 属性。获取一个值，指示此精度模型是否精确"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis/precisionmodel/isexact/
@@ -16,7 +16,7 @@ public bool IsExact { get; }
 
 ### Property Value
 
-如果此精度模型是精确的，则为 `true`；否则为 `false`。
+`true` 如果此精度模型是精确的；`false` 否则。
 
 ### 另见
 

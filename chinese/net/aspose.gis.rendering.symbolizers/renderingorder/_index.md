@@ -1,6 +1,6 @@
 ---
 title: "枚举 RenderingOrder"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Rendering.Symbolizers.RenderingOrder 枚举。确定渲染顺序"
 type: docs
 weight: 4360
@@ -18,8 +18,8 @@ public enum RenderingOrder
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| ByFeatures | `0` | 使用所有符号渲染要素，然后继续下一个要素。 |
-| ByLayers | `1` | 使用符号渲染所有要素，然后继续将要素绘制到下一个符号。 |
+| ByFeatures | `0` | 使用所有符号器渲染要素，然后继续下一个要素。 |
+| ByLayers | `1` | 使用符号器渲染所有要素，然后继续使用下一个符号器绘制要素。 |
 
 ### 另见
 

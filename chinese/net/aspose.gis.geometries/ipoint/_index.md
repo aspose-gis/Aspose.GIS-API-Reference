@@ -1,7 +1,7 @@
 ---
 title: "接口 IPoint"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Geometries.IPoint 接口。坐标空间中的单个位置。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Geometries.IPoint 接口。坐标空间中的单一位置。"
 type: docs
 weight: 2870
 url: /zh/net/aspose.gis.geometries/ipoint/

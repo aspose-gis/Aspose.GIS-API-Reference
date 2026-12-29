@@ -1,7 +1,7 @@
 ---
 title: "类 StarGeneratorOptions"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.GeoTools.StarGeneratorOptions 类。针对 ProducePolygons 的生成器特定选项。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.GeoTools.StarGeneratorOptions 类。针对 ProducePolygons 的生成器特定选项"
 type: docs
 weight: 2630
 url: /zh/net/aspose.gis.geotools/stargeneratoroptions/
@@ -18,7 +18,7 @@ public class StarGeneratorOptions
 
 | 名称 | 描述 |
 | --- | --- |
-| [StarGeneratorOptions](stargeneratoroptions/)() | 默认使用初始化字段创建实例。 |
+| [StarGeneratorOptions](stargeneratoroptions/)() | 默认创建一个带有初始化字段的实例。 |
 
 ## 属性
 

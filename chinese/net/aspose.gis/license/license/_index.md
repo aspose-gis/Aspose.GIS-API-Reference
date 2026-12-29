@@ -1,6 +1,6 @@
 ---
 title: "License.License"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "License 构造函数。初始化此类的新实例"
 type: docs
 weight: 10

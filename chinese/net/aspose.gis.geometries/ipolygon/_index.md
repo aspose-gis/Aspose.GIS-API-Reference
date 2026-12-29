@@ -1,14 +1,14 @@
 ---
 title: "接口 IPolygon"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Geometries.IPolygon 接口。一个其边界由线性环定义的 IPolygon"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Geometries.IPolygon 接口。 IPolygon 的边界由线性环定义"
 type: docs
 weight: 2880
 url: /zh/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-一个其边界由线性环定义的 `IPolygon`。
+`IPolygon` 的边界由线性环定义。
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -18,7 +18,7 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 | 名称 | 描述 |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | 获取外环。 |
+| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | 获取外部环。 |
 
 ## 方法
 

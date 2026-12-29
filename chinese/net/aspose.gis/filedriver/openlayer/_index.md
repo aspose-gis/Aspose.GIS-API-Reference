@@ -1,6 +1,6 @@
 ---
 title: "FileDriver.OpenLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FileDriver 方法。打开图层进行读取"
 type: docs
 weight: 90
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/filedriver/openlayer/
 ---
 ## OpenLayer(string) {#openlayer_2}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public VectorLayer OpenLayer(string path)
@@ -16,11 +16,11 @@ public VectorLayer OpenLayer(string path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -42,7 +42,7 @@ public VectorLayer OpenLayer(string path)
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path)
@@ -50,11 +50,11 @@ public VectorLayer OpenLayer(AbstractPath path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -77,7 +77,7 @@ public VectorLayer OpenLayer(AbstractPath path)
 
 ## OpenLayer(string, DriverOptions) {#openlayer_3}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public VectorLayer OpenLayer(string path, DriverOptions options)
@@ -85,12 +85,12 @@ public VectorLayer OpenLayer(string path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 
@@ -114,7 +114,7 @@ public VectorLayer OpenLayer(string path, DriverOptions options)
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
@@ -122,12 +122,12 @@ public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../vectorlayer/) 的实例。
+一个 [`VectorLayer`](../../vectorlayer/) 实例。
 
 ### 异常
 

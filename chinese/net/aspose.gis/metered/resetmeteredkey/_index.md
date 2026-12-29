@@ -1,6 +1,6 @@
 ---
 title: "Metered.ResetMeteredKey"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Metered 方法。移除先前设置的许可证"
 type: docs
 weight: 30

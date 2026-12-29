@@ -1,6 +1,6 @@
 ---
 title: "VectorLayer.Open"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "VectorLayer 方法。打开图层进行读取"
 type: docs
 weight: 20
@@ -16,7 +16,7 @@ public static VectorLayer Open(string path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
@@ -51,7 +51,7 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
@@ -87,9 +87,9 @@ public static VectorLayer Open(string path, FileDriver driver, DriverOptions opt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
@@ -124,9 +124,9 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 

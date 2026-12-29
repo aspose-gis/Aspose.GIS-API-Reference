@@ -1,6 +1,6 @@
 ---
-title: "MapObjectsHeader.UsedBytesCount"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapObjectsHeader.已用字节数"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapObjectsHeader 属性。"
 type: docs
 weight: 80

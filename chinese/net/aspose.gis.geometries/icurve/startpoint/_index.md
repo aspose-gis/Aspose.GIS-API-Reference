@@ -1,7 +1,7 @@
 ---
 title: "ICurve.StartPoint"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ICurve 属性。返回曲线起点的副本"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ICurve 属性。返回曲线起始点的副本"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.geometries/icurve/startpoint/
@@ -18,7 +18,7 @@ public IPoint StartPoint { get; }
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 几何为空。 |
+| InvalidOperationException | 该几何为空。 |
 
 ### 另见
 

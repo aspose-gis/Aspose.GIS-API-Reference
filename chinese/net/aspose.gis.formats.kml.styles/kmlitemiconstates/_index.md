@@ -1,6 +1,6 @@
 ---
 title: "枚举 KmlItemIconStates"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates 枚举。指定 kmlNetworkLink 或 kmlFolder 的当前状态"
 type: docs
 weight: 2150
@@ -20,7 +20,7 @@ public enum KmlItemIconStates
 | --- | --- | --- |
 | None | `0` | 未定义（无）。 |
 | Open | `1` | 打开文件夹。 |
-| Closed | `2` | 关闭文件夹。 |
+| Closed | `2` | 已关闭文件夹。 |
 | Error | `3` | 获取时出错。 |
 | Fetching0 | `4` | 获取状态 0。 |
 | Fetching1 | `5` | 获取状态 1。 |

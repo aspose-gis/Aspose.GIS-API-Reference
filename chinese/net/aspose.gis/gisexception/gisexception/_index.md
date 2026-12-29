@@ -1,14 +1,14 @@
 ---
 title: "GisException.GisException"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GisException 构造函数。初始化 GisException 类的新实例。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GisException 构造函数。初始化 GisException 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-初始化 [`GisException`](../) 类的新实例。
+初始化一个新的 [`GisException`](../) 类实例。
 
 ```csharp
 public GisException()
@@ -24,7 +24,7 @@ public GisException()
 
 ## GisException(string) {#constructor_1}
 
-初始化 [`GisException`](../) 类的新实例。
+初始化一个新的 [`GisException`](../) 类实例。
 
 ```csharp
 public GisException(string message)
@@ -32,7 +32,7 @@ public GisException(string message)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | 字符串 | 描述错误的消息。 |
+| 消息 | 字符串 | 描述错误的消息。 |
 
 ### 另见
 
@@ -44,7 +44,7 @@ public GisException(string message)
 
 ## GisException(string, Exception) {#constructor_2}
 
-初始化 [`GisException`](../) 类的新实例。
+初始化一个新的 [`GisException`](../) 类实例。
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -52,8 +52,8 @@ public GisException(string message, Exception inner)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | 字符串 | 描述错误的消息。 |
-| inner | Exception | 导致当前异常的异常。 |
+| 消息 | 字符串 | 描述错误的消息。 |
+| 内部 | 异常 | 导致当前异常的异常。 |
 
 ### 另见
 

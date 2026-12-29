@@ -1,7 +1,7 @@
 ---
 title: "VectorLayerExtention.ReadGeometries"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorLayerExtention 方法。从图层读取仅几何体"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorLayerExtention 方法。从图层只读取几何体"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.geotools.extensions/vectorlayerextention/readgeometries/

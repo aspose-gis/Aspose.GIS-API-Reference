@@ -1,6 +1,6 @@
 ---
 title: "类 CoordinateSystem"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.Formats.MapInfo.CoordinateSystem 类。"
 type: docs
 weight: 540

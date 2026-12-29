@@ -1,6 +1,6 @@
 ---
 title: "FileGdbDriver.CreateLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FileGdbDriver 方法。创建一个图层并打开以添加新要素"
 type: docs
 weight: 60
@@ -16,18 +16,18 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | FileGdbOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | FileGdbOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 
 ### 另见
 
@@ -41,7 +41,7 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options)
 
 ## CreateLayer(string, FileGdbOptions, SpatialReferenceSystem) {#createlayer_9}
 
-创建一个图层并以追加模式打开它。
+创建图层并以追加方式打开它。
 
 ```csharp
 public VectorLayer CreateLayer(string path, FileGdbOptions options, 
@@ -50,19 +50,19 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | FileGdbOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | FileGdbOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。 |
 
 ### 另见
@@ -78,7 +78,7 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options,
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-创建一个图层并以追加模式打开它。
+创建图层并以追加方式打开它。
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -87,19 +87,19 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。 |
 
 ### 另见
@@ -116,7 +116,7 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 ## CreateLayer(AbstractPath, FileGdbOptions, SpatialReferenceSystem) {#createlayer_3}
 
-创建一个图层并以追加模式打开它。
+创建图层并以追加方式打开它。
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options, 
@@ -125,19 +125,19 @@ public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | FileGdbOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | FileGdbOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。 |
 
 ### 另见

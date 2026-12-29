@@ -1,6 +1,6 @@
 ---
 title: "类 Unit"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.SpatialReferencing.Unit 类。表示测量单位"
 type: docs
 weight: 4740
@@ -24,11 +24,11 @@ public class Unit : IdentifiableObject
 
 | 名称 | 描述 |
 | --- | --- |
-| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | 获取表示度数的 Unit。 |
-| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | 获取表示米的 Unit。 |
-| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | 获取表示弧度的 Unit。 |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | 如果此对象的标识符是 EPSG 标识符，则返回其代码；否则返回 -1。 |
-| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | 如果这是长度单位，则为米的因子；如果这是角度单位，则为弧度的因子。 |
+| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | 获取表示度的单位。 |
+| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | 获取表示米的单位。 |
+| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | 获取表示弧度的单位。 |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | 如果此对象的标识符是 EPSG 标识符，则返回其代码。否则返回 -1。 |
+| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | 如果这是长度单位，则为到米的因子；如果这是角度单位，则为到弧度的因子。 |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | 此可识别对象的标识符。 |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | 此对象的名称。 |
 

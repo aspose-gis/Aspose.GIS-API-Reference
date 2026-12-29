@@ -1,6 +1,6 @@
 ---
-title: "MapHeaderConst.FileMagicNumber"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapHeaderConst.文件魔数"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapHeaderConst 字段。"
 type: docs
 weight: 10

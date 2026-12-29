@@ -1,7 +1,7 @@
 ---
 title: "IRasterValues.IsNull"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 方法。检查在指定波段中是否设置了栅格值。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 方法。检查指定波段的栅格值是否已设置"
 type: docs
 weight: 120
 url: /zh/net/aspose.gis.raster/irastervalues/isnull/

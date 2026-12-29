@@ -1,7 +1,7 @@
 ---
 title: "RuleBasedSymbolizer.GetEnumerator"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RuleBasedSymbolizer 方法。返回遍历规则的枚举器"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RuleBasedSymbolizer 方法。返回一个遍历规则的枚举器"
 type: docs
 weight: 60
 url: /zh/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/
