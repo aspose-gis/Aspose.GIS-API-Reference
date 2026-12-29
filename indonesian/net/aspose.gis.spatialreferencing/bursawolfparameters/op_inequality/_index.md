@@ -1,32 +1,32 @@
 ---
-title: BursaWolfParameters.op_Inequality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BursaWolfParameters metode. Menerapkan operator .
+title: "BursaWolfParameters.op_Inequality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode BursaWolfParameters. Mengimplementasikan operator"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/
 ---
 ## BursaWolfParameters Inequality operator
 
-Menerapkan operator !=.
+Mengimplementasikan operator !=.
 
 ```csharp
 public static bool operator !=(BursaWolfParameters a, BursaWolfParameters b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| a | BursaWolfParameters | Contoh A. |
-| b | BursaWolfParameters | Contoh B. |
+| a | BursaWolfParameters | Instansi A. |
+| b | BursaWolfParameters | Instansi B. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Hasil operator.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

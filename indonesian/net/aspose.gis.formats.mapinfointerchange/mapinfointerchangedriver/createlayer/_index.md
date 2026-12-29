@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CreateLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapInfoInterchangeDriver metode. Membuat layer dan membukanya untuk menambahkan fitur baru.
+title: "MapInfoInterchangeDriver.CreateLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MapInfoInterchangeDriver. Membuat lapisan dan membukanya untuk menambahkan fitur baru"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/createlayer/
 ---
 ## CreateLayer(string, MapInfoInterchangeOptions) {#createlayer_7}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | MapInfoInterchangeOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | MapInfoInterchangeOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Pengecualian
 
@@ -29,34 +29,34 @@ Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | Lapisan sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Pengecualian
 
@@ -64,51 +64,51 @@ Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | Lapisan sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, MapInfoInterchangeOptions, SpatialReferenceSystem) {#createlayer_8}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | MapInfoInterchangeOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | MapInfoInterchangeOptions | Opsi khusus driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
 | InvalidOperationException | Lapisan sudah ada. |
-| NotSupportedException | Sistem referensi spasial tidak didukung oleh pengemudi. |
+| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

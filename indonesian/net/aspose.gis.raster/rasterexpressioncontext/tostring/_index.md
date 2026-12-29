@@ -1,27 +1,27 @@
 ---
-title: RasterExpressionContext.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterExpressionContext metode. Mengembalikan nama jenis yang sepenuhnya memenuhi syarat dari instance ini.
+title: "RasterExpressionContext.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterExpressionContext. Mengembalikan nama tipe yang sepenuhnya memenuhi kualifikasi dari instance ini"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.raster/rasterexpressioncontext/tostring/
 ---
 ## RasterExpressionContext.ToString method
 
-Mengembalikan nama jenis yang sepenuhnya memenuhi syarat dari instance ini.
+Mengembalikan nama tipe yang sepenuhnya memenuhi syarat untuk instance ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Nama jenis yang sepenuhnya memenuhi syarat.
+Nama tipe yang sepenuhnya memenuhi kualifikasi.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RasterExpressionContext](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

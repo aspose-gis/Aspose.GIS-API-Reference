@@ -1,27 +1,27 @@
 ---
-title: GmlDriver.CanCreateLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GmlDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+title: "GmlDriver.CanCreateLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GmlDriver. Mengambil nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.gml/gmldriver/cancreatelayers/
 ---
 ## GmlDriver.CanCreateLayers property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat lapisan vektor; jika tidak,`false` .
+`true`, jika driver ini dapat membuat lapisan vektor; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GmlDriver](../)
-* ruang nama [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

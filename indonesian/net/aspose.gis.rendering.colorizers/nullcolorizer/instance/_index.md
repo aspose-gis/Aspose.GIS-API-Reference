@@ -1,23 +1,23 @@
 ---
-title: NullColorizer.Instance
-second_title: Aspose.GIS untuk Referensi .NET API
-description: NullColorizer Properti. Mendapat contoh dariPewarna Null .
+title: "NullColorizer.Instance"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "NullColorizer properti. Mendapatkan sebuah instance dari NullColorizer"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-Mendapat contoh dari`Pewarna Null` .
+Mendapatkan sebuah instance dari `NullColorizer`.
 
 ```csharp
 public static NullColorizer Instance { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [NullColorizer](../)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

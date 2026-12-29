@@ -1,24 +1,24 @@
 ---
-title: MarkerCluster.Marker
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerCluster Properti. Menentukan simbol penanda di pusat cluster.
+title: "MarkerCluster.Marker"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MarkerCluster. Menentukan simbolizer penanda di pusat klaster"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 ---
 ## MarkerCluster.Marker property
 
-Menentukan simbol penanda di pusat cluster.
+Menentukan symbolizer penanda di pusat klaster.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

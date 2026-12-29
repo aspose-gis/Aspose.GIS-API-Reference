@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrecisionModel metode. Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
+title: "PrecisionModel.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode PrecisionModel. Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/precisionmodel/equals/
@@ -14,19 +14,19 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public override bool Equals(object other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | Object | Objek untuk dibandingkan dengan objek ini. |
+| lain | Objek | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek saat ini sama dengan*other* parameter; jika tidak, salah.
+true jika objek saat ini sama dengan parameter *other*; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../)
-* ruang nama [Aspose.Gis](../../precisionmodel/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public bool Equals(PrecisionModel other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | PrecisionModel | Objek untuk dibandingkan dengan objek ini. |
+| lain | PrecisionModel | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek saat ini sama dengan*other* parameter; jika tidak, salah.
+true jika objek saat ini sama dengan parameter *other*; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../)
-* ruang nama [Aspose.Gis](../../precisionmodel/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

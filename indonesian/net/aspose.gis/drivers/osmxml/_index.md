@@ -1,24 +1,24 @@
 ---
-title: Drivers.OsmXml
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format XML OSM.
+title: "Drivers.OsmXml"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk format OSM XML"
 type: docs
-weight: 140
+weight: 180
 url: /id/net/aspose.gis/drivers/osmxml/
 ---
 ## Drivers.OsmXml property
 
-Driver untuk format XML OSM.
+Driver untuk format OSM XML.
 
 ```csharp
 public static OsmXmlDriver OsmXml { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [OsmXmlDriver](../../../aspose.gis.formats.osmxml/osmxmldriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

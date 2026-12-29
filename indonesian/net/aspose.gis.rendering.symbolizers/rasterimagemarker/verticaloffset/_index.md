@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.VerticalOffset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterImageMarker Properti. Menentukan offset vertikal dari lokasi titik ke titik jangkar bentuk.
+title: "RasterImageMarker.VerticalOffset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterImageMarker. Menentukan offset vertikal dari lokasi titik ke titik jangkar bentuk"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/
@@ -14,11 +14,11 @@ Menentukan offset vertikal dari lokasi titik ke titik jangkar bentuk.
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LocalSpatialReferenceSystem Properti. Jumlah dimensi dalam SRS ini.
+title: "LocalSpatialReferenceSystem.DimensionsCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LocalSpatialReferenceSystem. Jumlah dimensi dalam SRS ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/localspatialreferencesystem/dimensionscount/
@@ -14,10 +14,10 @@ Jumlah dimensi dalam SRS ini.
 public override int DimensionsCount { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LocalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

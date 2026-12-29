@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PolygonGeneratorOptions Properti. Jumlah poligon yang akan dibuat.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PolygonGeneratorOptions. Jumlah poligon yang akan dibuat"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geotools/polygongeneratoroptions/count/
@@ -14,10 +14,10 @@ Jumlah poligon yang akan dibuat.
 public int Count { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolygonGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

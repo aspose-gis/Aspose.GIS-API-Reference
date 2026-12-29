@@ -1,9 +1,9 @@
 ---
-title: Class DatabaseDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.DatabaseDriver kelas. Driver untuk format berbasis basis data tertentu.
+title: "Kelas DatabaseDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.DatabaseDriver. Driver untuk format berbasis basis data tertentu"
 type: docs
-weight: 60
+weight: 1410
 url: /id/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
@@ -16,14 +16,14 @@ public abstract class DatabaseDriver : Driver
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Membuka kumpulan data. |
+| abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Membuka dataset. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Driver](../driver/)
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

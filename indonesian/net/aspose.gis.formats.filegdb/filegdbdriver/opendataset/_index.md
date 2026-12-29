@@ -1,120 +1,120 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbDriver metode. Membuka kumpulan data.
+title: "FileGdbDriver.OpenDataset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FileGdbDriver. Membuka dataset"
 type: docs
-weight: 70
+weight: 80
 url: /id/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public Dataset OpenDataset(string path, FileGdbOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| options | FileGdbOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke dataset. |
+| opsi | FileGdbOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca lapisan dari kumpulan data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca lapisan dari dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(AbstractPath, DriverOptions) {#opendataset_1}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca lapisan dari kumpulan data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca lapisan dari dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(AbstractPath, FileGdbOptions) {#opendataset_2}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| options | FileGdbOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| opsi | FileGdbOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca lapisan dari kumpulan data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca lapisan dari dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

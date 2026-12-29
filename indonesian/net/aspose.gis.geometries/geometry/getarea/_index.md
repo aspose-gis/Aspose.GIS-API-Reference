@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetArea
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menghitung luas geometri ini.
+title: "Geometry.GetArea"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menghitung area dari geometry ini"
 type: docs
 weight: 200
 url: /id/net/aspose.gis.geometries/geometry/getarea/
@@ -14,14 +14,14 @@ Menghitung luas geometri ini.
 public double GetArea()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Luas geometri ini. Jumlah luas elemen geometri ini jika geometri ini adalah a[`GeometryCollection`](../../geometrycollection/) .
+Area dari geometry ini. Jumlah area elemen-elemen geometry ini jika geometry ini adalah [`GeometryCollection`](../../geometrycollection/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

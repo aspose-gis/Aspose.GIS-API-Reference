@@ -1,24 +1,24 @@
 ---
-title: KmlCoordinate.XUnits
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlCoordinate Properti. Unit di mana nilai X ditentukan. Nilai default adalahFraction .
+title: "KmlCoordinate.XUnits"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlCoordinate properti. Unit di mana nilai X ditentukan. Nilai default adalah Fraction"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.kml.styles/kmlcoordinate/xunits/
 ---
 ## KmlCoordinate.XUnits property
 
-Unit di mana nilai X ditentukan. Nilai default adalahFraction .
+Satuan di mana nilai X ditentukan. Nilai default adalah Fraction.
 
 ```csharp
 public KmlUnits XUnits { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

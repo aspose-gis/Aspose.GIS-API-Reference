@@ -1,14 +1,14 @@
 ---
-title: Class GeographicSpatialReferenceSystemParameters
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters kelas. Parameter untuk membuat SRS geografis. Parameter memiliki default yang masuk akal jadi Anda hanya perlu menetapkan sebagian saja. Jika Anda menetapkannull ke parameter apa pun nilai default akan digunakan.
+title: "Kelas GeographicSpatialReferenceSystemParameters"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters. Parameter untuk membuat SRS geografis. Parameter memiliki nilai default yang wajar sehingga Anda hanya perlu menetapkan sebagian saja. Jika Anda menetapkan null pada parameter apa pun, nilai default akan digunakan"
 type: docs
-weight: 2140
+weight: 4590
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/
 ---
 ## GeographicSpatialReferenceSystemParameters class
 
-Parameter untuk membuat SRS geografis. Parameter memiliki default yang masuk akal, jadi Anda hanya perlu menetapkan sebagian saja. Jika Anda menetapkan`null` ke parameter apa pun, nilai default akan digunakan.
+Parameter untuk membuat geographic SRS. Parameter memiliki nilai default yang wajar, sehingga Anda hanya perlu menetapkan sebagian saja. Jika Anda menetapkan `null` ke parameter apa pun, nilai default akan digunakan.
 
 ```csharp
 public class GeographicSpatialReferenceSystemParameters
@@ -16,25 +16,25 @@ public class GeographicSpatialReferenceSystemParameters
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [GeographicSpatialReferenceSystemParameters](geographicspatialreferencesystemparameters/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | Unit yang akan digunakan dalam SRS ini. Default adalah[`Degree`](../unit/degree/) . |
-| [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | Urutan sumbu. Default keLongitudeLatitude . |
-| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | Tanggal SRS geografis. Default adalah[`Wgs84`](../geographicdatum/wgs84/) . |
-| [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | Sumbu yang menggambarkan garis lintang. Defaultnya adalah sumbu dengan arah utara. |
-| [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | Sumbu yang menggambarkan garis bujur. Standarnya adalah sumbu dengan arah timur. |
-| [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | Nama SRS geografis. Standarnya adalah "Tanpa Nama". |
-| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | Meridian utama SRS ini. Default adalah[`Greenwich`](../primemeridian/greenwich/) . |
+| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | Satuan yang akan digunakan dalam SRS ini. Defaultnya adalah [`Degree`](../unit/degree/). |
+| [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | Urutan sumbu. Defaultnya adalah LongitudeLatitude. |
+| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | Datum SRS geografis. Defaultnya adalah [`Wgs84`](../geographicdatum/wgs84/). |
+| [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | Sumbu yang menggambarkan lintang. Defaultnya adalah sumbu dengan arah utara. |
+| [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | Sumbu yang menggambarkan bujur. Defaultnya adalah sumbu dengan arah timur. |
+| [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | Nama SRS geografis. Defaultnya adalah "Unnamed". |
+| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | Meridian utama SRS ini. Default adalah [`Greenwich`](../primemeridian/greenwich/). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

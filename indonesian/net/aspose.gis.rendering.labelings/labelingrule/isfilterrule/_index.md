@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsFilterRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LabelingRule Properti. Mendapat nilai yang menunjukkan apakah aturan ini adalah aturan filter.
+title: "LabelingRule.IsFilterRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LabelingRule. Mengambil nilai yang menunjukkan apakah aturan ini adalah filterrule"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.rendering.labelings/labelingrule/isfilterrule/
 ---
 ## LabelingRule.IsFilterRule property
 
-Mendapat nilai yang menunjukkan apakah aturan ini adalah "aturan filter".
+Mendapatkan nilai yang menunjukkan apakah aturan ini adalah "filter-rule".
 
 ```csharp
 public bool IsFilterRule { get; }
 ```
 
-### Perkataan
+## Catatan
 
-"filter-rule" menerapkan pelabelan ke fitur if[`Filter`](../filter/) pengembalian`true` untuk fitur.
+\"filter-rule\" menerapkan pelabelan pada sebuah fitur jika [`Filter`](../filter/) mengembalikan `true` untuk fitur tersebut.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelingRule](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface ILinearRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.ILinearRing antarmuka. Cincin multisimpul.
+title: "Antarmuka ILinearRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.ILinearRing. Sebuah cincin multivertex"
 type: docs
-weight: 1030
+weight: 2810
 url: /id/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
 
-Cincin multi-simpul.
+Sebuah cincin multi-vertex.
 
 ```csharp
 public interface ILinearRing : ILineString
@@ -16,15 +16,15 @@ public interface ILinearRing : ILineString
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Menentukan apakah cincin memiliki putaran searah jarum jam |
-| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Menentukan apakah cincin memiliki lilitan searah jarum jam |
+| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILineString](../ilinestring/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

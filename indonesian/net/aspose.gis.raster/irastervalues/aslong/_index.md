@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.AsLong
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterValues metode. Mengubah data pita yang ditentukan menjadi along nilai.
+title: "IRasterValues.AsLong"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IRasterValues. Mengonversi data band yang ditentukan menjadi nilai long."
 type: docs
 weight: 70
 url: /id/net/aspose.gis.raster/irastervalues/aslong/
 ---
 ## IRasterValues.AsLong method
 
-Mengubah data pita yang ditentukan menjadi a`long` nilai.
+Mengonversi data pita yang ditentukan menjadi nilai `long`.
 
 ```csharp
 public long AsLong(int bandIndex = 0)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | bandIndex | Int32 | Indeks band. Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai yang dikonversi.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../)
-* ruang nama [Aspose.Gis.Raster](../../irastervalues/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

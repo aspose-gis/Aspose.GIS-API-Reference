@@ -1,23 +1,23 @@
 ---
-title: Unit.Factor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Unit Properti. Faktor ke meter jika ini adalah satuan panjang faktorkan ke radian jika ini adalah satuan sudut.
+title: "Unit.Factor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Unit. Faktor ke meter jika ini unit panjang, faktor ke radian jika ini unit sudut"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/unit/factor/
 ---
 ## Unit.Factor property
 
-Faktor ke meter, jika ini adalah satuan panjang, faktorkan ke radian, jika ini adalah satuan sudut.
+Faktor ke meter, jika ini adalah unit panjang, faktor ke radian, jika ini adalah unit sudut.
 
 ```csharp
 public double Factor { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../unit/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

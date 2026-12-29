@@ -1,14 +1,14 @@
 ---
-title: Class XyzConnection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.XyzTile.XyzConnection kelas. Sambungan untuk format XyzTiles.
+title: "Kelas XyzConnection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.XyzTile.XyzConnection. Sebuah koneksi untuk format XyzTiles"
 type: docs
-weight: 730
+weight: 2400
 url: /id/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
 
-Sambungan untuk format XyzTiles.
+Koneksi untuk format XyzTiles.
 
 ```csharp
 public class XyzConnection
@@ -16,19 +16,19 @@ public class XyzConnection
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [XyzConnection](xyzconnection/)(string) | Buat instance baru dari`XyzConnection` . |
+| [XyzConnection](xyzconnection/)(string) | Buat sebuah instance baru dari `XyzConnection`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | Templat Url. |
+| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | Templat URL. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

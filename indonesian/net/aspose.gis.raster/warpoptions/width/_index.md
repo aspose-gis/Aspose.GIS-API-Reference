@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WarpOptions Properti. Menentukan lebar keluaran raster dalam piksel dan kolom. Jika nilainya disetel ke 0 lebarnya otomatis dihitung. Nilai defaultnya adalah 0.
+title: "WarpOptions.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti WarpOptions. Menentukan lebar raster output dalam piksel dan kolom. Jika nilai disetel ke 0, lebar akan dihitung secara otomatis. Nilai default adalah 0."
 type: docs
 weight: 80
 url: /id/net/aspose.gis.raster/warpoptions/width/
 ---
 ## WarpOptions.Width property
 
-Menentukan lebar keluaran raster dalam piksel dan kolom. Jika nilainya disetel ke 0, lebarnya otomatis dihitung. Nilai defaultnya adalah "0".
+Menentukan lebar raster output dalam piksel dan kolom. Jika nilai disetel ke 0, lebar akan dihitung secara otomatis. Nilai default adalah "0".
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika width disetel ke 0, nilainya akan diambil dari lebar asli atau dihitung dari[`CellWidth`](../cellwidth/) . Perhatikan itu`Width` tidak dapat digunakan dengan[`CellWidth`](../cellwidth/) .
+Jika lebar disetel ke 0, nilai akan diambil dari lebar asli atau dihitung dari [`CellWidth`](../cellwidth/). Perhatikan bahwa `Width` tidak dapat digunakan bersama [`CellWidth`](../cellwidth/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [WarpOptions](../)
-* ruang nama [Aspose.Gis.Raster](../../warpoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

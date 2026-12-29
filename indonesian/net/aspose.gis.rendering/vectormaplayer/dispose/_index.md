@@ -1,7 +1,7 @@
 ---
-title: VectorMapLayer.Dispose
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorMapLayer metode. Membuang sumber daya.
+title: "VectorMapLayer.Dispose"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorMapLayer. Membebaskan sumber daya"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.rendering/vectormaplayer/dispose/
@@ -14,10 +14,10 @@ Membuang sumber daya.
 public override void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorMapLayer](../)
-* ruang nama [Aspose.Gis.Rendering](../../vectormaplayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

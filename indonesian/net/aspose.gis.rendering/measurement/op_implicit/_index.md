@@ -1,31 +1,31 @@
 ---
-title: Measurement.op_Implicit
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Measurement metode. Mengembalikan instance baru dariPengukuran yang mewakili panjang dalam piksel.
+title: "Measurement.op_Implicit"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Measurement. Mengembalikan sebuah instance baru dari Measurement yang mewakili panjang dalam piksel"
 type: docs
 weight: 130
 url: /id/net/aspose.gis.rendering/measurement/op_implicit/
 ---
 ## Measurement Implicit operator
 
-Mengembalikan instance baru dari`Pengukuran` yang mewakili panjang dalam piksel.
+Mengembalikan instance baru dari `Measurement` yang mewakili panjang dalam piksel.
 
 ```csharp
 public static implicit operator Measurement(double pixels)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| pixels | Double | Jumlah piksel. |
+| piksel | Double | Jumlah piksel. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh baru dari`Pengukuran` kelas.
+Instance baru dari kelas `Measurement`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../)
-* ruang nama [Aspose.Gis.Rendering](../../measurement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

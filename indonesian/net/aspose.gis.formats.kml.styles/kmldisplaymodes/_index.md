@@ -1,9 +1,9 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum. Mengontrol apakah elemen ditampilkan atau disembunyikan.
+title: "Enum KmlDisplayModes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes. Mengontrol apakah elemen ditampilkan atau disembunyikan"
 type: docs
-weight: 460
+weight: 2100
 url: /id/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
@@ -16,14 +16,14 @@ public enum KmlDisplayModes
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Show | `0` | Menentukan untuk menampilkan elemen (dikenal sebagai 'default' dalam spesifikasi kml). |
 | Hide | `1` | Menentukan untuk menyembunyikan elemen. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: CircularString.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString Properti. Mendapatkan jenis geometri.
+title: "CircularString.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CircularString. Mendapatkan tipe geometri"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/circularstring/geometrytype/
 ---
 ## CircularString.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

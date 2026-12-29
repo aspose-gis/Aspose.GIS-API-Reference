@@ -1,9 +1,9 @@
 ---
-title: Enum HorizontalAnchor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor enum. Menentukan sisi yang akan disejajarkan secara horizontal.
+title: "Enum HorizontalAnchor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor. Menentukan sisi yang akan disejajarkan secara horizontal"
 type: docs
-weight: 1820
+weight: 4270
 url: /id/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
@@ -16,15 +16,15 @@ public enum HorizontalAnchor
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Center | `0` | Menentukan bahwa pusat akan disejajarkan. |
 | Left | `1` | Menentukan bahwa sisi kiri akan disejajarkan. |
 | Right | `2` | Menentukan bahwa sisi kanan akan disejajarkan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

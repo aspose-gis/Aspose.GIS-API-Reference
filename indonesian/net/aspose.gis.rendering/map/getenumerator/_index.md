@@ -1,28 +1,28 @@
 ---
-title: Map.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map metode. Mengembalikan pencacah yang mengulang melalui lapisan di peta.
+title: "Map.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Map. Mengembalikan enumerator yang mengiterasi lapisan-lapisan dalam peta"
 type: docs
 weight: 130
 url: /id/net/aspose.gis.rendering/map/getenumerator/
 ---
 ## Map.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui lapisan di peta.
+Mengembalikan enumerator yang mengiterasi lapisan-lapisan dalam peta.
 
 ```csharp
 public IEnumerator<MapLayer> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk mengulang melalui lapisan di peta.
+Enumerator yang dapat digunakan untuk mengiterasi lapisan-lapisan dalam peta.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

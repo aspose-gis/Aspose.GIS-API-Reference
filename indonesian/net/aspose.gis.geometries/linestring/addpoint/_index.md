@@ -1,102 +1,102 @@
 ---
-title: LineString.AddPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString metode. Menambahkan titik ke akhir baris.
+title: "Metode LineString. Menambahkan sebuah titik ke akhir garis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "titik"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.geometries/linestring/addpoint/
 ---
 ## AddPoint(IPoint) {#addpoint}
 
-Menambahkan titik ke akhir baris.
+Menambahkan sebuah titik ke akhir garis.
 
 ```csharp
 public void AddPoint(IPoint point)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| point | IPoint | Titik untuk menambahkan. |
+| IPoint | Titik yang akan ditambahkan. | Argumen tersebut kosong ([`IsEmpty`](../../igeometry/isempty/) nya `true`). |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
-| ArgumentException | Argumennya kosong (miliknya[`IsEmpty`](../../igeometry/isempty/) adalah`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
+| ArgumentException | Argumen kosong (yang [`IsEmpty`](../../igeometry/isempty/) adalah `true`). |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double) {#addpoint_1}
 
-Menambahkan titik ke akhir baris.
+Menambahkan sebuah titik ke akhir garis.
 
 ```csharp
 public void AddPoint(double x, double y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| x | Double | Nilai koordinat X. |
-| y | Double | Nilai koordinat Y. |
+| x | Double | Nilai untuk koordinat X. |
+| y | Double | Nilai untuk koordinat Y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double) {#addpoint_2}
 
-Menambahkan titik ke akhir baris.
+Menambahkan sebuah titik ke akhir garis.
 
 ```csharp
 public void AddPoint(double x, double y, double z)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| x | Double | Nilai koordinat X. |
-| y | Double | Nilai koordinat Y. |
-| z | Double | Nilai koordinat Z. |
+| x | Double | Nilai untuk koordinat X. |
+| y | Double | Nilai untuk koordinat Y. |
+| z | Double | Nilai untuk koordinat Z. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double, double) {#addpoint_3}
 
-Menambahkan titik ke akhir baris.
+Menambahkan sebuah titik ke akhir garis.
 
 ```csharp
 public void AddPoint(double x, double y, double z, double m)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| x | Double | Nilai koordinat X. |
-| y | Double | Nilai koordinat Y. |
-| z | Double | Nilai koordinat Z. |
+| x | Double | Nilai untuk koordinat X. |
+| y | Double | Nilai untuk koordinat Y. |
+| z | Double | Nilai untuk koordinat Z. |
 | m | Double | Nilai untuk koordinat M. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

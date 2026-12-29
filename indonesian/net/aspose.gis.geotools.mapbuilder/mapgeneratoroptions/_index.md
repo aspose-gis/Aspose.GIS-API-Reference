@@ -1,14 +1,14 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions kelas. Pilihan dari menghasilkan geometri pada permukaan atau area.
+title: "Kelas MapGeneratorOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions class. Opsi untuk menghasilkan geometri pada permukaan atau area"
 type: docs
-weight: 810
+weight: 2570
 url: /id/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Pilihan dari menghasilkan geometri pada permukaan atau area.
+Opsi untuk menghasilkan geometri pada permukaan atau area.
 
 ```csharp
 public class MapGeneratorOptions
@@ -16,26 +16,26 @@ public class MapGeneratorOptions
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Konstruktor default. |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Buat sebuah instance menggunakan opsi default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Tinggi peta (jumlah baris). |
 | [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Lebar peta (jumlah kolom). |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Menggandakan objek satu sama lain. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Klon objek satu sama lain. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: IPolygon.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPolygon metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "IPolygon.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IPolygon. Mendapatkan salinan yang dapat diedit dari geometri ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/ipolygon/toeditable/
 ---
 ## IPolygon.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public Polygon ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../../polygon/)
 * interface [IPolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

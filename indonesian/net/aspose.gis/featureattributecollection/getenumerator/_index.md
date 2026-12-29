@@ -1,28 +1,28 @@
 ---
-title: FeatureAttributeCollection.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "FeatureAttributeCollection.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeatureAttributeCollection. Mengembalikan enumerator yang mengiterasi koleksi"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/featureattributecollection/getenumerator/
 ---
 ## FeatureAttributeCollection.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public IEnumerator<FeatureAttribute> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

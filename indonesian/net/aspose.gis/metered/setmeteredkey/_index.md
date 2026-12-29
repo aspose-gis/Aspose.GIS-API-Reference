@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Metered metode. Menetapkan kunci publik dan pribadi terukur
+title: "Metered.SetMeteredKey"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metered metode. Mengatur kunci publik dan privat yang diukur"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Menetapkan kunci publik dan pribadi terukur
+Mengatur kunci publik dan privat bermeter
 
 ```csharp
 public static void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | publicKey | String | kunci publik |
-| privateKey | String | kunci pribadi |
+| privateKey | String | kunci privat |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metered](../)
-* ruang nama [Aspose.Gis](../../metered/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

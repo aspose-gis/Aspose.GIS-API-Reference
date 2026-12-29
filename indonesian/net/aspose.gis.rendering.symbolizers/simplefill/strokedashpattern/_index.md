@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeDashPattern
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill Properti. Menentukan larik jarak yang menentukan panjang garis putusputus dan spasi dalam garis putusputus.
+title: "SimpleFill.StrokeDashPattern"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleFill. Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus."
 type: docs
 weight: 80
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/
 ---
 ## SimpleFill.StrokeDashPattern property
 
-Menentukan larik jarak yang menentukan panjang garis putus-putus dan spasi dalam garis putus-putus.
+Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus.
 
 ```csharp
 public IEnumerable<Measurement> StrokeDashPattern { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

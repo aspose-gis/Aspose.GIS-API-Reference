@@ -1,7 +1,7 @@
 ---
-title: Extent.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent metode. Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
+title: "Extent.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Extent. Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama"
 type: docs
 weight: 130
 url: /id/net/aspose.gis/extent/equals/
@@ -14,19 +14,19 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public bool Equals(Extent other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | Extent | Objek untuk dibandingkan dengan objek ini. |
+| lain | Extent | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika objek saat ini sama dengan*other* parameter; jika tidak,`false`.
+`true` jika objek saat ini sama dengan parameter *other*; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan objek saat ini. |
+| obj | Objek | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika objek yang ditentukan sama dengan objek saat ini; jika tidak,`false`.
+`true` jika objek yang ditentukan sama dengan objek saat ini; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

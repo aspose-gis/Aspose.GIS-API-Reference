@@ -1,9 +1,9 @@
 ---
-title: Drivers.EsriAscii
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format raster Esri AscII.
+title: "Drivers.EsriAscii"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk format raster Esri AscII"
 type: docs
-weight: 20
+weight: 30
 url: /id/net/aspose.gis/drivers/esriascii/
 ---
 ## Drivers.EsriAscii property
@@ -14,11 +14,11 @@ Driver untuk format raster Esri AscII.
 public static EsriAsciiDriver EsriAscii { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EsriAsciiDriver](../../../aspose.gis.formats.esriascii/esriasciidriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

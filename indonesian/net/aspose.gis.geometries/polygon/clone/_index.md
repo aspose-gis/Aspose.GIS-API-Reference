@@ -1,28 +1,28 @@
 ---
-title: Polygon.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Menggandakan instance ini.
+title: "Polygon.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon metode. Mengkloning instance ini"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.geometries/polygon/clone/
 ---
 ## Polygon.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

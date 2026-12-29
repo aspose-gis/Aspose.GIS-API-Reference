@@ -1,78 +1,78 @@
 ---
-title: LineString.LineString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString konstruktor. Menginisialisasi instance baru dariLineString kelas.
+title: "LineString.LineString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor LineString. Menginisialisasi instance baru dari kelas LineString"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/linestring/linestring/
 ---
 ## LineString() {#constructor}
 
-Menginisialisasi instance baru dari[`LineString`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LineString`](../).
 
 ```csharp
 public LineString()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Menginisialisasi instance baru dari[`LineString`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LineString`](../).
 
 ```csharp
 public LineString(IEnumerable<IPoint> collection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Pengumpulan poin. |
+| koleksi | IEnumerable`1 | Koleksi titik. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
-| ArgumentException | Setiap titik kosong (nya[`IsEmpty`](../../igeometry/isempty/) adalah`true`). |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
+| ArgumentException | Setiap titik kosong ([`IsEmpty`](../../igeometry/isempty/) nya `true`). |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(ILineString) {#constructor_1}
 
-Menginisialisasi instance baru dari[`LineString`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LineString`](../).
 
 ```csharp
 public LineString(ILineString other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ILineString | Baris lain untuk menyalin data dari. |
+| lain | ILineString | Garis lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

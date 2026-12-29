@@ -1,14 +1,14 @@
 ---
-title: Point.M
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point Properti. Mendapat atau menetapkan nilai untuk mcoordinate.
+title: "Point.M"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Point. Mengambil atau mengatur nilai untuk koordinat m"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.geometries/point/m/
 ---
 ## Point.M property
 
-Mendapat atau menetapkan nilai untuk m-coordinate.
+Mendapatkan atau mengatur nilai untuk koordinat m.
 
 ```csharp
 public double M { get; set; }
@@ -20,10 +20,10 @@ public double M { get; set; }
 | --- | --- |
 | InvalidOperationException | Geometri tidak memiliki koordinat M. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

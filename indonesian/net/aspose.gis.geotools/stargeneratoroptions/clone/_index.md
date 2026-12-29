@@ -1,27 +1,27 @@
 ---
-title: StarGeneratorOptions.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: StarGeneratorOptions metode. Menggandakan objek satu sama lain.
+title: "StarGeneratorOptions.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode StarGeneratorOptions. Mengkloning objek satu sama lain"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geotools/stargeneratoroptions/clone/
 ---
 ## StarGeneratorOptions.Clone method
 
-Menggandakan objek satu sama lain.
+Klon objek satu sama lain.
 
 ```csharp
 public StarGeneratorOptions Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengkloning objek satu sama lain[`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
+Mengkloning objek satu sama lain [`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [StarGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

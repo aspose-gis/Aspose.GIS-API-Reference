@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedSymbolizer Properti. Mendapatkan jumlah aturan.
+title: "RuleBasedSymbolizer.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RuleBasedSymbolizer. Mendapatkan jumlah aturan"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
@@ -14,14 +14,14 @@ Mendapatkan jumlah aturan.
 public int Count { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Jumlah aturan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RuleBasedSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

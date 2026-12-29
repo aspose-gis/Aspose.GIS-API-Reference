@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection Properti. Mendapatkan jenis geometri.
+title: "GeometryCollection.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection properti. Mendapatkan tipe geometri"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/geometrycollection/geometrytype/
 ---
 ## GeometryCollection.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

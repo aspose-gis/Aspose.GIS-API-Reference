@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileNameWithoutExtension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Mengembalikan nama file iniAbstractPath tanpa ekstensi.
+title: "AbstractPath.GetFileNameWithoutExtension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Mengembalikan nama file dari AbstractPath ini tanpa ekstensi"
 type: docs
 weight: 90
 url: /id/net/aspose.gis/abstractpath/getfilenamewithoutextension/
 ---
 ## AbstractPath.GetFileNameWithoutExtension method
 
-Mengembalikan nama file ini[`AbstractPath`](../) tanpa ekstensi.
+Mengembalikan nama file dari [`AbstractPath`](../) ini tanpa ekstensi.
 
 ```csharp
 public string GetFileNameWithoutExtension()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-String dikembalikan oleh[`GetFileName`](../getfilename/) dikurangi titik terakhir dan semua karakter setelahnya.
+String yang dikembalikan oleh [`GetFileName`](../getfilename/) dikurangi titik terakhir dan semua karakter setelahnya.
 
-### Contoh
+## Contoh
 
-Untuk sebuah`Jalur Abstrak` dengan[`Location`](../location/) sama dengan`"/direktori/file.txt"` dan[`Separator`](../separator/) sama dengan`/'` , metode ini kembali`"mengajukan"` .
+Untuk sebuah `AbstractPath` dengan [`Location`](../location/) sama dengan `"/directory/file.txt"` dan [`Separator`](../separator/) sama dengan `'/'`, metode ini mengembalikan `"file"`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

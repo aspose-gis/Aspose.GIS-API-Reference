@@ -1,36 +1,36 @@
 ---
-title: SpatialReferenceSystem.CreateGeocentric
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Buat SRS geosentris dari parameter khusus.
+title: "SpatialReferenceSystem.CreateGeocentric"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Membuat SRS geosentrik dari parameter khusus"
 type: docs
 weight: 350
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentric/
 ---
 ## SpatialReferenceSystem.CreateGeocentric method
 
-Buat SRS geosentris dari parameter khusus.
+Buat SRS geosentrik dari parameter khusus.
 
 ```csharp
 public static GeocentricSpatialReferenceSystem CreateGeocentric(
     GeocentricSpatialReferenceSystemParameters parameters, Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| parameters | GeocentricSpatialReferenceSystemParameters | Parameter untuk dibuat. |
-| identifier | Identifier | Identifier, yang akan dilampirkan ke SRS. Melampirkan Pengenal tidak akan mengubah parameter SRS lainnya. Terserah Anda untuk memastikan konsistensi pengenal dan parameter SRS. |
+| parameter | GeocentricSpatialReferenceSystemParameters | Parameter untuk dibuat dari. |
+| pengidentifikasi | Pengidentifikasi | Identifier, yang akan dilampirkan ke SRS. Melampirkan Identifier tidak akan mengubah parameter SRS lainnya. Terserah Anda untuk memastikan konsistensi identifier dan parameter SRS. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-SRS Geosentris Baru.
+Geocentric SRS baru.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [GeocentricSpatialReferenceSystemParameters](../../geocentricspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

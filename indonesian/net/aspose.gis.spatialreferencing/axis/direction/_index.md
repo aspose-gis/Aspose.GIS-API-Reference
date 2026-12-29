@@ -1,7 +1,7 @@
 ---
-title: Axis.Direction
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Axis Properti. Arah sumbu ini.
+title: "Axis.Direction"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Axis. Arah sumbu ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/axis/direction/
@@ -14,11 +14,11 @@ Arah sumbu ini.
 public AxisDirection Direction { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../axis/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

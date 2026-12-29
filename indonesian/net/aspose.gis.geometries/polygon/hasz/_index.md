@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasZ
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon Properti. Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
+title: "Polygon.HasZ"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon properti. Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat Z"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/polygon/hasz/
 ---
 ## Polygon.HasZ property
 
-Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
+Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini memiliki koordinat Z; jika tidak,`false` .
+`true` jika instance ini memiliki koordinat Z; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

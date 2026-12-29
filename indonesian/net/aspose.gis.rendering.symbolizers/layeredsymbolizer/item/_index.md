@@ -1,32 +1,32 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LayeredSymbolizer Properti. Mendapatkan simbol pada indeks yang ditentukan .
+title: "LayeredSymbolizer.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LayeredSymbolizer. Mendapatkan simbolizer pada indeks yang ditentukan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
 ---
 ## LayeredSymbolizer indexer
 
-Mendapatkan simbol pada indeks yang ditentukan .
+Mendapatkan symbolizer pada indeks yang ditentukan.
 
 ```csharp
 public VectorSymbolizer this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks berbasis nol dari simbol untuk mendapatkan. |
+| indeks | Indeks berbasis nol dari simbolizer yang akan diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Simbol pada indeks yang ditentukan.
+Simbolizer pada indeks yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

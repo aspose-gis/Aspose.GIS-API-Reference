@@ -1,23 +1,23 @@
 ---
-title: SimpleLabeling.HaloColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling Properti. Warna halo goresan di sekitar teks.
+title: "SimpleLabeling.HaloColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLabeling. Warna garis halo di sekitar teks"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/halocolor/
 ---
 ## SimpleLabeling.HaloColor property
 
-Warna halo (goresan) di sekitar teks.
+Warna halo (stroke) di sekitar teks.
 
 ```csharp
 public Color HaloColor { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,38 +1,38 @@
 ---
-title: VerticalSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem metode. DapatkanAxis yang menjelaskan dimensi.
+title: "VerticalSpatialReferenceSystem.GetAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VerticalSpatialReferenceSystem. Dapatkan Axis yang menggambarkan dimensi"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getaxis/
 ---
 ## VerticalSpatialReferenceSystem.GetAxis method
 
-Dapatkan[`Axis`](../../axis/) yang menjelaskan dimensi.
+Dapatkan [`Axis`](../../axis/) yang menggambarkan dimensi.
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| dimension | Int32 | Jumlah dimensi. |
+| dimensi | Int32 | Jumlah dimensi. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sumbu yang menggambarkan dimensi.
+Axis yang menggambarkan dimensi.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* kurang dari 0 atau lebih besar atau sama dengan[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensi* kurang dari 0 atau lebih besar atau sama dengan [`DimensionsCount`](../dimensionscount/) |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../../axis/)
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

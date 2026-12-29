@@ -1,28 +1,28 @@
 ---
-title: RuleBasedLabeling.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedLabeling metode. Mengembalikan enumerator yang mengulang melalui aturan.
+title: "RuleBasedLabeling.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RuleBasedLabeling. Mengembalikan enumerator yang mengiterasi aturan-aturan."
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/
 ---
 ## RuleBasedLabeling.GetEnumerator method
 
-Mengembalikan enumerator yang mengulang melalui aturan.
+Mengembalikan enumerator yang mengiterasi melalui aturan.
 
 ```csharp
 public IEnumerator<LabelingRule> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk mengulangi aturan.
+Enumerator yang dapat digunakan untuk mengiterasi aturan-aturan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

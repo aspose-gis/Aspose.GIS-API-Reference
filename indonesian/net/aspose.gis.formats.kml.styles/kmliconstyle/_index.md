@@ -1,14 +1,14 @@
 ---
-title: Class KmlIconStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconStyle kelas. Menentukan bagaimana ikon untuk kmlTanda letak dan kmlPhotoOverlay dengan kmlGeometri titik digambar dalam daftar browser bumi dan tampilan geografis.
+title: "Kelas KmlIconStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.Kml.Styles.KmlIconStyle. Menentukan bagaimana ikon untuk kmlPlacemarks dan kmlPhotoOverlay dengan geometri kmlPoint digambar dalam daftar peramban bumi dan tampilan geografis."
 type: docs
-weight: 490
+weight: 2130
 url: /id/net/aspose.gis.formats.kml.styles/kmliconstyle/
 ---
 ## KmlIconStyle class
 
-Menentukan bagaimana ikon untuk kml:Tanda letak dan kml:PhotoOverlay dengan kml:Geometri titik digambar dalam daftar browser bumi dan tampilan geografis.
+Menentukan bagaimana ikon untuk kml:Placemarks dan kml:PhotoOverlay dengan geometri kml:Point digambar dalam daftar dan tampilan geografis browser bumi.
 
 ```csharp
 public class KmlIconStyle : KmlAbstractColorStyle
@@ -16,25 +16,25 @@ public class KmlIconStyle : KmlAbstractColorStyle
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [KmlIconStyle](kmliconstyle/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Menentukan warna elemen grafis. Nilai defaultWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Menentukan mode warna elemen grafis. Nilai Default: normal. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Menentukan warna elemen grafis. Nilai default Putih. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Menentukan mode warna elemen grafis. Nilai default: normal. |
 | [Heading](../../aspose.gis.formats.kml.styles/kmliconstyle/heading/) { get; set; } | Arah (Utara, Selatan, Timur, Barat), dalam derajat desimal. Nilai berkisar dari 0 (Utara) hingga 360 derajat. Nilai Default adalah '0'. |
-| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Menentukan posisi titik referensi pada ikon yang ditambatkan ke Titik yang ditentukan di Tanda Letak. Nilai defaultnya adalah`null` berarti HotSpotnya ketinggalan. |
-| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | Menentukan lokasi sumber daya. Nilai default adalah`null` berarti Ikon tidak terjawab. |
-| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | Menentukan faktor skala yang harus diterapkan pada elemen grafis. Nilai Default adalah '1'. |
+| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Menentukan posisi titik referensi pada ikon yang dipasang pada Titik yang ditentukan dalam Placemark. Nilai default adalah `null` berarti HotSpot tidak ada. |
+| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | Menentukan lokasi sumber daya. Nilai default adalah `null` berarti Ikon tidak ada. |
+| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | Menentukan faktor skala yang akan diterapkan pada elemen grafis. Nilai Default adalah '1'. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

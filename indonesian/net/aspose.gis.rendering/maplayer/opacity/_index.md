@@ -1,14 +1,14 @@
 ---
-title: MapLayer.Opacity
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapLayer Properti. Opacity layer.
+title: "MapLayer.Opacity"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MapLayer. Opasitas lapisan"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering/maplayer/opacity/
 ---
 ## MapLayer.Opacity property
 
-Opacity layer.
+Opasitas lapisan.
 
 ```csharp
 public double Opacity { get; set; }
@@ -20,10 +20,10 @@ public double Opacity { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Argumen kurang dari 0 atau lebih besar dari 1. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapLayer](../)
-* ruang nama [Aspose.Gis.Rendering](../../maplayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

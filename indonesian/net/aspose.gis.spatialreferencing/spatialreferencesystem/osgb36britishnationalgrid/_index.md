@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Osgb36BritishNationalGrid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Sistem referensi spasial OSGB 36 / British National Grid EPSG27700.
+title: "SpatialReferenceSystem.Osgb36BritishNationalGrid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Sistem referensi spasial OSGB 36 / British National Grid EPSG27700"
 type: docs
 weight: 300
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36britishnationalgrid/
@@ -14,11 +14,11 @@ Sistem referensi spasial OSGB 36 / British National Grid (EPSG:27700).
 public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

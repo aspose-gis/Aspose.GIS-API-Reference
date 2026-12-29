@@ -1,9 +1,9 @@
 ---
-title: Class WebTile
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.Web.WebTile kelas. Model Ubin Web Abstrak.
+title: "Kelas WebTile"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Raster.Web.WebTile. Model Ubin Web Abstrak"
 type: docs
-weight: 1440
+weight: 3880
 url: /id/net/aspose.gis.raster.web/webtile/
 ---
 ## WebTile class
@@ -16,22 +16,22 @@ public abstract class WebTile
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | X-Column dari ubin. |
-| abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | Y-Row dari ubin. |
+| abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | Kolom X dari sebuah ubin. |
+| abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | Baris Y dari sebuah ubin. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Menyajikan konten petak sebagai Url atau Jalur ke file. |
-| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Menyajikan konten petak sebagai lapisan Raster. |
-| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Menyajikan tingkat spasial dari lapisan ini. |
+| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Menyajikan konten ubin sebagai Url atau Jalur ke sebuah file. |
+| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Menyajikan konten ubin sebagai lapisan Raster. |
+| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Menyajikan batas spasial lapisan ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

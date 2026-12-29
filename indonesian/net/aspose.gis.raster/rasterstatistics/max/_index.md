@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Max
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterStatistics Properti. Nilai maksimum sel terhitung atau nilai piksel.
+title: "RasterStatistics.Max"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterStatistics. Nilai maksimum dari sel atau nilai piksel yang dihitung"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.raster/rasterstatistics/max/
 ---
 ## RasterStatistics.Max property
 
-Nilai maksimum sel terhitung atau nilai piksel.
+Nilai maksimum dari sel atau nilai piksel yang dihitung.
 
 ```csharp
 public double? Max { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterStatistics](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterstatistics/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

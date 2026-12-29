@@ -1,23 +1,23 @@
 ---
-title: KmlIconResource.Href
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlIconResource Properti. Menentukan lokasi sumber daya sebagai URL. Nilai defaultnya adalahnull berarti href tidak ada.
+title: "KmlIconResource.Href"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlIconResource properti. Menentukan lokasi sumber daya sebagai URL. Nilai default adalah null berarti href tidak ada"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.kml.styles/kmliconresource/href/
 ---
 ## KmlIconResource.Href property
 
-Menentukan lokasi sumber daya sebagai URL. Nilai defaultnya adalah`null` berarti href tidak ada.
+Menentukan lokasi sumber daya sebagai URL. Nilai default adalah `null` yang berarti href tidak ada.
 
 ```csharp
 public string Href { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlIconResource](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

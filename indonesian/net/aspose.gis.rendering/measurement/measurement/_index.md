@@ -1,7 +1,7 @@
 ---
-title: Measurement.Measurement
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Measurement konstruktor. Membuat instance baru.
+title: "Measurement.Measurement"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor Measurement. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering/measurement/measurement/
@@ -14,16 +14,16 @@ Membuat instance baru.
 public Measurement(double value, Unit unit)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| value | Double | Angka yang menunjukkan panjang pengukuran. |
+| nilai | Double | Sebuah angka yang menunjukkan panjang pengukuran. |
 | unit | Unit | Satuan pengukuran. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* ruang nama [Aspose.Gis.Rendering](../../measurement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

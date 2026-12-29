@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterExpressionContext metode. Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
+title: "RasterExpressionContext.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterExpressionContext. Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -14,42 +14,42 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public bool Equals(RasterExpressionContext other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | RasterExpressionContext | Objek untuk dibandingkan dengan objek ini. |
+| lain | RasterExpressionContext | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek saat ini sama dengan*other* parameter; jika tidak, salah.
+true jika objek saat ini sama dengan parameter *other*; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RasterExpressionContext](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(object) {#equals_1}
 
-Menunjukkan apakah instance ini dan objek tertentu sama.
+Menunjukkan apakah instance ini dan objek yang ditentukan sama.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan instance saat ini. |
+| obj | Objek | Objek yang dibandingkan dengan instance saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika*obj* dan instance ini adalah tipe yang sama dan mewakili nilai yang sama; jika tidak, salah.
+true jika *obj* dan instance ini memiliki tipe yang sama dan mewakili nilai yang sama; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RasterExpressionContext](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

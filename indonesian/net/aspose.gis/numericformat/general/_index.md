@@ -1,26 +1,26 @@
 ---
-title: NumericFormat.General
-second_title: Aspose.GIS untuk Referensi .NET API
-description: NumericFormat metode. Mengonversi angka menjadi notasi titik tetap atau notasi ilmiah yang lebih ringkas bergantung pada jenis angka dan apakah ada penentu presisi. Disarankan untuk digunakan.
+title: "NumericFormat.General"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode NumericFormat. Mengonversi angka ke notasi yang lebih ringkas, baik titik tetap maupun ilmiah, tergantung pada tipe angka dan apakah ada spesifikator presisi. Disarankan untuk digunakan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/numericformat/general/
 ---
 ## NumericFormat.General method
 
-Mengonversi angka menjadi notasi titik tetap atau notasi ilmiah yang lebih ringkas, bergantung pada jenis angka dan apakah ada penentu presisi. Disarankan untuk digunakan.
+Mengonversi angka ke notasi yang lebih ringkas, baik titik tetap maupun ilmiah, tergantung pada tipe angka dan apakah ada spesifikasi presisi. Disarankan untuk digunakan.
 
 ```csharp
 public static NumericFormat General(int precision = 0)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| precision | Int32 | Presisi menentukan jumlah maksimum digit signifikan yang dapat muncul dalam string hasil. Jika presisinya nol, nilai "15" digunakan. Presisi maksimum yang tersedia adalah "17". |
+| precision | Int32 | Presisi menentukan jumlah maksimum digit signifikan yang dapat muncul dalam string hasil. Jika presisi nol, nilai "15" digunakan. Presisi maksimum yang tersedia adalah "17". |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Penentu Format Umum.
+Spesifikator Format General.
 
 ### Pengecualian
 
@@ -28,14 +28,14 @@ Penentu Format Umum.
 | --- | --- |
 | ArgumentOutOfRangeException | Jumlah digit signifikan kurang dari 0 atau lebih dari 17. |
 
-### Perkataan
+## Catatan
 
-Kode internal menghasilkan string angka untuk WKT melalui: koordinat.ToString("G", CultureInfo.InvariantCulture).
+Secara internal kode menghasilkan string angka untuk WKT melalui: coordinate.ToString("G", CultureInfo.InvariantCulture).
 
-### Lihat juga
+### Lihat Juga
 
 * class [NumericFormat](../)
-* ruang nama [Aspose.Gis](../../numericformat/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

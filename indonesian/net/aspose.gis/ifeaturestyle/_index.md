@@ -1,22 +1,22 @@
 ---
-title: Interface IFeatureStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.IFeatureStyle antarmuka. Kelas root antarmuka dari hierarki gaya fitur.
+title: "Antarmuka IFeatureStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.IFeatureStyle. Kelas akar antarmuka dari hierarki gaya fitur."
 type: docs
-weight: 1260
+weight: 3040
 url: /id/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-Kelas root antarmuka dari hierarki gaya fitur.
+Kelas akar antarmuka dari hierarki gaya fitur.
 
 ```csharp
 public interface IFeatureStyle
 ```
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

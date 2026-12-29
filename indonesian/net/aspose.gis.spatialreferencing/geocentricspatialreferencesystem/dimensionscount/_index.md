@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystem Properti. Mengembalikan 3 karena SRS geosentris selalu tiga dimensi.
+title: "GeocentricSpatialReferenceSystem.DimensionsCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeocentricSpatialReferenceSystem properti. Mengembalikan 3 karena SRS geosentrik selalu tiga dimensi"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/dimensionscount/
 ---
 ## GeocentricSpatialReferenceSystem.DimensionsCount property
 
-Mengembalikan 3, karena SRS geosentris selalu tiga dimensi.
+Kembalikan 3, karena geocentric SRS selalu berdimensi tiga.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

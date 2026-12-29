@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MScale
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbCoordinatePrecisionGrid Properti. Mendapat atau mengatur skala koordinat M. Jika disetel kenull defaultnya adalah digunakan.
+title: "FileGdbCoordinatePrecisionGrid.MScale"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FileGdbCoordinatePrecisionGrid properti. Mendapatkan atau mengatur skala koordinat M. Jika disetel ke null nilai default akan digunakan"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-Mendapat atau mengatur skala koordinat M. Jika disetel ke`null` defaultnya adalah digunakan.
+Mendapatkan atau mengatur skala koordinat M. Jika disetel ke `null` nilai default akan digunakan.
 
 ```csharp
 public double? MScale { get; set; }
@@ -20,14 +20,14 @@ public double? MScale { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Argumen tidak positif. |
 
-### Perkataan
+## Catatan
 
-Nilai defaultnya adalah`Skala MS = 1 / MTtoleransi * 10` .
+Nilai default adalah `MScale = 1 / MTolerance * 10`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

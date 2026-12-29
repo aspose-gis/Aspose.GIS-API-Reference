@@ -1,7 +1,7 @@
 ---
-title: Map.Dispose
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map metode. Membuang sumber daya.
+title: "Map.Dispose"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Map. Membebaskan sumber daya"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.rendering/map/dispose/
@@ -14,10 +14,10 @@ Membuang sumber daya.
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

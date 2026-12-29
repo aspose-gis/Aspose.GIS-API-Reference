@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoTiff
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format raster GeoTIFF atau TIFF.
+title: "Drivers.GeoTiff"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk format raster GeoTIFF atau TIFF"
 type: docs
-weight: 70
+weight: 90
 url: /id/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
@@ -14,11 +14,11 @@ Driver untuk format raster GeoTIFF atau TIFF.
 public static GeoTiffDriver GeoTiff { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

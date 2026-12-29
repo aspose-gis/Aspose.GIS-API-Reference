@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.WithExtension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Mengembalikan yang baruAbstractPath dengan ekstensi file diubah menjadi nilai yang ditentukan.
+title: "AbstractPath.WithExtension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Mengembalikan sebuah AbstractPath baru dengan ekstensi file yang diubah ke nilai yang ditentukan"
 type: docs
 weight: 130
 url: /id/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-Mengembalikan yang baru[`AbstractPath`](../) dengan ekstensi file diubah menjadi nilai yang ditentukan.
+Mengembalikan sebuah [`AbstractPath`](../) baru dengan ekstensi file yang diubah ke nilai yang ditentukan.
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | newExtension | String | Ekstensi baru. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Baru[`AbstractPath`](../) , yang menunjuk ke file di direktori yang sama, tetapi dengan ekstensi baru.
+Sebuah [`AbstractPath`](../) baru, yang menunjuk ke file di direktori yang sama, tetapi dengan ekstensi baru.
 
-### Perkataan
+## Catatan
 
-Biasanya, pewaris tidak boleh mengesampingkan metode ini. Implementasi default menggantikan ekstensi dan panggilan[`WithLocation`](../withlocation/) .
+Biasanya, pewaris tidak perlu menimpa metode ini. Implementasi default mengganti ekstensi dan memanggil [`WithLocation`](../withlocation/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

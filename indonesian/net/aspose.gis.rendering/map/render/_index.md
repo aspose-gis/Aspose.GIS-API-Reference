@@ -1,60 +1,60 @@
 ---
-title: Map.Render
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map metode. Membuat peta menjadi file.
+title: "Map.Render"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Map. Merender peta ke dalam sebuah file"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.rendering/map/render/
 ---
 ## Render(string, Renderer) {#render_1}
 
-Membuat peta menjadi file.
+Merender peta ke dalam sebuah file.
 
 ```csharp
 public void Render(string outputPath, Renderer renderer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| outputPath | String | Jalur ke file keluaran. |
-| renderer | Renderer | Penyaji untuk digunakan. |
+| outputPath | String | Jalur ke file output. |
+| renderer | Renderer | Renderer yang akan digunakan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Render(AbstractPath, Renderer) {#render}
 
-Membuat peta menjadi file.
+Merender peta ke dalam sebuah file.
 
 ```csharp
 public void Render(AbstractPath outputPath, Renderer renderer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| outputPath | AbstractPath | Jalur ke file keluaran. |
-| renderer | Renderer | Penyaji untuk digunakan. |
+| outputPath | AbstractPath | Jalur ke file output. |
+| renderer | Renderer | Renderer yang akan digunakan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen apapun`null`. |
+| ArgumentNullException | Setiap argumen `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat memproses atau membaca data GIS. |
+| [GisException](../../../aspose.gis/gisexception/) | Terjadi kesalahan saat memproses atau membaca data GIS. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

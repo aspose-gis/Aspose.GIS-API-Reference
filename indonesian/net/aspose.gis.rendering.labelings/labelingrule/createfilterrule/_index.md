@@ -1,25 +1,25 @@
 ---
-title: LabelingRule.CreateFilterRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LabelingRule metode. Membuat aturan baru yang menerapkan pelabelan ke fitur setiap kali melewati filter.
+title: "LabelingRule.CreateFilterRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LabelingRule. Membuat aturan baru yang menerapkan labeling pada fitur setiap kali lolos filter"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.labelings/labelingrule/createfilterrule/
 ---
 ## LabelingRule.CreateFilterRule method
 
-Membuat aturan baru yang menerapkan pelabelan ke fitur setiap kali melewati filter.
+Membuat aturan baru yang menerapkan pelabelan pada fitur setiap kali melewati filter.
 
 ```csharp
 public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| filter | Func`2 | Menentukan kapan pelabelan harus digunakan. |
-| labeling | Labeling | Pelabelan untuk diterapkan. |
+| filter | Func`2 | Menentukan kapan labeling harus digunakan. |
+| labeling | Labeling | Labeling yang akan diterapkan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Objek LabelingRule baru.
 
@@ -27,14 +27,14 @@ Objek LabelingRule baru.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Filter adalah`null`. |
+| ArgumentNullException | Filter adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

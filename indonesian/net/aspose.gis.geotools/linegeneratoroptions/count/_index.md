@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineGeneratorOptions Properti. Jumlah baris yang akan dibuat.
+title: "LineGeneratorOptions.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineGeneratorOptions. Jumlah garis untuk dibuat"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geotools/linegeneratoroptions/count/
 ---
 ## LineGeneratorOptions.Count property
 
-Jumlah baris yang akan dibuat.
+Jumlah garis yang akan dibuat.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

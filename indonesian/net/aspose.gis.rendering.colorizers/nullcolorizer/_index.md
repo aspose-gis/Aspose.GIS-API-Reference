@@ -1,14 +1,14 @@
 ---
-title: Class NullColorizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Colorizers.NullColorizer kelas. ItuPewarna Null tidak menggambar apa pun dan secara efektif melompati rendering sel raster tempat penerapannya.
+title: "Kelas NullColorizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Colorizers.NullColorizer. NullColorizer tidak menggambar apa pun dan secara efektif melewatkan rendering sel raster yang diterapkannya"
 type: docs
-weight: 1520
+weight: 3970
 url: /id/net/aspose.gis.rendering.colorizers/nullcolorizer/
 ---
 ## NullColorizer class
 
-Itu`Pewarna Null` tidak menggambar apa pun dan secara efektif melompati rendering sel raster tempat penerapannya.
+`NullColorizer` tidak menggambar apa pun dan secara efektif melewatkan perenderan sel raster yang diterapkannya.
 
 ```csharp
 public class NullColorizer : RasterColorizer
@@ -16,14 +16,14 @@ public class NullColorizer : RasterColorizer
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | Mendapat contoh dari`Pewarna Null` . |
+| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | Mendapatkan sebuah instance dari `NullColorizer`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterColorizer](../rastercolorizer/)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

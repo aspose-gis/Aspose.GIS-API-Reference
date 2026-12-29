@@ -1,7 +1,7 @@
 ---
-title: PrimeMeridian.Longitude
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrimeMeridian Properti. Jarak dari meridian Greenwich ke meridian utama dalam derajat.
+title: "PrimeMeridian.Longitude"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PrimeMeridian. Jarak dari meridian Greenwich ke meridian utama dalam derajat."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/primemeridian/longitude/
@@ -14,10 +14,10 @@ Jarak dari meridian Greenwich ke meridian utama dalam derajat.
 public double Longitude { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrimeMeridian](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

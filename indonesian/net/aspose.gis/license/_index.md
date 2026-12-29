@@ -1,9 +1,9 @@
 ---
-title: Class License
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.License kelas. Menyediakan metode untuk melisensikan komponen.
+title: "Kelas License"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.License. Menyediakan metode untuk melisensikan komponen"
 type: docs
-weight: 1270
+weight: 3410
 url: /id/net/aspose.gis/license/
 ---
 ## License class
@@ -16,20 +16,20 @@ public class License
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [License](license/)() | Konstruktor default. |
+| [License](license/)() | Menginisialisasi instance baru dari kelas ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | Lisensi komponen. |
-| [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | Lisensi komponen. |
+| [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | Melisensikan komponen. |
+| [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | Melisensikan komponen. |
 
-### Contoh
+## Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi rakitan pemanggil, di folder rakitan entri lalu di folder sumber daya tersemat dari rakitan pemanggil.
+Dalam contoh ini, akan dilakukan upaya untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-### Lihat juga
+file jar komponen:
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### Lihat Juga
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

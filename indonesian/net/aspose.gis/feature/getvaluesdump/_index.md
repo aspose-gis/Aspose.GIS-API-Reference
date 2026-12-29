@@ -1,42 +1,42 @@
 ---
-title: Feature.GetValuesDump
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Mengembalikan nilai untuk semua atribut dalam array. Pertimbangkan untuk menggunakanGetValues metode untuk menghindari alokasi memori tambahan.
+title: "Feature.GetValuesDump"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Mengembalikan nilai untuk semua atribut dalam sebuah array. Pertimbangkan untuk menggunakan metode GetValues untuk menghindari alokasi memori tambahan"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/feature/getvaluesdump/
 ---
 ## Feature.GetValuesDump method
 
-Mengembalikan nilai untuk semua atribut dalam array. Pertimbangkan untuk menggunakan[`GetValues`](../getvalues/) metode untuk menghindari alokasi memori tambahan.
+Mengembalikan nilai untuk semua atribut dalam sebuah array. Pertimbangkan untuk menggunakan metode [`GetValues`](../getvalues/) untuk menghindari alokasi memori tambahan.
 
 ```csharp
 public object[] GetValuesDump(object defaultValue = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| defaultValue | Object | Nilai yang akan dikembalikan jika nilai atribut tidak ada (tidak disetel). Nilai default adalah`null`. Pertimbangkan untuk menggunakan 'DBNull.Value' untuk memisahkan 'unset' dan '`null` nilai. |
+| defaultValue | Objek | Nilai yang dikembalikan jika nilai atribut tidak ada (unset). Nilai default adalah `null`. Pertimbangkan untuk menggunakan 'DBNull.Value' untuk membedakan antara 'unset' dan nilai '`null`'. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Array baru untuk menyalin nilai atribut.
+Array baru yang akan menyalin nilai-nilai atribut.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 | InvalidOperationException | Atribut tidak terkunci. |
 
-### Perkataan
+## Catatan
 
-Atribut nilai fitur disalin ke larik nilai yang diteruskan sebagai parameter. Untuk atribut dengan nilai yang tidak disetel, parameter 'unsetValue' yang ditentukan dikembalikan.
+Atribut nilai dari fitur disalin ke dalam array nilai yang diberikan sebagai parameter. Untuk atribut dengan nilai yang belum diatur, parameter 'unsetValue' yang ditentukan akan dikembalikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

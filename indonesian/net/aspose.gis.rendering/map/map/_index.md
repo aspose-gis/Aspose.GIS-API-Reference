@@ -1,36 +1,52 @@
 ---
-title: Map.Map
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map konstruktor. Membuat instance baru dariPeta kelas.
+title: "Map.Map"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor Map. Membuat instance baru dari kelas Map"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering/map/map/
 ---
-## Map constructor
+## Map(Measurement, Measurement) {#constructor_1}
 
-Membuat instance baru dari`Peta` kelas.
+Membuat instance baru dari kelas `Map`.
 
 ```csharp
 public Map(Measurement width, Measurement height)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| width | Measurement | Lebar peta. |
-| height | Measurement | Ketinggian peta. |
+| width | Pengukuran | Lebar peta. |
+| height | Pengukuran | Tinggi peta. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Satuan lebar atau tinggi adalahMapUnits . |
-| ArgumentOutOfRangeException | Lebar atau tinggi adalah negatif atau nol. |
+| ArgumentException | Satuan lebar atau tinggi adalah MapUnits. |
+| ArgumentOutOfRangeException | Lebar atau tinggi bernilai negatif atau nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Map() {#constructor}
+
+Membuat instance baru dari kelas `Map`.
+
+```csharp
+public Map()
+```
+
+### Lihat Juga
+
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

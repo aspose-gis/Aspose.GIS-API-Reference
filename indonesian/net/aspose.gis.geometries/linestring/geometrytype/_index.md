@@ -1,28 +1,28 @@
 ---
-title: LineString.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString Properti. Mendapatkan jenis geometri.
+title: "LineString.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineString. Mengambil tipe geometri"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/linestring/geometrytype/
 ---
 ## LineString.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

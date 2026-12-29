@@ -1,30 +1,30 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IAttributesConverter metode. Menyesuaikan aFeatureAttribute seperlunya untuk layer target.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IAttributesConverter. Menyesuaikan sebuah FeatureAttribute sesuai kebutuhan untuk lapisan target"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-Menyesuaikan a[`FeatureAttribute`](../../featureattribute/) seperlunya untuk layer target.
+Menyesuaikan sebuah [`FeatureAttribute`](../../featureattribute/) sesuai kebutuhan untuk lapisan target.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Salinan atribut dari lapisan sumber. |
-| actions | AttributesConverterActions | Menentukan tindakan opsional dengan atribut layer tujuan. Misalnya, memungkinkan kita mengecualikan atribut kita. |
+| atribut | FeatureAttribute | Salinan sebuah atribut dari lapisan sumber. |
+| aksi | AttributesConverterActions | Menentukan aksi opsional dengan atribut pada lapisan tujuan. Misalnya, memungkinkan kita mengecualikan atribut kita. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* ruang nama [Aspose.Gis](../../iattributesconverter/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

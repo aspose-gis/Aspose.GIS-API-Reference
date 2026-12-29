@@ -1,40 +1,40 @@
 ---
-title: Rule.CreateFilterRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Rule metode. Membuat aturan baru yang menerapkan simbol ke fitur setiap kali melewati filter.
+title: "Rule.CreateFilterRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Rule. Membuat aturan baru yang menerapkan simbolizer ke fitur setiap kali melewati filter"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.symbolizers/rule/createfilterrule/
 ---
 ## Rule.CreateFilterRule method
 
-Membuat aturan baru yang menerapkan simbol ke fitur setiap kali melewati filter.
+Membuat aturan baru yang menerapkan simbolizer pada fitur setiap kali melewati filter.
 
 ```csharp
 public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| filter | Func`2 | Menentukan kapan simbol harus digunakan. |
-| symbolizer | VectorSymbolizer | Simbol untuk diterapkan. |
+| filter | Func`2 | Menentukan kapan simbolizer harus digunakan. |
+| symbolizer | VectorSymbolizer | Symbolizer yang diterapkan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Objek Aturan Baru.
+Objek Rule Baru.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Filter adalah`null`. |
+| ArgumentNullException | Filter adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

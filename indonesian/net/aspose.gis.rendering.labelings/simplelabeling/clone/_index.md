@@ -1,27 +1,27 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling metode. Menggandakan instance ini.
+title: "SimpleLabeling.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SimpleLabeling. Mengkloning instance ini"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/clone/
 ---
 ## SimpleLabeling.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public SimpleLabeling Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Klon dari instance ini.
+Sebuah klon dari instance ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

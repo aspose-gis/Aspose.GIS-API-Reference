@@ -1,78 +1,78 @@
 ---
-title: CompoundCurve.CompoundCurve
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve konstruktor. Menginisialisasi instance baru dariCompoundCurve kelas.
+title: "CompoundCurve.CompoundCurve"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor CompoundCurve. Menginisialisasi instance baru dari kelas CompoundCurve."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-Menginisialisasi instance baru dari[`CompoundCurve`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Menginisialisasi instance baru dari[`CompoundCurve`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| curves | IEnumerable`1 | Koleksi kurva. |
+| kurva | IEnumerable`1 | Koleksi kurva. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen atau salah satu elemennya adalah`null`. |
-| ArgumentException | Setidaknya ada dua sistem referensi spasial not null yang tidak sama satu sama lain. |
+| ArgumentNullException | Argumen atau salah satu elemennya adalah `null`. |
+| ArgumentException | Ada setidaknya dua sistem referensi spasial yang tidak null dan tidak sama satu sama lain. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-Menginisialisasi instance baru dari[`CompoundCurve`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ICompoundCurve | Baris lain untuk menyalin data dari. |
+| lain | ICompoundCurve | Garis lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

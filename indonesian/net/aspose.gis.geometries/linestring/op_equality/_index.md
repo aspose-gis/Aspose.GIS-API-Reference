@@ -1,32 +1,32 @@
 ---
-title: LineString.op_Equality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString metode. Menerapkan operator .
+title: "LineString.op_Equality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LineString. Mengimplementasikan operator"
 type: docs
 weight: 190
 url: /id/net/aspose.gis.geometries/linestring/op_equality/
 ---
 ## LineString Equality operator
 
-Menerapkan operator ==.
+Mengimplementasikan operator ==.
 
 ```csharp
 public static bool operator ==(LineString a, LineString b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| a | LineString | Contoh A. |
-| b | LineString | Contoh B. |
+| a | LineString | Instansi A. |
+| b | LineString | Instansi B. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Hasil operator.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: LineString.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString Properti. Mendapat jumlah poin diLineString .
+title: "LineString.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineString. Mendapatkan jumlah titik dalam LineString"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/linestring/count/
 ---
 ## LineString.Count property
 
-Mendapat jumlah poin di[`LineString`](../) .
+Mendapatkan jumlah titik dalam [`LineString`](../).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

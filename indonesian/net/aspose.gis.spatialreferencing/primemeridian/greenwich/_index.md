@@ -1,7 +1,7 @@
 ---
-title: PrimeMeridian.Greenwich
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrimeMeridian Properti. Meridian Greenwich.
+title: "PrimeMeridian.Greenwich"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PrimeMeridian. Meridian Greenwich"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/primemeridian/greenwich/
@@ -14,10 +14,10 @@ Meridian Greenwich.
 public static PrimeMeridian Greenwich { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrimeMeridian](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

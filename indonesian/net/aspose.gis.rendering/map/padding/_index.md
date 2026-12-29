@@ -1,14 +1,14 @@
 ---
-title: Map.Padding
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map Properti. Menentukan padding untuk ditambahkan ke jangkauan.
+title: "Map.Padding"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Map. Menentukan padding yang ditambahkan ke extent"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-Menentukan padding untuk ditambahkan ke jangkauan.
+Menentukan padding untuk ditambahkan ke ekstensi.
 
 ```csharp
 public Measurement Padding { get; set; }
@@ -20,11 +20,11 @@ public Measurement Padding { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Nilai negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

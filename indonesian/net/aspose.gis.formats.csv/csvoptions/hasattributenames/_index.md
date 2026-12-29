@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.HasAttributeNames
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions Properti. Menentukan apakah ada baris header dengan nama atribut. Defaultnya adalahtrue .
+title: "CsvOptions.HasAttributeNames"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CsvOptions. Menentukan apakah baris header dengan nama atribut ada. Defaultnya true"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.formats.csv/csvoptions/hasattributenames/
 ---
 ## CsvOptions.HasAttributeNames property
 
-Menentukan apakah ada baris header dengan nama atribut. Defaultnya adalah`true` .
+Menentukan apakah baris header dengan nama atribut ada. Defaultnya adalah `true`.
 
 ```csharp
 public bool HasAttributeNames { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Dalam kasus`true` A[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) akan diberi nama sesuai dengan baris tajuk. Jika tidak maka akan diberi nama sebagai:`bidang_1, bidang_2, dll.`
+Jika `true`, sebuah [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) akan dinamai sesuai dengan baris header. Jika tidak, akan dinamai seperti: `field_1, field_2, etc.`
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

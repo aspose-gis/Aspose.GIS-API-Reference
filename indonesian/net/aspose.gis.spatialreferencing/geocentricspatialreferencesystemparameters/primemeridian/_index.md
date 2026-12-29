@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystemParameters Properti. Meridian utama SRS ini. Default adalahGreenwich .
+title: "GeocentricSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeocentricSpatialReferenceSystemParameters. Meridian utama dari SRS ini. Default adalah Greenwich"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/primemeridian/
 ---
 ## GeocentricSpatialReferenceSystemParameters.PrimeMeridian property
 
-Meridian utama SRS ini. Default adalah[`Greenwich`](../../primemeridian/greenwich/) .
+Meridian utama dari SRS ini. Default adalah [`Greenwich`](../../primemeridian/greenwich/).
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

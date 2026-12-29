@@ -1,107 +1,107 @@
 ---
-title: Extent.Contains
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent metode. Menentukan apakah jangkauan ini berisi koordinat yang ditentukan oleh argumen.
+title: "Extent.Contains"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Extent. Menentukan apakah ekstensi ini berisi koordinat yang didefinisikan oleh argumen"
 type: docs
 weight: 120
 url: /id/net/aspose.gis/extent/contains/
 ---
 ## Contains(double, double) {#contains_2}
 
-Menentukan apakah jangkauan ini berisi koordinat yang ditentukan oleh argumen.
+Menentukan apakah ekstensi ini berisi koordinat yang didefinisikan oleh argumen.
 
 ```csharp
 public bool Contains(double x, double y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | x | Double | X dari koordinat. |
 | y | Double | Y dari koordinat. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Nilai, menunjukkan apakah koordinat ada di dalam kotak pembatas.
+Nilai, yang menunjukkan apakah koordinat berada di dalam kotak pembatas.
 
-### Perkataan
+## Catatan
 
-Koordinat terletak di batas ini[`Extent`](../) are dianggap terkandung oleh ini[`Extent`](../) .
+Koordinat yang terletak pada batas dari [`Extent`](../) dianggap berada di dalam [`Extent`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(Extent) {#contains}
 
-Menentukan apakah sejauh ini berisi argumen.
+Menentukan apakah ekstensi ini berisi argumen.
 
 ```csharp
 public bool Contains(Extent extent)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| extent | Extent | Tingkat lain. |
+| extent | Extent | Extent lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Nilai, menunjukkan apakah luasan ini mengandung argumen.
+Nilai, yang menunjukkan apakah ekstensi ini mengandung argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) sejauh ini dan argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari extent ini dan argumen keduanya tidak `null` dan tidak sama satu sama lain. |
 
-### Perkataan
+## Catatan
 
-Koordinat terletak di batas ini[`Extent`](../) are dianggap terkandung oleh ini[`Extent`](../) . Untuk alasan ini, luasan yang sama dianggap mengandung satu sama lain.
+Koordinat yang terletak pada batas dari [`Extent`](../) dianggap berada di dalam [`Extent`](../). Karena alasan ini, ekstensi yang sama dianggap mengandung satu sama lain.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(IGeometry) {#contains_1}
 
-Menentukan apakah sejauh ini berisi argumen.
+Menentukan apakah ekstensi ini berisi argumen.
 
 ```csharp
 public bool Contains(IGeometry geometry)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri untuk menguji penahanan. |
+| geometri | IGeometry | Geometri untuk menguji keberadaan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Nilai, menunjukkan apakah luasan ini mengandung argumen.
+Nilai, yang menunjukkan apakah ekstensi ini mengandung argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) sejauh ini dan argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari extent ini dan argumen keduanya tidak `null` dan tidak sama satu sama lain. |
 
-### Perkataan
+## Catatan
 
-Koordinat terletak di batas ini[`Extent`](../) are dianggap terkandung oleh ini[`Extent`](../) .
+Koordinat yang terletak pada batas dari [`Extent`](../) dianggap berada di dalam [`Extent`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

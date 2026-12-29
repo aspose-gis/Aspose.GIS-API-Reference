@@ -1,9 +1,9 @@
 ---
-title: Enum KmlColorModes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlColorModes enum. Menentukan mode warna untuk elemen grafis.
+title: "Enum KmlColorModes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlColorModes. Menentukan mode warna untuk elemen grafis"
 type: docs
-weight: 440
+weight: 2080
 url: /id/net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 ## KmlColorModes enumeration
@@ -16,14 +16,14 @@ public enum KmlColorModes
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Normal | `0` | Menentukan nilai warna tunggal. |
 | Random | `1` | Menentukan untuk menggunakan nilai warna acak. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

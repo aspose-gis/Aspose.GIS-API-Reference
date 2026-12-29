@@ -1,14 +1,14 @@
 ---
-title: Enum GeometryDimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.GeometryDimension enum. Dimensi topologi aGeometry .
+title: "Enum GeometryDimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Geometries.GeometryDimension. Dimensi topologis dari sebuah Geometry"
 type: docs
-weight: 940
+weight: 2720
 url: /id/net/aspose.gis.geometries/geometrydimension/
 ---
 ## GeometryDimension enumeration
 
-Dimensi topologi a[`Geometry`](../geometry/) .
+Dimensi topologis dari sebuah [`Geometry`](../geometry/).
 
 ```csharp
 public enum GeometryDimension
@@ -16,15 +16,15 @@ public enum GeometryDimension
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Point | `0` | 0 dimensi (titik). |
-| Line | `1` | 1 dimensi (garis). |
-| Surface | `2` | 2 dimensi (permukaan). |
+| Point | `0` | 0-dimensi (sebuah titik). |
+| Line | `1` | 1-dimensi (sebuah garis). |
+| Surface | `2` | 2-dimensi (sebuah permukaan). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

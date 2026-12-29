@@ -1,7 +1,7 @@
 ---
-title: RasterMapResampling.RasterMapResampling
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterMapResampling konstruktor. Konstruktor default.
+title: "RasterMapResampling.RasterMapResampling"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor RasterMapResampling. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering/rastermapresampling/rastermapresampling/
@@ -14,10 +14,10 @@ Konstruktor default.
 public RasterMapResampling()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterMapResampling](../)
-* ruang nama [Aspose.Gis.Rendering](../../rastermapresampling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermapresampling/)
+* assembly [Aspose.GIS](../../../)
 
 

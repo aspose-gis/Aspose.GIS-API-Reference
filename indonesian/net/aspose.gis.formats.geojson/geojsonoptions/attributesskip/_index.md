@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.AttributesSkip
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. mengontrol terjemahan atribut ya  lewati semua atribut
+title: "GeoJsonOptions.AttributesSkip"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions properti. mengontrol terjemahan atribut ya lewati semua atribut"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/attributesskip/
@@ -14,10 +14,10 @@ mengontrol terjemahan atribut: ya - lewati semua atribut
 public bool AttributesSkip { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

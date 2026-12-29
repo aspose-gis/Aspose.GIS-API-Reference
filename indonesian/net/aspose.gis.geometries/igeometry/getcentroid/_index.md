@@ -1,28 +1,28 @@
 ---
-title: IGeometry.GetCentroid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menghitung pusat massa geometri ini.
+title: "IGeometry.GetCentroid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menghitung centroid dari geometri ini"
 type: docs
 weight: 210
 url: /id/net/aspose.gis.geometries/igeometry/getcentroid/
 ---
 ## IGeometry.GetCentroid method
 
-Menghitung pusat massa geometri ini.
+Menghitung centroid geometri ini.
 
 ```csharp
 public IPoint GetCentroid()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Pusat massa geometri ini. Jika geometri ini kosong, titik kosong dikembalikan. Centroid sama dengan centroid dari geometri dimensi tertinggi dalam geometri ini (misalnya jika titik dan garis terdapat dalam geometri, hanya garis yang berkontribusi pada centroid).
+Centroid dari geometri ini. Jika geometri ini kosong, sebuah titik kosong dikembalikan. Centroid sama dengan centroid dari geometri dengan dimensi tertinggi dalam geometri ini (misalnya jika titik dan garis keduanya terdapat dalam geometri, hanya garis yang berkontribusi pada centroid).
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: IPolygon.GetInteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPolygon metode. Mendapat cincin interior dengan indeksnya.
+title: "IPolygon.GetInteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IPolygon. Mendapatkan cincin interior berdasarkan indeksnya"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/ipolygon/getinteriorring/
 ---
 ## IPolygon.GetInteriorRing method
 
-Mendapat cincin interior dengan indeksnya.
+Mendapatkan cincin dalam berdasarkan indeksnya.
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks. |
+| indeks | Int32 | Indeks. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Cincin bagian dalam.
+Cincin interior.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

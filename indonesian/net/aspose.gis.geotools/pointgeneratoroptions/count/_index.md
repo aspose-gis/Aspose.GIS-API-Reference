@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PointGeneratorOptions Properti. Jumlah poin yang akan dibuat.
+title: "PointGeneratorOptions.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PointGeneratorOptions. Jumlah titik untuk dibuat"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geotools/pointgeneratoroptions/count/
 ---
 ## PointGeneratorOptions.Count property
 
-Jumlah poin yang akan dibuat.
+Jumlah titik yang akan dibuat.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PointGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

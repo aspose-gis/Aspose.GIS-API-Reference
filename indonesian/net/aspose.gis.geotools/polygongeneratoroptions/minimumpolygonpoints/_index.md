@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.MinimumPolygonPoints
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PolygonGeneratorOptions Properti. Panjang minimum poligon yang dihasilkan.
+title: "PolygonGeneratorOptions.MinimumPolygonPoints"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PolygonGeneratorOptions. Panjang minimum dari poligon yang dihasilkan"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/
@@ -14,10 +14,10 @@ Panjang minimum poligon yang dihasilkan.
 public int MinimumPolygonPoints { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolygonGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

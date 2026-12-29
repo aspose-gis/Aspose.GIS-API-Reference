@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.EnsureValidCoordinatesRange
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbOptions Properti. Apakah koordinat harus dalam rentang yang valid.
+title: "FileGdbOptions.EnsureValidCoordinatesRange"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbOptions. Apakah koordinat harus berada dalam rentang yang valid"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesrange/
 ---
 ## FileGdbOptions.EnsureValidCoordinatesRange property
 
-Apakah koordinat harus dalam rentang yang valid.
+Apakah koordinat harus berada dalam rentang yang valid.
 
 ```csharp
 public bool EnsureValidCoordinatesRange { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan. Jika diatur ke`true` pengecualian akan dilemparkan saat mencoba menulis koordinat dengan values di luar rentang yang valid. Jika disetel ke`false` koordinat tersebut akan ditulis secara diam-diam. Rentang yang valid ditentukan oleh[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) . Mengacu pada[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) dokumentasi untuk membaca tentang bagaimana rentang yang valid ditentukan dari grid presisi koordinat. Defaultnya adalah`false` .
+Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan serta penyuntingan. Jika diatur ke `true` pengecualian akan dilempar saat mencoba menulis koordinat dengan nilai di luar rentang yang valid. Jika diatur ke `false` koordinat tersebut akan ditulis secara diam-diam. Rentang valid didefinisikan oleh [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/). Lihat dokumentasi [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) untuk mempelajari bagaimana rentang valid ditentukan dari grid presisi koordinat. Defaultnya adalah `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbOptions](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

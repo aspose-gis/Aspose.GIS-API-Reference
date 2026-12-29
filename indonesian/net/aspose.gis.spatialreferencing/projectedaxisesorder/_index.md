@@ -1,9 +1,9 @@
 ---
-title: Enum ProjectedAxisesOrder
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder enum. Mewakili urutan sumbu dalam SRS geografis.
+title: "Enum ProjectedAxisesOrder"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder. Mewakili urutan sumbu dalam SRS geografis"
 type: docs
-weight: 2210
+weight: 4660
 url: /id/net/aspose.gis.spatialreferencing/projectedaxisesorder/
 ---
 ## ProjectedAxisesOrder enumeration
@@ -16,15 +16,15 @@ public enum ProjectedAxisesOrder
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Invalid | `-1` | SRS yang diproyeksikan tidak valid dan urutan sumbu tidak dapat ditentukan. |
-| XY | `0` | Urutannya adalah (X, Y). (X horizontal (Timur, Barat), Y vertikal (Utara, Selatan)). |
-| YX | `1` | Urutannya adalah (Y, X). (X adalah sumbu horizontal (Timur, Barat), Y adalah sumbu vertikal (Utara, Selatan)). |
+| Invalid | `-1` | SRS terproyeksi tidak valid dan urutan sumbu tidak dapat ditentukan. |
+| XY | `0` | Urutan adalah (X, Y). (X adalah horizontal (Timur, Barat), Y adalah vertikal (Utara, Selatan)). |
+| YX | `1` | Urutan adalah (Y, X). (X adalah sumbu horizontal (Timur, Barat), Y adalah sumbu vertikal (Utara, Selatan)). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

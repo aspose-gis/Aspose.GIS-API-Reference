@@ -1,14 +1,14 @@
 ---
-title: Enum LineLabelAlignment
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Labelings.LineLabelAlignment enum. Menentukan bagaimana label sejajar dengan garis.
+title: "Enum LineLabelAlignment"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelAlignment enum. Menentukan bagaimana label disejajarkan dengan garis."
 type: docs
-weight: 1640
+weight: 4090
 url: /id/net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 ## LineLabelAlignment enumeration
 
-Menentukan bagaimana label sejajar dengan garis.
+Menentukan bagaimana label disejajarkan dengan garis.
 
 ```csharp
 public enum LineLabelAlignment
@@ -16,15 +16,15 @@ public enum LineLabelAlignment
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Horizontal | `0` | Tidak ada perataan. Labelnya horizontal. |
-| Parallel | `1` | Label sejajar dengan garis. |
+| Horizontal | `0` | Tidak ada penyelarasan. Label berada secara horizontal. |
+| Parallel | `1` | Label berada paralel dengan garis. |
 | Curved | `2` | Label mengikuti bentuk garis. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

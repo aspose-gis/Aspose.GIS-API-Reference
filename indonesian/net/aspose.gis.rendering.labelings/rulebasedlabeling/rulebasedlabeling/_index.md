@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedLabeling konstruktor. Konstruktor default.
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor RuleBasedLabeling. Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
@@ -14,10 +14,10 @@ Konstruktor default.
 public RuleBasedLabeling()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RuleBasedLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

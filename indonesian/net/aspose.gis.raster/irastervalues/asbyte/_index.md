@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.AsByte
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterValues metode. Mengubah data pita yang ditentukan menjadi abyte nilai.
+title: "IRasterValues.AsByte"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IRasterValues. Mengonversi data band yang ditentukan menjadi nilai byte"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.raster/irastervalues/asbyte/
 ---
 ## IRasterValues.AsByte method
 
-Mengubah data pita yang ditentukan menjadi a`byte` nilai.
+Mengonversi data pita yang ditentukan menjadi nilai `byte`.
 
 ```csharp
 public byte AsByte(int bandIndex = 0)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | bandIndex | Int32 | Indeks band. Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai yang dikonversi.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../)
-* ruang nama [Aspose.Gis.Raster](../../irastervalues/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

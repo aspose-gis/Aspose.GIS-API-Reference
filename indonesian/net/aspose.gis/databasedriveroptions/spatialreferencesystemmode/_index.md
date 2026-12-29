@@ -1,28 +1,28 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DatabaseDriverOptions Properti. Menentukan bagaimana SRS geometri yang tidak diketahui untuk database harus ditangani saat ditambahkan ke lapisan. Nilai defaultnya adalahThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DatabaseDriverOptions. Menentukan bagaimana SRS geometri yang tidak diketahui untuk basis data harus ditangani ketika mereka ditambahkan ke lapisan. Nilai default adalah ThrowException"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-Menentukan bagaimana SRS geometri yang tidak diketahui untuk database harus ditangani saat ditambahkan ke lapisan. Nilai defaultnya adalahThrowException .
+Menentukan bagaimana SRS geometris yang tidak diketahui untuk basis data harus ditangani ketika ditambahkan ke lapisan. Nilai default adalah ThrowException.
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
 Ini adalah opsi pembuatan - tidak memengaruhi pembukaan.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* ruang nama [Aspose.Gis](../../databasedriveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

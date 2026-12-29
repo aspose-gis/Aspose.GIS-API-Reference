@@ -1,27 +1,27 @@
 ---
-title: Geometry.GetBuffer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menghitung daerah penyangga di sekitar geometri ini.
+title: "Geometry.GetBuffer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menghitung wilayah buffer di sekitar geometri ini"
 type: docs
 weight: 210
 url: /id/net/aspose.gis.geometries/geometry/getbuffer/
 ---
 ## Geometry.GetBuffer method
 
-Menghitung daerah penyangga di sekitar geometri ini.
+Menghitung wilayah buffer di sekitar geometri ini.
 
 ```csharp
 public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| distance | Double | Lebar daerah penyangga. |
-| quadrantSegments | Int32 | Jumlah segmen yang digunakan untuk memperkirakan kelengkungan 90 derajat. Semakin besar angka ini, semakin baik perkiraan kurva yang dihasilkan. Standarnya adalah 30. |
+| jarak | Double | Lebar wilayah buffer. |
+| quadrantSegments | Int32 | Jumlah segmen yang digunakan untuk mendekati kelengkungan 90 derajat. Semakin besar angka ini, semakin baik pendekatan kurva yang dihasilkan. Nilai default adalah 30. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang merepresentasikan semua titik yang berada dalam jarak tertentu dari geometri ini. Jenis hasilnya adalah salah satu[`Null`](../null/) ,[`IPolygon`](../../ipolygon/) atau[`IMultiPolygon`](../../imultipolygon/) .
+Geometri yang mewakili semua titik yang berada dalam jarak tertentu dari geometri ini. Jenis hasilnya dapat berupa [`Null`](../null/), [`IPolygon`](../../ipolygon/) atau [`IMultiPolygon`](../../imultipolygon/).
 
 ### Pengecualian
 
@@ -30,11 +30,11 @@ Geometri yang merepresentasikan semua titik yang berada dalam jarak tertentu dar
 | InvalidOperationException | Geometri ini tidak valid sehingga operasi tidak dapat diselesaikan. |
 | ArgumentOutOfRangeException | Segmen kuadran kurang dari atau sama dengan 0. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

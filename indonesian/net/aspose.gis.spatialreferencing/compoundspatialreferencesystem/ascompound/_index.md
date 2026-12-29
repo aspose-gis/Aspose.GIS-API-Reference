@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundSpatialReferenceSystem Properti. Kembalikan ini.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CompoundSpatialReferenceSystem properti. Mengembalikan ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
@@ -14,10 +14,10 @@ Kembalikan ini.
 public override CompoundSpatialReferenceSystem AsCompound { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: ICurve.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICurve metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "ICurve.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode ICurve. Mendapatkan salinan yang dapat diedit dari geometri ini"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/icurve/toeditable/
 ---
 ## ICurve.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public Curve ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Curve](../../curve/)
 * interface [ICurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../icurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

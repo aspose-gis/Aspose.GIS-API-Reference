@@ -1,37 +1,37 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Membuat sebuahAbstractPath yang mewakili lokasi di sistem file lokal.
+title: "AbstractPath.FromLocalPath"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Membuat sebuah AbstractPath yang mewakili lokasi pada sistem berkas lokal"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-Membuat sebuah[`AbstractPath`](../) yang mewakili lokasi di sistem file lokal.
+Membuat sebuah [`AbstractPath`](../) yang mewakili lokasi pada sistem berkas lokal.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur pada sistem file lokal, seperti`"C:\\file.shp"` atau`"D:\\direktori\\"`. |
+| jalur | String | Sebuah jalur pada sistem berkas lokal, seperti `"C:\\file.shp"` atau `"D:\\directory\\"`. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-An[`AbstractPath`](../) yang mewakili lokasi yang ditentukan oleh*path* .
+Sebuah [`AbstractPath`](../) yang mewakili lokasi yang didefinisikan oleh *path*.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

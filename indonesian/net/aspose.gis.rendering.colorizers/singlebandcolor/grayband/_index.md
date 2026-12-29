@@ -1,24 +1,24 @@
 ---
-title: SingleBandColor.GrayBand
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SingleBandColor Properti. Menentukan komponen abuabu untuk raster kita.
+title: "SingleBandColor.GrayBand"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SingleBandColor. Menentukan komponen abu-abu untuk raster kami"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
 ---
 ## SingleBandColor.GrayBand property
 
-Menentukan komponen abu-abu untuk raster kita.
+Menentukan komponen abu-abu untuk raster kami.
 
 ```csharp
 public BandColor GrayBand { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BandColor](../../bandcolor/)
 * class [SingleBandColor](../)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

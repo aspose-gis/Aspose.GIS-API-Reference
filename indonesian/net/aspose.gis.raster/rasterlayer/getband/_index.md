@@ -1,36 +1,36 @@
 ---
-title: RasterLayer.GetBand
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Mendapat band dengan indeks yang ditentukan.
+title: "RasterLayer.GetBand"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterLayer. Mendapatkan band berdasarkan indeks yang ditentukan"
 type: docs
 weight: 130
 url: /id/net/aspose.gis.raster/rasterlayer/getband/
 ---
 ## RasterLayer.GetBand method
 
-Mendapat band dengan indeks yang ditentukan.
+Mendapatkan pita berdasarkan indeks yang ditentukan.
 
 ```csharp
 public abstract IRasterBand GetBand(int index = 0)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Nomor pita mulai dari 0 dan pita dianggap 0 jika tidak ditentukan. |
+| indeks | Int32 | Nomor band dimulai dari 0 dan band diasumsikan 0 jika tidak ditentukan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengembalikan data meta dasar tentang band raster.
+Mengembalikan metadata dasar tentang band raster.
 
-### Perkataan
+## Catatan
 
-Jika raster tidak berisi pita maka kesalahan terjadi.
+Jika raster tidak memiliki band maka kesalahan akan dilempar.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

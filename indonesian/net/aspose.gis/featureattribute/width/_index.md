@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapat atau menetapkan lebar representasi karakter maksimum yang diizinkan dari atribut.
+title: "FeatureAttribute.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute properti. Mendapatkan atau mengatur lebar maksimum yang diizinkan untuk representasi karakter dari atribut"
 type: docs
-weight: 100
+weight: 110
 url: /id/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
 
-Mendapat atau menetapkan lebar representasi karakter maksimum yang diizinkan dari atribut.
+Mendapatkan atau mengatur lebar maksimum yang diizinkan untuk representasi karakter dari atribut.
 
 ```csharp
 public int? Width { get; set; }
@@ -20,10 +20,10 @@ public int? Width { get; set; }
 | --- | --- |
 | InvalidOperationException | Atribut terkunci. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

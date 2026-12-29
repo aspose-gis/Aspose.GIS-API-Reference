@@ -1,7 +1,7 @@
 ---
-title: RasterMapLayer.Dispose
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterMapLayer metode. Membuang sumber daya.
+title: "RasterMapLayer.Dispose"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterMapLayer. Membebaskan sumber daya"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering/rastermaplayer/dispose/
@@ -14,10 +14,10 @@ Membuang sumber daya.
 public override void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterMapLayer](../)
-* ruang nama [Aspose.Gis.Rendering](../../rastermaplayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,26 +1,26 @@
 ---
-title: GeoConvert.ParsePointText
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoConvert metode. Mengonversi string yang berisi koordinat ke objek IPoint.
+title: "GeoConvert.ParsePointText"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeoConvert. Mengonversi string yang berisi koordinat menjadi objek IPoint"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/geoconvert/parsepointtext/
 ---
 ## GeoConvert.ParsePointText method
 
-Mengonversi string yang berisi koordinat ke objek IPoint.
+Mengonversi string yang berisi koordinat menjadi objek IPoint.
 
 ```csharp
 public static IPoint ParsePointText(string text)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| text | String | String yang berisi koordinat untuk dikonversi. String harus berisi koordinat lintang dan bujur. Koordinat harus dipisahkan dengan spasi putih, koma, atau titik koma. |
+| teks | String | String yang berisi koordinat untuk dikonversi. String harus berisi baik koordinat lintang maupun bujur. Koordinat harus dipisahkan oleh spasi, koma, atau titik koma. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Objek IPoint dengan koordinat yang setara dengan string input.
+Objek IPoint dengan koordinat yang setara dengan string masukan.
 
 ### Pengecualian
 
@@ -28,15 +28,15 @@ Objek IPoint dengan koordinat yang setara dengan string input.
 | --- | --- |
 | [GisException](../../gisexception/) |  |
 
-### Perkataan
+## Catatan
 
-Contoh: "80° 151°", "74°50,82', 172°08,21'", "80°;151°", "2CMB", "2CMB6682893142", "2C MB 66828 93142", "WMAQ12405535".
+Contoh: "80° 151°", "74°50.82', 172°08.21'", "80°;151°", "2CMB", "2CMB6682893142", "2C MB 66828 93142", "WMAQ12405535".
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [GeoConvert](../)
-* ruang nama [Aspose.Gis](../../geoconvert/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

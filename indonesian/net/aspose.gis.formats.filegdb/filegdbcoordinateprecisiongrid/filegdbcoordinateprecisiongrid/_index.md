@@ -1,7 +1,7 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbCoordinatePrecisionGrid konstruktor. Konstruktor default.
+title: "FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor FileGdbCoordinatePrecisionGrid. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbcoordinateprecisiongrid/
@@ -14,10 +14,10 @@ Konstruktor default.
 public FileGdbCoordinatePrecisionGrid()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

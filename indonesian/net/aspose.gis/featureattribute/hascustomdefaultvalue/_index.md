@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapat nilai yang menunjukkan apakah nilai default yang ditentukan sebelumnya untuk atribut ini diganti dengan nilai khusus.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute properti. Mendapatkan nilai yang menunjukkan apakah nilai default yang telah ditentukan untuk atribut ini telah ditimpa dengan nilai khusus"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Mendapat nilai yang menunjukkan apakah nilai default yang ditentukan sebelumnya untuk atribut ini diganti dengan nilai khusus.
+Mendapatkan nilai yang menunjukkan apakah nilai default yang telah ditentukan untuk atribut ini telah ditimpa dengan nilai khusus.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`BENAR` jika instance ini memiliki nilai default khusus; jika tidak,`PALSU` .
+`true` jika instance ini memiliki nilai default khusus; sebaliknya, `false`.
 
-### Perkataan
+## Catatan
 
-KecualiObject) disebut, nilai properti ini adalah`PALSU` .
+Kecuali Object) dipanggil, nilai properti ini adalah `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

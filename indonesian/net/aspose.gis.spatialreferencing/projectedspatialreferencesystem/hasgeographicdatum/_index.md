@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystem Properti. Mengembalikan nilai true karena SRS yang diproyeksikan selalu memiliki meridian prima.
+title: "ProjectedSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "ProjectedSpatialReferenceSystem property. Mengembalikan true karena SRS terproyeksi selalu memiliki meridian utama."
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/
 ---
 ## ProjectedSpatialReferenceSystem.HasGeographicDatum property
 
-Mengembalikan nilai true, karena SRS yang diproyeksikan selalu memiliki meridian prima.
+Mengembalikan true, karena projected SRS selalu memiliki meridian utama.
 
 ```csharp
 public bool HasGeographicDatum { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ProjectedSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

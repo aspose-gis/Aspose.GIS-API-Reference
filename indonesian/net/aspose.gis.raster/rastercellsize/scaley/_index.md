@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.ScaleY
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterCellSize Properti. Mendapat atau menyetel komponen y dari tinggi piksel skala y biasanya negatif.
+title: "RasterCellSize.ScaleY"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterCellSize. Mendapatkan atau mengatur komponen y dari tinggi piksel yscale yang biasanya negatif"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.raster/rastercellsize/scaley/
 ---
 ## RasterCellSize.ScaleY property
 
-Mendapat atau menyetel komponen y dari tinggi piksel (skala y), biasanya negatif.
+Mendapatkan atau mengatur komponen y dari tinggi piksel (skala-y), biasanya negatif.
 
 ```csharp
 public double ScaleY { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterCellSize](../)
-* ruang nama [Aspose.Gis.Raster](../../rastercellsize/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

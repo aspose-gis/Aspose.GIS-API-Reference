@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegmentsDistance
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DriverOptions Properti. Menentukan jarak untukSimplifySegments . Default ke0 .
+title: "DriverOptions.SimplifySegmentsDistance"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DriverOptions. Menentukan jarak untuk SimplifySegments. Nilai defaultnya 0"
 type: docs
 weight: 80
 url: /id/net/aspose.gis/driveroptions/simplifysegmentsdistance/
 ---
 ## DriverOptions.SimplifySegmentsDistance property
 
-Menentukan jarak untuk[`SimplifySegments`](../simplifysegments/) . Default ke`0` .
+Menentukan jarak untuk [`SimplifySegments`](../simplifysegments/). Nilai defaultnya `0`.
 
 ```csharp
 public double SimplifySegmentsDistance { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Tidak berpengaruh jika[`SimplifySegments`](../simplifysegments/) salah.
+Tidak berpengaruh jika [`SimplifySegments`](../simplifysegments/) bernilai false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [DriverOptions](../)
-* ruang nama [Aspose.Gis](../../driveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

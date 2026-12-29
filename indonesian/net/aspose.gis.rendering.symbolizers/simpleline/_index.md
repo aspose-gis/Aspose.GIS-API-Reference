@@ -1,14 +1,14 @@
 ---
-title: Class SimpleLine
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.SimpleLine kelas. Simbol garis sederhana.
+title: "Kelas SimpleLine"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Symbolizers.SimpleLine. Simbolizer garis sederhana"
 type: docs
-weight: 1950
+weight: 4400
 url: /id/net/aspose.gis.rendering.symbolizers/simpleline/
 ---
 ## SimpleLine class
 
-Simbol garis sederhana.
+Simbolizer garis sederhana.
 
 ```csharp
 public class SimpleLine : VectorSymbolizer
@@ -16,35 +16,35 @@ public class SimpleLine : VectorSymbolizer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [SimpleLine](simpleline/#constructor)() | Membuat instance baru. |
-| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Menginisialisasi instance baru dari`SimpleLine` kelas. |
+| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Menginisialisasi instance baru dari kelas `SimpleLine`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CapStyle](../../aspose.gis.rendering.symbolizers/simpleline/capstyle/) { get; set; } | Menentukan bagaimana garis dirender di ujungnya. |
+| [CapStyle](../../aspose.gis.rendering.symbolizers/simpleline/capstyle/) { get; set; } | Menentukan bagaimana garis dirender pada ujungnya. |
 | [Color](../../aspose.gis.rendering.symbolizers/simpleline/color/) { get; set; } | Menentukan warna dan transparansi yang diberikan pada garis. |
-| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Menentukan jarak dari awal garis ke awal pola garis putus-putus. |
-| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Menentukan larik jarak yang menentukan panjang garis putus-putus dan spasi dalam garis putus-putus. |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur. |
-| [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Menentukan bagaimana garis dirender pada persimpangan segmen garis. |
-| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Menentukan offset dari garis asli. Untuk jarak positif, offset akan berada di sisi kiri baris masukan (relatif terhadap arah garis). Untuk jarak negatif, offset akan berada di sisi kanan. |
+| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Menentukan jarak dari awal garis ke permulaan pola dash. |
+| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender fitur. |
+| [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Menentukan bagaimana garis dirender pada perpotongan segmen garis. |
+| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Menentukan offset dari garis asli. Untuk jarak positif, offset akan berada di sisi kiri garis input (relatif terhadap arah garis). Untuk jarak negatif, offset akan berada di sisi kanan. |
 | [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Menentukan bagaimana garis simbol harus digambar. |
 | [Width](../../aspose.gis.rendering.symbolizers/simpleline/width/) { get; set; } | Menentukan lebar garis. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simpleline/clone/)() | Menggandakan instance ini. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simpleline/clone/)() | Mengkloning instance ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

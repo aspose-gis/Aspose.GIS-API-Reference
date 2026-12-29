@@ -1,64 +1,64 @@
 ---
-title: GisException.GisException
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GisException konstruktor. Menginisialisasi instance baru dariGisException kelas.
+title: "GisException.GisException"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GisException. Menginisialisasi instance baru dari kelas GisException."
 type: docs
 weight: 10
 url: /id/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Menginisialisasi instance baru dari[`GisException`](../) kelas.
+Menginisialisasi instance baru dari kelas [`GisException`](../).
 
 ```csharp
 public GisException()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GisException](../)
-* ruang nama [Aspose.Gis](../../gisexception/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Menginisialisasi instance baru dari[`GisException`](../) kelas.
+Menginisialisasi instance baru dari kelas [`GisException`](../).
 
 ```csharp
 public GisException(string message)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | message | String | Pesan yang menjelaskan kesalahan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GisException](../)
-* ruang nama [Aspose.Gis](../../gisexception/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Menginisialisasi instance baru dari[`GisException`](../) kelas.
+Menginisialisasi instance baru dari kelas [`GisException`](../).
 
 ```csharp
 public GisException(string message, Exception inner)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | message | String | Pesan yang menjelaskan kesalahan. |
-| inner | Exception | Pengecualian yang menyebabkan pengecualian saat ini. |
+| inner | Pengecualian | Pengecualian yang menjadi penyebab pengecualian saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GisException](../)
-* ruang nama [Aspose.Gis](../../gisexception/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

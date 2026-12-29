@@ -1,34 +1,34 @@
 ---
-title: RuleBasedSymbolizer.AddElseRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedSymbolizer metode. Menambahkan simbol yang akan diterapkan pada fitur yang tidak cocok dengan aturan pemfilteran.
+title: "RuleBasedSymbolizer.AddElseRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RuleBasedSymbolizer. Menambahkan simbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan mana pun"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/
 ---
 ## RuleBasedSymbolizer.AddElseRule method
 
-Menambahkan simbol yang akan diterapkan pada fitur yang tidak cocok dengan aturan pemfilteran.
+Menambahkan symbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan apa pun.
 
 ```csharp
 public void AddElseRule(VectorSymbolizer symbolizer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Sebuah simbol. |
+| symbolizer | VectorSymbolizer | Sebuah simbolizer. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
+| ArgumentNullException | Argumen adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

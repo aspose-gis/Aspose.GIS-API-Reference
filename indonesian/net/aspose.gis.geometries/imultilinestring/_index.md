@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiLineString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.IMultiLineString antarmuka. AMultiLineString adalah satu dimensiGeometryCollection yang elemennya adalahLineString s.
+title: "Antarmuka IMultiLineString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.IMultiLineString. MultiLineString adalah GeometryCollection satu dimensi yang elemennya adalah LineString"
 type: docs
-weight: 1050
+weight: 2830
 url: /id/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-A[`MultiLineString`](../multilinestring/) adalah satu dimensi[`GeometryCollection`](../geometrycollection/) yang elemennya adalah[`LineString`](../linestring/) s.
+Sebuah [`MultiLineString`](../multilinestring/) adalah [`GeometryCollection`](../geometrycollection/) satu dimensi yang elemennya adalah [`LineString`](../linestring/)s.
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
@@ -16,14 +16,14 @@ public interface IMultiLineString : IMultiCurve
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IMultiCurve](../imulticurve/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

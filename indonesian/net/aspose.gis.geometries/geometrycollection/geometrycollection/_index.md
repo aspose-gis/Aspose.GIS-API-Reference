@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection konstruktor. Menginisialisasi instance baru dariGeometryCollection kelas.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GeometryCollection. Menginisialisasi sebuah instance baru dari kelas GeometryCollection"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-Menginisialisasi instance baru dari[`GeometryCollection`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`GeometryCollection`](../).
 
 ```csharp
 public GeometryCollection()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

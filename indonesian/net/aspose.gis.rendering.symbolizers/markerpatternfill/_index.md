@@ -1,14 +1,14 @@
 ---
-title: Class MarkerPatternFill
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MarkerPatternFill kelas. Simbol isian pola penanda.
+title: "Kelas MarkerPatternFill"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerPatternFill kelas. Symbolizer pengisian pola penanda"
 type: docs
-weight: 1860
+weight: 4310
 url: /id/net/aspose.gis.rendering.symbolizers/markerpatternfill/
 ---
 ## MarkerPatternFill class
 
-Simbol isian pola penanda.
+Simbolizer pola isi penanda.
 
 ```csharp
 public class MarkerPatternFill : VectorSymbolizer
@@ -16,26 +16,26 @@ public class MarkerPatternFill : VectorSymbolizer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MarkerPatternFill](markerpatternfill/#constructor)() | Menginisialisasi instance baru dari`MarkerPatternFill` kelas. |
-| [MarkerPatternFill](markerpatternfill/#constructor_1)(MarkerPatternFill) | Menginisialisasi instance baru dari`MarkerPatternFill` kelas. |
+| [MarkerPatternFill](markerpatternfill/#constructor)() | Menginisialisasi instance baru dari kelas `MarkerPatternFill`. |
+| [MarkerPatternFill](markerpatternfill/#constructor_1)(MarkerPatternFill) | Menginisialisasi instance baru dari kelas `MarkerPatternFill`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/markerpatternfill/featurebasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur. |
-| [HorizontalDisplacement](../../aspose.gis.rendering.symbolizers/markerpatternfill/horizontaldisplacement/) { get; set; } | Menentukan offset horizontal untuk penanda dalam garis horizontal genap. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/markerpatternfill/featurebasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender fitur. |
+| [HorizontalDisplacement](../../aspose.gis.rendering.symbolizers/markerpatternfill/horizontaldisplacement/) { get; set; } | Menentukan offset horizontal untuk penanda pada baris horizontal genap. |
 | [HorizontalInterval](../../aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterval/) { get; set; } | Menentukan interval horizontal antara penanda. |
-| [Marker](../../aspose.gis.rendering.symbolizers/markerpatternfill/marker/) { get; set; } | Menentukan simbol penanda untuk diisi. |
-| [VerticalDisplacement](../../aspose.gis.rendering.symbolizers/markerpatternfill/verticaldisplacement/) { get; set; } | Menentukan offset vertikal untuk penanda dalam garis vertikal genap. |
+| [Marker](../../aspose.gis.rendering.symbolizers/markerpatternfill/marker/) { get; set; } | Menentukan symbolizer penanda untuk pengisian. |
+| [VerticalDisplacement](../../aspose.gis.rendering.symbolizers/markerpatternfill/verticaldisplacement/) { get; set; } | Menentukan offset vertikal untuk penanda pada baris vertikal genap. |
 | [VerticalInterval](../../aspose.gis.rendering.symbolizers/markerpatternfill/verticalinterval/) { get; set; } | Menentukan interval vertikal antara penanda. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

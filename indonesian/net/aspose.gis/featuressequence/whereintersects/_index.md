@@ -1,81 +1,81 @@
 ---
-title: FeaturesSequence.WhereIntersects
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memfilter fitur berdasarkan penyatuan semua geometri dalam urutan fitur lainnya.
+title: "FeaturesSequence.WhereIntersects"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lain"
 type: docs
 weight: 100
 url: /id/net/aspose.gis/featuressequence/whereintersects/
 ---
 ## WhereIntersects(FeaturesSequence) {#whereintersects_1}
 
-Memfilter fitur berdasarkan penyatuan semua geometri dalam urutan fitur lainnya.
+Menyaring fitur berdasarkan gabungan semua geometri dalam urutan fitur lain.
 
 ```csharp
 public FeaturesSequence WhereIntersects(FeaturesSequence sequence)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| sequence | FeaturesSequence | Urutan fitur lainnya. |
+| urutan | FeaturesSequence | Urutan fitur lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur yang bersinggungan dengan penyatuan semua geometri dalam urutan fitur lainnya.
+Fitur yang berpotongan dengan gabungan semua geometri dalam urutan fitur lain.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(IGeometry) {#whereintersects_2}
 
-Memfilter fitur berdasarkan geometri yang disediakan.
+Menyaring fitur berdasarkan geometri yang diberikan.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(IGeometry geometry)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Filter geometri. |
+| geometri | IGeometry | Geometri filter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur yang bersinggungan dengan geometri yang disediakan.
+Fitur yang berpotongan dengan geometri yang diberikan.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(Extent) {#whereintersects}
 
-Filter fitur berdasarkan jangkauan.
+Menyaring fitur berdasarkan ekstensi.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(Extent extent)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| extent | Extent | Batas filter. |
+| extent | Extent | Rentang filter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur yang bersinggungan dengan geometri yang disediakan.
+Fitur yang berpotongan dengan geometri yang diberikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,49 +1,49 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerPatternFill konstruktor. Menginisialisasi instance baru dariMarkerPatternFill kelas.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor MarkerPatternFill. Menginisialisasi instance baru dari kelas MarkerPatternFill"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-Menginisialisasi instance baru dari[`MarkerPatternFill`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MarkerPatternFill`](../).
 
 ```csharp
 public MarkerPatternFill()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MarkerPatternFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-Menginisialisasi instance baru dari[`MarkerPatternFill`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MarkerPatternFill`](../).
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | MarkerPatternFill | Yang lain[`MarkerPatternFill`](../) untuk menyalin data dari. |
+| other | MarkerPatternFill | Yang lain [`MarkerPatternFill`](../) untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [MarkerPatternFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

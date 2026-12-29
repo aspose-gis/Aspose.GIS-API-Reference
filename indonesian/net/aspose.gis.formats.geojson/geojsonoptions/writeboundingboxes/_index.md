@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.WriteBoundingBoxes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Menentukan apakah objek GeoJSON harus menyertakan informasi rentang koordinat untuk Geometrinya. Jika disetel ketrue  anggota bbox dihasilkan untuk setiap geometri bukan nol saat ditambahkan ke lapisan. Nilai defaultnya adalahfalse .
+title: "GeoJsonOptions.WriteBoundingBoxes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeoJsonOptions. Menentukan apakah objek GeoJSON harus menyertakan informasi tentang rentang koordinat untuk Geometri-nya. Jika diatur ke true, anggota bbox dihasilkan untuk setiap geometri yang tidak null ketika ditambahkan ke lapisan. Nilai default adalah false"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/writeboundingboxes/
 ---
 ## GeoJsonOptions.WriteBoundingBoxes property
 
-Menentukan apakah objek GeoJSON harus menyertakan informasi rentang koordinat untuk Geometrinya. Jika disetel ke`true` , anggota "bbox" dihasilkan untuk setiap geometri (bukan nol) saat ditambahkan ke lapisan. Nilai defaultnya adalah`false` .
+Menentukan apakah objek GeoJSON harus menyertakan informasi tentang rentang koordinat untuk Geometri-nya. Jika diatur ke `true`, anggota \"bbox\" dihasilkan untuk setiap geometri (tidak null) ketika ditambahkan ke lapisan. Nilai default adalah `false`.
 
 ```csharp
 public bool WriteBoundingBoxes { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
 Ini adalah opsi pembuatan - tidak memengaruhi pembukaan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

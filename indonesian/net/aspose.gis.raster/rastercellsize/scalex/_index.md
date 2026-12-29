@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.ScaleX
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterCellSize Properti. Mendapat atau menetapkan komponen x dari lebar piksel skala x.
+title: "RasterCellSize.ScaleX"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterCellSize. Mendapatkan atau mengatur komponen x dari lebar piksel xscale"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.raster/rastercellsize/scalex/
 ---
 ## RasterCellSize.ScaleX property
 
-Mendapat atau menetapkan komponen x dari lebar piksel (skala x).
+Mendapatkan atau mengatur komponen x dari lebar piksel (skala-x).
 
 ```csharp
 public double ScaleX { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterCellSize](../)
-* ruang nama [Aspose.Gis.Raster](../../rastercellsize/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

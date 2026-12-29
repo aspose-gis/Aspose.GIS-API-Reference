@@ -1,27 +1,27 @@
 ---
-title: MultiSurface.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiSurface metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "MultiSurface.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MultiSurface. Mendapatkan salinan yang dapat diedit dari geometri ini"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/multisurface/toeditable/
 ---
 ## MultiSurface.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public MultiSurface ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MultiSurface](../)
-* ruang nama [Aspose.Gis.Geometries](../../multisurface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

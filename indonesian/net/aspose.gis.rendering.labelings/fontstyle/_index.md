@@ -1,9 +1,9 @@
 ---
-title: Enum FontStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Labelings.FontStyle enum. Menentukan gaya yang akan diterapkan pada teks.
+title: "Enum FontStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.Labelings.FontStyle. Menentukan gaya yang akan diterapkan pada teks"
 type: docs
-weight: 1600
+weight: 4050
 url: /id/net/aspose.gis.rendering.labelings/fontstyle/
 ---
 ## FontStyle enumeration
@@ -17,17 +17,17 @@ public enum FontStyle
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Regular | `0` | Teks biasa. |
 | Bold | `1` | Teks tebal. |
 | Italic | `2` | Teks miring. |
-| Underline | `4` | Teks yang digarisbawahi. |
-| Strikeout | `8` | Teks dengan garis di tengah. |
+| Underline | `4` | Teks bergaris bawah. |
+| Strikeout | `8` | Teks dengan garis melalui tengah. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

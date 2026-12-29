@@ -1,28 +1,28 @@
 ---
-title: MultiLineString.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiLineString Properti. Mendapatkan jenis geometri.
+title: "MultiLineString.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MultiLineString. Mendapatkan tipe geometry"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/multilinestring/geometrytype/
 ---
 ## MultiLineString.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiLineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../multilinestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

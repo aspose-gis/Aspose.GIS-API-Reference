@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.XTranslate
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TopoJsonTransform Properti. Terjemahkan untuk diterapkan ke koordinat X.
+title: "TopoJsonTransform.XTranslate"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti TopoJsonTransform. Translasi yang diterapkan pada koordinat X"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.topojson/topojsontransform/xtranslate/
 ---
 ## TopoJsonTransform.XTranslate property
 
-Terjemahkan untuk diterapkan ke koordinat X.
+Translasi yang diterapkan pada koordinat X.
 
 ```csharp
 public double XTranslate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [TopoJsonTransform](../)
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

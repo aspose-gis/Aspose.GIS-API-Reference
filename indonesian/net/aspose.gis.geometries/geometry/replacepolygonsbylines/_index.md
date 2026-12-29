@@ -1,22 +1,22 @@
 ---
-title: Geometry.ReplacePolygonsByLines
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Mendapat poligon yang direpresentasikan sebagai garis geometri ini.
+title: "Geometry.ReplacePolygonsByLines"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Mendapatkan poligon yang direpresentasikan sebagai garis dari geometry ini"
 type: docs
 weight: 310
 url: /id/net/aspose.gis.geometries/geometry/replacepolygonsbylines/
 ---
 ## Geometry.ReplacePolygonsByLines method
 
-Mendapat poligon yang direpresentasikan sebagai garis geometri ini.
+Mendapatkan poligon yang direpresentasikan sebagai garis dari geometri ini.
 
 ```csharp
 public IGeometry ReplacePolygonsByLines()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri, yang tidak memiliki geometri poligon. Transformasi berikut diterapkan: Polygon s dilinearisasi (diubah menjadiLineStringS)MultiPolygon s bergabung menjadiMultiLineStringS
+Sebuah geometri yang tidak memiliki geometri poligon. Transformasi berikut diterapkan: Poligon dilineariskan (diubah menjadi LineString) MultiPoligon digabung menjadi MultiLineString
 
 ### Pengecualian
 
@@ -24,11 +24,11 @@ Geometri, yang tidak memiliki geometri poligon. Transformasi berikut diterapkan:
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.TextColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlBalloonStyle Properti. Menentukan warna latar depan teks. Nilai default adalahBlack .
+title: "KmlBalloonStyle.TextColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlBalloonStyle properti. Menentukan warna depan teks. Nilai default adalah Hitam"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/
 ---
 ## KmlBalloonStyle.TextColor property
 
-Menentukan warna latar depan teks. Nilai default adalahBlack .
+Menentukan warna latar depan teks. Nilai default adalah Hitam.
 
 ```csharp
 public Color TextColor { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlBalloonStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

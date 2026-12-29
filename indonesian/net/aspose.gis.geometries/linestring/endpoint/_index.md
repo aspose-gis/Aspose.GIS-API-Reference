@@ -1,7 +1,7 @@
 ---
-title: LineString.EndPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString Properti. Mengembalikan salinan titik akhir kurva.
+title: "LineString.EndPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineString. Mengembalikan salinan titik akhir kurva."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/linestring/endpoint/
@@ -20,11 +20,11 @@ public override IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

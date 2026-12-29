@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Buat SRS vertikal.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "SpatialReferenceSystem metode. Membuat SRS vertikal"
 type: docs
 weight: 390
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
@@ -16,15 +16,15 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
     Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama SRS. Jika`null` . |
+| nama | String | Nama SRS. Jika `null`. |
 | verticalDatum | VerticalDatum | Datum yang akan digunakan dalam SRS. |
-| verticalUnit | Unit | Unit yang akan digunakan di SRS. Jika`null` ,[`Meter`](../../unit/meter/) akan digunakan. |
-| verticalAxis | Axis | Sumbu dengan arah "naik" atau "turun", untuk digunakan dalam SRS. Jika`null` , sumbu dengan arah atas akan digunakan. |
-| identifier | Identifier | Identifier, yang akan dilampirkan ke SRS. Melampirkan Pengenal tidak akan mengubah parameter SRS lainnya. Terserah Anda untuk memastikan konsistensi pengenal dan parameter SRS. |
+| verticalUnit | Unit | Unit yang akan digunakan dalam SRS. Jika `null`, [`Meter`](../../unit/meter/) akan digunakan. |
+| verticalAxis | Sumbu | Sumbu dengan arah \"up\" atau \"down\", yang akan digunakan dalam SRS. Jika `null`, sumbu dengan arah up akan digunakan. |
+| pengidentifikasi | Pengidentifikasi | Identifier, yang akan dilampirkan ke SRS. Melampirkan Identifier tidak akan mengubah parameter SRS lainnya. Terserah Anda untuk memastikan konsistensi identifier dan parameter SRS. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 SRS Vertikal Baru.
 
@@ -32,10 +32,10 @@ SRS Vertikal Baru.
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* arahnya tidak ke atas atau ke bawah. |
-| ArgumentNullException | Beberapa parameter yang diperlukan adalah nol. |
+| InvalidOperationException | *verticalAxis* direction tidak up atau down. |
+| ArgumentNullException | Beberapa parameter yang diperlukan bernilai null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [VerticalDatum](../../verticaldatum/)
@@ -43,7 +43,7 @@ SRS Vertikal Baru.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class KmlItemIcon
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIcon kelas. Menentukan lokasi sumber daya ikon dalam daftar.
+title: "Kelas KmlItemIcon"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.Kml.Styles.KmlItemIcon. Menentukan lokasi sumber daya ikon dalam sebuah daftar."
 type: docs
-weight: 500
+weight: 2140
 url: /id/net/aspose.gis.formats.kml.styles/kmlitemicon/
 ---
 ## KmlItemIcon class
 
-Menentukan lokasi sumber daya ikon dalam daftar.
+Menentukan lokasi sumber daya ikon dalam sebuah daftar.
 
 ```csharp
 public class KmlItemIcon
@@ -16,21 +16,21 @@ public class KmlItemIcon
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [KmlItemIcon](kmlitemicon/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | Menentukan lokasi sumber daya sebagai URL. Nilai defaultnya adalah`null` berarti href tidak ada. |
-| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | Menentukan status saat ini dari NetworkLink atau Folder. Nilai defaultnya adalahNone . |
-| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | Menentukan status tambahan dari NetworkLink atau Folder. Nilai defaultnya adalahNone . |
+| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | Menentukan lokasi sumber daya sebagai URL. Nilai default adalah `null` berarti href tidak ada. |
+| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | Menentukan status saat ini dari NetworkLink atau Folder. Nilai default adalah None. |
+| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | Menentukan status tambahan dari NetworkLink atau Folder. Nilai default adalah None. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

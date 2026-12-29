@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.WhereGreaterOrEqual
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diberikan.
+title: "FeaturesSequence.WhereGreaterOrEqual"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diberikan"
 type: docs
 weight: 90
 url: /id/net/aspose.gis/featuressequence/wheregreaterorequal/
@@ -14,13 +14,13 @@ Memilih fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diber
 public virtual FeaturesSequence WhereGreaterOrEqual<T>(string attributeName, T value)
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| T | Jenis nilai yang akan dibandingkan. |
-| attributeName | Atribut yang akan difilter menurut. |
-| value | Nilai untuk dibandingkan. |
+| T | Tipe nilai untuk dibandingkan. |
+| attributeName | Atribut untuk difilter. |
+| nilai | Nilai untuk dibandingkan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diberikan.
 
@@ -28,12 +28,12 @@ Fitur dengan nilai atribut lebih besar atau sama dengan nilai yang diberikan.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada atribut dengan nama seperti itu dalam urutan fitur ini. |
+| ArgumentException | Tidak ada atribut dengan nama tersebut dalam urutan fitur ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

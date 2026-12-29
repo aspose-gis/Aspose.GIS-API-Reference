@@ -1,32 +1,32 @@
 ---
-title: PrecisionModel.op_Inequality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrecisionModel metode. Menerapkan operator .
+title: "PrecisionModel.op_Inequality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode PrecisionModel. Mengimplementasikan operator"
 type: docs
 weight: 90
 url: /id/net/aspose.gis/precisionmodel/op_inequality/
 ---
 ## PrecisionModel Inequality operator
 
-Menerapkan operator !=.
+Mengimplementasikan operator !=.
 
 ```csharp
 public static bool operator !=(PrecisionModel a, PrecisionModel b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| a | PrecisionModel | Contoh A. |
-| b | PrecisionModel | Contoh B. |
+| a | PrecisionModel | Instansi A. |
+| b | PrecisionModel | Instansi B. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Hasil operator.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../)
-* ruang nama [Aspose.Gis](../../precisionmodel/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

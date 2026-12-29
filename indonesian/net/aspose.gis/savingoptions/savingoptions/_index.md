@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SavingOptions konstruktor. Konstruktor default.
+title: "SavingOptions.SavingOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SavingOptions. Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.gis/savingoptions/savingoptions/
@@ -14,10 +14,10 @@ Konstruktor default.
 public SavingOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SavingOptions](../)
-* ruang nama [Aspose.Gis](../../savingoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

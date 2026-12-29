@@ -1,44 +1,44 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Membuka layer pada indeks tertentu untuk dibaca.
+title: "Dataset.OpenLayerAt"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Membuka lapisan pada indeks yang ditentukan untuk dibaca"
 type: docs
-weight: 120
+weight: 140
 url: /id/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-Membuka layer pada indeks tertentu untuk dibaca.
+Membuka lapisan pada indeks yang ditentukan untuk membaca.
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks lapisan untuk membuka. |
-| options | DriverOptions | Buka opsi. |
+| indeks | Int32 | Indeks lapisan yang akan dibuka. |
+| opsi | DriverOptions | Opsi buka. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan dibuka untuk dibaca.
+Lapisan yang dibuka untuk dibaca.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk kumpulan data ini. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk dataset ini. |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk kumpulan data ini. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk dataset ini. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari lapisan. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

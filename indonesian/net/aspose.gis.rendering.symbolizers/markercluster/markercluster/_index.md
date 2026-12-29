@@ -1,60 +1,60 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerCluster konstruktor. Menginisialisasi instance baru dariMarkerCluster kelas.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor MarkerCluster. Menginisialisasi sebuah instance baru dari kelas MarkerCluster"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-Menginisialisasi instance baru dari[`MarkerCluster`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(Measurement distance)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| distance | Measurement | Menentukan jarak yang mengumpulkan titik terdekat. |
+| jarak | Pengukuran | Menentukan jarak yang mengumpulkan titik-titik terdekat. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | Argumen kurang dari atau sama dengan nol. |
+| ArgumentOutOfRangeException | Argumen tersebut kurang dari atau sama dengan nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-Menginisialisasi instance baru dari[`MarkerCluster`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | MarkerCluster | Yang lain[`MarkerCluster`](../) untuk menyalin data dari. |
+| other | MarkerCluster | [`MarkerCluster`](../) lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [MarkerCluster](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

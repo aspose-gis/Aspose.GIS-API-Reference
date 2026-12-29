@@ -1,7 +1,7 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.YAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters Properti. Sumbu yang menggambarkan dimensi Y vertikal. Default ke sumbu dengan arah utara.
+title: "ProjectedSpatialReferenceSystemParameters.YAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ProjectedSpatialReferenceSystemParameters. Sumbu yang menggambarkan dimensi vertikal Y. Default ke sumbu dengan arah utara."
 type: docs
 weight: 90
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
@@ -18,13 +18,13 @@ public Axis YAxis { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Dilempar dari setter jika arah sumbu tidakNorth atauSouth . |
+| ArgumentException | Dilempar dari setter jika arah sumbu bukan Utara atau Selatan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

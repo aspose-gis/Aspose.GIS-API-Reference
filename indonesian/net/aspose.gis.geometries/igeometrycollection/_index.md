@@ -1,14 +1,14 @@
 ---
-title: Interface IGeometryCollection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.IGeometryCollection antarmuka. AIGeometryCollection adalahIGeometry itu adalah kumpulan dari satu atau lebih geometri.
+title: "Antarmuka IGeometryCollection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.IGeometryCollection. Sebuah IGeometryCollection adalah IGeometry yang merupakan koleksi satu atau lebih geometri"
 type: docs
-weight: 1010
+weight: 2790
 url: /id/net/aspose.gis.geometries/igeometrycollection/
 ---
 ## IGeometryCollection interface
 
-A`IGeometryCollection` adalah[`IGeometry`](../igeometry/) itu adalah kumpulan dari satu atau lebih geometri.
+Sebuah `IGeometryCollection` adalah [`IGeometry`](../igeometry/) yang merupakan koleksi satu atau lebih geometri.
 
 ```csharp
 public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeometryCollection>, 
@@ -17,25 +17,25 @@ public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeome
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Mendapat jumlah geometri dalam koleksi ini. |
-| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Mendapat a[`IGeometry`](../igeometry/) pada indeks yang ditentukan. |
+| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Mendapatkan jumlah geometri dalam koleksi ini. |
+| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Mendapatkan sebuah [`IGeometry`](../igeometry/) pada indeks yang ditentukan. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Menemukan titik yang dijamin berada di salah satu permukaan dalam koleksi ini. |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Mendapat poligon yang direpresentasikan sebagai garis geometri ini. |
-| [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Mendapat versi non-kurva perkiraan atau ekuivalen dari geometri ini menggunakan default`toleransi` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Mendapatkan perkiraan atau versi non-kurva yang setara dari geometri ini menggunakan yang ditentukan`toleransi` . |
+| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Menemukan titik yang dijamin berada pada salah satu permukaan dalam koleksi ini. |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Mendapatkan poligon yang direpresentasikan sebagai garis dari geometri ini. |
+| [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` default. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` yang ditentukan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../igeometry/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.PathToTempFile
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GdalOptions Properti. Jalur ke file sementara.
+title: "GdalOptions.PathToTempFile"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GdalOptions. Jalur ke file sementara"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.gdal/gdaloptions/pathtotempfile/
@@ -14,10 +14,10 @@ Jalur ke file sementara.
 public string PathToTempFile { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GdalOptions](../)
-* ruang nama [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

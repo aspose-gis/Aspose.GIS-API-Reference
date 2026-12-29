@@ -1,23 +1,23 @@
 ---
-title: KmlOptions.SymbolToReplaceInvalidChars
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlOptions Properti. Menentukan simbol mana yang akan digunakan untuk mengganti karakter yang tidak valid saat membaca. Penggantian dilewati jika nilainya 0. Nilai defaultnya adalah 0 char.
+title: "KmlOptions.SymbolToReplaceInvalidChars"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti KmlOptions. Menentukan simbol mana yang akan digunakan untuk mengganti karakter tidak valid saat membaca. Penggantian dilewati jika nilai adalah 0. Secara default nilai adalah 0 karakter"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.kml/kmloptions/symboltoreplaceinvalidchars/
 ---
 ## KmlOptions.SymbolToReplaceInvalidChars property
 
-Menentukan simbol mana yang akan digunakan untuk mengganti karakter yang tidak valid saat membaca. Penggantian dilewati jika nilainya '\0'. Nilai defaultnya adalah '\0' char.
+Menentukan simbol mana yang akan digunakan untuk menggantikan karakter tidak valid saat membaca. Penggantian dilewati jika nilai adalah '\\0'. Secara default nilai adalah karakter '\\0'.
 
 ```csharp
 public char SymbolToReplaceInvalidChars { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlOptions](../)
-* ruang nama [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

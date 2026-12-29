@@ -1,28 +1,28 @@
 ---
-title: RasterLayer.GetExtent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Menghitung jangkauan spasial dari lapisan ini.
+title: "RasterLayer.GetExtent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterLayer. Menghitung ekstensi spasial lapisan ini"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.raster/rasterlayer/getextent/
 ---
 ## RasterLayer.GetExtent method
 
-Menghitung jangkauan spasial dari lapisan ini.
+Menghitung jangkauan spasial lapisan ini.
 
 ```csharp
 public virtual Extent GetExtent()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Luas spasial dari lapisan ini.
+Ekstensi spasial lapisan ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

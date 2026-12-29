@@ -1,27 +1,27 @@
 ---
-title: MapGeneratorOptions.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapGeneratorOptions metode. Menggandakan objek satu sama lain.
+title: "MapGeneratorOptions.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MapGeneratorOptions metode. Menyalin objek ke objek lain"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/
 ---
 ## MapGeneratorOptions.Clone method
 
-Menggandakan objek satu sama lain.
+Klon objek satu sama lain.
 
 ```csharp
 public MapGeneratorOptions Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengkloning objek satu sama lain[`MapGeneratorOptions`](../).
+Menyalin objek ke objek lain [`MapGeneratorOptions`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

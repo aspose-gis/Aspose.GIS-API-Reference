@@ -1,28 +1,28 @@
 ---
-title: VectorLayer.Attributes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer Properti. Mendapatkan kumpulan atribut khusus untuk fitur di siniVectorLayer .
+title: "VectorLayer.Attributes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VectorLayer. Mendapatkan koleksi atribut khusus untuk fitur dalam VectorLayer ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-Mendapatkan kumpulan atribut khusus untuk fitur di sini[`VectorLayer`](../) .
+Mendapatkan koleksi atribut khusus untuk fitur dalam [`VectorLayer`](../) ini.
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### Nilai properti
+### Property Value
 
 Koleksi atribut.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

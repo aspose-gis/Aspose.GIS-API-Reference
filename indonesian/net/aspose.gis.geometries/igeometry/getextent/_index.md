@@ -1,28 +1,28 @@
 ---
-title: IGeometry.GetExtent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menghitung dan mengembalikan batasan geometri ini.
+title: "IGeometry.GetExtent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menghitung dan mengembalikan batas ekstensi dari geometri ini"
 type: docs
 weight: 240
 url: /id/net/aspose.gis.geometries/igeometry/getextent/
 ---
 ## IGeometry.GetExtent method
 
-Menghitung dan mengembalikan batasan geometri ini.
+Menghitung dan mengembalikan batas wilayah geometri ini.
 
 ```csharp
 public Extent GetExtent()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Batasan geometri ini.
+Rentang pembatas dari geometri ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

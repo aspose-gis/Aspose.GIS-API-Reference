@@ -1,14 +1,14 @@
 ---
-title: Enum StrokeStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.StrokeStyle enum. Menentukan gaya coretan.
+title: "Enum StrokeStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.StrokeStyle. Menentukan gaya goresan"
 type: docs
-weight: 1800
+weight: 4250
 url: /id/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
 
-Menentukan gaya coretan.
+Menentukan gaya goresan.
 
 ```csharp
 public enum StrokeStyle
@@ -16,19 +16,19 @@ public enum StrokeStyle
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Solid | `0` | Menentukan garis polos. |
-| None | `1` | Menentukan, bahwa tidak ada garis yang harus ditarik. |
+| None | `1` | Menentukan bahwa tidak ada garis yang harus digambar. |
 | Dash | `2` | Menentukan garis putus-putus. |
-| Dot | `3` | Menentukan garis putus-putus. |
-| DashDot | `4` | Menentukan titik dan garis alternatif . |
-| DashDotDot | `5` | Menentukan garis putus-putus-titik-titik. |
-| Custom | `6` | Garis pola dasbor khusus. |
+| Dot | `3` | Menentukan garis titik-titik. |
+| DashDot | `4` | Menentukan titik dan garis bergantian. |
+| DashDotDot | `5` | Menentukan garis dash-titik-titik. |
+| Custom | `6` | Garis pola dash khusus. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasPrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundSpatialReferenceSystem Properti. SRS majemuk memiliki meridian prima jika salah satu SRS di bawahnya memiliki meridian prima.
+title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CompoundSpatialReferenceSystem. Compound SRS memiliki meridian utama jika salah satu SRS dasar memiliki meridian utama"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
 ---
 ## CompoundSpatialReferenceSystem.HasPrimeMeridian property
 
-SRS majemuk memiliki meridian prima jika salah satu SRS di bawahnya memiliki meridian prima.
+Compound SRS memiliki meridian utama jika salah satu SRS dasar memiliki meridian utama.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

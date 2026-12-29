@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsRounding
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrecisionModel Properti. Mendapat nilai yang menunjukkan apakah model presisi ini membulat.
+title: "PrecisionModel.IsRounding"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PrecisionModel. Mendapatkan nilai yang menunjukkan apakah model presisi ini melakukan pembulatan"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/precisionmodel/isrounding/
 ---
 ## PrecisionModel.IsRounding property
 
-Mendapat nilai yang menunjukkan apakah model presisi ini membulat.
+Mendapatkan nilai yang menunjukkan apakah model presisi ini melakukan pembulatan.
 
 ```csharp
 public bool IsRounding { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika model presisi ini membulat;`false` jika tidak.
+`true` jika model presisi ini melakukan pembulatan; `false` sebaliknya.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../)
-* ruang nama [Aspose.Gis](../../precisionmodel/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

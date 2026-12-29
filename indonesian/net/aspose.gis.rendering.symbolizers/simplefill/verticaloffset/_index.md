@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.VerticalOffset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill Properti. Menentukan offset vertikal dari lokasi poligon ke bentuk yang dirender.
+title: "SimpleFill.VerticalOffset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "SimpleFill properti. Menentukan offset vertikal dari lokasi poligon ke bentuk yang dirender"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/verticaloffset/
@@ -14,11 +14,11 @@ Menentukan offset vertikal dari lokasi poligon ke bentuk yang dirender.
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.HasPrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystem Properti. Kembalitrue  karena SRS geosentris selalu memiliki meridian utama.
+title: "GeocentricSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeocentricSpatialReferenceSystem properti. Mengembalikan true karena SRS geosentrik selalu memiliki meridian utama"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasprimemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.HasPrimeMeridian property
 
-Kembali`true` , karena SRS geosentris selalu memiliki meridian utama.
+Kembalikan `true`, karena geocentric SRS selalu memiliki meridian utama.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

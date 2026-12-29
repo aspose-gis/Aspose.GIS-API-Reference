@@ -1,31 +1,31 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memilih fitur di mana atribut yang ditentukan tidak disetel.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Memilih fitur dimana atribut yang ditentukan tidak diatur"
 type: docs
-weight: 170
+weight: 180
 url: /id/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Memilih fitur di mana atribut yang ditentukan tidak disetel.
+Memilih fitur dimana atribut yang ditentukan tidak disetel.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| attributeName | String | Atribut yang akan difilter menurut. |
+| attributeName | String | Atribut untuk difilter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur dengan nilai atribut yang tidak disetel.
+Fitur dengan nilai atribut yang tidak diatur.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

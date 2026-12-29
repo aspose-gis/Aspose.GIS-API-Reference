@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.TargetExtent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WarpOptions Properti. Menentukan batas lapisan raster ke warp. Jika diatur kenull  jangkauan dihitung selama warping untuk menyertakan semua sel dari raster.
+title: "WarpOptions.TargetExtent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti WarpOptions. Menentukan batas lapisan raster yang akan diwarp. Jika disetel ke null, batas akan dihitung selama proses warp untuk mencakup semua sel dari raster."
 type: docs
 weight: 60
 url: /id/net/aspose.gis.raster/warpoptions/targetextent/
 ---
 ## WarpOptions.TargetExtent property
 
-Menentukan batas lapisan raster ke warp. Jika diatur ke`null` , jangkauan dihitung selama warping untuk menyertakan semua sel dari raster.
+Menentukan batas lapisan raster untuk diwarp. Jika disetel ke `null`, ekstensi dihitung selama proses warp untuk menyertakan semua sel dari raster.
 
 ```csharp
 public Extent TargetExtent { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WarpOptions](../)
-* ruang nama [Aspose.Gis.Raster](../../warpoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

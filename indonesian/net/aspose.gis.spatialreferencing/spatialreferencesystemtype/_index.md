@@ -1,9 +1,9 @@
 ---
-title: Enum SpatialReferenceSystemType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType enum. Mewakili jenis sistem referensi spasial.
+title: "Enum SpatialReferenceSystemType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType enum. Mewakili tipe sistem referensi spasial"
 type: docs
-weight: 2270
+weight: 4720
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystemtype/
 ---
 ## SpatialReferenceSystemType enumeration
@@ -16,18 +16,18 @@ public enum SpatialReferenceSystemType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Unknown | `0` | Nilai default. Dapat dikembalikan dari[`Type`](../spatialreferencesystem/type/) jika ini adalah SRS majemuk dengan kombinasi yang tidak valid dari SRS dasar. Melihat[`IsCompound`](../spatialreferencesystem/iscompound/) . |
-| Geographic | `1` | SRS Geografis didasarkan pada bujur sudut dan lintang sudut. SRS Geografis dapat dikonversi menjadi[`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) melalui[`AsGeographic`](../spatialreferencesystem/asgeographic/) metode. |
-| Geocentric | `2` | SRS Geosentris adalah SRS kartesius tiga dimensi yang berasal dari pusat bumi. SRS geosentris dapat dikonversi menjadi[`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) melalui[`AsGeocentric`](../spatialreferencesystem/asgeocentric/) metode. |
-| Projected | `3` | Projected SRS didasarkan pada linear X dan linear Y. Ini adalah hasil dari aplikasi proyeksi padaGeographic SRS. Proyeksi SRS dapat dikonversi menjadi[`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) melalui[`AsProjected`](../spatialreferencesystem/asprojected/) metode. |
-| Vertical | `4` | SRS Vertikal menggambarkan koordinat ketinggian linier. SRS Vertikal dapat dikonversi menjadi[`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) melalui[`AsVertical`](../spatialreferencesystem/asvertical/) metode. |
-| Local | `5` | SRS Lokal menghubungkan koordinat ke beberapa objek, selain itu Bumi. SRS Lokal dapat dikonversi menjadi[`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) melalui[`AsLocal`](../spatialreferencesystem/aslocal/) metode. |
+| Unknown | `0` | Nilai default. Dapat dikembalikan dari [`Type`](../spatialreferencesystem/type/) jika ini adalah SRS komposit dengan kombinasi SRS dasar yang tidak valid. Lihat [`IsCompound`](../spatialreferencesystem/iscompound/). |
+| Geographic | `1` | Geographic SRS didasarkan pada longitude angular dan latitude angular. Geographic SRS dapat dikonversi ke [`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) melalui metode [`AsGeographic`](../spatialreferencesystem/asgeographic/). |
+| Geocentric | `2` | Geocentric SRS adalah SRS kartesian tiga dimensi dengan asal di pusat Bumi. Geocentric SRS dapat dikonversi ke [`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) melalui metode [`AsGeocentric`](../spatialreferencesystem/asgeocentric/). |
+| Projected | `3` | Projected SRS didasarkan pada X linear dan Y linear. Ini merupakan hasil penerapan proyeksi pada Geographic SRS. Projected SRS dapat dikonversi ke [`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) melalui metode [`AsProjected`](../spatialreferencesystem/asprojected/). |
+| Vertical | `4` | Vertical SRS menggambarkan koordinat tinggi linear. Vertical SRS dapat dikonversi ke [`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) melalui metode [`AsVertical`](../spatialreferencesystem/asvertical/). |
+| Local | `5` | Local SRS mengaitkan koordinat dengan suatu objek, bukan Bumi. Local SRS dapat dikonversi ke [`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) melalui metode [`AsLocal`](../spatialreferencesystem/aslocal/). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

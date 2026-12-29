@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.BackgroundColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlBalloonStyle Properti. Menentukan warna latar belakang elemen grafis. Nilai default adalahWhite .
+title: "KmlBalloonStyle.BackgroundColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlBalloonStyle properti. Menentukan warna latar belakang elemen grafis. Nilai default adalah Putih"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/
 ---
 ## KmlBalloonStyle.BackgroundColor property
 
-Menentukan warna latar belakang elemen grafis. Nilai default adalahWhite .
+Menentukan warna latar belakang elemen grafis. Nilai default adalah Putih.
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlBalloonStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

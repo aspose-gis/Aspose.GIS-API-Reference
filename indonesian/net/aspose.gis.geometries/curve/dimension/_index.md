@@ -1,24 +1,24 @@
 ---
-title: Curve.Dimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Curve Properti. Mendapat dimensi topologi iniGeometry .
+title: "Curve.Dimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Curve. Mengembalikan dimensi topologis dari Geometry ini."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/curve/dimension/
 ---
 ## Curve.Dimension property
 
-Mendapat dimensi topologi ini[`Geometry`](../../geometry/) .
+Mendapatkan dimensi topologis dari [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Curve](../)
-* ruang nama [Aspose.Gis.Geometries](../../curve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

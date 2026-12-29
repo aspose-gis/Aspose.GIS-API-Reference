@@ -1,52 +1,56 @@
 ---
-title: Geometry.Overlaps
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menentukan apakah geometri ini tumpang tindih dengan geometri tertentu.
+title: "Geometry.Overlaps"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menentukan apakah geometry ini tumpang tindih dengan geometry yang ditentukan"
 type: docs
 weight: 290
 url: /id/net/aspose.gis.geometries/geometry/overlaps/
 ---
 ## Geometry.Overlaps method
 
-Menentukan apakah geometri ini tumpang tindih dengan geometri tertentu.
+Menentukan apakah geometri ini tumpang tindih dengan geometri yang ditentukan.
 
 ```csharp
 public bool Overlaps(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini "tumpang tindih secara spasial" dengan geometri lain.`false` sebaliknya.
+`true` jika geometry ini "spatially overlaps" geometry lain. `false` jika tidak.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometry tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometry ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji apakah geometri tumpang tindih dalam hal matriks persimpangan DE-9IM. Dua geometri tumpang tindih jika mereka memiliki beberapa tetapi tidak semua titik interior yang sama dan persimpangan geometri memiliki dimensi yang sama dengan geometri itu sendiri. Untuk duaPoint geometri atau duaSurface geometri metode ini setara dengan: Untuk duaLine geometri metode ini setara dengan: Untuk dua geometri dengan tidak sama[`Dimension`](../../igeometry/dimension/) metode ini selalu kembali`false`. Lihat Spesifikasi Fitur Sederhana OpenGIS untuk detail lebih lanjut tentang DE-9IM dan relasi "tumpang tindih spasial".
+Metode ini menguji apakah geometry tumpang tindih menurut matriks irisan DE-9IM. Dua geometry tumpang tindih jika mereka memiliki beberapa, tetapi tidak semua, titik interior yang sama dan irisan geometry memiliki dimensi yang sama dengan geometry itu sendiri. Untuk dua geometry Point atau dua geometry Surface, metode ini setara dengan:
 
 ```csharp
 this.Relate(other, "T*T***T**");
 ```
 
+Untuk dua geometry Line, metode ini setara dengan:
+
 ```csharp
 this.Relate(other, "1*T***T**");
 ```
 
-### Lihat juga
+Untuk dua geometry dengan [`Dimension`](../../igeometry/dimension/) yang tidak sama, metode ini selalu mengembalikan `false`. Lihat OpenGIS Simple Features Specification untuk detail lebih lanjut tentang DE-9IM dan relasi "spatially overlaps".
+
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

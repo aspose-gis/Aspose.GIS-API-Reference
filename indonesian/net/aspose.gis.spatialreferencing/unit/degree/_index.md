@@ -1,7 +1,7 @@
 ---
-title: Unit.Degree
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Unit Properti. Dapatkan Unit yang mewakili derajat.
+title: "Unit.Degree"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Unit. Dapatkan Unit yang mewakili derajat"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/unit/degree/
@@ -14,10 +14,10 @@ Dapatkan Unit yang mewakili derajat.
 public static Unit Degree { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../unit/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MultiPoint.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiPoint metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "MultiPoint.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MultiPoint. Mendapatkan salinan yang dapat diedit dari geometri ini"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/multipoint/toeditable/
 ---
 ## MultiPoint.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public MultiPoint ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MultiPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../multipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

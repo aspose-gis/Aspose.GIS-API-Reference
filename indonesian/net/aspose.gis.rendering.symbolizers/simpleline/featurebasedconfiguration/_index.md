@@ -1,28 +1,28 @@
 ---
-title: SimpleLine.FeatureBasedConfiguration
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLine Properti. Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur.
+title: "SimpleLine.FeatureBasedConfiguration"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLine. Callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender fitur"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/
 ---
 ## SimpleLine.FeatureBasedConfiguration property
 
-Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur.
+Callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender fitur.
 
 ```csharp
 public Action<Feature, SimpleLine> FeatureBasedConfiguration { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Callback ini dipanggil sebelum merender setiap fitur. Ini menerima fitur yang akan dirender dan tiruan dari simbol ini. Dengan mengubah properti klon, dimungkinkan untuk memperbarui perilaku simbol berdasarkan atribut fitur.
+Callback ini dipanggil sebelum merender setiap fitur. Ia menerima sebuah fitur yang akan dirender dan sebuah klon dari simbolizer ini. Dengan mengubah properti klon, dimungkinkan untuk memperbarui perilaku simbolizer berdasarkan atribut fitur.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

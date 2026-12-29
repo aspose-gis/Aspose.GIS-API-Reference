@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanCreateLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset Properti. Mendapat nilai yang menunjukkan apakah kumpulan data ini dapat membuat lapisan vektor.
+title: "Dataset.CanCreateLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Dataset. Mendapatkan nilai yang menunjukkan apakah dataset ini dapat membuat lapisan vektor"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/dataset/cancreatelayers/
 ---
 ## Dataset.CanCreateLayers property
 
-Mendapat nilai yang menunjukkan apakah kumpulan data ini dapat membuat lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah dataset ini dapat membuat lapisan vektor.
 
 ```csharp
 public virtual bool CanCreateLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika kumpulan data ini dapat membuat lapisan vektor; jika tidak,`false` .
+`true`, jika dataset ini dapat membuat lapisan vektor; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

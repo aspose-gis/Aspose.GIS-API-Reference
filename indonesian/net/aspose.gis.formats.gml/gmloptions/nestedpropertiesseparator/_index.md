@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GmlOptions Properti. Mendapat atau menetapkan string yang digunakan untuk memisahkan komponen atribut bersarang. Standarnya adalah _.
+title: "GmlOptions.NestedPropertiesSeparator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GmlOptions. Mendapatkan atau mengatur string yang digunakan untuk memisahkan komponen atribut bersarang. Defaultnya _"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.gml/gmloptions/nestedpropertiesseparator/
 ---
 ## GmlOptions.NestedPropertiesSeparator property
 
-Mendapat atau menetapkan string yang digunakan untuk memisahkan komponen atribut bersarang. Standarnya adalah "_".
+Mendapatkan atau mengatur string yang digunakan untuk memisahkan komponen atribut bersarang. Nilai default adalah "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GmlOptions](../)
-* ruang nama [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: IGeometry.GetBuffer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menghitung daerah penyangga di sekitar geometri ini.
+title: "IGeometry.GetBuffer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menghitung wilayah buffer di sekitar geometri ini"
 type: docs
 weight: 200
 url: /id/net/aspose.gis.geometries/igeometry/getbuffer/
 ---
 ## IGeometry.GetBuffer method
 
-Menghitung daerah penyangga di sekitar geometri ini.
+Menghitung wilayah buffer di sekitar geometri ini.
 
 ```csharp
 public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| distance | Double | Lebar wilayah penyangga (dalam satuan Referensi Spasial). |
-| quadrantSegments | Int32 | Jumlah segmen yang digunakan untuk memperkirakan kelengkungan 90 derajat. Semakin besar angka ini, semakin baik perkiraan kurva yang dihasilkan. Standarnya adalah 30. |
+| jarak | Double | Lebar wilayah buffer (dalam satuan Referensi Spasial). |
+| quadrantSegments | Int32 | Jumlah segmen yang digunakan untuk mendekati kelengkungan 90 derajat. Semakin besar angka ini, semakin baik pendekatan kurva yang dihasilkan. Nilai default adalah 30. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang merepresentasikan semua titik yang berada dalam jarak tertentu dari geometri ini. Jenis hasilnya adalah salah satu[`Null`](../../geometry/null/) ,[`IPolygon`](../../ipolygon/) atau[`IMultiPolygon`](../../imultipolygon/) .
+Geometri yang merepresentasikan semua titik yang berada dalam jarak tertentu dari geometri ini. Tipe hasilnya berupa [`Null`](../../geometry/null/), [`IPolygon`](../../ipolygon/) atau [`IMultiPolygon`](../../imultipolygon/).
 
 ### Pengecualian
 
@@ -30,10 +30,10 @@ Geometri yang merepresentasikan semua titik yang berada dalam jarak tertentu dar
 | InvalidOperationException | Geometri ini tidak valid sehingga operasi tidak dapat diselesaikan. |
 | ArgumentOutOfRangeException | Segmen kuadran kurang dari atau sama dengan 0. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

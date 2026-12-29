@@ -1,38 +1,38 @@
 ---
-title: SpatialReferenceSystem.GetUnit
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. DapatkanUnitdari dimensi.
+title: "SpatialReferenceSystem.GetUnit"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Dapatkan Unit dimensi."
 type: docs
 weight: 210
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/getunit/
 ---
 ## SpatialReferenceSystem.GetUnit method
 
-Dapatkan[`Unit`](../../unit/)dari dimensi.
+Dapatkan [`Unit`](../../unit/) dimensi.
 
 ```csharp
 public abstract Unit GetUnit(int dimension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| dimension | Int32 | Jumlah dimensi. |
+| dimensi | Int32 | Jumlah dimensi. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Satuan dimensi.
+Unit dimensi.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* kurang dari 0 atau lebih besar atau sama dengan[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensi* kurang dari 0 atau lebih besar atau sama dengan [`DimensionsCount`](../dimensionscount/) |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../../unit/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

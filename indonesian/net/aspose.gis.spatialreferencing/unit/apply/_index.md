@@ -1,31 +1,31 @@
 ---
-title: Unit.Apply
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Unit metode. Mengonversi argumen menjadi unit dijelaskan oleh instance ini.
+title: "Unit.Apply"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Unit. Mengonversi argumen ke unit yang dijelaskan oleh instance ini"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-Mengonversi argumen menjadi unit, dijelaskan oleh instance ini.
+Mengonversi argumen ke unit, yang dijelaskan oleh instance ini.
 
 ```csharp
 public double Apply(double value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| value | Double | Nilai untuk dikonversi. Harus dalam radian atau meter. |
+| nilai | Double | Nilai untuk dikonversi. Harus dalam radian atau meter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai, dikonversi ke unit ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../unit/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: CircularString.op_Equality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString metode. Menerapkan operator .
+title: "CircularString.op_Equality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CircularString. Mengimplementasikan operator"
 type: docs
 weight: 200
 url: /id/net/aspose.gis.geometries/circularstring/op_equality/
 ---
 ## CircularString Equality operator
 
-Menerapkan operator ==.
+Mengimplementasikan operator ==.
 
 ```csharp
 public static bool operator ==(CircularString a, CircularString b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| a | CircularString | Contoh A. |
-| b | CircularString | Contoh B. |
+| a | CircularString | Instansi A. |
+| b | CircularString | Instansi B. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Hasil operator.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

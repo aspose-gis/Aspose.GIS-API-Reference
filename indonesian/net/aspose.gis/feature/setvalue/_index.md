@@ -1,44 +1,44 @@
 ---
-title: Feature.SetValue
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Menetapkan nilai baru dari suatu atribut.
+title: "Feature.SetValue"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Menetapkan nilai baru untuk sebuah atribut."
 type: docs
 weight: 100
 url: /id/net/aspose.gis/feature/setvalue/
 ---
 ## Feature.SetValue&lt;T&gt; method
 
-Menetapkan nilai baru dari suatu atribut.
+Mengatur nilai baru untuk sebuah atribut.
 
 ```csharp
 public void SetValue<T>(string attributeName, T value)
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| T | Jenis nilai. |
+| T | Tipe nilai. |
 | attributeName | Nama atribut. |
-| value | Nilai atribut. |
+| nilai | Nilai atribut. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidCastException | Jenis nilai tidak diterapkanIConvertible. |
-| FormatException | Konversi gagal karena nilai dalam format yang salah. |
-| OverflowException | Konversi gagal karena luapan. |
+| InvalidCastException | Tipe nilai tidak mengimplementasikan IConvertible. |
+| FormatException | Konversi gagal karena nilai dalam format yang tidak tepat. |
+| OverflowException | Konversi gagal karena overflow. |
 
-### Perkataan
+## Catatan
 
 Metode ini mengonversi nilai secara otomatis ke tipe atribut.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

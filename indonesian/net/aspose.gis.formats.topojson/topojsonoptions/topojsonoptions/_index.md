@@ -1,7 +1,7 @@
 ---
-title: TopoJsonOptions.TopoJsonOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TopoJsonOptions konstruktor. Buat instance baru.
+title: "TopoJsonOptions.TopoJsonOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor TopoJsonOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.topojson/topojsonoptions/topojsonoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public TopoJsonOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [TopoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

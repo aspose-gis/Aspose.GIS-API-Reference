@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters metode. Mendapat parameter proyeksi dengan nama tertentu.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode ProjectedSpatialReferenceSystemParameters. Mendapatkan parameter proyeksi dengan nama yang ditentukan"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-Mendapat parameter proyeksi dengan nama tertentu.
+Mendapatkan parameter proyeksi dengan nama yang ditentukan.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | parameterName | String | Nama parameter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai parameter proyeksi.
 
@@ -26,13 +26,13 @@ Nilai parameter proyeksi.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama parameter adalah nol. |
-| InvalidOperationException | Parameter dengan nama tersebut tidak disetel. |
+| ArgumentNullException | Nama parameter bernilai null. |
+| InvalidOperationException | Parameter dengan nama tersebut belum diatur. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

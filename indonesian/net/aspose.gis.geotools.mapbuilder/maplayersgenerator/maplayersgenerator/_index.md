@@ -1,7 +1,7 @@
 ---
-title: MapLayersGenerator.MapLayersGenerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapLayersGenerator konstruktor. Konstruktor default.
+title: "MapLayersGenerator.MapLayersGenerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MapLayersGenerator konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerator/
@@ -14,10 +14,10 @@ Konstruktor default.
 public MapLayersGenerator()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapLayersGenerator](../)
-* ruang nama [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

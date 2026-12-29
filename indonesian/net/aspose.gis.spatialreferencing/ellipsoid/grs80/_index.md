@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Grs80
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Ellipsoid Properti. GRS 1980 Elipsoid.
+title: "Ellipsoid.Grs80"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Ellipsoid. Ellipsoid GRS 1980"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/ellipsoid/grs80/
 ---
 ## Ellipsoid.Grs80 property
 
-GRS 1980 Elipsoid.
+Ellipsoid GRS 1980.
 
 ```csharp
 public static Ellipsoid Grs80 { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

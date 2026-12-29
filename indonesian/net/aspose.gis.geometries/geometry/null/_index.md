@@ -1,24 +1,24 @@
 ---
-title: Geometry.Null
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry Properti. Mendapat turunan geometri nol.
+title: "Geometry.Null"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Geometry. Mengembalikan instance geometri null"
 type: docs
-weight: 450
+weight: 460
 url: /id/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
 
-Mendapat turunan geometri nol.
+Mendapatkan sebuah instance dari geometri null.
 
 ```csharp
 public static IGeometry Null { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

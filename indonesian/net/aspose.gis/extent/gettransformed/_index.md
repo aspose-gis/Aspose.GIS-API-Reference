@@ -1,41 +1,41 @@
 ---
-title: Extent.GetTransformed
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent metode. Mengembalikan tingkat baru yang ditentukanSpatialReferenceSystem yang berisi sejauh ini.
+title: "Extent.GetTransformed"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Extent. Mengembalikan extent baru dalam SpatialReferenceSystem yang ditentukan yang mencakup extent ini."
 type: docs
 weight: 150
 url: /id/net/aspose.gis/extent/gettransformed/
 ---
 ## Extent.GetTransformed method
 
-Mengembalikan tingkat baru yang ditentukan[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) yang berisi sejauh ini.
+Mengembalikan extent baru dalam [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) yang ditentukan yang mencakup extent ini.
 
 ```csharp
 public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) untuk mengubah ke. |
+| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) untuk ditransformasi ke. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Hasil transformasi sejauh ini ke SRS yang ditentukan.
+Hasil transformasi extent ini ke SRS yang ditentukan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null` . |
-| NotSupportedException | Transformasi ke SRS yang disediakan tidak didukung. |
+| ArgumentNullException | Argumen adalah `null`. |
+| NotSupportedException | Transformasi ke SRS yang diberikan tidak didukung. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformasi gagal. |
-| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) sejauh ini adalah`null` . |
+| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari ekstensi ini adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

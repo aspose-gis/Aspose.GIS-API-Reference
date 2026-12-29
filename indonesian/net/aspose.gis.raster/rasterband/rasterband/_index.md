@@ -1,28 +1,28 @@
 ---
-title: RasterBand.RasterBand
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterBand konstruktor. Buat instance dariRasterBand .
+title: "RasterBand.RasterBand"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor RasterBand. Membuat sebuah instance dari RasterBand"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.raster/rasterband/rasterband/
 ---
 ## RasterBand constructor
 
-Buat instance dari[`RasterBand`](../) .
+Buat sebuah instance dari [`RasterBand`](../).
 
 ```csharp
 public RasterBand(BandTypes dataType)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| dataType | BandTypes | Menentukan jenis dan ukuran nilai yang disimpan di setiap piksel atau sel. |
+| dataType | BandTypes | Menentukan tipe dan ukuran nilai yang disimpan di setiap piksel atau sel. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterband/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

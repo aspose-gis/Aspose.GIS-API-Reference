@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GetHashCode
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection metode. Berfungsi sebagai fungsi hash default.
+title: "GeometryCollection.GetHashCode"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection metode. Berfungsi sebagai fungsi hash default."
 type: docs
 weight: 160
 url: /id/net/aspose.gis.geometries/geometrycollection/gethashcode/
@@ -14,14 +14,14 @@ Berfungsi sebagai fungsi hash default.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Kode hash untuk objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

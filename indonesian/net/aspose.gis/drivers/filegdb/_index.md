@@ -1,9 +1,9 @@
 ---
-title: Drivers.FileGdb
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format ESRI File Geodatabase.
+title: "Drivers.FileGdb"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk format Geodatabase File ESRI"
 type: docs
-weight: 40
+weight: 50
 url: /id/net/aspose.gis/drivers/filegdb/
 ---
 ## Drivers.FileGdb property
@@ -14,11 +14,11 @@ Driver untuk format ESRI File Geodatabase.
 public static FileGdbDriver FileGdb { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbDriver](../../../aspose.gis.formats.filegdb/filegdbdriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

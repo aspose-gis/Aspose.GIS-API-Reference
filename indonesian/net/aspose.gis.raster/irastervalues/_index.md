@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterValues
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.IRasterValues antarmuka. Menyediakan akses ke nilai band raster.
+title: "Antarmuka IRasterValues"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Raster.IRasterValues. Menyediakan akses ke nilai-nilai pita raster"
 type: docs
-weight: 1350
+weight: 3790
 url: /id/net/aspose.gis.raster/irastervalues/
 ---
 ## IRasterValues interface
 
-Menyediakan akses ke nilai band raster.
+Menyediakan akses ke nilai-nilai band raster.
 
 ```csharp
 public interface IRasterValues
@@ -16,29 +16,29 @@ public interface IRasterValues
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Item](../../aspose.gis.raster/irastervalues/item/) { get; } | Mendapat nilai band sebagai a`double` ketik. |
+| [Item](../../aspose.gis.raster/irastervalues/item/) { get; } | Mendapatkan nilai pita sebagai tipe `double`. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AsBoolean](../../aspose.gis.raster/irastervalues/asboolean/)(int) | Mengubah data pita yang ditentukan menjadi a`bool` nilai. |
-| [AsByte](../../aspose.gis.raster/irastervalues/asbyte/)(int) | Mengubah data pita yang ditentukan menjadi a`byte` nilai. |
-| [AsDouble](../../aspose.gis.raster/irastervalues/asdouble/)(int) | Mengubah data pita yang ditentukan menjadi a`double` nilai. |
-| [AsFloat](../../aspose.gis.raster/irastervalues/asfloat/)(int) | Mengubah data pita yang ditentukan menjadi a`float` nilai. |
-| [AsInteger](../../aspose.gis.raster/irastervalues/asinteger/)(int) | Mengubah data pita yang ditentukan menjadi a`int` nilai. |
-| [AsLong](../../aspose.gis.raster/irastervalues/aslong/)(int) | Mengubah data pita yang ditentukan menjadi a`long` nilai. |
-| [AsRawBits](../../aspose.gis.raster/irastervalues/asrawbits/)() | Dapatkan bit mentah dari semua nilai band. |
-| [AsShort](../../aspose.gis.raster/irastervalues/asshort/)(int) | Mengubah data pita yang ditentukan menjadi a`short` nilai. |
-| [EqualsNoData](../../aspose.gis.raster/irastervalues/equalsnodata/)(int) | Memeriksa apakah nilai mewakili latar belakang atau 'tidak ada data' di pita yang ditentukan. |
-| [GetDataType](../../aspose.gis.raster/irastervalues/getdatatype/)(int) | Mendapat jenis nilai. |
-| [IsNull](../../aspose.gis.raster/irastervalues/isnull/)(int) | Memeriksa apakah nilai raster sudah diatur dalam band yang ditentukan. |
+| [AsBoolean](../../aspose.gis.raster/irastervalues/asboolean/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `bool`. |
+| [AsByte](../../aspose.gis.raster/irastervalues/asbyte/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `byte`. |
+| [AsDouble](../../aspose.gis.raster/irastervalues/asdouble/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `double`. |
+| [AsFloat](../../aspose.gis.raster/irastervalues/asfloat/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `float`. |
+| [AsInteger](../../aspose.gis.raster/irastervalues/asinteger/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `int`. |
+| [AsLong](../../aspose.gis.raster/irastervalues/aslong/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `long`. |
+| [AsRawBits](../../aspose.gis.raster/irastervalues/asrawbits/)() | Dapatkan bit mentah dari semua nilai pita. |
+| [AsShort](../../aspose.gis.raster/irastervalues/asshort/)(int) | Mengonversi data pita yang ditentukan menjadi nilai `short`. |
+| [EqualsNoData](../../aspose.gis.raster/irastervalues/equalsnodata/)(int) | Memeriksa apakah nilai mewakili latar belakang atau 'no data' pada pita yang ditentukan. |
+| [GetDataType](../../aspose.gis.raster/irastervalues/getdatatype/)(int) | Mendapatkan tipe nilai. |
+| [IsNull](../../aspose.gis.raster/irastervalues/isnull/)(int) | Memeriksa apakah nilai raster telah diatur pada pita yang ditentukan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

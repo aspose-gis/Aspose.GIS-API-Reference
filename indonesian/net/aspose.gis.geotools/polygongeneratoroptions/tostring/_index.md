@@ -1,27 +1,27 @@
 ---
-title: PolygonGeneratorOptions.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PolygonGeneratorOptions metode. Mengembalikan string yang mewakili objek saat ini.
+title: "PolygonGeneratorOptions.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode PolygonGeneratorOptions. Mengembalikan string yang mewakili objek saat ini"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
 ---
 ## PolygonGeneratorOptions.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolygonGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

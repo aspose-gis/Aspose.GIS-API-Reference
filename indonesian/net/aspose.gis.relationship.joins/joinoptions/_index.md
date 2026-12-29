@@ -1,14 +1,14 @@
 ---
-title: Class JoinOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Relationship.Joins.JoinOptions kelas. Opsi untuk penggabungan layer.
+title: "Kelas JoinOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Relationship.Joins.JoinOptions. Opsi untuk penggabungan lapisan"
 type: docs
-weight: 1480
+weight: 3930
 url: /id/net/aspose.gis.relationship.joins/joinoptions/
 ---
 ## JoinOptions class
 
-Opsi untuk penggabungan layer.
+Opsi untuk penggabungan lapisan.
 
 ```csharp
 public class JoinOptions
@@ -16,23 +16,23 @@ public class JoinOptions
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [JoinOptions](joinoptions/)() | Buat instance baru. |
+| [JoinOptions](joinoptions/)() | Buat sebuah instance baru. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Menentukan cara fitur dari dua lapisan terkait dalam kueri dengan menentukan logika yang akan digunakan dalam membandingkan nilai dari fitur. |
-| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Menentukan nama atribut dari lapisan gabungan yang nilainya akan digunakan[`ConditionComparer`](./conditioncomparer/). |
-| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Menentukan daftar nama atribut yang akan digabungkan. Jika ya`null`atau kosong, semua atribut layer yang digabungkan akan digabungkan. |
-| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Menentukan string awalan untuk nama atribut yang digabungkan. Standarnya adalah "bergabung_". |
-| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Menentukan nama atribut dari lapisan utama yang nilainya akan digunakan[`ConditionComparer`](./conditioncomparer/). |
+| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Mendefinisikan cara fitur dari dua lapisan saling terkait dalam sebuah kueri dengan menentukan logika yang akan digunakan untuk membandingkan nilai-nilai dari fitur-fitur tersebut. |
+| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Menentukan nama atribut dari lapisan yang digabungkan yang nilainya akan digunakan ke dalam [`ConditionComparer`](./conditioncomparer/). |
+| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Menentukan daftar nama atribut yang akan digabungkan. Jika `null` atau kosong, semua atribut dari lapisan yang digabungkan akan digabungkan. |
+| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Menentukan string awalan untuk nama-nama atribut yang digabungkan. Default adalah "joined_". |
+| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Menentukan nama atribut dari lapisan utama yang nilainya akan digunakan ke dalam [`ConditionComparer`](./conditioncomparer/). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
+* assembly [Aspose.GIS](../../)
 
 

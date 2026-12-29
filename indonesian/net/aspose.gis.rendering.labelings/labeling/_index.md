@@ -1,9 +1,9 @@
 ---
-title: Class Labeling
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Labelings.Labeling kelas. Kelas akar abstrak untuk pelabelan kelas yang menjelaskan cara menempatkan label pada fitur.
+title: "Kelas Labeling"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Labelings.Labeling. Kelas akar abstrak untuk kelas pelabelan yang menjelaskan cara menempatkan label pada fitur."
 type: docs
-weight: 1620
+weight: 4070
 url: /id/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
@@ -16,13 +16,13 @@ public abstract class Labeling
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Mendapat contoh dari[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Mendapatkan instance dari [`NullLabeling`](../nulllabeling/). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

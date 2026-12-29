@@ -1,23 +1,23 @@
 ---
-title: XyzConnection.Url
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzConnection Properti. Templat Url.
+title: "XyzConnection.Url"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti XyzConnection. Templat URL"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.xyztile/xyzconnection/url/
 ---
 ## XyzConnection.Url property
 
-Templat Url.
+Templat URL.
 
 ```csharp
 public string Url { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [XyzConnection](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

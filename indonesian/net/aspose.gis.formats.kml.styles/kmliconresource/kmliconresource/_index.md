@@ -1,7 +1,7 @@
 ---
-title: KmlIconResource.KmlIconResource
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlIconResource konstruktor. Konstruktor default.
+title: "KmlIconResource.KmlIconResource"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlIconResource konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmliconresource/kmliconresource/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlIconResource()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlIconResource](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

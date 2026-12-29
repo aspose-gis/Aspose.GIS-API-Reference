@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.FileName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GdalOptions Properti. Nama aplikasi yang akan dijalankan
+title: "GdalOptions.FileName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GdalOptions. Nama aplikasi yang akan dijalankan"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.gdal/gdaloptions/filename/
@@ -14,10 +14,10 @@ Nama aplikasi yang akan dijalankan
 public string FileName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GdalOptions](../)
-* ruang nama [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

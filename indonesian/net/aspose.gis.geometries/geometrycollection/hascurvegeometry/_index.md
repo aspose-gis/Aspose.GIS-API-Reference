@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasCurveGeometry
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection Properti. Mendapat nilai yang menunjukkan apakah geometri ini merupakan atau mengandung geometri kurva bukan linier.
+title: "GeometryCollection.HasCurveGeometry"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection properti. Mendapatkan nilai yang menunjukkan apakah geometri ini adalah atau mengandung kurva, bukan geometri linier."
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/geometrycollection/hascurvegeometry/
 ---
 ## GeometryCollection.HasCurveGeometry property
 
-Mendapat nilai yang menunjukkan apakah geometri ini merupakan atau mengandung geometri kurva (bukan linier).
+Mendapatkan nilai yang menunjukkan apakah geometri ini adalah atau mengandung geometri kurva (bukan linear).
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`false` jika geometri ini dan semua geometri yang dikandungnya adalah linier; jika tidak,`true` .
+`false` jika geometri ini dan semua geometri yang dikandungnya linier; jika tidak, `true`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

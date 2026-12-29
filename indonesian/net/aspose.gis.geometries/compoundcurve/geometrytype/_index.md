@@ -1,28 +1,28 @@
 ---
-title: CompoundCurve.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve Properti. Mendapatkan jenis geometri.
+title: "CompoundCurve.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CompoundCurve. Mengembalikan tipe geometri"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/compoundcurve/geometrytype/
 ---
 ## CompoundCurve.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

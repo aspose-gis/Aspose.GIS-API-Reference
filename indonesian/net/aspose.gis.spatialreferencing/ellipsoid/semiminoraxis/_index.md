@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.SemiMinorAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Ellipsoid Properti. Sumbu semi minor elipsoid. Sama dengan sumbu semi mayor jika berbentuk bola.
+title: "Ellipsoid.SemiMinorAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Ellipsoid. Sumbu semi minor ellipsoid. Sama dengan sumbu semi mayor jika ini adalah bola"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.spatialreferencing/ellipsoid/semiminoraxis/
 ---
 ## Ellipsoid.SemiMinorAxis property
 
-Sumbu semi minor elipsoid. Sama dengan sumbu semi mayor jika berbentuk bola.
+Sumbu semi minor ellipsoid. Sama dengan sumbu semi mayor jika ini adalah bola.
 
 ```csharp
 public double SemiMinorAxis { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

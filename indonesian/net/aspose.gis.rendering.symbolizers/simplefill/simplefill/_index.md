@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill konstruktor. Membuat instance baru.
+title: "SimpleFill.SimpleFill"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "SimpleFill konstruktor. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
@@ -14,36 +14,36 @@ Membuat instance baru.
 public SimpleFill()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-Menginisialisasi instance baru dari[`SimpleFill`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SimpleFill`](../).
 
 ```csharp
 public SimpleFill(SimpleFill other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SimpleFill | Yang lain[`SimpleFill`](../) untuk menyalin data dari. |
+| other | SimpleFill | Lainnya [`SimpleFill`](../) untuk menyalin data dari. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

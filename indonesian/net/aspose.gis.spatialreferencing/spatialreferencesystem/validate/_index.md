@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Tentukan apakah SRS ini valid.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Menentukan apakah SRS ini valid"
 type: docs
 weight: 240
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
@@ -14,22 +14,22 @@ Tentukan apakah SRS ini valid.
 public abstract bool Validate(out string errorMessage)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| errorMessage | String& | Jika metode kembali`false` maka ini adalah deskripsi ketidakabsahan. |
+| errorMessage | String& | Jika metode mengembalikan `false`, maka ini adalah deskripsi ketidakvalidan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika SRS valid,`false` jika tidak.
+`true` jika SRS valid, `false` jika tidak.
 
-### Perkataan
+## Catatan
 
-SRS yang valid harus memiliki ellipsoid yang valid. - SRS Geografis harus memiliki tepat satu sumbu Timur/Barat, tepat satu sumbu Utara/Selatan, dan sumbu Atas/Bawah opsional (sumbu opsional ada ketika SRS geografis adalah gabungan dari SRS geografis 2D dan vertical SRS). - SRS yang diproyeksikan harus memiliki tepat satu sumbu Timur/Barat, tepat satu sumbu Utara/Selatan, dan sumbu Atas/Bawah opsional (sumbu opsional ada saat SRS yang diproyeksikan merupakan gabungan dari SRS geografis 2D dan SRS vertikal). - SRS geosentris harus memiliki tepat satu sumbu Timur/Barat, tepat satu sumbu Utara/Selatan, dan tepat satu sumbu Lainnya. - SRS Vertikal harus memiliki tepat satu sumbu Atas/Bawah. - SRS Lokal harus memiliki setidaknya satu sumbu. Arah sumbu tidak diukur. - SRS Gabungan harus berupa kombinasi Geografis/Diproyeksikan yang valid dan SRS Vertikal yang valid.
+SRS yang valid harus memiliki elipsoid yang valid. - SRS Geografis harus memiliki tepat satu sumbu Timur/Barat, tepat satu sumbu Utara/Selatan, dan sumbu Naik/Turun opsional (sumbu opsional hadir ketika SRS geografis merupakan gabungan dari SRS geografis 2D dan SRS vertikal). - SRS Proyeksi harus memiliki tepat satu sumbu Timur/Barat, tepat satu sumbu Utara/Selatan, dan sumbu Naik/Turun opsional (sumbu opsional hadir ketika SRS proyeksi merupakan gabungan dari SRS geografis 2D dan SRS vertikal). - SRS Geosentrik harus memiliki tepat satu sumbu Timur/Barat, tepat satu sumbu Utara/Selatan, dan tepat satu sumbu Lainnya. - SRS Vertikal harus memiliki tepat satu sumbu Naik/Turun. - SRS Lokal harus memiliki setidaknya satu sumbu. Arah sumbu tidak meter. - SRS Gabungan harus merupakan kombinasi dari SRS Geografis/Proyeksi yang valid dan SRS Vertikal yang valid.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

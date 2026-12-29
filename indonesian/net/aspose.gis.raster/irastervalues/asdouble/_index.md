@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.AsDouble
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterValues metode. Mengubah data pita yang ditentukan menjadi adouble nilai.
+title: "IRasterValues.AsDouble"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IRasterValues. Mengonversi data band yang ditentukan menjadi nilai double"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.raster/irastervalues/asdouble/
 ---
 ## IRasterValues.AsDouble method
 
-Mengubah data pita yang ditentukan menjadi a`double` nilai.
+Mengonversi data pita yang ditentukan menjadi nilai `double`.
 
 ```csharp
 public double AsDouble(int bandIndex = 0)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | bandIndex | Int32 | Indeks band. Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai yang dikonversi.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../)
-* ruang nama [Aspose.Gis.Raster](../../irastervalues/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

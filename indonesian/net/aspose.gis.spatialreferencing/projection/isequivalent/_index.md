@@ -1,31 +1,31 @@
 ---
-title: Projection.IsEquivalent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Projection metode. Menentukan apakah dua proyeksi setara. Peta proyeksi setara bujur lintang ke x y dengan cara yang sama.
+title: "Projection.IsEquivalent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Projection. Menentukan apakah dua proyeksi setara. Proyeksi yang setara memetakan longitude latitude ke x y dengan cara yang sama"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-Menentukan apakah dua proyeksi setara. Peta proyeksi setara (bujur, lintang) ke (x, y) dengan cara yang sama.
+Menentukan apakah dua proyeksi setara. Proyeksi yang setara memetakan (longitude, latitude) ke (x, y) dengan cara yang sama.
 
 ```csharp
 public bool IsEquivalent(Projection other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | Projection | Proyeksi lainnya |
+| lain | Projection | Proyeksi lain |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika proyeksi setara,`false` jika tidak.
+`true` jika proyeksi setara, `false` jika tidak.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Projection](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

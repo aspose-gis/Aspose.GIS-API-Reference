@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.PolygonGeneratorOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PolygonGeneratorOptions konstruktor. Konstruktor default.
+title: "PolygonGeneratorOptions.PolygonGeneratorOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor PolygonGeneratorOptions. Membuat sebuah instance dengan bidang inisialisasi secara default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/polygongeneratoroptions/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions constructor
 
-Konstruktor default.
+Buat sebuah instance dengan bidang inisialisasi secara default.
 
 ```csharp
 public PolygonGeneratorOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolygonGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

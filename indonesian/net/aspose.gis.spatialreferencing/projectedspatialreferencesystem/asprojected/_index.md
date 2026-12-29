@@ -1,7 +1,7 @@
 ---
-title: ProjectedSpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystem Properti. Kembalikan ini.
+title: "ProjectedSpatialReferenceSystem.AsProjected"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "ProjectedSpatialReferenceSystem property. Kembalikan ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/
@@ -14,10 +14,10 @@ Kembalikan ini.
 public ProjectedSpatialReferenceSystem AsProjected { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ProjectedSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

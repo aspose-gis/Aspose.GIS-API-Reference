@@ -1,7 +1,7 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicSpatialReferenceSystemParameters konstruktor. Konstruktor default.
+title: "GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GeographicSpatialReferenceSystemParameters. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/geographicspatialreferencesystemparameters/
@@ -14,10 +14,10 @@ Konstruktor default.
 public GeographicSpatialReferenceSystemParameters()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

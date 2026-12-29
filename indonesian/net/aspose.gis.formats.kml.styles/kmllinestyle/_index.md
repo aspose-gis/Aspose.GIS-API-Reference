@@ -1,9 +1,9 @@
 ---
-title: Class KmlLineStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlLineStyle kelas. Menentukan bagaimana nama kmlAbstractFeatureGroup digambar dalam tampilan geografis.
+title: "Kelas KmlLineStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.Kml.Styles.KmlLineStyle. Menentukan bagaimana nama kmlAbstractFeatureGroup digambar dalam tampilan geografis."
 type: docs
-weight: 540
+weight: 2180
 url: /id/net/aspose.gis.formats.kml.styles/kmllinestyle/
 ---
 ## KmlLineStyle class
@@ -16,22 +16,22 @@ public class KmlLineStyle : KmlAbstractColorStyle
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [KmlLineStyle](kmllinestyle/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Menentukan warna elemen grafis. Nilai defaultWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Menentukan mode warna elemen grafis. Nilai Default: normal. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Menentukan warna elemen grafis. Nilai default Putih. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Menentukan mode warna elemen grafis. Nilai default: normal. |
 | [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | Lebar garis, dalam piksel. Nilai Default adalah '1'. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

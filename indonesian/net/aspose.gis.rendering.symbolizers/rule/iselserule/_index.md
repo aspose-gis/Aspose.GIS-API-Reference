@@ -1,27 +1,27 @@
 ---
-title: Rule.IsElseRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Rule Properti. Mendapat nilai yang menunjukkan apakah aturan ini adalah aturan lain.
+title: "Rule.IsElseRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Rule. Mendapatkan nilai yang menunjukkan apakah aturan ini adalah elserule"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.symbolizers/rule/iselserule/
 ---
 ## Rule.IsElseRule property
 
-Mendapat nilai yang menunjukkan apakah aturan ini adalah "aturan lain".
+Mendapatkan nilai yang menunjukkan apakah aturan ini adalah "else-rule".
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### Perkataan
+## Catatan
 
-"Aturan lain" menerapkan simbol ke fitur jika fitur tidak cocok dengan aturan filter apa pun.
+"Else-rule" menerapkan simbolizer ke sebuah fitur jika fitur tidak cocok dengan aturan filter apa pun.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Rule](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

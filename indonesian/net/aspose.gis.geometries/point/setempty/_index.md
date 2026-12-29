@@ -1,23 +1,23 @@
 ---
-title: Point.SetEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point metode. Membuat iniGeometry kosong.
+title: "Point.SetEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Point. Membuat Geometry ini kosong"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.geometries/point/setempty/
 ---
 ## Point.SetEmpty method
 
-Membuat ini[`Geometry`](../../geometry/) kosong.
+Membuat [`Geometry`](../../geometry/) ini kosong.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

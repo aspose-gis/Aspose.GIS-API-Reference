@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters Properti. Urutan sumbu. Default keXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ProjectedSpatialReferenceSystemParameters. Urutan sumbu. Default ke XY."
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Urutan sumbu. Default keXY .
+Urutan sumbu. Default ke XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Dilemparkan ke dalam setter saat argumen bukan anggota enum yang valid. |
+| ArgumentException | Dilempar di setter ketika argumen bukan anggota enum yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "GeometryCollection.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection metode. Mengembalikan enumerator yang mengiterasi koleksi."
 type: docs
 weight: 150
 url: /id/net/aspose.gis.geometries/geometrycollection/getenumerator/
 ---
 ## GeometryCollection.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public IEnumerator<IGeometry> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

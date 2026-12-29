@@ -1,49 +1,49 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker konstruktor. Menginisialisasi instance baru dariSimpleMarker kelas.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SimpleMarker. Menginisialisasi sebuah instance baru dari kelas SimpleMarker"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-Menginisialisasi instance baru dari[`SimpleMarker`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-Menginisialisasi instance baru dari[`SimpleMarker`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SimpleMarker | Yang lain[`SimpleMarker`](../) untuk menyalin data dari. |
+| other | SimpleMarker | Yang lain [`SimpleMarker`](../) untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

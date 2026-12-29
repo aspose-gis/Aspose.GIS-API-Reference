@@ -1,14 +1,14 @@
 ---
-title: Enum KmlItemTypes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemTypes enum. Menentukan bagaimana fitur kml dan isinya akan ditampilkan sebagai item dalam tampilan daftar.
+title: "Enum KmlItemTypes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlItemTypes. Menentukan bagaimana kmlFeature dan isinya akan ditampilkan sebagai item dalam tampilan daftar"
 type: docs
-weight: 520
+weight: 2160
 url: /id/net/aspose.gis.formats.kml.styles/kmlitemtypes/
 ---
 ## KmlItemTypes enumeration
 
-Menentukan bagaimana fitur kml: dan isinya akan ditampilkan sebagai item dalam tampilan daftar.
+Menentukan bagaimana kml:Feature dan isinya akan ditampilkan sebagai item dalam tampilan daftar.
 
 ```csharp
 public enum KmlItemTypes
@@ -16,16 +16,16 @@ public enum KmlItemTypes
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| RadioFolder | `0` | Hanya satu item yang akan terlihat pada satu waktu. |
-| Check | `1` | Visibilitas terkait dengan kotak centang itemnya |
-| CheckHideChildren | `2` | Gunakan kotak centang normal untuk visibilitas tetapi jangan tampilkan turunan item dalam tampilan daftar. |
-| CheckOffOnly | `3` | Mencegah semua item ditampilkan sekaligus—yaitu, pengguna dapat menonaktifkan semua item di Grup Penampung tetapi tidak dapat mengaktifkan semuanya sekaligus. |
+| RadioFolder | `0` | Hanya satu item yang dapat terlihat pada satu waktu. |
+| Check | `1` | Visibilitas terikat pada kotak centang item tersebut |
+| CheckHideChildren | `2` | Gunakan kotak centang normal untuk visibilitas tetapi jangan tampilkan anak item dalam tampilan daftar. |
+| CheckOffOnly | `3` | Mencegah semua item menjadi terlihat sekaligus—yaitu, pengguna dapat mematikan semua dalam Container Group tetapi tidak dapat mengaktifkan semuanya sekaligus. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

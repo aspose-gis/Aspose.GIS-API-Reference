@@ -1,75 +1,75 @@
 ---
-title: Geometry.FromText
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Membuat geometri dari representasi Teks Terkenalnya.
+title: "Geometry.FromText"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Membuat geometri dari representasi WellKnown Text-nya."
 type: docs
-weight: 470
+weight: 480
 url: /id/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-Membuat geometri dari representasi Teks Terkenalnya.
+Membuat geometri dari representasi Well-Known Text-nya.
 
 ```csharp
 public static IGeometry FromText(string wkt)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| wkt | String | Representasi Teks Terkenal dari geometri. |
+| wkt | String | Representasi Well-Known Text dari sebuah geometri. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang diwakili oleh argumen.
+Sebuah geometri yang direpresentasikan oleh argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah nol. |
-| NotSupportedException | Argumen mewakili geometri dari tipe yang tidak didukung. |
-| FormatException | Argumen bukan Teks Terkenal yang valid. |
+| ArgumentNullException | Argumen bernilai null. |
+| NotSupportedException | Argumen mewakili geometri dengan tipe yang tidak didukung. |
+| FormatException | Argumen bukan Well-Known Text yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-Membuat geometri dari representasi Teks Terkenalnya.
+Membuat geometri dari representasi Well-Known Text-nya.
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| wkt | String | Representasi Teks Terkenal dari geometri. |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistem Referensi Spasial untuk ditugaskan ke geometri. |
+| wkt | String | Representasi Well-Known Text dari sebuah geometri. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem Referensi Spasial yang akan diberikan ke geometri. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang diwakili oleh argumen.
+Sebuah geometri yang direpresentasikan oleh argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah nol. |
-| NotSupportedException | Argumen mewakili geometri dari tipe yang tidak didukung. |
-| FormatException | Argumen bukan Teks Terkenal yang valid. |
+| ArgumentNullException | Argumen bernilai null. |
+| NotSupportedException | Argumen mewakili geometri dengan tipe yang tidak didukung. |
+| FormatException | Argumen bukan Well-Known Text yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

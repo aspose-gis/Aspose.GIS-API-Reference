@@ -1,28 +1,28 @@
 ---
-title: Polygon.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon Properti. Mendapatkan jenis geometri.
+title: "Polygon.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Polygon. Mendapatkan tipe geometri"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/polygon/geometrytype/
 ---
 ## Polygon.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

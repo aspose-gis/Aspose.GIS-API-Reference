@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsLocal
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan SRS ini dikonversi keLocalSpatialReferenceSystem . GunakanType untuk mengetahui apakah konversi dimungkinkan.
+title: "SpatialReferenceSystem.AsLocal"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan SRS ini yang dikonversi ke LocalSpatialReferenceSystem. Gunakan Type untuk mengetahui apakah konversi memungkinkan"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/
 ---
 ## SpatialReferenceSystem.AsLocal property
 
-Mengembalikan SRS ini dikonversi ke[`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . Gunakan[`Type`](../type/) untuk mengetahui apakah konversi dimungkinkan.
+Mengembalikan SRS ini yang dikonversi ke [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). Gunakan [`Type`](../type/) untuk mengetahui apakah konversi memungkinkan.
 
 ```csharp
 public virtual LocalSpatialReferenceSystem AsLocal { get; }
@@ -18,13 +18,13 @@ public virtual LocalSpatialReferenceSystem AsLocal { get; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Konversi tidak dimungkinkan. |
+| InvalidOperationException | Konversi tidak memungkinkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

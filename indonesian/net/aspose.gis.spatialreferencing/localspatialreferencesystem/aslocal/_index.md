@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.AsLocal
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LocalSpatialReferenceSystem Properti. Kembalikan ini.
+title: "LocalSpatialReferenceSystem.AsLocal"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LocalSpatialReferenceSystem. Mengembalikan ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
@@ -14,10 +14,10 @@ Kembalikan ini.
 public override LocalSpatialReferenceSystem AsLocal { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LocalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

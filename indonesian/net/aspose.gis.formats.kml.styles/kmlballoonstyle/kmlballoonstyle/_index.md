@@ -1,7 +1,7 @@
 ---
-title: KmlBalloonStyle.KmlBalloonStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlBalloonStyle konstruktor. Konstruktor default.
+title: "KmlBalloonStyle.KmlBalloonStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlBalloonStyle konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlBalloonStyle()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlBalloonStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

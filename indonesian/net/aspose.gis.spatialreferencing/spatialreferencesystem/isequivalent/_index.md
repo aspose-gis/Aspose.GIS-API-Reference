@@ -1,56 +1,56 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Mendeteksi apakah SRS ini setara dengan SRS lainnya. .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Mendeteksi apakah SRS ini setara dengan SRS lain."
 type: docs
 weight: 220
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-Mendeteksi apakah SRS ini setara dengan SRS lainnya. .
+Mendeteksi apakah SRS ini setara dengan SRS lain.
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | RS lainnya. |
+| lain | SpatialReferenceSystem | SRS lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah SRS ini setara dengan SRS lainnya.
+nilai bool, yang menunjukkan apakah SRS ini setara dengan SRS lain.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-Menentukan apakah dua SRS setara. Koordinat yang sama dari SRS yang setara cocok dengan tempat yang sama di Bumi. Beberapa parameter SRS yang setara dapat berbeda, misalnya[`Name`](../../identifiableobject/name/) .
+Menentukan apakah dua SRS setara. Koordinat yang sama dari SRS yang setara menunjukkan tempat yang sama di Bumi. Beberapa parameter dari SRS yang setara dapat berbeda, misalnya [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | srs1 | SpatialReferenceSystem | SRS pertama. |
 | srs2 | SpatialReferenceSystem | SRS kedua. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah dua SRS setara.
+nilai bool, yang menunjukkan apakah dua SRS setara.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

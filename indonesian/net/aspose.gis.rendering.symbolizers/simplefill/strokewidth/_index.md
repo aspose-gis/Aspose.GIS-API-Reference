@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeWidth
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill Properti. Menentukan lebar garis.
+title: "SimpleFill.StrokeWidth"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleFill. Menentukan lebar garis"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/strokewidth/
@@ -14,11 +14,11 @@ Menentukan lebar garis.
 public Measurement StrokeWidth { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

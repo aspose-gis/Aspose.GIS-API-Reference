@@ -1,9 +1,9 @@
 ---
-title: Drivers.EsriJson
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format EsriJson.
+title: "Drivers.EsriJson"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk format EsriJson"
 type: docs
-weight: 30
+weight: 40
 url: /id/net/aspose.gis/drivers/esrijson/
 ---
 ## Drivers.EsriJson property
@@ -14,11 +14,11 @@ Driver untuk format EsriJson.
 public static EsriJsonDriver EsriJson { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EsriJsonDriver](../../../aspose.gis.formats.esrijson/esrijsondriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

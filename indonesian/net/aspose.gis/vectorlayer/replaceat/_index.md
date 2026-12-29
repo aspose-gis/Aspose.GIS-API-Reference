@@ -1,23 +1,23 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. GantiFeature pada indeks yang ditentukan.
+title: "VectorLayer.ReplaceAt"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Ganti Feature pada indeks yang ditentukan"
 type: docs
-weight: 170
+weight: 190
 url: /id/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-Ganti[`Feature`](../../feature/) pada indeks yang ditentukan.
+Ganti [`Feature`](../../feature/) pada indeks yang ditentukan.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks fitur. |
-| feature | Feature | Fitur untuk mengatur. |
+| indeks | Int32 | Indeks dari fitur. |
+| feature | Feature | Fitur yang akan diatur. |
 
 ### Pengecualian
 
@@ -27,11 +27,11 @@ public virtual void ReplaceAt(int index, Feature feature)
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

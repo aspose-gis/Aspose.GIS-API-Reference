@@ -1,7 +1,7 @@
 ---
-title: IGeometry.SpatiallyEquals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menentukan apakah geometri ini secara spasial sama dengan geometri yang ditentukan.
+title: "IGeometry.SpatiallyEquals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menentukan apakah geometri ini secara spasial sama dengan geometri yang ditentukan"
 type: docs
 weight: 320
 url: /id/net/aspose.gis.geometries/igeometry/spatiallyequals/
@@ -14,34 +14,36 @@ Menentukan apakah geometri ini secara spasial sama dengan geometri yang ditentuk
 public bool SpatiallyEquals(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini "spasial sama" dengan geometri yang ditentukan.`false` sebaliknya.
+`true` if this geometry "spatially equals" to specified geometry. `false` otherwise.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari geometri tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji kesetaraan dalam hal matriks persimpangan DE-9IM. Itu tidak tergantung pada urutan komponen (misalnya urutan cincin interior dalam poligon), nilai Z dan M. Pada dasarnya, ini menguji bahwa dua geometri menempati "ruang" yang sama saat diproyeksikan pada ruang dua dimensi. Metode ini setara dengan: Lihat Spesifikasi Fitur Sederhana OpenGIS untuk detail lebih lanjut tentang DE-9IM.
+Metode ini menguji kesetaraan dalam hal matriks irisan DE-9IM. Metode ini tidak bergantung pada urutan komponen (misalnya urutan cincin interior dalam poligon), nilai Z dan M. Pada dasarnya, metode ini menguji bahwa dua geometri menempati "ruang" yang sama ketika diproyeksikan ke ruang dua dimensi. Metode ini setara dengan:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
-### Lihat juga
+Lihat OpenGIS Simple Features Specification untuk detail lebih lanjut tentang DE-9IM.
+
+### Lihat Juga
 
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

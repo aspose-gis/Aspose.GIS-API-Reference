@@ -1,23 +1,23 @@
 ---
-title: Extent.XMin
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent Properti. Nilai minimum koordinat X.
+title: "Extent.XMin"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Extent. Nilai minimum dari koordinat X"
 type: docs
 weight: 80
 url: /id/net/aspose.gis/extent/xmin/
 ---
 ## Extent.XMin property
 
-Nilai minimum koordinat X.
+Nilai minimum dari koordinat X.
 
 ```csharp
 public double XMin { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

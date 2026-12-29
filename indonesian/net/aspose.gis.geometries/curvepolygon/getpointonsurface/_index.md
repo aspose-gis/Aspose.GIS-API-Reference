@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon metode. Menemukan titik yang dijamin berada pada poligon lengkung ini.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CurvePolygon. Menemukan titik yang dijamin berada pada poligon melengkung ini"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-Menemukan titik yang dijamin berada pada poligon lengkung ini.
+Menemukan titik yang dijamin berada pada poligon melengkung ini.
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah titik pada poligon melengkung ini. Titik kosong jika poligon lengkung ini tidak memiliki interior.
+Sebuah titik pada poligon melengkung ini. Titik kosong jika poligon melengkung ini tidak memiliki interior.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | poligon melengkung tidak valid sedemikian rupa sehingga operasi tidak dapat diselesaikan. |
+| InvalidOperationException | Poligon melengkung tidak valid sehingga operasi tidak dapat diselesaikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

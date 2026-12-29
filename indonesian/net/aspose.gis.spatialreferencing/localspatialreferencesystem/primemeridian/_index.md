@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LocalSpatialReferenceSystem Properti. MelemparInvalidOperationException  karena SRS Lokal tidak memiliki meridian prima.
+title: "LocalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LocalSpatialReferenceSystem. Melempar InvalidOperationException karena Local SRS tidak memiliki meridian utama"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/localspatialreferencesystem/primemeridian/
 ---
 ## LocalSpatialReferenceSystem.PrimeMeridian property
 
-MelemparInvalidOperationException , karena SRS Lokal tidak memiliki meridian prima.
+Melempar InvalidOperationException, karena SRS Lokal tidak memiliki meridian utama.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [LocalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

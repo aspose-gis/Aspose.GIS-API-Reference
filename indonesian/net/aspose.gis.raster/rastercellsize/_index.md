@@ -1,9 +1,9 @@
 ---
-title: Class RasterCellSize
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.RasterCellSize kelas. Menjelaskan ukuran skala dan rotasi sel raster pada peta.
+title: "Kelas RasterCellSize"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Raster.RasterCellSize. Menjelaskan skala ukuran dan rotasi sel raster pada peta"
 type: docs
-weight: 1370
+weight: 3810
 url: /id/net/aspose.gis.raster/rastercellsize/
 ---
 ## RasterCellSize class
@@ -16,31 +16,31 @@ public class RasterCellSize : IRasterCellSize
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | Konstruktor default. |
+| [RasterCellSize](rastercellsize/)() | Buat sebuah instance dari `RasterCellSize`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Hitung tinggi piksel. |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Mendapat atau menetapkan komponen x dari lebar piksel (skala x). |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Mendapat atau menyetel komponen y dari tinggi piksel (skala y), biasanya negatif. |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Mendapat atau menyetel komponen x dari tinggi piksel (miring x). |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Mendapat atau menyetel komponen y dari lebar piksel (miring y). |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Mendapatkan atau mengatur komponen x dari lebar piksel (skala-x). |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Mendapatkan atau mengatur komponen y dari tinggi piksel (skala-y), biasanya negatif. |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Mendapatkan atau mengatur komponen x dari tinggi piksel (kemiringan-x). |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Mendapatkan atau mengatur komponen y dari lebar piksel (kemiringan-y). |
 | [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Hitung lebar piksel. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | Mengembalikan string yang mewakili objek saat ini. |
+| override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | Mengembalikan string yang merepresentasikan objek saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterCellSize](../irastercellsize/)
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

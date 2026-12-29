@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Opacity
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterImageMarker Properti. Opasitas lapisan. Nilai default adalah 1.0.
+title: "RasterImageMarker.Opacity"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterImageMarker. Opasitas lapisan. Nilai default adalah 1.0"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
@@ -20,10 +20,10 @@ public double Opacity { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Argumen kurang dari 0 atau lebih besar dari 1. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterImageMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

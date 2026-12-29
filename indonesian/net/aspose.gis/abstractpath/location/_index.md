@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.Location
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath Properti. Mendapat representasi string dari lokasi iniJalur Abstrak .
+title: "AbstractPath.Location"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti AbstractPath. Mendapatkan representasi string dari lokasi AbstractPath ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/abstractpath/location/
 ---
 ## AbstractPath.Location property
 
-Mendapat representasi string dari lokasi ini`Jalur Abstrak` .
+Mendapatkan representasi string dari lokasi `AbstractPath` ini.
 
 ```csharp
 public abstract string Location { get; }
 ```
 
-### Perkataan
+## Catatan
 
-Ada dua[`AbstractPath`](../) itu sama`Location` arahkan ke file atau direktori yang sama. Representasi string harus digunakan[`Separator`](../separator/) untuk memisahkan tingkat direktori. Sebagai contoh, untuk sistem file lokal lokasi adalah jalur sistem file, untuk gumpalan Azure dapat berupa jalur ke gumpalan dalam wadah gumpalan.
+Setiap dua [`AbstractPath`](../) yang memiliki `Location` yang sama menunjuk ke file atau direktori yang sama. Representasi string harus menggunakan [`Separator`](../separator/) untuk memisahkan tingkat direktori. Sebagai contoh, untuk sistem file lokal sebuah lokasi adalah jalur sistem file, untuk Azure blobs dapat berupa jalur ke blob dalam sebuah kontainer blob.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

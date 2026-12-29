@@ -1,313 +1,313 @@
 ---
-title: VectorLayer.Create
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. Membuat layer dan membukanya untuk menambahkan fitur baru.
+title: "VectorLayer.Create"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Membuat lapisan dan membukanya untuk menambahkan fitur baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/vectorlayer/create/
 ---
 ## Create(string, FileDriver) {#create_4}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | String | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan hanya tulis.
+Lapisan hanya-tulis.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat menulis fitur ke file. |
+| ArgumentNullException | Jalur adalah `null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| [GisException](../../gisexception/) | Kesalahan menulis fitur ke file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions) {#create_5}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan hanya tulis.
+Lapisan hanya-tulis.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat menulis fitur ke file. |
+| ArgumentNullException | Jalur adalah `null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| [GisException](../../gisexception/) | Kesalahan menulis fitur ke file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | AbstractPath | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan hanya tulis.
+Lapisan hanya-tulis.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat menulis fitur ke file. |
+| ArgumentNullException | Jalur adalah `null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| [GisException](../../gisexception/) | Kesalahan menulis fitur ke file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan hanya tulis.
+Lapisan hanya-tulis.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat menulis fitur ke file. |
+| ArgumentNullException | Jalur adalah `null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| [GisException](../../gisexception/) | Kesalahan menulis fitur ke file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, SpatialReferenceSystem) {#create_7}
 
-Membuat layer dan membukanya untuk ditambahkan.
+Membuat lapisan dan membukanya untuk menambahkan.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | String | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../).
+Sebuah instance dari [`VectorLayer`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
+| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, SpatialReferenceSystem) {#create_3}
 
-Membuat layer dan membukanya untuk ditambahkan.
+Membuat lapisan dan membukanya untuk menambahkan.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | AbstractPath | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../).
+Sebuah instance dari [`VectorLayer`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
+| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_6}
 
-Membuat layer dan membukanya untuk ditambahkan.
+Membuat lapisan dan membukanya untuk menambahkan.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../).
+Sebuah instance dari [`VectorLayer`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
+| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_2}
 
-Membuat layer dan membukanya untuk ditambahkan.
+Membuat lapisan dan membukanya untuk menambahkan.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../).
+Sebuah instance dari [`VectorLayer`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
+| NotSupportedException | Sistem referensi spasial tidak didukung oleh driver. Gunakan [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) untuk memeriksa apakah sistem referensi spasial didukung. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

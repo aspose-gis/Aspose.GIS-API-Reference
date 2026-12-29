@@ -1,66 +1,66 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. Mendapat fitur terdekat dengan koordinat yang disediakan.
+title: "VectorLayer.NearestTo"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Mendapatkan fitur terdekat ke koordinat yang diberikan"
 type: docs
-weight: 150
+weight: 170
 url: /id/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Mendapat fitur terdekat dengan koordinat yang disediakan.
+Mendapatkan fitur terdekat ke koordinat yang diberikan.
 
 ```csharp
 public Feature NearestTo(double x, double y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | x | Double | X dari koordinat. |
 | y | Double | Y dari koordinat. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur terdekat dengan koordinat yang disediakan.
+Fitur terdekat ke koordinat yang diberikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Mendapat fitur terdekat ke titik yang disediakan.
+Mendapatkan fitur terdekat ke titik yang diberikan.
 
 ```csharp
 public Feature NearestTo(IPoint point)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| point | IPoint | Inti nya. |
+| IPoint | Titik yang akan ditambahkan. | Titik. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur terdekat ke titik yang disediakan.
+Fitur terdekat ke titik yang diberikan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Intinya adalah`null`. |
-| ArgumentException | Poin kosong atau tidak valid. |
+| ArgumentNullException | Titik bernilai `null`. |
+| ArgumentException | Titik kosong atau tidak valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

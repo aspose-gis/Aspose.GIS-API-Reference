@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystemParameters Properti. Nama SRS geosentris. Standarnya adalah Tanpa Nama.
+title: "GeocentricSpatialReferenceSystemParameters.Name"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeocentricSpatialReferenceSystemParameters. Nama SRS geosentrik. Default adalah Unnamed"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-Nama SRS geosentris. Standarnya adalah "Tanpa Nama".
+Nama SRS geosentrik. Default adalah "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

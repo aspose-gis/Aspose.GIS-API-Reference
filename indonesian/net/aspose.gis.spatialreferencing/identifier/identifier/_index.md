@@ -1,7 +1,7 @@
 ---
-title: Identifier.Identifier
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Identifier konstruktor. Buat instance baru.
+title: "Identifier.Identifier"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor Identifier. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/identifier/identifier/
@@ -14,21 +14,21 @@ Buat instance baru.
 public Identifier(string authorityName, string authorityUniqueIdentifier)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| authorityName | String | [`AuthorityName`](../authorityname/) . |
-| authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) . |
+| authorityName | String | [`AuthorityName`](../authorityname/). |
+| authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/). |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | *authorityName* atau*authorityUniqueIdentifier* adalah`null` . |
+| ArgumentNullException | *authorityName* atau *authorityUniqueIdentifier* adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../identifier/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

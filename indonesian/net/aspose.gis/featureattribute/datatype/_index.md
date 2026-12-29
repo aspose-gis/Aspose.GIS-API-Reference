@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapatkan tipe data dari atribut.
+title: "FeatureAttribute.DataType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute property. Mendapatkan tipe data dari atribut"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/featureattribute/datatype/
@@ -14,9 +14,9 @@ Mendapatkan tipe data dari atribut.
 public AttributeDataType DataType { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Tipe data atribut.
+Tipe data dari atribut.
 
 ### Pengecualian
 
@@ -24,11 +24,11 @@ Tipe data atribut.
 | --- | --- |
 | InvalidOperationException | Atribut terkunci. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

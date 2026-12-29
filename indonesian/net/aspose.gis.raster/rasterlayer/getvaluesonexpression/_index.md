@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetValuesOnExpression
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Membaca dan memproses nilai pita dalam sebuah ekspresi.
+title: "RasterLayer.GetValuesOnExpression"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "RasterLayer metode. Membaca dan memproses nilai band dalam sebuah ekspresi"
 type: docs
 weight: 190
 url: /id/net/aspose.gis.raster/rasterlayer/getvaluesonexpression/
@@ -14,17 +14,17 @@ Membaca dan memproses nilai pita dalam sebuah ekspresi.
 public void GetValuesOnExpression(RasterRect rect, RasterReadExpression expression)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | rect | RasterRect | Blok sel raster tempat nilai dibaca. |
-| expression | RasterReadExpression | Menyediakan cara untuk memproses nilai pita. |
+| ekspresi | RasterReadExpression | Menyediakan cara untuk memproses nilai band. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterRect](../../rasterrect/)
 * delegate [RasterReadExpression](../../rasterreadexpression/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

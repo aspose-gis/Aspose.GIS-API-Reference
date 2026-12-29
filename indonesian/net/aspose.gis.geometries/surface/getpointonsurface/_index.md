@@ -1,28 +1,28 @@
 ---
-title: Surface.GetPointOnSurface
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Surface metode. Menemukan titik yang dijamin berada di permukaan ini.
+title: "Surface.GetPointOnSurface"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Surface. Menemukan titik yang dijamin berada pada permukaan ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/surface/getpointonsurface/
 ---
 ## Surface.GetPointOnSurface method
 
-Menemukan titik yang dijamin berada di permukaan ini.
+Menemukan titik yang dijamin berada pada permukaan ini.
 
 ```csharp
 public abstract IPoint GetPointOnSurface()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah titik di permukaan ini. Titik kosong jika permukaan ini tidak memiliki interior.
+Sebuah titik pada permukaan ini. Titik kosong jika permukaan ini tidak memiliki interior.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [Surface](../)
-* ruang nama [Aspose.Gis.Geometries](../../surface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapGeneratorOptions Properti. Tinggi peta jumlah baris.
+title: "MapGeneratorOptions.Height"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MapGeneratorOptions properti. Tinggi jumlah baris peta"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
@@ -14,10 +14,10 @@ Tinggi peta (jumlah baris).
 public int Height { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

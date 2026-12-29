@@ -1,31 +1,31 @@
 ---
-title: JoinOptions.ConditionComparer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: JoinOptions Properti. Menentukan cara fitur dari dua lapisan terkait dalam kueri dengan menentukan logika yang akan digunakan dalam membandingkan nilai dari fitur.
+title: "JoinOptions.ConditionComparer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti JoinOptions. Mendefinisikan cara fitur dari dua lapisan saling terkait dalam kueri dengan menentukan logika yang digunakan untuk membandingkan nilai-nilai dari fitur"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.relationship.joins/joinoptions/conditioncomparer/
 ---
 ## JoinOptions.ConditionComparer property
 
-Menentukan cara fitur dari dua lapisan terkait dalam kueri dengan menentukan logika yang akan digunakan dalam membandingkan nilai dari fitur.
+Mendefinisikan cara fitur dari dua lapisan saling terkait dalam sebuah kueri dengan menentukan logika yang akan digunakan untuk membandingkan nilai-nilai dari fitur-fitur tersebut.
 
 ```csharp
 public IEqualityComparer<object> ConditionComparer { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Secara default, ini menentukan apakah dua objek sama:
+Secara default, ia menentukan apakah dua objek sama:
 
 ```csharp
 EqualityComparer<object>.Default;  
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [JoinOptions](../)
-* ruang nama [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

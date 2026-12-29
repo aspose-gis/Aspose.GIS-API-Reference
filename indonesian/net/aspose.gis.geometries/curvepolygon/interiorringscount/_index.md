@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon Properti. Mendapat jumlah cincin interior.
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CurvePolygon. Mendapatkan jumlah cincin interior"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 ---
 ## CurvePolygon.InteriorRingsCount property
 
-Mendapat jumlah cincin interior.
+Mendapatkan jumlah cincin dalam.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jumlah cincin bagian dalam.
+Jumlah cincin interior.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetValues
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Membaca nilai dalam sel yang ditentukan.
+title: "RasterLayer.GetValues"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "RasterLayer metode. Membaca nilai dalam sel yang ditentukan"
 type: docs
 weight: 170
 url: /id/net/aspose.gis.raster/rasterlayer/getvalues/
@@ -14,20 +14,20 @@ Membaca nilai dalam sel yang ditentukan.
 public IRasterValues GetValues(int cellX, int cellY)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| cellX | Int32 | Nilai untuk kolom (koordinat x). Penomoran dimulai dari 0. |
-| cellY | Int32 | Nilai untuk baris (koordinat y). Penomoran dimulai dari 0. |
+| cellX | Int32 | Nilai untuk kolom (koordinat-x). Penomoran dimulai dari 0. |
+| cellY | Int32 | Nilai untuk baris (koordinat-y). Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai raster.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

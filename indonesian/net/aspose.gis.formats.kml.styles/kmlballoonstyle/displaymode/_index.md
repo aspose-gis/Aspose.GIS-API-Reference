@@ -1,24 +1,24 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlBalloonStyle Properti. Mengontrol apakah balon ditampilkan atau disembunyikan. Nilai default adalahShow
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlBalloonStyle properti. Mengontrol apakah balon ditampilkan atau disembunyikan. Nilai default adalah Show"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-Mengontrol apakah balon ditampilkan atau disembunyikan. Nilai default adalahShow
+Mengontrol apakah balon ditampilkan atau disembunyikan. Nilai default adalah Tampilkan
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

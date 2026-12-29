@@ -1,7 +1,7 @@
 ---
-title: SimplifySegmentsOptions.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimplifySegmentsOptions metode. Buat salinan objek.
+title: "SimplifySegmentsOptions.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SimplifySegmentsOptions. Membuat salinan objek"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geotools/simplifysegmentsoptions/clone/
@@ -14,14 +14,14 @@ Buat salinan objek.
 public SimplifySegmentsOptions Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Klon opsi.
+Salinan opsi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimplifySegmentsOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

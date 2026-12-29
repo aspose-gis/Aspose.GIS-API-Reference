@@ -1,28 +1,28 @@
 ---
-title: Extent.ToPolygon
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent metode. Mengonversi luasan ini menjadi poligon persegi panjang yang mewakilinya.
+title: "Extent.ToPolygon"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Extent. Mengonversi extent ini menjadi poligon persegi panjang yang mewakilinya."
 type: docs
 weight: 210
 url: /id/net/aspose.gis/extent/topolygon/
 ---
 ## Extent.ToPolygon method
 
-Mengonversi luasan ini menjadi poligon persegi panjang yang mewakilinya.
+Mengonversi ekstensi ini menjadi poligon persegi panjang yang merepresentasikannya.
 
 ```csharp
 public Polygon ToPolygon()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah persegi panjang[`Polygon`](../../../aspose.gis.geometries/polygon/)yang mewakili sejauh ini. Untuk extent yang tidak valid, poligon kosong dikembalikan.
+Sebuah [`Polygon`](../../../aspose.gis.geometries/polygon/) persegi panjang yang mewakili extent ini. Untuk extent yang tidak valid, poligon kosong dikembalikan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

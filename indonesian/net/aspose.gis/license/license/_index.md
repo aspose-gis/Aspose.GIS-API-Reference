@@ -1,23 +1,47 @@
 ---
-title: License.License
-second_title: Aspose.GIS untuk Referensi .NET API
-description: License konstruktor. Konstruktor default.
+title: "License.License"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor License. Menginisialisasi instance baru dari kelas ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/license/license/
 ---
 ## License constructor
 
-Konstruktor default.
+Menginisialisasi instance baru dari kelas ini.
 
 ```csharp
 public License()
 ```
 
-### Lihat juga
+## Contoh
+
+Dalam contoh ini, akan dilakukan upaya untuk menemukan file lisensi bernama MyLicense.lic di folder yang berisi komponen, di folder yang berisi assembly pemanggil, di folder assembly entri, dan kemudian di sumber daya tersemat dari assembly pemanggil.
+
+```csharp
+[C#]
+
+License license = new License();
+license.SetLicense("MyLicense.lic");
+
+
+[Visual Basic]
+
+Dim license As license = New license
+License.SetLicense("MyLicense.lic")
+```
+
+file jar komponen:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### Lihat Juga
 
 * class [License](../)
-* ruang nama [Aspose.Gis](../../license/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: AbstractPath.Delete
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Menghapus file yang ditunjuk oleh jalur ini.
+title: "AbstractPath.Delete"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Menghapus file yang ditunjuk oleh jalur ini"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/abstractpath/delete/
@@ -18,16 +18,16 @@ public abstract void Delete()
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Argumen menunjuk ke direktori, bukan file. |
+| InvalidOperationException | Argumen menunjuk ke direktori alih-alih file. |
 
-### Perkataan
+## Catatan
 
-Tidak terkecuali dilemparkan jika file tidak ada.
+Tidak ada pengecualian yang dilempar jika file tidak ada.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

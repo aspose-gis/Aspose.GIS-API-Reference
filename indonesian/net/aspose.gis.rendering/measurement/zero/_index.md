@@ -1,23 +1,23 @@
 ---
-title: Measurement.Zero
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Measurement Properti. Ukuran panjang nol.
+title: "Measurement.Zero"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Measurement. Sebuah pengukuran dengan panjang nol"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering/measurement/zero/
 ---
 ## Measurement.Zero property
 
-Ukuran panjang nol.
+Pengukuran dengan panjang nol.
 
 ```csharp
 public static Measurement Zero { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../)
-* ruang nama [Aspose.Gis.Rendering](../../measurement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

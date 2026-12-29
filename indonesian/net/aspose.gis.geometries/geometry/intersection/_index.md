@@ -1,40 +1,40 @@
 ---
-title: Geometry.Intersection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Membangun persimpangan antara geometri ini dan geometri tertentu.
+title: "Geometry.Intersection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Membuat irisan antara geometri ini dan geometri yang ditentukan"
 type: docs
 weight: 270
 url: /id/net/aspose.gis.geometries/geometry/intersection/
 ---
 ## Geometry.Intersection method
 
-Membangun persimpangan antara geometri ini dan geometri tertentu.
+Membangun irisan antara geometri ini dan geometri yang ditentukan.
 
 ```csharp
 public IGeometry Intersection(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri untuk menghitung persimpangan dengan. |
+| lain | IGeometry | Sebuah geometri untuk menghitung irisan dengan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang mewakili perpotongan geometri ini dan argumen. Geometri hasil berisi set titik yang ada di geometri ini dan argumen.
+Sebuah geometri yang mewakili irisan antara geometri ini dan sebuah argumen. Geometri hasil berisi himpunan titik yang ada di kedua geometri ini dan argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | *other* adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | *other* adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometry tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometry ke sistem referensi spasial yang sama. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

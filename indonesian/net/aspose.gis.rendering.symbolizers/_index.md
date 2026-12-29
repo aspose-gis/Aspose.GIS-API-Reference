@@ -1,38 +1,38 @@
 ---
-title: Aspose.Gis.Rendering.Symbolizers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers namespace menyediakan kelas untuk mengonfigurasi fitur vektor rendering.
+title: "Aspose.Gis.Rendering.Symbolizers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.Rendering.Symbolizers menyediakan kelas-kelas untuk mengkonfigurasi fitur vektor rendering."
 type: docs
-weight: 360
+weight: 740
 url: /id/net/aspose.gis.rendering.symbolizers/
 ---
-`Aspose.Gis.Rendering.Symbolizers` namespace menyediakan kelas untuk mengonfigurasi fitur vektor rendering.
+`Aspose.Gis.Rendering.Symbolizers` namespace menyediakan kelas untuk mengkonfigurasi rendering fitur vektor.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [GeometryGenerator](./geometrygenerator/) | Hiasi simbol untuk mengubah geometri fitur sebelum merender. |
-| [LayeredSymbolizer](./layeredsymbolizer/) | Simbol yang merender beberapa simbol lainnya. |
-| [MarkerCluster](./markercluster/) | Simbol cluster penanda. |
-| [MarkerLine](./markerline/) | Simbol garis penanda. |
-| [MarkerPatternFill](./markerpatternfill/) | Simbol isian pola penanda. |
-| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Menerapkan simbol yang benar ke geometri fitur menurut jenis geometrinya. |
-| [NullVectorSymbolizer](./nullvectorsymbolizer/) | Itu`NullSymbolizer` tidak menggambar apa pun dan secara efektif melewatkan rendering geometri yang diterapkan. |
-| [RasterImageMarker](./rasterimagemarker/) | Simbol ini merender gambar raster yang disediakan. |
-| [Rule](./rule/) | Aturan yang ditentukan pengguna untuk[`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) . |
-| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Menerapkan simbol untuk menampilkan geometri menurut aturan yang ditentukan pengguna. |
-| [SimpleFill](./simplefill/) | Simbol poligon sederhana. |
-| [SimpleLine](./simpleline/) | Simbol garis sederhana. |
-| [SimpleMarker](./simplemarker/) | Simbol titik sederhana. |
-| [VectorSymbolizer](./vectorsymbolizer/) | Kelas root abstrak untuk simbol yang merender fitur vektor. |
-## Pencacahan
+| [GeometryGenerator](./geometrygenerator/) | Hias sebuah simbolizer untuk memodifikasi geometri fitur sebelum rendering. |
+| [LayeredSymbolizer](./layeredsymbolizer/) | Sebuah simbolizer yang merender beberapa simbolizer lainnya. |
+| [MarkerCluster](./markercluster/) | Simbolizer klaster penanda. |
+| [MarkerLine](./markerline/) | Simbolizer garis penanda. |
+| [MarkerPatternFill](./markerpatternfill/) | Simbolizer pola isi penanda. |
+| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Menerapkan simbolizer yang tepat pada geometri fitur sesuai dengan tipe geometri‑nya. |
+| [NullVectorSymbolizer](./nullvectorsymbolizer/) | `NullSymbolizer` tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkan padanya. |
+| [RasterImageMarker](./rasterimagemarker/) | Simbolizer ini merender gambar raster yang disediakan. |
+| [Rule](./rule/) | Aturan yang ditentukan pengguna untuk [`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/). |
+| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Menerapkan simbolizer ke geometri fitur sesuai dengan aturan yang ditentukan pengguna. |
+| [SimpleFill](./simplefill/) | Simbolizer poligon sederhana. |
+| [SimpleLine](./simpleline/) | Simbolizer garis sederhana. |
+| [SimpleMarker](./simplemarker/) | Simbolizer titik sederhana. |
+| [VectorSymbolizer](./vectorsymbolizer/) | Kelas akar abstrak untuk simbolizer yang merender fitur vektor. |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
 | [HorizontalAnchor](./horizontalanchor/) | Menentukan sisi yang akan disejajarkan secara horizontal. |
-| [MarkerShapeType](./markershapetype/) | Jenis bentuk penanda. |
-| [RenderingOrder](./renderingorder/) | Menentukan urutan rendering. |
+| [MarkerShapeType](./markershapetype/) | Tipe bentuk penanda. |
+| [RenderingOrder](./renderingorder/) | Menentukan urutan perenderan. |
 | [VerticalAnchor](./verticalanchor/) | Menentukan sisi yang akan disejajarkan secara vertikal. |
 
 

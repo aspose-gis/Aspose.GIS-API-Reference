@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiCurve Properti. Menentukan apakah kurva ini tertutup.
+title: "MultiCurve.IsClosed"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MultiCurve properti. Menentukan apakah kurva ini tertutup"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/multicurve/isclosed/
@@ -14,14 +14,14 @@ Menentukan apakah kurva ini tertutup.
 public virtual bool IsClosed { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini ditutup; jika tidak,`false` .
+`true` jika instance ini tertutup; sebaliknya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MultiCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../multicurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

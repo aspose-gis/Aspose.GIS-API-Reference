@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsValid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Sama sepertiValidate  tapi jangan kembalikan pesan kesalahan.
+title: "SpatialReferenceSystem.IsValid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Sama dengan Validate tetapi tidak mengembalikan pesan error."
 type: docs
 weight: 150
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/
 ---
 ## SpatialReferenceSystem.IsValid property
 
-Sama seperti[`Validate`](../validate/) , tapi jangan kembalikan pesan kesalahan.
+Sama dengan [`Validate`](../validate/), tetapi tidak mengembalikan pesan error.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika SRS valid,`false` jika tidak.
+`true` jika SRS valid, `false` jika tidak.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

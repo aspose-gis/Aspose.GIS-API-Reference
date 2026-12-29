@@ -1,7 +1,7 @@
 ---
-title: Feature.UnsetValue
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Menghapus nilai atribut dari fitur ini.
+title: "Feature.UnsetValue"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Menghapus nilai atribut dari fitur ini"
 type: docs
 weight: 130
 url: /id/net/aspose.gis/feature/unsetvalue/
@@ -14,7 +14,7 @@ Menghapus nilai atribut dari fitur ini.
 public void UnsetValue(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | attributeName | String | Nama atribut. |
 
@@ -23,14 +23,14 @@ public void UnsetValue(string attributeName)
 | pengecualian | kondisi |
 | --- | --- |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidOperationException | Nilai atribut ini tidak dapat dibatalkan. |
+| InvalidOperationException | Nilai atribut ini tidak dapat dihapus. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class KmlAbstractColorStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle kelas. Menyediakan elemen untuk menentukan warna dan mode warna dari jenis gaya yang berasal darinya.
+title: "Kelas KmlAbstractColorStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle. Menyediakan elemen untuk menentukan warna dan mode warna dari tipe gaya yang diturunkan darinya."
 type: docs
-weight: 420
+weight: 2060
 url: /id/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle class
 
-Menyediakan elemen untuk menentukan warna dan mode warna dari jenis gaya yang berasal darinya.
+Menyediakan elemen untuk menentukan warna dan mode warna dari tipe gaya yang diturunkan darinya.
 
 ```csharp
 public class KmlAbstractColorStyle
@@ -16,20 +16,20 @@ public class KmlAbstractColorStyle
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [KmlAbstractColorStyle](kmlabstractcolorstyle/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Menentukan warna elemen grafis. Nilai defaultWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Menentukan mode warna elemen grafis. Nilai Default: normal. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Menentukan warna elemen grafis. Nilai default Putih. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Menentukan mode warna elemen grafis. Nilai default: normal. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

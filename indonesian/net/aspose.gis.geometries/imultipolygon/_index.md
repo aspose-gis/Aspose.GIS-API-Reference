@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPolygon
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.IMultiPolygon antarmuka. AIMultiPolygon adalah satu dimensiIGeometryCollection yang unsurunsurnyaIPolygon s.
+title: "Antarmuka IMultiPolygon"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.IMultiPolygon. Sebuah IMultiPolygon adalah IGeometryCollection satu dimensi yang elemennya adalah IPolygons"
 type: docs
-weight: 1070
+weight: 2850
 url: /id/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-A`IMultiPolygon` adalah satu dimensi[`IGeometryCollection`](../igeometrycollection/) yang unsur-unsurnya[`IPolygon`](../ipolygon/) s.
+Sebuah `IMultiPolygon` adalah satu dimensi [`IGeometryCollection`](../igeometrycollection/) yang elemennya adalah [`IPolygon`](../ipolygon/)s.
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
@@ -16,14 +16,14 @@ public interface IMultiPolygon : IMultiSurface
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IMultiSurface](../imultisurface/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

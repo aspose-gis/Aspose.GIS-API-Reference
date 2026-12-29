@@ -1,61 +1,61 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoConvert metode. Mengembalikan posisi terhitung sebagai string dalam format yang ditentukan.
+title: "GeoConvert.AsPointText"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeoConvert. Mengembalikan posisi yang dihitung sebagai string dalam format yang ditentukan."
 type: docs
 weight: 10
 url: /id/net/aspose.gis/geoconvert/aspointtext/
 ---
 ## AsPointText(double, double, PointFormats) {#aspointtext_1}
 
-Mengembalikan posisi terhitung sebagai string dalam format yang ditentukan.
+Mengembalikan posisi yang dihitung sebagai string dalam format yang ditentukan.
 
 ```csharp
 public static string AsPointText(double latitude, double longitude, PointFormats format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| latitude | Double | Lintang posisi. |
-| longitude | Double | Posisi bujur. |
+| latitude | Double | Posisi lintang. |
+| garis bujur | Double | Posisi bujur. |
 | format | PointFormats | Format hasil. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Posisikan sebagai string.
+Posisi sebagai string.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* ruang nama [Aspose.Gis](../../geoconvert/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsPointText(IPoint, PointFormats) {#aspointtext}
 
-Mengembalikan posisi terhitung sebagai string dalam format yang ditentukan.
+Mengembalikan posisi yang dihitung sebagai string dalam format yang ditentukan.
 
 ```csharp
 public static string AsPointText(IPoint point, PointFormats format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| point | IPoint | objek IPoint. |
+| IPoint | Titik yang akan ditambahkan. | Objek IPoint. |
 | format | PointFormats | Format hasil. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Posisikan sebagai string.
+Posisi sebagai string.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* ruang nama [Aspose.Gis](../../geoconvert/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

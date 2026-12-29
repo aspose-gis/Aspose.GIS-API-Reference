@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.UpperLeftY
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer Properti. Mendapat koordinat y dari sudut kiri atas raster.
+title: "RasterLayer.UpperLeftY"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "RasterLayer properti. Mendapatkan koordinat y dari sudut kiri atas raster"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.raster/rasterlayer/upperlefty/
 ---
 ## RasterLayer.UpperLeftY property
 
-Mendapat koordinat y dari sudut kiri atas raster.
+Mendapatkan koordinat y sudut kiri atas raster.
 
 ```csharp
 public abstract double UpperLeftY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

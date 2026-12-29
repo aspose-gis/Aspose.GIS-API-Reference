@@ -1,32 +1,32 @@
 ---
-title: CurvePolygon.op_Inequality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon metode. Menerapkan operator .
+title: "CurvePolygon.op_Inequality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CurvePolygon. Mengimplementasikan operator"
 type: docs
 weight: 190
 url: /id/net/aspose.gis.geometries/curvepolygon/op_inequality/
 ---
 ## CurvePolygon Inequality operator
 
-Menerapkan operator !=.
+Mengimplementasikan operator !=.
 
 ```csharp
 public static bool operator !=(CurvePolygon a, CurvePolygon b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| a | CurvePolygon | Contoh A. |
-| b | CurvePolygon | Contoh B. |
+| a | CurvePolygon | Instansi A. |
+| b | CurvePolygon | Instansi B. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Hasil operator.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

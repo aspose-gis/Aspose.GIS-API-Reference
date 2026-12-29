@@ -1,32 +1,32 @@
 ---
-title: Rule.CreateElseRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Rule metode. Membuat aturan baru yang menerapkan simbol ke fitur setiap kali tidak cocok dengan aturan filter apa pun.
+title: "Rule.CreateElseRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Rule. Membuat aturan baru yang menerapkan simbolizer ke fitur setiap kali tidak cocok dengan aturan filter mana pun"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-Membuat aturan baru yang menerapkan simbol ke fitur setiap kali tidak cocok dengan aturan filter apa pun.
+Membuat aturan baru yang menerapkan simbolizer pada fitur setiap kali tidak cocok dengan aturan filter apa pun.
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Simbol untuk diterapkan. |
+| symbolizer | VectorSymbolizer | Symbolizer yang diterapkan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Objek Aturan Baru.
+Objek Rule baru.
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

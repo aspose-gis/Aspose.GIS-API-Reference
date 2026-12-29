@@ -1,14 +1,14 @@
 ---
-title: Interface ICompoundCurve
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.ICompoundCurve antarmuka. Kurva yang mewakili urutan kurva yang berdekatan sedemikian rupa sehingga kurva yang berdekatan digabungkan pada titik akhirnya.
+title: "Antarmuka ICompoundCurve"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.ICompoundCurve. Sebuah kurva yang merepresentasikan urutan kurva berurutan sehingga kurva yang berdekatan bergabung pada titik akhir mereka"
 type: docs
-weight: 970
+weight: 2750
 url: /id/net/aspose.gis.geometries/icompoundcurve/
 ---
 ## ICompoundCurve interface
 
-Kurva yang mewakili urutan kurva yang berdekatan sedemikian rupa sehingga kurva yang berdekatan digabungkan pada titik akhirnya.
+Kurva yang mewakili urutan kurva bersebelahan sehingga kurva yang berdekatan bergabung pada titik akhir mereka.
 
 ```csharp
 public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompoundCurve>
@@ -16,21 +16,21 @@ public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompo
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Mendapat jumlah kurva di`ICompoundCurve` . |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Mendapatkan[`ICurve`](../icurve/) pada indeks yang ditentukan. |
+| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Mendapatkan jumlah kurva dalam `ICompoundCurve`. |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Mendapatkan [`ICurve`](../icurve/) pada indeks yang ditentukan. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../icurve/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Geometry.IsEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry Properti. Mendapat nilai yang menunjukkan apakah instance ini kosong.
+title: "Geometry.IsEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Geometry. Mendapatkan nilai yang menunjukkan apakah instance ini kosong"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geometries/geometry/isempty/
 ---
 ## Geometry.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah instance ini kosong.
+Mendapatkan nilai yang menunjukkan apakah instance ini kosong.
 
 ```csharp
 public virtual bool IsEmpty { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini kosong; jika tidak,`false` .
+`true` jika instance ini kosong; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

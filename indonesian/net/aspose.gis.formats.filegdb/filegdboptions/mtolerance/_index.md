@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.MTolerance
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbOptions Properti. M toleransi gertakan.
+title: "FileGdbOptions.MTolerance"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbOptions. Toleransi snapping M"
 type: docs
-weight: 50
+weight: 80
 url: /id/net/aspose.gis.formats.filegdb/filegdboptions/mtolerance/
 ---
 ## FileGdbOptions.MTolerance property
 
-M toleransi gertakan.
+Toleransi snapping M.
 
 ```csharp
 public double? MTolerance { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan. Parameter ini mengontrol toleransi gertakan yang digunakan untuk fitur ArcGIS lanjutan. Ini tidak memengaruhi perilaku Aspose.GIS, tetapi dapat digunakan oleh ArcGIS. Unit parameter adalah satuan dari sistem referensi spasial. Jika diatur ke`null` , default digunakan. Standarnya adalah 0,001.
+Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan serta penyuntingan. Parameter ini mengontrol toleransi snapping yang digunakan untuk fitur ArcGIS lanjutan. Tidak memengaruhi perilaku Aspose.GIS, tetapi dapat digunakan oleh ArcGIS. Satuan parameter adalah satuan sistem referensi spasial. Jika diatur ke `null`, nilai default akan digunakan. Nilai default adalah 0.001.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbOptions](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

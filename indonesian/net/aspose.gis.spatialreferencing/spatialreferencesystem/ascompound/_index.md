@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan SRS ini dikonversi keCompoundSpatialReferenceSystem . GunakanIsCompound untuk mengetahui apakah konversi dimungkinkan.
+title: "SpatialReferenceSystem.AsCompound"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan SRS ini yang dikonversi ke CompoundSpatialReferenceSystem. Gunakan IsCompound untuk mengetahui apakah konversi memungkinkan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/
 ---
 ## SpatialReferenceSystem.AsCompound property
 
-Mengembalikan SRS ini dikonversi ke[`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/) . Gunakan[`IsCompound`](../iscompound/) untuk mengetahui apakah konversi dimungkinkan.
+Mengembalikan SRS ini yang dikonversi ke [`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/). Gunakan [`IsCompound`](../iscompound/) untuk mengetahui apakah konversi memungkinkan.
 
 ```csharp
 public virtual CompoundSpatialReferenceSystem AsCompound { get; }
@@ -18,13 +18,13 @@ public virtual CompoundSpatialReferenceSystem AsCompound { get; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Konversi tidak dimungkinkan. |
+| InvalidOperationException | Konversi tidak memungkinkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

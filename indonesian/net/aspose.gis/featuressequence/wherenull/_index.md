@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memilih fitur dengan atribut yang sama dengan nol.
+title: "FeaturesSequence.WhereNull"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Memilih fitur dengan atribut yang bernilai null"
 type: docs
-weight: 130
+weight: 140
 url: /id/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-Memilih fitur dengan atribut yang sama dengan nol.
+Memilih fitur dengan atribut sama dengan null.
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| attributeName | String | Atribut yang akan difilter menurut. |
+| attributeName | String | Atribut untuk difilter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur dengan nilai atribut sama dengan null.
+Fitur dengan nilai atribut bernilai null.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada atribut dengan nama seperti itu dalam urutan fitur ini. |
+| ArgumentException | Tidak ada atribut dengan nama tersebut dalam urutan fitur ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

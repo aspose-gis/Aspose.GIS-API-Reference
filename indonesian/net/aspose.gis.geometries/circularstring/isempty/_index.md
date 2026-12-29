@@ -1,27 +1,27 @@
 ---
-title: CircularString.IsEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString Properti. Mendapat nilai yang menunjukkan apakah instance ini kosong.
+title: "CircularString.IsEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CircularString. Mengembalikan nilai yang menunjukkan apakah instance ini kosong"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.geometries/circularstring/isempty/
 ---
 ## CircularString.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah instance ini kosong.
+Mendapatkan nilai yang menunjukkan apakah instance ini kosong.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini kosong; jika tidak,`false` .
+`true` jika instance ini kosong; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

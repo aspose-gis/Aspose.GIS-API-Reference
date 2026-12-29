@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
+title: "CurvePolygon.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CurvePolygon method. Menentukan apakah objek yang ditentukan sama dengan objek saat ini"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.geometries/curvepolygon/equals/
@@ -14,19 +14,19 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan objek saat ini. |
+| obj | Objek | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,19 +38,19 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public bool Equals(ICurvePolygon other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ICurvePolygon | Objek untuk dibandingkan dengan objek ini. |
+| lain | ICurvePolygon | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek saat ini sama dengan*other* parameter; jika tidak, salah.
+true jika objek saat ini sama dengan parameter *other*; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

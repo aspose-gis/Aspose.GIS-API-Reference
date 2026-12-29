@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SavingOptions Properti. Opsi khusus driver untuk lapisan keluaran.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SavingOptions. Opsi spesifik driver untuk lapisan output"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/savingoptions/spatialreferencesystem/
 ---
 ## SavingOptions.SpatialReferenceSystem property
 
-Opsi khusus driver untuk lapisan keluaran.
+Opsi khusus driver untuk lapisan output.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika tidak ditentukan`SpatialReferenceSystem` urutan fitur input digunakan.
+Jika tidak ditentukan, `SpatialReferenceSystem` dari urutan fitur input yang digunakan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* ruang nama [Aspose.Gis](../../savingoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

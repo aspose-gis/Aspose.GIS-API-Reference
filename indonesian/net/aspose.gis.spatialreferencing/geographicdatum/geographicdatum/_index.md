@@ -1,7 +1,7 @@
 ---
-title: GeographicDatum.GeographicDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicDatum konstruktor. Membuat instance baru.
+title: "GeographicDatum.GeographicDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GeographicDatum. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/geographicdatum/geographicdatum/
@@ -15,26 +15,26 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
     BursaWolfParameters toWgs84Parameters = null, Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama datum ini. |
-| ellipsoid | Ellipsoid | Ellipsoid dari datum ini. Tidak boleh nol. |
-| toWgs84Parameters | BursaWolfParameters | Parameter, yang dapat diberikan ke rumus bursa wolf, untuk mengubah koordinat pada datum ini menjadi koordinat pada datum WGS84. Jika datum ini dekat dengan WGS84 dan tidak diperlukan transformasi, berikan parameter bursa wolf dengan semua nilai diatur ke 0. Jika null, ToWgs84 akan disetel ke[`IsNull`](../../bursawolfparameters/isnull/) parameter. |
-| identifier | Identifier | Pengidentifikasi datum ini. |
+| nama | String | Nama datum ini. |
+| ellipsoid | Ellipsoid | Elipsoid dari datum ini. Tidak boleh null. |
+| toWgs84Parameters | BursaWolfParameters | Parameter, yang dapat diberikan ke formula bursa wolf, untuk mengonversi koordinat dalam datum ini menjadi koordinat dalam datum WGS84. Jika datum ini mendekati WGS84 dan tidak diperlukan transformasi, berikan parameter bursa wolf dengan semua nilai diatur ke 0. Jika null, ToWgs84 akan diatur ke parameter [`IsNull`](../../bursawolfparameters/isnull/). |
+| pengidentifikasi | Pengidentifikasi | Pengidentifikasi datum ini. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | ellipsoid adalah nol. |
+| ArgumentNullException | elipsoid adalah null. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../../ellipsoid/)
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [Identifier](../../identifier/)
 * class [GeographicDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

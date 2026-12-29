@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineLabelPlacement konstruktor. Membuat instance baru.
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor LineLabelPlacement. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
@@ -14,11 +14,11 @@ Membuat instance baru.
 public LineLabelPlacement()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineLabelPlacement](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,20 +30,20 @@ Membuat instance baru.
 public LineLabelPlacement(LineLabelPlacement other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | LineLabelPlacement | Yang lain[`LineLabelPlacement`](../) untuk menyalin data dari. |
+| other | LineLabelPlacement | Yang lain [`LineLabelPlacement`](../) untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineLabelPlacement](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

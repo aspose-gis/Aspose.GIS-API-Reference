@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "CurvePolygon.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CurvePolygon method. Mendapatkan salinan yang dapat diedit dari geometri ini"
 type: docs
 weight: 170
 url: /id/net/aspose.gis.geometries/curvepolygon/toeditable/
 ---
 ## CurvePolygon.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public CurvePolygon ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

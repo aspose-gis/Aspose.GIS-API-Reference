@@ -1,7 +1,7 @@
 ---
-title: KmlLineStyle.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlLineStyle Properti. Lebar garis dalam piksel. Nilai Default adalah 1.
+title: "KmlLineStyle.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti KmlLineStyle. Lebar garis dalam piksel. Nilai default adalah 1"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.kml.styles/kmllinestyle/width/
@@ -14,10 +14,10 @@ Lebar garis, dalam piksel. Nilai Default adalah '1'.
 public double Width { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlLineStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

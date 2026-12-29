@@ -1,36 +1,32 @@
 ---
-title: InMemoryDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: InMemoryDriver metode. Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+title: "InMemoryDriver.SupportsSpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode InMemoryDriver. Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.formats.inmemory/inmemorydriver/supportsspatialreferencesystem/
 ---
 ## InMemoryDriver.SupportsSpatialReferenceSystem method
 
-Menentukan, apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Nilai Boolean, menunjukkan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+Nilai Boolean, yang menunjukkan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
 
-### Perkataan
-
-Untuk EsriJson, satu-satunya sistem referensi spasial yang didukung adalah WGS84.
-
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* ruang nama [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.SetEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection metode. Membuat iniGeometry kosong.
+title: "GeometryCollection.SetEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeometryCollection. Membuat Geometry ini kosong"
 type: docs
 weight: 200
 url: /id/net/aspose.gis.geometries/geometrycollection/setempty/
 ---
 ## GeometryCollection.SetEmpty method
 
-Membuat ini[`Geometry`](../../geometry/) kosong.
+Membuat [`Geometry`](../../geometry/) ini kosong.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

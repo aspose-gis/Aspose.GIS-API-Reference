@@ -1,23 +1,23 @@
 ---
-title: RasterExpressionContext.CellY
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterExpressionContext Properti. Mendapat atau menetapkan nilai baris koordinat y. Penomoran dimulai dari 0.
+title: "RasterExpressionContext.CellY"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterExpressionContext. Mendapatkan atau menetapkan nilai baris ycoordinate. Penomoran dimulai dari 0"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.raster/rasterexpressioncontext/celly/
 ---
 ## RasterExpressionContext.CellY property
 
-Mendapat atau menetapkan nilai baris (koordinat y). Penomoran dimulai dari 0.
+Mendapatkan atau mengatur nilai baris (koordinat y). Penomoran dimulai dari 0.
 
 ```csharp
 public int CellY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RasterExpressionContext](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,43 +1,43 @@
 ---
-title: SimplifySegmentsOptions.SimplifySegmentsOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimplifySegmentsOptions konstruktor. Buat instance dengan kolom init secara default.
+title: "SimplifySegmentsOptions.SimplifySegmentsOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SimplifySegmentsOptions. Buat sebuah instance dengan bidang inisialisasi secara default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/simplifysegmentsoptions/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions() {#constructor}
 
-Buat instance dengan kolom init secara default.
+Buat sebuah instance dengan bidang inisialisasi secara default.
 
 ```csharp
 public SimplifySegmentsOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimplifySegmentsOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimplifySegmentsOptions(SimplifySegmentsOptions) {#constructor_1}
 
-Buat salinan instance[`SimplifySegmentsOptions`](../) .
+Buat salinan instance [`SimplifySegmentsOptions`](../).
 
 ```csharp
 public SimplifySegmentsOptions(SimplifySegmentsOptions source)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| source | SimplifySegmentsOptions | Objek sumber. |
+| sumber | SimplifySegmentsOptions | Objek sumber. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimplifySegmentsOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

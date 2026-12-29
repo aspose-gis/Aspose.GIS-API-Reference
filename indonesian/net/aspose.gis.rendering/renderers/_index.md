@@ -1,14 +1,14 @@
 ---
-title: Class Renderers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Renderers kelas. Perender untuk semua format yang didukung.
+title: "Kelas Renderers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Renderers. Renderer untuk semua format yang didukung"
 type: docs
-weight: 1780
+weight: 4230
 url: /id/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
 
-Perender untuk semua format yang didukung.
+Renderer untuk semua format yang didukung.
 
 ```csharp
 public static class Renderers
@@ -16,16 +16,16 @@ public static class Renderers
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Perender yang merender ke dalam format BMP. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Renderer yang merender ke dalam format JPEG. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Perender yang merender ke dalam format PNG. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Perender yang merender ke dalam format SVG. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Renderer yang menghasilkan ke format BMP. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Renderer yang menghasilkan ke format JPEG. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Renderer yang menghasilkan ke format PNG. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Renderer yang menghasilkan ke format SVG. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,161 +1,161 @@
 ---
-title: Dataset.Create
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Membuat kumpulan data.
+title: "Dataset.Create"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Membuat sebuah dataset"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/dataset/create/
 ---
 ## Create(string, FileDriver) {#create_2}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public static Dataset Create(string path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | String | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat membuat set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membuat dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data. |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset. |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public static Dataset Create(AbstractPath path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat membuat set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membuat dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data. |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset. |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions) {#create_3}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public static Dataset Create(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat membuat set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membuat dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data. |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset. |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Terjadi kesalahan saat membuat set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membuat dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data. |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset. |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,29 +1,31 @@
 ---
-title: Aspose.Gis.GeoTools
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.GeoTools namespace berisi kelas yang mewakili alat geo.
+title: "Aspose.Gis.GeoTools"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.GeoTools berisi kelas yang mewakili alat geo."
 type: docs
-weight: 230
+weight: 490
 url: /id/net/aspose.gis.geotools/
 ---
 `Aspose.Gis.GeoTools` namespace berisi kelas yang mewakili alat geo.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [GeoGenerator](./geogenerator/) | Generator titik, garis, dan poligon acak pada bidang tertentu. |
-| [GeometryOperations](./geometryoperations/) | Kelas operasi geometri menyediakan algoritme geoproses tambahan untuk geometri. |
-| [LineGeneratorOptions](./linegeneratoroptions/) | Pilihan dari garis produksi pada permukaan atau area. |
+| [GeneratorTiles](./generatortiles/) | Generator ubin |
+| [GeneratorTilesRenderOptions](./generatortilesrenderoptions/) | Opsi untuk merender ubin |
+| [GeoGenerator](./geogenerator/) | Generator titik, garis, dan poligon acak pada bidang yang diberikan. |
+| [GeometryOperations](./geometryoperations/) | Kelas operasi geometri menyediakan algoritma geoprocessing tambahan untuk geometri. |
+| [LineGeneratorOptions](./linegeneratoroptions/) | Opsi untuk menghasilkan garis pada permukaan atau area. |
 | [NearPointsCleanerOptions](./nearpointscleaneroptions/) | Opsi untuk menghapus titik yang terlalu dekat satu sama lain. |
-| [PointGeneratorOptions](./pointgeneratoroptions/) | Opsi dari titik produksi di permukaan atau area. |
-| [PolygonGeneratorOptions](./polygongeneratoroptions/) | Pilihan dari garis produksi pada permukaan atau area. |
-| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | Opsi untuk[`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/) . |
-| [StarGeneratorOptions](./stargeneratoroptions/) | Opsi khusus generator untuk[`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/) . |
-## Pencacahan
+| [PointGeneratorOptions](./pointgeneratoroptions/) | Opsi untuk menghasilkan titik pada permukaan atau area. |
+| [PolygonGeneratorOptions](./polygongeneratoroptions/) | Opsi untuk menghasilkan garis pada permukaan atau area. |
+| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | Opsi untuk [`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/). |
+| [StarGeneratorOptions](./stargeneratoroptions/) | Opsi khusus generator untuk [`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/). |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
-| [GeneratorPlaces](./generatorplaces/) | Menjelaskan tempat objek yang digunakan oleh[`GeoGenerator`](../aspose.gis.geotools/geogenerator/) . |
+| [GeneratorPlaces](./generatorplaces/) | Menjelaskan penempatan objek yang digunakan oleh [`GeoGenerator`](../aspose.gis.geotools/geogenerator/). |
 
 

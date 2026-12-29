@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.StrokeDashOffset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan jarak dari awal garis ke awal pola garis putusputus.
+title: "SimpleMarker.StrokeDashOffset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan jarak dari awal garis ke permulaan pola dash"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/
 ---
 ## SimpleMarker.StrokeDashOffset property
 
-Menentukan jarak dari awal garis ke awal pola garis putus-putus.
+Menentukan jarak dari awal garis ke permulaan pola dash.
 
 ```csharp
 public Measurement StrokeDashOffset { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

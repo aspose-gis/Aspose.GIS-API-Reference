@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Label
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlFeatureStyle Properti. Menentukan cara label Fitur digambar. Gunakannull untuk menunjukkan style. Nilai Default yang hilang adalahnull .
+title: "KmlFeatureStyle.Label"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlFeatureStyle properti. Menentukan bagaimana label dari sebuah Feature digambar. Gunakan null untuk menunjukkan gaya yang hilang. Nilai Default adalah null"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/label/
 ---
 ## KmlFeatureStyle.Label property
 
-Menentukan cara label Fitur digambar. Gunakan`null` untuk menunjukkan style. Nilai Default yang hilang adalah`null` .
+Menentukan bagaimana label dari sebuah Fitur digambar. Gunakan `null` untuk menunjukkan gaya yang hilang. Nilai default adalah `null`.
 
 ```csharp
 public KmlLabelStyle Label { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlLabelStyle](../../kmllabelstyle/)
 * class [KmlFeatureStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

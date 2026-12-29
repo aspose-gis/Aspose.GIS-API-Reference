@@ -1,23 +1,23 @@
 ---
-title: GeographicDatum.Nad83
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicDatum Properti. NAD 83 datum.
+title: "GeographicDatum.Nad83"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeographicDatum. Datum NAD 83"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/geographicdatum/nad83/
 ---
 ## GeographicDatum.Nad83 property
 
-NAD 83 datum.
+Datum NAD 83.
 
 ```csharp
 public static GeographicDatum Nad83 { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

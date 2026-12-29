@@ -1,22 +1,22 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapat atau menetapkan nilai yang menunjukkan apakah nilai untuk atribut ini dapat dihilangkan.
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute properti. Mendapatkan atau mengatur nilai yang menunjukkan apakah nilai untuk atribut ini dapat diabaikan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/featureattribute/canbeunset/
 ---
 ## FeatureAttribute.CanBeUnset property
 
-Mendapat atau menetapkan nilai yang menunjukkan apakah nilai untuk atribut ini dapat dihilangkan.
+Mendapatkan atau mengatur nilai yang menunjukkan apakah nilai untuk atribut ini dapat diabaikan.
 
 ```csharp
 public bool CanBeUnset { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini dapat di-unset; jika tidak,`false` .
+`true` jika instance ini dapat di-unset; sebaliknya, `false`.
 
 ### Pengecualian
 
@@ -24,10 +24,10 @@ public bool CanBeUnset { get; set; }
 | --- | --- |
 | InvalidOperationException | Atribut terkunci. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

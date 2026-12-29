@@ -1,14 +1,14 @@
 ---
-title: Interface IAttributesConverter
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.IAttributesConverter antarmuka. Pengonversi khusus untuk atribut lapisan.
+title: "Antarmuka IAttributesConverter"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.IAttributesConverter. Konverter khusus untuk atribut lapisan"
 type: docs
-weight: 1250
+weight: 3030
 url: /id/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-Pengonversi khusus untuk atribut lapisan.
+Konverter khusus untuk atribut lapisan.
 
 ```csharp
 public interface IAttributesConverter
@@ -16,13 +16,13 @@ public interface IAttributesConverter
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Menyesuaikan a[`FeatureAttribute`](../featureattribute/) seperlunya untuk layer target. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Menyesuaikan sebuah [`FeatureAttribute`](../featureattribute/) sesuai kebutuhan untuk lapisan target. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

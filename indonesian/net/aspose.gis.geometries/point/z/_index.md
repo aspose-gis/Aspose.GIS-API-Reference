@@ -1,14 +1,14 @@
 ---
-title: Point.Z
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point Properti. Mendapat atau menetapkan nilai untuk koordinat z.
+title: "Point.Z"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Point. Mengambil atau mengatur nilai untuk koordinat z"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.geometries/point/z/
 ---
 ## Point.Z property
 
-Mendapat atau menetapkan nilai untuk koordinat z.
+Mendapatkan atau mengatur nilai untuk koordinat z.
 
 ```csharp
 public double Z { get; set; }
@@ -20,10 +20,10 @@ public double Z { get; set; }
 | --- | --- |
 | InvalidOperationException | Geometri tidak memiliki koordinat Z. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

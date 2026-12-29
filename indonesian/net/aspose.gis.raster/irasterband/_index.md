@@ -1,9 +1,9 @@
 ---
-title: Interface IRasterBand
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.IRasterBand antarmuka. Berisi metadata tentang band raster.
+title: "Antarmuka IRasterBand"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Raster.IRasterBand. Berisi metadata tentang pita raster"
 type: docs
-weight: 1330
+weight: 3770
 url: /id/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
@@ -16,13 +16,13 @@ public interface IRasterBand
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | Mendapat jenis nilai yang disimpan di setiap sel. |
+| [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | Mendapatkan tipe nilai yang disimpan di setiap sel. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

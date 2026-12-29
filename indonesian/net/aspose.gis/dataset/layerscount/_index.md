@@ -1,23 +1,23 @@
 ---
-title: Dataset.LayersCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset Properti. Mendapat jumlah lapisan dalam kumpulan data ini.
+title: "Dataset.LayersCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Dataset. Mendapatkan jumlah lapisan dalam dataset ini"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/dataset/layerscount/
 ---
 ## Dataset.LayersCount property
 
-Mendapat jumlah lapisan dalam kumpulan data ini.
+Mendapatkan jumlah lapisan dalam dataset ini.
 
 ```csharp
 public abstract int LayersCount { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Measurement.op_Multiply
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Measurement metode. Mengalikan pengukuran dengan faktor.
+title: "Measurement.op_Multiply"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Measurement. Mengalikan pengukuran dengan faktor"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.rendering/measurement/op_multiply/
@@ -14,19 +14,19 @@ Mengalikan pengukuran dengan faktor.
 public static Measurement operator *(Measurement measurement, double factor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| measurement | Measurement | Pengukuran untuk memperbanyak. |
-| factor | Double | Faktor untuk membagi. |
+| measurement | Pengukuran | Pengukuran untuk dikalikan. |
+| factor | Double | Faktor untuk dibagi. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Pengukuran dengan[`Value`](../value/) dikalikan dengan faktor.
+Sebuah pengukuran dengan [`Value`](../value/) dikalikan dengan faktor.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../)
-* ruang nama [Aspose.Gis.Rendering](../../measurement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

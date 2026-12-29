@@ -1,23 +1,23 @@
 ---
-title: Dataset.Dispose
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Merilis sumber daya yang digunakan olehDataset .
+title: "Dataset.Dispose"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Membebaskan sumber daya yang digunakan oleh Dataset"
 type: docs
 weight: 80
 url: /id/net/aspose.gis/dataset/dispose/
 ---
 ## Dataset.Dispose method
 
-Merilis sumber daya yang digunakan oleh[`Dataset`](../) .
+Membebaskan sumber daya yang digunakan oleh [`Dataset`](../).
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

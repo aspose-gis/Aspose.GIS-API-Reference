@@ -1,14 +1,14 @@
 ---
-title: Enum WktVariant
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.WktVariant enum. Varian Teks Terkenal
+title: "Enum WktVariant"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Geometries.WktVariant enum. Varian dari WellKnown Text"
 type: docs
-weight: 1230
+weight: 3010
 url: /id/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-Varian Teks Terkenal
+Varian Well-Known Text
 
 ```csharp
 public enum WktVariant
@@ -16,15 +16,15 @@ public enum WktVariant
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Teks Terkenal yang sesuai dengan spesifikasi Akses Fitur Sederhana, versi 1.1. |
-| Iso | `1` | Teks Terkenal sesuai dengan standar ISO "SQL Multimedia dan paket aplikasi - Bagian 3: Spasial" dan Spesifikasi Akses Fitur Sederhana, versi 1.2. |
-| ExtendedPostGis | `2` | Extended Well-Known Text varian yang dirancang oleh PostGIS yang mengekspor pengidentifikasi Sistem Referensi Spasial (kode EPSG). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Text yang mematuhi spesifikasi Simple Feature Access, versi 1.1. |
+| Iso | `1` | Well-Known Text yang mematuhi standar ISO "SQL Multimedia and application packages - Part 3: Spatial" dan spesifikasi Simple Feature Access, versi 1.2. |
+| ExtendedPostGis | `2` | Varian Extended Well-Known Text yang dirancang oleh PostGIS yang mengekspor identifier Sistem Referensi Spasial (kode EPSG). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

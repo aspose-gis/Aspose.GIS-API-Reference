@@ -1,99 +1,99 @@
 ---
-title: ShapefileDriver.EditLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ShapefileDriver metode. Membuka lapisan untuk diedit.
+title: "ShapefileDriver.EditLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "ShapefileDriver metode. Membuka lapisan untuk penyuntingan"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
 ---
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-Membuka lapisan untuk diedit.
+Membuka lapisan untuk penyuntingan.
 
 ```csharp
 public override VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* ruang nama [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(string, ShapefileOptions) {#editlayer_3}
 
-Membuka lapisan untuk diedit.
+Membuka lapisan untuk penyuntingan.
 
 ```csharp
 public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | ShapefileOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | ShapefileOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* ruang nama [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(AbstractPath, ShapefileOptions) {#editlayer_1}
 
-Membuka lapisan untuk diedit.
+Membuka lapisan untuk penyuntingan.
 
 ```csharp
 public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | ShapefileOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | ShapefileOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* ruang nama [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

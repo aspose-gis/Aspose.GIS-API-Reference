@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterCellSize Properti. Hitung lebar piksel.
+title: "RasterCellSize.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterCellSize. Menghitung lebar piksel"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.raster/rastercellsize/width/
@@ -14,10 +14,10 @@ Hitung lebar piksel.
 public double Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterCellSize](../)
-* ruang nama [Aspose.Gis.Raster](../../rastercellsize/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

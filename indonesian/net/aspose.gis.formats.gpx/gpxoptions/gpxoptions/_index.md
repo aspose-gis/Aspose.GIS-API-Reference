@@ -1,7 +1,7 @@
 ---
-title: GpxOptions.GpxOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GpxOptions konstruktor. Buat instance baru.
+title: "GpxOptions.GpxOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GpxOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public GpxOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GpxOptions](../)
-* ruang nama [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

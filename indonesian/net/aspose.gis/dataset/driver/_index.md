@@ -1,24 +1,24 @@
 ---
-title: Dataset.Driver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset Properti. MendapatkanDriver yang membuat contoh set data ini.
+title: "Dataset.Driver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Dataset. Mengembalikan Driver yang menginstansiasi dataset ini."
 type: docs
 weight: 50
 url: /id/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-Mendapatkan`Driver` yang membuat contoh set data ini.
+Mengembalikan `Driver` yang menginstansiasi dataset ini.
 
 ```csharp
 public abstract Driver Driver { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

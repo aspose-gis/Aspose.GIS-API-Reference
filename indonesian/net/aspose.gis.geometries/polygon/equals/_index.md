@@ -1,7 +1,7 @@
 ---
-title: Polygon.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
+title: "Polygon.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.geometries/polygon/equals/
@@ -14,20 +14,20 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public bool Equals(ICurvePolygon other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ICurvePolygon | Objek yang akan dibandingkan dengan objek saat ini. |
+| lain | ICurvePolygon | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,20 +39,20 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public bool Equals(IPolygon other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IPolygon | Objek yang akan dibandingkan dengan objek saat ini. |
+| lain | IPolygon | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -64,18 +64,18 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan objek saat ini. |
+| obj | Objek | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

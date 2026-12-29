@@ -1,22 +1,22 @@
 ---
-title: Dataset.RemoveLayerAt
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Menghapus lapisan vektor pada indeks tertentu.
+title: "Dataset.RemoveLayerAt"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Menghapus lapisan vektor pada indeks yang ditentukan"
 type: docs
-weight: 140
+weight: 160
 url: /id/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
 
-Menghapus lapisan vektor pada indeks tertentu.
+Menghapus lapisan vektor pada indeks yang ditentukan.
 
 ```csharp
 public virtual void RemoveLayerAt(int index)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks lapisan |
+| indeks | Int32 | Indeks lapisan |
 
 ### Pengecualian
 
@@ -27,10 +27,10 @@ public virtual void RemoveLayerAt(int index)
 | IOException | Terjadi kesalahan I/O. |
 | [GisException](../../gisexception/) | Kesalahan saat menghapus lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

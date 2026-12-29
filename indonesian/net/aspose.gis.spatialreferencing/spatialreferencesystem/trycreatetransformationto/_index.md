@@ -1,37 +1,37 @@
 ---
-title: SpatialReferenceSystem.TryCreateTransformationTo
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Membuat transformasi dari iniSistem Referensi Spasial ke yang lainSistem Referensi Spasial .
+title: "SpatialReferenceSystem.TryCreateTransformationTo"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Membuat transformasi dari SpatialReferenceSystem ini ke SpatialReferenceSystem lain"
 type: docs
 weight: 230
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/
 ---
 ## SpatialReferenceSystem.TryCreateTransformationTo method
 
-Membuat transformasi dari ini`Sistem Referensi Spasial` ke yang lain`Sistem Referensi Spasial` .
+Membuat transformasi dari `SpatialReferenceSystem` ini ke `SpatialReferenceSystem` lain.
 
 ```csharp
 public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs, 
     out SpatialReferenceSystemTransformation value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Lain`Sistem Referensi Spasial`. |
-| value | SpatialReferenceSystemTransformation& | Saat metode ini kembali`true` , berisi transformasi; jika tidak, berisi`null` . |
+| targetSrs | SpatialReferenceSystem | `SpatialReferenceSystem` lain. |
+| nilai | SpatialReferenceSystemTransformation& | Ketika metode ini mengembalikan `true`, berisi transformasi; jika tidak, berisi `null`. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Transformasi dari ini`Sistem Referensi Spasial` ke yang lain`Sistem Referensi Spasial`.
+Transformasi dari `SpatialReferenceSystem` ini ke `SpatialReferenceSystem` lain.
 
-`true` jika transformasi berhasil dibuat;`false` jika tidak.
+`true` jika transformasi berhasil dibuat; `false` jika tidak.
 
-### Lihat juga
+### Lihat Juga
 
 * method [CreateTransformationTo](../createtransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

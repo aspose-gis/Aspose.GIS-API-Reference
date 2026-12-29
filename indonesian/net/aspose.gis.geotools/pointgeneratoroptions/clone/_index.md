@@ -1,27 +1,27 @@
 ---
-title: PointGeneratorOptions.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PointGeneratorOptions metode. Menggandakan objek satu sama lain.
+title: "PointGeneratorOptions.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode PointGeneratorOptions. Mengkloning objek satu sama lain"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geotools/pointgeneratoroptions/clone/
 ---
 ## PointGeneratorOptions.Clone method
 
-Menggandakan objek satu sama lain.
+Klon objek satu sama lain.
 
 ```csharp
 public PointGeneratorOptions Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengkloning objek satu sama lain[`PointGeneratorOptions`](../).
+Mengkloning objek satu sama lain [`PointGeneratorOptions`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * class [PointGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

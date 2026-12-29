@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath Properti. Mendapat karakter pemisah yang digunakan untuk memisahkan level direktori dariLocation rangkaian.
+title: "AbstractPath.Separator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti AbstractPath. Mendapatkan karakter pemisah yang digunakan untuk memisahkan tingkat direktori dari string Location"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-Mendapat karakter pemisah yang digunakan untuk memisahkan level direktori dari[`Location`](../location/) rangkaian.
+Mendapatkan karakter pemisah yang digunakan untuk memisahkan tingkat direktori pada string [`Location`](../location/).
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Karakter pemisah yang digunakan untuk memisahkan level direktori dari[`Location`](../location/) rangkaian.
+Karakter pemisah yang digunakan untuk memisahkan tingkat direktori dari string [`Location`](../location/).
 
-### Perkataan
+## Catatan
 
-Biasanya sama dengan maju '/' atau garis miring mundur '\\'.
+Biasanya ini sama dengan garis miring maju '/' atau garis miring terbalik '\\'.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

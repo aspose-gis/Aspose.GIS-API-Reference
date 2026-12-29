@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundSpatialReferenceSystem Properti. Jumlah dimensi. Untuk SRS majemuk ini adalah jumlah dari jumlah dimensi SRS yang mendasarinya.
+title: "CompoundSpatialReferenceSystem.DimensionsCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CompoundSpatialReferenceSystem properti. Jumlah dimensi. Untuk SRS gabungan, ini adalah jumlah dimensi dari SRS dasar."
 type: docs
 weight: 40
 url: /id/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/dimensionscount/
 ---
 ## CompoundSpatialReferenceSystem.DimensionsCount property
 
-Jumlah dimensi. Untuk SRS majemuk ini adalah jumlah dari jumlah dimensi SRS yang mendasarinya.
+Jumlah dimensi. Untuk compound SRS, ini adalah jumlah dimensi dari SRS dasar.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

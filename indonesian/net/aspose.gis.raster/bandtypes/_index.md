@@ -1,14 +1,14 @@
 ---
-title: Enum BandTypes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.BandTypes enum. Jenis pita raster.
+title: "Enum BandTypes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Raster.BandTypes enum. Tipe-tipe pita raster"
 type: docs
-weight: 1320
+weight: 3760
 url: /id/net/aspose.gis.raster/bandtypes/
 ---
 ## BandTypes enumeration
 
-Jenis pita raster.
+Jenis-jenis band raster.
 
 ```csharp
 public enum BandTypes
@@ -16,24 +16,24 @@ public enum BandTypes
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| RawBits | `0` | Jenis pita tidak diketahui. Melihat[`AsRawBits`](../irastervalues/asrawbits/) untuk nilai-nilai. |
-| Bit | `1` | 1-bit. Itu dikenal sebagaiBoolean . |
-| SByte | `2` | Bilangan bulat bertanda 8-bit. Itu dikenal sebagaiSByte . |
-| Byte | `3` | Bilangan bulat tak bertanda 8-bit. Itu dikenal sebagaiByte . |
-| Short | `4` | Bilangan bulat bertanda 16-bit. Itu dikenal sebagaiInt16 . |
-| UShort | `5` | Bilangan bulat tak bertanda 16-bit. Itu dikenal sebagaiUInt16 . |
-| Integer | `6` | bilangan bulat 32-bit. Itu dikenal sebagaiInt32 . |
-| UInteger | `7` | Bilangan bulat tak bertanda 32-bit. Itu dikenal sebagaiUInt32 . |
-| Long | `8` | bilangan bulat 64-bit. Itu dikenal sebagaiInt64 . |
-| ULong | `9` | Bilangan bulat tak bertanda 64-bit. Itu dikenal sebagaiUInt64 . |
-| Float | `10` | pelampung 64-bit. mengambang. Itu dikenal sebagaiSingle . |
-| Double | `11` | pelampung 64-bit. Itu dikenal sebagaiDouble . |
+| RawBits | `0` | Tipe pita tidak diketahui. Lihat [`AsRawBits`](../irastervalues/asrawbits/) untuk nilai. |
+| Bit | `1` | 1-bit. Dikenal sebagai Boolean. |
+| SByte | `2` | 8-bit signed integer. Dikenal sebagai SByte. |
+| Byte | `3` | 8-bit unsigned integer. Dikenal sebagai Byte. |
+| Short | `4` | 16-bit signed integer. Dikenal sebagai Int16. |
+| UShort | `5` | 16-bit unsigned integer. Dikenal sebagai UInt16. |
+| Integer | `6` | 32-bit integer. Dikenal sebagai Int32. |
+| UInteger | `7` | Integer tak bertanda 32-bit. Dikenal sebagai UInt32. |
+| Long | `8` | Integer 64-bit. Dikenal sebagai Int64. |
+| ULong | `9` | Integer tak bertanda 64-bit. Dikenal sebagai UInt64. |
+| Float | `10` | Float 64-bit. float. Dikenal sebagai Single. |
+| Double | `11` | Float 64-bit. Dikenal sebagai Double. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

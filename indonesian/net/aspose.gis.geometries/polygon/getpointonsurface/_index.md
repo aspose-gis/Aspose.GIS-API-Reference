@@ -1,20 +1,20 @@
 ---
-title: Polygon.GetPointOnSurface
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Menemukan titik yang dijamin berada di poligon ini.
+title: "Polygon.GetPointOnSurface"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon metode. Menemukan titik yang dijamin berada pada poligon ini"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.geometries/polygon/getpointonsurface/
 ---
 ## Polygon.GetPointOnSurface method
 
-Menemukan titik yang dijamin berada di poligon ini.
+Menemukan titik yang dijamin berada pada polygon ini.
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Sebuah titik pada poligon ini. Titik kosong jika poligon ini tidak memiliki interior.
 
@@ -22,13 +22,13 @@ Sebuah titik pada poligon ini. Titik kosong jika poligon ini tidak memiliki inte
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Poligon tidak valid sedemikian rupa sehingga operasi tidak dapat diselesaikan. |
+| InvalidOperationException | Polygon tidak valid sehingga operasi tidak dapat diselesaikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

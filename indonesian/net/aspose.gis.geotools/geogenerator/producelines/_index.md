@@ -1,42 +1,42 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoGenerator metode. Membuat Enumerator ILineString baru dengan sejumlah item acak tertentu semuanya dalam batas tertentu.
+title: "GeoGenerator.ProduceLines"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeoGenerator. Membuat Enumerator ILineString baru dengan sejumlah item acak yang semuanya berada dalam suatu extent yang diberikan"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-Membuat Enumerator ILineString baru dengan sejumlah item acak tertentu, semuanya dalam batas tertentu.
+Membuat Enumerator ILineString baru dengan sejumlah item acak yang diberikan, semuanya berada dalam jangkauan yang ditentukan.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| rect | Extent | Area tertentu (lihat[`Cakupan`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | Opsi pembuatan garis (lihat[`LineGeneratorOptions`](../../linegeneratoroptions/)) |
+| rect | Extent | Area yang ditentukan (lihat [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | Opsi pembuatan garis (lihat [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Susunan garis (lihat pencacahan[`iLineString`](../../../aspose.gis.geometries/ilinestring/))
+Array garis (lihat enumerasi [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | Jumlah baris harus lebih banyak daripada satu. |
-| NullReferenceException | Luas harus memiliki nilai (bukan NULL) |
+| ArgumentOutOfRangeException | Jumlah garis harus lebih besar dari satu. |
+| NullReferenceException | Extent harus memiliki nilai (tidak boleh NULL) |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILineString](../../../aspose.gis.geometries/ilinestring/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* ruang nama [Aspose.Gis.GeoTools](../../geogenerator/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

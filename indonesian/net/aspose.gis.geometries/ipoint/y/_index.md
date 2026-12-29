@@ -1,7 +1,7 @@
 ---
-title: IPoint.Y
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPoint Properti. Mendapatkan koordinat y.
+title: "IPoint.Y"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IPoint. Mengembalikan koordinat y"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/ipoint/y/
@@ -14,10 +14,10 @@ Mendapatkan koordinat y.
 public double Y { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

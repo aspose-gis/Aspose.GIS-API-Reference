@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.YScale
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TopoJsonTransform Properti. Skala untuk diterapkan ke koordinat Y.
+title: "TopoJsonTransform.YScale"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti TopoJsonTransform. Skala yang diterapkan pada koordinat Y"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.topojson/topojsontransform/yscale/
 ---
 ## TopoJsonTransform.YScale property
 
-Skala untuk diterapkan ke koordinat Y.
+Skala yang diterapkan pada koordinat Y.
 
 ```csharp
 public double YScale { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [TopoJsonTransform](../)
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

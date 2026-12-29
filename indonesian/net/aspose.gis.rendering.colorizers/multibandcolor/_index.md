@@ -1,14 +1,14 @@
 ---
-title: Class MultiBandColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor kelas. Multiband colorizer menentukan komponen merah hijau dan biru untuk raster.
+title: "Kelas MultiBandColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.MultiBandColor. Pengatur warna multiband menentukan komponen merah, hijau, dan biru untuk raster."
 type: docs
-weight: 1510
+weight: 3960
 url: /id/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Multiband colorizer menentukan komponen merah, hijau dan biru untuk raster.
+Colorizer multiband menentukan komponen merah, hijau, dan biru untuk sebuah raster.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -16,23 +16,23 @@ public class MultiBandColor : RasterColorizer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Konstruktor default. |
+| [MultiBandColor](multibandcolor/)() | Menginisialisasi sebuah instance baru dari kelas `MultiBandColor`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Menentukan komponen alfa untuk raster kita. |
-| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Menentukan komponen biru untuk raster kita. |
-| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Menentukan komponen hijau untuk raster kita. |
-| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Menentukan komponen merah untuk raster kita. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Menentukan komponen alfa untuk raster kami. |
+| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Menentukan komponen biru untuk raster kami. |
+| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Menentukan komponen hijau untuk raster kami. |
+| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Menentukan komponen merah untuk raster kami. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterColorizer](../rastercolorizer/)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Identifier.Epsg
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Identifier metode. Membuat Pengenal baru yang mewakili pengenal EPSG dengan kodeepsgCode .
+title: "Identifier.Epsg"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Identifier. Membuat Identifier baru yang merepresentasikan identifier EPSG dengan kode epsgCode"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/identifier/epsg/
 ---
 ## Identifier.Epsg method
 
-Membuat Pengenal baru yang mewakili pengenal EPSG dengan kode*epsgCode* .
+Membuat Identifier baru yang mewakili identifier EPSG dengan kode *epsgCode*.
 
 ```csharp
 public static Identifier Epsg(int epsgCode)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| epsgCode | Int32 | Kode epsg. |
+| epsgCode | Int32 | Kode Epsg. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Pengidentifikasi baru dengan[`AuthorityName`](../authorityname/) "EPSG" dan[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode* . Jika*epsgCode* kurang dari 0 - kembali`null` ;
+Identifier baru dengan [`AuthorityName`](../authorityname/) "EPSG" dan [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode*. Jika *epsgCode* kurang dari 0 - kembalikan `null`;
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../identifier/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

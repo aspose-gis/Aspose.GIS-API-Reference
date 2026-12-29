@@ -1,123 +1,123 @@
 ---
-title: FileGdbDriver.CreateDataset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbDriver metode. Membuat kumpulan data.
+title: "FileGdbDriver.CreateDataset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FileGdbDriver. Membuat dataset"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.filegdb/filegdbdriver/createdataset/
 ---
 ## CreateDataset(string, FileGdbOptions) {#createdataset_5}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public Dataset CreateDataset(string path, FileGdbOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| options | FileGdbOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke dataset. |
+| opsi | FileGdbOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(AbstractPath, DriverOptions) {#createdataset_1}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public override Dataset CreateDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(AbstractPath, FileGdbOptions) {#createdataset_2}
 
-Membuat kumpulan data.
+Membuat dataset.
 
 ```csharp
 public Dataset CreateDataset(AbstractPath path, FileGdbOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| options | FileGdbOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| opsi | FileGdbOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Kumpulan data sudah ada. |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Dataset sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

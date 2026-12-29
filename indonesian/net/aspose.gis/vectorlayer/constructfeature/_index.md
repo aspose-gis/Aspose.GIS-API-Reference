@@ -1,32 +1,32 @@
 ---
-title: VectorLayer.ConstructFeature
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. Membuat tetapi tidak menambah lapisan fitur baru dengan atribut yang cocok dengan kumpulan atribut lapisan ini. Setelah selesai mengatur data untuk fitur tersebut gunakanAdd untuk menambahkan fitur ke layer.
+title: "VectorLayer.ConstructFeature"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Membuat tetapi tidak menambahkan ke lapisan sebuah fitur baru dengan atribut yang cocok dengan koleksi atribut lapisan ini. Setelah selesai mengatur data untuk fitur tersebut, gunakan Add untuk menambahkan fitur ke lapisan"
 type: docs
 weight: 100
 url: /id/net/aspose.gis/vectorlayer/constructfeature/
 ---
 ## VectorLayer.ConstructFeature method
 
-Membuat (tetapi tidak menambah lapisan) fitur baru dengan atribut yang cocok dengan kumpulan atribut lapisan ini. Setelah selesai mengatur data untuk fitur tersebut, gunakan[`Add`](../add/) untuk menambahkan fitur ke layer.
+Membuat (tetapi tidak menambahkan ke lapisan) sebuah fitur baru dengan atribut yang cocok dengan koleksi atribut lapisan ini. Setelah selesai mengatur data untuk fitur, gunakan [`Add`](../add/) untuk menambahkan fitur ke lapisan.
 
 ```csharp
 public Feature ConstructFeature()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Fitur baru.
 
-### Perkataan
+## Catatan
 
-Berubah menjadi[`Attributes`](../attributes/) tidak diperbolehkan setelah memanggil metode ini.
+Perubahan pada [`Attributes`](../attributes/) tidak diizinkan setelah memanggil metode ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

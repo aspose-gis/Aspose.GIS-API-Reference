@@ -1,26 +1,26 @@
 ---
-title: Feature.IsValueSet
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Memeriksa apakah nilai atribut diatur dalam fitur ini.
+title: "Feature.IsValueSet"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Memeriksa apakah nilai atribut telah diatur dalam fitur ini"
 type: docs
 weight: 90
 url: /id/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-Memeriksa apakah nilai atribut diatur dalam fitur ini.
+Memeriksa apakah nilai atribut telah diatur dalam fitur ini.
 
 ```csharp
 public bool IsValueSet(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | attributeName | String | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true`jika nilai untuk atribut yang ditentukan ditetapkan; jika tidak,`false` .
+`true` jika nilai untuk atribut yang ditentukan telah diatur; selainnya, `false`.
 
 ### Pengecualian
 
@@ -28,12 +28,12 @@ public bool IsValueSet(string attributeName)
 | --- | --- |
 | InvalidOperationException | Atribut tidak terkunci. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Delegate RasterReadExpression
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Merupakan delegasi yang membaca ekspresi.
+title: "Delegasi RasterReadExpression"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Mewakili delegasi yang membaca ekspresi"
 type: docs
-weight: 1400
+weight: 3840
 url: /id/net/aspose.gis.raster/rasterreadexpression/
 ---
 ## RasterReadExpression delegate
 
-Merupakan delegasi, yang membaca ekspresi.
+Mewakili delegasi, yang membaca ekspresi.
 
 ```csharp
 public delegate void RasterReadExpression(RasterExpressionContext context, 
     IRasterValues rasterValues);
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| context | RasterExpressionContext | Konteks nilai. |
+| konteks | RasterExpressionContext | Konteks nilai. |
 | rasterValues | IRasterValues | Nilai yang dibaca. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [RasterExpressionContext](../rasterexpressioncontext/)
 * interface [IRasterValues](../irastervalues/)
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

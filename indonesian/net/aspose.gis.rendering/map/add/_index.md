@@ -1,198 +1,233 @@
 ---
-title: Map.Add
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map metode. Membuat aVectorMapLayer dengan simbol default dan menambahkannya ke peta. Lapisan dirender dalam urutan tambahan.
+title: "Map.Add"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Map. Membuat VectorMapLayer dengan simbolizer default dan menambahkannya ke peta. Lapisan dirender sesuai urutan penambahan"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-Membuat a[`VectorMapLayer`](../../vectormaplayer/) dengan simbol default dan menambahkannya ke peta. Lapisan dirender dalam urutan tambahan.
+Membuat sebuah [`VectorMapLayer`](../../vectormaplayer/) dengan simbolizer default dan menambahkannya ke peta. Lapisan dirender sesuai urutan penambahan.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| layer | VectorLayer | Lapisan vektor untuk diwakili oleh[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` untuk membiarkan lapisan vektor terbuka setelah[`Map`](../) objek dibuang; `false` untuk membuang layer. |
+| layer | VectorLayer | Sebuah lapisan vektor untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
+| keepOpen | Boolean | `true` untuk membiarkan lapisan vektor tetap terbuka setelah objek [`Map`](../) dibuang; `false` untuk membuang lapisan tersebut. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Lapisan adalah`null`. |
+| ArgumentNullException | Lapisan adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-Membuat dan menambahkan a[`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender dalam urutan tambahan.
+Membuat dan menambahkan sebuah [`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender sesuai urutan penambahan.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| layer | VectorLayer | Lapisan vektor untuk diwakili oleh[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. Jika`null`, simbol default digunakan. |
-| keepOpen | Boolean | `true` untuk membiarkan lapisan vektor terbuka setelah[`Map`](../) objek dibuang; `false` untuk membuang layer. |
+| layer | VectorLayer | Sebuah lapisan vektor untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
+| keepOpen | Boolean | `true` untuk membiarkan lapisan vektor tetap terbuka setelah objek [`Map`](../) dibuang; `false` untuk membuang lapisan tersebut. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Lapisan adalah`null`. |
+| ArgumentNullException | Lapisan adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-Membuat dan menambahkan a[`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender dalam urutan tambahan.
+Membuat dan menambahkan sebuah [`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender sesuai urutan penambahan.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
     bool keepOpen = false)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| layer | VectorLayer | Lapisan vektor untuk diwakili oleh[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. Jika`null`, simbol default digunakan. |
-| labeling | Labeling | Pelabelan yang digunakan untuk memberi label pada fitur dalam lapisan. Jika`null` , bawaan[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) akan digunakan. |
-| keepOpen | Boolean | `true` untuk meninggalkan lapisan terbuka setelah[`Map`](../) objek dibuang; jika tidak,`false` . |
+| layer | VectorLayer | Sebuah lapisan vektor untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
+| labeling | Labeling | Labeling yang digunakan untuk memberi label pada fitur di lapisan. Jika `null`, [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) default akan digunakan. |
+| keepOpen | Boolean | `true` untuk membiarkan lapisan tetap terbuka setelah objek [`Map`](../) dibuang; jika tidak, `false`. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Lapisan adalah`null`. |
+| ArgumentNullException | Lapisan adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+Membuat dan menambahkan sebuah [`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender sesuai urutan penambahan.
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| Parameter | Tipe | Deskripsi |
+| --- | --- | --- |
+| layer | VectorLayer | Sebuah lapisan vektor untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
+| labeling | Labeling | Labeling yang digunakan untuk memberi label pada fitur di lapisan. Jika `null`, [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) default akan digunakan. |
+| defaultReferenceSystem | SpatialReferenceSystem | Menentukan nilai untuk referensi spasial sumber (layer\sequence) jika tidak ada. **null** default akan digunakan. |
+| keepOpen | Boolean | `true` untuk membiarkan lapisan tetap terbuka setelah objek [`Map`](../) dibuang; jika tidak, `false`. |
+
+### Pengecualian
+
+| pengecualian | kondisi |
+| --- | --- |
+| ArgumentNullException | Lapisan adalah `null`. |
+
+### Lihat Juga
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-Membuat dan menambahkan a[`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender dalam urutan tambahan.
+Membuat dan menambahkan sebuah [`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender sesuai urutan penambahan.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Urutan fitur untuk diwakili oleh[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | Urutan fitur untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Urutan fitur adalah`null`. |
+| ArgumentNullException | Urutan fitur adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-Membuat dan menambahkan a[`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender dalam urutan tambahan.
+Membuat dan menambahkan sebuah [`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender sesuai urutan penambahan.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Urutan fitur untuk diwakili oleh[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. Jika`null`, simbol default digunakan. |
+| featuresSequence | FeaturesSequence | Urutan fitur untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Urutan fitur adalah`null`. |
+| ArgumentNullException | Urutan fitur adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-Membuat dan menambahkan a[`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender dalam urutan tambahan.
+Membuat dan menambahkan sebuah [`VectorMapLayer`](../../vectormaplayer/) ke peta. Lapisan dirender sesuai urutan penambahan.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Urutan fitur untuk diwakili oleh[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. |
-| labeling | Labeling | Pelabelan yang digunakan untuk memberi label pada fitur dalam lapisan. Jika`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) akan digunakan. |
+| featuresSequence | FeaturesSequence | Urutan fitur untuk direpresentasikan oleh [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Simbolizer yang digunakan untuk merender. |
+| labeling | Labeling | Labeling yang digunakan untuk memberi label pada fitur di lapisan. Jika `null`, [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) akan digunakan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Urutan fitur adalah`null`. |
+| ArgumentNullException | Urutan fitur adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-Menambahkan lapisan ke peta. Lapisan dirender dalam urutan tambahan.
+Menambahkan lapisan ke peta. Lapisan dirender dalam urutan penambahan.
 
 ```csharp
 public void Add(MapLayer mapLayer)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | mapLayer | MapLayer | Lapisan yang akan ditambahkan. |
 
@@ -200,43 +235,43 @@ public void Add(MapLayer mapLayer)
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
+| ArgumentNullException | Argumen adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-Membuat a[`RasterMapLayer`](../../rastermaplayer/) dengan pewarna default dan menambahkannya ke peta.
+Membuat sebuah [`RasterMapLayer`](../../rastermaplayer/) dengan colorizer default dan menambahkannya ke peta.
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| layer | RasterLayer | Lapisan vektor untuk diwakili oleh[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | Pewarna yang digunakan untuk rendering. Jika`null`, pewarna default digunakan. |
-| keepOpen | Boolean | `true` untuk membiarkan lapisan raster terbuka setelah[`Map`](../) objek dibuang; `false` untuk membuang layer. |
+| layer | RasterLayer | Sebuah lapisan vektor untuk direpresentasikan oleh [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
+| colorizer | RasterColorizer | Colorizer yang digunakan untuk merender. Jika `null`, colorizer default akan digunakan. |
+| keepOpen | Boolean | `true` untuk membiarkan lapisan raster tetap terbuka setelah objek [`Map`](../) dibuang; `false` untuk membuang lapisan tersebut. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Lapisan adalah`null`. |
+| ArgumentNullException | Lapisan adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

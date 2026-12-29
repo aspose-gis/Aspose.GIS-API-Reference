@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.Driver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer Properti. MendapatkanDriver yang membuat lapisan ini.
+title: "RasterLayer.Driver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterLayer. Mendapatkan Driver yang menginstansiasi lapisan ini"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-Mendapatkan`Driver` yang membuat lapisan ini.
+Mendapatkan `Driver` yang menginstansiasi lapisan ini.
 
 ```csharp
 public abstract Driver Driver { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Driver](../../../aspose.gis/driver/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

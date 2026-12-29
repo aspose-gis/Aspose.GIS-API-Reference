@@ -1,78 +1,78 @@
 ---
-title: CircularString.CircularString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString konstruktor. Menginisialisasi instance baru dariCircularString kelas.
+title: "CircularString.CircularString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor CircularString. Menginisialisasi instance baru dari kelas CircularString"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-Menginisialisasi instance baru dari[`CircularString`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CircularString`](../).
 
 ```csharp
 public CircularString()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Menginisialisasi instance baru dari[`CircularString`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CircularString`](../).
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Pengumpulan poin. |
+| koleksi | IEnumerable`1 | Koleksi titik. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
-| InvalidOperationException | Setiap titik kosong (nya[`IsEmpty`](../../igeometry/isempty/) adalah`true`). |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
+| InvalidOperationException | Setiap titik kosong ([`IsEmpty`](../../igeometry/isempty/) nya `true`). |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(ICircularString) {#constructor_1}
 
-Menginisialisasi instance baru dari[`CircularString`](../) kelas.
+Menginisialisasi instance baru dari kelas [`CircularString`](../).
 
 ```csharp
 public CircularString(ICircularString other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ICircularString | String lain untuk menyalin data. |
+| lain | ICircularString | String lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

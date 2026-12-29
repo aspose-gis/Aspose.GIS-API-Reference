@@ -1,27 +1,27 @@
 ---
-title: Geometry.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Mengembalikan string yang mewakili objek saat ini.
+title: "Geometry.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Mengembalikan string yang merepresentasikan objek saat ini"
 type: docs
 weight: 410
 url: /id/net/aspose.gis.geometries/geometry/tostring/
 ---
 ## Geometry.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

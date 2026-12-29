@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Height
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterImageMarker Properti. Menentukan ketinggian penanda.
+title: "RasterImageMarker.Height"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterImageMarker. Menentukan tinggi penanda."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
 ---
 ## RasterImageMarker.Height property
 
-Menentukan ketinggian penanda.
+Menentukan tinggi penanda.
 
 ```csharp
 public Measurement Height { get; set; }
@@ -20,11 +20,11 @@ public Measurement Height { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Nilai kurang dari nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

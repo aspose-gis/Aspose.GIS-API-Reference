@@ -1,97 +1,97 @@
 ---
-title: IGeometry.AsText
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menerjemahkan geometri ini ke representasi Teks Terkenalnya.
+title: "IGeometry.AsText"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menerjemahkan geometri ini ke representasi WellKnown Text-nya"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.geometries/igeometry/astext/
 ---
 ## AsText() {#astext}
 
-Menerjemahkan geometri ini ke representasi Teks Terkenalnya.
+Menerjemahkan geometri ini ke representasi Well-Known Text-nya.
 
 ```csharp
 public string AsText()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Representasi Teks Terkenal dari geometri ini.
+Representasi Well-Known Text dari geometry ini.
 
-### Perkataan
+## Catatan
 
-Keluaran dari metode ini adalahIso varian WKT.
+Output dari metode ini berada dalam varian Iso WKT.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-Menerjemahkan geometri ini ke representasi Teks Terkenalnya.
+Menerjemahkan geometri ini ke representasi Well-Known Text-nya.
 
 ```csharp
 public string AsText(WktVariant variant)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| variant | WktVariant | Varian Teks Terkenal untuk digunakan. |
+| varian | WktVariant | Varian Well-Known Text yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Representasi Teks Terkenal dari geometri ini.
+Representasi Well-Known Text dari geometry ini.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotSupportedException | Geometri tidak didukung oleh varian WKT yang diminta. Geometri berikut hanya didukung olehIsoVarian WKT: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Semua geometri lainnya didukung oleh varian WKT apa pun. |
-| ArgumentOutOfRangeException | *variant* tidak valid[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Geometri tidak didukung oleh varian WKT yang diminta. Geometri berikut hanya didukung oleh varian Iso WKT: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Semua geometri lainnya didukung oleh varian WKT apa pun. |
+| ArgumentOutOfRangeException | *variant* bukan [`WktVariant`](../../wktvariant/) yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [WktVariant](../../wktvariant/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-Menerjemahkan geometri ini ke representasi Teks Terkenalnya.
+Menerjemahkan geometri ini ke representasi Well-Known Text-nya.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| variant | WktVariant | Varian Teks Terkenal untuk digunakan. |
-| format | NumericFormat | Koordinat format untuk konversi ke string. Lihat[`NumericFormat`](../../../aspose.gis/numericformat/) untuk mendapatkan. |
+| varian | WktVariant | Varian Well-Known Text yang akan digunakan. |
+| format | NumericFormat | Format koordinat untuk konversi ke string. Lihat [`NumericFormat`](../../../aspose.gis/numericformat/) untuk mendapatkannya. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Representasi Teks Terkenal dari geometri ini.
+Representasi Well-Known Text dari geometry ini.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotSupportedException | Geometri tidak dapat direpresentasikan dalam varian WKT yang diminta. Saat ini terjadi kapan [`HasCurveGeometry`](../hascurvegeometry/) geometri adalah`true` dan varian WKT is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* tidak valid[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Geometry tidak dapat direpresentasikan dalam varian WKT yang diminta. Saat ini hal ini terjadi ketika [`HasCurveGeometry`](../hascurvegeometry/) dari geometry bernilai `true` dan varian WKT adalah SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* bukan [`WktVariant`](../../wktvariant/) yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Formats.Gml
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Gml namespace menyediakan kelas untuk bekerja dengan format GML.
+title: "Aspose.Gis.Formats.Gml"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.Formats.Gml menyediakan kelas untuk bekerja dengan format GML"
 type: docs
-weight: 90
+weight: 300
 url: /id/net/aspose.gis.formats.gml/
 ---
 `Aspose.Gis.Formats.Gml` namespace menyediakan kelas untuk bekerja dengan format GML.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
 | [GmlDriver](./gmldriver/) | Driver untuk format GML. |
 | [GmlOptions](./gmloptions/) | Opsi khusus driver untuk format GML. |

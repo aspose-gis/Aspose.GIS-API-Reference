@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoJson
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format GeoJSON.
+title: "Drivers.GeoJson"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Driver untuk format GeoJSON."
 type: docs
-weight: 60
+weight: 70
 url: /id/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
@@ -14,11 +14,11 @@ Driver untuk format GeoJSON.
 public static GeoJsonDriver GeoJson { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

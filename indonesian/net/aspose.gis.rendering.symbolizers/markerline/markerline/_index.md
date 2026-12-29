@@ -1,49 +1,49 @@
 ---
-title: MarkerLine.MarkerLine
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerLine konstruktor. Menginisialisasi instance baru dariMarkerLine kelas.
+title: "MarkerLine.MarkerLine"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor MarkerLine. Menginisialisasi sebuah instance baru dari kelas MarkerLine"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-Menginisialisasi instance baru dari[`MarkerLine`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MarkerLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-Menginisialisasi instance baru dari[`MarkerLine`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine(MarkerLine other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | MarkerLine | Yang lain[`MarkerLine`](../) untuk menyalin data dari. |
+| other | MarkerLine | Yang lain [`MarkerLine`](../) untuk menyalin data dari. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [MarkerLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.IMultiPoint antarmuka. AIMultiPoint adalah satu dimensiIGeometryCollection yang elemennya adalahIPoint s.
+title: "Antarmuka IMultiPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.IMultiPoint. Sebuah IMultiPoint adalah IGeometryCollection satu dimensi yang elemennya adalah IPoints"
 type: docs
-weight: 1060
+weight: 2840
 url: /id/net/aspose.gis.geometries/imultipoint/
 ---
 ## IMultiPoint interface
 
-A`IMultiPoint` adalah satu dimensi[`IGeometryCollection`](../igeometrycollection/) yang elemennya adalah[`IPoint`](../ipoint/) s.
+Sebuah `IMultiPoint` adalah [`IGeometryCollection`](../igeometrycollection/) satu dimensi yang elemennya adalah [`IPoint`](../ipoint/)s.
 
 ```csharp
 public interface IMultiPoint : IGeometryCollection
@@ -16,14 +16,14 @@ public interface IMultiPoint : IGeometryCollection
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

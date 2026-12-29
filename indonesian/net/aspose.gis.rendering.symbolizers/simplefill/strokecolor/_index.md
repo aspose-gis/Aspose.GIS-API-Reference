@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill Properti. Menentukan warna dan transparansi yang diberikan pada garis.
+title: "SimpleFill.StrokeColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleFill. Menentukan warna dan transparansi yang diberikan pada garis"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/strokecolor/
@@ -14,10 +14,10 @@ Menentukan warna dan transparansi yang diberikan pada garis.
 public Color StrokeColor { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

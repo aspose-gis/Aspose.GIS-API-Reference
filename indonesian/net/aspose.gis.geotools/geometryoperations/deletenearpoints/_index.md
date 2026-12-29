@@ -1,9 +1,9 @@
 ---
-title: GeometryOperations.DeleteNearPoints
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryOperations metode. Hapus titik yang terlalu dekat satu sama lain.
+title: "GeometryOperations.DeleteNearPoints"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "metode GeometryOperations. Menghapus titik yang terlalu dekat satu sama lain"
 type: docs
-weight: 30
+weight: 40
 url: /id/net/aspose.gis.geotools/geometryoperations/deletenearpoints/
 ---
 ## GeometryOperations.DeleteNearPoints method
@@ -14,21 +14,21 @@ Hapus titik yang terlalu dekat satu sama lain.
 public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri untuk menghapus titik terdekat. |
-| options | NearPointsCleanerOptions | Opsi untuk menghapus titik terdekat. |
+| geometri | IGeometry | Geometri untuk menghapus titik terdekat. |
+| opsi | NearPointsCleanerOptions | Opsi untuk menghapus titik terdekat. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Geometri setelah menghapus titik terdekat.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [NearPointsCleanerOptions](../../nearpointscleaneroptions/)
 * class [GeometryOperations](../)
-* ruang nama [Aspose.Gis.GeoTools](../../geometryoperations/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

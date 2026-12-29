@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetArea
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menghitung luas geometri ini.
+title: "IGeometry.GetArea"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menghitung area dari geometri ini"
 type: docs
 weight: 190
 url: /id/net/aspose.gis.geometries/igeometry/getarea/
@@ -14,14 +14,14 @@ Menghitung luas geometri ini.
 public double GetArea()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Luas geometri ini. Jumlah luas elemen geometri ini jika geometri ini adalah a[`GeometryCollection`](../../geometrycollection/) .
+Area dari geometry ini. Jumlah area elemen-elemen geometry ini jika geometry ini adalah [`GeometryCollection`](../../geometrycollection/).
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

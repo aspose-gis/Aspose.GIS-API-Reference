@@ -1,9 +1,9 @@
 ---
-title: Class TopoJsonTransform
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.TopoJson.TopoJsonTransform kelas. Objek transformasi yang dapat digunakan untuk mengkuantisasi koordinat saat menulis file TopoJSON.
+title: "Kelas TopoJsonTransform"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.TopoJson.TopoJsonTransform. Objek transformasi yang dapat digunakan untuk mengkuantisasi koordinat saat menulis file TopoJSON"
 type: docs
-weight: 720
+weight: 2380
 url: /id/net/aspose.gis.formats.topojson/topojsontransform/
 ---
 ## TopoJsonTransform class
@@ -16,26 +16,26 @@ public class TopoJsonTransform
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Buat instance baru dari`TopoJsonTransform` . |
+| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Buat instance baru dari `TopoJsonTransform`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Skala untuk diterapkan ke koordinat X. |
-| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Terjemahkan untuk diterapkan ke koordinat X. |
-| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Skala untuk diterapkan ke koordinat Y. |
-| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Terjemahkan untuk diterapkan ke koordinat Y. |
+| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Skala yang diterapkan pada koordinat X. |
+| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Translasi yang diterapkan pada koordinat X. |
+| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Skala yang diterapkan pada koordinat Y. |
+| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Translasi yang diterapkan pada koordinat Y. |
 
-### Perkataan
+## Catatan
 
 Lihat spesifikasi TopoJSON untuk detail lebih lanjut tentang objek transformasi.
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
+* assembly [Aspose.GIS](../../)
 
 

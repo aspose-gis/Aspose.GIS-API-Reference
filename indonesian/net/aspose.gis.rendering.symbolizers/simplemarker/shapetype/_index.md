@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.ShapeType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan bentuk penanda.
+title: "SimpleMarker.ShapeType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan bentuk penanda"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/shapetype/
@@ -14,11 +14,11 @@ Menentukan bentuk penanda.
 public MarkerShapeType ShapeType { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [MarkerShapeType](../../markershapetype/)
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

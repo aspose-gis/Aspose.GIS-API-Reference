@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: StarGeneratorOptions Properti. Jumlah poligon yang akan dibuat.
+title: "StarGeneratorOptions.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti StarGeneratorOptions. Jumlah poligon yang akan dibuat"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geotools/stargeneratoroptions/count/
@@ -14,10 +14,10 @@ Jumlah poligon yang akan dibuat.
 public int Count { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [StarGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

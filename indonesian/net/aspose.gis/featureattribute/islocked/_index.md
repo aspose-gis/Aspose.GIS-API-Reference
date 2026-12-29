@@ -1,27 +1,27 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapat nilai yang menunjukkan apakah atribut ini terkunci.
+title: "FeatureAttribute.IsLocked"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute properti. Mendapatkan nilai yang menunjukkan apakah atribut ini terkunci"
 type: docs
 weight: 70
 url: /id/net/aspose.gis/featureattribute/islocked/
 ---
 ## FeatureAttribute.IsLocked property
 
-Mendapat nilai yang menunjukkan apakah atribut ini terkunci.
+Mendapatkan nilai yang menunjukkan apakah atribut ini terkunci.
 
 ```csharp
 public bool IsLocked { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika atribut ini dikunci; jika tidak,`false` .
+`true` jika atribut ini terkunci; sebaliknya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.DefaultValue
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapat atau menetapkan nilai untuk atribut yang menunjukkan data yang hilang.
+title: "FeatureAttribute.DefaultValue"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute properti. Mendapatkan atau mengatur nilai untuk atribut yang menunjukkan data yang hilang"
 type: docs
 weight: 50
 url: /id/net/aspose.gis/featureattribute/defaultvalue/
 ---
 ## FeatureAttribute.DefaultValue property
 
-Mendapat atau menetapkan nilai untuk atribut, yang menunjukkan data yang hilang.
+Mendapatkan atau mengatur nilai untuk atribut, yang menunjukkan data yang hilang.
 
 ```csharp
 public object DefaultValue { get; set; }
@@ -19,16 +19,16 @@ public object DefaultValue { get; set; }
 | pengecualian | kondisi |
 | --- | --- |
 | InvalidOperationException | Atribut terkunci. |
-| InvalidOperationException | Atribut tidak mengizinkan`batal` nilai-nilai. |
+| InvalidOperationException | Atribut ini tidak mengizinkan nilai `null`. |
 
-### Perkataan
+## Catatan
 
-Ini adalah nilai yang mewakili informasi yang hilang, ketika atribut tidak mengizinkan`batal`value. Untuk atribut yang memungkinkan`batal` nilai ([`CanBeNull`](../canbenull/) ==`BENAR` ),`DefaultValue` adalah`batal` kecuali diubah secara eksplisit.
+Ini adalah nilai yang mewakili potongan informasi yang hilang, ketika sebuah atribut tidak mengizinkan nilai `null`. Untuk atribut yang mengizinkan nilai `null` ([`CanBeNull`](../canbenull/) == `true`), `DefaultValue` adalah `null` kecuali diubah secara eksplisit.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

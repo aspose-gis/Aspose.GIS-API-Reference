@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenDatasets
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuka kumpulan data.
+title: "FileDriver.CanOpenDatasets"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileDriver. Mengembalikan nilai yang menunjukkan apakah driver ini dapat membuka dataset"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/filedriver/canopendatasets/
 ---
 ## FileDriver.CanOpenDatasets property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuka kumpulan data.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka dataset.
 
 ```csharp
 public virtual bool CanOpenDatasets { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuka kumpulan data; jika tidak,`false` .
+`true`, jika driver ini dapat membuka dataset; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

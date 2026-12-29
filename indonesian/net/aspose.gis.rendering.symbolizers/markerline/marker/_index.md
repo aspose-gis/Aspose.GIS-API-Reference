@@ -1,24 +1,24 @@
 ---
-title: MarkerLine.Marker
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerLine Properti. Menentukan simbol penanda di sepanjang garis.
+title: "MarkerLine.Marker"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MarkerLine. Menentukan simbolizer penanda sepanjang garis"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.symbolizers/markerline/marker/
 ---
 ## MarkerLine.Marker property
 
-Menentukan simbol penanda di sepanjang garis.
+Menentukan simbolizer penanda sepanjang garis.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

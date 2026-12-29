@@ -1,27 +1,27 @@
 ---
-title: RasterRect.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterRect metode. Mengembalikan string yang mewakili objek saat ini.
+title: "RasterRect.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterRect. Mengembalikan string yang merepresentasikan objek saat ini."
 type: docs
 weight: 60
 url: /id/net/aspose.gis.raster/rasterrect/tostring/
 ---
 ## RasterRect.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterRect](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterrect/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

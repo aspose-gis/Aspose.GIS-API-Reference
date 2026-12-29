@@ -1,24 +1,24 @@
 ---
-title: IGeometry.Dimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry Properti. Mendapat dimensi topologi iniIGeometry . Jika dimensi tidak diketahui misalnya untuk GEOMETRYCOLLECTION kosongPoint dikembalikan.
+title: "IGeometry.Dimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IGeometry. Mendapatkan dimensi topologis dari IGeometry ini. Jika dimensi tidak diketahui, misalnya untuk GEOMETRYCOLLECTION kosong, Point dikembalikan"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/igeometry/dimension/
 ---
 ## IGeometry.Dimension property
 
-Mendapat dimensi topologi ini[`IGeometry`](../) . Jika dimensi tidak diketahui (misalnya untuk GEOMETRYCOLLECTION kosong)Point dikembalikan.
+Mendapatkan dimensi topologis dari [`IGeometry`](../). Jika dimensi tidak diketahui (misalnya untuk GEOMETRYCOLLECTION kosong) Point dikembalikan.
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryDimension](../../geometrydimension/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,66 +1,66 @@
 ---
-title: MultiCurve.ToLinearGeometry
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiCurve metode. Mendapatkan perkiraan atau versi nonkurva yang setara dari geometri ini menggunakan yang ditentukantoleransi .
+title: "MultiCurve.ToLinearGeometry"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MultiCurve metode. Mendapatkan versi nonkurva yang mendekati atau setara dari geometri ini menggunakan toleransi yang ditentukan"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geometries/multicurve/tolineargeometry/
 ---
 ## ToLinearGeometry(double) {#tolineargeometry_5}
 
-Mendapatkan perkiraan atau versi non-kurva yang setara dari geometri ini menggunakan yang ditentukan`toleransi` .
+Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` yang ditentukan.
 
 ```csharp
 public IMultiLineString ToLinearGeometry(double tolerance)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| tolerance | Double | Itu`toleransi`menggunakan. Hasilnya dijamin kurang dari`toleransi` jauh dari geometri lengkung , kecuali jumlah titik yang diperlukan untuk linierisasi geometri melebihi maksimum per kuadran, saat ini sama dengan 10.000 titik. |
+| toleransi | Double | `tolerance` yang akan digunakan. Hasil dijamin kurang dari `tolerance` dari geometri melengkung, kecuali jumlah titik yang diperlukan untuk melinierkan geometri melebihi maksimum per-kuadran, saat ini sebesar 10000 titik. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`IMultiLineString`](../../imultilinestring/) yang mendekati atau setara dengan ini[`IMultiCurve`](../../imulticurve/) :  Jika objek ini[`IMultiLineString`](../../imultilinestring/) sendiri hasilnya setara dengan objek ini Jika objek ini tidak[`IMultiLineString`](../../imultilinestring/) - semua kurva dilinearisasi dan baru`IMultiLineString` dibuat
+A [`IMultiLineString`](../../imultilinestring/) yang mendekati atau setara dengan [`IMultiCurve`](../../imulticurve/): Jika objek ini adalah [`IMultiLineString`](../../imultilinestring/) itu sendiri hasilnya setara dengan objek ini Jika objek ini bukan [`IMultiLineString`](../../imultilinestring/) - semua kurva dilineariskan dan `IMultiLineString` baru dibuat
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | `toleransi` kurang dari atau sama dengan`0` . |
-| InvalidOperationException | Geometri ini tidak valid sedemikian rupa, sehingga operasi tidak dapat diselesaikan. |
+| ArgumentOutOfRangeException | `tolerance` kurang dari atau sama dengan `0`. |
+| InvalidOperationException | Geometri ini tidak valid dengan cara sehingga operasi tidak dapat diselesaikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IMultiLineString](../../imultilinestring/)
 * class [MultiCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../multicurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry() {#tolineargeometry_4}
 
-Mendapat versi non-kurva perkiraan atau ekuivalen dari geometri ini menggunakan default`toleransi` .
+Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` default.
 
 ```csharp
 public IMultiLineString ToLinearGeometry()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`IMultiLineString`](../../imultilinestring/) yang mendekati atau setara dengan ini[`IMultiCurve`](../../imulticurve/). Ini setara dengan[`ToLinearGeometry`](../../imulticurve/tolineargeometry/) dengan default`toleransi` . Bawaan`toleransi` nilai s bergantung pada[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dari geometri ini:  Untuk Toleransi SRS yang diproyeksikan adalah 0,001 meter (dalam satuan SRS) Untuk Toleransi SRS geografis adalah`1e-5` derajat (dalam satuan SRS) Untuk Toleransi SRS tidak diketahui`1e-5` Untuk detail lebih lanjut tentang transformasi apa yang diterapkan, lihat[`ToLinearGeometry`](../../imulticurve/tolineargeometry/) spesifikasi.
+A [`IMultiLineString`](../../imultilinestring/) yang mendekati atau setara dengan [`IMultiCurve`](../../imulticurve/). Ini adalah setara dengan [`ToLinearGeometry`](../../imulticurve/tolineargeometry/) dengan `tolerance` default. Nilai `tolerance` default bergantung pada [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dari geometri ini: Untuk SRS proyeksi Toleransi adalah 0.001 meter (dalam satuan SRS) Untuk SRS geografis Toleransi adalah `1e-5` derajat (dalam satuan SRS) Untuk SRS tidak diketahui Toleransi adalah `1e-5` Untuk detail lebih lanjut tentang transformasi yang diterapkan, lihat spesifikasi [`ToLinearGeometry`](../../imulticurve/tolineargeometry/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Geometri ini tidak valid sedemikian rupa, sehingga operasi tidak dapat diselesaikan. |
+| InvalidOperationException | Geometri ini tidak valid dengan cara sehingga operasi tidak dapat diselesaikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IMultiLineString](../../imultilinestring/)
 * class [MultiCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../multicurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

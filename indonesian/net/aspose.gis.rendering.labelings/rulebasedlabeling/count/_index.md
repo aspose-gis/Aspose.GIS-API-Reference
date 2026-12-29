@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedLabeling Properti. Mendapatkan jumlah aturan.
+title: "RuleBasedLabeling.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RuleBasedLabeling. Mengambil jumlah aturan."
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
@@ -14,14 +14,14 @@ Mendapatkan jumlah aturan.
 public int Count { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Jumlah aturan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RuleBasedLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

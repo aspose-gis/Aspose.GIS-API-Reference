@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.Name
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Nama pada tingkat kumpulan fitur untuk pembuatan layer
+title: "GeoJsonOptions.Name"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeoJsonOptions. Nama pada tingkat koleksi fitur untuk pembuatan lapisan"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/name/
 ---
 ## GeoJsonOptions.Name property
 
-Nama pada tingkat kumpulan fitur (untuk pembuatan layer)
+Nama pada tingkat koleksi fitur (untuk pembuatan lapisan)
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

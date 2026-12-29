@@ -1,23 +1,23 @@
 ---
-title: IPoint.Z
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPoint Properti. Mendapatkan koordinatz.
+title: "IPoint.Z"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IPoint. Mendapatkan zcoordinate"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/ipoint/z/
 ---
 ## IPoint.Z property
 
-Mendapatkan koordinat-z.
+Mendapatkan koordinat z.
 
 ```csharp
 public double Z { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

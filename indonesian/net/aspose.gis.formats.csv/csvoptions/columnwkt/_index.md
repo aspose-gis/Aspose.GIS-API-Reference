@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnWkt
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions Properti. Mendapat atau menetapkan nama kolom berisi Teks Terkenal untuk merepresentasikan geometri. Standarnya adalahnull .
+title: "CsvOptions.ColumnWkt"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CsvOptions properti. Mengambil atau mengatur nama kolom yang berisi WellKnown Text untuk merepresentasikan geometri. Default adalah null"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.csv/csvoptions/columnwkt/
 ---
 ## CsvOptions.ColumnWkt property
 
-Mendapat atau menetapkan nama kolom berisi Teks Terkenal untuk merepresentasikan geometri. Standarnya adalah`null` .
+Mendapatkan atau mengatur nama kolom yang berisi Well-Known Text untuk merepresentasikan geometri. Defaultnya adalah `null`.
 
 ```csharp
 public string ColumnWkt { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika nilai kolom adalah`null` atau`empty string` geometri berdasarkan Teks Terkenal tidak akan dibuat.
+Jika nilai kolom adalah `null` atau `empty string` maka geometri berbasis Well-Known Text tidak akan dibuat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

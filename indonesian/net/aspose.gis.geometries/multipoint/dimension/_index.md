@@ -1,24 +1,24 @@
 ---
-title: MultiPoint.Dimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiPoint Properti. Mendapat dimensi topologi iniGeometry .
+title: "MultiPoint.Dimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MultiPoint. Mendapatkan dimensi topologis dari Geometry ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/multipoint/dimension/
 ---
 ## MultiPoint.Dimension property
 
-Mendapat dimensi topologi ini[`Geometry`](../../geometry/) .
+Mendapatkan dimensi topologis dari [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../multipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

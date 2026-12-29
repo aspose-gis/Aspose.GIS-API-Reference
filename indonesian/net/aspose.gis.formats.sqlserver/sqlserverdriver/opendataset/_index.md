@@ -1,40 +1,40 @@
 ---
-title: SqlServerDriver.OpenDataset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SqlServerDriver metode. Membuka kumpulan data.
+title: "SqlServerDriver.OpenDataset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "SqlServerDriver metode. Membuka dataset"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
 ---
 ## SqlServerDriver.OpenDataset method
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| connection | IDbConnection | Membuka koneksi ke database. |
+| koneksi | IDbConnection | Koneksi terbuka ke basis data. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Sambungannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca set data. |
+| ArgumentNullException | Koneksi adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [SqlServerDriver](../)
-* ruang nama [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

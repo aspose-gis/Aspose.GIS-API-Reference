@@ -1,32 +1,32 @@
 ---
-title: CompoundSpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundSpatialReferenceSystem metode. Mendeteksi apakah SRS ini setara dengan SRS lainnya. .
+title: "CompoundSpatialReferenceSystem.IsEquivalent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CompoundSpatialReferenceSystem. Mendeteksi apakah SRS ini setara dengan SRS lain."
 type: docs
 weight: 150
 url: /id/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/isequivalent/
 ---
 ## CompoundSpatialReferenceSystem.IsEquivalent method
 
-Mendeteksi apakah SRS ini setara dengan SRS lainnya. .
+Mendeteksi apakah SRS ini setara dengan SRS lain.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | RS lainnya. |
+| lain | SpatialReferenceSystem | SRS lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah SRS ini setara dengan SRS lainnya.
+nilai bool, yang menunjukkan apakah SRS ini setara dengan SRS lain.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

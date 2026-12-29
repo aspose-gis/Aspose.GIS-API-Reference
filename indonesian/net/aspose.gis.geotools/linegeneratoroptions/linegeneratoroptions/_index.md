@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.LineGeneratorOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineGeneratorOptions konstruktor. Konstruktor default.
+title: "LineGeneratorOptions.LineGeneratorOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "konstruktor LineGeneratorOptions. Membuat sebuah instance dengan bidang inisialisasi secara default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/linegeneratoroptions/linegeneratoroptions/
 ---
 ## LineGeneratorOptions constructor
 
-Konstruktor default.
+Buat sebuah instance dengan bidang inisialisasi secara default.
 
 ```csharp
 public LineGeneratorOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

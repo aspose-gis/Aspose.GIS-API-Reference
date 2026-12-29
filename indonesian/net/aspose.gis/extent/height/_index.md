@@ -1,23 +1,23 @@
 ---
-title: Extent.Height
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent Properti. Ketinggian luasnya.
+title: "Extent.Height"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Extent. Tinggi ekstensi"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/extent/height/
 ---
 ## Extent.Height property
 
-Ketinggian luasnya.
+Tinggi dari extent.
 
 ```csharp
 public double Height { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

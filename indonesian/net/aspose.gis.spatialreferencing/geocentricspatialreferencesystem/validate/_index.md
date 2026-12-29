@@ -1,31 +1,31 @@
 ---
-title: GeocentricSpatialReferenceSystem.Validate
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystem metode. Tentukan apakah SRS ini valid. MelihatValidate untuk keterangan validitas.
+title: "GeocentricSpatialReferenceSystem.Validate"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeocentricSpatialReferenceSystem method. Menentukan apakah SRS ini valid. Lihat Validate untuk deskripsi validitas."
 type: docs
 weight: 120
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/validate/
 ---
 ## GeocentricSpatialReferenceSystem.Validate method
 
-Tentukan apakah SRS ini valid. Melihat[`Validate`](../../spatialreferencesystem/validate/) untuk keterangan validitas.
+Menentukan apakah SRS ini valid. Lihat [`Validate`](../../spatialreferencesystem/validate/) untuk deskripsi validitas.
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| errorMessage | String& | Deskripsi ketidakabsahan (jika hasilnya adalah`false`) |
+| errorMessage | String& | Deskripsi ketidakvalidan (jika hasilnya `false`) |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Jika SRS ini valid -`true` , jika tidak -`false`.
+Jika SRS ini valid - `true`, jika tidak - `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

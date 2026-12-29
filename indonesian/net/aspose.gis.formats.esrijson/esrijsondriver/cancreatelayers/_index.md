@@ -1,27 +1,27 @@
 ---
-title: EsriJsonDriver.CanCreateLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: EsriJsonDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+title: "EsriJsonDriver.CanCreateLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti EsriJsonDriver. Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.esrijson/esrijsondriver/cancreatelayers/
 ---
 ## EsriJsonDriver.CanCreateLayers property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat lapisan vektor; jika tidak,`false` .
+`true`, jika driver ini dapat membuat lapisan vektor; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [EsriJsonDriver](../)
-* ruang nama [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

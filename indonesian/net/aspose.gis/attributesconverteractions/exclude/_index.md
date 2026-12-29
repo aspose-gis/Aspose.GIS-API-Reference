@@ -1,23 +1,23 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AttributesConverterActions Properti. Settrue untuk mengecualikan atribut dari lapisan tujuan. Nilai awal adalahfalse .
+title: "AttributesConverterActions.Exclude"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti AttributesConverterActions. Mengatur true untuk mengecualikan atribut dari lapisan tujuan. Nilai awalnya false"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-Set`true` untuk mengecualikan atribut dari lapisan tujuan. Nilai awal adalah`false` .
+Mengatur `true` untuk mengecualikan atribut dari lapisan tujuan. Nilai awalnya adalah `false`.
 
 ```csharp
 public bool Exclude { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [AttributesConverterActions](../)
-* ruang nama [Aspose.Gis](../../attributesconverteractions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

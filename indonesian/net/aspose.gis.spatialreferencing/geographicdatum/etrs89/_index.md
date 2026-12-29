@@ -1,23 +1,23 @@
 ---
-title: GeographicDatum.Etrs89
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicDatum Properti. ETRS 89 datum.
+title: "GeographicDatum.Etrs89"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeographicDatum. Datum ETRS 89"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/geographicdatum/etrs89/
 ---
 ## GeographicDatum.Etrs89 property
 
-ETRS 89 datum.
+Datum ETRS 89.
 
 ```csharp
 public static GeographicDatum Etrs89 { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

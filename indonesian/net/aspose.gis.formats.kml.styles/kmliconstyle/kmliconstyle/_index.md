@@ -1,7 +1,7 @@
 ---
-title: KmlIconStyle.KmlIconStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlIconStyle konstruktor. Konstruktor default.
+title: "KmlIconStyle.KmlIconStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlIconStyle constructor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmliconstyle/kmliconstyle/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlIconStyle()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlIconStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

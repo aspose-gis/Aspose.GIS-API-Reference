@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegments
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DriverOptions Properti. Menentukan apakah menghapus titik yang terletak pada segmen yang sama di setiap geometri. Default kefalse .
+title: "DriverOptions.SimplifySegments"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DriverOptions. Menentukan apakah menghapus titik yang berada pada segmen yang sama dalam setiap geometri. Nilai defaultnya false"
 type: docs
 weight: 70
 url: /id/net/aspose.gis/driveroptions/simplifysegments/
 ---
 ## DriverOptions.SimplifySegments property
 
-Menentukan apakah menghapus titik yang terletak pada segmen yang sama di setiap geometri. Default ke`false` .
+Menentukan apakah menghapus titik yang berada pada segmen yang sama dalam setiap geometri. Nilai default `false`.
 
 ```csharp
 public bool SimplifySegments { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuka - tidak memengaruhi pembuatan.
+Ini adalah opsi pembukaan - tidak memengaruhi pembuatan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [DriverOptions](../)
-* ruang nama [Aspose.Gis](../../driveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrimeMeridian.PrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrimeMeridian konstruktor. Membuat instance baru.
+title: "PrimeMeridian.PrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor PrimeMeridian. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/primemeridian/primemeridian/
@@ -14,17 +14,17 @@ Membuat instance baru.
 public PrimeMeridian(string name, double longitude, Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama meridian utama ini. |
-| longitude | Double | Bujur meridian utama relatif terhadap Greenwich dalam derajat. |
-| identifier | Identifier | Pengidentifikasi meridian utama. |
+| nama | String | Nama meridian utama ini. |
+| garis bujur | Double | Bujur meridian utama relatif terhadap Greenwich dalam derajat. |
+| pengidentifikasi | Pengidentifikasi | Pengidentifikasi meridian utama. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../../identifier/)
 * class [PrimeMeridian](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

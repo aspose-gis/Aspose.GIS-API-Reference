@@ -1,24 +1,24 @@
 ---
-title: DriverOptions.MPrecisionModel
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DriverOptions Properti. APrecisionModel yang akan diterapkan ke koordinat M saat geometri ditambahkan keVectorLayer atau ketika mereka dibaca dariVectorLayer . Nilai defaultnya adalahExact .
+title: "DriverOptions.MPrecisionModel"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DriverOptions. Sebuah PrecisionModel yang akan diterapkan pada koordinat M ketika geometri ditambahkan ke VectorLayer atau ketika dibaca dari VectorLayer. Nilai defaultnya adalah Exact"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/driveroptions/mprecisionmodel/
 ---
 ## DriverOptions.MPrecisionModel property
 
-A[`PrecisionModel`](../../precisionmodel/) yang akan diterapkan ke koordinat M saat geometri ditambahkan ke[`VectorLayer`](../../vectorlayer/) atau ketika mereka dibaca dari[`VectorLayer`](../../vectorlayer/) . Nilai defaultnya adalah[`Exact`](../../precisionmodel/exact/) .
+Sebuah [`PrecisionModel`](../../precisionmodel/) yang akan diterapkan pada koordinat M ketika geometri ditambahkan ke [`VectorLayer`](../../vectorlayer/) atau ketika dibaca dari [`VectorLayer`](../../vectorlayer/). Nilai defaultnya adalah [`Exact`](../../precisionmodel/exact/).
 
 ```csharp
 public PrecisionModel MPrecisionModel { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* ruang nama [Aspose.Gis](../../driveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

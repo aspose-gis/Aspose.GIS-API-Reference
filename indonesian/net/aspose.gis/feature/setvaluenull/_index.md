@@ -1,20 +1,20 @@
 ---
-title: Feature.SetValueNull
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Menetapkan nilai atribut kebatal .
+title: "Feature.SetValueNull"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Mengatur nilai atribut menjadi null"
 type: docs
 weight: 110
 url: /id/net/aspose.gis/feature/setvaluenull/
 ---
 ## Feature.SetValueNull method
 
-Menetapkan nilai atribut ke`batal` .
+Mengatur nilai atribut menjadi `null`.
 
 ```csharp
 public void SetValueNull(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | attributeName | String | Nama atribut. |
 
@@ -25,12 +25,12 @@ public void SetValueNull(string attributeName)
 | InvalidOperationException | Atribut tidak terkunci. |
 | InvalidOperationException | Nilai atribut ini tidak boleh Null. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

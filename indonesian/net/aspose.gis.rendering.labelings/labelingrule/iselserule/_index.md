@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsElseRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LabelingRule Properti. Mendapat nilai yang menunjukkan apakah aturan ini adalah aturan lain.
+title: "LabelingRule.IsElseRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LabelingRule. Mendapatkan nilai yang menunjukkan apakah aturan ini adalah elserule"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.labelings/labelingrule/iselserule/
 ---
 ## LabelingRule.IsElseRule property
 
-Mendapat nilai yang menunjukkan apakah aturan ini adalah "aturan lain".
+Mendapatkan nilai yang menunjukkan apakah aturan ini adalah "else-rule".
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### Perkataan
+## Catatan
 
-"Aturan lain" menerapkan pelabelan ke fitur jika fitur tidak cocok dengan aturan filter apa pun.
+\"Else-rule\" menerapkan pelabelan pada sebuah fitur jika fitur tidak cocok dengan aturan filter apa pun.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelingRule](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

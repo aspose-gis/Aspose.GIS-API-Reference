@@ -1,23 +1,23 @@
 ---
-title: VectorLayer.Dispose
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. Merilis sumber daya yang digunakan olehVectorLayer .
+title: "VectorLayer.Dispose"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Membebaskan sumber daya yang digunakan oleh VectorLayer"
 type: docs
 weight: 120
 url: /id/net/aspose.gis/vectorlayer/dispose/
 ---
 ## VectorLayer.Dispose method
 
-Merilis sumber daya yang digunakan oleh[`VectorLayer`](../) .
+Membebaskan sumber daya yang digunakan oleh [`VectorLayer`](../).
 
 ```csharp
 public void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

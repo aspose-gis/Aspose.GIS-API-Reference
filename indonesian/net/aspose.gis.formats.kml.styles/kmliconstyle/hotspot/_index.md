@@ -1,24 +1,24 @@
 ---
-title: KmlIconStyle.HotSpot
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlIconStyle Properti. Menentukan posisi titik referensi pada ikon yang ditambatkan ke Titik yang ditentukan di Tanda Letak. Nilai defaultnya adalahnull berarti HotSpotnya ketinggalan.
+title: "KmlIconStyle.HotSpot"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti KmlIconStyle. Menentukan posisi titik referensi pada ikon yang dipasang pada Titik yang ditentukan dalam Placemark. Nilai default null berarti HotSpot tidak ada"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.kml.styles/kmliconstyle/hotspot/
 ---
 ## KmlIconStyle.HotSpot property
 
-Menentukan posisi titik referensi pada ikon yang ditambatkan ke Titik yang ditentukan di Tanda Letak. Nilai defaultnya adalah`null` berarti HotSpotnya ketinggalan.
+Menentukan posisi titik referensi pada ikon yang dipasang pada Titik yang ditentukan dalam Placemark. Nilai default adalah `null` berarti HotSpot tidak ada.
 
 ```csharp
 public KmlCoordinate HotSpot { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlCoordinate](../../kmlcoordinate/)
 * class [KmlIconStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

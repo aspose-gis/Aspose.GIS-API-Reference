@@ -1,14 +1,14 @@
 ---
-title: Class NullLabeling
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Labelings.NullLabeling kelas. ItuNullLabeling melompati pelabelan geometri tempat penerapannya.
+title: "Kelas NullLabeling"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Labelings.NullLabeling. NullLabeling melewatkan pelabelan pada geometri yang diterapkannya"
 type: docs
-weight: 1670
+weight: 4120
 url: /id/net/aspose.gis.rendering.labelings/nulllabeling/
 ---
 ## NullLabeling class
 
-Itu`NullLabeling` melompati pelabelan geometri tempat penerapannya.
+`NullLabeling` melewatkan pelabelan pada geometri yang diterapkannya.
 
 ```csharp
 public class NullLabeling : Labeling
@@ -16,14 +16,14 @@ public class NullLabeling : Labeling
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Mendapat instance dari`NullLabeling` . |
+| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Mendapatkan sebuah instance dari `NullLabeling`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Labeling](../labeling/)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

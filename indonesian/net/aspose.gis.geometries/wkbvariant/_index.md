@@ -1,14 +1,14 @@
 ---
-title: Enum WkbVariant
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.WkbVariant enum. Varian Biner Terkenal
+title: "Enum WkbVariant"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Geometries.WkbVariant. Varian WellKnown Binary."
 type: docs
-weight: 1220
+weight: 3000
 url: /id/net/aspose.gis.geometries/wkbvariant/
 ---
 ## WkbVariant enumeration
 
-Varian Biner Terkenal
+Varian Well-Known Binary
 
 ```csharp
 public enum WkbVariant
@@ -16,15 +16,15 @@ public enum WkbVariant
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Kepatuhan Biner Terkenal dengan spesifikasi Akses Fitur Sederhana, versi 1.1. |
-| Iso | `1` | Kepatuhan Biner Terkenal dengan standar ISO "SQL Multimedia dan paket aplikasi - Bagian 3: Spasial" dan Spesifikasi Akses Fitur Sederhana, versi 1.2. |
-| ExtendedPostGis | `2` | Varian Biner Terkenal yang Diperluas dirancang oleh PostGIS yang mengekspor pengenal Sistem Referensi Spasial (kode EPSG). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Binary yang mematuhi spesifikasi Simple Feature Access, versi 1.1. |
+| Iso | `1` | Well-Known Binary yang mematuhi standar ISO \"SQL Multimedia and application packages - Part 3: Spatial\" dan spesifikasi Simple Feature Access, versi 1.2. |
+| ExtendedPostGis | `2` | Varian Extended Well-Known Binary yang dirancang oleh PostGIS yang mengekspor identifier Sistem Referensi Spasial (kode EPSG). |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

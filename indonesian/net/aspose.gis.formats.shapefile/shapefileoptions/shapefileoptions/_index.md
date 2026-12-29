@@ -1,7 +1,7 @@
 ---
-title: ShapefileOptions.ShapefileOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ShapefileOptions konstruktor. Buat instance baru.
+title: "ShapefileOptions.ShapefileOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "ShapefileOptions konstruktor. Membuat instansi baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.shapefile/shapefileoptions/shapefileoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public ShapefileOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ShapefileOptions](../)
-* ruang nama [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

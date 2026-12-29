@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.Placement
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling Properti. Penempatan label menentukan bagaimana label ditempatkan relatif terhadap geometri fitur.
+title: "SimpleLabeling.Placement"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLabeling. Penempatan label menentukan bagaimana label ditempatkan relatif terhadap geometri fitur"
 type: docs
 weight: 130
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/placement/
@@ -14,11 +14,11 @@ Penempatan label menentukan bagaimana label ditempatkan relatif terhadap geometr
 public LabelPlacement Placement { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelPlacement](../../labelplacement/)
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

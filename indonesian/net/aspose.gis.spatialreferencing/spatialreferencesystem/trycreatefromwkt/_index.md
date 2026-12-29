@@ -1,33 +1,33 @@
 ---
-title: SpatialReferenceSystem.TryCreateFromWkt
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Membuat yang baruSistem Referensi Spasial berdasarkan string WKT Teks Terkenal.
+title: "SpatialReferenceSystem.TryCreateFromWkt"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Membuat SpatialReferenceSystem baru berdasarkan string WKT WellKnown Text."
 type: docs
 weight: 410
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromwkt/
 ---
 ## SpatialReferenceSystem.TryCreateFromWkt method
 
-Membuat yang baru`Sistem Referensi Spasial` berdasarkan string WKT (Teks Terkenal).
+Membuat `SpatialReferenceSystem` baru berdasarkan string WKT (Well-Known Text).
 
 ```csharp
 public static bool TryCreateFromWkt(string wkt, out SpatialReferenceSystem value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| wkt | String | rangkaian WKT. |
-| value | SpatialReferenceSystem& | Saat metode ini kembali`true` , berisi SRS yang dibuat dari WKT; jika tidak, berisi`null` . |
+| wkt | String | String WKT. |
+| nilai | SpatialReferenceSystem& | Ketika metode ini mengembalikan `true`, berisi SRS yang dibuat dari WKT; jika tidak, berisi `null`. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika SRS berhasil dibuat;`false` jika tidak.
+`true` jika SRS berhasil dibuat; `false` jika tidak.
 
-### Lihat juga
+### Lihat Juga
 
 * method [CreateFromWkt](../createfromwkt/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

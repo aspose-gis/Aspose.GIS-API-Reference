@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.IsLocked
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection Properti. Mendapat nilai yang menunjukkan apakah kumpulan atribut ini dikunci.
+title: "FeatureAttributeCollection.IsLocked"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FeatureAttributeCollection. Mendapatkan nilai yang menunjukkan apakah koleksi atribut ini terkunci"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/featureattributecollection/islocked/
 ---
 ## FeatureAttributeCollection.IsLocked property
 
-Mendapat nilai yang menunjukkan apakah kumpulan atribut ini dikunci.
+Mendapatkan nilai yang menunjukkan apakah koleksi atribut ini terkunci.
 
 ```csharp
 public bool IsLocked { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika koleksi atribut ini dikunci; jika tidak,`false` .
+`true` jika koleksi atribut ini terkunci; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

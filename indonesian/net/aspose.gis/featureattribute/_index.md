@@ -1,14 +1,14 @@
 ---
-title: Class FeatureAttribute
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.FeatureAttribute kelas. Atribut dari aFeature .
+title: "Kelas FeatureAttribute"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.FeatureAttribute. Sebuah atribut dari Feature"
 type: docs
-weight: 140
+weight: 1630
 url: /id/net/aspose.gis/featureattribute/
 ---
 ## FeatureAttribute class
 
-Atribut dari a[`Feature`](../feature/) .
+Sebuah atribut dari [`Feature`](../feature/).
 
 ```csharp
 public class FeatureAttribute
@@ -16,35 +16,36 @@ public class FeatureAttribute
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FeatureAttribute](featureattribute/#constructor)(string, AttributeDataType) | Menginisialisasi instance baru dari`FeatureAttribute` kelas. |
-| [FeatureAttribute](featureattribute/#constructor_1)(string, AttributeDataType, bool) | Menginisialisasi instance baru dari`FeatureAttribute` kelas. |
+| [FeatureAttribute](featureattribute/#constructor)(string, AttributeDataType) | Menginisialisasi sebuah instance baru dari kelas `FeatureAttribute`. |
+| [FeatureAttribute](featureattribute/#constructor_1)(string, AttributeDataType, bool) | Menginisialisasi sebuah instance baru dari kelas `FeatureAttribute`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CanBeNull](../../aspose.gis/featureattribute/canbenull/) { get; set; } | Mendapat nilai yang menunjukkan apakah instance ini bisa null. |
-| [CanBeUnset](../../aspose.gis/featureattribute/canbeunset/) { get; set; } | Mendapat atau menetapkan nilai yang menunjukkan apakah nilai untuk atribut ini dapat dihilangkan. |
+| [CanBeNull](../../aspose.gis/featureattribute/canbenull/) { get; set; } | Mendapatkan nilai yang menunjukkan apakah instance ini dapat bernilai null. |
+| [CanBeUnset](../../aspose.gis/featureattribute/canbeunset/) { get; set; } | Mendapatkan atau mengatur nilai yang menunjukkan apakah nilai untuk atribut ini dapat diabaikan. |
 | [DataType](../../aspose.gis/featureattribute/datatype/) { get; set; } | Mendapatkan tipe data dari atribut. |
-| [DefaultValue](../../aspose.gis/featureattribute/defaultvalue/) { get; set; } | Mendapat atau menetapkan nilai untuk atribut, yang menunjukkan data yang hilang. |
-| [HasCustomDefaultValue](../../aspose.gis/featureattribute/hascustomdefaultvalue/) { get; } | Mendapat nilai yang menunjukkan apakah nilai default yang ditentukan sebelumnya untuk atribut ini diganti dengan nilai khusus. |
-| [IsLocked](../../aspose.gis/featureattribute/islocked/) { get; } | Mendapat nilai yang menunjukkan apakah atribut ini terkunci. |
-| [Name](../../aspose.gis/featureattribute/name/) { get; set; } | Mendapat nama atribut. |
-| [Precision](../../aspose.gis/featureattribute/precision/) { get; set; } | Mendapat atau menetapkan jumlah digit desimal maksimum untuk disimpan. |
-| [Width](../../aspose.gis/featureattribute/width/) { get; set; } | Mendapat atau menetapkan lebar representasi karakter maksimum yang diizinkan dari atribut. |
+| [DefaultValue](../../aspose.gis/featureattribute/defaultvalue/) { get; set; } | Mendapatkan atau mengatur nilai untuk atribut, yang menunjukkan data yang hilang. |
+| [HasCustomDefaultValue](../../aspose.gis/featureattribute/hascustomdefaultvalue/) { get; } | Mendapatkan nilai yang menunjukkan apakah nilai default yang telah ditentukan untuk atribut ini telah ditimpa dengan nilai khusus. |
+| [IsLocked](../../aspose.gis/featureattribute/islocked/) { get; } | Mendapatkan nilai yang menunjukkan apakah atribut ini terkunci. |
+| [Name](../../aspose.gis/featureattribute/name/) { get; set; } | Mendapatkan nama atribut. |
+| [Precision](../../aspose.gis/featureattribute/precision/) { get; set; } | Mendapatkan atau mengatur jumlah maksimum digit desimal yang disimpan. |
+| [TypeName](../../aspose.gis/featureattribute/typename/) { get; set; } | Nama tipe dari atribut. |
+| [Width](../../aspose.gis/featureattribute/width/) { get; set; } | Mendapatkan atau mengatur lebar maksimum yang diizinkan untuk representasi karakter dari atribut. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [Lock](../../aspose.gis/featureattribute/lock/)() | Mengunci atribut ini. |
-| override [ToString](../../aspose.gis/featureattribute/tostring/)() | Mengembalikan string yang mewakili objek saat ini. |
+| override [ToString](../../aspose.gis/featureattribute/tostring/)() | Mengembalikan string yang merepresentasikan objek saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

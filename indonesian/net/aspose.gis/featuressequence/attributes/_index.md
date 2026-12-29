@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence Properti. Mendapatkan kumpulan atribut khusus untuk fitur di siniVectorLayer .
+title: "FeaturesSequence.Attributes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FeaturesSequence. Mendapatkan koleksi atribut khusus untuk fitur dalam VectorLayer ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-Mendapatkan kumpulan atribut khusus untuk fitur di sini[`VectorLayer`](../../vectorlayer/) .
+Mendapatkan koleksi atribut khusus untuk fitur dalam [`VectorLayer`](../../vectorlayer/).
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### Nilai properti
+### Property Value
 
 Koleksi atribut.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

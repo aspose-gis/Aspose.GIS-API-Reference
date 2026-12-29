@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.MaxAngleDelta
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineLabelPlacement Properti. Saat digunakan denganCurvedmenyetel sudut maksimum dalam derajat antara dua karakter berikutnya dalam label melengkung. Standarnya adalah 25.
+title: "LineLabelPlacement.MaxAngleDelta"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineLabelPlacement. Saat digunakan dengan Curved, menentukan sudut maksimum dalam derajat antara dua karakter berurutan dalam label melengkung. Defaultnya 25."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/
 ---
 ## LineLabelPlacement.MaxAngleDelta property
 
-Saat digunakan denganCurvedmenyetel sudut maksimum dalam derajat antara dua karakter berikutnya dalam label melengkung. Standarnya adalah 25.
+Saat digunakan dengan Curved, mengatur sudut maksimum dalam derajat antara dua karakter berurutan dalam label melengkung. Defaultnya adalah 25.
 
 ```csharp
 public double MaxAngleDelta { get; set; }
@@ -20,10 +20,10 @@ public double MaxAngleDelta { get; set; }
 | --- | --- |
 | ArgumentException | Nilai negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineLabelPlacement](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

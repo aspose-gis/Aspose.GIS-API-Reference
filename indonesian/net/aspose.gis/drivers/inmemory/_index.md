@@ -1,24 +1,24 @@
 ---
-title: Drivers.InMemory
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk bekerja dengan data di memori.
+title: "Drivers.InMemory"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk bekerja dengan data dalam memori"
 type: docs
-weight: 100
+weight: 130
 url: /id/net/aspose.gis/drivers/inmemory/
 ---
 ## Drivers.InMemory property
 
-Driver untuk bekerja dengan data di memori.
+Sebuah driver untuk bekerja dengan data dalam memori.
 
 ```csharp
 public static InMemoryDriver InMemory { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [InMemoryDriver](../../../aspose.gis.formats.inmemory/inmemorydriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

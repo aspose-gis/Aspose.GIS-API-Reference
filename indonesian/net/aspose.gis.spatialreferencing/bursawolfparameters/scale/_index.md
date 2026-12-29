@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Scale
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BursaWolfParameters Properti. Skala dalam bagian per juta.
+title: "BursaWolfParameters.Scale"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti BursaWolfParameters. Skala dalam bagian per juta"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
@@ -14,10 +14,10 @@ Skala dalam bagian per juta.
 public double Scale { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

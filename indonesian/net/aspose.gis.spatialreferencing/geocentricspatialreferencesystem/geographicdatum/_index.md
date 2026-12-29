@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystem Properti. Mengembalikan datum geografis SRS ini.
+title: "GeocentricSpatialReferenceSystem.GeographicDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeocentricSpatialReferenceSystem properti. Mengembalikan datum geografis dari SRS ini"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/geographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.GeographicDatum property
 
-Mengembalikan datum geografis SRS ini.
+Kembalikan datum geografis dari SRS ini.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeocentricSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

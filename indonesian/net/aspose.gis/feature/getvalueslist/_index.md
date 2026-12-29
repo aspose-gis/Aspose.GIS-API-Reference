@@ -1,50 +1,51 @@
 ---
-title: Feature.GetValuesList
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Mendapat nilai urutan atribut sebagai daftar.
+title: "Feature.GetValuesList"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Mengambil nilai-nilai urutan atribut sebagai daftar."
 type: docs
 weight: 70
 url: /id/net/aspose.gis/feature/getvalueslist/
 ---
 ## Feature.GetValuesList&lt;T&gt; method
 
-Mendapat nilai urutan atribut sebagai daftar.
+Mendapatkan nilai urutan atribut sebagai daftar.
 
 ```csharp
-public List<T> GetValuesList<T>(string attributeName, string separator)
+public List<T> GetValuesList<T>(string attributeName, string separator, int count = 0)
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| T | Jenis yang diinginkan untuk nilai. |
+| T | Tipe yang diinginkan untuk nilai-nilai. |
 | attributeName | Nama atribut. |
-| separator | Sebuah string yang digunakan untuk memisahkan nama atribut dan nilai indeks dari sequence. |
+| separator | String yang digunakan untuk memisahkan nama atribut dan nilai indeks urutan. |
+| count | Jumlah nilai yang akan dikembalikan (nilai yang hilang diisi dengan null). |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Daftar nilai atribut yang namanya berbeda berdasarkan urutan nilai indeks.
+Daftar nilai atribut yang namanya berbeda berdasarkan nilai indeks urutan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidOperationException | Nilai atribut ini tidak disetel untuk fitur ini. |
-| InvalidCastException | Jenis yang diminta tidak diterapkanIConvertible. |
-| InvalidCastException | Nilai atributnya adalah`null`, tetapi tipe yang diminta adalah tipe nilai. |
-| FormatException | Konversi gagal karena nilai dalam format yang salah. |
-| OverflowException | Konversi gagal karena luapan. |
+| InvalidOperationException | Nilai atribut ini belum diatur untuk fitur ini. |
+| InvalidCastException | Tipe yang diminta tidak mengimplementasikan IConvertible. |
+| InvalidCastException | Nilai atribut adalah `null`, tetapi tipe yang diminta adalah tipe nilai. |
+| FormatException | Konversi gagal karena nilai dalam format yang tidak tepat. |
+| OverflowException | Konversi gagal karena overflow. |
 
-### Perkataan
+## Catatan
 
-Ini menggunakan[`GetValue`](../getvalue/) untuk mendapatkan nilai tunggal. Jadi, metode ini mengonversi nilai secara otomatis ke tipe yang diminta di parameter tipe generik.  Jika atribut dengan indeks 0 tidak ditemukan maka akan dihasilkanArgumentException .
+Ini menggunakan [`GetValue`](../getvalue/) untuk mendapatkan nilai tunggal. Jadi, metode ini mengonversi nilai secara otomatis ke tipe yang diminta dalam parameter tipe generik. Jika atribut dengan indeks 0 tidak ditemukan, akan menghasilkan ArgumentException.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: FileGdbOptions.ObjectIdFieldName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbOptions Properti. Nama bidang ID objek.
+title: "FileGdbOptions.ObjectIdFieldName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbOptions. Nama bidang ID objek"
 type: docs
-weight: 60
+weight: 90
 url: /id/net/aspose.gis.formats.filegdb/filegdboptions/objectidfieldname/
 ---
 ## FileGdbOptions.ObjectIdFieldName property
@@ -18,16 +18,16 @@ public string ObjectIdFieldName { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Nilai bukan nama kolom yang valid. Nama bidang yang valid harus:  Tidak menjadi`null` dan tidak kosongMulailah dengan huruf Latin atau garis bawahHanya berisi huruf Latin, angka, atau garis bawah |
+| ArgumentException | Nilai bukan nama bidang yang valid. Nama bidang yang valid harus: Tidak `null` dan tidak kosong, Dimulai dengan huruf Latin atau garis bawah, Hanya berisi huruf Latin, angka, atau garis bawah |
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan. Menentukan nama bidang ID objek (kolom). Default ke "OBJECTID". Jika ada atribut di[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) memiliki nama yang sama dengan nilai properti ini, maka atribut ini diganti namanya.
+Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan serta penyuntingan. Menentukan nama bidang ID objek (kolom). Nilai default adalah "OBJECTID". Jika ada atribut di [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) yang memiliki nama sama dengan nilai properti ini, maka atribut tersebut akan diubah namanya.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbOptions](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

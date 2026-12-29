@@ -1,9 +1,9 @@
 ---
-title: Class PointLabelPlacement
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Labelings.PointLabelPlacement kelas. Penempatan label titik menempatkan label di dekat pusat geometri.
+title: "Kelas PointLabelPlacement"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Labelings.PointLabelPlacement. Penempatan label titik menempatkan label di dekat pusat geometri."
 type: docs
-weight: 1680
+weight: 4130
 url: /id/net/aspose.gis.rendering.labelings/pointlabelplacement/
 ---
 ## PointLabelPlacement class
@@ -16,31 +16,31 @@ public class PointLabelPlacement : LabelPlacement
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [PointLabelPlacement](pointlabelplacement/#constructor)() | Membuat instance baru. |
 | [PointLabelPlacement](pointlabelplacement/#constructor_1)(PointLabelPlacement) | Membuat instance baru. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Menentukan sisi label mana yang akan disejajarkan secara horizontal dengan lokasi titik. |
+| [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Menentukan sisi label yang akan disejajarkan secara horizontal dengan lokasi titik. |
 | [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Menentukan offset horizontal dari lokasi titik ke titik jangkar label. |
 | [Rotation](../../aspose.gis.rendering.labelings/pointlabelplacement/rotation/) { get; set; } | Menentukan rotasi label dalam derajat. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Menentukan sisi label mana yang akan disejajarkan secara vertikal dengan lokasi titik. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Menentukan sisi label yang akan disejajarkan secara vertikal dengan lokasi titik. |
 | [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Menentukan offset vertikal dari lokasi titik ke titik jangkar label. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Menggandakan instance ini. |
+| override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Mengkloning instance ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelPlacement](../labelplacement/)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 
