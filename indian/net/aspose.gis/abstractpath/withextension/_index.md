@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.WithExtension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. एक नय लटत हैAbstractPath फ़इल एक्सटेंशन के सथ नर्दष्ट मन में बदल गय
+title: "AbstractPath.WithExtension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। फ़ाइल एक्सटेंशन को निर्दिष्ट मान में बदलकर एक नया AbstractPath लौटाता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-एक नया लौटाता है[`AbstractPath`](../) फ़ाइल एक्सटेंशन के साथ निर्दिष्ट मान में बदल गया।
+निर्दिष्ट मान में फ़ाइल एक्सटेंशन बदलकर एक नया [`AbstractPath`](../) लौटाता है।
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| newExtension | String | एक नया विस्तार। |
+| newExtension | String | एक नया एक्सटेंशन। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक नया[`AbstractPath`](../) , जो एक ही निर्देशिका में एक फ़ाइल को इंगित करता है, लेकिन एक नए एक्सटेंशन के साथ।
+एक नया [`AbstractPath`](../), जो समान डायरेक्टरी में फ़ाइल की ओर संकेत करता है, लेकिन नया एक्सटेंशन रखता है।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-आमतौर पर, उत्तराधिकारी को इस विधि को ओवरराइड नहीं करना चाहिए। डिफ़ॉल्ट क्रियान्वयन एक्सटेंशन और कॉल को प्रतिस्थापित करता है[`WithLocation`](../withlocation/) .
+आमतौर पर, एक इनहेरिटर को इस मेथड को ओवरराइड नहीं करना चाहिए। डिफ़ॉल्ट इम्प्लीमेंटेशन एक्सटेंशन को बदलता है और [`WithLocation`](../withlocation/) को कॉल करता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class RasterColorizer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Colorizers.RasterColorizer कक्ष. रैस्टर रेंडर करने वले कलरइज़र के लए एब्स्ट्रैक्ट रूट क्लस
+title: "क्लास RasterColorizer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Colorizers.RasterColorizer क्लास। यह रंगक के लिए अमूर्त मूल क्लास है जो रास्टर को रेंडर करता है।"
 type: docs
-weight: 1530
+weight: 3980
 url: /hi/net/aspose.gis.rendering.colorizers/rastercolorizer/
 ---
 ## RasterColorizer class
 
-रैस्टर रेंडर करने वाले कलराइज़र के लिए एब्स्ट्रैक्ट रूट क्लास।
+रास्टर को रेंडर करने वाले कलराइज़र के लिए एब्स्ट्रैक्ट रूट क्लास।
 
 ```csharp
 public abstract class RasterColorizer
@@ -18,11 +18,11 @@ public abstract class RasterColorizer
 
 | नाम | विवरण |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | द[`NullColorizer`](../nullcolorizer/) कुछ भी नहीं खींचता है और प्रभावी ढंग से उन कोशिकाओं के प्रतिपादन को छोड़ देता है जिन पर इसे लागू किया जाता है. |
+| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | यह [`NullColorizer`](../nullcolorizer/) कुछ नहीं बनाता और प्रभावी रूप से उन कोशिकाओं की रेंडरिंग को छोड़ देता है जिन पर यह लागू किया जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

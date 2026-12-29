@@ -1,0 +1,21 @@
+---
+title: "BoundingRectangle.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BoundingRectangle मेथड।"
+type: docs
+weight: 260
+url: /hi/net/aspose.gis.common/boundingrectangle/op_equality/
+---
+## BoundingRectangle Equality operator
+
+```csharp
+public static bool operator ==(BoundingRectangle left, BoundingRectangle right)
+```
+
+### साथ ही देखें
+
+* class [BoundingRectangle](../)
+* namespace [Aspose.Gis.Common](../../boundingrectangle/)
+* assembly [Aspose.GIS](../../../)
+
+

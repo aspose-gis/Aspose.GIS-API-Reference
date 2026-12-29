@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeDashOffset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleMarker संपत्त. रेख क शुरुआत से डैश पैटर्न क शुरुआत तक क दूर नर्दष्ट करत है
+title: "SimpleMarker.StrokeDashOffset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleMarker प्रॉपर्टी। लाइन की शुरुआत से डैश पैटर्न की शुरुआत तक की दूरी निर्दिष्ट करता है"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/
 public Measurement StrokeDashOffset { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

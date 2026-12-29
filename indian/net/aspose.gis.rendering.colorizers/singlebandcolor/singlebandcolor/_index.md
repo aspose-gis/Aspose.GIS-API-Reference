@@ -1,23 +1,23 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SingleBandColor नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "SingleBandColor.SingleBandColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SingleBandColor कंस्ट्रक्टर। SingleBandColor क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-डिफ़ॉल्ट कंस्ट्रक्टर।
+[`SingleBandColor`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SingleBandColor()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SingleBandColor](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

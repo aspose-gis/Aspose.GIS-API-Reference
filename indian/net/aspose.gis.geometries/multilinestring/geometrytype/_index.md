@@ -1,7 +1,7 @@
 ---
-title: MultiLineString.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiLineString संपत्त. ज्यमत क प्रकर प्रप्त करत है
+title: "MultiLineString.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiLineString प्रॉपर्टी। geometry का प्रकार प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/multilinestring/geometrytype/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/multilinestring/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiLineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multilinestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

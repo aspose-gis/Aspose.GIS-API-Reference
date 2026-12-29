@@ -1,7 +1,7 @@
 ---
-title: LineString.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineString संपत्त. ज्यमत क प्रकर प्रप्त करत है
+title: "LineString.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineString प्रॉपर्टी। ज्यामिति का प्रकार प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/linestring/geometrytype/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/linestring/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../geometrytype/)
 * class [LineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

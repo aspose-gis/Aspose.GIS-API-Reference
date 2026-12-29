@@ -1,23 +1,23 @@
 ---
-title: NullLabeling.Instance
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: NullLabeling संपत्त. क उदहरण मलत हैNullLabeling .
+title: "NullLabeling.Instance"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NullLabeling प्रॉपर्टी। NullLabeling का एक इंस्टेंस प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.labelings/nulllabeling/instance/
 ---
 ## NullLabeling.Instance property
 
-का उदाहरण मिलता है[`NullLabeling`](../) .
+[`NullLabeling`](../) का एक उदाहरण प्राप्त करता है।
 
 ```csharp
 public static NullLabeling Instance { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NullLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../nulllabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../nulllabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

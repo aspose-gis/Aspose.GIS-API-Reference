@@ -1,32 +1,32 @@
 ---
-title: GeometryCollection.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection तरक. ऑपरेटर लगू करत है .
+title: "GeometryCollection.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection मेथड। ऑपरेटर को लागू करता है।"
 type: docs
 weight: 230
 url: /hi/net/aspose.gis.geometries/geometrycollection/op_equality/
 ---
 ## GeometryCollection Equality operator
 
-ऑपरेटर लागू करता है ==.
+ऑपरेटर == को लागू करता है।
 
 ```csharp
 public static bool operator ==(GeometryCollection a, GeometryCollection b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | GeometryCollection | ए उदाहरण। |
-| b | GeometryCollection | बी उदाहरण। |
+| a | GeometryCollection | A इंस्टेंस। |
+| b | GeometryCollection | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

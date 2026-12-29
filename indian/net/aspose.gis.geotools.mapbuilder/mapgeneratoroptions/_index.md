@@ -1,14 +1,14 @@
 ---
-title: Class MapGeneratorOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions कक्ष. सतह य क्षेत्र पर उपज ज्यमत से वकल्प
+title: "क्लास MapGeneratorOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions क्लास. सतह या क्षेत्र पर ज्यामितियों को उत्पन्न करने के विकल्प."
 type: docs
-weight: 810
+weight: 2570
 url: /hi/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-सतह या क्षेत्र पर उपज ज्यामिति से विकल्प।
+सतह या क्षेत्र पर ज्यामितियों को उत्पन्न करने के विकल्प।
 
 ```csharp
 public class MapGeneratorOptions
@@ -18,24 +18,24 @@ public class MapGeneratorOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | डिफ़ॉल्ट विकल्पों का उपयोग करके एक इंस्टेंस बनाएं. |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | मानचित्र की ऊंचाई (पंक्तियों की संख्या)। |
-| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | मानचित्र की चौड़ाई (कॉलम गिनती)। |
+| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | मानचित्र की ऊँचाई (पंक्तियों की संख्या). |
+| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | मानचित्र की चौड़ाई (कॉलम की संख्या). |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | एक दूसरे के लिए क्लोन वस्तु। |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | ऑब्जेक्ट को एक दूसरे में क्लोन करें. |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

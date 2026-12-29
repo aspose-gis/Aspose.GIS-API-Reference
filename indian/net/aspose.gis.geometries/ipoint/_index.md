@@ -1,14 +1,14 @@
 ---
-title: Interface IPoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.IPoint इंटरफेस. समन्वय स्थन में एक स्थन
+title: "इंटरफ़ेस IPoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.IPoint इंटरफ़ेस। समन्वय स्थान में एकल स्थान"
 type: docs
-weight: 1090
+weight: 2870
 url: /hi/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-समन्वय स्थान में एक स्थान।
+निर्देशांक स्थान में एक एकल स्थान.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry
@@ -18,21 +18,21 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 | नाम | विवरण |
 | --- | --- |
-| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | एम-निर्देशांक प्राप्त करता है। |
+| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | m-निर्देशांक प्राप्त करता है। |
 | [X](../../aspose.gis.geometries/ipoint/x/) { get; } | x-निर्देशांक प्राप्त करता है। |
-| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | वाई-निर्देशांक प्राप्त करता है। |
+| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | y-निर्देशांक प्राप्त करता है। |
 | [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | z-निर्देशांक प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../igeometry/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

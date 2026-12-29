@@ -1,7 +1,7 @@
 ---
-title: ICurve.EndPoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICurve संपत्त. वक्र के अंत बंदु क एक प्रत लटत है
+title: "ICurve.EndPoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICurve प्रॉपर्टी. कर्व के अंत बिंदु की एक प्रति लौटाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/icurve/endpoint/
@@ -16,15 +16,15 @@ public IPoint EndPoint { get; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | InvalidOperationException | ज्यामिति खाली है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

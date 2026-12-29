@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileNameWithoutExtension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. इसक फ़इल नम लटत हैAbstractPath एक्सटेंशन के बन.
+title: "AbstractPath.GetFileNameWithoutExtension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। इस AbstractPath का फ़ाइल नाम एक्सटेंशन के बिना लौटाता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/abstractpath/getfilenamewithoutextension/
 ---
 ## AbstractPath.GetFileNameWithoutExtension method
 
-इसका फ़ाइल नाम लौटाता है[`AbstractPath`](../) एक्सटेंशन के बिना.
+इस [`AbstractPath`](../) का फ़ाइल नाम एक्सटेंशन के बिना लौटाता है।
 
 ```csharp
 public string GetFileNameWithoutExtension()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-द्वारा लौटाई गई स्ट्रिंग[`GetFileName`](../getfilename/) अंतिम अवधि और उसके बाद के सभी वर्णों को घटाएं.
+[`GetFileName`](../getfilename/) द्वारा लौटाई गई स्ट्रिंग, अंतिम डॉट और उसके बाद के सभी कैरेक्टर्स को हटाकर।
 
-### उदाहरण
+## उदाहरण
 
-एक के लिए`सारपथ` साथ[`Location`](../location/) के बराबर`"/निर्देशिका/file.txt"` और[`Separator`](../separator/) के बराबर`/'` , यह विधि वापस आती है`"फ़ाइल"` .
+यदि `AbstractPath` का [`Location`](../location/) `"/directory/file.txt"` के बराबर है और [`Separator`](../separator/) '/' के बराबर है, तो यह मेथड `"file"` लौटाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

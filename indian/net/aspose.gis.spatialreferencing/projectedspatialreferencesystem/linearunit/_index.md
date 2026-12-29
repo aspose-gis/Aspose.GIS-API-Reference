@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.LinearUnit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystem संपत्त. यूनट जसक उपयग इस एसआरएस में रैखक आयमं के लए और रैखक पैरमटर के लए कय जत हैProjection .
+title: "ProjectedSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystem प्रॉपर्टी। वह इकाई जो इस SRS में रैखिक आयामों और प्रोजेक्शन के रैखिक पैरामीटरों के लिए उपयोग की जाती है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/
 ---
 ## ProjectedSpatialReferenceSystem.LinearUnit property
 
-यूनिट, जिसका उपयोग इस एसआरएस में रैखिक आयामों के लिए और रैखिक पैरामीटर के लिए किया जाता है[`Projection`](../projection/) .
+इकाई, जो इस SRS में रैखिक आयामों और [`Projection`](../projection/) के रैखिक पैरामीटरों के लिए उपयोग की जाती है।
 
 ```csharp
 public abstract Unit LinearUnit { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

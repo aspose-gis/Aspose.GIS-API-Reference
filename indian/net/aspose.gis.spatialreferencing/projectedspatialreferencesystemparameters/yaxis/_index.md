@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.YAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters संपत्त. अक्ष ज Y ऊर्ध्वधर आयम क वर्णन करत है उत्तर दश के सथ अक्ष के लए चूक
+title: "ProjectedSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters प्रॉपर्टी। वह अक्ष जो Y लंबवत आयाम को वर्णित करता है। डिफ़ॉल्ट रूप से उत्तर दिशा वाला अक्ष होता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.YAxis property
 
-अक्ष जो Y (ऊर्ध्वाधर) आयाम का वर्णन करता है। उत्तर दिशा के साथ अक्ष के लिए चूक।
+Y (ऊर्ध्वाधर) आयाम को वर्णित करने वाला अक्ष। डिफ़ॉल्ट उत्तर दिशा वाला अक्ष है।
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis YAxis { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | यदि अक्ष दिशा नहीं है तो सेटर से फेंका जाता हैNorth याSouth . |
+| ArgumentException | सेटर से थ्रो किया जाता है यदि अक्ष दिशा उत्तर या दक्षिण नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

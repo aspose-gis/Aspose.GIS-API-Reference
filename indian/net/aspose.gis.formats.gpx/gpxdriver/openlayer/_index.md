@@ -1,90 +1,90 @@
 ---
-title: GpxDriver.OpenLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GpxDriver तरक. पढ़ने के लए एक परत खलत है.
+title: "GpxDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GpxDriver मेथड। पढ़ने के लिए एक लेयर खोलता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.gpx/gpxdriver/openlayer/
 ---
 ## OpenLayer(string, GpxOptions) {#openlayer_5}
 
-पढ़ने के लिए एक परत खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(string path, GpxOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | GpxOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | GpxOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GpxOptions](../../gpxoptions/)
 * class [GpxDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-पढ़ने के लिए एक परत खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GpxDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, GpxOptions) {#openlayer_2}
 
-पढ़ने के लिए एक परत खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, GpxOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | GpxOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | GpxOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GpxOptions](../../gpxoptions/)
 * class [GpxDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

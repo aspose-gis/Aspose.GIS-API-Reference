@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. शैल पठ पर लगू करने के लए
+title: "SimpleLabeling.FontStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। टेक्स्ट पर लागू करने के लिए शैली"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
 ---
 ## SimpleLabeling.FontStyle property
 
-शैली पाठ पर लागू करने के लिए।
+पाठ पर लागू करने के लिए शैली।
 
 ```csharp
 public FontStyle FontStyle { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

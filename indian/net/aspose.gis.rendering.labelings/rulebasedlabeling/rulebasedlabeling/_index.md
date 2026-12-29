@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedLabeling नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedLabeling कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
 public RuleBasedLabeling()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RuleBasedLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

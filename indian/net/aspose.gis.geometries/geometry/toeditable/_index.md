@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToEditable
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. इस ज्यमत क एक संपदन यग्य प्रत प्रप्त करत है
+title: "Geometry.ToEditable"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry मेथड। इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है"
 type: docs
 weight: 390
 url: /hi/net/aspose.gis.geometries/geometry/toeditable/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/geometry/toeditable/
 public Geometry ToEditable()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,22 +37,22 @@ public T ToEditable<T>()
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| T | प्राप्त करने के लिए ज्यामिति का प्रकार। का उत्तराधिकारी होना चाहिए[`Geometry`](../) वर्ग. |
+| T | प्राप्त करने के लिए ज्यामिति का प्रकार। यह [`Geometry`](../) क्लास का उत्तराधिकारी होना चाहिए। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidCastException | टाइप करने के लिए इस ज्यामिति की संपादन-योग्य प्रतिलिपि कास्ट करने में असमर्थ*T* . |
+| InvalidCastException | इस ज्यामिति की संपादन योग्य प्रति को प्रकार *T* में कास्ट करने में असमर्थ। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

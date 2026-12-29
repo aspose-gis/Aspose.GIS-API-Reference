@@ -1,40 +1,40 @@
 ---
-title: Rule.CreateFilterRule
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Rule तरक. नय नयम बनत है ज जब भ फ़ल्टर पस करत है त फचर पर प्रतक चह्न लगू करत है
+title: "Rule.CreateFilterRule"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Rule मेथड। नया नियम बनाता है जो फीचर पर सिम्बोलाइज़र लागू करता है जब वह फ़िल्टर पास करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.symbolizers/rule/createfilterrule/
 ---
 ## Rule.CreateFilterRule method
 
-नया नियम बनाता है जो जब भी फ़िल्टर पास करता है तो फीचर पर प्रतीक चिह्न लागू करता है।
+एक नया नियम बनाता है जो सिम्बोलाइज़र को फीचर पर तब लागू करता है जब वह फ़िल्टर पास करता है।
 
 ```csharp
 public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| filter | Func`2 | निर्धारित करता है कि कब प्रतीक चिन्ह का उपयोग किया जाना चाहिए। |
-| symbolizer | VectorSymbolizer | लागू करने के लिए प्रतीक। |
+| फ़िल्टर | Func`2 | निर्धारित करता है कि सिम्बोलाइज़र कब उपयोग किया जाना चाहिए। |
+| सिंबोलाइज़र | VectorSymbolizer | लागू करने के लिए सिम्बोलाइज़र। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-नया नियम वस्तु।
+The नया Rule ऑब्जेक्ट।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | फिल्टर है`null`. |
+| ArgumentNullException | फ़िल्टर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. एक मन प्रप्त करत है ज इंगत करत है क इस वशेषत के लए पूर्वनर्धरत डफ़ल्ट मन कस्टम मन के सथ ओवररइड कय गय थ य नहं
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। वह मान प्राप्त करता है जो दर्शाता है कि इस एट्रिब्यूट के लिए पूर्वनिर्धारित डिफॉल्ट मान को कस्टम मान से ओवरराइड किया गया है या नहीं"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-एक मान प्राप्त करता है जो इंगित करता है कि इस विशेषता के लिए पूर्व-निर्धारित डिफ़ॉल्ट मान कस्टम मान के साथ ओवरराइड किया गया था या नहीं।
+यह दर्शाने वाला मान प्राप्त करता है कि इस विशेषता के पूर्व-परिभाषित डिफ़ॉल्ट मान को कस्टम मान से ओवरराइड किया गया है या नहीं।
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`सत्य` यदि इस उदाहरण का कस्टम डिफ़ॉल्ट मान है; अन्यथा,`असत्य` .
+`true` यदि इस इंस्टेंस का कस्टम डिफॉल्ट मान है; अन्यथा, `false`.
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-जब तकObject) कहा जाता था, इस संपत्ति का मूल्य है`असत्य` .
+जब तक Object) को कॉल नहीं किया गया, इस प्रॉपर्टी का मान `false` है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

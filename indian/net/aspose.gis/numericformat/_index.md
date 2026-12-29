@@ -1,14 +1,14 @@
 ---
-title: Class NumericFormat
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.NumericFormat कक्ष. NumericFormat टेक्स्ट में समन्य संख्यत्मक प्रकरं क प्ररूपत करने के लए उपयग कय जत है
+title: "क्लास NumericFormat"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.NumericFormat class. NumericFormat का उपयोग पाठ में सामान्य संख्यात्मक प्रकारों को स्वरूपित करने के लिए किया जाता है"
 type: docs
-weight: 1290
+weight: 3440
 url: /hi/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
 
-`NumericFormat` टेक्स्ट में सामान्य संख्यात्मक प्रकारों को प्रारूपित करने के लिए उपयोग किया जाता है।
+`NumericFormat` का उपयोग पाठ में सामान्य संख्यात्मक प्रकारों को स्वरूपित करने के लिए किया जाता है।
 
 ```csharp
 public abstract class NumericFormat
@@ -18,22 +18,22 @@ public abstract class NumericFormat
 
 | नाम | विवरण |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | परिवर्तित करता है और यह सुनिश्चित करने का प्रयास करता है कि एक संख्यात्मक मान जो में परिवर्तित हो जाता है, एक स्ट्रिंग को उसी संख्यात्मक मान में वापस पार्स किया जाता है। |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | एक संख्यात्मक मान को स्ट्रिंग में परिवर्तित करने के बाद उसे फिर से उसी संख्यात्मक मान में पार्स किया जा सके, यह सुनिश्चित करने के लिए परिवर्तित करता है और प्रयास करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [Flat](../../aspose.gis/numericformat/flat/)(int) | बिना किसी वैज्ञानिक अंकन के किसी संख्या को निश्चित-बिंदु वाले टेक्स्ट में बदलता है. |
-| static [General](../../aspose.gis/numericformat/general/)(int) | किसी संख्या को निश्चित-बिंदु या वैज्ञानिक संकेतन के अधिक कॉम्पैक्ट में परिवर्तित करता है, संख्या के प्रकार के आधार पर और एक सटीक विनिर्देशक मौजूद है या नहीं। उपयोग करने के लिए अनुशंसित. |
+| static [Flat](../../aspose.gis/numericformat/flat/)(int) | एक संख्या को वैज्ञानिक संकेतन के बिना स्थिर-बिंदु पाठ में परिवर्तित करता है। |
+| static [General](../../aspose.gis/numericformat/general/)(int) | संख्या को उसके प्रकार और सटीकता संकेतक की उपस्थिति के आधार पर स्थिर-बिंदु या वैज्ञानिक संकेतन में से अधिक संक्षिप्त रूप में परिवर्तित करता है। उपयोग करने की अनुशंसा की जाती है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-तीन प्रकार के होते हैं`NumericFormat` :  सामान्य - निश्चित-बिंदु या वैज्ञानिक संकेतन। अंकों की कुछ संख्या महत्वपूर्ण हैं। राउंडट्रिप - फिक्स्ड-पॉइंट या वैज्ञानिक संकेतन। अधिकतम अंक महत्वपूर्ण हैं। फ्लैट - फिक्स्ड-पॉइंट नोटेशन। अंकों की कुछ संख्या महत्वपूर्ण हैं। ए`NumericFormat` पर सेट किया जा सकता है[`IGeometry`](../../aspose.gis.geometries/igeometry/) के जरिए[`AsText`](../../aspose.gis.geometries/igeometry/astext/) ज्योमेट्री को इसके सुपरिचित पाठ (WKT) प्रतिनिधित्व में अनुवाद करते समय संख्यात्मक प्रारूप को निर्दिष्ट करने के लिए।
+`NumericFormat` के तीन प्रकार हैं: General - स्थिर-बिंदु या वैज्ञानिक संकेतन। कुछ अंकों का महत्व है। RoundTrip - स्थिर-बिंदु या वैज्ञानिक संकेतन। अधिकतम अंकों का महत्व है। Flat - स्थिर-बिंदु संकेतन। कुछ अंकों का महत्व है।  एक `NumericFormat` को [`IGeometry`](../../aspose.gis.geometries/igeometry/) पर [`AsText`](../../aspose.gis.geometries/igeometry/astext/) के माध्यम से सेट किया जा सकता है ताकि ज्यामिति को उसके Well-Known Text (WKT) प्रतिनिधित्व में परिवर्तित करते समय संख्यात्मक स्वरूप निर्दिष्ट किया जा सके।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

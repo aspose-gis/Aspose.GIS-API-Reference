@@ -1,14 +1,14 @@
 ---
-title: Class KmlFeatureStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle कक्ष. शैलयँ इस बत क प्रभवत करत हैं क ज्यमत कैसे प्रस्तुत क जत है ये शैलयँ दस्तवेज़ अनुभग में एन्कडेड हैं और प्रत्येक शैल के लए एक वशष्ट पहचनकर्त हैं इन्हें kml वनर्देश में सझ शैलयं के रूप में जन जत है
+title: "क्लास KmlFeatureStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle क्लास। स्टाइल्स यह प्रभावित करते हैं कि Geometry कैसे प्रस्तुत की जाती है। ये स्टाइल्स दस्तावेज़ सेक्शन में एन्कोडेड हैं और प्रत्येक स्टाइल के लिए एक अनूठा पहचानकर्ता रखते हैं। इन्हें kml स्पेसिफिकेशन में साझा स्टाइल्स के रूप में जाना जाता है"
 type: docs
-weight: 470
+weight: 2110
 url: /hi/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle class
 
-शैलियाँ इस बात को प्रभावित करती हैं कि ज्यामिति कैसे प्रस्तुत की जाती है। ये शैलियाँ दस्तावेज़ अनुभाग में एन्कोडेड हैं और प्रत्येक शैली के लिए एक विशिष्ट पहचानकर्ता हैं। इन्हें kml विनिर्देश में 'साझा शैलियों' के रूप में जाना जाता है।
+स्टाइल्स यह प्रभावित करते हैं कि जियोमेट्री कैसे प्रस्तुत की जाती है। ये स्टाइल्स दस्तावेज़ सेक्शन में एन्कोडेड होते हैं और प्रत्येक स्टाइल के लिए एक अनूठा पहचानकर्ता होता है। इन्हें kml स्पेसिफिकेशन में 'शेयरड स्टाइल्स' कहा जाता है।
 
 ```csharp
 public class KmlFeatureStyle : FeatureStyle
@@ -18,23 +18,23 @@ public class KmlFeatureStyle : FeatureStyle
 
 | नाम | विवरण |
 | --- | --- |
-| [KmlFeatureStyle](kmlfeaturestyle/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [KmlFeatureStyle](kmlfeaturestyle/)() | नई इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | निर्दिष्ट करता है कि प्लेसमार्क के लिए विवरण गुब्बारा कैसे बनाया जाता है. उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` . |
-| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | निर्दिष्ट करता है कि पॉइंट प्लेसमार्क के लिए आइकन कैसे बनाए जाते हैं. उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` . |
-| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | निर्दिष्ट करता है कि फ़ीचर के लेबल कैसे बनाए जाते हैं. उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` . |
-| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | सभी रेखा ज्यामिति के लिए आरेखण शैली (रंग, रंग मोड और रेखा चौड़ाई) निर्दिष्ट करता है। उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` . |
-| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | निर्दिष्ट करता है कि सूची दृश्य में कोई सुविधा कैसे प्रदर्शित होती है। उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` . |
-| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | पॉलीगॉन एक्सट्रूज़न और लाइन एक्सट्रूज़न सहित सभी पॉलीगॉन के लिए ड्रॉइंग स्टाइल निर्दिष्ट करता है. उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` . |
+| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | प्लेसमार्क्स के लिए विवरण बैलून कैसे बनाया जाता है, इसे निर्दिष्ट करता है। गायब स्टाइल को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है। |
+| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | पॉइंट प्लेसमार्क्स के लिए आइकन कैसे बनाए जाते हैं, इसे निर्दिष्ट करता है। गायब स्टाइल को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है। |
+| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | फ़ीचर के लेबल कैसे बनाए जाते हैं, इसे निर्दिष्ट करता है। गायब स्टाइल को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है। |
+| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | सभी लाइन जियोमेट्री के लिए ड्रॉइंग स्टाइल (रंग, कलर मोड, और लाइन चौड़ाई) को निर्दिष्ट करता है। गायब स्टाइल को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है। |
+| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | निर्दिष्ट करता है कि एक Feature सूची दृश्य में कैसे प्रदर्शित होता है। गायब शैली को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है। |
+| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | सभी बहुभुजों के लिए ड्रॉइंग शैली निर्दिष्ट करता है, जिसमें बहुभुज एक्सट्रूज़न और रेखा एक्सट्रूज़न शामिल हैं। गायब शैली को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureStyle](../../aspose.gis/featurestyle/)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

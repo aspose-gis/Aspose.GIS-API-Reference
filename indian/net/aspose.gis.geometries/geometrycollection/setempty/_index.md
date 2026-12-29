@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.SetEmpty
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection तरक. इसे बनत हैGeometry खल.
+title: "GeometryCollection.SetEmpty"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection मेथड। इस ज्यामिति को खाली बनाता है।"
 type: docs
 weight: 200
 url: /hi/net/aspose.gis.geometries/geometrycollection/setempty/
 ---
 ## GeometryCollection.SetEmpty method
 
-इसे बनाता है[`Geometry`](../../geometry/) खाली.
+यह [`Geometry`](../../geometry/) को खाली बनाता है।
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

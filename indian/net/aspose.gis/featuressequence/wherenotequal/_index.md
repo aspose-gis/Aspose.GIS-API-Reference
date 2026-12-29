@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNotEqual
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence तरक. वशेषत मन के सथ सुवधओं क चयन करत है ज प्रदन कए गए मन के बरबर नहं है
+title: "FeaturesSequence.WhereNotEqual"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence मेथड। उन विशेषताओं का चयन करता है जिनका गुण मान प्रदान किए गए मान के बराबर नहीं है"
 type: docs
-weight: 110
+weight: 120
 url: /hi/net/aspose.gis/featuressequence/wherenotequal/
 ---
 ## FeaturesSequence.WhereNotEqual&lt;T&gt; method
 
-विशेषता मान के साथ सुविधाओं का चयन करता है जो प्रदान किए गए मान के बराबर नहीं है।
+प्रदान किए गए मान के बराबर नहीं एट्रिब्यूट मान वाले फ़ीचर का चयन करता है।
 
 ```csharp
 public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| T | तुलना करने के लिए मूल्य का प्रकार। |
-| attributeName | द्वारा फ़िल्टर करने की विशेषता। |
-| value | तुलना करने के लिए मूल्य। |
+| T | तुलना करने के लिए मान का प्रकार। |
+| attributeName | फ़िल्टर करने के लिए एट्रिब्यूट। |
+| मान | तुलना करने के लिए मान। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विशेषता मान वाली विशेषताएँ प्रदान किए गए मान के बराबर नहीं हैं।
+Features प्रदान किए गए मान के बराबर नहीं होने वाले एट्रिब्यूट मान के साथ।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | इस विशेषता अनुक्रम में ऐसे नाम वाली कोई विशेषता मौजूद नहीं है। |
+| ArgumentException | इस फ़ीचर सीक्वेंस में ऐसे नाम वाला कोई एट्रिब्यूट मौजूद नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

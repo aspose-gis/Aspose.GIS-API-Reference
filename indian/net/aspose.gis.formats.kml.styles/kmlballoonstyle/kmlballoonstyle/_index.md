@@ -1,7 +1,7 @@
 ---
-title: KmlBalloonStyle.KmlBalloonStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlBalloonStyle नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "KmlBalloonStyle.KmlBalloonStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlBalloonStyle कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
 public KmlBalloonStyle()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlBalloonStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

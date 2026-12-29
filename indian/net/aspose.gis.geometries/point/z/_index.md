@@ -1,14 +1,14 @@
 ---
-title: Point.Z
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Point संपत्त. zनर्देशंक के लए मन प्रप्त य सेट करत है
+title: "Point.Z"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Point प्रॉपर्टी. zकोऑर्डिनेट के लिए मान प्राप्त या सेट करता है"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.geometries/point/z/
 ---
 ## Point.Z property
 
-z-निर्देशांक के लिए मान प्राप्त या सेट करता है।
+z-निर्देशांक के लिए मान प्राप्त करता है या सेट करता है।
 
 ```csharp
 public double Z { get; set; }
@@ -16,14 +16,14 @@ public double Z { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | ज्यामिति में Z निर्देशांक नहीं है। |
+| InvalidOperationException | ज्यामिति में Z कोऑर्डिनेट नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Point](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../point/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

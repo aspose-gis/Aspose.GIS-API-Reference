@@ -1,23 +1,23 @@
 ---
-title: Point.Y
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Point संपत्त. वईनर्देशंक के लए मन प्रप्त य सेट करत है
+title: "Point.Y"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Point प्रॉपर्टी. yकोऑर्डिनेट के लिए मान प्राप्त या सेट करता है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.geometries/point/y/
 ---
 ## Point.Y property
 
-वाई-निर्देशांक के लिए मान प्राप्त या सेट करता है।
+y-निर्देशांक के लिए मान प्राप्त करता है या सेट करता है।
 
 ```csharp
 public double Y { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Point](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../point/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundCurve संपत्त. ह जत हैICurve नर्दष्ट सूचकंक पर
+title: "CompoundCurve.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundCurve प्रॉपर्टी। निर्दिष्ट इंडेक्स पर ICurve प्राप्त करता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.geometries/compoundcurve/item/
 ---
 ## CompoundCurve indexer
 
-हो जाता है[`ICurve`](../../icurve/) निर्दिष्ट सूचकांक पर।
+निर्दिष्ट इंडेक्स पर [`ICurve`](../../icurve/) प्राप्त करता है।
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -16,23 +16,23 @@ public ICurve this[int index] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | अनुक्रमणिका। |
+| index | इंडेक्स। |
 
-### संपत्ति मूल्य
+### Property Value
 
-द[`ICurve`](../../icurve/) .
+यह [`ICurve`](../../icurve/)।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

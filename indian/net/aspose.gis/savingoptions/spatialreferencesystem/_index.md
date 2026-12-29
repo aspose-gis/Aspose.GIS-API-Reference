@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SavingOptions संपत्त. आउटपुट लेयर के लए ड्रइवरवशष्ट वकल्प
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SavingOptions प्रॉपर्टी। आउटपुट लेयर के लिए ड्राइवर-विशिष्ट विकल्प।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/savingoptions/spatialreferencesystem/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis/savingoptions/spatialreferencesystem/
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि निर्दिष्ट नहीं है`SpatialReferenceSystem` इनपुट सुविधाओं के अनुक्रम का उपयोग किया जाता है।
+यदि निर्दिष्ट नहीं किया गया है, तो इनपुट फीचर्स अनुक्रम का `SpatialReferenceSystem` उपयोग किया जाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* नाम स्थान [Aspose.Gis](../../savingoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

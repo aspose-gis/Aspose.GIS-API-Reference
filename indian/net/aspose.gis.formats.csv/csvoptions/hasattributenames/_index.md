@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.HasAttributeNames
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CsvOptions संपत्त. यह नर्धरत करत है क वशेषत नमं वल हेडर पंक्त मजूद है य नहं डफ़ल्ट हैtrue .
+title: "CsvOptions.HasAttributeNames"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CsvOptions प्रॉपर्टी। निर्धारित करता है कि क्या एट्रिब्यूट नामों वाली हेडर पंक्ति मौजूद है। डिफ़ॉल्ट true है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.formats.csv/csvoptions/hasattributenames/
 ---
 ## CsvOptions.HasAttributeNames property
 
-यह निर्धारित करता है कि विशेषता नामों वाली हेडर पंक्ति मौजूद है या नहीं। डिफ़ॉल्ट है`true` .
+निर्धारित करता है कि क्या गुणनामों वाली हेडर पंक्ति मौजूद है। डिफ़ॉल्ट `true` है।
 
 ```csharp
 public bool HasAttributeNames { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-के मामले में`true` ए[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) शीर्षक पंक्ति के अनुसार नामित किया जाएगा. अन्यथा इसे इस प्रकार नामित किया जाएगा:`फ़ील्ड_1, फ़ील्ड_2, आदि।`
+यदि `true` है तो एक [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) को हेडर पंक्ति के अनुसार नाम दिया जाएगा। अन्यथा इसका नाम इस प्रकार होगा: `field_1, field_2, आदि`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CsvOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

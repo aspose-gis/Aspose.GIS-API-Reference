@@ -1,74 +1,74 @@
 ---
-title: RasterImageMarker.RasterImageMarker
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterImageMarker नर्मत. क एक नय उदहरण प्ररंभ करत हैRasterImageMarker कक्ष
+title: "RasterImageMarker.RasterImageMarker"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterImageMarker कंस्ट्रक्टर। RasterImageMarker क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rasterimagemarker/
 ---
 ## RasterImageMarker(string) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`RasterImageMarker`](../) कक्षा।
+एक नया उदाहरण आरंभ करता है [`RasterImageMarker`](../) वर्ग का।
 
 ```csharp
 public RasterImageMarker(string imagePath)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| imagePath | String | फ़ाइल का पथ। |
+| imagePath | String | फ़ाइल का पाथ। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(AbstractPath) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`RasterImageMarker`](../) कक्षा।
+एक नया उदाहरण आरंभ करता है [`RasterImageMarker`](../) वर्ग का।
 
 ```csharp
 public RasterImageMarker(AbstractPath imagePath)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| imagePath | AbstractPath | फ़ाइल का पथ। |
+| imagePath | AbstractPath | फ़ाइल का पाथ। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(RasterImageMarker) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`RasterImageMarker`](../) कक्षा।
+एक नया उदाहरण आरंभ करता है [`RasterImageMarker`](../) वर्ग का।
 
 ```csharp
 public RasterImageMarker(RasterImageMarker other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | RasterImageMarker | अन्य[`RasterImageMarker`](../) से डेटा कॉपी करने के लिए। |
+| other | RasterImageMarker | दूसरा [`RasterImageMarker`](../) जिससे डेटा कॉपी किया जाता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

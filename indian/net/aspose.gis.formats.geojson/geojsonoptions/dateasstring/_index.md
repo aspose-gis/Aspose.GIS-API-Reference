@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.DateAsString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonOptions संपत्त. क्य JSON दनंक/समय/दनंकसमय क स्ट्रंग के रूप में प्रकट करन है.
+title: "GeoJsonOptions.DateAsString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonOptions प्रॉपर्टी। JSon तिथि/समय/डेटाटाइम को स्ट्रिंग के रूप में उजागर करना चाहिए या नहीं"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.geojson/geojsonoptions/dateasstring/
 ---
 ## GeoJsonOptions.DateAsString property
 
-क्या JSON दिनांक/समय/दिनांक-समय को स्ट्रिंग के रूप में प्रकट करना है.
+क्या JSon तिथि/समय/डेट-टाइम को स्ट्रिंग के रूप में उजागर किया जाए।
 
 ```csharp
 public bool DateAsString { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

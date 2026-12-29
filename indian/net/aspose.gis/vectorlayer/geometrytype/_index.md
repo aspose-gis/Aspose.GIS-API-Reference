@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer संपत्त. परत के लए ज्यमत क प्रकर प्रप्त करत है
+title: "VectorLayer.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer प्रॉपर्टी। लेयर के लिए जियोमेट्री का प्रकार प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-परत के लिए ज्यामिति का प्रकार प्राप्त करता है।
+लेयर के जियोमेट्री का प्रकार प्राप्त करता है।
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यदि परत केवल लिखने के लिए खोली जाती है तो फेंक दिया जाता है। |
+| InvalidOperationException | यदि लेयर केवल-लिखने के लिए खोला गया हो तो यह फेंका जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

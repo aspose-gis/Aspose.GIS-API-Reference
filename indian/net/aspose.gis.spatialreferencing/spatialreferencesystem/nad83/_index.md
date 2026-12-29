@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Nad83
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. NAD 83 EPSG4269 स्थनक संदर्भ प्रणल
+title: "SpatialReferenceSystem.Nad83"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। NAD 83 EPSG4269 spatial reference system"
 type: docs
 weight: 280
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/nad83/
@@ -14,11 +14,11 @@ NAD 83 (EPSG:4269) स्थानिक संदर्भ प्रणाल�
 public static GeographicSpatialReferenceSystem Nad83 { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,63 +1,63 @@
 ---
-title: Geometry.AsBinary
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. इस ज्यमत क इसके प्रसद्ध बइनर प्रतनधत्व में अनुवदत करत है
+title: "Geometry.AsBinary"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry मेथड। इस ज्योमेट्री को उसके WellKnown Binary प्रतिनिधित्व में अनुवादित करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.geometries/geometry/asbinary/
 ---
 ## AsBinary() {#asbinary}
 
-इस ज्यामिति को इसके प्रसिद्ध बाइनरी प्रतिनिधित्व में अनुवादित करता है।
+इस ज्यामिति को उसके Well-Known Binary प्रतिनिधित्व में परिवर्तित करता है।
 
 ```csharp
 public byte[] AsBinary()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति का प्रसिद्ध बाइनरी प्रतिनिधित्व।
+इस ज्योमेट्री का Well-Known Binary प्रतिनिधित्व।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-इस विधि का आउटपुट में हैIso WKB संस्करण।
+इस मेथड का आउटपुट Iso WKB variant में है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsBinary(WkbVariant) {#asbinary_1}
 
-इस ज्यामिति को इसके प्रसिद्ध बाइनरी प्रतिनिधित्व में अनुवादित करता है।
+इस ज्यामिति को उसके Well-Known Binary प्रतिनिधित्व में परिवर्तित करता है।
 
 ```csharp
 public byte[] AsBinary(WkbVariant variant)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| variant | WkbVariant | उपयोग करने के लिए प्रसिद्ध बाइनरी संस्करण। |
+| वेरिएंट | WkbVariant | उपयोग करने के लिए Well-Known Binary वेरिएंट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति का प्रसिद्ध बाइनरी प्रतिनिधित्व।
+इस ज्योमेट्री का Well-Known Binary प्रतिनिधित्व।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotSupportedException | अनुरोधित WKB संस्करण में ज्यामिति का प्रतिनिधित्व नहीं किया जा सकता है। वर्तमान में ऐसा तब होता है जब [`HasCurveGeometry`](../hascurvegeometry/) ज्यामिति का है`true` और WKB वैरिएंट is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* क्या यह मान्य नहीं है[`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | Geometry को अनुरोधित WKB वेरिएंट में प्रस्तुत नहीं किया जा सकता। वर्तमान में यह तब होता है जब ज्योमेट्री का [`HasCurveGeometry`](../hascurvegeometry/) `true` हो और WKB वेरिएंट SimpleFeatureAccessOutdated हो। |
+| ArgumentOutOfRangeException | *वेरिएंट* एक वैध [`WkbVariant`](../../wkbvariant/) नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [WkbVariant](../../wkbvariant/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

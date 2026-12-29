@@ -1,30 +1,30 @@
 ---
-title: Interface ILinearRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.ILinearRing इंटरफेस. एक मल्टवर्टेक्स रंग.
+title: "इंटरफ़ेस ILinearRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.ILinearRing इंटरफ़ेस। एक बहु-शिखर रिंग"
 type: docs
-weight: 1030
+weight: 2810
 url: /hi/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
 
-एक मल्टी-वर्टेक्स रिंग.
+एक बहु-शिखर रिंग.
 
 ```csharp
 public interface ILinearRing : ILineString
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | निर्धारित करता है कि क्या रिंग में दक्षिणावर्त वाइंडिंग है |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | निर्धारित करता है कि रिंग में घड़ी की दिशा में लपेट है या नहीं |
 | [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILineString](../ilinestring/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

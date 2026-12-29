@@ -1,39 +1,39 @@
 ---
-title: IGeometry.Union
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry तरक. इस ज्यमत और नर्दष्ट ज्यमत क जड़त है
+title: "IGeometry.Union"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry विधि. इस ज्यामिति और एक निर्दिष्ट ज्यामिति को एकीकृत करता है"
 type: docs
 weight: 370
 url: /hi/net/aspose.gis.geometries/igeometry/union/
 ---
 ## IGeometry.Union method
 
-इस ज्यामिति और निर्दिष्ट ज्यामिति को जोड़ता है।
+इस ज्यामिति और निर्दिष्ट ज्यामिति को मिलाता है।
 
 ```csharp
 public IGeometry Union(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | के साथ एकजुट करने के लिए एक ज्यामिति। |
+| अन्य | IGeometry | एक ज्यामिति जिससे मिलाना है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक ज्यामिति जो इस ज्यामिति और एक तर्क के मिलन का प्रतिनिधित्व करती है। परिणाम ज्यामिति में बिंदु सेट होता है जो इस ज्यामिति में या एक तर्क में मौजूद होता है।
+एक ज्यामिति जो इस ज्यामिति और एक तर्क का संघ दर्शाती है। परिणामस्वरूप ज्यामिति में बिंदु सेट होता है जो इस ज्यामिति या तर्क में मौजूद है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | *other* है`null`. |
-| ArgumentException | एक ज्यामिति इस तरह से अमान्य है कि संचालन समाप्त नहीं किया जा सकता है। |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | *other* `null` है। |
+| ArgumentException | ज्योमेट्री में से एक अवैध है इस प्रकार कि ऑपरेशन समाप्त नहीं हो सकता। |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) ज्यामितियों के समान नहीं हैं। आप समान स्थानिक संदर्भ प्रणाली में ज्यामितियों को परिवर्तित करने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

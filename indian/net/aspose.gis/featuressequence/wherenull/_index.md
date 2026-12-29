@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence तरक. शून्य के बरबर वशेषत वल सुवधओं क चयन करत है
+title: "FeaturesSequence.WhereNull"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence मेथड। एट्रिब्यूट null के बराबर वाले फ़ीचर का चयन करता है"
 type: docs
-weight: 130
+weight: 140
 url: /hi/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-शून्य के बराबर विशेषता वाली सुविधाओं का चयन करता है।
+null के बराबर एट्रिब्यूट वाले फ़ीचर का चयन करता है।
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| attributeName | String | द्वारा फ़िल्टर करने की विशेषता। |
+| attributeName | String | फ़िल्टर करने के लिए एट्रिब्यूट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विशेषता मान शून्य के बराबर वाली विशेषताएँ।
+फ़ीचर जिनका एट्रिब्यूट मान null के बराबर है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | इस विशेषता अनुक्रम में ऐसे नाम वाली कोई विशेषता मौजूद नहीं है। |
+| ArgumentException | इस फ़ीचर सीक्वेंस में ऐसे नाम वाला कोई एट्रिब्यूट मौजूद नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

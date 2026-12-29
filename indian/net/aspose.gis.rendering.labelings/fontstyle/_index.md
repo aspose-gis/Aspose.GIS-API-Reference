@@ -1,14 +1,14 @@
 ---
-title: Enum FontStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Labelings.FontStyle एनुम. टेक्स्ट पर लगू हने वल शैल नर्दष्ट करत है
+title: "एनम FontStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Labelings.FontStyle एनम। टेक्स्ट पर लागू होने वाली शैली को निर्दिष्ट करता है"
 type: docs
-weight: 1600
+weight: 4050
 url: /hi/net/aspose.gis.rendering.labelings/fontstyle/
 ---
 ## FontStyle enumeration
 
-टेक्स्ट पर लागू होने वाली शैली निर्दिष्ट करता है।
+टेक्स्ट पर लागू होने वाली शैली को निर्दिष्ट करता है।
 
 ```csharp
 [Flags]
@@ -17,17 +17,17 @@ public enum FontStyle
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Regular | `0` | नियमित पाठ। |
-| Bold | `1` | मोटा पाठ्यांश। |
+| Regular | `0` | सामान्य टेक्स्ट। |
+| Bold | `1` | बोल्ड टेक्स्ट। |
 | Italic | `2` | इटैलिक टेक्स्ट। |
-| Underline | `4` | रेखांकित पाठ। |
-| Strikeout | `8` | बीच में से एक लाइन के साथ टेक्स्ट करें। |
+| Underline | `4` | अंडरलाइन किया गया टेक्स्ट। |
+| Strikeout | `8` | मध्य में रेखा के साथ टेक्स्ट। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

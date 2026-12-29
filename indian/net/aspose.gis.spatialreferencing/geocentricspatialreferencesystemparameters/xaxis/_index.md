@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.XAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters संपत्त. भूकेंद्रय SRS क अक्ष ज X आयम क वर्णन करत है अक्ष ज प्रमुख मध्यह्न रेख क इंगत करत है
+title: "GeocentricSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystemParameters प्रॉपर्टी। जियोसेंट्रिक SRS की वह धुरी जो X आयाम धुरी को वर्णित करती है और जो प्राइम मेरिडियन की ओर संकेत करती है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/xaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.XAxis property
 
-भूकेंद्रीय SRS का अक्ष जो 'X' आयाम का वर्णन करता है (अक्ष जो प्रमुख मध्याह्न रेखा को इंगित करता है)।
+जियोसेंट्रिक SRS का वह अक्ष जो 'X' आयाम को दर्शाता है (अक्ष जो प्रमुख मेरिडियन की ओर संकेत करता है)।
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis XAxis { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | अक्ष दिशा नहीं हैOther . |
+| ArgumentException | धुरी की दिशा Other नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

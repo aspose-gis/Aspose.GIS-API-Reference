@@ -1,35 +1,35 @@
 ---
-title: VectorLayer.RemoveAt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. नकलेंFeature नर्दष्ट सूचकंक पर
+title: "VectorLayer.RemoveAt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। निर्दिष्ट सूचकांक पर Feature हटाएँ"
 type: docs
-weight: 160
+weight: 180
 url: /hi/net/aspose.gis/vectorlayer/removeat/
 ---
 ## VectorLayer.RemoveAt method
 
-निकालें[`Feature`](../../feature/) निर्दिष्ट सूचकांक पर।
+निर्दिष्ट सूचकांक पर [`Feature`](../../feature/) हटाएँ।
 
 ```csharp
 public virtual void RemoveAt(int index)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | सुविधा का सूचकांक। |
+| index | Int32 | फ़ीचर का सूचकांक। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यदि परत संपादन योग्य नहीं है तो फेंक दिया जाता है। |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
+| InvalidOperationException | यदि लेयर संपादन योग्य नहीं है तो फेंका जाता है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

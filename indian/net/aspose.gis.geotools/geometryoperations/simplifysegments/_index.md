@@ -1,34 +1,34 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryOperations तरक. एक ह खंड पर पड़े बंदुओं क हटएं
+title: "GeometryOperations.SimplifySegments"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryOperations मेथड। एक ही सेगमेंट पर स्थित बिंदुओं को हटाएं"
 type: docs
-weight: 50
+weight: 90
 url: /hi/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
 
-एक ही खंड पर पड़े बिंदुओं को हटाएं।
+एक ही खंड पर स्थित बिंदुओं को हटाएं।
 
 ```csharp
 public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| geometry | IGeometry | अतिरिक्त बिंदु हटाने के लिए ज्यामिति |
-| options | SimplifySegmentsOptions | अतिरिक्त बिंदु हटाने के विकल्प |
+| ज्यामिति | IGeometry | अतिरिक्त बिंदु हटाने के लिए ज्यामिति |
+| विकल्प | SimplifySegmentsOptions | अतिरिक्त बिंदु हटाने के विकल्प |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-अतिरिक्त बिंदु हटाने के बाद ज्यामिति
+अतिरिक्त बिंदु हटाने के बाद की ज्यामिति
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../geometryoperations/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class KmlCoordinate
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlCoordinate कक्ष. एक छव समन्वय प्रणल नर्दष्ट करत है
+title: "क्लास KmlCoordinate"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlCoordinate क्लास। एक इमेज कोऑर्डिनेट सिस्टम निर्दिष्ट करता है"
 type: docs
-weight: 450
+weight: 2090
 url: /hi/net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ---
 ## KmlCoordinate class
 
-एक छवि समन्वय प्रणाली निर्दिष्ट करता है।
+एक इमेज कोऑर्डिनेट सिस्टम निर्दिष्ट करता है।
 
 ```csharp
 public class KmlCoordinate
@@ -24,14 +24,14 @@ public class KmlCoordinate
 
 | नाम | विवरण |
 | --- | --- |
-| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | एक बिंदु का एक्स घटक। डिफ़ॉल्ट मान 0.5 है। |
-| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | इकाइयाँ जिनमें X मान निर्दिष्ट है। डिफ़ॉल्ट मान हैFraction . |
-| [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | एक बिंदु का वाई घटक। डिफ़ॉल्ट मान 0.5 है। |
-| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | इकाइयाँ जिनमें Y मान निर्दिष्ट है। डिफ़ॉल्ट मान हैFraction. |
+| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | एक बिंदु का X घटक। डिफ़ॉल्ट मान 0.5 है। |
+| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | X मान को निर्दिष्ट करने की इकाइयाँ। डिफ़ॉल्ट मान Fraction है। |
+| [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | एक बिंदु का Y घटक। डिफ़ॉल्ट मान 0.5 है। |
+| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Y मान को निर्दिष्ट करने की इकाइयाँ। डिफ़ॉल्ट मान Fraction है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class ProjectedSpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.ProjectedSpatialReferenceSystem कक्ष. अनुमनत एसआरएस भगलक एसआरएस के लए एक प्रक्षेपण क परणम है एक अनुमनत एसआरएस द आयम य तन आयम ह सकत है यद अनुमनत एसआरएस तन आयम है त यह वस्तव में द आयम अनुमनत एसआरएस और एक आयम ऊर्ध्वधर क एक मश्रत एसआरएस है SRS.
+title: "वर्ग ProjectedSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.ProjectedSpatialReferenceSystem वर्ग। प्रोजेक्टेड SRS, भौगोलिक SRS पर प्रोजेक्शन लागू करने का परिणाम है। एक प्रोजेक्टेड SRS दो‑आयामी या तीन‑आयामी हो सकता है। यदि प्रोजेक्टेड SRS तीन‑आयामी है तो यह वास्तव में दो‑आयामी प्रोजेक्टेड SRS और एक‑आयामी वर्टिकल SRS का संयुक्त SRS होता है।"
 type: docs
-weight: 2220
+weight: 4670
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/
 ---
 ## ProjectedSpatialReferenceSystem class
 
-अनुमानित एसआरएस भौगोलिक एसआरएस के लिए एक प्रक्षेपण का परिणाम है। एक अनुमानित एसआरएस दो आयामी या तीन आयामी हो सकता है। यदि अनुमानित एसआरएस तीन आयामी है, तो यह वास्तव में दो आयामी अनुमानित एसआरएस और एक आयामी ऊर्ध्वाधर का एक मिश्रित एसआरएस है SRS.
+प्रोजेक्टेड SRS एक प्रोजेक्शन को भौगोलिक SRS पर लागू करने का परिणाम है। एक प्रोजेक्टेड SRS दो-आयामी या तीन-आयामी हो सकता है। यदि प्रोजेक्टेड SRS तीन-आयामी है, तो यह वास्तव में दो-आयामी प्रोजेक्टेड SRS और एक-आयामी वर्टिकल SRS का एक कम्पाउंड SRS होता है।
 
 ```csharp
 public abstract class ProjectedSpatialReferenceSystem : SpatialReferenceSystem
@@ -18,47 +18,47 @@ public abstract class ProjectedSpatialReferenceSystem : SpatialReferenceSystem
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [AngularUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/) { get; } | यूनिट, जिसका उपयोग इस एसआरएस में कोणीय मूल्यों के लिए और कोणीय पैरामीटर के लिए किया जाता है[`Projection`](./projection/) . की कोणीय इकाई से मेल खाता है[`Base`](./base/) . |
-| virtual [AsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/) { get; } | इस एसआरएस को परिवर्तित करता है[`CompoundSpatialReferenceSystem`](../compoundspatialreferencesystem/) . उपयोग करें[`IsCompound`](../spatialreferencesystem/iscompound/) यह पता लगाने के लिए कि रूपांतरण संभव है या नहीं। |
-| virtual [AsGeocentric](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/) { get; } | इस एसआरएस को परिवर्तित करता है[`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) . उपयोग करें[`Type`](../spatialreferencesystem/type/) यह पता लगाने के लिए कि रूपांतरण संभव है या नहीं। |
-| virtual [AsGeographic](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/) { get; } | इस एसआरएस को परिवर्तित करता है[`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) . उपयोग करें[`Type`](../spatialreferencesystem/type/) यह पता लगाने के लिए कि रूपांतरण संभव है या नहीं। |
-| virtual [AsLocal](../../aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/) { get; } | इस एसआरएस को परिवर्तित करता है[`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) . उपयोग करें[`Type`](../spatialreferencesystem/type/) यह पता लगाने के लिए कि रूपांतरण संभव है या नहीं। |
-| [AsProjected](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/) { get; } | इसे वापस करें। |
-| virtual [AsVertical](../../aspose.gis.spatialreferencing/spatialreferencesystem/asvertical/) { get; } | इस एसआरएस को परिवर्तित करता है[`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) . उपयोग करें[`Type`](../spatialreferencesystem/type/) यह पता लगाने के लिए कि रूपांतरण संभव है या नहीं। |
-| abstract [AxisesOrder](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/) { get; } | इस SRS में अक्षों का क्रम. यदि यह SRS मान्य नहीं है और गलत अक्ष दिशाएँ हैं,Invalid वापस आ गया है। |
-| abstract [Base](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/) { get; } | भौगोलिक एसआरएस जिससे[`Projection`](./projection/) इस SRS. को प्राप्त करने के लिए आवेदन किया गया था |
-| abstract [DimensionsCount](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/dimensionscount/) { get; } | रिटर्न आयाम इस एसआरएस में गिने जाते हैं। अनुमानित एसआरएस के लिए यह हो सकता है: दो - यदि यह एकल अनुमानित एसआरएस है। |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि यह वस्तु पहचानकर्ता ईपीएसजी पहचानकर्ता है - इसका कोड लौटाएं। अन्यथा - वापसी -1. |
-| abstract [GeographicDatum](../../aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/) { get; } | इस SRS. का भौगोलिक डेटा लौटाता है |
-| [HasGeographicDatum](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/) { get; } | सही रिटर्न देता है, क्योंकि अनुमानित SRS में हमेशा प्राइम मेरिडियन होता है। |
-| [HasPrimeMeridian](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/) { get; } | सही रिटर्न देता है, क्योंकि अनुमानित SRS में हमेशा प्राइम मेरिडियन होता है। |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचान योग्य वस्तु का पहचानकर्ता। |
-| virtual [IsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/) { get; } | लौटाता है कि क्या यह SRS यौगिक है (दो SRS का एक संघ)। यौगिक SRS में SRS के निम्नलिखित संयोजनों को मान्य माना जाता है: भौगोलिक SRS + वर्टिकल SRS, इस मामले में मिश्रित SRS का प्रकार होगाGeographic . अनुमानित एसआरएस + वर्टिकल एसआरएस, इस मामले में कंपाउंड एसआरएस का प्रकार होगाProjected . यदि SRS का संयोजन भिन्न है, तो मिश्रित SRS का प्रकार होगाUnknown . |
-| [IsSingle](../../aspose.gis.spatialreferencing/spatialreferencesystem/issingle/) { get; } | लौटाता है कि क्या यह SRS सिंगल है (दो SRS का मिलन नहीं). |
-| [IsValid](../../aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/) { get; } | समान[`Validate`](../spatialreferencesystem/validate/) , लेकिन त्रुटि संदेश वापस न करें. |
-| abstract [LinearUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/) { get; } | यूनिट, जिसका उपयोग इस एसआरएस में रैखिक आयामों के लिए और रैखिक पैरामीटर के लिए किया जाता है[`Projection`](./projection/) . |
+| abstract [AngularUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/) { get; } | इकाई, जो इस SRS में कोणीय मानों और [`Projection`](./projection/) के कोणीय पैरामीटरों के लिए उपयोग की जाती है। यह [`Base`](./base/) की कोणीय इकाई से मेल खाती है। |
+| virtual [AsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/) { get; } | इस SRS को [`CompoundSpatialReferenceSystem`](../compoundspatialreferencesystem/) में परिवर्तित करके लौटाता है। यदि परिवर्तन संभव है तो पता करने के लिए [`IsCompound`](../spatialreferencesystem/iscompound/) का उपयोग करें। |
+| virtual [AsGeocentric](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/) { get; } | इस SRS को [`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) में परिवर्तित करके लौटाता है। यदि परिवर्तन संभव है तो पता करने के लिए [`Type`](../spatialreferencesystem/type/) का उपयोग करें। |
+| virtual [AsGeographic](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/) { get; } | इस SRS को [`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) में परिवर्तित करता है। यह पता लगाने के लिए कि परिवर्तन संभव है या नहीं, [`Type`](../spatialreferencesystem/type/) का उपयोग करें। |
+| virtual [AsLocal](../../aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/) { get; } | इस SRS को [`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) में परिवर्तित करता है। यह पता लगाने के लिए कि परिवर्तन संभव है या नहीं, [`Type`](../spatialreferencesystem/type/) का उपयोग करें। |
+| [AsProjected](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/) { get; } | इसे लौटाएँ। |
+| virtual [AsVertical](../../aspose.gis.spatialreferencing/spatialreferencesystem/asvertical/) { get; } | इस SRS को [`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) में परिवर्तित करके लौटाता है। यह जानने के लिए कि परिवर्तन संभव है या नहीं, [`Type`](../spatialreferencesystem/type/) का उपयोग करें। |
+| abstract [AxisesOrder](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/) { get; } | इस SRS में अक्षों का क्रम। यदि यह SRS मान्य नहीं है और अक्षों की दिशा गलत है, तो Invalid लौटाया जाता है। |
+| abstract [Base](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/) { get; } | भौगोलिक SRS जिससे इस SRS को प्राप्त करने के लिए [`Projection`](./projection/) लागू किया गया था। |
+| abstract [DimensionsCount](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/dimensionscount/) { get; } | इस SRS में आयामों की गिनती लौटाता है। प्रोजेक्टेड SRS के लिए यह हो सकता है: दो - यदि यह एकल प्रोजेक्टेड SRS है। तीन - यदि यह संयुक्त SRS है, जिसमें एकल दो‑आयामी प्रोजेक्टेड SRS और वर्टिकल SRS शामिल हैं, जो तीसरा आयाम जोड़ते हैं। |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| abstract [GeographicDatum](../../aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/) { get; } | इस SRS का भौगोलिक डेटम लौटाता है। |
+| [HasGeographicDatum](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/) { get; } | सही लौटाता है, क्योंकि प्रोजेक्टेड SRS हमेशा प्राइम मेरिडियन रखता है। |
+| [HasPrimeMeridian](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/) { get; } | सही लौटाता है, क्योंकि प्रोजेक्टेड SRS हमेशा प्राइम मेरिडियन रखता है। |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचाने योग्य वस्तु का पहचानकर्ता। |
+| virtual [IsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/) { get; } | यह बताता है कि यह SRS संयुक्त (दो SRS का संघ) है या नहीं। संयुक्त SRS में निम्नलिखित संयोजन मान्य माने जाते हैं: Geographic SRS + Vertical SRS, इस स्थिति में संयुक्त SRS का प्रकार Geographic होगा। Projected SRS + Vertical SRS, इस स्थिति में संयुक्त SRS का प्रकार Projected होगा। यदि SRS के संयोजन भिन्न होते हैं, तो संयुक्त SRS का प्रकार Unknown होगा। |
+| [IsSingle](../../aspose.gis.spatialreferencing/spatialreferencesystem/issingle/) { get; } | यह बताता है कि यह SRS एकल है (दो SRS का संघ नहीं)। |
+| [IsValid](../../aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/) { get; } | `[`Validate`](../spatialreferencesystem/validate/)` के समान, लेकिन त्रुटि संदेश नहीं लौटाता। |
+| abstract [LinearUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/) { get; } | इकाई, जो इस SRS में रैखिक आयामों और [`Projection`](./projection/) के रैखिक पैरामीटरों के लिए उपयोग की जाती है। |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | इस वस्तु का नाम। |
-| abstract [PrimeMeridian](../../aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/) { get; } | इस SRS. की प्रमुख याम्योत्तर लौटाता है |
-| abstract [Projection](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/) { get; } | प्रोजेक्शन, जिसे लागू किया गया था[`Base`](./base/) इस SRS. को प्राप्त करने के लिए |
-| [Type](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/) { get; } | रिटर्नProjected . |
+| abstract [PrimeMeridian](../../aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/) { get; } | इस SRS का प्राइम मेरिडियन लौटाता है। |
+| abstract [Projection](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/) { get; } | प्रोजेक्शन, जो इस SRS को प्राप्त करने के लिए [`Base`](./base/) पर लागू किया गया था। |
+| [Type](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/) { get; } | Projected लौटाता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [CreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/)(SpatialReferenceSystem) | इससे परिवर्तन बनाता है`स्थानिक संदर्भ प्रणाली` दूसरे करने के लिए`स्थानिक संदर्भ प्रणाली` . |
-| [ExportToWkt](../../aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/)() | WKT स्ट्रिंग के रूप में इस SRS का प्रतिनिधित्व लौटाता है। परिणाम WKT स्ट्रिंग OGC 01-009 विनिर्देश से मेल खाएगा, जिसे आमतौर पर "WKT1" नाम दिया जाता है। |
-| abstract [GetAxis](../../aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/)(int) | प्राप्त करें[`Axis`](../axis/) जो आयाम का वर्णन करता है। |
-| abstract [GetUnit](../../aspose.gis.spatialreferencing/spatialreferencesystem/getunit/)(int) | प्राप्त करें[`Unit`](../unit/)आयाम का। |
-| virtual [IsEquivalent](../../aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/)(SpatialReferenceSystem) | पता लगाता है कि क्या यह एसआरएस अन्य एसआरएस के बराबर है। . |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
-| [TryCreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/)(SpatialReferenceSystem, out SpatialReferenceSystemTransformation) | इससे परिवर्तन बनाता है`स्थानिक संदर्भ प्रणाली` दूसरे करने के लिए`स्थानिक संदर्भ प्रणाली` . |
-| abstract [Validate](../../aspose.gis.spatialreferencing/spatialreferencesystem/validate/)(out string) | निर्धारित करें कि क्या यह एसआरएस वैध है। |
+| [CreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/)(SpatialReferenceSystem) | `SpatialReferenceSystem` से दूसरे `SpatialReferenceSystem` तक रूपांतरण बनाता है। |
+| [ExportToWkt](../../aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/)() | इस SRS का प्रतिनिधित्व WKT स्ट्रिंग के रूप में लौटाता है। परिणामस्वरूप WKT स्ट्रिंग OGC 01-009 विनिर्देशन से मेल खाएगी, आमतौर पर इसे "WKT1" कहा जाता है। |
+| abstract [GetAxis](../../aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/)(int) | आयाम का वर्णन करने वाला [`Axis`](../axis/) प्राप्त करें। |
+| abstract [GetUnit](../../aspose.gis.spatialreferencing/spatialreferencesystem/getunit/)(int) | आयाम की [`Unit`](../unit/) प्राप्त करें। |
+| virtual [IsEquivalent](../../aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/)(SpatialReferenceSystem) | पता करता है कि यह SRS अन्य SRS के बराबर है या नहीं। |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
+| [TryCreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/)(SpatialReferenceSystem, out SpatialReferenceSystemTransformation) | `SpatialReferenceSystem` से दूसरे `SpatialReferenceSystem` तक रूपांतरण बनाता है। |
+| abstract [Validate](../../aspose.gis.spatialreferencing/spatialreferencesystem/validate/)(out string) | निर्धारित करें कि यह SRS मान्य है या नहीं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../spatialreferencesystem/)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

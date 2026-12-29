@@ -1,7 +1,7 @@
 ---
-title: Axis.Direction
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Axis संपत्त. इस अक्ष क दश
+title: "Axis.Direction"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Axis प्रॉपर्टी। इस अक्ष की दिशा।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/axis/direction/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.spatialreferencing/axis/direction/
 public AxisDirection Direction { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../axis/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

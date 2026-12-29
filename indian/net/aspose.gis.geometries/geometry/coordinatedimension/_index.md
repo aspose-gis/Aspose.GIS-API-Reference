@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry संपत्त. इसके लए नर्देशंक आयमं क संख्य प्रप्त करत हैGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry गुण। इस Geometry के लिए निर्देशांक आयामों की संख्या प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-इसके लिए निर्देशांक आयामों की संख्या प्राप्त करता है[`Geometry`](../) .
+इस [`Geometry`](../) के लिए निर्देशांक आयामों की संख्या प्राप्त करता है।
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-समन्वय आयामों की संख्या।
+निर्देशांक आयामों की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Measurement.Millimeters
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement तरक. क एक नय उदहरण देत हैमप ज मलमटर में लंबई दर्शत है.
+title: "Measurement.Millimeters"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement मेथड। Measurement का नया इंस्टेंस लौटाता है जो मिलीमीटर में लंबाई दर्शाता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-का एक नया उदाहरण देता है`माप` जो मिलीमीटर में लंबाई दर्शाता है.
+एक नया `Measurement` उदाहरण लौटाता है जो मिलीमीटर में लंबाई को दर्शाता है।
 
 ```csharp
 public static Measurement Millimeters(double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | मिलीमीटर की संख्या। |
+| मान | Double | मिलीमीटर की संख्या। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का नया उदाहरण`माप` कक्षा।
+`Measurement` वर्ग का नया उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

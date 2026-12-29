@@ -1,14 +1,14 @@
 ---
-title: Class GeographicDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.GeographicDatum कक्ष. भगलक आधर पृथ्व पर वशेष स्थन के देशंतर और अक्षंश से संबंधत है
+title: "क्लास GeographicDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.GeographicDatum क्लास। Geographic datum लंबाई और अक्षांश को पृथ्वी पर किसी विशिष्ट स्थान से जोड़ता है।"
 type: docs
-weight: 2120
+weight: 4570
 url: /hi/net/aspose.gis.spatialreferencing/geographicdatum/
 ---
 ## GeographicDatum class
 
-भौगोलिक आधार पृथ्वी पर विशेष स्थान के देशांतर और अक्षांश से संबंधित है।
+भौगोलिक डेटम लंबाई और अक्षांश को पृथ्वी पर किसी विशेष स्थान से जोड़ता है।
 
 ```csharp
 public class GeographicDatum : IdentifiableObject
@@ -18,35 +18,35 @@ public class GeographicDatum : IdentifiableObject
 
 | नाम | विवरण |
 | --- | --- |
-| [GeographicDatum](geographicdatum/)(string, Ellipsoid, BursaWolfParameters, Identifier) | नया उदाहरण बनाता है। |
+| [GeographicDatum](geographicdatum/)(string, Ellipsoid, BursaWolfParameters, Identifier) | नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| static [Etrs89](../../aspose.gis.spatialreferencing/geographicdatum/etrs89/) { get; } | ETRS 89 दिनांक. |
-| static [Nad83](../../aspose.gis.spatialreferencing/geographicdatum/nad83/) { get; } | एनएडी 83 डेटम. |
-| static [Osgb36](../../aspose.gis.spatialreferencing/geographicdatum/osgb36/) { get; } | OSGB 1936 दिनांक. |
-| static [Wgs72](../../aspose.gis.spatialreferencing/geographicdatum/wgs72/) { get; } | WGS 72 डेटम. |
-| static [Wgs84](../../aspose.gis.spatialreferencing/geographicdatum/wgs84/) { get; } | WGS 84 डेटम. |
-| [Ellipsoid](../../aspose.gis.spatialreferencing/geographicdatum/ellipsoid/) { get; } | दीर्घवृत्त, पृथ्वी का अनुमान लगाने के लिए इस डेटा में उपयोग किया गया। |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि यह वस्तु पहचानकर्ता ईपीएसजी पहचानकर्ता है - इसका कोड लौटाएं। अन्यथा - वापसी -1. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचान योग्य वस्तु का पहचानकर्ता। |
+| static [Etrs89](../../aspose.gis.spatialreferencing/geographicdatum/etrs89/) { get; } | ETRS 89 datum। |
+| static [Nad83](../../aspose.gis.spatialreferencing/geographicdatum/nad83/) { get; } | NAD 83 datum। |
+| static [Osgb36](../../aspose.gis.spatialreferencing/geographicdatum/osgb36/) { get; } | OSGB 1936 datum। |
+| static [Wgs72](../../aspose.gis.spatialreferencing/geographicdatum/wgs72/) { get; } | WGS 72 datum। |
+| static [Wgs84](../../aspose.gis.spatialreferencing/geographicdatum/wgs84/) { get; } | WGS 84 datum। |
+| [Ellipsoid](../../aspose.gis.spatialreferencing/geographicdatum/ellipsoid/) { get; } | Ellipsoid, इस datum में पृथ्वी का अनुमान लगाने के लिए उपयोग किया जाता है। |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचाने योग्य वस्तु का पहचानकर्ता। |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | इस वस्तु का नाम। |
-| [ToWgs84Parameters](../../aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/) { get; } | BursaWolfParamters जिनका उपयोग इस डेटा में निर्देशांक को WGS84 डेटम में निर्देशांक में बदलने के लिए किया जा सकता है। |
+| [ToWgs84Parameters](../../aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/) { get; } | BursaWolfParamters जो इस datum में निर्देशांक को WGS84 datum में निर्देशांक में बदलने के लिए उपयोग किए जा सकते हैं। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum) | निर्धारित करता है कि क्या दो डेटा समतुल्य हैं। समतुल्य डेटाम के समान निर्देशांक पृथ्वी पर समान स्थान से मेल खाते हैं। समतुल्य डेटाम के कुछ पैरामीटर भिन्न हो सकते हैं, उदाहरण के लिए[`Name`](../identifiableobject/name/) . |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
-| static [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum, GeographicDatum) | निर्धारित करता है कि क्या दो डेटा समतुल्य हैं। समतुल्य डेटाम के समान निर्देशांक पृथ्वी पर समान स्थान से मेल खाते हैं। समतुल्य डेटाम के कुछ पैरामीटर भिन्न हो सकते हैं, उदाहरण के लिए[`Name`](../identifiableobject/name/) . |
+| [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum) | निर्धारित करता है कि दो datum समान हैं या नहीं। समान datum के समान निर्देशांक पृथ्वी पर एक ही स्थान से मेल खाते हैं। समान datum के कुछ पैरामीटर अलग हो सकते हैं, उदाहरण के लिए [`Name`](../identifiableobject/name/). |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
+| static [IsEquivalent](../../aspose.gis.spatialreferencing/geographicdatum/isequivalent/)(GeographicDatum, GeographicDatum) | निर्धारित करता है कि दो datum समान हैं या नहीं। समान datum के समान निर्देशांक पृथ्वी पर एक ही स्थान से मेल खाते हैं। समान datum के कुछ पैरामीटर अलग हो सकते हैं, उदाहरण के लिए [`Name`](../identifiableobject/name/). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [IdentifiableObject](../identifiableobject/)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

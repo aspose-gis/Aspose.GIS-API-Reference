@@ -1,36 +1,36 @@
 ---
-title: Feature.SetValueNull
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. वशेषत क मन सेट करत हैव्यर्थ .
+title: "Feature.SetValueNull"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। एट्रीब्यूट का मान null सेट करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis/feature/setvaluenull/
 ---
 ## Feature.SetValueNull method
 
-विशेषता का मान सेट करता है`व्यर्थ` .
+गुण का मान `null` पर सेट करता है।
 
 ```csharp
 public void SetValueNull(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | attributeName | String | विशेषता का नाम। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस विशेषता का मान शून्य नहीं हो सकता। |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| ArgumentNullException | विशेषता का नाम है`null`. |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस एट्रीब्यूट का मान Null नहीं हो सकता। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

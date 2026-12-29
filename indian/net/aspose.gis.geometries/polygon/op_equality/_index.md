@@ -1,32 +1,32 @@
 ---
-title: Polygon.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Polygon तरक. ऑपरेटर लगू करत है .
+title: "Polygon.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Polygon मेथड। ऑपरेटर को इम्प्लीमेंट करता है"
 type: docs
 weight: 170
 url: /hi/net/aspose.gis.geometries/polygon/op_equality/
 ---
 ## Polygon Equality operator
 
-ऑपरेटर लागू करता है ==.
+ऑपरेटर == को लागू करता है।
 
 ```csharp
 public static bool operator ==(Polygon a, Polygon b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | Polygon | ए उदाहरण। |
-| b | Polygon | बी उदाहरण। |
+| a | Polygon | A इंस्टेंस। |
+| b | Polygon | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

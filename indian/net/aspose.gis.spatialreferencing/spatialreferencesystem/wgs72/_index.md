@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Wgs72
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. WGS 72 EPSG4322 स्थनक संदर्भ प्रणल
+title: "SpatialReferenceSystem.Wgs72"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। WGS 72 EPSG4322 स्पैशियल रेफ़रेंस सिस्टम"
 type: docs
 weight: 320
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs72/
@@ -14,11 +14,11 @@ WGS 72 (EPSG:4322) स्थानिक संदर्भ प्रणाल�
 public static GeographicSpatialReferenceSystem Wgs72 { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

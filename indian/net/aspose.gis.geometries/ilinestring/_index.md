@@ -1,30 +1,30 @@
 ---
-title: Interface ILineString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.ILineString इंटरफेस. बंदुओं के बच रैखक प्रक्षेप के सथ एक बहुशर्ष वक्र
+title: "इंटरफ़ेस ILineString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.ILineString इंटरफ़ेस। बिंदुओं के बीच रैखिक इंटरपोलेशन के साथ एक बहुशिखर वक्र।"
 type: docs
-weight: 1020
+weight: 2800
 url: /hi/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
 
-बिंदुओं के बीच रैखिक प्रक्षेप के साथ एक बहु-शीर्ष वक्र।
+बिंदुओं के बीच रैखिक अंतर्विलयन के साथ एक बहु-शिखर वक्र.
 
 ```csharp
 public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IPoint>
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

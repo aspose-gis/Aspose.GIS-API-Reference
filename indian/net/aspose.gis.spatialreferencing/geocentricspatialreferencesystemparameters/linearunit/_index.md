@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.LinearUnit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters संपत्त. इस SRS में उपयग क जने वल इकइयँ करने के लए चूकMeter .
+title: "GeocentricSpatialReferenceSystemParameters.LinearUnit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystemParameters प्रॉपर्टी। इस SRS में उपयोग किए जाने वाले इकाइयाँ। डिफ़ॉल्ट Meter है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/linearunit/
 ---
 ## GeocentricSpatialReferenceSystemParameters.LinearUnit property
 
-इस SRS में उपयोग की जाने वाली इकाइयाँ। करने के लिए चूक[`Meter`](../../unit/meter/) .
+इस SRS में उपयोग की जाने वाली इकाइयाँ। डिफ़ॉल्ट [`Meter`](../../unit/meter/) है।
 
 ```csharp
 public Unit LinearUnit { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

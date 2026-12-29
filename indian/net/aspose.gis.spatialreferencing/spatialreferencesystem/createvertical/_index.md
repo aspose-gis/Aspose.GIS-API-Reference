@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. लंबवत SRS बनएं.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। वर्टिकल SRS बनाएं"
 type: docs
 weight: 390
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
 ---
 ## SpatialReferenceSystem.CreateVertical method
 
-लंबवत SRS बनाएं.
+वर्टिकल SRS बनाएं।
 
 ```csharp
 public static VerticalSpatialReferenceSystem CreateVertical(string name, 
@@ -16,26 +16,26 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
     Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | एसआरएस का नाम। अगर`null` . |
-| verticalDatum | VerticalDatum | एसआरएस में इस्तेमाल किया जाने वाला डेटाम। |
-| verticalUnit | Unit | यूनिट एसआरएस में इस्तेमाल की जाएगी। अगर`null` ,[`Meter`](../../unit/meter/) इस्तेमाल किया जाएगा. |
-| verticalAxis | Axis | एक्सिस "ऊपर" या "नीचे" दिशा के साथ, एसआरएस में इस्तेमाल किया जाएगा। अगर`null` , अप दिशा के साथ अक्ष का उपयोग किया जाएगा. |
-| identifier | Identifier | पहचानकर्ता, जो एसआरएस से जुड़ा होगा। एक पहचानकर्ता संलग्न करने से अन्य SRS पैरामीटर संशोधित नहीं होंगे. पहचानकर्ता और SRS पैरामीटर की निरंतरता सुनिश्चित करना आप पर निर्भर है. |
+| नाम | String | SRS का नाम। यदि `null`। |
+| verticalDatum | VerticalDatum | SRS में उपयोग किया जाने वाला डेटम। |
+| verticalUnit | Unit | SRS में उपयोग किया जाने वाला इकाई। यदि `null` है, तो [`Meter`](../../unit/meter/) उपयोग किया जाएगा। |
+| verticalAxis | अक्ष | SRS में उपयोग किया जाने वाला अक्ष \"up\" या \"down\" दिशा के साथ। यदि `null` है, तो ऊपर दिशा वाला अक्ष उपयोग किया जाएगा। |
+| पहचानकर्ता | पहचानकर्ता | पहचानकर्ता, जिसे SRS से जोड़ा जाएगा। पहचानकर्ता को जोड़ने से अन्य SRS पैरामीटर नहीं बदलेंगे। यह आपके ऊपर है कि पहचानकर्ता और SRS पैरामीटर की संगतता सुनिश्चित करें। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-नया वर्टिकल एसआरएस।
+नया वर्टिकल SRS।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | InvalidOperationException | *verticalAxis* दिशा ऊपर या नीचे नहीं है। |
-| ArgumentNullException | कुछ आवश्यक पैरामीटर शून्य हैं। |
+| ArgumentNullException | कुछ आवश्यक पैरामीटर null हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [VerticalDatum](../../verticaldatum/)
@@ -43,7 +43,7 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

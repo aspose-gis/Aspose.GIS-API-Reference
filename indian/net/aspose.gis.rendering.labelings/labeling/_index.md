@@ -1,14 +1,14 @@
 ---
-title: Class Labeling
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Labelings.Labeling कक्ष. लेबलंग के लए अमूर्त मूल वर्ग वे वर्ग ज वशेषतओं पर लेबल लगने क तरक बतते हैं
+title: "क्लास Labeling"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Labelings.Labeling क्लास। लेबलिंग क्लासों के लिए यह सारभूत मूल क्लास है जो फीचर्स पर लेबल कैसे रखें, इसका वर्णन करता है।"
 type: docs
-weight: 1620
+weight: 4070
 url: /hi/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
 
-लेबलिंग के लिए अमूर्त मूल वर्ग, वे वर्ग जो विशेषताओं पर लेबल लगाने का तरीका बताते हैं।
+लेबलिंग के लिए एब्स्ट्रैक्ट रूट क्लास, ऐसी क्लासेज़ जो फीचर्स पर लेबल कैसे रखें इसका वर्णन करती हैं।
 
 ```csharp
 public abstract class Labeling
@@ -18,11 +18,11 @@ public abstract class Labeling
 
 | नाम | विवरण |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | का उदाहरण मिलता है[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | [`NullLabeling`](../nulllabeling/) का एक इंस्टेंस प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering नेमस्पेस नक्शं क प्रस्तुत करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Rendering"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering नेमस्पेस मानचित्रों को रेंडर करने के लिए क्लासेज़ प्रदान करता है"
 type: docs
-weight: 280
+weight: 660
 url: /hi/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Rendering` नेमस्पेस नक्शों को प्रस्तुत करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Rendering` नेमस्पेस मानचित्रों को रेंडर करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [Map](./map/) | मानचित्र परतों का एक संग्रह है जिसे एक दूसरे के ऊपर प्रस्तुत किया जा सकता है[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | ए`मैपलेयर` अंदर की परतों के लिए एक आधार वर्ग है[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | अंदर एक परत[`Map`](../aspose.gis.rendering/map/) जो रास्टर लेयर डेटा का प्रतिनिधित्व करता है। |
-| [RasterMapResampling](./rastermapresampling/) | यह वर्ग वर्णन करता है कि मानचित्र को रेंडर करते समय रास्टर परत का नमूना कैसे लिया जाए। |
+| [Map](./map/) | Map लेयर्स का एक संग्रह है जिसे एक दूसरे के ऊपर [`Renderer`](../aspose.gis.rendering/renderer/) के माध्यम से रेंडर किया जा सकता है। |
+| [MapLayer](./maplayer/) | एक `MapLayer` लेयर्स के लिए बेस क्लास है जो [`Map`](../aspose.gis.rendering/map/) के अंदर होते हैं। |
+| [RasterMapLayer](./rastermaplayer/) | एक लेयर जो [`Map`](../aspose.gis.rendering/map/) के अंदर है और रास्टर लेयर डेटा का प्रतिनिधित्व करता है। |
+| [RasterMapResampling](./rastermapresampling/) | यह क्लास बताती है कि मानचित्र रेंडर करते समय रास्टर लेयर को कैसे री-सैंपल किया जाए। |
 | [Renderer](./renderer/) | रेंडरर्स के लिए एक बेस क्लास। |
-| [Renderers](./renderers/) | सभी समर्थित प्रारूपों के लिए रेंडरर्स। |
-| [VectorMapLayer](./vectormaplayer/) | अंदर एक परत[`Map`](../aspose.gis.rendering/map/) जो सदिश परत डेटा का प्रतिनिधित्व करता है. |
-## संरचनाएं
+| [Renderers](./renderers/) | सभी समर्थित फ़ॉर्मेट्स के लिए रेंडरर्स। |
+| [VectorMapLayer](./vectormaplayer/) | एक लेयर जो [`Map`](../aspose.gis.rendering/map/) के अंदर है और वेक्टर लेयर डेटा का प्रतिनिधित्व करता है। |
+## Structures
 
 | संरचना | विवरण |
 | --- | --- |
-| [Measurement](./measurement/) | एक संख्या जो एक रेंडर माप को इंगित करती है। |
-## गणना
+| [Measurement](./measurement/) | एक संख्या जो रेंडर माप को दर्शाती है। |
+## एन्यूमरेशन
 
-| गणना | विवरण |
+| एन्यूमरेशन | विवरण |
 | --- | --- |
-| [CapStyle](./capstyle/) | निर्दिष्ट करता है कि उनके सिरों पर रेखाएँ कैसे प्रस्तुत की जाती हैं। |
-| [FillStyle](./fillstyle/) | एक भरने के पैटर्न को निर्दिष्ट करता है। |
-| [LineJoin](./linejoin/) | निर्धारित करता है कि रेखाखंडों के प्रतिच्छेदनों पर रेखाएँ कैसे प्रस्तुत की जाती हैं। |
+| [CapStyle](./capstyle/) | निर्देशित करता है कि रेखाओं के अंत में कैसे रेंडर किया जाता है। |
+| [FillStyle](./fillstyle/) | एक भराव पैटर्न निर्दिष्ट करता है। |
+| [LineJoin](./linejoin/) | निर्धारित करता है कि रेखा खंडों के प्रतिच्छेदन पर रेखाएँ कैसे प्रदर्शित होती हैं। |
 | [StrokeStyle](./strokestyle/) | एक स्ट्रोक शैली निर्दिष्ट करता है। |
-| [Unit](./unit/) | माप की एक इकाई। |
+| [Unit](./unit/) | एक माप इकाई। |
 
 

@@ -1,31 +1,31 @@
 ---
-title: RuleBasedSymbolizer.Add
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedSymbolizer तरक. नय जड़त हैRule .
+title: "RuleBasedSymbolizer.Add"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedSymbolizer मेथड। नया Rule जोड़ता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, VectorSymbolizer) {#add_1}
 
-नया जोड़ता है[`Rule`](../../rule/) .
+नया [`Rule`](../../rule/) जोड़ता है।
 
 ```csharp
 public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| filter | Func`2 | निर्धारित करता है कि प्रतीक को किसी सुविधा पर कब लागू किया जाना चाहिए। |
-| symbolizer | VectorSymbolizer | जब किसी सुविधा पर लागू करने के लिए सिंबलाइज़र*filter* सच हो जाता है। |
+| फ़िल्टर | Func`2 | निर्धारित करता है कि कब सिंबलाइज़र को फीचर पर लागू किया जाना चाहिए। |
+| सिंबोलाइज़र | VectorSymbolizer | *filter* true लौटाने पर फीचर पर लागू करने के लिए सिंबलाइज़र। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,21 +37,21 @@ public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 public void Add(Rule rule)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| rule | Rule | जोड़ने का नियम। |
+| नियम | Rule | जोड़ने के लिए नियम। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

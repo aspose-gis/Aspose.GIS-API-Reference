@@ -1,0 +1,21 @@
+---
+title: "SymbolTetragon.Angle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SymbolTetragon प्रॉपर्टी।"
+type: docs
+weight: 20
+url: /hi/net/aspose.gis.labeling.line/symboltetragon/angle/
+---
+## SymbolTetragon.Angle property
+
+```csharp
+public double Angle { get; }
+```
+
+### साथ ही देखें
+
+* class [SymbolTetragon](../)
+* namespace [Aspose.Gis.Labeling.Line](../../symboltetragon/)
+* assembly [Aspose.GIS](../../../)
+
+

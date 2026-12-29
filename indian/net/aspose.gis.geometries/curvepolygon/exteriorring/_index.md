@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.ExteriorRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon संपत्त. बहर रंग प्रप्त करत है
+title: "CurvePolygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon प्रॉपर्टी। बाहरी रिंग प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/curvepolygon/exteriorring/
@@ -14,21 +14,21 @@ url: /hi/net/aspose.gis.geometries/curvepolygon/exteriorring/
 public ICurve ExteriorRing { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-बाहरी रिंग।
+बाहरी रिंग का मान।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) इस ज्यामिति की और[`SpatialReferenceSystem`](../spatialreferencesystem/) तर्क दोनों नहीं हैं`null` और एक दूसरे के बराबर नहीं हैं। |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) इस ज्यामिति का और [`SpatialReferenceSystem`](../spatialreferencesystem/) तर्क का दोनों `null` नहीं हैं और एक दूसरे के बराबर नहीं हैं।` |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

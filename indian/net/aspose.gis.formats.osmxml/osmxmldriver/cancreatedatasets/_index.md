@@ -1,7 +1,7 @@
 ---
-title: OsmXmlDriver.CanCreateDatasets
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: OsmXmlDriver संपत्त. एक मन प्रप्त करत है ज दर्शत है क यह ड्रइवर डेटसेट बन सकत है य नहं
+title: "OsmXmlDriver.CanCreateDatasets"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "OsmXmlDriver प्रॉपर्टी. एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर डेटासेट्स बना सकता है या नहीं."
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.osmxml/osmxmldriver/cancreatedatasets/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.formats.osmxml/osmxmldriver/cancreatedatasets/
 public override bool CanCreateDatasets { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` , यदि यह ड्राइवर डेटासेट बना सकता है; अन्यथा,`false` .
+`true`, यदि यह ड्राइवर डेटासेट बना सकता है; अन्यथा, `false`.
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [OsmXmlDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

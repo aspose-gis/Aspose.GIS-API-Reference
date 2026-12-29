@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Grs80
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Ellipsoid संपत्त. जआरएस 1980 दर्घवृत्त
+title: "Ellipsoid.Grs80"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Ellipsoid प्रॉपर्टी। GRS 1980 Ellipsoid"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/ellipsoid/grs80/
 ---
 ## Ellipsoid.Grs80 property
 
-जीआरएस 1980 दीर्घवृत्त।
+GRS 1980 अण्डाकार।
 
 ```csharp
 public static Ellipsoid Grs80 { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Ellipsoid](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

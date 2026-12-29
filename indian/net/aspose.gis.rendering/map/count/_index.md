@@ -1,27 +1,27 @@
 ---
-title: Map.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map संपत्त. मनचत्र में परतं क संख्य प्रप्त करत है
+title: "Map.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map प्रॉपर्टी। मानचित्र में लेयर्स की संख्या प्राप्त करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.rendering/map/count/
 ---
 ## Map.Count property
 
-मानचित्र में परतों की संख्या प्राप्त करता है।
+मानचित्र में लेयर्स की संख्या प्राप्त करता है।
 
 ```csharp
 public int Count { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-मानचित्र में परतों की संख्या।
+मानचित्र में लेयर्स की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

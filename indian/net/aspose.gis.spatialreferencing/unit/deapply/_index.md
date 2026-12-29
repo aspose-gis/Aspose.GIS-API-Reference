@@ -1,7 +1,7 @@
 ---
-title: Unit.Deapply
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit तरक. इस उदहरण द्वर वर्णत इकई से तर्क क रेडयन य मटर में परवर्तत करत है
+title: "Unit.Deapply"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit मेथड। इस इंस्टेंस द्वारा वर्णित यूनिट से तर्क को रेडियन या मीटर में परिवर्तित करता है"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.spatialreferencing/unit/deapply/
@@ -14,18 +14,18 @@ url: /hi/net/aspose.gis.spatialreferencing/unit/deapply/
 public double Deapply(double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | कन्वर्ट करने के लिए मूल्य। |
+| मान | Double | परिवर्तित करने के लिए मान। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-रेडियन या मीटर में परिवर्तित मान।
+मान को रेडियन या मीटर में परिवर्तित किया गया।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

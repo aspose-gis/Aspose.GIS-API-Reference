@@ -1,34 +1,34 @@
 ---
-title: RuleBasedLabeling.AddElseRule
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedLabeling तरक. एक लेबलंग जड़त है ज उन वशेषतओं पर लगू हग ज कस भ फ़ल्टरंग नयम से मेल नहं खत हैं
+title: "RuleBasedLabeling.AddElseRule"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedLabeling मेथड। जोड़ता है एक लेबलिंग जो लागू होगी उन फीचर्स पर जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/
 ---
 ## RuleBasedLabeling.AddElseRule method
 
-एक लेबलिंग जोड़ता है जो उन विशेषताओं पर लागू होगा जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाती हैं।
+एक लेबलिंग जोड़ता है जो उन फीचर्स पर लागू होगी जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते।
 
 ```csharp
 public void AddElseRule(Labeling labeling)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| labeling | Labeling | एक लेबलिंग। |
+| लेबलिंग | लेबलिंग | एक लेबलिंग। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

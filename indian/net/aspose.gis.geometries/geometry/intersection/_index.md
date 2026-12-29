@@ -1,40 +1,40 @@
 ---
-title: Geometry.Intersection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. इस ज्यमत और नर्दष्ट ज्यमत के बच एक इंटरसेक्शन बनत है.
+title: "Geometry.Intersection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry विधि। इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच इंटरसेक्शन बनाती है।"
 type: docs
 weight: 270
 url: /hi/net/aspose.gis.geometries/geometry/intersection/
 ---
 ## Geometry.Intersection method
 
-इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच एक इंटरसेक्शन बनाता है.
+इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच प्रतिच्छेदन बनाता है।
 
 ```csharp
 public IGeometry Intersection(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | चौराहे की गणना करने के लिए एक ज्यामिति। |
+| अन्य | IGeometry | एक ज्यामिति जिससे प्रतिच्छेदन की गणना की जा सके। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक ज्यामिति जो इस ज्यामिति के प्रतिच्छेदन और एक तर्क का प्रतिनिधित्व करती है। परिणाम ज्यामिति में बिंदु सेट होता है जो इस ज्यामिति और तर्क दोनों में मौजूद होता है।
+एक ज्यामिति जो इस ज्यामिति और एक तर्क के प्रतिच्छेदन को दर्शाती है। परिणामस्वरूप ज्यामिति में उन बिंदुओं का सेट होता है जो इस ज्यामिति और तर्क दोनों में उपस्थित होते हैं।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | *other* है`null`. |
-| ArgumentException | एक ज्यामिति इस तरह से अमान्य है कि संचालन समाप्त नहीं किया जा सकता है। |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | *other* `null` है। |
+| ArgumentException | ज्योमेट्री में से एक अवैध है इस प्रकार कि ऑपरेशन समाप्त नहीं हो सकता। |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) के ज्योमेट्री समान नहीं हैं। आप ज्योमेट्री को समान स्पैटियल रेफ़रेंस सिस्टम में बदलने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

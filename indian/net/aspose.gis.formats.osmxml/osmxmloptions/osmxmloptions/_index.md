@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: OsmXmlOptions नर्मत. नय उदहरण बनएं
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "OsmXmlOptions कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
 ---
 ## OsmXmlOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public OsmXmlOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [OsmXmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GpxOptions.GpxOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GpxOptions नर्मत. नय उदहरण बनएं
+title: "GpxOptions.GpxOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GpxOptions कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
 ---
 ## GpxOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public GpxOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GpxOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

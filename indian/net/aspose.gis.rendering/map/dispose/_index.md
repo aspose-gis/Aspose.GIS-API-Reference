@@ -1,23 +1,23 @@
 ---
-title: Map.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map तरक. संसधनं क नपटन करत है
+title: "Map.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map मेथड। संसाधनों को डिस्पोज़ करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.rendering/map/dispose/
 ---
 ## Map.Dispose method
 
-संसाधनों का निपटान करता है।
+संसाधनों को मुक्त करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

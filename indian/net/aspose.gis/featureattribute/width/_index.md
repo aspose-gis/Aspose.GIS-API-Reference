@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Width
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. वशेषत के चरत्र प्रतनधत्व क अधकतम अनुमत चड़ई प्रप्त य सेट करत है
+title: "FeatureAttribute.Width"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। एट्रिब्यूट के कैरेक्टर प्रतिनिधित्व की अधिकतम अनुमत चौड़ाई प्राप्त करता है या सेट करता है"
 type: docs
-weight: 100
+weight: 110
 url: /hi/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
 
-विशेषता के चरित्र प्रतिनिधित्व की अधिकतम अनुमत चौड़ाई प्राप्त या सेट करता है।
+विशेषता के अक्षर प्रतिनिधित्व की अधिकतम अनुमत चौड़ाई प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int? Width { get; set; }
@@ -16,14 +16,14 @@ public int? Width { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक है। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

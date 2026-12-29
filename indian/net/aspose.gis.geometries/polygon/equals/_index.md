@@ -1,7 +1,7 @@
 ---
-title: Polygon.Equals
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Polygon तरक. नर्धरत करत है क नर्दष्ट वस्तु वर्तमन वस्तु के बरबर है य नहं
+title: "Polygon.Equals"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Polygon method. निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है या नहीं निर्धारित करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.geometries/polygon/equals/
@@ -14,20 +14,20 @@ url: /hi/net/aspose.gis.geometries/polygon/equals/
 public bool Equals(ICurvePolygon other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | ICurvePolygon | वर्तमान वस्तु के साथ तुलना की जाने वाली वस्तु। |
+| अन्य | ICurvePolygon | वर्तमान ऑब्जेक्ट के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सत्य यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है; अन्यथा झूठा।
+यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,20 +39,20 @@ public bool Equals(ICurvePolygon other)
 public bool Equals(IPolygon other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IPolygon | वर्तमान वस्तु के साथ तुलना की जाने वाली वस्तु। |
+| अन्य | IPolygon | वर्तमान ऑब्जेक्ट के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सत्य यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है; अन्यथा झूठा।
+यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -64,18 +64,18 @@ public bool Equals(IPolygon other)
 public override bool Equals(object obj)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| obj | Object | वर्तमान वस्तु के साथ तुलना की जाने वाली वस्तु। |
+| obj | Object | वर्तमान ऑब्जेक्ट के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सत्य यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है; अन्यथा झूठा।
+यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

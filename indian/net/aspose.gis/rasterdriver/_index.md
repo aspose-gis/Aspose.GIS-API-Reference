@@ -1,14 +1,14 @@
 ---
-title: Class RasterDriver
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.RasterDriver कक्ष. एक वशष्ट रेखपुंज आधरत प्ररूप के लए ड्रइवर
+title: "क्लास RasterDriver"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.RasterDriver क्लास। एक विशिष्ट रास्टर-आधारित फ़ॉर्मेट के लिए ड्राइवर"
 type: docs
-weight: 1460
+weight: 3900
 url: /hi/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-एक विशिष्ट रेखापुंज आधारित प्रारूप के लिए ड्राइवर।
+एक विशिष्ट रास्टर‑आधारित फ़ॉर्मेट के लिए ड्राइवर।
 
 ```csharp
 public abstract class RasterDriver : Driver
@@ -18,21 +18,21 @@ public abstract class RasterDriver : Driver
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यह ड्राइवर रेखापुंज परतें खोल सकता है। |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर रास्टर लेयर्स खोल सकता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | परत को पढ़ने के लिए खोलता है. |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | परत को पढ़ने के लिए खोलता है. |
-| abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | परत को पढ़ने के लिए खोलता है. |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | परत को पढ़ने के लिए खोलता है. |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | लेयर को पढ़ने के लिए खोलता है। |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | लेयर को पढ़ने के लिए खोलता है। |
+| abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | लेयर को पढ़ने के लिए खोलता है। |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | लेयर को पढ़ने के लिए खोलता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Driver](../driver/)
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

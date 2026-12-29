@@ -1,23 +1,23 @@
 ---
-title: XyzTiles.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: XyzTiles तरक. अप्रबंधत संसधनं क मुक्त करने जर करने य रसेट करने से संबंधत एप्लकेशनपरभषत कर्य करत है
+title: "XyzTiles.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "XyzTiles मेथड। अनमैनेज्ड रिसोर्सेज़ को फ्री, रिलीज़ या रीसेट करने से जुड़े एप्लिकेशन-डिफाइंड टास्क्स को निष्पादित करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.xyztile/xyztiles/dispose/
 ---
 ## XyzTiles.Dispose method
 
-अप्रबंधित संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित एप्लिकेशन-परिभाषित कार्य करता है।
+अनुप्रयोग-परिभाषित कार्यों को निष्पादित करता है जो अनमैनेज्ड संसाधनों को मुक्त करने, रिलीज़ करने या रीसेट करने से संबंधित होते हैं।
 
 ```csharp
 public override void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [XyzTiles](../)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

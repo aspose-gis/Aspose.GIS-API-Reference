@@ -1,33 +1,33 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. एक मन प्रप्त य सेट करत है ज दर्शत है क इस वशेषत के मन क छड़ ज सकत है य नहं
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। वह मान प्राप्त करता है या सेट करता है जो दर्शाता है कि इस एट्रिब्यूट का मान छोड़ा जा सकता है या नहीं"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/featureattribute/canbeunset/
 ---
 ## FeatureAttribute.CanBeUnset property
 
-एक मान प्राप्त या सेट करता है जो दर्शाता है कि इस विशेषता के मान को छोड़ा जा सकता है या नहीं।
+यह दर्शाने वाला मान प्राप्त करता है या सेट करता है कि इस विशेषता का मान छोड़ा जा सकता है या नहीं।
 
 ```csharp
 public bool CanBeUnset { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर यह उदाहरण सेट नहीं किया जा सकता है; अन्यथा,`false` .
+`true` यदि यह इंस्टेंस अनसेट किया जा सकता है; अन्यथा, `false`.
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक है। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

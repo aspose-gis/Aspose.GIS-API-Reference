@@ -1,37 +1,37 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttributeCollection तरक. एट्रब्यूट क खज करत है और उसक शून्यआधरत इंडेक्स लटत है.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttributeCollection मेथड। विशेषता को खोजता है और उसका शून्य-आधारित अनुक्रमांक लौटाता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-एट्रिब्यूट की खोज करता है और उसका शून्य-आधारित इंडेक्स लौटाता है.
+विशेषता को खोजता है और उसका शून्य-आधारित अनुक्रमांक लौटाता है।
 
 ```csharp
 public int IndexOf(string name)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
+| नाम | String | विशेषता का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-संग्रह के भीतर विशेषता का शून्य-आधारित सूचकांक, यदि पाया जाता है; अन्यथा, -1।
+यदि मिली तो संग्रह में विशेषता का शून्य-आधारित अनुक्रमांक; अन्यथा, –1।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
+| ArgumentNullException | विशेषता का नाम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

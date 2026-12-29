@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GeoTiff
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.GeoTiff नेमस्पेस GeoTiff प्ररूप के सथ कम करने के लए कक्षएं प्रदन करत है.
+title: "Aspose.Gis.Formats.GeoTiff"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.GeoTiff नेमस्पेस GeoTiff फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।"
 type: docs
-weight: 80
+weight: 290
 url: /hi/net/aspose.gis.formats.geotiff/
 ---
-`Aspose.Gis.Formats.GeoTiff` नेमस्पेस GeoTiff प्रारूप के साथ काम करने के लिए कक्षाएं प्रदान करता है.
+`Aspose.Gis.Formats.GeoTiff` नामस्थान GeoTiff फ़ॉर्मेट के साथ काम करने के लिए क्लासेज़ प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [GeoTiffDriver](./geotiffdriver/) | जियो टीआईएफएफ रास्टर के लिए ड्राइवर। |
-| [GeoTiffOptions](./geotiffoptions/) | जियोफाई फॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। |
+| [GeoTiffDriver](./geotiffdriver/) | Geo TIFF रास्टर के लिए एक ड्राइवर। |
+| [GeoTiffOptions](./geotiffoptions/) | GeoTiff फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। |
 
 

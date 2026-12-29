@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundSpatialReferenceSystem संपत्त. इसे वपस करें
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundSpatialReferenceSystem प्रॉपर्टी। इसे लौटाएँ"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
 ---
 ## CompoundSpatialReferenceSystem.AsCompound property
 
-इसे वापस करें।
+इसे लौटाएँ।
 
 ```csharp
 public override CompoundSpatialReferenceSystem AsCompound { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

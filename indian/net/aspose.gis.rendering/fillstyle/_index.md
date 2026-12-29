@@ -1,14 +1,14 @@
 ---
-title: Enum FillStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.FillStyle एनुम. एक भरने के पैटर्न क नर्दष्ट करत है
+title: "एनम FillStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.FillStyle एनम। एक भराव पैटर्न निर्दिष्ट करता है।"
 type: docs
-weight: 1550
+weight: 4000
 url: /hi/net/aspose.gis.rendering/fillstyle/
 ---
 ## FillStyle enumeration
 
-एक भरने के पैटर्न को निर्दिष्ट करता है।
+एक भराव पैटर्न निर्दिष्ट करता है।
 
 ```csharp
 public enum FillStyle
@@ -16,20 +16,20 @@ public enum FillStyle
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Solid | `0` | ठोस भराव। |
-| None | `1` | मत भरो। |
-| HorizontalHatch | `2` | क्षैतिज रेखाओं का एक पैटर्न। |
-| VerticalHatch | `3` | लंबवत रेखाओं का एक पैटर्न। |
-| CrossHatch | `4` | क्रॉस करने वाली क्षैतिज और ऊर्ध्वाधर रेखाओं का एक पैटर्न। |
-| ForwardDiagonalHatch | `5` | ऊपरी बाएँ से निचले दाएँ एक विकर्ण पर रेखाओं का एक पैटर्न। |
-| BackwardDiagonalHatch | `6` | ऊपरी दाएँ से निचले बाएँ तक एक विकर्ण पर रेखाओं का एक पैटर्न। |
-| DiagonalCrossHatch | `7` | तिरछी तिरछी रेखाओं का एक पैटर्न। |
+| Solid | `0` | सॉलिड भराव। |
+| None | `1` | भरण न करें। |
+| HorizontalHatch | `2` | क्षैतिज रेखाओं का पैटर्न। |
+| VerticalHatch | `3` | ऊर्ध्वाधर रेखाओं का पैटर्न। |
+| CrossHatch | `4` | एक पैटर्न जिसमें क्षैतिज और ऊर्ध्वाधर रेखाएँ आपस में मिलती हैं। |
+| ForwardDiagonalHatch | `5` | ऊपरी बाएँ से निचले दाएँ तक विकर्ण पर रेखाओं का पैटर्न। |
+| BackwardDiagonalHatch | `6` | ऊपरी दाएँ से निचले बाएँ तक विकर्ण पर रेखाओं का पैटर्न। |
+| DiagonalCrossHatch | `7` | क्रॉसवायर विकर्ण रेखाओं का पैटर्न। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

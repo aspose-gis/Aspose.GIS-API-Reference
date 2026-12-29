@@ -1,14 +1,14 @@
 ---
-title: Class KmlPolygonStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlPolygonStyle कक्ष. एक बहुभुज के लए ड्रइंग शैल नर्दष्ट करत है जसमें एक बहुभुज और एक kml क एक्सट्रूडेड भग शमल है बहुभुज य लइनस्ट्रंग
+title: "क्लास KmlPolygonStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlPolygonStyle क्लास। एक Polygon के लिए ड्रॉइंग स्टाइल को निर्दिष्ट करता है, जिसमें Polygon और kmlPolygon या LineString के एक्सट्रूडेड भाग शामिल हैं"
 type: docs
-weight: 560
+weight: 2200
 url: /hi/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ---
 ## KmlPolygonStyle class
 
-एक बहुभुज के लिए ड्राइंग शैली निर्दिष्ट करता है, जिसमें एक बहुभुज और एक kml का एक्सट्रूडेड भाग शामिल है: बहुभुज या लाइनस्ट्रिंग।
+Polygon के लिए ड्राइंग शैली निर्दिष्ट करता है, जिसमें एक Polygon और kml:Polygon या LineString के एक्सट्रूडेड भाग शामिल हैं।
 
 ```csharp
 public class KmlPolygonStyle : KmlAbstractColorStyle
@@ -24,15 +24,15 @@ public class KmlPolygonStyle : KmlAbstractColorStyle
 
 | नाम | विवरण |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मानWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफिक तत्व के रंग मोड को निर्दिष्ट करता है। डिफ़ॉल्ट मान: सामान्य। |
-| [Fill](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/fill/) { get; set; } | निर्दिष्ट करता है कि बहुभुज भरना है या नहीं। डिफ़ॉल्ट मान है`true`. |
-| [Outline](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/) { get; set; } | निर्दिष्ट करता है कि बहुभुज को रेखांकित करना है या नहीं। डिफ़ॉल्ट मान है`true`. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफ़िक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है। |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफ़िक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal। |
+| [Fill](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/fill/) { get; set; } | Polygon को भरना है या नहीं, इसे निर्दिष्ट करता है। डिफ़ॉल्ट मान `true` है। |
+| [Outline](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/) { get; set; } | Polygon की रूपरेखा बनानी है या नहीं, इसे निर्दिष्ट करता है। डिफ़ॉल्ट मान `true` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Class WebTiles
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.Web.WebTiles कक्ष. वेब टइलं तक पहुंच प्रदन करत है.
+title: "क्लास WebTiles"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.Web.WebTiles क्लास। वेब टाइल्स तक पहुँच प्रदान करता है"
 type: docs
-weight: 1450
+weight: 3890
 url: /hi/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-वेब टाइलों तक पहुंच प्रदान करता है.
+वेब टाइल्स तक पहुँच प्रदान करता है।
 
 ```csharp
 public abstract class WebTiles : IDisposable
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | अप्रबंधित संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित एप्लिकेशन-परिभाषित कार्य करता है। |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | अनुप्रयोग-परिभाषित कार्यों को निष्पादित करता है जो अनमैनेज्ड संसाधनों को मुक्त करने, रिलीज़ करने या रीसेट करने से संबंधित होते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

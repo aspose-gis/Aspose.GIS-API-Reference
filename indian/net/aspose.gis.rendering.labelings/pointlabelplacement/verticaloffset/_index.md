@@ -1,24 +1,24 @@
 ---
-title: PointLabelPlacement.VerticalOffset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PointLabelPlacement संपत्त. एक बंदु स्थन से लेबल एंकर बंदु तक लंबवत ऑफ़सेट नर्दष्ट करत है
+title: "PointLabelPlacement.VerticalOffset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PointLabelPlacement प्रॉपर्टी। बिंदु स्थान से लेबल के एंकर पॉइंट तक का ऊर्ध्वाधर ऑफ़सेट निर्दिष्ट करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/
 ---
 ## PointLabelPlacement.VerticalOffset property
 
-एक बिंदु स्थान से लेबल एंकर बिंदु तक लंबवत ऑफ़सेट निर्दिष्ट करता है।
+बिंदु स्थान से लेबल के एंकर पॉइंट तक लंबवत ऑफ़सेट निर्दिष्ट करता है।
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

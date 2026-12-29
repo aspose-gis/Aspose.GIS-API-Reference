@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Raster.Web
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.Webनेमस्पेस वेब वरपंग के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Raster.Web"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.Web नेमस्पेस वेब वार्पिंग के साथ काम करने के लिए क्लासेस प्रदान करता है।"
 type: docs
-weight: 260
+weight: 640
 url: /hi/net/aspose.gis.raster.web/
 ---
-`Aspose.Gis.Raster.Web`नेमस्पेस वेब वारपिंग के साथ काम करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Raster.Web` नेमस्पेस वेब वार्पिंग के साथ काम करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [WebTile](./webtile/) | सार वेब टाइल मॉडल. |
-| [WebTiles](./webtiles/) | वेब टाइलों तक पहुंच प्रदान करता है. |
+| [WebTile](./webtile/) | एब्स्ट्रैक्ट वेब टाइल मॉडल। |
+| [WebTiles](./webtiles/) | वेब टाइल्स तक पहुँच प्रदान करता है। |
 
 

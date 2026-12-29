@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.GeometryFieldName
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileGdbOptions संपत्त. ज्यमत क्षेत्र क नम
+title: "FileGdbOptions.GeometryFieldName"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileGdbOptions प्रॉपर्टी। ज्योमेट्री फ़ील्ड का नाम"
 type: docs
-weight: 40
+weight: 50
 url: /hi/net/aspose.gis.formats.filegdb/filegdboptions/geometryfieldname/
 ---
 ## FileGdbOptions.GeometryFieldName property
 
-ज्यामिति क्षेत्र का नाम।
+ज्योमेट्री फ़ील्ड का नाम।
 
 ```csharp
 public string GeometryFieldName { get; set; }
@@ -16,18 +16,18 @@ public string GeometryFieldName { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | मान मान्य फ़ील्ड नाम नहीं है। एक मान्य फ़ील्ड नाम होना चाहिए:  नहीं होना`null` और खाली नहींलैटिन अक्षर या अंडरस्कोर से शुरू करेंकेवल लैटिन अक्षर, अंक या अंडरस्कोर शामिल करें |
+| ArgumentException | मान एक वैध फ़ील्ड नाम नहीं है। एक वैध फ़ील्ड नाम को यह शर्तें पूरी करनी चाहिए: `null` न हो और खाली न हो; लैटिन अक्षर या अंडरस्कोर से शुरू होना चाहिए; केवल लैटिन अक्षर, अंक या अंडरस्कोर ही शामिल हों |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह एक निर्माण विकल्प है और यह पढ़ने को प्रभावित नहीं करता है। ज्यामिति क्षेत्र (स्तंभ) के नाम को परिभाषित करता है।[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) इस संपत्ति के मूल्य के बराबर नाम है, तो इस विशेषता का नाम बदल दिया गया है।
+यह एक निर्माण विकल्प है और यह पढ़ने और संपादन को प्रभावित नहीं करता है। ज्योमेट्री फ़ील्ड (कॉलम) का नाम निर्धारित करता है। डिफ़ॉल्ट रूप से यह "SHAPE" है। यदि [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) में कोई भी एट्रिब्यूट इस प्रॉपर्टी के मान के बराबर नाम रखता है, तो वह एट्रिब्यूट पुनः नामित किया जाएगा।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileGdbOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

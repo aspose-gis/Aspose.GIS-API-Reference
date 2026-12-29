@@ -1,27 +1,27 @@
 ---
-title: NearPointsCleanerOptions.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: NearPointsCleanerOptions तरक. वस्तु क प्रतलप बनएँ
+title: "NearPointsCleanerOptions.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NearPointsCleanerOptions मेथड। ऑब्जेक्ट की कॉपी बनाता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geotools/nearpointscleaneroptions/clone/
 ---
 ## NearPointsCleanerOptions.Clone method
 
-वस्तु की प्रतिलिपि बनाएँ।
+ऑब्जेक्ट की कॉपी बनाएं।
 
 ```csharp
 public NearPointsCleanerOptions Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विकल्प क्लोन।
+विकल्पों की क्लोन।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NearPointsCleanerOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

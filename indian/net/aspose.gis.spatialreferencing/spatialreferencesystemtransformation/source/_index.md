@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystemTransformation संपत्त. स्रत स्थनक संदर्भ प्रणल
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystemTransformation प्रॉपर्टी। स्रोत स्पैशियल रेफ़रेंस सिस्टम"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 public SpatialReferenceSystem Source { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

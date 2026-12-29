@@ -1,23 +1,23 @@
 ---
-title: Unit.Factor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit संपत्त. मटर क करक अगर यह लंबई क इकई है रेडयन क करक अगर यह कण क इकई है.
+title: "Unit.Factor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit प्रॉपर्टी। यदि यह लंबाई यूनिट है तो मीटर के लिए फ़ैक्टर, यदि यह कोण यूनिट है तो रेडियन के लिए फ़ैक्टर"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.spatialreferencing/unit/factor/
 ---
 ## Unit.Factor property
 
-मीटर का कारक, अगर यह लंबाई की इकाई है, रेडियन का कारक, अगर यह कोण की इकाई है.
+मीटर में कारक, यदि यह लंबाई इकाई है, रेडियन में कारक, यदि यह कोण इकाई है।
 
 ```csharp
 public double Factor { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

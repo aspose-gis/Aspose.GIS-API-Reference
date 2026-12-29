@@ -1,31 +1,31 @@
 ---
-title: LinearRing.IsClockwise
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LinearRing तरक. नर्धरत करत है क क्य रंग में क्लकवइज वइंडंग है
+title: "LinearRing.IsClockwise"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LinearRing मेथड. निर्धारित करता है कि रिंग की घड़ी की दिशा में घुमाव है या नहीं"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-निर्धारित करता है कि क्या रिंग में क्लॉकवाइज वाइंडिंग है।
+निर्धारित करता है कि रिंग में घड़ी की दिशा में लपेट है या नहीं।
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` अगर दक्षिणावर्त; अन्यथा`false`.
+`true` यदि घड़ी की दिशा में है; अन्यथा `false`।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि रैखिक वलय वैध नहीं है (उदाहरण के लिए यह स्वयं प्रतिच्छेदित है), तो फलन परिणाम अपरिभाषित होता है।
+यदि लीनियर रिंग मान्य नहीं है (उदाहरण के लिए यदि यह स्वयं प्रतिच्छेदित है), तो फ़ंक्शन परिणाम अपरिभाषित है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LinearRing](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linearring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

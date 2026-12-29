@@ -1,14 +1,14 @@
 ---
-title: Class KmlLineStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlLineStyle कक्ष. नर्दष्ट करत है क कस kmlAbstractFeatureGroup क नम भगलक दृश्य में कैसे बनय जत है.
+title: "क्लास KmlLineStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlLineStyle क्लास। यह निर्दिष्ट करता है कि kmlAbstractFeatureGroup का नाम भौगोलिक दृश्य में कैसे खींचा जाता है"
 type: docs
-weight: 540
+weight: 2180
 url: /hi/net/aspose.gis.formats.kml.styles/kmllinestyle/
 ---
 ## KmlLineStyle class
 
-निर्दिष्ट करता है कि किसी kml:AbstractFeatureGroup का नाम भौगोलिक दृश्य में कैसे बनाया जाता है.
+भौगोलिक दृश्य में kml:AbstractFeatureGroup के नाम को कैसे खींचा जाता है, यह निर्दिष्ट करता है।
 
 ```csharp
 public class KmlLineStyle : KmlAbstractColorStyle
@@ -24,14 +24,14 @@ public class KmlLineStyle : KmlAbstractColorStyle
 
 | नाम | विवरण |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मानWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफिक तत्व के रंग मोड को निर्दिष्ट करता है। डिफ़ॉल्ट मान: सामान्य। |
-| [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | रेखा की चौड़ाई, पिक्सेल में. डिफ़ॉल्ट मान '1' है। |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफ़िक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है। |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफ़िक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal। |
+| [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | रेखा की चौड़ाई, पिक्सेल में। डिफ़ॉल्ट मान '1' है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

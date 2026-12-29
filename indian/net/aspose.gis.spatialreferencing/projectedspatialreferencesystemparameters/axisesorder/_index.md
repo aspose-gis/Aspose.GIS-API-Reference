@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters संपत्त. अक्षं क क्रम करने के लए चूकXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters प्रॉपर्टी। अक्षों का क्रम। डिफ़ॉल्ट XY है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-अक्षों का क्रम। करने के लिए चूकXY .
+अक्षों का क्रम। डिफ़ॉल्ट XY है।
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | सेटर में फेंका गया जब तर्क मान्य एनम सदस्य नहीं है। |
+| ArgumentException | सेटर में थ्रो किया जाता है जब तर्क वैध enum सदस्य नहीं होता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

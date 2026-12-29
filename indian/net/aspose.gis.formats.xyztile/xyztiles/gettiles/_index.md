@@ -1,34 +1,34 @@
 ---
-title: XyzTiles.GetTiles
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: XyzTiles तरक. स्थनक बउंडंग बक्स और ज़ूम स्तर द्वर टइल लड करत है
+title: "XyzTiles.GetTiles"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "XyzTiles मेथड। स्पैशियल बाउंडिंग बॉक्स और ज़ूम लेवल द्वारा टाइल्स लोड करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.xyztile/xyztiles/gettiles/
 ---
 ## XyzTiles.GetTiles method
 
-स्थानिक बाउंडिंग बॉक्स और ज़ूम स्तर द्वारा टाइल लोड करता है।
+स्थानिक बाउंडिंग बॉक्स और ज़ूम स्तर के आधार पर टाइल्स लोड करता है।
 
 ```csharp
 public IEnumerable<WebTile> GetTiles(int zoom, Extent extent)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| zoom | Int32 | टाइल लोड करने के लिए ज़ूम स्तर। उच्चतम ज़ूम स्तर 0 है। अधिकांश टाइल प्रदाताओं के पास लगभग 22 अधिकतम ज़ूम स्तर होते हैं। |
-| extent | Extent | टाइल्स लोड करने के लिए बाउंडिंग बॉक्स। यदि यह छूट जाता है तो Wgs84 स्थानिक संदर्भ का उपयोग किया जाएगा। |
+| ज़ूम | Int32 | टाइल लोड करने के लिए ज़ूम लेवल। सबसे उच्च ज़ूम लेवल 0 है। अधिकांश टाइल प्रदाताओं के पास लगभग 22 अधिकतम ज़ूम लेवल होते हैं। |
+| एक्स्टेंट | एक्स्टेंट | टाइल्स लोड करने के लिए बाउंडिंग बॉक्स। यदि नहीं दिया गया तो Wgs84 स्पैशियल रेफ़रेंस उपयोग किया जाएगा। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 वेब टाइल्स।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WebTile](../../../aspose.gis.raster.web/webtile/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [XyzTiles](../)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

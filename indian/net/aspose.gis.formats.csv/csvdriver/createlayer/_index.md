@@ -1,149 +1,149 @@
 ---
-title: CsvDriver.CreateLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CsvDriver तरक. एक परत बनत है और नई सुवधओं क जड़ने के लए इसे खलत है
+title: "CsvDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CsvDriver मेथड। एक लेयर बनाता है और नई फीचर जोड़ने के लिए उसे खोलता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.csv/csvdriver/createlayer/
 ---
 ## CreateLayer(string, CsvOptions) {#createlayer_9}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer(string path, CsvOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | CsvOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | CsvOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, CsvOptions) {#createlayer_3}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, CsvOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | CsvOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | CsvOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, CsvOptions, SpatialReferenceSystem) {#createlayer_4}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, CsvOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | CsvOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | CsvOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
-| NotSupportedException | स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित नहीं है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
+| NotSupportedException | ड्राइवर द्वारा स्थानिक संदर्भ प्रणाली समर्थित नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

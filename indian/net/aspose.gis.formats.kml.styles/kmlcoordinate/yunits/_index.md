@@ -1,24 +1,24 @@
 ---
-title: KmlCoordinate.YUnits
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlCoordinate संपत्त. इकइयँ जनमें Y मन नर्दष्ट है डफ़ल्ट मन हैFraction.
+title: "KmlCoordinate.YUnits"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlCoordinate property. Y मान निर्दिष्ट करने की इकाइयाँ। डिफ़ॉल्ट मान Fraction है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.kml.styles/kmlcoordinate/yunits/
 ---
 ## KmlCoordinate.YUnits property
 
-इकाइयाँ जिनमें Y मान निर्दिष्ट है। डिफ़ॉल्ट मान हैFraction.
+Y मान को निर्दिष्ट करने की इकाइयाँ। डिफ़ॉल्ट मान Fraction है।
 
 ```csharp
 public KmlUnits YUnits { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

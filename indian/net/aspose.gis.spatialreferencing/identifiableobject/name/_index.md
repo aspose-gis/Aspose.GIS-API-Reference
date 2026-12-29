@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Name
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IdentifiableObject संपत्त. इस वस्तु क नम
+title: "IdentifiableObject.Name"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IdentifiableObject प्रॉपर्टी। इस ऑब्जेक्ट का नाम।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/identifiableobject/name/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.spatialreferencing/identifiableobject/name/
 public string Name { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [IdentifiableObject](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

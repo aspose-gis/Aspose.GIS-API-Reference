@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.EndPoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundCurve संपत्त. वक्र के अंत बंदु क एक प्रत लटत है
+title: "CompoundCurve.EndPoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundCurve प्रॉपर्टी। वक्र के एंड पॉइंट की एक कॉपी लौटाता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geometries/compoundcurve/endpoint/
@@ -16,15 +16,15 @@ public override IPoint EndPoint { get; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | InvalidOperationException | ज्यामिति खाली है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

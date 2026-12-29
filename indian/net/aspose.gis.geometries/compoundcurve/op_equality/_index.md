@@ -1,32 +1,32 @@
 ---
-title: CompoundCurve.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundCurve तरक. ऑपरेटर लगू करत है .
+title: "CompoundCurve.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundCurve मेथड। ऑपरेटर को लागू करता है"
 type: docs
 weight: 200
 url: /hi/net/aspose.gis.geometries/compoundcurve/op_equality/
 ---
 ## CompoundCurve Equality operator
 
-ऑपरेटर लागू करता है ==.
+ऑपरेटर == को लागू करता है।
 
 ```csharp
 public static bool operator ==(CompoundCurve a, CompoundCurve b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | CompoundCurve | ए उदाहरण। |
-| b | CompoundCurve | बी उदाहरण। |
+| a | CompoundCurve | A इंस्टेंस। |
+| b | CompoundCurve | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

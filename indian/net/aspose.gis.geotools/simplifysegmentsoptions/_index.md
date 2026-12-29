@@ -1,14 +1,14 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions कक्ष. के लए वकल्पSimplifySegments .
+title: "क्लास SimplifySegmentsOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.SimplifySegmentsOptions क्लास। SimplifySegments के विकल्प"
 type: docs
-weight: 860
+weight: 2620
 url: /hi/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-के लिए विकल्प[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+[`SimplifySegments`](../geometryoperations/simplifysegments/) के विकल्प।
 
 ```csharp
 public class SimplifySegmentsOptions
@@ -18,24 +18,24 @@ public class SimplifySegmentsOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | डिफ़ॉल्ट रूप से init फ़ील्ड्स के साथ एक उदाहरण बनाएँ। |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | इंस्टेंस की कॉपी बनाएं`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं। |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | `SimplifySegmentsOptions` इंस्टेंस की कॉपी बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | जांच के लिए पैरामीटर रेखा खंड के निकट बिंदु है। डिफ़ॉल्ट मान 0. है |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | जाँच के लिए पैरामीटर वह बिंदु है जो रेखा खंड के पास है। डिफ़ॉल्ट मान 0 है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | वस्तु की प्रतिलिपि बनाएँ। |
+| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | ऑब्जेक्ट की कॉपी बनाएं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

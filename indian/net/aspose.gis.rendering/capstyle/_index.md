@@ -1,14 +1,14 @@
 ---
-title: Enum CapStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.CapStyle एनुम. नर्दष्ट करत है क उनके सरं पर रेखएँ कैसे प्रस्तुत क जत हैं
+title: "एनम CapStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.CapStyle एनम। यह निर्दिष्ट करता है कि लाइनों को उनके अंतों पर कैसे रेंडर किया जाता है।"
 type: docs
-weight: 1490
+weight: 3940
 url: /hi/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-निर्दिष्ट करता है कि उनके सिरों पर रेखाएँ कैसे प्रस्तुत की जाती हैं।
+निर्देशित करता है कि रेखाओं के अंत में कैसे रेंडर किया जाता है।
 
 ```csharp
 public enum CapStyle
@@ -16,15 +16,15 @@ public enum CapStyle
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Butt | `0` | तेज चौकोर किनारा। |
+| Butt | `0` | तीखा वर्गाकार किनारा। |
 | Round | `1` | गोल किनारा। |
-| Square | `2` | थोड़ा लम्बा चौकोर किनारा। |
+| Square | `2` | थोड़ा लम्बा वर्गाकार किनारा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

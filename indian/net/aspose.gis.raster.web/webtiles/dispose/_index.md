@@ -1,23 +1,23 @@
 ---
-title: WebTiles.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WebTiles तरक. अप्रबंधत संसधनं क मुक्त करने जर करने य रसेट करने से संबंधत एप्लकेशनपरभषत कर्य करत है
+title: "WebTiles.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WebTiles मेथड। अनमैनेज्ड रिसोर्सेज़ को मुक्त करने, रिलीज़ करने या रीसेट करने से जुड़े एप्लिकेशन-परिभाषित कार्यों को निष्पादित करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster.web/webtiles/dispose/
 ---
 ## WebTiles.Dispose method
 
-अप्रबंधित संसाधनों को मुक्त करने, जारी करने या रीसेट करने से संबंधित एप्लिकेशन-परिभाषित कार्य करता है।
+अनुप्रयोग-परिभाषित कार्यों को निष्पादित करता है जो अनमैनेज्ड संसाधनों को मुक्त करने, रिलीज़ करने या रीसेट करने से संबंधित होते हैं।
 
 ```csharp
 public abstract void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WebTiles](../)
-* नाम स्थान [Aspose.Gis.Raster.Web](../../webtiles/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtiles/)
+* assembly [Aspose.GIS](../../../)
 
 

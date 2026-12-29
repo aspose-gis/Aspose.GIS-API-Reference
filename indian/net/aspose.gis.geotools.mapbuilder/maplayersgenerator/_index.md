@@ -1,14 +1,14 @@
 ---
-title: Class MapLayersGenerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator कक्ष. मनचत्र परतें जनरेटर
+title: "क्लास MapLayersGenerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator क्लास. मानचित्र लेयर जेनरेटर."
 type: docs
-weight: 820
+weight: 2580
 url: /hi/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ---
 ## MapLayersGenerator class
 
-मानचित्र परतें जनरेटर
+मानचित्र लेयर जेनरेटर
 
 ```csharp
 public class MapLayersGenerator
@@ -20,15 +20,16 @@ public class MapLayersGenerator
 | --- | --- |
 | [MapLayersGenerator](maplayersgenerator/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | मानचित्र तैयार करें। |
+| static [GetListOfLayers](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/)(MapGeneratorOptions) | लेयर्स की सूची प्राप्त करें: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | मानचित्र उत्पन्न करें. |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

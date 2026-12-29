@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence संपत्त. इसमें सुवधओं के लए कस्टम वशेषतओं क संग्रह प्रप्त करत हैVectorLayer .
+title: "FeaturesSequence.Attributes"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence प्रॉपर्टी। इस VectorLayer में फीचर्स के लिए कस्टम एट्रिब्यूट्स का संग्रह प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-इसमें सुविधाओं के लिए कस्टम विशेषताओं का संग्रह प्राप्त करता है[`VectorLayer`](../../vectorlayer/) .
+इस [`VectorLayer`](../../vectorlayer/) में फीचर्स के लिए कस्टम एट्रिब्यूट्स का संग्रह प्राप्त करता है।
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-गुणों का संग्रह।
+एट्रिब्यूट्स का संग्रह।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: ConversionOptions.SourceDriverOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ConversionOptions संपत्त. स्रत परत के लए ड्रइवरवशष्ट वकल्प
+title: "ConversionOptions.SourceDriverOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ConversionOptions प्रॉपर्टी। स्रोत लेयर के लिए ड्राइवर-विशिष्ट विकल्प।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis/conversionoptions/sourcedriveroptions/
 ---
 ## ConversionOptions.SourceDriverOptions property
 
-स्रोत परत के लिए ड्राइवर-विशिष्ट विकल्प।
+सोर्स लेयर के लिए ड्राइवर-विशिष्ट विकल्प।
 
 ```csharp
 public DriverOptions SourceDriverOptions { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* नाम स्थान [Aspose.Gis](../../conversionoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

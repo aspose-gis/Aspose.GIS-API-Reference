@@ -1,14 +1,14 @@
 ---
-title: Class FeaturesSequence
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.FeaturesSequence कक्ष. FeaturesSequence वेक्टर सुवधओं के एक सेट क प्रतनधत्व करत है
+title: "क्लास FeaturesSequence"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.FeaturesSequence क्लास। FeaturesSequence वेक्टर फ़ीचर का एक सेट दर्शाता है।"
 type: docs
-weight: 170
+weight: 1660
 url: /hi/net/aspose.gis/featuressequence/
 ---
 ## FeaturesSequence class
 
-`FeaturesSequence` वेक्टर सुविधाओं के एक सेट का प्रतिनिधित्व करता है।
+`FeaturesSequence` एक वेक्टर फीचर्स का सेट दर्शाता है।
 
 ```csharp
 public abstract class FeaturesSequence : IEnumerable<Feature>
@@ -18,38 +18,39 @@ public abstract class FeaturesSequence : IEnumerable<Feature>
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [Attributes](../../aspose.gis/featuressequence/attributes/) { get; } | इसमें सुविधाओं के लिए कस्टम विशेषताओं का संग्रह प्राप्त करता है[`VectorLayer`](../vectorlayer/) . |
-| abstract [SpatialReferenceSystem](../../aspose.gis/featuressequence/spatialreferencesystem/) { get; } | इस विशेषता अनुक्रम की स्थानिक संदर्भ प्रणाली प्राप्त करता है। |
+| abstract [Attributes](../../aspose.gis/featuressequence/attributes/) { get; } | इस [`VectorLayer`](../vectorlayer/) में फीचर्स के लिए कस्टम एट्रिब्यूट्स का संग्रह प्राप्त करता है। |
+| abstract [SpatialReferenceSystem](../../aspose.gis/featuressequence/spatialreferencesystem/) { get; } | इस फीचर अनुक्रम की स्पैशियल रेफ़रेंस सिस्टम प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [GetEnumerator](../../aspose.gis/featuressequence/getenumerator/)() | एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
-| virtual [GetExtent](../../aspose.gis/featuressequence/getextent/)() | इस परत की स्थानिक सीमा प्राप्त करता है। |
-| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto)(AbstractPath, FileDriver) | सुविधाओं के अनुक्रम को परत दर परत सहेजता है। |
-| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto_2)(string, FileDriver) | सुविधाओं के अनुक्रम को परत दर परत सहेजता है। |
-| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto_1)(AbstractPath, FileDriver, SavingOptions) | सुविधाओं के अनुक्रम को परत दर परत सहेजता है। |
-| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto_3)(string, FileDriver, SavingOptions) | सुविधाओं के अनुक्रम को परत दर परत सहेजता है। |
-| [SplitTo](../../aspose.gis/featuressequence/splitto/)() | सुविधाओं को ज्यामिति प्रकार से विभाजित करें। |
-| virtual [WhereEqual&lt;T&gt;](../../aspose.gis/featuressequence/whereequal/)(string, T) | प्रदान किए गए मान के बराबर विशेषता मान वाली सुविधाओं का चयन करता है। |
-| virtual [WhereGreater&lt;T&gt;](../../aspose.gis/featuressequence/wheregreater/)(string, T) | प्रदान किए गए मान से अधिक विशेषता मान वाली सुविधाओं का चयन करता है। |
-| virtual [WhereGreaterOrEqual&lt;T&gt;](../../aspose.gis/featuressequence/wheregreaterorequal/)(string, T) | प्रदत्त मान से अधिक या उसके बराबर विशेषता मान वाली सुविधाओं का चयन करता है। |
-| virtual [WhereIntersects](../../aspose.gis/featuressequence/whereintersects/#whereintersects)(Extent) | सीमा के आधार पर फ़िल्टर सुविधाएँ। |
-| [WhereIntersects](../../aspose.gis/featuressequence/whereintersects/#whereintersects_1)(FeaturesSequence) | अन्य सुविधाओं के अनुक्रम में सभी ज्यामिति के मिलन के आधार पर सुविधाओं को फ़िल्टर करता है। |
-| virtual [WhereIntersects](../../aspose.gis/featuressequence/whereintersects/#whereintersects_2)(IGeometry) | प्रदान की गई ज्यामिति के आधार पर फ़िल्टर सुविधाएँ। |
-| virtual [WhereNotEqual&lt;T&gt;](../../aspose.gis/featuressequence/wherenotequal/)(string, T) | विशेषता मान के साथ सुविधाओं का चयन करता है जो प्रदान किए गए मान के बराबर नहीं है। |
-| virtual [WhereNotNull](../../aspose.gis/featuressequence/wherenotnull/)(string) | विशेषताओं के साथ विशेषता का चयन करता है जो शून्य के बराबर नहीं है। |
-| virtual [WhereNull](../../aspose.gis/featuressequence/wherenull/)(string) | शून्य के बराबर विशेषता वाली सुविधाओं का चयन करता है। |
-| virtual [WhereSet](../../aspose.gis/featuressequence/whereset/)(string) | विशेषता सेट के साथ सुविधाओं का चयन करता है। |
-| virtual [WhereSmaller&lt;T&gt;](../../aspose.gis/featuressequence/wheresmaller/)(string, T) | प्रदान किए गए मान से कम विशेषता मान वाली सुविधाओं का चयन करता है। |
-| virtual [WhereSmallerOrEqual&lt;T&gt;](../../aspose.gis/featuressequence/wheresmallerorequal/)(string, T) | दिए गए मान से छोटे या उसके बराबर विशेषता मान वाली सुविधाओं का चयन करता है। |
-| virtual [WhereUnset](../../aspose.gis/featuressequence/whereunset/)(string) | उन विशेषताओं का चयन करता है जहाँ निर्दिष्ट विशेषता सेट नहीं है। |
+| abstract [GetEnumerator](../../aspose.gis/featuressequence/getenumerator/)() | एक इटरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
+| virtual [GetExtent](../../aspose.gis/featuressequence/getextent/)() | इस लेयर का स्पैशियल एक्सटेंट प्राप्त करता है। |
+| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto)(AbstractPath, FileDriver) | फ़ीचर अनुक्रम को लेयर में सहेजता है। |
+| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto_2)(string, FileDriver) | फ़ीचर अनुक्रम को लेयर में सहेजता है। |
+| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto_1)(AbstractPath, FileDriver, SavingOptions) | फ़ीचर अनुक्रम को लेयर में सहेजता है। |
+| [SaveTo](../../aspose.gis/featuressequence/saveto/#saveto_3)(string, FileDriver, SavingOptions) | फ़ीचर अनुक्रम को लेयर में सहेजता है। |
+| [SplitTo](../../aspose.gis/featuressequence/splitto/)() | फ़ीचर को ज्यामिति प्रकार के अनुसार विभाजित करता है। |
+| virtual [WhereEqual&lt;T&gt;](../../aspose.gis/featuressequence/whereequal/)(string, T) | प्रदान किए गए मान के बराबर एट्रिब्यूट मान वाले फ़ीचर का चयन करता है। |
+| virtual [WhereGreater&lt;T&gt;](../../aspose.gis/featuressequence/wheregreater/)(string, T) | प्रदान किए गए मान से बड़ा एट्रिब्यूट मान वाले फ़ीचर का चयन करता है। |
+| virtual [WhereGreaterOrEqual&lt;T&gt;](../../aspose.gis/featuressequence/wheregreaterorequal/)(string, T) | प्रदान किए गए मान से बड़ा या बराबर एट्रिब्यूट मान वाले फ़ीचर का चयन करता है। |
+| virtual [WhereIntersects](../../aspose.gis/featuressequence/whereintersects/#whereintersects)(Extent) | विस्तार के आधार पर फ़ीचर को फ़िल्टर करता है। |
+| [WhereIntersects](../../aspose.gis/featuressequence/whereintersects/#whereintersects_1)(FeaturesSequence) | अन्य फ़ीचर अनुक्रम में सभी ज्यामितियों के संघ के आधार पर फ़ीचर को फ़िल्टर करता है। |
+| virtual [WhereIntersects](../../aspose.gis/featuressequence/whereintersects/#whereintersects_2)(IGeometry) | प्रदान की गई ज्यामिति के आधार पर फ़ीचर को फ़िल्टर करता है। |
+| virtual [WhereLinq](../../aspose.gis/featuressequence/wherelinq/)(Func&lt;Feature, bool&gt;) | linq का उपयोग करके चयन मानदंड को एकल क्वेरी में संयोजित करता है। |
+| virtual [WhereNotEqual&lt;T&gt;](../../aspose.gis/featuressequence/wherenotequal/)(string, T) | प्रदान किए गए मान के बराबर नहीं एट्रिब्यूट मान वाले फ़ीचर का चयन करता है। |
+| virtual [WhereNotNull](../../aspose.gis/featuressequence/wherenotnull/)(string) | null के बराबर नहीं एट्रिब्यूट वाले फ़ीचर का चयन करता है। |
+| virtual [WhereNull](../../aspose.gis/featuressequence/wherenull/)(string) | null के बराबर एट्रिब्यूट वाले फ़ीचर का चयन करता है। |
+| virtual [WhereSet](../../aspose.gis/featuressequence/whereset/)(string) | सेट किए गए एट्रिब्यूट वाले फ़ीचर का चयन करता है। |
+| virtual [WhereSmaller&lt;T&gt;](../../aspose.gis/featuressequence/wheresmaller/)(string, T) | प्रदान किए गए मान से छोटा एट्रिब्यूट मान वाले फ़ीचर का चयन करता है। |
+| virtual [WhereSmallerOrEqual&lt;T&gt;](../../aspose.gis/featuressequence/wheresmallerorequal/)(string, T) | प्रदान किए गए मान से छोटा या बराबर एट्रिब्यूट मान वाले फ़ीचर का चयन करता है। |
+| virtual [WhereUnset](../../aspose.gis/featuressequence/whereunset/)(string) | जहाँ निर्दिष्ट एट्रिब्यूट सेट नहीं है, ऐसे फ़ीचर का चयन करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../feature/)
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

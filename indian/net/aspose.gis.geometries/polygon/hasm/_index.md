@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasM
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Polygon संपत्त. एक मन प्रप्त करत है ज इंगत करत है क इस उदहरण में एम समन्वय है य नहं
+title: "Polygon.HasM"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Polygon प्रॉपर्टी. यह दर्शाने वाला मान प्राप्त करता है कि इस उदाहरण में M निर्देशांक है या नहीं"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/polygon/hasm/
 ---
 ## Polygon.HasM property
 
-एक मान प्राप्त करता है जो इंगित करता है कि इस उदाहरण में एम समन्वय है या नहीं।
+एक मान प्राप्त करता है जो यह दर्शाता है कि इस उदाहरण में M निर्देशांक है या नहीं।
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर इस उदाहरण में एम समन्वय है; अन्यथा,`false` .
+`true` यदि इस इंस्टेंस में M निर्देशांक है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

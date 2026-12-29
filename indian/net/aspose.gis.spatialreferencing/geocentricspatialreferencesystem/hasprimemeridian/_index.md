@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.HasPrimeMeridian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystem संपत्त. वपसtrue  चूंक भूकेन्द्रय SRS में हमेश प्रधन मध्यह्न रेख हत है.
+title: "GeocentricSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystem प्रॉपर्टी। true लौटाता है क्योंकि जियोसेंट्रिक SRS हमेशा प्राइम मेरिडियन रखता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasprimemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.HasPrimeMeridian property
 
-वापसी`true` , चूंकि भूकेन्द्रीय SRS में हमेशा प्रधान मध्याह्न रेखा होती है.
+`true` लौटाएँ, क्योंकि geocentric SRS हमेशा प्रमुख मेरिडियन रखता है।
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeocentricSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

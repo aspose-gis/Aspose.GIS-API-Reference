@@ -1,32 +1,32 @@
 ---
-title: BursaWolfParameters.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BursaWolfParameters तरक. ऑपरेटर क लगू करत है.
+title: "BursaWolfParameters.op_Inequality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BursaWolfParameters मेथड। ऑपरेटर को लागू करता है"
 type: docs
 weight: 140
 url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/
 ---
 ## BursaWolfParameters Inequality operator
 
-ऑपरेटर को लागू करता है!=.
+ऑपरेटर != को लागू करता है।
 
 ```csharp
 public static bool operator !=(BursaWolfParameters a, BursaWolfParameters b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | BursaWolfParameters | ए उदाहरण। |
-| b | BursaWolfParameters | बी उदाहरण। |
+| a | BursaWolfParameters | A इंस्टेंस। |
+| b | BursaWolfParameters | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

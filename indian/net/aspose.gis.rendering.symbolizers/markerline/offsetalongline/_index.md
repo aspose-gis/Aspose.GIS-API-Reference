@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.OffsetAlongLine
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MarkerLine संपत्त. पहले मर्कर के लए लइन के सथ ऑफ़सेट नर्दष्ट करत है
+title: "MarkerLine.OffsetAlongLine"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MarkerLine प्रॉपर्टी। पहले मार्कर के लिए लाइन के साथ ऑफसेट निर्दिष्ट करता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
 public Measurement OffsetAlongLine { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection तरक. नर्दष्ट ज्यमत क संग्रह से हटत है
+title: "GeometryCollection.RemoveAt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection मेथड। निर्दिष्ट ज्यामिति को संग्रह से हटाता है।"
 type: docs
 weight: 180
 url: /hi/net/aspose.gis.geometries/geometrycollection/removeat/
@@ -14,20 +14,20 @@ url: /hi/net/aspose.gis.geometries/geometrycollection/removeat/
 public void RemoveAt(int index)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | निकालने के लिए ज्यामिति का सूचकांक। |
+| index | Int32 | हटाने के लिए ज्यामिति का सूचकांक। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

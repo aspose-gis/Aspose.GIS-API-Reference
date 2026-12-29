@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Precision
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. स्टर करने के लए दशमलव अंकं क अधकतम संख्य प्रप्त य सेट करत है
+title: "FeatureAttribute.Precision"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। संग्रह करने के लिए दशमलव अंकों की अधिकतम संख्या प्राप्त करता है या सेट करता है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/featureattribute/precision/
 ---
 ## FeatureAttribute.Precision property
 
-स्टोर करने के लिए दशमलव अंकों की अधिकतम संख्या प्राप्त या सेट करता है।
+संग्रहीत करने के लिए अधिकतम दशमलव अंकों की संख्या प्राप्त करता है या सेट करता है।
 
 ```csharp
 public int? Precision { get; set; }
@@ -16,14 +16,14 @@ public int? Precision { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक है। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

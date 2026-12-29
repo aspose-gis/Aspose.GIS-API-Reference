@@ -1,28 +1,28 @@
 ---
-title: RasterImageMarker.FeatureBasedConfiguration
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterImageMarker संपत्त. एक कलबैक जसक उपयग कस फचर क प्रस्तुत करने से पहले इस प्रतक चन्ह क कन्फ़गर करने के लए कय जत है
+title: "RasterImageMarker.FeatureBasedConfiguration"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterImageMarker प्रॉपर्टी। एक कॉलबैक जो इस सिम्बोलाइज़र को फीचर रेंडर करने से पहले कॉन्फ़िगर करने के लिए उपयोग किया जाता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/
 ---
 ## RasterImageMarker.FeatureBasedConfiguration property
 
-एक कॉलबैक जिसका उपयोग किसी फीचर को प्रस्तुत करने से पहले इस प्रतीक चिन्ह को कॉन्फ़िगर करने के लिए किया जाता है।
+एक कॉलबैक जो इस प्रतीककर्ता को फीचर रेंडर करने से पहले कॉन्फ़िगर करने के लिए उपयोग किया जाता है।
 
 ```csharp
 public Action<Feature, RasterImageMarker> FeatureBasedConfiguration { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह कॉलबैक हर फीचर को रेंडर करने से पहले लागू किया जाता है। यह एक ऐसी सुविधा को स्वीकार करता है जो प्रदान की जाने वाली है और इस प्रतीक चिन्ह का एक क्लोन है। क्लोन के गुणों को बदलकर, फीचर की विशेषताओं के आधार पर प्रतीक के व्यवहार को अपडेट करना संभव है।
+यह कॉलबैक प्रत्येक फीचर को रेंडर करने से पहले बुलाया जाता है। यह एक फीचर को स्वीकार करता है जो रेंडर होने वाला है और इस सिम्बोलाइज़र की एक क्लोन। क्लोन की प्रॉपर्टीज़ को बदलकर, फीचर के एट्रिब्यूट्स के आधार पर सिम्बोलाइज़र के व्यवहार को अपडेट करना संभव है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

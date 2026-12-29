@@ -1,14 +1,14 @@
 ---
-title: Enum MarkerShapeType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType एनुम. मर्कर क एक आकर प्रकर
+title: "एनम MarkerShapeType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerShapeType एनम। मार्कर का आकार प्रकार"
 type: docs
-weight: 1870
+weight: 4320
 url: /hi/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-मार्कर का एक आकार प्रकार।
+मार्कर का आकार प्रकार।
 
 ```csharp
 public enum MarkerShapeType
@@ -16,18 +16,18 @@ public enum MarkerShapeType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Circle | `0` | वृत्त का आकार। |
-| Triangle | `1` | त्रिभुज का आकार। |
-| Square | `2` | वर्गाकार। |
-| Star | `3` | तारे का आकार। |
-| Cross | `4` | क्रॉस का आकार। |
-| X | `5` | 'X' अक्षर का आकार। |
+| Circle | `0` | वृत्त आकार। |
+| Triangle | `1` | त्रिभुज आकार। |
+| Square | `2` | वर्ग आकार। |
+| Star | `3` | तारा आकार। |
+| Cross | `4` | क्रॉस आकार। |
+| X | `5` | 'X' अक्षर आकार। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

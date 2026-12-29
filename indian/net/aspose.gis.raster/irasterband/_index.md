@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterBand
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.IRasterBand इंटरफेस. में रस्टर बैंड के बरे में मेटडेट शमल है
+title: "इंटरफ़ेस IRasterBand"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.IRasterBand इंटरफ़ेस। रास्टर बैंड के बारे में मेटाडेटा शामिल करता है"
 type: docs
-weight: 1330
+weight: 3770
 url: /hi/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
 
-में रास्टर बैंड के बारे में मेटाडेटा शामिल है।
+रास्टर बैंड के बारे में मेटाडेटा शामिल है।
 
 ```csharp
 public interface IRasterBand
@@ -18,11 +18,11 @@ public interface IRasterBand
 
 | नाम | विवरण |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | प्रत्येक सेल में संग्रहीत मानों का प्रकार प्राप्त करता है। |
+| [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | प्रत्येक सेल में संग्रहीत वैल्यूज़ का टाइप प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

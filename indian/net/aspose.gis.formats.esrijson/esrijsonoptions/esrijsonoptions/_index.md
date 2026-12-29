@@ -1,23 +1,23 @@
 ---
-title: EsriJsonOptions.EsriJsonOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: EsriJsonOptions नर्मत. नय उदहरण बनएं
+title: "EsriJsonOptions.EsriJsonOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "EsriJsonOptions constructor. नई इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.esrijson/esrijsonoptions/esrijsonoptions/
 ---
 ## EsriJsonOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public EsriJsonOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [EsriJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

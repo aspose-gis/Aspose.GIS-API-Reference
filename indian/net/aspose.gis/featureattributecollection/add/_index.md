@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttributeCollection तरक. संग्रह में एक वशेषत जड़त है
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttributeCollection मेथड। संग्रह में एक विशेषता जोड़ता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/featureattributecollection/add/
@@ -14,23 +14,23 @@ url: /hi/net/aspose.gis/featureattributecollection/add/
 public void Add(FeatureAttribute attribute)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| attribute | FeatureAttribute | जोड़ने के लिए विशेषता। |
+| विशेषता | FeatureAttribute | जोड़ने के लिए विशेषता। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | गुण है`null`. |
-| InvalidOperationException | संग्रह बंद है। |
-| ArgumentException | संग्रह में समान नाम वाली विशेषता पहले से मौजूद है. |
+| ArgumentNullException | विशेषता `null` है। |
+| InvalidOperationException | संग्रह लॉक किया गया है। |
+| ArgumentException | संग्रह में समान नाम वाली एक विशेषता पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

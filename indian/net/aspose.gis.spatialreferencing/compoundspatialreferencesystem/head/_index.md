@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundSpatialReferenceSystem संपत्त. पहल अंतर्नहत SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundSpatialReferenceSystem प्रॉपर्टी। पहला अंतर्निहित SRS"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
 ---
 ## CompoundSpatialReferenceSystem.Head property
 
-पहला अंतर्निहित SRS.
+पहला अंतर्निहित SRS।
 
 ```csharp
 public SpatialReferenceSystem Head { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

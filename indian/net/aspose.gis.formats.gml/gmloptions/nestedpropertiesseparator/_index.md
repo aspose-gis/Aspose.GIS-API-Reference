@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.NestedPropertiesSeparator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GmlOptions संपत्त. एक स्ट्रंग प्रप्त य सेट करत है जसक उपयग नेस्टेड वशेषतओं के घटकं क अलग करने के लए कय जत है डफ़ल्ट _ है
+title: "GmlOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GmlOptions प्रॉपर्टी। नेस्टेड एट्रिब्यूट्स के घटकों को अलग करने के लिए उपयोग की जाने वाली स्ट्रिंग को प्राप्त या सेट करता है। डिफ़ॉल्ट मान _ है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.gml/gmloptions/nestedpropertiesseparator/
 ---
 ## GmlOptions.NestedPropertiesSeparator property
 
-एक स्ट्रिंग प्राप्त या सेट करता है जिसका उपयोग नेस्टेड विशेषताओं के घटकों को अलग करने के लिए किया जाता है। डिफ़ॉल्ट "_" है।
+एक स्ट्रिंग प्राप्त करता है या सेट करता है जिसका उपयोग नेस्टेड एट्रिब्यूट्स के घटकों को अलग करने के लिए किया जाता है। डिफ़ॉल्ट \"_\" है।
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

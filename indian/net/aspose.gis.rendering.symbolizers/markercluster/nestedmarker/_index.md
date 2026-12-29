@@ -1,24 +1,24 @@
 ---
-title: MarkerCluster.NestedMarker
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MarkerCluster संपत्त. नेस्टेड क्लस्टर बंदुओं के लए मर्कर प्रतक चन्ह नर्दष्ट करत है डफ़ल्ट हैNull.
+title: "MarkerCluster.NestedMarker"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MarkerCluster प्रॉपर्टी। नेस्टेड क्लस्टर पॉइंट्स के लिए मार्कर सिम्बोलाइज़र निर्दिष्ट करता है। डिफ़ॉल्ट Null है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.symbolizers/markercluster/nestedmarker/
 ---
 ## MarkerCluster.NestedMarker property
 
-नेस्टेड क्लस्टर बिंदुओं के लिए मार्कर प्रतीक चिन्ह निर्दिष्ट करता है। डिफ़ॉल्ट है[`Null`](../../vectorsymbolizer/null/).
+नेस्टेड क्लस्टर पॉइंट्स के लिए मार्कर सिम्बोलाइज़र निर्दिष्ट करता है। डिफ़ॉल्ट [`Null`](../../vectorsymbolizer/null/) है।
 
 ```csharp
 public VectorSymbolizer NestedMarker { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

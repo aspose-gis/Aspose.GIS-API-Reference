@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Type
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystem संपत्त. रटर्नProjected .
+title: "ProjectedSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystem प्रॉपर्टी। Projected लौटाता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-रिटर्नProjected .
+Projected लौटाता है।
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [ProjectedSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

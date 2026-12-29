@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.WebMercator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. वेब मर्केटर EPSG3857 स्थनक संदर्भ प्रणल
+title: "SpatialReferenceSystem.WebMercator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। Web Mercator EPSG3857 स्पैटियल रेफ़रेंस सिस्टम।"
 type: docs
 weight: 310
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/webmercator/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/webmercator/
 public static ProjectedSpatialReferenceSystem WebMercator { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

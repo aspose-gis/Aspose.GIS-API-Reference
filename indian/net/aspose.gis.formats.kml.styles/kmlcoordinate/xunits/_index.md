@@ -1,24 +1,24 @@
 ---
-title: KmlCoordinate.XUnits
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlCoordinate संपत्त. इकइयँ जनमें X मन नर्दष्ट है डफ़ल्ट मन हैFraction .
+title: "KmlCoordinate.XUnits"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlCoordinate प्रॉपर्टी। X मान किस इकाई में निर्दिष्ट है। डिफ़ॉल्ट वैल्यू Fraction है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.kml.styles/kmlcoordinate/xunits/
 ---
 ## KmlCoordinate.XUnits property
 
-इकाइयाँ जिनमें X मान निर्दिष्ट है। डिफ़ॉल्ट मान हैFraction .
+X मान को निर्दिष्ट करने की इकाइयाँ। डिफ़ॉल्ट मान Fraction है।
 
 ```csharp
 public KmlUnits XUnits { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

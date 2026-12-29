@@ -1,147 +1,147 @@
 ---
-title: VectorLayer.Convert
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. एक परत क एक अलग प्ररूप में बदलें
+title: "VectorLayer.Convert"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। परत को किसी अलग प्रारूप में परिवर्तित करता है।"
 type: docs
-weight: 200
+weight: 220
 url: /hi/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
 
-एक परत को एक अलग प्रारूप में बदलें।
+लेयर को किसी अलग फ़ॉर्मेट में परिवर्तित करें।
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
     FileDriver destinationDriver)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| sourcePath | String | उस परत का पथ जिसे परिवर्तित किया जाएगा। |
-| sourceDriver | FileDriver | स्रोत परत के लिए प्रारूप ड्राइवर। |
-| destinationPath | String | रूपांतरण के परिणामस्वरूप बनने वाली परत का पथ. |
-| destinationDriver | FileDriver | गंतव्य परत के लिए प्रारूप ड्राइवर। |
+| sourcePath | String | परिवर्तित किए जाने वाले लेयर का पथ। |
+| sourceDriver | FileDriver | स्रोत लेयर के लिए फ़ॉर्मेट ड्राइवर। |
+| destinationPath | String | परिवर्तन के परिणामस्वरूप निर्मित लेयर का पथ। |
+| destinationDriver | FileDriver | गंतव्य लेयर के लिए फ़ॉर्मेट ड्राइवर। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | दोनों में से कोई एक रास्ता है`null`. |
+| ArgumentNullException | पथों में से कोई भी `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver) {#convert}
 
-एक परत को एक अलग प्रारूप में बदलें।
+लेयर को किसी अलग फ़ॉर्मेट में परिवर्तित करें।
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
     AbstractPath destinationPath, FileDriver destinationDriver)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| sourcePath | AbstractPath | उस परत का पथ जिसे परिवर्तित किया जाएगा। |
-| sourceDriver | FileDriver | स्रोत परत के लिए प्रारूप ड्राइवर। |
-| destinationPath | AbstractPath | रूपांतरण के परिणामस्वरूप बनने वाली परत का पथ. |
-| destinationDriver | FileDriver | गंतव्य परत के लिए प्रारूप ड्राइवर। |
+| sourcePath | AbstractPath | परिवर्तित किए जाने वाले लेयर का पथ। |
+| sourceDriver | FileDriver | स्रोत लेयर के लिए फ़ॉर्मेट ड्राइवर। |
+| destinationPath | AbstractPath | परिवर्तन के परिणामस्वरूप निर्मित लेयर का पथ। |
+| destinationDriver | FileDriver | गंतव्य लेयर के लिए फ़ॉर्मेट ड्राइवर। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | दोनों में से कोई एक रास्ता है`null`. |
+| ArgumentNullException | पथों में से कोई भी `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(string, FileDriver, string, FileDriver, ConversionOptions) {#convert_3}
 
-एक परत को एक अलग प्रारूप में बदलें।
+लेयर को किसी अलग फ़ॉर्मेट में परिवर्तित करें।
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
     FileDriver destinationDriver, ConversionOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| sourcePath | String | उस परत का पथ जिसे परिवर्तित किया जाएगा। |
-| sourceDriver | FileDriver | स्रोत परत के लिए प्रारूप ड्राइवर। |
-| destinationPath | String | रूपांतरण के परिणामस्वरूप बनने वाली परत का पथ. |
-| destinationDriver | FileDriver | गंतव्य परत के लिए प्रारूप ड्राइवर। |
-| options | ConversionOptions | रूपांतरण प्रक्रिया के लिए विकल्प। |
+| sourcePath | String | परिवर्तित किए जाने वाले लेयर का पथ। |
+| sourceDriver | FileDriver | स्रोत लेयर के लिए फ़ॉर्मेट ड्राइवर। |
+| destinationPath | String | परिवर्तन के परिणामस्वरूप निर्मित लेयर का पथ। |
+| destinationDriver | FileDriver | गंतव्य लेयर के लिए फ़ॉर्मेट ड्राइवर। |
+| विकल्प | ConversionOptions | परिवर्तन प्रक्रिया के विकल्प। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | दोनों में से कोई एक रास्ता है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| ArgumentNullException | पथों में से कोई भी `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | में निर्दिष्ट स्थानिक संदर्भ प्रणाली*options* द्वारा समर्थित नहीं है*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | स्थानिक संदर्भ प्रणाली को लक्षित करने के लिए स्रोत स्थानिक संदर्भ प्रणाली से सुविधाओं ज्यामिति का रूपांतरण विफल रहा। |
+| NotSupportedException | *options* में निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम *destinationDriver* द्वारा समर्थित नहीं है। |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | स्रोत स्पैशियल रेफ़रेंस सिस्टम से लक्ष्य स्पैशियल रेफ़रेंस सिस्टम तक फीचर जियोमेट्री का रूपांतरण विफल रहा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver, ConversionOptions) {#convert_1}
 
-एक परत को एक अलग प्रारूप में बदलें।
+लेयर को किसी अलग फ़ॉर्मेट में परिवर्तित करें।
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
     AbstractPath destinationPath, FileDriver destinationDriver, ConversionOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| sourcePath | AbstractPath | उस परत का पथ जिसे परिवर्तित किया जाएगा। |
-| sourceDriver | FileDriver | स्रोत परत के लिए प्रारूप ड्राइवर। |
-| destinationPath | AbstractPath | रूपांतरण के परिणामस्वरूप बनने वाली परत का पथ. |
-| destinationDriver | FileDriver | गंतव्य परत के लिए प्रारूप ड्राइवर। |
-| options | ConversionOptions | रूपांतरण प्रक्रिया के लिए विकल्प। |
+| sourcePath | AbstractPath | परिवर्तित किए जाने वाले लेयर का पथ। |
+| sourceDriver | FileDriver | स्रोत लेयर के लिए फ़ॉर्मेट ड्राइवर। |
+| destinationPath | AbstractPath | परिवर्तन के परिणामस्वरूप निर्मित लेयर का पथ। |
+| destinationDriver | FileDriver | गंतव्य लेयर के लिए फ़ॉर्मेट ड्राइवर। |
+| विकल्प | ConversionOptions | परिवर्तन प्रक्रिया के विकल्प। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | दोनों में से कोई एक रास्ता है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| ArgumentNullException | पथों में से कोई भी `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | में निर्दिष्ट स्थानिक संदर्भ प्रणाली*options* द्वारा समर्थित नहीं है*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | स्थानिक संदर्भ प्रणाली को लक्षित करने के लिए स्रोत स्थानिक संदर्भ प्रणाली से सुविधाओं ज्यामिति का रूपांतरण विफल रहा। |
+| NotSupportedException | *options* में निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम *destinationDriver* द्वारा समर्थित नहीं है। |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | स्रोत स्पैशियल रेफ़रेंस सिस्टम से लक्ष्य स्पैशियल रेफ़रेंस सिस्टम तक फीचर जियोमेट्री का रूपांतरण विफल रहा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

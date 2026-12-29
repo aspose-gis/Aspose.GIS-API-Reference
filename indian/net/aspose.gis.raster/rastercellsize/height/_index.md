@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.Height
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterCellSize संपत्त. पक्सेल ऊंचई क गणन करें
+title: "RasterCellSize.Height"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterCellSize प्रॉपर्टी। पिक्सेल ऊँचाई की गणना करें।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.raster/rastercellsize/height/
 ---
 ## RasterCellSize.Height property
 
-पिक्सेल ऊंचाई की गणना करें।
+पिक्सेल की ऊँचाई की गणना करें।
 
 ```csharp
 public double Height { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterCellSize](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rastercellsize/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

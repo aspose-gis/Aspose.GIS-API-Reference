@@ -1,7 +1,7 @@
 ---
-title: MultiLineString.ToEditable
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiLineString तरक. इस ज्यमत क एक संपदन यग्य प्रत प्रप्त करत है
+title: "MultiLineString.ToEditable"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiLineString मेथड। इस geometry की एक संपादन योग्य प्रति प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/multilinestring/toeditable/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.geometries/multilinestring/toeditable/
 public MultiLineString ToEditable()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiLineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multilinestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

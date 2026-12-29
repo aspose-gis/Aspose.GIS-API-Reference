@@ -1,23 +1,23 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiSurface नर्मत. क एक नय उदहरण प्ररंभ करत हैMultiSurface वर्ग.
+title: "MultiSurface.MultiSurface"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiSurface कंस्ट्रक्टर। MultiSurface क्लास का नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`MultiSurface`](../) वर्ग.
+[`MultiSurface`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public MultiSurface()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiSurface](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multisurface/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

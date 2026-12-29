@@ -1,40 +1,40 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. इससे परवर्तन बनत हैस्थनक संदर्भ प्रणल दूसरे करने के लएस्थनक संदर्भ प्रणल .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। इस SpatialReferenceSystem से दूसरे SpatialReferenceSystem तक ट्रांसफ़ॉर्मेशन बनाता है"
 type: docs
 weight: 180
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-इससे परिवर्तन बनाता है`स्थानिक संदर्भ प्रणाली` दूसरे करने के लिए`स्थानिक संदर्भ प्रणाली` .
+`SpatialReferenceSystem` से दूसरे `SpatialReferenceSystem` तक रूपांतरण बनाता है।
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | एक और`स्थानिक संदर्भ प्रणाली`. |
+| targetSrs | SpatialReferenceSystem | एक अन्य `SpatialReferenceSystem`। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इससे परिवर्तन`स्थानिक संदर्भ प्रणाली` दूसरे करने के लिए`स्थानिक संदर्भ प्रणाली`.
+इस `SpatialReferenceSystem` से दूसरे `SpatialReferenceSystem` तक ट्रांसफ़ॉर्मेशन।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotSupportedException | इसके बीच परिवर्तन`स्थानिक संदर्भ प्रणाली` और तर्क समर्थित नहीं है। ऐसा हो सकता है, क्योंकि अनुमानों में से एक समर्थित नहीं है, या सिस्टम में से एक है[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) या [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | अंदर गलत पैरामीटर के कारण रूपांतरण बनाने में विफल रहा है`स्थानिक संदर्भ प्रणाली` . |
+| NotSupportedException | इस `SpatialReferenceSystem` और तर्क के बीच ट्रांसफ़ॉर्मेशन समर्थित नहीं है। यह तब हो सकता है जब किसी प्रोजेक्शन का समर्थन नहीं है, या सिस्टम में से कोई एक [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) या [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) है। |
+| [TransformationException](../../transformationexception/) | `SpatialReferenceSystem` के भीतर गलत पैरामीटरों के कारण ट्रांसफ़ॉर्मेशन बनाने में विफल रहा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

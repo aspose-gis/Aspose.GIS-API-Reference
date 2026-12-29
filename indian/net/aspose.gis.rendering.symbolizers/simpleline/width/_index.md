@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Width
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLine संपत्त. रेख क चड़ई नर्दष्ट करत है
+title: "SimpleLine.Width"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLine प्रॉपर्टी। यह रेखा की चौड़ाई निर्दिष्ट करता है"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/width/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/width/
 public Measurement Width { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

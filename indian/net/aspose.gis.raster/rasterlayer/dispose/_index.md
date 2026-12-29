@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterLayer तरक. द्वर उपयग कए गए संसधनं क जर करत हैRasterLayer .
+title: "RasterLayer.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterLayer मेथड। RasterLayer द्वारा उपयोग किए गए संसाधनों को मुक्त करता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.raster/rasterlayer/dispose/
 ---
 ## RasterLayer.Dispose method
 
-द्वारा उपयोग किए गए संसाधनों को जारी करता है[`RasterLayer`](../) .
+[`RasterLayer`](../) द्वारा उपयोग किए गए संसाधनों को मुक्त करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

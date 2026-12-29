@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PolygonGeneratorOptions संपत्त. बनने के लए बहुभुजं क संख्य.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PolygonGeneratorOptions प्रॉपर्टी। बनाने के लिए बहुभुजों की संख्या"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geotools/polygongeneratoroptions/count/
 ---
 ## PolygonGeneratorOptions.Count property
 
-बनाने के लिए बहुभुजों की संख्या.
+बनाने के लिए बहुभुजों की संख्या।
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PolygonGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

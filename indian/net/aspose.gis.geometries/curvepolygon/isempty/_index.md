@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon संपत्त. यह इंगत करने वल मन प्रप्त करत है क यह उदहरण खल है य नहं
+title: "CurvePolygon.IsEmpty"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon प्रॉपर्टी। यह दर्शाता है कि यह इंस्टेंस खाली है या नहीं, ऐसा मान प्राप्त करता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.geometries/curvepolygon/isempty/
 ---
 ## CurvePolygon.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि यह उदाहरण खाली है या नहीं।
+एक मान प्राप्त करता है जो यह दर्शाता है कि यह उदाहरण खाली है या नहीं।
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर यह उदाहरण खाली है; अन्यथा,`false` .
+`true` यदि यह इंस्टेंस खाली है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

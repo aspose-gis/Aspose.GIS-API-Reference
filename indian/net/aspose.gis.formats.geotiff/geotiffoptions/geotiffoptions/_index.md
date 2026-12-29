@@ -1,23 +1,23 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoTiffOptions नर्मत. नय उदहरण बनएं
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoTiffOptions कंस्ट्रक्टर। नया उदाहरण बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
 ---
 ## GeoTiffOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public GeoTiffOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoTiffOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

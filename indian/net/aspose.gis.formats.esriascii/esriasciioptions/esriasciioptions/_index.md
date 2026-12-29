@@ -1,23 +1,23 @@
 ---
-title: EsriAsciiOptions.EsriAsciiOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: EsriAsciiOptions नर्मत. नय उदहरण बनएं
+title: "EsriAsciiOptions.EsriAsciiOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "EsriAsciiOptions कन्स्ट्रक्टर। नया उदाहरण बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.esriascii/esriasciioptions/esriasciioptions/
 ---
 ## EsriAsciiOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public EsriAsciiOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [EsriAsciiOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
+* assembly [Aspose.GIS](../../../)
 
 

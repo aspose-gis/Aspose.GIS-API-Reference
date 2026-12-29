@@ -1,23 +1,23 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MapInfoInterchangeOptions नर्मत. नय उदहरण बनएं
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MapInfoInterchangeOptions कन्स्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
 ---
 ## MapInfoInterchangeOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public MapInfoInterchangeOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapInfoInterchangeOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

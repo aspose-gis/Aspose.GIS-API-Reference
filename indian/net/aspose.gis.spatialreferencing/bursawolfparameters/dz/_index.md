@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Dz
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BursaWolfParameters संपत्त. Dz मटर में
+title: "BursaWolfParameters.Dz"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BursaWolfParameters प्रॉपर्टी। Dz मीटर में"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/dz/
@@ -14,10 +14,10 @@ Dz मीटर में।
 public double Dz { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,40 +1,40 @@
 ---
-title: Geometry.GetBuffer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. इस ज्यमत के आसपस एक बफर क्षेत्र क गणन करत है
+title: "Geometry.GetBuffer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry विधि। इस ज्यामिति के चारों ओर एक बफ़र क्षेत्र की गणना करती है"
 type: docs
 weight: 210
 url: /hi/net/aspose.gis.geometries/geometry/getbuffer/
 ---
 ## Geometry.GetBuffer method
 
-इस ज्यामिति के आसपास एक बफर क्षेत्र की गणना करता है।
+इस ज्यामिति के चारों ओर एक बफ़र क्षेत्र गणना करता है।
 
 ```csharp
 public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| distance | Double | बफर क्षेत्र की चौड़ाई। |
-| quadrantSegments | Int32 | वक्रता के 90 डिग्री का अनुमान लगाने के लिए उपयोग किए जाने वाले खंडों की संख्या। यह संख्या जितनी बड़ी होगी, घटता का बेहतर अनुमान लगाया जाएगा। डिफ़ॉल्ट 30. है |
+| distance | Double | बफ़र क्षेत्र की चौड़ाई। |
+| quadrantSegments | Int32 | 90 डिग्री के वक्रता को अनुमानित करने के लिए उपयोग किए जाने वाले खंडों की संख्या। यह संख्या जितनी बड़ी होगी, वक्रों का अनुमान उतना ही बेहतर होगा। डिफ़ॉल्ट 30 है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक ज्यामिति जो सभी बिंदुओं का प्रतिनिधित्व करती है जो इस ज्यामिति से निर्दिष्ट दूरी के भीतर हैं। परिणाम का प्रकार या तो है[`Null`](../null/) ,[`IPolygon`](../../ipolygon/) या[`IMultiPolygon`](../../imultipolygon/) .
+एक ज्यामिति जो इस ज्यामिति से निर्दिष्ट दूरी के भीतर सभी बिंदुओं को दर्शाती है। परिणाम का प्रकार या तो [`Null`](../null/), [`IPolygon`](../../ipolygon/) या [`IMultiPolygon`](../../imultipolygon/) हो सकता है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यह ज्यामिति इस तरह से अमान्य है कि ऑपरेशन पूरा नहीं किया जा सकता है। |
-| ArgumentOutOfRangeException | चतुर्थांश खंड 0. से कम या बराबर है |
+| InvalidOperationException | यह ज्यामिति इस प्रकार अमान्य है कि ऑपरेशन पूरा नहीं किया जा सकता। |
+| ArgumentOutOfRangeException | Quadrant segments 0 या उससे कम है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

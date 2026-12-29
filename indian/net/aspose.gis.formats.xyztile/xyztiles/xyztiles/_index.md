@@ -1,28 +1,28 @@
 ---
-title: XyzTiles.XyzTiles
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: XyzTiles नर्मत. क उदहरण बनएंXyzTiles .
+title: "XyzTiles.XyzTiles"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "XyzTiles कंस्ट्रक्टर। XyzTiles का एक इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.xyztile/xyztiles/xyztiles/
 ---
 ## XyzTiles constructor
 
-का उदाहरण बनाएं[`XyzTiles`](../) .
+[`XyzTiles`](../) का एक इंस्टेंस बनाएं।
 
 ```csharp
 public XyzTiles(XyzConnection connection)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| connection | XyzConnection | एक कनेक्शन जिसमें वेब विकल्प हैं। |
+| कनेक्शन | XyzConnection | वेब विकल्पों वाला एक कनेक्शन। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTiles](../)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

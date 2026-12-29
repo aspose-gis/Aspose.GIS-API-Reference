@@ -1,23 +1,23 @@
 ---
-title: ICompoundCurve.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICompoundCurve संपत्त. में वक्रं क संख्य प्रप्त करत हैICompoundCurve .
+title: "ICompoundCurve.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICompoundCurve प्रॉपर्टी। ICompoundCurve में कर्व्स की संख्या प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/icompoundcurve/count/
 ---
 ## ICompoundCurve.Count property
 
-में वक्रों की संख्या प्राप्त करता है[`ICompoundCurve`](../) .
+[`ICompoundCurve`](../) में कर्व्स की संख्या प्राप्त करता है।
 
 ```csharp
 public int Count { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icompoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ICurve.IsClosed
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICurve संपत्त. एक वक्र बंद है य नहं यह इंगत करने वल मन प्रप्त करत है एक वक्र बंद ह जत है यद इसक प्ररंभ बंदु इसके अंत बंदु के बरबर है
+title: "ICurve.IsClosed"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICurve प्रॉपर्टी. यह दर्शाने वाला मान प्राप्त करता है कि कर्व बंद है या नहीं। एक कर्व तब बंद होता है जब उसका प्रारंभ बिंदु अंत बिंदु के बराबर हो।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/icurve/isclosed/
 ---
 ## ICurve.IsClosed property
 
-एक वक्र बंद है या नहीं यह इंगित करने वाला मान प्राप्त करता है। एक वक्र बंद हो जाता है यदि इसका प्रारंभ बिंदु इसके अंत बिंदु के बराबर है।
+वक्र बंद है या नहीं यह दर्शाने वाला मान प्राप्त करता है। वक्र तब बंद होता है जब उसका प्रारंभ बिंदु अंत बिंदु के बराबर हो।
 
 ```csharp
 public bool IsClosed { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

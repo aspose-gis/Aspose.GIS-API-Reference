@@ -1,24 +1,24 @@
 ---
-title: SimpleLine.Style
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLine संपत्त. नर्दष्ट करत है क प्रतक रेखएँ कैसे खंच जन चहए
+title: "SimpleLine.Style"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLine प्रॉपर्टी। यह निर्दिष्ट करता है कि सिम्बोल लाइनों को कैसे ड्रॉ किया जाना चाहिए"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/style/
 ---
 ## SimpleLine.Style property
 
-निर्दिष्ट करता है कि प्रतीक रेखाएँ कैसे खींची जानी चाहिए।
+प्रतीक रेखाओं को कैसे खींचा जाना चाहिए, यह निर्दिष्ट करता है।
 
 ```csharp
 public StrokeStyle Style { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

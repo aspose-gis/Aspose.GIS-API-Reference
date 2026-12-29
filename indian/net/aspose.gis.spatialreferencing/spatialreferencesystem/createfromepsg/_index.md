@@ -1,39 +1,39 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. नर्दष्ट ईपएसज कड के आधर पर एक स्थनक संदर्भ प्रणल बनएं
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। निर्दिष्ट EPSG कोड के आधार पर एक स्पैटियल रेफरेंस सिस्टम बनाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
 ---
 ## SpatialReferenceSystem.CreateFromEpsg method
 
-निर्दिष्ट ईपीएसजी कोड के आधार पर एक स्थानिक संदर्भ प्रणाली बनाएं।
+निर्दिष्ट EPSG कोड के आधार पर एक स्थानिक संदर्भ प्रणाली बनाएं।
 
 ```csharp
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| epsg | Int32 | स्थानिक संदर्भ प्रणाली का EPSG कोड। |
+| epsg | Int32 | स्पैटियल रेफरेंस सिस्टम का EPSG कोड। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-निर्दिष्ट ईपीएसजी कोड के साथ एक नई स्थानिक संदर्भ प्रणाली।
+निर्दिष्ट EPSG कोड के साथ एक नया स्पैटियल रेफरेंस सिस्टम।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | तर्क सकारात्मक नहीं है। |
+| ArgumentOutOfRangeException | आर्ग्यूमेंट सकारात्मक नहीं है। |
 | NotSupportedException | निर्दिष्ट EPSG कोड अज्ञात है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,153 +1,153 @@
 ---
-title: VectorLayer.Open
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. परत क पढ़ने के लए खलें.
+title: "VectorLayer.Open"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer विधि। लेयर को पढ़ने के लिए खोलें"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/vectorlayer/open/
 ---
 ## Open(string, FileDriver) {#open_2}
 
-परत को पढ़ने के लिए खोलें.
+लेयर को पढ़ने के लिए खोलें।
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-पढ़ने के लिए परत।
+एक केवल-पढ़ने योग्य लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-परत को पढ़ने के लिए खोलें.
+लेयर को पढ़ने के लिए खोलें।
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-पढ़ने के लिए परत।
+एक केवल-पढ़ने योग्य लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_3}
 
-परत को पढ़ने के लिए खोलें.
+लेयर को पढ़ने के लिए खोलें।
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-पढ़ने के लिए परत।
+एक केवल-पढ़ने योग्य लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-परत को पढ़ने के लिए खोलें.
+लेयर को पढ़ने के लिए खोलें।
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-पढ़ने के लिए परत।
+एक केवल-पढ़ने योग्य लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,44 +1,44 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Dataset तरक. पढ़ने के लए नर्दष्ट सूचकंक पर परत खलत है
+title: "Dataset.OpenLayerAt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Dataset मेथड। निर्दिष्ट इंडेक्स पर लेयर को पढ़ने के लिए खोलता है"
 type: docs
-weight: 120
+weight: 140
 url: /hi/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-पढ़ने के लिए निर्दिष्ट सूचकांक पर परत खोलता है।
+निर्दिष्ट इंडेक्स पर लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | खोलने के लिए परत का सूचकांक। |
-| options | DriverOptions | खुले विकल्प। |
+| index | Int32 | खोलने के लिए लेयर का इंडेक्स। |
+| विकल्प | DriverOptions | खोलने के विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-परत पढ़ने के लिए खुल गई।
+पढ़ने के लिए खोला गया लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | इस डेटासेट के लिए विकल्प ऑब्जेक्ट का प्रकार गलत है। |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है |
-| ArgumentException | इस डेटासेट के लिए विकल्प ऑब्जेक्ट का प्रकार गलत है। |
-| [GisException](../../gisexception/) | परत से सुविधा पढ़ने में त्रुटि. |
+| ArgumentException | Options object इस डेटासेट के लिए गलत प्रकार का है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है |
+| ArgumentException | Options object इस डेटासेट के लिए गलत प्रकार का है। |
+| [GisException](../../gisexception/) | लेयर से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* नाम स्थान [Aspose.Gis](../../dataset/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

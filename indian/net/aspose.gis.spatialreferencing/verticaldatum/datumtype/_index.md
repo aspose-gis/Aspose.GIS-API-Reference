@@ -1,23 +1,23 @@
 ---
-title: VerticalDatum.DatumType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VerticalDatum संपत्त. एक पूर्णंक संख्य ज इस्तेमल क गई वध क दर्शत है
+title: "VerticalDatum.DatumType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VerticalDatum प्रॉपर्टी। उपयोग की गई विधि को दर्शाने वाला पूर्णांक संख्या।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/verticaldatum/datumtype/
 ---
 ## VerticalDatum.DatumType property
 
-एक पूर्णांक संख्या, जो इस्तेमाल की गई विधि को दर्शाती है।
+एक पूर्णांक संख्या, जो उपयोग की गई विधि को दर्शाती है।
 
 ```csharp
 public int DatumType { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VerticalDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

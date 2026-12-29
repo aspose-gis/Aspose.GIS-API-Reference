@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityUniqueIdentifier
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Identifier संपत्त. एक के भतर कस वस्तु क प्रतनधत्व करने क एक अनूठ तरकAuthorityName .
+title: "Identifier.AuthorityUniqueIdentifier"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Identifier प्रॉपर्टी। AuthorityName के भीतर एक ऑब्जेक्ट को दर्शाने का एक अनूठा तरीका।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.spatialreferencing/identifier/authorityuniqueidentifier/
 ---
 ## Identifier.AuthorityUniqueIdentifier property
 
-एक के भीतर किसी वस्तु का प्रतिनिधित्व करने का एक अनूठा तरीका[`AuthorityName`](../authorityname/) .
+एक अद्वितीय तरीका एक वस्तु को एक [`AuthorityName`](../authorityname/) के भीतर प्रदर्शित करने का।
 
 ```csharp
 public string AuthorityUniqueIdentifier { get; }
 ```
 
-### उदाहरण
+## उदाहरण
 
 4326
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../identifier/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

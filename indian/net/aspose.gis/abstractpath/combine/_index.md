@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Combine
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. इसे जड़त हैAbstractPath नर्दष्ट पथ घटकं के सथ.
+title: "AbstractPath.Combine"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। इस AbstractPath को निर्दिष्ट पाथ कॉम्पोनेन्ट्स के साथ मिलाता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-इसे जोड़ता है[`AbstractPath`](../) निर्दिष्ट पथ घटकों के साथ.
+इस [`AbstractPath`](../) को निर्दिष्ट पाथ कॉम्पोनेन्ट्स के साथ मिलाता है।
 
 ```csharp
 public virtual AbstractPath Combine(string location)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| location | String | इसमें जोड़ने के लिए एक पथ घटक[`AbstractPath`](../). |
+| location | String | इस [`AbstractPath`](../) में जोड़ने के लिए एक पाथ कॉम्पोनेन्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक नया[`AbstractPath`](../) ए की ओर इशारा करते हुए[`Location`](../location/) यह इसके स्थानों का एक संयोजन है[`AbstractPath`](../)and तर्क.
+एक नया [`AbstractPath`](../) जो एक [`Location`](../location/) की ओर इशारा करता है, जो इस [`AbstractPath`](../) और आर्ग्यूमेंट के लोकेशन्स के संयोजन से बनता है।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-आमतौर पर इस विधि को उत्तराधिकारी द्वारा ओवरराइड नहीं किया जाना चाहिए। डिफ़ॉल्ट कार्यान्वयन इसे जोड़ता है[`Location`](../location/) तर्क के साथ और कॉल करता है[`WithLocation`](../withlocation/) विधि एक तर्क के रूप में समेकित स्ट्रिंग के साथ। संयोजन परिणाम निम्नलिखित तरीके से परिभाषित किया गया है:  यदि तर्क के साथ शुरू होता है[`Separator`](../separator/), संयोजन परिणाम तर्क के बराबर है; नहीं तो अगर[`Location`](../location/) के साथ समाप्त होता है[`Separator`](../separator/) , संयोजन परिणाम के बराबर है` +`; अन्यथा, परिणाम के बराबर है` + +`
+आमतौर पर इस मेथड को एक इनहेरिटर द्वारा ओवरराइड नहीं किया जाना चाहिए। डिफ़ॉल्ट इम्प्लीमेंटेशन इस [`Location`](../location/) को आर्ग्यूमेंट के साथ जोड़ता है और संयोजित स्ट्रिंग को आर्ग्यूमेंट के रूप में लेकर [`WithLocation`](../withlocation/) मेथड को कॉल करता है। संयोजन परिणाम निम्न प्रकार परिभाषित है: यदि आर्ग्यूमेंट [`Separator`](../separator/) से शुरू होता है, तो संयोजन परिणाम आर्ग्यूमेंट के बराबर होता है; अन्यथा, यदि [`Location`](../location/) [`Separator`](../separator/) पर समाप्त होता है, तो संयोजन परिणाम ` + ` के बराबर होता है; अन्यथा, परिणाम ` + + ` के बराबर होता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

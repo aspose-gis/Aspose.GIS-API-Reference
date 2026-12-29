@@ -1,28 +1,28 @@
 ---
-title: LineString.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineString तरक. इस उदहरण क क्लन करत है
+title: "LineString.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineString method. इस इंस्टेंस की क्लोन बनाता है"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.geometries/linestring/clone/
 ---
 ## LineString.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का क्लोन
+इस इंस्टेंस की क्लोन
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../../geometry/)
 * class [LineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

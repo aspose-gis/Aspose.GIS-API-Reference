@@ -1,7 +1,7 @@
 ---
-title: KmlPolygonStyle.KmlPolygonStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlPolygonStyle नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "KmlPolygonStyle.KmlPolygonStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlPolygonStyle कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/kmlpolygonstyle/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/kmlpolygonstyle/
 public KmlPolygonStyle()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlPolygonStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection संपत्त. इस संग्रह में ज्यमत क संख्य प्रप्त करत है
+title: "GeometryCollection.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection प्रॉपर्टी। इस संग्रह में ज्यामितियों की संख्या प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/geometrycollection/count/
 ---
 ## GeometryCollection.Count property
 
-इस संग्रह में ज्यामिति की संख्या प्राप्त करता है।
+इस संग्रह में ज्यामितियों की संख्या प्राप्त करता है।
 
 ```csharp
 public int Count { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-गणना अगर ज्यामिति.
+ज्यामितियों की गिनती।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: BandColor.BandColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BandColor नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "BandColor.BandColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BandColor कंस्ट्रक्टर। BandColor क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/bandcolor/
 ---
 ## BandColor constructor
 
-डिफ़ॉल्ट कंस्ट्रक्टर।
+[`BandColor`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public BandColor()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BandColor](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

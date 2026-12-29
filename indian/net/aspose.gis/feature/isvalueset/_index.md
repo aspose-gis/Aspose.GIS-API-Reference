@@ -1,39 +1,39 @@
 ---
-title: Feature.IsValueSet
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. जंचत है क क्य वशेषत मन इस सुवध में सेट है
+title: "Feature.IsValueSet"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। जांचता है कि इस फीचर में विशेषता का मान सेट है या नहीं।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-जांचता है कि क्या विशेषता मान इस सुविधा में सेट है।
+जाँचता है कि इस फीचर में गुण का मान सेट है या नहीं।
 
 ```csharp
 public bool IsValueSet(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | attributeName | String | विशेषता का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true`यदि निर्दिष्ट विशेषता के लिए मान सेट है; अन्यथा,`false` .
+`true` यदि निर्दिष्ट विशेषता का मान सेट है; अन्यथा `false`।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| ArgumentNullException | विशेषता का नाम है`null`. |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

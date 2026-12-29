@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry संपत्त. ज्यमत क प्रकर प्रप्त करत है
+title: "IGeometry.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry प्रॉपर्टी। प्राप्त करता है ज्यामिति का प्रकार"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/igeometry/geometrytype/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/igeometry/geometrytype/
 public GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../geometrytype/)
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

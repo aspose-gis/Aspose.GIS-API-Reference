@@ -1,23 +1,23 @@
 ---
-title: MultiLineString.MultiLineString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiLineString नर्मत. क एक नय उदहरण प्ररंभ करत हैMultiLineString वर्ग.
+title: "MultiLineString.MultiLineString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiLineString कन्स्ट्रक्टर। MultiLineString क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/multilinestring/multilinestring/
 ---
 ## MultiLineString constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`MultiLineString`](../) वर्ग.
+[`MultiLineString`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public MultiLineString()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiLineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multilinestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

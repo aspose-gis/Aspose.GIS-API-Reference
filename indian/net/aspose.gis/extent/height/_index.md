@@ -1,23 +1,23 @@
 ---
-title: Extent.Height
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent संपत्त. हद क ऊंचई
+title: "Extent.Height"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent प्रॉपर्टी। विस्तार की ऊँचाई"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/extent/height/
 ---
 ## Extent.Height property
 
-हद की ऊंचाई।
+Extent की ऊँचाई।
 
 ```csharp
 public double Height { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

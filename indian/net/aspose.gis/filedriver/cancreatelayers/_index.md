@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanCreateLayers
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileDriver संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यह ड्रइवर सदश परतें बन सकत है.
+title: "FileDriver.CanCreateLayers"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileDriver प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर वेक्टर लेयर्स बना सकता है या नहीं"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/filedriver/cancreatelayers/
 ---
 ## FileDriver.CanCreateLayers property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यह ड्राइवर सदिश परतें बना सकता है.
+एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर वेक्टर लेयर बना सकता है या नहीं।
 
 ```csharp
 public abstract bool CanCreateLayers { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` , यदि यह ड्राइवर सदिश परतें बना सकता है; अन्यथा,`false` .
+`true`, यदि यह ड्राइवर वेक्टर लेयर्स बना सकता है; अन्यथा, `false`.
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

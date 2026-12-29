@@ -1,14 +1,14 @@
 ---
-title: LineString.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineString संपत्त. ह जत है य सेट करत हैIPoint नर्दष्ट सूचकंक पर
+title: "LineString.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineString property. निर्दिष्ट इंडेक्स पर IPoint को प्राप्त करता है या सेट करता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.geometries/linestring/item/
 ---
 ## LineString indexer
 
-हो जाता है या सेट करता है[`IPoint`](../../ipoint/) निर्दिष्ट सूचकांक पर।
+निर्दिष्ट इंडेक्स पर [`IPoint`](../../ipoint/) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public IPoint this[int index] { get; set; }
@@ -16,26 +16,26 @@ public IPoint this[int index] { get; set; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | अनुक्रमणिका। |
+| index | इंडेक्स। |
 
-### संपत्ति मूल्य
+### Property Value
 
-द[`IPoint`](../../ipoint/) .
+यह [`IPoint`](../../ipoint/)।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
-| ArgumentNullException | मूल्य है`null`. |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
+| ArgumentNullException | मान `null` है। |
 | ArgumentException | बिंदु खाली है। |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) इस ज्यामिति की और[`SpatialReferenceSystem`](../spatialreferencesystem/) तर्क दोनों नहीं हैं`null` और एक दूसरे के बराबर नहीं हैं। |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) इस ज्यामिति का और [`SpatialReferenceSystem`](../spatialreferencesystem/) तर्क का दोनों `null` नहीं हैं और एक दूसरे के बराबर नहीं हैं।` |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

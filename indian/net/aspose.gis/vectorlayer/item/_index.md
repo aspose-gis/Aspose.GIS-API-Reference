@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer संपत्त. ह जत हैFeature नर्दष्ट सूचकंक पर
+title: "VectorLayer.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer प्रॉपर्टी। निर्दिष्ट इंडेक्स पर फीचर प्राप्त करता है"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-हो जाता है[`Feature`](../../feature/) निर्दिष्ट सूचकांक पर।
+निर्दिष्ट इंडेक्स पर [`Feature`](../../feature/) प्राप्त करता है।
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,26 +16,26 @@ public virtual Feature this[int index] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | सुविधा का सूचकांक। |
+| index | फ़ीचर का सूचकांक। |
 
-### संपत्ति मूल्य
+### Property Value
 
-द[`Feature`](../../feature/) .
+यह [`Feature`](../../feature/)।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यदि परत केवल लिखने के लिए खोली जाती है तो फेंक दिया जाता है। |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| InvalidOperationException | यदि लेयर केवल-लिखने के लिए खोला गया हो तो यह फेंका जाता है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

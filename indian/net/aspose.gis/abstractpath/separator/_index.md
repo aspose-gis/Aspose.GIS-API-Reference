@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath संपत्त. के नर्देशक स्तरं क अलग करने के लए उपयग कय जने वल वभजक वर्ण प्रप्त करत हैLocation डर
+title: "AbstractPath.Separator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath प्रॉपर्टी। लोकेशन स्ट्रिंग के डायरेक्टरी स्तरों को अलग करने के लिए उपयोग किए जाने वाले सेपरेटर कैरेक्टर को प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-के निर्देशिका स्तरों को अलग करने के लिए उपयोग किया जाने वाला विभाजक वर्ण प्राप्त करता है[`Location`](../location/) डोरी।
+[`Location`](../location/) स्ट्रिंग के निर्देशिका स्तरों को अलग करने के लिए उपयोग किए जाने वाले विभाजक अक्षर को प्राप्त करता है।
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-के निर्देशिका स्तर को अलग करने के लिए उपयोग किया जाने वाला विभाजक वर्ण[`Location`](../location/) डोरी।
+एक सेपरेटर कैरेक्टर जो [`Location`](../location/) स्ट्रिंग के डायरेक्टरी स्तरों को अलग करने के लिए उपयोग होता है।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-आम तौर पर यह फ़ॉरवर्ड '/' या बैकवर्ड स्लैश '\\' के बराबर होता है।
+आमतौर पर यह फॉरवर्ड '/' या बैकवर्ड स्लैश '\\' के बराबर होता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

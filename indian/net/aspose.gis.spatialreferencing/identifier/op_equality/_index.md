@@ -1,32 +1,32 @@
 ---
-title: Identifier.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Identifier तरक. ऑपरेटर लगू करत है .
+title: "Identifier.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Identifier मेथड। ऑपरेटर को लागू करता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/identifier/op_equality/
 ---
 ## Identifier Equality operator
 
-ऑपरेटर लागू करता है ==.
+ऑपरेटर == को लागू करता है।
 
 ```csharp
 public static bool operator ==(Identifier a, Identifier b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | Identifier | ए उदाहरण। |
-| b | Identifier | बी उदाहरण। |
+| a | पहचानकर्ता | A इंस्टेंस। |
+| b | पहचानकर्ता | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../identifier/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

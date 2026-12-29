@@ -1,7 +1,7 @@
 ---
-title: BandColor.Max
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BandColor संपत्त. अधकतम मन नर्दष्ट करत है
+title: "BandColor.Max"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BandColor प्रॉपर्टी। अधिकतम मान निर्दिष्ट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/max/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/max/
 public double Max { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BandColor](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

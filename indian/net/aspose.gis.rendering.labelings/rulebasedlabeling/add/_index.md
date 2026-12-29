@@ -1,31 +1,31 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedLabeling तरक. नय जड़त हैLabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedLabeling मेथड। जोड़ता है नया LabelingRule"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-नया जोड़ता है[`LabelingRule`](../../labelingrule/) .
+नया जोड़ता है [`LabelingRule`](../../labelingrule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| filter | Func`2 | यह निर्धारित करता है कि किसी सुविधा पर लेबलिंग कब लागू की जानी चाहिए। |
-| labeling | Labeling | किसी सुविधा पर लागू करने के लिए लेबलिंग कब*filter* सच हो जाता है। |
+| फ़िल्टर | Func`2 | निर्धारित करता है कब लेबलिंग लागू होनी चाहिए एक फीचर पर। |
+| लेबलिंग | लेबलिंग | लेबलिंग लागू करने के लिए एक फीचर पर जब *filter* `true` लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,21 +37,21 @@ public void Add(Func<Feature, bool> filter, Labeling labeling)
 public void Add(LabelingRule rule)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| rule | LabelingRule | जोड़ने का नियम। |
+| नियम | LabelingRule | जोड़ने के लिए नियम। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

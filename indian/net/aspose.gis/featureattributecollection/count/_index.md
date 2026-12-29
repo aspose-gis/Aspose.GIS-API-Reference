@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttributeCollection संपत्त. एट्रब्यूट्स क संख्य प्रप्त करत हैFeature .
+title: "FeatureAttributeCollection.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttributeCollection प्रॉपर्टी। एक फ़ीचर में विशेषताओं की संख्या प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-एट्रिब्यूट्स की संख्या प्राप्त करता है[`Feature`](../../feature/) .
+[`Feature`](../../feature/) में विशेषताओं की संख्या प्राप्त करता है।
 
 ```csharp
 public int Count { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-एट्रिब्यूट्स की संख्या a[`Feature`](../../feature/) .
+[`Feature`](../../feature/) में विशेषताओं की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileDriver तरक. डेटसेट खलत है
+title: "FileDriver.OpenDataset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileDriver मेथड। डेटासेट खोलता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/filedriver/opendataset/
@@ -14,29 +14,29 @@ url: /hi/net/aspose.gis/filedriver/opendataset/
 public Dataset OpenDataset(string path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | डेटासेट का पथ। |
+| पाथ | String | डेटासेट का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentNullException | पाथ `null` है। |
 | [GisException](../../gisexception/) | डेटासेट पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,30 +48,30 @@ public Dataset OpenDataset(string path)
 public Dataset OpenDataset(AbstractPath path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | डेटासेट का पथ। |
+| पाथ | AbstractPath | डेटासेट का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentNullException | पाथ `null` है। |
 | [GisException](../../gisexception/) | डेटासेट पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,32 +83,32 @@ public Dataset OpenDataset(AbstractPath path)
 public Dataset OpenDataset(string path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | डेटासेट का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | डेटासेट का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
 | [GisException](../../gisexception/) | डेटासेट पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,32 +120,32 @@ public Dataset OpenDataset(string path, DriverOptions options)
 public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | डेटासेट का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | डेटासेट का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
 | [GisException](../../gisexception/) | डेटासेट पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

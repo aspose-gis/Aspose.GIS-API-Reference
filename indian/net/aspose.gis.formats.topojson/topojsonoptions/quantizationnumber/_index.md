@@ -1,14 +1,14 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonOptions संपत्त. आउटपुट TopoJSON. में नर्देशंक और डेल्टएनकड आर्क्स क परमणत करने के लए उपयग करने के लए परमणकरण संख्य नर्दष्ट करत है
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonOptions प्रॉपर्टी। आउटपुट TopoJSON में निर्देशांक को क्वांटाइज़ करने और आर्क्स को डेल्टा-एन्कोड करने के लिए उपयोग किए जाने वाले क्वांटाइज़ेशन नंबर को निर्दिष्ट करती है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-आउटपुट TopoJSON. में निर्देशांक और डेल्टा-एनकोड आर्क्स को परिमाणित करने के लिए उपयोग करने के लिए परिमाणीकरण संख्या निर्दिष्ट करता है
+आउटपुट TopoJSON में निर्देशांक को क्वांटाइज़ करने और आर्क्स को डेल्टा-एन्कोड करने के लिए उपयोग किए जाने वाले क्वांटाइज़ेशन संख्या को निर्दिष्ट करता है।
 
 ```csharp
 public int? QuantizationNumber { get; set; }
@@ -16,18 +16,18 @@ public int? QuantizationNumber { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | तर्क दो से कम है. |
+| ArgumentOutOfRangeException | आर्ग्युमेंट दो से कम है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह लेखन विकल्प है - यह पढ़ने को प्रभावित नहीं करता है। यह विकल्प पारस्परिक रूप से विशिष्ट है[`Transform`](../transform/) - इन दो विकल्पों में से केवल एक ही नहीं हो सकता`null` . यदि यह नहीं है`null` - आउटपुट TopoJSON निर्देशांक परिमाणित हैं और चाप निर्दिष्ट परिमाणीकरण संख्या के साथ डेल्टा-एन्कोडेड हैं। परिमाणीकरण संख्या परिणामी परिमाणित निर्देशांकों में प्रति आयाम व्यक्त करने योग्य मानों की अधिकतम संख्या निर्धारित करती है; आम तौर पर दस की शक्ति चुनी जाती है। इसके लिए डिफ़ॉल्ट`null` .
+यह लिखने का विकल्प है - यह पढ़ने को प्रभावित नहीं करता। यह विकल्प [`Transform`](../transform/) के साथ परस्पर अनन्य है - इन दो विकल्पों में से केवल एक `null` नहीं हो सकता। यदि यह `null` नहीं है - आउटपुट TopoJSON निर्देशांक निर्दिष्ट क्वांटाइज़ेशन नंबर के साथ क्वांटाइज़ किए जाते हैं और आर्क्स डेल्टा-एन्कोड होते हैं। क्वांटाइज़ेशन नंबर परिणामस्वरूप क्वांटाइज़्ड निर्देशांक में प्रत्येक आयाम के लिए अभिव्यक्त योग्य मानों की अधिकतम संख्या निर्धारित करता है; सामान्यतः दस की शक्ति चुनी जाती है। डिफ़ॉल्ट `null` है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

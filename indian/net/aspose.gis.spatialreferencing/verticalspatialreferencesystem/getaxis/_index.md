@@ -1,38 +1,38 @@
 ---
-title: VerticalSpatialReferenceSystem.GetAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VerticalSpatialReferenceSystem तरक. प्रप्त करेंAxis ज आयम क वर्णन करत है
+title: "VerticalSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VerticalSpatialReferenceSystem मेथड। आयाम का वर्णन करने वाला Axis प्राप्त करें"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getaxis/
 ---
 ## VerticalSpatialReferenceSystem.GetAxis method
 
-प्राप्त करें[`Axis`](../../axis/) जो आयाम का वर्णन करता है।
+आयाम का वर्णन करने वाला [`Axis`](../../axis/) प्राप्त करें।
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| dimension | Int32 | आयाम की संख्या। |
+| आयाम | Int32 | आयाम की संख्या। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक्सिस जो आयाम का वर्णन करता है।
+आयाम का वर्णन करने वाला Axis।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0 से कम या इससे अधिक या इसके बराबर है[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *आयाम* 0 से कम या [`DimensionsCount`](../dimensionscount/) के बराबर या अधिक है |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../../axis/)
 * class [VerticalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

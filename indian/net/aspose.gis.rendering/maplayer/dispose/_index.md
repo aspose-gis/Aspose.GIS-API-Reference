@@ -1,23 +1,23 @@
 ---
-title: MapLayer.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MapLayer तरक. संसधनं क नपटन करत है
+title: "MapLayer.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MapLayer मेथड। संसाधनों को डिस्पोज़ करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering/maplayer/dispose/
 ---
 ## MapLayer.Dispose method
 
-संसाधनों का निपटान करता है।
+संसाधनों को मुक्त करता है।
 
 ```csharp
 public abstract void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../maplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

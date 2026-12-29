@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnWkt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CsvOptions संपत्त. कलम क नम प्रप्त य सेट करत है जसमें ज्यमत क प्रतनधत्व करने के लए प्रसद्ध पठ हत है डफ़ल्ट हैnull .
+title: "CsvOptions.ColumnWkt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CsvOptions property. कॉलम का वह नाम प्राप्त या सेट करता है जिसमें ज्योमेट्री को दर्शाने के लिए WellKnown Text होता है। डिफ़ॉल्ट null है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.csv/csvoptions/columnwkt/
 ---
 ## CsvOptions.ColumnWkt property
 
-कॉलम का नाम प्राप्त या सेट करता है जिसमें ज्यामिति का प्रतिनिधित्व करने के लिए प्रसिद्ध पाठ होता है। डिफ़ॉल्ट है`null` .
+ज्यामिति को दर्शाने के लिए Well-Known Text रखने वाले कॉलम का नाम प्राप्त करता है या सेट करता है। डिफ़ॉल्ट `null` है।
 
 ```csharp
 public string ColumnWkt { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि स्तंभ मान है`null` या`empty string` जाने-पहचाने टेक्स्ट पर आधारित ज्यामिति नहीं बनाई जाएगी.
+यदि कॉलम मान `null` या `empty string` है तो Well-Known Text पर आधारित ज्योमेट्री नहीं बनाई जाएगी।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CsvOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

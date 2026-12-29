@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsSingle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. लटत है क क्य यह SRS संगल है द SRS क मलन नहं.
+title: "SpatialReferenceSystem.IsSingle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। यह लौटाता है कि यह SRS एकल है या दो SRS के संघ नहीं है।"
 type: docs
 weight: 140
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/issingle/
 ---
 ## SpatialReferenceSystem.IsSingle property
 
-लौटाता है कि क्या यह SRS सिंगल है (दो SRS का मिलन नहीं).
+यह बताता है कि यह SRS एकल है (दो SRS का संघ नहीं)।
 
 ```csharp
 public bool IsSingle { get; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-WKT में यह COMPD_CS. को छोड़कर कोई भी समन्वय प्रणाली है
+WKT में यह कोई भी कोऑर्डिनेट सिस्टम है, सिवाय COMPD_CS के।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

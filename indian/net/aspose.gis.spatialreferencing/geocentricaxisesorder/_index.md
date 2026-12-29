@@ -1,14 +1,14 @@
 ---
-title: Enum GeocentricAxisesOrder
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder एनुम. भूकेंद्रय SRS में अक्षं के क्रम क प्रतनधत्व करत है.
+title: "एनम GeocentricAxisesOrder"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder enum. जियोसेंट्रिक SRS में अक्षों का क्रम दर्शाता है"
 type: docs
-weight: 2080
+weight: 4530
 url: /hi/net/aspose.gis.spatialreferencing/geocentricaxisesorder/
 ---
 ## GeocentricAxisesOrder enumeration
 
-भूकेंद्रीय SRS में अक्षों के क्रम का प्रतिनिधित्व करता है.
+Geocentric SRS में अक्षों के क्रम को दर्शाता है।
 
 ```csharp
 public enum GeocentricAxisesOrder
@@ -16,19 +16,19 @@ public enum GeocentricAxisesOrder
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Invalid | `-1` | भूकेंद्रित SRS अमान्य है और अक्षों का क्रम निर्धारित नहीं किया जा सकता है। |
-| XYZ | `0` | आदेश एक्स, वाई, जेड है। |
-| XZY | `1` | आदेश एक्स, जेड, वाई है। |
-| YXZ | `2` | आदेश Y, X, Z है। |
-| YZX | `3` | आदेश Y, Z, X है। |
-| ZXY | `4` | आदेश Z, X, Y है। |
-| ZYX | `5` | आदेश Z, Y, X है। |
+| Invalid | `-1` | जियोसेंट्रिक SRS अमान्य है और अक्षों का क्रम निर्धारित नहीं किया जा सकता। |
+| XYZ | `0` | क्रम X, Y, Z है। |
+| XZY | `1` | क्रम X, Z, Y है। |
+| YXZ | `2` | क्रम Y, X, Z है। |
+| YZX | `3` | क्रम Y, Z, X है। |
+| ZXY | `4` | क्रम Z, X, Y है। |
+| ZYX | `5` | क्रम Z, Y, X है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

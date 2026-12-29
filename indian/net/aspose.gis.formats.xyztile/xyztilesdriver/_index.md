@@ -1,14 +1,14 @@
 ---
-title: Class XyzTilesDriver
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver कक्ष. XYZ टइल वले वेब मैप्स के लए एक ड्रइवर
+title: "क्लास XyzTilesDriver"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver क्लास। XYZ टाइल्ड वेब मानचित्रों के लिए एक ड्राइवर"
 type: docs
-weight: 750
+weight: 2420
 url: /hi/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-XYZ टाइल वाले वेब मैप्स के लिए एक ड्राइवर।
+XYZ टाइल्ड वेब मैप्स के लिए एक ड्राइवर।
 
 ```csharp
 public class XyzTilesDriver : Driver
@@ -20,16 +20,16 @@ public class XyzTilesDriver : Driver
 | --- | --- |
 | [XyzTilesDriver](xyztilesdriver/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | टाइल्स सेट को खोलता है। |
+| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | टाइल सेट को खोलता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Driver](../../aspose.gis/driver/)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

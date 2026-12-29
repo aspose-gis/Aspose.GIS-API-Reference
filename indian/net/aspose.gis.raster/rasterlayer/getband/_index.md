@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetBand
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterLayer तरक. नर्दष्ट इंडेक्स द्वर एक बैंड प्रप्त करत है
+title: "RasterLayer.GetBand"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterLayer मेथड। निर्दिष्ट इंडेक्स द्वारा एक बैंड प्राप्त करता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis.raster/rasterlayer/getband/
@@ -14,23 +14,23 @@ url: /hi/net/aspose.gis.raster/rasterlayer/getband/
 public abstract IRasterBand GetBand(int index = 0)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | बैंड नंबर 0 से शुरू होते हैं और निर्दिष्ट नहीं होने पर बैंड को 0 माना जाता है। |
+| index | Int32 | बैंड नंबर 0 से शुरू होते हैं और यदि निर्दिष्ट नहीं किया गया तो बैंड को 0 माना जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-रास्टर बैंड के बारे में मूल मेटा डेटा लौटाता है।
+एक रास्टर बैंड के बारे में मूल मेटा डेटा लौटाता है।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि रास्टर में कोई बैंड नहीं है तो एक एरर फेंका जाता है।
+यदि रास्टर में कोई बैंड नहीं है तो एक त्रुटि उत्पन्न की जाती है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

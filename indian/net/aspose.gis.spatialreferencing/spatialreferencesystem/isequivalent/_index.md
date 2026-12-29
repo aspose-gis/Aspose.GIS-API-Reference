@@ -1,56 +1,56 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. पत लगत है क क्य यह एसआरएस अन्य एसआरएस के बरबर है .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। पता करता है कि यह SRS अन्य SRS के बराबर है या नहीं।"
 type: docs
 weight: 220
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-पता लगाता है कि क्या यह एसआरएस अन्य एसआरएस के बराबर है। .
+पता करता है कि यह SRS अन्य SRS के बराबर है या नहीं।
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | अन्य एसआरएस। |
+| अन्य | SpatialReferenceSystem | अन्य SRS। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूल वैल्यू, यह दर्शाता है कि क्या यह एसआरएस अन्य एसआरएस के बराबर है।
+bool मान, जो यह दर्शाता है कि यह SRS अन्य SRS के बराबर है या नहीं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-निर्धारित करता है कि क्या दो SRS समतुल्य हैं। समतुल्य SRS के समान निर्देशांक पृथ्वी पर समान स्थान से मेल खाते हैं। समतुल्य SRS के कुछ पैरामीटर भिन्न हो सकते हैं, उदाहरण के लिए[`Name`](../../identifiableobject/name/) .
+निर्धारित करता है कि दो SRS बराबर हैं या नहीं। बराबर SRS के समान निर्देशांक पृथ्वी पर एक ही स्थान से मेल खाते हैं। बराबर SRS के कुछ पैरामीटर अलग हो सकते हैं, उदाहरण के लिए [`Name`](../../identifiableobject/name/)।
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| srs1 | SpatialReferenceSystem | पहला एसआरएस। |
-| srs2 | SpatialReferenceSystem | दूसरा एसआरएस। |
+| srs1 | SpatialReferenceSystem | पहला SRS। |
+| srs2 | SpatialReferenceSystem | दूसरा SRS। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूल वैल्यू, यह दर्शाता है कि क्या दो एसआरएस समकक्ष हैं।
+bool मान, जो दर्शाता है कि दो SRS बराबर हैं या नहीं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions कक्ष. उन बंदुओं क हटने के वकल्प ज एक दूसरे के बहुत करब हैं
+title: "क्लास NearPointsCleanerOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.NearPointsCleanerOptions क्लास। उन बिंदुओं को हटाने के विकल्प जो एक-दूसरे के बहुत निकट हों।"
 type: docs
-weight: 830
+weight: 2590
 url: /hi/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
 
-उन बिंदुओं को हटाने के विकल्प जो एक दूसरे के बहुत करीब हैं।
+एक-दूसरे के बहुत निकट बिंदुओं को हटाने के विकल्प.
 
 ```csharp
 public class NearPointsCleanerOptions
@@ -18,24 +18,24 @@ public class NearPointsCleanerOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | डिफ़ॉल्ट रूप से init फ़ील्ड्स के साथ एक उदाहरण बनाएँ। |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | इंस्टेंस की कॉपी बनाएं`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं। |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | `NearPointsCleanerOptions` इंस्टेंस की कॉपी बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | जांच के लिए पैरामीटर दूसरे बिंदु के निकट बिंदु है। डिफ़ॉल्ट मान 0. है |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | जाँच के लिए पैरामीटर यह है कि बिंदु दूसरे बिंदु के निकट है या नहीं। डिफ़ॉल्ट मान 0 है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | वस्तु की प्रतिलिपि बनाएँ। |
+| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | ऑब्जेक्ट की कॉपी बनाएं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

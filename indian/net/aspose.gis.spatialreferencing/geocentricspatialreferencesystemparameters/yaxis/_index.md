@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.YAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters संपत्त. भूकेंद्रत SRS क अक्ष ज Y आयम क वर्णन करत है अक्ष ज भूमध्यरेखय तल पर X अक्ष के बईं ओर य दईं ओर इंगत करत है अक्ष के सथ डफ़ल्टEast दश.
+title: "GeocentricSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystemParameters प्रॉपर्टी। जियोसेंट्रिक SRS की वह धुरी जो Y आयाम धुरी को वर्णित करती है और विषुवत प्लेन पर X धुरी के बाएँ या दाएँ की ओर संकेत करती है। डिफ़ॉल्ट रूप से पूर्व दिशा वाली धुरी होती है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/yaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.YAxis property
 
-भूकेंद्रित SRS का अक्ष जो 'Y' आयाम का वर्णन करता है (अक्ष जो भूमध्यरेखीय तल पर X अक्ष के बाईं ओर या दाईं ओर इंगित करता है)। अक्ष के साथ डिफ़ॉल्टEast दिशा.
+जियोसेंट्रिक SRS का वह अक्ष जो 'Y' आयाम को दर्शाता है (अक्ष जो विषुव रेखा पर X अक्ष के बाएँ या दाएँ ओर संकेत करता है)। डिफ़ॉल्ट रूप से पूर्व दिशा वाला अक्ष।
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis YAxis { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | अक्ष दिशा नहीं हैWest याEast . |
+| ArgumentException | धुरी की दिशा पश्चिम या पूर्व नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

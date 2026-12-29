@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.Description
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonOptions संपत्त. सुवध संग्रह स्तर पर ववरण परत नर्मण के लए
+title: "GeoJsonOptions.Description"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonOptions प्रॉपर्टी। लेयर निर्माण के लिए फीचर कलेक्शन स्तर पर विवरण"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.formats.geojson/geojsonoptions/description/
 ---
 ## GeoJsonOptions.Description property
 
-सुविधा संग्रह स्तर पर विवरण (परत निर्माण के लिए)
+लेयर निर्माण के लिए फीचर कलेक्शन स्तर पर विवरण
 
 ```csharp
 public string Description { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

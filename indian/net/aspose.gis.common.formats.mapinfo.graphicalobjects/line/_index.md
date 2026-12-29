@@ -1,0 +1,46 @@
+---
+title: "वर्ग Line"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Line वर्ग।"
+type: docs
+weight: 610
+url: /hi/net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
+---
+## Line class
+
+```csharp
+public class Line : GraphicalObject, IEquatable<Line>
+```
+
+## कंस्ट्रक्टर्स
+
+| नाम | विवरण |
+| --- | --- |
+| [Line](line/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+
+## गुण
+
+| नाम | विवरण |
+| --- | --- |
+| [End](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/end/) { get; set; } |  |
+| override [GraphicalObjectType](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/graphicalobjecttype/) { get; } |  |
+| [Pen](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/pen/) { get; set; } |  |
+| [Start](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/start/) { get; set; } |  |
+
+## विधियाँ
+
+| नाम | विवरण |
+| --- | --- |
+| [Equals](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/equals/#equals)(Line) |  |
+| override [Equals](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/equals/#equals_1)(object) |  |
+| override [GetHashCode](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/gethashcode/)() |  |
+| [operator ==](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/op_equality/) |  |
+| [operator !=](../../aspose.gis.common.formats.mapinfo.graphicalobjects/line/op_inequality/) |  |
+
+### साथ ही देखें
+
+* class [GraphicalObject](../graphicalobject/)
+* namespace [Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects](../../aspose.gis.common.formats.mapinfo.graphicalobjects/)
+* assembly [Aspose.GIS](../../)
+
+

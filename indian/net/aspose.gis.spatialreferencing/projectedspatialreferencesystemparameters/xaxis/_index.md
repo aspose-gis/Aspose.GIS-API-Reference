@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters संपत्त. एक्सस ज एक्स क्षैतज आयम क वर्णन करत है पूर्व दश के सथ अक्ष के लए चूक
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters प्रॉपर्टी। वह अक्ष जो X क्षैतिज आयाम को वर्णित करता है। डिफ़ॉल्ट रूप से पूर्व दिशा वाला अक्ष होता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-एक्सिस जो एक्स (क्षैतिज) आयाम का वर्णन करता है। पूर्व दिशा के साथ अक्ष के लिए चूक।
+X (क्षैतिज) आयाम को वर्णित करने वाला अक्ष। डिफ़ॉल्ट पूर्व दिशा वाला अक्ष है।
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis XAxis { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | यदि अक्ष दिशा नहीं है तो सेटर से फेंका जाता हैEast याWest . |
+| ArgumentException | सेटर से थ्रो किया जाता है यदि अक्ष दिशा पूर्व या पश्चिम नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

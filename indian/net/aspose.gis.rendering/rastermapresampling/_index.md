@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapResampling
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.RasterMapResampling कक्ष. यह वर्ग वर्णन करत है क मनचत्र क रेंडर करते समय रस्टर परत क नमून कैसे लय जए
+title: "क्लास RasterMapResampling"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.RasterMapResampling क्लास। यह क्लास मानचित्र रेंडर करते समय रास्टर लेयर को री-सैंपल करने का तरीका वर्णन करती है।"
 type: docs
-weight: 1760
+weight: 4210
 url: /hi/net/aspose.gis.rendering/rastermapresampling/
 ---
 ## RasterMapResampling class
 
-यह वर्ग वर्णन करता है कि मानचित्र को रेंडर करते समय रास्टर परत का नमूना कैसे लिया जाए।
+यह क्लास बताती है कि मानचित्र रेंडर करते समय रास्टर लेयर को कैसे री-सैंपल किया जाए।
 
 ```csharp
 public class RasterMapResampling
@@ -24,12 +24,12 @@ public class RasterMapResampling
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | पिक्सेल और कॉलम में मानचित्र पर रास्टर ऊंचाई निर्दिष्ट करता है। यदि मान 0 पर सेट है, तो ऊंचाई स्वचालित रूप से गणना की जाती है। डिफ़ॉल्ट मान "0" है. |
-| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | पिक्सेल और कॉलम में मानचित्र पर रास्टर चौड़ाई निर्दिष्ट करता है। यदि मान 0 पर सेट है, तो चौड़ाई स्वचालित रूप से गणना की जाती है। डिफ़ॉल्ट मान "0" है. |
+| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | मानचित्र पर पिक्सेल और कॉलम में रास्टर ऊँचाई निर्दिष्ट करता है। यदि मान 0 पर सेट किया जाता है, तो ऊँचाई स्वतः गणना की जाती है। डिफ़ॉल्ट मान "0" है। |
+| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | मानचित्र पर पिक्सेल और कॉलम में रास्टर चौड़ाई निर्दिष्ट करता है। यदि मान 0 पर सेट किया जाता है, तो चौड़ाई स्वतः गणना की जाती है। डिफ़ॉल्ट मान "0" है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

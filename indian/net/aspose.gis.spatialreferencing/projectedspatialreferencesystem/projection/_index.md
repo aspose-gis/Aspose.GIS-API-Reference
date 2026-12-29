@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Projection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystem संपत्त. प्रजेक्शन जसे लगू कय गय थBase इस SRS. क प्रप्त करने के लए
+title: "ProjectedSpatialReferenceSystem.Projection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystem प्रॉपर्टी। वह प्रोजेक्शन जो Base पर लागू करके यह SRS प्राप्त किया गया।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-प्रोजेक्शन, जिसे लागू किया गया था[`Base`](../base/) इस SRS. को प्राप्त करने के लिए
+प्रोजेक्शन, जो [`Base`](../base/) पर लागू करके यह SRS प्राप्त किया गया।
 
 ```csharp
 public abstract Projection Projection { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Projection](../../projection/)
 * class [ProjectedSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

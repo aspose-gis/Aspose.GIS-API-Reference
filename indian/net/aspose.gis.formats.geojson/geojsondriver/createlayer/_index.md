@@ -1,149 +1,149 @@
 ---
-title: GeoJsonDriver.CreateLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonDriver तरक. एक परत बनत है और नई सुवधओं क जड़ने के लए इसे खलत है
+title: "GeoJsonDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonDriver मेथड। एक लेयर बनाता है और नई फीचर्स जोड़ने के लिए उसे खोलता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.geojson/geojsondriver/createlayer/
 ---
 ## CreateLayer(string, GeoJsonOptions) {#createlayer_9}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer(string path, GeoJsonOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | GeoJsonOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | GeoJsonOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, GeoJsonOptions) {#createlayer_3}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, GeoJsonOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | GeoJsonOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | GeoJsonOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, GeoJsonOptions, SpatialReferenceSystem) {#createlayer_4}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, GeoJsonOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | GeoJsonOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | GeoJsonOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
-| NotSupportedException | स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित नहीं है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
+| NotSupportedException | ड्राइवर द्वारा स्थानिक संदर्भ प्रणाली समर्थित नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

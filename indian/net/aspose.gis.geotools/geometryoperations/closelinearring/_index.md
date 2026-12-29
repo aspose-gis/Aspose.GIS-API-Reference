@@ -1,32 +1,32 @@
 ---
-title: GeometryOperations.CloseLinearRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryOperations तरक. जरूरत पड़ने पर ज्यमतय खंडं क छल्ले में बंद कर देत है
+title: "GeometryOperations.CloseLinearRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryOperations विधि। यदि आवश्यक हो तो रिंग में ज्यामितीय खंडों को बंद करती है"
 type: docs
-weight: 10
+weight: 20
 url: /hi/net/aspose.gis.geotools/geometryoperations/closelinearring/
 ---
 ## GeometryOperations.CloseLinearRing method
 
-जरूरत पड़ने पर ज्यामितीय खंडों को छल्ले में बंद कर देता है।
+यदि आवश्यक हो तो रिंग्स में ज्यामितीय खंडों को बंद करता है।
 
 ```csharp
 public static IGeometry CloseLinearRing(IGeometry geometry)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| geometry | IGeometry | बंद करने के लिए ज्यामिति। |
+| ज्यामिति | IGeometry | बंद करने के लिए ज्यामिति। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बंद करने के बाद ज्यामिति।
+बंद करने के बाद की ज्यामिति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../geometryoperations/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

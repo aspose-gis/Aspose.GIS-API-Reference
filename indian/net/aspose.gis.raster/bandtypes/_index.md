@@ -1,9 +1,9 @@
 ---
-title: Enum BandTypes
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.BandTypes एनुम. रस्टर बैंड के प्रकर
+title: "एन्यूम BandTypes"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.BandTypes एन्यूम। रास्टर बैंड के प्रकार"
 type: docs
-weight: 1320
+weight: 3760
 url: /hi/net/aspose.gis.raster/bandtypes/
 ---
 ## BandTypes enumeration
@@ -16,24 +16,24 @@ public enum BandTypes
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| RawBits | `0` | अज्ञात बैंड प्रकार। देखना[`AsRawBits`](../irastervalues/asrawbits/) मूल्यों के लिए। |
-| Bit | `1` | 1 बिट। यह के रूप में जाना जाता हैBoolean . |
-| SByte | `2` | 8-बिट हस्ताक्षरित पूर्णांक। यह के रूप में जाना जाता हैSByte . |
-| Byte | `3` | 8-बिट अहस्ताक्षरित पूर्णांक। यह के रूप में जाना जाता हैByte . |
-| Short | `4` | 16-बिट हस्ताक्षरित पूर्णांक। यह के रूप में जाना जाता हैInt16 . |
-| UShort | `5` | 16-बिट अहस्ताक्षरित पूर्णांक। यह के रूप में जाना जाता हैUInt16 . |
-| Integer | `6` | 32-बिट पूर्णांक। यह के रूप में जाना जाता हैInt32 . |
-| UInteger | `7` | 32-बिट अहस्ताक्षरित पूर्णांक। यह के रूप में जाना जाता हैUInt32 . |
-| Long | `8` | 64-बिट पूर्णांक। यह के रूप में जाना जाता हैInt64 . |
-| ULong | `9` | 64-बिट अहस्ताक्षरित पूर्णांक। यह के रूप में जाना जाता हैUInt64 . |
-| Float | `10` | 64-बिट फ्लोट। तैरना। यह के रूप में जाना जाता हैSingle . |
-| Double | `11` | 64-बिट फ्लोट। यह के रूप में जाना जाता हैDouble . |
+| RawBits | `0` | अज्ञात बैंड प्रकार। मानों के लिए देखें [`AsRawBits`](../irastervalues/asrawbits/)। |
+| Bit | `1` | 1-बिट। इसे Boolean कहा जाता है। |
+| SByte | `2` | 8-बिट साइन्ड इंटीजर। इसे SByte कहा जाता है। |
+| Byte | `3` | 8-बिट अनसाइन्ड इंटीजर। इसे Byte कहा जाता है। |
+| Short | `4` | 16-बिट साइन्ड इंटीजर। इसे Int16 कहा जाता है। |
+| UShort | `5` | 16-बिट अनसाइन्ड इंटीजर। इसे UInt16 कहा जाता है। |
+| Integer | `6` | 32-बिट इंटीजर। इसे Int32 कहा जाता है। |
+| UInteger | `7` | 32-बिट अनसाइन्ड इंटीजर। इसे UInt32 कहा जाता है। |
+| Long | `8` | 64-बिट इंटीजर। इसे Int64 कहा जाता है। |
+| ULong | `9` | 64-बिट अनसाइन्ड इंटीजर। इसे UInt64 कहा जाता है। |
+| Float | `10` | 64-बिट फ्लोट। फ्लोट। इसे Single कहा जाता है। |
+| Double | `11` | 64-बिट फ्लोट। इसे Double कहा जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

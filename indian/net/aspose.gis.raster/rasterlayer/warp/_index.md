@@ -1,40 +1,40 @@
 ---
-title: RasterLayer.Warp
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterLayer तरक. रेखपुंज परत क दूसर परत में बदल देत है
+title: "RasterLayer.Warp"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterLayer मेथड। रास्टर लेयर को किसी अन्य में वॉर्प करता है"
 type: docs
 weight: 210
 url: /hi/net/aspose.gis.raster/rasterlayer/warp/
 ---
 ## RasterLayer.Warp method
 
-रेखापुंज परत को दूसरी परत में बदल देता है।
+रास्टर लेयर को किसी अन्य में वॉर्प करता है।
 
 ```csharp
 public RasterLayer Warp(WarpOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| options | WarpOptions | पुन: प्रक्षेपण प्रक्रिया के लिए विकल्प। |
+| विकल्प | WarpOptions | रीप्रोजेक्शन प्रक्रिया के विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-ताना रेखापुंज परत।
+वॉर्प रास्टर लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क शून्य नहीं हो सकता। पैरामीटर नाम: विकल्प। |
-| ArgumentException | अज्ञात स्रोत स्थानिक संदर्भ प्रणाली। |
-| InvalidOperationException | मूल परत दूसरी WarpRasterLayer नहीं हो सकती। |
+| ArgumentNullException | आर्ग्युमेंट null नहीं हो सकता। पैरामीटर नाम: options। |
+| ArgumentException | अज्ञात स्रोत स्पैशियल रेफ़रेंस सिस्टम। |
+| InvalidOperationException | मूल लेयर कोई अन्य WarpRasterLayer नहीं हो सकता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WarpOptions](../../warpoptions/)
 * class [RasterLayer](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

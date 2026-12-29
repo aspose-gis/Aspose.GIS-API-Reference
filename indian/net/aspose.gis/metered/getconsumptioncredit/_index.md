@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Metered तरक. उपभग क्रेडट प्रप्त करत है
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Metered मेथड। उपभोग क्रेडिट प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/metered/getconsumptioncredit/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis/metered/getconsumptioncredit/
 public static decimal GetConsumptionCredit()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-खपत मात्रा
+उपभोग मात्रा
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Gis](../../metered/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

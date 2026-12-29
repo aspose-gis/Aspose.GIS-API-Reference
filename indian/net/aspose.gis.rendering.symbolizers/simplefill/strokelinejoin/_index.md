@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeLineJoin
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleFill संपत्त. यह नर्धरत करत है क रेख खंडं के चरहे पर रेखएँ कैसे प्रस्तुत क जत हैं
+title: "SimpleFill.StrokeLineJoin"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleFill प्रॉपर्टी. निर्धारित करता है कि रेखाएँ रेखा खंडों के प्रतिच्छेदन पर कैसे रेंडर की जाती हैं"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/
 ---
 ## SimpleFill.StrokeLineJoin property
 
-यह निर्धारित करता है कि रेखा खंडों के चौराहे पर रेखाएँ कैसे प्रस्तुत की जाती हैं।
+रेखा खंडों के प्रतिच्छेदन पर रेखाओं के रेंडर होने का तरीका निर्धारित करता है।
 
 ```csharp
 public LineJoin StrokeLineJoin { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

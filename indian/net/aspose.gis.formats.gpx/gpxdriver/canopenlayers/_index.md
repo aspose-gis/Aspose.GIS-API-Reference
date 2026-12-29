@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanOpenLayers
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GpxDriver संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यह ड्रइवर सदश परतें खल सकत है
+title: "GpxDriver.CanOpenLayers"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GpxDriver प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर वेक्टर लेयर्स खोल सकता है या नहीं"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.gpx/gpxdriver/canopenlayers/
 ---
 ## GpxDriver.CanOpenLayers property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यह ड्राइवर सदिश परतें खोल सकता है।
+एक मान प्राप्त करता है जो दर्शाता है कि यह ड्राइवर वेक्टर लेयर खोल सकता है या नहीं।
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` , यदि यह ड्राइवर सदिश परतें खोल सकता है; अन्यथा,`false` .
+`true`, यदि यह ड्राइवर वेक्टर लेयर्स खोल सकता है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GpxDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

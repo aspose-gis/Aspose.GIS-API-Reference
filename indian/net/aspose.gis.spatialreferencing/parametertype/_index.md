@@ -1,14 +1,14 @@
 ---
-title: Enum ParameterType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.ParameterType एनुम. में पैरमटर क प्रकर नर्धरत करत हैProjection .
+title: "Enum ParameterType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.ParameterType enum। प्रोजेक्शन में पैरामीटर के प्रकार को निर्धारित करता है।"
 type: docs
-weight: 2190
+weight: 4640
 url: /hi/net/aspose.gis.spatialreferencing/parametertype/
 ---
 ## ParameterType enumeration
 
-में पैरामीटर का प्रकार निर्धारित करता है[`Projection`](../projection/) .
+[`Projection`](../projection/) में पैरामीटर के प्रकार का निर्धारण करता है।
 
 ```csharp
 public enum ParameterType
@@ -16,15 +16,15 @@ public enum ParameterType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Other | `0` | पैरामीटर का प्रकार अज्ञात है या इनमें से कोई नहीं है। |
-| Linear | `1` | पैरामीटर का प्रकार रेखीय है (उदाहरण के लिए "false_easting"). |
-| Angular | `2` | पैरामीटर का प्रकार कोणीय है (उदाहरण के लिए "देशांतर_ऑफ_ओरिजिन")। |
+| Other | `0` | पैरामीटर का प्रकार अज्ञात है या नीचे दिए गए में से कोई नहीं। |
+| Linear | `1` | पैरामीटर का प्रकार रैखिक है (उदाहरण के लिए "false_easting"). |
+| Angular | `2` | पैरामीटर का प्रकार कोणीय है (उदाहरण के लिए "longitude_of_origin"). |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

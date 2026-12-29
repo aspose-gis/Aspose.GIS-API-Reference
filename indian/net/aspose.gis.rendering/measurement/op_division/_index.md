@@ -1,7 +1,7 @@
 ---
-title: Measurement.op_Division
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement तरक. मप क करक से वभजत करें
+title: "Measurement.op_Division"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement विधि. माप को कारक से विभाजित करें"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.rendering/measurement/op_division/
@@ -14,19 +14,19 @@ url: /hi/net/aspose.gis.rendering/measurement/op_division/
 public static Measurement operator /(Measurement measurement, double factor)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| measurement | Measurement | गुणा करने के लिए मापन। |
-| factor | Double | से विभाजित करने के लिए कारक। |
+| measurement | माप | गुणा करने के लिए Measurement |
+| factor | Double | विभाजन के लिए कारक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-के साथ एक माप[`Value`](../value/) कारक द्वारा विभाजित।
+एक माप जिसमें [`Value`](../value/) को कारक द्वारा विभाजित किया गया है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

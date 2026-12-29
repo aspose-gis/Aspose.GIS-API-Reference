@@ -1,7 +1,7 @@
 ---
-title: SqlServerDriver.OpenDataset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SqlServerDriver तरक. डेटसेट खलत है
+title: "SqlServerDriver.OpenDataset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SqlServerDriver method. डेटासेट खोलता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
@@ -14,27 +14,27 @@ url: /hi/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| connection | IDbConnection | डेटाबेस से कनेक्शन खोला गया। |
+| कनेक्शन | IDbConnection | डेटाबेस से कनेक्शन खोला गया। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../../aspose.gis/dataset/).
+एक उदाहरण [`Dataset`](../../../aspose.gis/dataset/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | कनेक्शन है`null`. |
+| ArgumentNullException | कनेक्शन `null` है। |
 | [GisException](../../../aspose.gis/gisexception/) | डेटासेट पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [SqlServerDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,41 +1,41 @@
 ---
-title: SpatialReferenceSystemTransformation.Transform
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystemTransformation तरक. स्थनक संदर्भ प्रणल क लक्षत करने के लए स्रत स्थनक संदर्भ प्रणल से ज्यमत क रूपंतरत करत है
+title: "SpatialReferenceSystemTransformation.Transform"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystemTransformation मेथड। ज्योमेट्री को स्रोत स्पैशियल रेफ़रेंस सिस्टम से लक्ष्य स्पैशियल रेफ़रेंस सिस्टम में परिवर्तित करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
 ---
 ## SpatialReferenceSystemTransformation.Transform method
 
-स्थानिक संदर्भ प्रणाली को लक्षित करने के लिए स्रोत स्थानिक संदर्भ प्रणाली से ज्यामिति को रूपांतरित करता है।
+भौमिति को स्रोत स्थानिक संदर्भ प्रणाली से लक्ष्य स्थानिक संदर्भ प्रणाली में परिवर्तित करता है।
 
 ```csharp
 public Geometry Transform(IGeometry geometry)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| geometry | IGeometry | बदलने के लिए ज्यामिति। |
+| ज्यामिति | IGeometry | परिवर्तित करने के लिए ज्योमेट्री। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-लक्ष्य स्थानिक संदर्भ प्रणाली में नई ज्यामिति।
+लक्ष्य स्पैशियल रेफ़रेंस सिस्टम में नई ज्योमेट्री।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | ज्यामिति है`null` . |
-| ArgumentException | ज्यामिति[`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) क्या नहीं है`null` और के बराबर नहीं है[`Source`](../source/) |
+| ArgumentNullException | ज्योमेट्री `null` है। |
+| ArgumentException | ज्योमेट्रीज़ [`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) `null` नहीं हैं और [`Source`](../source/) के बराबर नहीं हैं |
 | [TransformationException](../../transformationexception/) | परिवर्तन विफल रहा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../../../aspose.gis.geometries/geometry/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SpatialReferenceSystemTransformation](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

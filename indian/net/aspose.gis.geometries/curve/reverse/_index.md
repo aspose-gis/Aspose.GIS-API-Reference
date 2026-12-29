@@ -1,23 +1,23 @@
 ---
-title: Curve.Reverse
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Curve तरक. इस वक्र क उलट देत है
+title: "Curve.Reverse"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Curve मेथड। इस वक्र को उल्टा करता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.geometries/curve/reverse/
 ---
 ## Curve.Reverse method
 
-इस वक्र को उलट देता है।
+इस कर्व को उलटता है।
 
 ```csharp
 public abstract void Reverse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Curve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

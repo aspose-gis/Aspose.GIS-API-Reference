@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.Type
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystem संपत्त. वपसGeocentric .
+title: "GeocentricSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystem प्रॉपर्टी। Geocentric लौटाता है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/type/
 ---
 ## GeocentricSpatialReferenceSystem.Type property
 
-वापसीGeocentric .
+Geocentric लौटाएँ।
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeocentricSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

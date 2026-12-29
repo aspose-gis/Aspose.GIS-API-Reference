@@ -1,14 +1,14 @@
 ---
-title: Class XyzConnection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.XyzTile.XyzConnection कक्ष. XyzTiles प्ररूप के लए एक कनेक्शन
+title: "क्लास XyzConnection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.XyzTile.XyzConnection क्लास। XyzTiles फ़ॉर्मेट के लिए एक कनेक्शन"
 type: docs
-weight: 730
+weight: 2400
 url: /hi/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
 
-XyzTiles प्रारूप के लिए एक कनेक्शन।
+XyzTiles फ़ॉर्मेट के लिए एक कनेक्शन।
 
 ```csharp
 public class XyzConnection
@@ -18,17 +18,17 @@ public class XyzConnection
 
 | नाम | विवरण |
 | --- | --- |
-| [XyzConnection](xyzconnection/)(string) | का एक नया उदाहरण बनाएँ`XyzConnection` . |
+| [XyzConnection](xyzconnection/)(string) | `XyzConnection` का नया इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | यूआरएल टेम्प्लेट. |
+| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | URL टेम्प्लेट। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

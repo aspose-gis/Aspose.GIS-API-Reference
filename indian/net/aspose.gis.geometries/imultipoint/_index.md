@@ -1,29 +1,29 @@
 ---
-title: Interface IMultiPoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.IMultiPoint इंटरफेस. एIMultiPoint एक आयम हैIGeometryCollection जसके तत्व हैंIPoint s.
+title: "इंटरफ़ेस IMultiPoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.IMultiPoint इंटरफ़ेस। एक IMultiPoint एक-आयामी IGeometryCollection है जिसके तत्व IPoints होते हैं।"
 type: docs
-weight: 1060
+weight: 2840
 url: /hi/net/aspose.gis.geometries/imultipoint/
 ---
 ## IMultiPoint interface
 
-ए`IMultiPoint` एक आयामी है[`IGeometryCollection`](../igeometrycollection/) जिसके तत्व हैं[`IPoint`](../ipoint/) s.
+`IMultiPoint` एक एक-आयामी [`IGeometryCollection`](../igeometrycollection/) है जिसके तत्व [`IPoint`](../ipoint/) हैं।
 
 ```csharp
 public interface IMultiPoint : IGeometryCollection
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

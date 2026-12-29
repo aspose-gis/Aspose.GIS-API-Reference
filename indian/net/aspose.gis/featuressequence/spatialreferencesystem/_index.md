@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence संपत्त. इस वशेषत अनुक्रम क स्थनक संदर्भ प्रणल प्रप्त करत है
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence प्रॉपर्टी। इस विशेषताओं की क्रम का स्पैशियल रेफ़रेंस सिस्टम प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/featuressequence/spatialreferencesystem/
 ---
 ## FeaturesSequence.SpatialReferenceSystem property
 
-इस विशेषता अनुक्रम की स्थानिक संदर्भ प्रणाली प्राप्त करता है।
+इस फीचर अनुक्रम की स्पैशियल रेफ़रेंस सिस्टम प्राप्त करता है।
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-स्थानिक संदर्भ प्रणाली। हो सकता है`null` अगर यह अज्ञात है।
+स्पैशियल रेफ़रेंस सिस्टम। यदि अज्ञात हो तो `null` हो सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

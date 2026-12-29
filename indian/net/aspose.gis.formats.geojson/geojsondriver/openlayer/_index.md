@@ -1,90 +1,90 @@
 ---
-title: GeoJsonDriver.OpenLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonDriver तरक. पढ़ने के लए एक परत खलत है.
+title: "GeoJsonDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonDriver मेथड। पढ़ने के लिए एक लेयर खोलता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.geojson/geojsondriver/openlayer/
 ---
 ## OpenLayer(string, GeoJsonOptions) {#openlayer_5}
 
-पढ़ने के लिए एक परत खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(string path, GeoJsonOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | GeoJsonOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | GeoJsonOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-पढ़ने के लिए एक परत खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, GeoJsonOptions) {#openlayer_2}
 
-पढ़ने के लिए एक परत खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, GeoJsonOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | GeoJsonOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | GeoJsonOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GeoJsonOptions](../../geojsonoptions/)
 * class [GeoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: VectorLayer.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer संपत्त. इस परत में सुवधओं क संख्य प्रप्त करत है
+title: "VectorLayer.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer प्रॉपर्टी। इस लेयर में फीचर्स की संख्या प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-इस परत में सुविधाओं की संख्या प्राप्त करता है।
+इस लेयर में फीचर्स की संख्या प्राप्त करता है।
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-इस परत में सुविधाओं की संख्या.
+इस लेयर में फीचर्स की संख्या।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यदि परत केवल लिखने के लिए खोली जाती है तो फेंक दिया जाता है। |
+| InvalidOperationException | यदि लेयर केवल-लिखने के लिए खोला गया हो तो यह फेंका जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

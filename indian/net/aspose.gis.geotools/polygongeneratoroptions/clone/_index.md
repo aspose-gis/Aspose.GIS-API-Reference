@@ -1,27 +1,27 @@
 ---
-title: PolygonGeneratorOptions.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PolygonGeneratorOptions तरक. एक दूसरे के लए क्लन वस्तु
+title: "PolygonGeneratorOptions.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PolygonGeneratorOptions मेथड। ऑब्जेक्ट को एक दूसरे में क्लोन करें"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.geotools/polygongeneratoroptions/clone/
 ---
 ## PolygonGeneratorOptions.Clone method
 
-एक दूसरे के लिए क्लोन वस्तु।
+ऑब्जेक्ट को एक दूसरे में क्लोन करें.
 
 ```csharp
 public PolygonGeneratorOptions Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक दूसरे के लिए क्लोन वस्तु[`PolygonGeneratorOptions`](../).
+ऑब्जेक्ट को एक दूसरे में क्लोन करें [`PolygonGeneratorOptions`](../).
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PolygonGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

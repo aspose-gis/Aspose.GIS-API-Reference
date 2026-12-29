@@ -1,36 +1,36 @@
 ---
-title: TopoJsonDriver.SupportsSpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonDriver तरक. नर्धरत करत है क नर्दष्ट स्थनक संदर्भ प्रणल ड्रइवर द्वर समर्थत है य नहं
+title: "TopoJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonDriver मेथड। निर्धारित करता है कि निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.formats.topojson/topojsondriver/supportsspatialreferencesystem/
 ---
 ## TopoJsonDriver.SupportsSpatialReferenceSystem method
 
-निर्धारित करता है कि निर्दिष्ट स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित है या नहीं।
+निर्धारित करता है कि निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं।
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूलियन मान, यह दर्शाता है कि क्या निर्दिष्ट स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित है।
+बूलियन मान, जो दर्शाता है कि निर्दिष्ट स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित है या नहीं।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-TopoJSON के लिए, केवल समर्थित स्थानिक संदर्भ प्रणाली 'शून्य' है, क्योंकि TopoJSON फ़ाइल में स्थानिक संदर्भ प्रणाली जानकारी को संग्रहीत करने का कोई तरीका नहीं है और TopoJSON विनिर्देश निर्दिष्ट नहीं करता है कि क्या TopoJSON फ़ाइल में ज्यामिति की स्थानिक संदर्भ प्रणाली है।
+TopoJSON के लिए, एकमात्र समर्थित स्पैशियल रेफ़रेंस सिस्टम 'null' है, क्योंकि TopoJSON फ़ाइल में स्पैशियल रेफ़रेंस सिस्टम की जानकारी संग्रहीत करने का कोई तरीका नहीं है और TopoJSON स्पेसिफिकेशन यह निर्दिष्ट नहीं करता कि TopoJSON फ़ाइल में ज्यामितियों का स्पैशियल रेफ़रेंस सिस्टम क्या है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

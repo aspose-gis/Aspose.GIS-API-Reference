@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Line
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlFeatureStyle संपत्त. सभ रेख ज्यमत के लए आरेखण शैल रंग रंग मड और रेख चड़ई नर्दष्ट करत है उपयग करेंnull एक लपत शैल क इंगत करने के लए. डफ़ल्ट मन हैnull .
+title: "KmlFeatureStyle.Line"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlFeatureStyle प्रॉपर्टी। सभी लाइन ज्योमेट्री के लिए ड्रॉइंग स्टाइल, रंग, कलर मोड और लाइन चौड़ाई निर्दिष्ट करता है। अनुपलब्ध स्टाइल को दर्शाने के लिए null का उपयोग करें। डिफ़ॉल्ट वैल्यू null है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/line/
 ---
 ## KmlFeatureStyle.Line property
 
-सभी रेखा ज्यामिति के लिए आरेखण शैली (रंग, रंग मोड और रेखा चौड़ाई) निर्दिष्ट करता है। उपयोग करें`null` एक लापता शैली को इंगित करने के लिए. डिफ़ॉल्ट मान है`null` .
+सभी लाइन जियोमेट्री के लिए ड्रॉइंग स्टाइल (रंग, कलर मोड, और लाइन चौड़ाई) को निर्दिष्ट करता है। गायब स्टाइल को दर्शाने के लिए `null` का उपयोग करें। डिफ़ॉल्ट मान `null` है।
 
 ```csharp
 public KmlLineStyle Line { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlLineStyle](../../kmllinestyle/)
 * class [KmlFeatureStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

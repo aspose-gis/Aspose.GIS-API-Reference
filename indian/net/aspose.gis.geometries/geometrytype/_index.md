@@ -1,14 +1,14 @@
 ---
-title: Enum GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.GeometryType एनुम. परत में ज्यमत क प्रकर.
+title: "Enum GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.GeometryType enum। लेयर में एक ज्यामिति का प्रकार"
 type: docs
-weight: 950
+weight: 2730
 url: /hi/net/aspose.gis.geometries/geometrytype/
 ---
 ## GeometryType enumeration
 
-परत में ज्यामिति का प्रकार.
+एक परत में एक ज्यामिति का प्रकार.
 
 ```csharp
 public enum GeometryType
@@ -16,27 +16,27 @@ public enum GeometryType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
 | Null | `0` | ज्यामिति प्रकार सेट नहीं है। |
 | Mixed | `1` | ज्यामिति प्रकार मिश्रित है। |
-| Point | `2` | ज्यामिति एक है[`IPoint`](../ipoint/) . |
-| LineString | `3` | ज्यामिति एक है[`ILineString`](../ilinestring/) . |
-| LinearRing | `4` | ज्यामिति एक है[`ILinearRing`](../ilinearring/) . |
-| CircularString | `5` | ज्यामिति एक है[`ICircularString`](../icircularstring/) . |
-| CompoundCurve | `6` | ज्यामिति एक है[`ICompoundCurve`](../icompoundcurve/) . |
-| CurvePolygon | `7` | ज्यामिति एक है[`ICurvePolygon`](../icurvepolygon/) . |
-| Polygon | `8` | ज्यामिति एक है[`IPolygon`](../ipolygon/) . |
-| MultiPoint | `9` | ज्यामिति एक है[`IMultiPoint`](../imultipoint/) . |
-| MultiCurve | `10` | ज्यामिति एक है[`IMultiCurve`](../imulticurve/) . |
-| MultiLineString | `11` | ज्यामिति एक है[`IMultiLineString`](../imultilinestring/) . |
-| MultiSurface | `12` | ज्यामिति एक है[`IMultiSurface`](../imultisurface/) . |
-| MultiPolygon | `13` | ज्यामिति एक है[`IMultiPolygon`](../imultipolygon/) . |
-| GeometryCollection | `14` | ज्यामिति एक है[`IGeometryCollection`](../igeometrycollection/) . |
+| Point | `2` | ज्यामिति एक [`IPoint`](../ipoint/) है। |
+| LineString | `3` | ज्यामिति एक [`ILineString`](../ilinestring/) है। |
+| LinearRing | `4` | ज्यामिति एक [`ILinearRing`](../ilinearring/) है। |
+| CircularString | `5` | ज्यामिति एक [`ICircularString`](../icircularstring/) है। |
+| CompoundCurve | `6` | ज्यामिति एक [`ICompoundCurve`](../icompoundcurve/) है। |
+| CurvePolygon | `7` | ज्यामिति एक [`ICurvePolygon`](../icurvepolygon/) है। |
+| Polygon | `8` | ज्यामिति एक [`IPolygon`](../ipolygon/) है। |
+| MultiPoint | `9` | ज्यामिति एक [`IMultiPoint`](../imultipoint/) है। |
+| MultiCurve | `10` | ज्यामिति एक [`IMultiCurve`](../imulticurve/) है। |
+| MultiLineString | `11` | ज्यामिति एक [`IMultiLineString`](../imultilinestring/) है। |
+| MultiSurface | `12` | ज्यामिति एक [`IMultiSurface`](../imultisurface/) है। |
+| MultiPolygon | `13` | ज्यामिति एक [`IMultiPolygon`](../imultipolygon/) है। |
+| GeometryCollection | `14` | ज्यामिति एक [`IGeometryCollection`](../igeometrycollection/) है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

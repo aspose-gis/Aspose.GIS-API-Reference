@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundSpatialReferenceSystem संपत्त. इस SRS. क प्रमुख मध्यह्न रेख लटएं यद दनंHead औरTail प्रइम मेरडयन है  हेड के प्रइम मेरडयन क वपस करें
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundSpatialReferenceSystem प्रॉपर्टी। इस SRS का प्राइम मेरिडियन लौटाएँ। यदि दोनों Head और Tail का प्राइम मेरिडियन है, तो Head का प्राइम मेरिडियन लौटाएँ।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-इस SRS. की प्रमुख मध्याह्न रेखा लौटाएं यदि दोनों[`Head`](../head/) और[`Tail`](../tail/) प्राइम मेरिडियन है - हेड के प्राइम मेरिडियन को वापस करें।
+इस SRS का प्राइम मेरिडियन लौटाएँ। यदि दोनों [`Head`](../head/) और [`Tail`](../tail/) का प्राइम मेरिडियन है - तो Head का प्राइम मेरिडियन लौटाएँ।
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,56 +1,56 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Ellipsoid तरक. नर्धरत करत है क क्य द दर्घवृत्त समतुल्य हैं
+title: "Ellipsoid.IsEquivalent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Ellipsoid मेथड। निर्धारित करता है कि दो ellipsoids समान हैं या नहीं। यदि ellipsoid A, ellipsoid B के बराबर है तो उनके पास समान semi major axis और inverse flattening होते हैं।"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-निर्धारित करता है कि क्या दो दीर्घवृत्त समतुल्य हैं।
+निर्धारित करता है कि दो अण्डाकार समान हैं या नहीं। यदि अण्डाकार A अण्डाकार B के बराबर है, तो उनके अर्ध-प्रमुख अक्ष और उलटा सपाटीकरण समान होते हैं।
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| ellipsoid1 | Ellipsoid | पहला दीर्घवृत्त। |
-| ellipsoid2 | Ellipsoid | दूसरा दीर्घवृत्त। |
+| ellipsoid1 | Ellipsoid | पहला ellipsoid। |
+| ellipsoid2 | Ellipsoid | दूसरा ellipsoid। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूल मान, यह दर्शाता है कि क्या दो दीर्घवृत्त समतुल्य हैं।
+bool मान, यह दर्शाता है कि दो ellipsoids समान हैं या नहीं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Ellipsoid](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-निर्धारित करता है कि क्या दो दीर्घवृत्त समतुल्य हैं।
+निर्धारित करता है कि दो अण्डाकार समान हैं या नहीं। यदि अण्डाकार A अण्डाकार B के बराबर है, तो उनके अर्ध-प्रमुख अक्ष और उलटा सपाटीकरण समान होते हैं।
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | Ellipsoid | अन्य दीर्घवृत्त। |
+| अन्य | Ellipsoid | अन्य ellipsoid। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूल मान, यह दर्शाता है कि क्या दो दीर्घवृत्त समतुल्य हैं।
+bool मान, यह दर्शाता है कि दो ellipsoids समान हैं या नहीं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Ellipsoid](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

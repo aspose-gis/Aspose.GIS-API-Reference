@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. इसे खलत हैसरपथफ़इल के रूप में.
+title: "AbstractPath.Open"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। इस AbstractPath को फ़ाइल के रूप में खोलता है।"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-इसे खोलता है`सारपथ`फ़ाइल के रूप में.
+इस `AbstractPath` को फ़ाइल के रूप में खोलता है।
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| access | FileAccess | ऑपरेशन के एक सबसेट को निर्दिष्ट करता है जिसे a पर निष्पादित किया जा सकता हैStream. |
+| पहुंच | FileAccess | Stream पर किए जा सकने वाले संचालन के एक उपसमुच्चय को निर्दिष्ट करता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एStream निर्दिष्ट के साथ खोला गयाFileAccess .
+निर्दिष्ट FileAccess के साथ खोला गया एक Stream।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-अगर*access* झंडा हैWrite सेट है, और फ़ाइल मौजूद नहीं है, उत्तराधिकारी को इसे बनाना होगा। एक`सारपथ` द्वारा कई बार खोला जा सकता है`Aspose.GIS` . एक file को कई धाराओं के साथ स्वतंत्र रूप से पढ़ने के लिए यह आवश्यक है। आपको परिणाम कैश नहीं करना चाहिए बल्कि नया वापस करना चाहिएStream हर बार इस विधि को कहा जाता है.
+यदि *access* में Write फ़्लैग सेट है, और फ़ाइल मौजूद नहीं है, तो एक इनहेरिटर को इसे बनाना चाहिए। `AbstractPath` को `Aspose.GIS` द्वारा कई बार खोला जा सकता है। यह आवश्यक है ताकि फ़ाइल को कई Stream के साथ स्वतंत्र रूप से पढ़ा जा सके। आपको परिणाम को कैश नहीं करना चाहिए बल्कि इस मेथड को प्रत्येक बार कॉल करने पर नया Stream लौटाना चाहिए।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

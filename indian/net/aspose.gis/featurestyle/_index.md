@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.FeatureStyle कक्ष. फचर शैलयं के पदनुक्रम क सर मूल वर्ग
+title: "क्लास FeatureStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.FeatureStyle क्लास। फीचर शैलियों की पदानुक्रम की सारभूत मूल क्लास।"
 type: docs
-weight: 160
+weight: 1650
 url: /hi/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-फीचर शैलियों के पदानुक्रम का सार मूल वर्ग।
+फ़ीचर स्टाइल्स पदानुक्रम की एब्स्ट्रैक्ट रूट क्लास।
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -18,12 +18,12 @@ public abstract class FeatureStyle : IFeatureStyle
 
 | नाम | विवरण |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | अशक्त शैली का एक उदाहरण प्राप्त करता है। |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | null शैली का एक उदाहरण प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

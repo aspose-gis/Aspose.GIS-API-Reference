@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Width
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterRect संपत्त. चड़ई प्रप्त करत है कलम गनत
+title: "RasterRect.Width"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterRect प्रॉपर्टी। चौड़ाई कॉलम गिनती प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-चौड़ाई प्राप्त करता है (कॉलम गिनती)।
+चौड़ाई (कॉलम की संख्या) प्राप्त करता है।
 
 ```csharp
 public int Width { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterRect](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterrect/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

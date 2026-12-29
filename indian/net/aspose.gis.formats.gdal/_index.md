@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GDAL
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.GDAL नेमस्पेस GDAL प्ररूप के सथ कम करने के लए कक्षएं प्रदन करत है.
+title: "Aspose.Gis.Formats.GDAL"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.GDAL नेमस्पेस GDAL फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।"
 type: docs
-weight: 60
+weight: 260
 url: /hi/net/aspose.gis.formats.gdal/
 ---
-`Aspose.Gis.Formats.GDAL` नेमस्पेस GDAL प्रारूप के साथ काम करने के लिए कक्षाएं प्रदान करता है.
+`Aspose.Gis.Formats.GDAL` नामस्थान GDAL फ़ॉर्मेट के साथ काम करने के लिए क्लासेज़ प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [GdalDriver](./gdaldriver/) | GDAL प्रारूप के लिए एक ड्राइवर। |
-| [GdalOptions](./gdaloptions/) | जीडीएएल प्रारूप के लिए ड्राइवर-विशिष्ट विकल्प। |
+| [GdalDriver](./gdaldriver/) | GDAL फ़ॉर्मेट के लिए एक ड्राइवर। |
+| [GdalOptions](./gdaloptions/) | GDAL फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। |
 
 

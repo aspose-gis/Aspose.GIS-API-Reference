@@ -1,23 +1,23 @@
 ---
-title: CircularString.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString संपत्त. में अंकं क संख्य प्रप्त करत हैCircularString .
+title: "CircularString.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString प्रॉपर्टी। CircularString में पॉइंट्स की संख्या प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/circularstring/count/
 ---
 ## CircularString.Count property
 
-में अंकों की संख्या प्राप्त करता है[`CircularString`](../) .
+[`CircularString`](../) में पॉइंट्स की संख्या प्राप्त करता है।
 
 ```csharp
 public int Count { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

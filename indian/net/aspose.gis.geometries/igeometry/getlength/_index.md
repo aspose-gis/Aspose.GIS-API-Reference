@@ -1,27 +1,27 @@
 ---
-title: IGeometry.GetLength
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry तरक. इस ज्यमत क लंबई क गणन करत है
+title: "IGeometry.GetLength"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry method. इस ज्यामिति की लंबाई गणना करता है"
 type: docs
 weight: 250
 url: /hi/net/aspose.gis.geometries/igeometry/getlength/
 ---
 ## IGeometry.GetLength method
 
-इस ज्यामिति की लंबाई की गणना करता है।
+इस ज्यामिति की लंबाई गणना करता है।
 
 ```csharp
 public double GetLength()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की लंबाई. परिधि यदि यह एक है[`Polygon`](../../polygon/) . इस ज्यामिति के तत्वों की लंबाई का योग अगर यह ज्यामिति है[`GeometryCollection`](../../geometrycollection/) .
+इस ज्यामिति की लंबाई। यदि यह एक [`Polygon`](../../polygon/) है तो परिधि। यदि यह एक [`GeometryCollection`](../../geometrycollection/) है तो इस ज्यामिति के तत्वों की लंबाइयों का योग।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

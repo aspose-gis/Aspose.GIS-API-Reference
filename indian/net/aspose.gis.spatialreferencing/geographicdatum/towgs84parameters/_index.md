@@ -1,24 +1,24 @@
 ---
-title: GeographicDatum.ToWgs84Parameters
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicDatum संपत्त. BursaWolfParamters जनक उपयग इस डेट में नर्देशंक क WGS84 डेटम में नर्देशंक में बदलने के लए कय ज सकत है
+title: "GeographicDatum.ToWgs84Parameters"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicDatum प्रॉपर्टी। BursaWolfParamters जो इस डेटम में निर्देशांक को WGS84 डेटम में बदलने के लिए उपयोग किए जा सकते हैं"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/
 ---
 ## GeographicDatum.ToWgs84Parameters property
 
-BursaWolfParamters जिनका उपयोग इस डेटा में निर्देशांक को WGS84 डेटम में निर्देशांक में बदलने के लिए किया जा सकता है।
+BursaWolfParamters जो इस datum में निर्देशांक को WGS84 datum में निर्देशांक में बदलने के लिए उपयोग किए जा सकते हैं।
 
 ```csharp
 public BursaWolfParameters ToWgs84Parameters { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [GeographicDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

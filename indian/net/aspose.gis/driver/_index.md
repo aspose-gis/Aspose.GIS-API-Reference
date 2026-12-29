@@ -1,22 +1,22 @@
 ---
-title: Class Driver
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Driver कक्ष. ड्रइवरं के लए जआईएस डेट के लए एक आधर वर्ग
+title: "क्लास Driver"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Driver क्लास। GIS डेटा के ड्राइवरों के लिए एक बेस क्लास।"
 type: docs
-weight: 90
+weight: 1440
 url: /hi/net/aspose.gis/driver/
 ---
 ## Driver class
 
-ड्राइवरों के लिए जीआईएस डेटा के लिए एक आधार वर्ग।
+GIS डेटा के लिए ड्राइवरों की बेस क्लास।
 
 ```csharp
 public abstract class Driver
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

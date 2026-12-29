@@ -1,28 +1,28 @@
 ---
-title: MultiCurve.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiCurve तरक. इस उदहरण क क्लन करत है
+title: "MultiCurve.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiCurve मेथड। इस इंस्टेंस की क्लोन बनाता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.geometries/multicurve/clone/
 ---
 ## MultiCurve.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का क्लोन
+इस इंस्टेंस की क्लोन
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../../geometry/)
 * class [MultiCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multicurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

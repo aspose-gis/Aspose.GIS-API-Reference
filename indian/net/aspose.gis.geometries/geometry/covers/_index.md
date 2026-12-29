@@ -1,7 +1,7 @@
 ---
-title: Geometry.Covers
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. नर्धरत करत है क यह ज्यमत नर्दष्ट ज्यमत क कवर करत है य नहं
+title: "Geometry.Covers"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry विधि। निर्धारित करती है कि यह ज्यामिति निर्दिष्ट ज्यामिति को कवर करती है या नहीं"
 type: docs
 weight: 160
 url: /hi/net/aspose.gis.geometries/geometry/covers/
@@ -14,37 +14,37 @@ url: /hi/net/aspose.gis.geometries/geometry/covers/
 public bool Covers(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | एक ज्यामिति। |
+| अन्य | IGeometry | एक ज्योमेट्री। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि यह ज्यामिति किसी अन्य ज्यामिति को "स्थानिक रूप से आच्छादित" करती है।`false` अन्यथा.
+`true` यदि यह ज्यामिति किसी अन्य ज्यामिति को "स्पैशली कवर" करती है। `false` अन्यथा।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | एक ज्यामिति इस तरह से अमान्य है कि संचालन समाप्त नहीं किया जा सकता है। |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | ज्योमेट्री में से एक अवैध है इस प्रकार कि ऑपरेशन समाप्त नहीं हो सकता। |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) के ज्योमेट्री समान नहीं हैं। आप ज्योमेट्री को समान स्पैटियल रेफ़रेंस सिस्टम में बदलने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि परीक्षण करती है कि क्या एक ज्यामिति DE-9IM चौराहे मैट्रिक्स के संदर्भ में दूसरे को कवर करती है।[`SpatiallyContains`](../../igeometry/spatiallycontains/) , लेकिन लौटता है`true` अधिक बार, क्योंकि यह आंतरिक और सीमा बिंदुओं के बीच अंतर नहीं करता है। इसलिए, यदि ज्यामिति A ज्यामिति B की सीमा पर स्थित है,[`SpatiallyContains`](../../igeometry/spatiallycontains/) रिटर्न`false` , जबकि यह विधि वापस आती है`true`. यह विधि इसके बराबर है:
+यह विधि DE-9IM इंटरसेक्शन मैट्रिक्स के संदर्भ में यह परीक्षण करती है कि एक ज्यामिति दूसरी को कवर करती है या नहीं। एक ज्यामिति दूसरी को तब कवर करती है जब वह दूसरी ज्यामिति के प्रत्येक बिंदु को सम्मिलित करती है। यह विधि [`SpatiallyContains`](../../igeometry/spatiallycontains/) के समान है, लेकिन यह अधिक बार `true` लौटाती है, क्योंकि यह आंतरिक और सीमा बिंदुओं के बीच अंतर नहीं करती। इसलिए, यदि ज्यामिति A, ज्यामिति B की सीमा पर स्थित है, तो [`SpatiallyContains`](../../igeometry/spatiallycontains/) `false` लौटाता है, जबकि यह विधि `true` लौटाती है। यह विधि के बराबर है:
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * method [SpatiallyContains](../../igeometry/spatiallycontains/)
 * method [CoveredBy](../../igeometry/coveredby/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

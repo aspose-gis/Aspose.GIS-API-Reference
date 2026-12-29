@@ -1,7 +1,7 @@
 ---
-title: SingleBandColor.GrayBand
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SingleBandColor संपत्त. हमरे रस्टर के लए ग्रे घटक नर्दष्ट करत है
+title: "SingleBandColor.GrayBand"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SingleBandColor प्रॉपर्टी। हमारे रास्टर के लिए ग्रे कंपोनेंट निर्दिष्ट करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
 public BandColor GrayBand { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BandColor](../../bandcolor/)
 * class [SingleBandColor](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

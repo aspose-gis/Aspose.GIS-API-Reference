@@ -1,24 +1,24 @@
 ---
-title: RasterMapLayer.Colorizer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterMapLayer संपत्त. रेखपुंज क कशकओं क रेंडर करने के लए उपयग करने के लए Colorizer.
+title: "RasterMapLayer.Colorizer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterMapLayer प्रॉपर्टी। रास्टर की कोशिकाओं को रेंडर करने के लिए उपयोग करने वाला Colorizer।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering/rastermaplayer/colorizer/
 ---
 ## RasterMapLayer.Colorizer property
 
-रेखापुंज की कोशिकाओं को रेंडर करने के लिए उपयोग करने के लिए Colorizer.
+रास्टर की कोशिकाओं को रेंडर करने के लिए उपयोग किया जाने वाला कलराइज़र।
 
 ```csharp
 public RasterColorizer Colorizer { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../rastermaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Width
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterImageMarker संपत्त. मर्कर क चड़ई नर्दष्ट करत है
+title: "RasterImageMarker.Width"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterImageMarker प्रॉपर्टी। मार्कर की चौड़ाई निर्दिष्ट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
@@ -16,15 +16,15 @@ public Measurement Width { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | ArgumentOutOfRangeException | मान शून्य से कम है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence तरक. वशेषत सेट के सथ सुवधओं क चयन करत है
+title: "FeaturesSequence.WhereSet"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence मेथड। सेट एट्रिब्यूट वाले फीचर्स का चयन करता है"
 type: docs
-weight: 140
+weight: 150
 url: /hi/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-विशेषता सेट के साथ सुविधाओं का चयन करता है।
+सेट किए गए एट्रिब्यूट वाले फ़ीचर का चयन करता है।
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| attributeName | String | द्वारा फ़िल्टर करने की विशेषता। |
+| attributeName | String | फ़िल्टर करने के लिए एट्रिब्यूट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सेट विशेषता मान के साथ सुविधाएँ।
+सेट एट्रिब्यूट मान वाले फीचर्स।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | इस विशेषता अनुक्रम में ऐसे नाम वाली कोई विशेषता मौजूद नहीं है। |
+| ArgumentException | इस फ़ीचर सीक्वेंस में ऐसे नाम वाला कोई एट्रिब्यूट मौजूद नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

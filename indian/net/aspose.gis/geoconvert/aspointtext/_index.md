@@ -1,61 +1,61 @@
 ---
-title: GeoConvert.AsPointText
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoConvert तरक. नर्दष्ट प्ररूप में एक स्ट्रंग के रूप में परकलत स्थत लटत है
+title: "GeoConvert.AsPointText"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoConvert मेथड। गणना की गई स्थिति को निर्दिष्ट फ़ॉर्मेट में स्ट्रिंग के रूप में लौटाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/geoconvert/aspointtext/
 ---
 ## AsPointText(double, double, PointFormats) {#aspointtext_1}
 
-निर्दिष्ट प्रारूप में एक स्ट्रिंग के रूप में परिकलित स्थिति लौटाता है।
+निर्दिष्ट स्वरूप में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है।
 
 ```csharp
 public static string AsPointText(double latitude, double longitude, PointFormats format)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| latitude | Double | स्थिति अक्षांश। |
-| longitude | Double | स्थिति देशांतर। |
-| format | PointFormats | परिणाम का प्रारूप। |
+| अक्षांश | Double | स्थिति अक्षांश। |
+| देशांतर | Double | स्थिति देशांतर। |
+| फ़ॉर्मेट | PointFormats | परिणाम का फ़ॉर्मेट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-स्ट्रिंग के रूप में स्थिति।
+स्थिति स्ट्रिंग के रूप में।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* नाम स्थान [Aspose.Gis](../../geoconvert/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsPointText(IPoint, PointFormats) {#aspointtext}
 
-निर्दिष्ट प्रारूप में एक स्ट्रिंग के रूप में परिकलित स्थिति लौटाता है।
+निर्दिष्ट स्वरूप में गणना की गई स्थिति को स्ट्रिंग के रूप में लौटाता है।
 
 ```csharp
 public static string AsPointText(IPoint point, PointFormats format)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| point | IPoint | आईप्वाइंट वस्तु। |
-| format | PointFormats | परिणाम का प्रारूप। |
+| बिंदु | IPoint | IPoint ऑब्जेक्ट। |
+| फ़ॉर्मेट | PointFormats | परिणाम का फ़ॉर्मेट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-स्ट्रिंग के रूप में स्थिति।
+स्थिति स्ट्रिंग के रूप में।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* नाम स्थान [Aspose.Gis](../../geoconvert/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

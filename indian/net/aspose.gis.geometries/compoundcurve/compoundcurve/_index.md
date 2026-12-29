@@ -1,78 +1,78 @@
 ---
-title: CompoundCurve.CompoundCurve
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundCurve नर्मत. क एक नय उदहरण प्ररंभ करत हैCompoundCurve वर्ग.
+title: "CompoundCurve.CompoundCurve"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundCurve कंस्ट्रक्टर। CompoundCurve क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`CompoundCurve`](../) वर्ग.
+`[`CompoundCurve`](../)` क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CompoundCurve()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`CompoundCurve`](../) वर्ग.
+`[`CompoundCurve`](../)` क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| curves | IEnumerable`1 | वक्रों का संग्रह। |
+| वक्र | IEnumerable`1 | वक्रों का संग्रह। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क या उसका कोई तत्व है`null`. |
-| ArgumentException | कम से कम दो शून्य स्थानिक संदर्भ प्रणालियां हैं जो एक दूसरे के बराबर नहीं हैं। |
+| ArgumentNullException | आर्ग्यूमेंट या उसके किसी भी तत्व का मान `null` है। |
+| ArgumentException | कम से कम दो नॉन-नल स्पैशियल रेफ़रेंस सिस्टम हैं जो एक-दूसरे के बराबर नहीं हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`CompoundCurve`](../) वर्ग.
+`[`CompoundCurve`](../)` क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | ICompoundCurve | डेटा कॉपी करने के लिए दूसरी पंक्ति। |
+| अन्य | ICompoundCurve | डेटा कॉपी करने के लिए अन्य रेखा। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

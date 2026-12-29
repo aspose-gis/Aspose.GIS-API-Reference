@@ -1,0 +1,21 @@
+---
+title: "Coordinate.op_Addition"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Coordinate विधि."
+type: docs
+weight: 120
+url: /hi/net/aspose.gis.common/coordinate/op_addition/
+---
+## Coordinate Addition operator
+
+```csharp
+public static Coordinate operator +(Coordinate l, Coordinate r)
+```
+
+### साथ ही देखें
+
+* struct [Coordinate](../)
+* namespace [Aspose.Gis.Common](../../coordinate/)
+* assembly [Aspose.GIS](../../../)
+
+

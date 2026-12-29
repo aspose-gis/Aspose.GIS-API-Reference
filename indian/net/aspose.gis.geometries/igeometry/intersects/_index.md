@@ -1,79 +1,81 @@
 ---
-title: IGeometry.Intersects
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry तरक. नर्धरत करत है क क्य यह ज्यमत नर्दष्ट सम क कटत है
+title: "IGeometry.Intersects"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry विधि. निर्धारित करता है कि यह ज्यामिति निर्दिष्ट सीमा के साथ प्रतिच्छेद करती है या नहीं"
 type: docs
 weight: 270
 url: /hi/net/aspose.gis.geometries/igeometry/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट सीमा को काटती है।
+निर्धारित करता है कि यह ज्यामिति निर्दिष्ट सीमा को प्रतिच्छेद करती है या नहीं।
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| extent | Extent | सीमा। |
+| एक्स्टेंट | एक्स्टेंट | एक्स्टेंट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि यह ज्यामिति सीमा को काटती है;`false` अन्यथा.
+`true` यदि यह ज्यामिति विस्तार को प्रतिच्छेद करती है; `false` अन्यथा.
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-निर्धारित करता है कि क्या यह ज्यामिति और एक निर्दिष्ट ज्यामिति प्रतिच्छेद करती है।
+निर्धारित करता है कि यह ज्यामिति और निर्दिष्ट ज्यामिति प्रतिच्छेद करते हैं या नहीं।
 
 ```csharp
 public bool Intersects(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | एक ज्यामिति। |
+| अन्य | IGeometry | एक ज्योमेट्री। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि यह ज्यामिति किसी अन्य ज्यामिति को "स्थानिक रूप से प्रतिच्छेद" करती है।`false` अन्यथा.
+`true` यदि यह ज्यामिति "स्थानिक रूप से प्रतिच्छेद" करती है किसी अन्य ज्यामिति के साथ। `false` अन्यथा.
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | एक ज्यामिति इस तरह से अमान्य है कि संचालन समाप्त नहीं किया जा सकता है। |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | ज्योमेट्री में से एक अवैध है इस प्रकार कि ऑपरेशन समाप्त नहीं हो सकता। |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) ज्यामितियों के समान नहीं हैं। आप समान स्थानिक संदर्भ प्रणाली में ज्यामितियों को परिवर्तित करने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि इसके बराबर है: यह का निषेध है[`Disjoint`](../disjoint/) . देखना[`Disjoint`](../disjoint/) अधिक जानकारी के लिए.
+यह विधि के बराबर है:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
-### यह सभी देखें
+यह [`Disjoint`](../disjoint/) का नकारात्मक है। अधिक विवरण के लिए [`Disjoint`](../disjoint/) देखें।
+
+### साथ ही देखें
 
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

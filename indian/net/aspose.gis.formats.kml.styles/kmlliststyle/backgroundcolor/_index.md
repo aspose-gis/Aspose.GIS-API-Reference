@@ -1,23 +1,23 @@
 ---
-title: KmlListStyle.BackgroundColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlListStyle संपत्त. ग्रफक तत्व क पृष्ठभूम क रंग नर्दष्ट करत है डफ़ल्ट मन हैWhite .
+title: "KmlListStyle.BackgroundColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlListStyle प्रॉपर्टी। ग्राफ़िक तत्व का पृष्ठभूमि रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/
 ---
 ## KmlListStyle.BackgroundColor property
 
-ग्राफिक तत्व की पृष्ठभूमि का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान हैWhite .
+ग्राफ़िक तत्व का बैकग्राउंड रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है।
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlListStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class AttributesConverterActions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.AttributesConverterActions कक्ष. गंतव्य परत क वशेषतओं के सथ वैकल्पक क्रयएं.
+title: "क्लास AttributesConverterActions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.AttributesConverterActions क्लास। गंतव्य लेयर के एट्रिब्यूट्स के साथ वैकल्पिक क्रियाएँ।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/attributesconverteractions/
 ---
 ## AttributesConverterActions class
 
-गंतव्य परत की विशेषताओं के साथ वैकल्पिक क्रियाएं.
+डेस्टिनेशन लेयर के एट्रिब्यूट्स के साथ वैकल्पिक कार्य।
 
 ```csharp
 public class AttributesConverterActions
@@ -24,11 +24,11 @@ public class AttributesConverterActions
 
 | नाम | विवरण |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | सेट`true` गंतव्य परत से विशेषता को बाहर करने के लिए। प्रारंभिक मान है`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | `true` सेट करता है ताकि एट्रिब्यूट को गंतव्य लेयर से बाहर रखा जा सके। प्रारंभिक मान `false` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

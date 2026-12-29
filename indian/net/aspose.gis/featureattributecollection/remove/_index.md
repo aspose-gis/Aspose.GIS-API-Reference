@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttributeCollection तरक. संग्रह से वशेषत क हटत है
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttributeCollection मेथड। संग्रह से विशेषता को हटाता है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/featureattributecollection/remove/
@@ -14,22 +14,22 @@ url: /hi/net/aspose.gis/featureattributecollection/remove/
 public void Remove(string name)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | विशेषता का नाम। |
+| नाम | String | विशेषता का नाम। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
-| InvalidOperationException | संग्रह बंद है। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| InvalidOperationException | संग्रह लॉक किया गया है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,21 +41,21 @@ public void Remove(string name)
 public void Remove(int index)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | index | Int32 | विशेषता का सूचकांक। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | संग्रह बंद है। |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
+| InvalidOperationException | संग्रह लॉक किया गया है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

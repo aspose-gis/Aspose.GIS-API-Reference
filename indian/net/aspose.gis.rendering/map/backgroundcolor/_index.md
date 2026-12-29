@@ -1,27 +1,27 @@
 ---
-title: Map.BackgroundColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map संपत्त. मनचत्र क पृष्ठभूम क रंग करने के लए चूकTransparent .
+title: "Map.BackgroundColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map प्रॉपर्टी। मानचित्र की पृष्ठभूमि का रंग। डिफ़ॉल्ट रूप से Transparent"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering/map/backgroundcolor/
 ---
 ## Map.BackgroundColor property
 
-मानचित्र की पृष्ठभूमि का रंग। करने के लिए चूकTransparent .
+मानचित्र का बैकग्राउंड रंग। डिफ़ॉल्ट रूप से ट्रांसपेरेंट।
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि पारदर्शी पृष्ठभूमि आउटपुट स्वरूप द्वारा समर्थित नहीं है, तो पृष्ठभूमि का रंग सफेद पर सेट है।
+यदि आउटपुट फ़ॉर्मेट द्वारा पारदर्शी पृष्ठभूमि समर्थित नहीं है, तो पृष्ठभूमि का रंग सफ़ेद सेट किया जाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

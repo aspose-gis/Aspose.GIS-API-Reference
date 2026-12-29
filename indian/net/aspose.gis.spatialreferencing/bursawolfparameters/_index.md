@@ -1,14 +1,14 @@
 ---
-title: Class BursaWolfParameters
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.BursaWolfParameters कक्ष. क्लस जसमें बर्सवुल्फ फर्मूल के पैरमटर शमल हैं ज कस अन्य डेटम में बदलने के लए हैं
+title: "क्लास BursaWolfParameters"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.BursaWolfParameters क्लास। क्लास जिसमें BursaWolf फ़ॉर्मूला के पैरामीटर होते हैं जो किसी अन्य डेटम में रूपांतरित करने के लिए उपयोग होते हैं।"
 type: docs
-weight: 2050
+weight: 4500
 url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/
 ---
 ## BursaWolfParameters class
 
-क्लास जिसमें बर्सा-वुल्फ फॉर्मूला के पैरामीटर शामिल हैं जो किसी अन्य डेटाम में बदलने के लिए हैं।
+एक क्लास जो बर्सा-वोल्फ सूत्र के पैरामीटर रखती है ताकि किसी अन्य डेटम में रूपांतरित किया जा सके।
 
 ```csharp
 public class BursaWolfParameters : IEquatable<BursaWolfParameters>
@@ -18,36 +18,36 @@ public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 
 | नाम | विवरण |
 | --- | --- |
-| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | का नया उदाहरण बनाता है`BursaWolfParameters` . |
-| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | का नया उदाहरण बनाता है`BursaWolfParameters` . |
+| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | `BursaWolfParameters` का नया इंस्टेंस बनाता है। |
+| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | `BursaWolfParameters` का नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | विशेष मान, यह दर्शाता है कि पैरामीटर अज्ञात हैं। |
-| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | डीएक्स मीटर में |
-| [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | मीटर में डाई। |
+| static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | विशेष मान, जो दर्शाता है कि पैरामीटर अज्ञात हैं। |
+| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Dx मीटर में। |
+| [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Dy मीटर में। |
 | [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Dz मीटर में। |
-| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | निर्धारित करें कि क्या यह उदाहरण है[`Null`](./null/) . |
-| [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | सेकंड में आरएक्स। |
-| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | सेकंड में रय। |
-| [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | सेकंड में आर.जे. |
-| [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | प्रति मिलियन भागों में स्केल करें। |
+| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | निर्धारित करें कि यह इंस्टेंस [`Null`](./null/) है या नहीं। |
+| [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Rx सेकंड में। |
+| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Ry सेकंड में। |
+| [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Rz सेकंड में। |
+| [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | स्केल प्रति मिलियन भाग में। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals)(BursaWolfParameters) | इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है। |
+| [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals)(BursaWolfParameters) | संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं। |
 | override [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals_1)(object) | निर्धारित करता है कि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है या नहीं। |
 | override [GetHashCode](../../aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/)() | डिफ़ॉल्ट हैश फ़ंक्शन के रूप में कार्य करता है। |
-| [operator ==](../../aspose.gis.spatialreferencing/bursawolfparameters/op_equality/) | ऑपरेटर लागू करता है ==. |
-| [operator !=](../../aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/) | ऑपरेटर को लागू करता है!=. |
+| [operator ==](../../aspose.gis.spatialreferencing/bursawolfparameters/op_equality/) | ऑपरेटर == को लागू करता है। |
+| [operator !=](../../aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/) | ऑपरेटर != को लागू करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

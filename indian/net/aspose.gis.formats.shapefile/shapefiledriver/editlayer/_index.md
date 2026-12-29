@@ -1,99 +1,99 @@
 ---
-title: ShapefileDriver.EditLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ShapefileDriver तरक. संपदन के लए एक परत खलत है
+title: "ShapefileDriver.EditLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ShapefileDriver मेथड। संपादन के लिए एक लेयर खोलता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
 ---
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-संपादन के लिए एक परत खोलता है।
+लेयर को संपादन के लिए खोलता है।
 
 ```csharp
 public override VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../../aspose.gis/gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(string, ShapefileOptions) {#editlayer_3}
 
-संपादन के लिए एक परत खोलता है।
+लेयर को संपादन के लिए खोलता है।
 
 ```csharp
 public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | ShapefileOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | ShapefileOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(AbstractPath, ShapefileOptions) {#editlayer_1}
 
-संपादन के लिए एक परत खोलता है।
+लेयर को संपादन के लिए खोलता है।
 
 ```csharp
 public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | ShapefileOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | ShapefileOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

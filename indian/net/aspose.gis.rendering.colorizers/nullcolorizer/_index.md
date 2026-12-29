@@ -1,14 +1,14 @@
 ---
-title: Class NullColorizer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Colorizers.NullColorizer कक्ष. दNullColorizer कुछ भ नहं खंचत है और प्रभव रूप से रस्टर सेल के प्रतपदन क छड़ देत है जस पर इसे लगू कय जत है.
+title: "क्लास NullColorizer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Colorizers.NullColorizer क्लास। NullColorizer कुछ नहीं बनाता और प्रभावी रूप से उस रास्टर सेल की रेंडरिंग को छोड़ देता है जिस पर इसे लागू किया जाता है।"
 type: docs
-weight: 1520
+weight: 3970
 url: /hi/net/aspose.gis.rendering.colorizers/nullcolorizer/
 ---
 ## NullColorizer class
 
-द`NullColorizer` कुछ भी नहीं खींचता है और प्रभावी रूप से रास्टर सेल के प्रतिपादन को छोड़ देता है जिस पर इसे लागू किया जाता है.
+`NullColorizer` कुछ नहीं ड्रॉ करता और प्रभावी रूप से उस रास्टर सेल की रेंडरिंग को छोड़ देता है जिस पर इसे लागू किया गया है।
 
 ```csharp
 public class NullColorizer : RasterColorizer
@@ -18,12 +18,12 @@ public class NullColorizer : RasterColorizer
 
 | नाम | विवरण |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | का उदाहरण मिलता है`NullColorizer` . |
+| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | `NullColorizer` का एक उदाहरण प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterColorizer](../rastercolorizer/)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

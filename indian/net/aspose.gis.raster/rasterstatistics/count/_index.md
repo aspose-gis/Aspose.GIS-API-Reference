@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterStatistics संपत्त. सरंश आँकड़ं के लए गने गए सेल य पक्सेल क संख्य
+title: "RasterStatistics.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterStatistics प्रॉपर्टी। सारांश सांख्यिकी के लिए गिने गए सेल या पिक्सेल की संख्या"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster/rasterstatistics/count/
 ---
 ## RasterStatistics.Count property
 
-सारांश आँकड़ों के लिए गिने गए सेल या पिक्सेल की संख्या।
+सारांश आँकड़ों के लिए गिने गए कोशिकाओं या पिक्सेल की संख्या।
 
 ```csharp
 public double? Count { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterStatistics](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterstatistics/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

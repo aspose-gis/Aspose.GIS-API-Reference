@@ -1,23 +1,23 @@
 ---
-title: Extent.YMin
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent संपत्त. Y नर्देशंक क न्यूनतम मूल्य
+title: "Extent.YMin"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent प्रॉपर्टी। Y निर्देशांक का न्यूनतम मान"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis/extent/ymin/
 ---
 ## Extent.YMin property
 
-Y निर्देशांक का न्यूनतम मूल्य।
+Y निर्देशांक का न्यूनतम मान।
 
 ```csharp
 public double YMin { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

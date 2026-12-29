@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Metered तरक. उपभग फ़इल आकर प्रप्त करत है
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Metered मेथड। उपभोग फ़ाइल आकार प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/metered/getconsumptionquantity/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis/metered/getconsumptionquantity/
 public static decimal GetConsumptionQuantity()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-खपत मात्रा
+उपभोग मात्रा
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Gis](../../metered/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

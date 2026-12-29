@@ -1,33 +1,33 @@
 ---
-title: SpatialReferenceSystem.ExportToWkt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. WKT स्ट्रंग के रूप में इस SRS क प्रतनधत्व लटत है परणम WKT स्ट्रंग OGC 01009 वनर्देश से मेल खएग जसे आमतर पर WKT1 नम दय जत है
+title: "SpatialReferenceSystem.ExportToWkt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। इस SRS का प्रतिनिधित्व WKT स्ट्रिंग के रूप में लौटाता है। परिणामस्वरूप WKT स्ट्रिंग आमतौर पर WKT1 नाम की OGC 01009 विशिष्टता से मेल खाएगी।"
 type: docs
 weight: 190
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/
 ---
 ## SpatialReferenceSystem.ExportToWkt method
 
-WKT स्ट्रिंग के रूप में इस SRS का प्रतिनिधित्व लौटाता है। परिणाम WKT स्ट्रिंग OGC 01-009 विनिर्देश से मेल खाएगा, जिसे आमतौर पर "WKT1" नाम दिया जाता है।
+इस SRS का प्रतिनिधित्व WKT स्ट्रिंग के रूप में लौटाता है। परिणामस्वरूप WKT स्ट्रिंग OGC 01-009 विनिर्देशन से मेल खाएगी, आमतौर पर इसे "WKT1" कहा जाता है।
 
 ```csharp
 public string ExportToWkt()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 इस SRS का WKT प्रतिनिधित्व।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | इस एसआरएस प्रतिनिधित्व में शामिल होगाNaN ,PositiveInfinity याNegativeInfinity . |
+| InvalidOperationException | इस SRS प्रतिनिधित्व में NaN, PositiveInfinity या NegativeInfinity हो सकते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

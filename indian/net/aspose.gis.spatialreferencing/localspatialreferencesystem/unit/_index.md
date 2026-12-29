@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.Unit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LocalSpatialReferenceSystem संपत्त. इस SRS. क इकई
+title: "LocalSpatialReferenceSystem.Unit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LocalSpatialReferenceSystem प्रॉपर्टी। इस SRS की इकाई"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
 ---
 ## LocalSpatialReferenceSystem.Unit property
 
-इस SRS. की इकाई
+इस SRS की इकाई।
 
 ```csharp
 public Unit Unit { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

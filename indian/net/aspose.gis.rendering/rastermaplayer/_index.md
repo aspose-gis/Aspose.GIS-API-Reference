@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.RasterMapLayer कक्ष. अंदर एक परतMap ज रस्टर लेयर डेट क प्रतनधत्व करत है
+title: "क्लास RasterMapLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.RasterMapLayer क्लास। एक लेयर जो Map के अंदर स्थित है और रास्टर लेयर डेटा का प्रतिनिधित्व करती है।"
 type: docs
-weight: 1750
+weight: 4200
 url: /hi/net/aspose.gis.rendering/rastermaplayer/
 ---
 ## RasterMapLayer class
 
-अंदर एक परत[`Map`](../map/) जो रास्टर लेयर डेटा का प्रतिनिधित्व करता है।
+एक लेयर जो [`Map`](../map/) के अंदर है और रास्टर लेयर डेटा का प्रतिनिधित्व करती है।
 
 ```csharp
 public class RasterMapLayer : MapLayer
@@ -18,26 +18,26 @@ public class RasterMapLayer : MapLayer
 
 | नाम | विवरण |
 | --- | --- |
-| [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | नया उदाहरण बनाता है। |
+| [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | रेखापुंज की कोशिकाओं को रेंडर करने के लिए उपयोग करने के लिए Colorizer. |
-| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | परत की अपारदर्शिता. |
-| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | मानचित्र पर परत के ताना विकल्प निर्दिष्ट करता है। |
+| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | रास्टर की कोशिकाओं को रेंडर करने के लिए उपयोग किया जाने वाला कलराइज़र। |
+| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | लेयर की अपारदर्शिता। |
+| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | मानचित्र पर लेयर के वॉर्प विकल्प निर्दिष्ट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | संसाधनों का निपटान करता है। |
+| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | संसाधनों को मुक्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../maplayer/)
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

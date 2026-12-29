@@ -1,7 +1,7 @@
 ---
-title: IRasterValues.IsNull
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IRasterValues तरक. जँचत है क रस्टर मन नर्दष्ट बैंड में सेट है य नहं
+title: "IRasterValues.IsNull"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IRasterValues मेथड। जांचता है कि रास्टर मान निर्दिष्ट बैंड में सेट है या नहीं"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.raster/irastervalues/isnull/
@@ -14,18 +14,18 @@ url: /hi/net/aspose.gis.raster/irastervalues/isnull/
 public bool IsNull(int bandIndex = 0)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| bandIndex | Int32 | बैंड का सूचकांक। नंबरिंग 0 से शुरू होती है। |
+| bandIndex | Int32 | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-अगर मौजूद नहीं है तो 'झूठा' लौटाएं।
+यदि मौजूद नहीं है तो 'false' लौटाएँ।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IRasterValues](../)
-* नाम स्थान [Aspose.Gis.Raster](../../irastervalues/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

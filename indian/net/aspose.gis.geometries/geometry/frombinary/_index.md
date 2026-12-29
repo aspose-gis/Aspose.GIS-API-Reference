@@ -1,79 +1,79 @@
 ---
-title: Geometry.FromBinary
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. अपने प्रसद्ध बइनर प्रतनधत्व से एक ज्यमत बनत है
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry मेथड। अपने WellKnown Binary प्रतिनिधित्व से एक ज्योमेट्री बनाता है"
 type: docs
-weight: 460
+weight: 470
 url: /hi/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-अपने प्रसिद्ध बाइनरी प्रतिनिधित्व से एक ज्यामिति बनाता है।
+एक जियोमेट्री को उसके Well-Known Binary प्रतिनिधित्व से बनाता है।
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| wkb | Byte[] | एक ज्यामिति का प्रसिद्ध बाइनरी प्रतिनिधित्व। |
+| wkb | Byte[] | ज्योमेट्री का Well-Known Binary प्रतिनिधित्व। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-तर्क द्वारा प्रस्तुत एक ज्यामिति।
+तर्क द्वारा दर्शाई गई एक ज्यामिति।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क शून्य है। |
-| NotSupportedException | तर्क समर्थित नहीं प्रकार की ज्यामिति का प्रतिनिधित्व करता है। |
-| FormatException | तर्क मान्य प्रसिद्ध बाइनरी नहीं है। |
+| ArgumentNullException | तर्क null है। |
+| NotSupportedException | तर्क एक असमर्थित प्रकार की ज्यामिति को दर्शाता है। |
+| FormatException | आर्ग्यूमेंट वैध Well-Known Binary नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-अपने प्रसिद्ध बाइनरी प्रतिनिधित्व से एक ज्यामिति बनाता है।
+एक जियोमेट्री को उसके Well-Known Binary प्रतिनिधित्व से बनाता है।
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| wkb | Byte[] | एक ज्यामिति का प्रसिद्ध बाइनरी प्रतिनिधित्व। |
-| spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली को ज्यामिति को सौंपा जाना है। |
+| wkb | Byte[] | ज्योमेट्री का Well-Known Binary प्रतिनिधित्व। |
+| spatialReferenceSystem | SpatialReferenceSystem | ज्यामिति को सौंपा जाने वाला स्पैशियल रेफ़रेंस सिस्टम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-तर्क द्वारा प्रस्तुत एक ज्यामिति।
+तर्क द्वारा दर्शाई गई एक ज्यामिति।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क शून्य है। |
-| NotSupportedException | तर्क समर्थित नहीं प्रकार की ज्यामिति का प्रतिनिधित्व करता है। |
-| FormatException | तर्क मान्य प्रसिद्ध बाइनरी नहीं है। |
+| ArgumentNullException | तर्क null है। |
+| NotSupportedException | तर्क एक असमर्थित प्रकार की ज्यामिति को दर्शाता है। |
+| FormatException | आर्ग्यूमेंट वैध Well-Known Binary नहीं है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि ज्यामिति के बाद अतिरिक्त बाइट हैं aFormatException अपवाद फेंक दिया गया है।
+यदि ज्योमेट्री के बाद अतिरिक्त बाइट्स हैं तो FormatException अपवाद फेंका जाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

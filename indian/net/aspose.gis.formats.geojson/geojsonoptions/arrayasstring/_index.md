@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.ArrayAsString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonOptions संपत्त. स्ट्रंग्स पूर्णंकं य वस्तवकं के JSON सरणयं क स्ट्रंग के रूप में प्रदर्शत करन है य नहं
+title: "GeoJsonOptions.ArrayAsString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonOptions प्रॉपर्टी। स्ट्रिंग, इंटीजर या रियल्स के JSon एरेज़ को स्ट्रिंग के रूप में उजागर करना चाहिए या नहीं"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.geojson/geojsonoptions/arrayasstring/
 ---
 ## GeoJsonOptions.ArrayAsString property
 
-स्ट्रिंग्स, पूर्णांकों या वास्तविकों के JSON सरणियों को स्ट्रिंग के रूप में प्रदर्शित करना है या नहीं।
+क्या स्ट्रिंग, पूर्णांक या वास्तविक संख्याओं के JSon एरे को स्ट्रिंग के रूप में उजागर किया जाए।
 
 ```csharp
 public bool ArrayAsString { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

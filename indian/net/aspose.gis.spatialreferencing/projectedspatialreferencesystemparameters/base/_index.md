@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Base
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters संपत्त. आधर भगलक एसआरएस एसआरएस जस पर प्रक्षेपण लगू कय गय है आपक इस संपत्त क नहं पर सेट करन हगnull वैध एसआरएस बनने के लए मूल्य इस संपत्त में कई डफ़ल्ट नहं है
+title: "ProjectedSpatialReferenceSystemParameters.Base"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters प्रॉपर्टी। बेस जियोग्राफिक SRS जिस पर प्रोजेक्शन लागू होता है। वैध SRS बनाने के लिए आपको इस प्रॉपर्टी को नॉन-नल मान पर सेट करना अनिवार्य है; इस प्रॉपर्टी का कोई डिफ़ॉल्ट नहीं है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Base property
 
-आधार भौगोलिक एसआरएस (एसआरएस जिस पर प्रक्षेपण लागू किया गया है)। आपको इस संपत्ति को नहीं पर सेट करना होगा`null` वैध एसआरएस बनाने के लिए मूल्य, इस संपत्ति में कोई डिफ़ॉल्ट नहीं है।
+बेस जियोग्राफिक SRS (SRS जिस पर प्रोजेक्शन लागू किया जाता है)। वैध SRS बनाने के लिए आपको इस प्रॉपर्टी को `null` नहीं होने वाला मान सेट करना अनिवार्य है, इस प्रॉपर्टी का कोई डिफ़ॉल्ट नहीं है।
 
 ```csharp
 public GeographicSpatialReferenceSystem Base { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

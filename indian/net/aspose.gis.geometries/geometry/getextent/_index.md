@@ -1,28 +1,28 @@
 ---
-title: Geometry.GetExtent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. गणन करत है और इस ज्यमत क सम सम देत है
+title: "Geometry.GetExtent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry विधि। इस ज्यामिति का बाउंडिंग विस्तार गणना करती है और लौटाती है।"
 type: docs
 weight: 250
 url: /hi/net/aspose.gis.geometries/geometry/getextent/
 ---
 ## Geometry.GetExtent method
 
-गणना करता है और इस ज्यामिति की सीमा सीमा देता है।
+इस ज्यामिति का बाउंडिंग विस्तार गणना करता है और लौटाता है।
 
 ```csharp
 public Extent GetExtent()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक सीमांत सीमा।
+इस ज्यामिति का बाउंडिंग विस्तार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum AttributeDataType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.AttributeDataType एनुम. एक वशेषत वशेषत क डेट प्रकर
+title: "एन्यूम AttributeDataType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.AttributeDataType एन्यूम। एक फीचर एट्रिब्यूट का डेटा प्रकार।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/attributedatatype/
 ---
 ## AttributeDataType enumeration
 
-एक विशेषता विशेषता का डेटा प्रकार।
+एक फीचर गुण का डेटा टाइप।
 
 ```csharp
 public enum AttributeDataType
@@ -16,21 +16,21 @@ public enum AttributeDataType
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Integer | `0` | 32-बिट पूर्णांक. |
-| Long | `1` | 64-बिट पूर्णांक. |
-| Guid | `2` | विश्व स्तर पर अद्वितीय पहचानकर्ता (GUID). |
-| Boolean | `3` | बूलियन (सही/गलत) मान. |
-| Double | `4` | डबल-परिशुद्धता वास्तविक संख्या। |
-| Date | `5` | दिनांक मान. |
-| Time | `6` | समय मान. |
-| DateTime | `7` | दिनांक और समय मान. |
-| String | `8` | स्ट्रिंग मान. |
+| Integer | `0` | 32-बिट पूर्णांक। |
+| Long | `1` | 64-बिट पूर्णांक। |
+| Guid | `2` | एक वैश्विक रूप से अद्वितीय पहचानकर्ता (GUID)। |
+| Boolean | `3` | बूलियन (सही/गलत) मान। |
+| Double | `4` | डबल-प्रेसिशन वास्तविक संख्या। |
+| Date | `5` | तारीख मान। |
+| Time | `6` | समय मान। |
+| DateTime | `7` | तारीख और समय मान। |
+| String | `8` | स्ट्रिंग मान। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

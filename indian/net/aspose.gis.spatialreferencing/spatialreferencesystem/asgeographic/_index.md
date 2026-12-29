@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeographic
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. इस एसआरएस क परवर्तत करत हैGeographicSpatialReferenceSystem . उपयग करेंType यह पत लगने के लए क रूपंतरण संभव है य नहं
+title: "SpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। यह SRS को GeographicSpatialReferenceSystem में परिवर्तित करके लौटाता है। परिवर्तन संभव है या नहीं, यह जानने के लिए Type का उपयोग करें।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/
 ---
 ## SpatialReferenceSystem.AsGeographic property
 
-इस एसआरएस को परिवर्तित करता है[`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/) . उपयोग करें[`Type`](../type/) यह पता लगाने के लिए कि रूपांतरण संभव है या नहीं।
+यह SRS को [`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/) में परिवर्तित करके लौटाता है। परिवर्तन संभव है या नहीं, यह जानने के लिए [`Type`](../type/) का उपयोग करें।
 
 ```csharp
 public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
@@ -16,15 +16,15 @@ public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | रूपांतरण संभव नहीं है। |
+| InvalidOperationException | परिवर्तन संभव नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Measurement.Inches
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement तरक. क एक नय उदहरण देत हैमप ज इंच में लंबई दर्शत है.
+title: "Measurement.Inches"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement विधि. एक नया Measurement उदाहरण लौटाता है जो इंच में लंबाई दर्शाता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.rendering/measurement/inches/
 ---
 ## Measurement.Inches method
 
-का एक नया उदाहरण देता है`माप` जो इंच में लंबाई दर्शाता है.
+एक नया `Measurement` उदाहरण लौटाता है जो इंच में लंबाई को दर्शाता है।
 
 ```csharp
 public static Measurement Inches(double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | इंच की संख्या। |
+| मान | Double | इंच की संख्या। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का नया उदाहरण`माप` कक्षा।
+`Measurement` वर्ग का नया उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

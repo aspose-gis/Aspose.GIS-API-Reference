@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsCompound
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. लटत है क क्य यह SRS यगक है द SRS क एक संघ यगक SRS में SRS के नम्नलखत संयजनं क मन्य मन जत है भगलक SRS  वर्टकल SRS इस ममले में मश्रत SRS क प्रकर हगGeographic . अनुमनत एसआरएस  वर्टकल एसआरएस इस ममले में कंपउंड एसआरएस क प्रकर हगProjected . यद SRS क संयजन भन्न है त मश्रत SRS क प्रकर हगUnknown .
+title: "SpatialReferenceSystem.IsCompound"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। यह लौटाता है कि यह SRS दो SRS के संघ के रूप में सम्मिलित है या नहीं। सम्मिलित SRS में निम्नलिखित SRS संयोजन मान्य माने जाते हैं: Geographic SRS + Vertical SRS, इस स्थिति में सम्मिलित SRS का प्रकार Geographic होगा। Projected SRS + Vertical SRS, इस स्थिति में सम्मिलित SRS का प्रकार Projected होगा। यदि SRS के संयोजन अलग हैं तो सम्मिलित SRS का प्रकार Unknown होगा।"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/
 ---
 ## SpatialReferenceSystem.IsCompound property
 
-लौटाता है कि क्या यह SRS यौगिक है (दो SRS का एक संघ)। यौगिक SRS में SRS के निम्नलिखित संयोजनों को मान्य माना जाता है: भौगोलिक SRS + वर्टिकल SRS, इस मामले में मिश्रित SRS का प्रकार होगाGeographic . अनुमानित एसआरएस + वर्टिकल एसआरएस, इस मामले में कंपाउंड एसआरएस का प्रकार होगाProjected . यदि SRS का संयोजन भिन्न है, तो मिश्रित SRS का प्रकार होगाUnknown .
+यह बताता है कि यह SRS संयुक्त (दो SRS का संघ) है या नहीं। संयुक्त SRS में निम्नलिखित संयोजन मान्य माने जाते हैं: Geographic SRS + Vertical SRS, इस स्थिति में संयुक्त SRS का प्रकार Geographic होगा। Projected SRS + Vertical SRS, इस स्थिति में संयुक्त SRS का प्रकार Projected होगा। यदि SRS के संयोजन भिन्न होते हैं, तो संयुक्त SRS का प्रकार Unknown होगा।
 
 ```csharp
 public virtual bool IsCompound { get; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-WKT में यह COMPD_CS. है
+WKT में यह COMPD_CS है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

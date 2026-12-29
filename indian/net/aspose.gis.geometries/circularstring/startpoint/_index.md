@@ -1,14 +1,14 @@
 ---
-title: CircularString.StartPoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString संपत्त. वक्र के शुरुआत बंदु क एक प्रत लटत है
+title: "CircularString.StartPoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString प्रॉपर्टी। वक्र के प्रारंभ बिंदु की एक प्रति लौटाता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.geometries/circularstring/startpoint/
 ---
 ## CircularString.StartPoint property
 
-वक्र के शुरुआती बिंदु की एक प्रति लौटाता है।
+वक्र के प्रारंभ बिंदु की एक प्रति लौटाता है।
 
 ```csharp
 public override IPoint StartPoint { get; }
@@ -16,15 +16,15 @@ public override IPoint StartPoint { get; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | InvalidOperationException | ज्यामिति खाली है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

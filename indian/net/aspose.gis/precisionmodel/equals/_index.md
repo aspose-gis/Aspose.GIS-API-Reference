@@ -1,55 +1,55 @@
 ---
-title: PrecisionModel.Equals
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PrecisionModel तरक. इंगत करत है क क्य वर्तमन वस्तु उस प्रकर क दूसर वस्तु के बरबर है
+title: "PrecisionModel.Equals"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PrecisionModel मेथड। यह दर्शाता है कि वर्तमान ऑब्जेक्ट समान प्रकार के किसी अन्य ऑब्जेक्ट के बराबर है या नहीं।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis/precisionmodel/equals/
 ---
 ## Equals(object) {#equals_1}
 
-इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है।
+संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं।
 
 ```csharp
 public override bool Equals(object other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | Object | इस वस्तु के साथ तुलना करने के लिए एक वस्तु। |
+| अन्य | Object | इस वस्तु की तुलना के लिए एक वस्तु। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सच है अगर वर्तमान वस्तु के बराबर है*other* पैरामीटर; अन्यथा झूठा।
+यदि वर्तमान वस्तु *other* पैरामीटर के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrecisionModel](../)
-* नाम स्थान [Aspose.Gis](../../precisionmodel/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(PrecisionModel) {#equals}
 
-इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है।
+संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं।
 
 ```csharp
 public bool Equals(PrecisionModel other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | PrecisionModel | इस वस्तु के साथ तुलना करने के लिए एक वस्तु। |
+| अन्य | PrecisionModel | इस वस्तु की तुलना के लिए एक वस्तु। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सच है अगर वर्तमान वस्तु के बराबर है*other* पैरामीटर; अन्यथा झूठा।
+यदि वर्तमान वस्तु *other* पैरामीटर के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrecisionModel](../)
-* नाम स्थान [Aspose.Gis](../../precisionmodel/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

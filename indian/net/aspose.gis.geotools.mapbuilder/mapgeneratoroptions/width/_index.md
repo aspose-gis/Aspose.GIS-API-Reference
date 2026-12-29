@@ -1,23 +1,23 @@
 ---
-title: MapGeneratorOptions.Width
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MapGeneratorOptions संपत्त. मनचत्र क चड़ई कलम गनत
+title: "MapGeneratorOptions.Width"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MapGeneratorOptions प्रॉपर्टी। मैप कॉलम की गिनती की चौड़ाई"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
 ---
 ## MapGeneratorOptions.Width property
 
-मानचित्र की चौड़ाई (कॉलम गिनती)।
+मानचित्र की चौड़ाई (कॉलम की संख्या).
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsElseRule
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LabelingRule संपत्त. एक मन प्रप्त करत है ज बतत है क यह नयम अन्यनयम है य नहं
+title: "LabelingRule.IsElseRule"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LabelingRule प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि यह नियम elserule है या नहीं"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.labelings/labelingrule/iselserule/
 ---
 ## LabelingRule.IsElseRule property
 
-एक मान प्राप्त करता है जो बताता है कि यह नियम "अन्य-नियम" है या नहीं।
+एक मान प्राप्त करता है जो दर्शाता है कि यह नियम "else-rule" है या नहीं।
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि सुविधा किसी फ़िल्टर नियम से मेल नहीं खाती है तो "अन्य-नियम" किसी सुविधा पर लेबलिंग लागू करता है.
+\"Else-rule\" लेबलिंग को एक फीचर पर लागू करता है यदि फीचर किसी भी filter rule से मेल नहीं खाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LabelingRule](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

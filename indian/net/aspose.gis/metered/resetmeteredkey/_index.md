@@ -1,23 +1,23 @@
 ---
-title: Metered.ResetMeteredKey
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Metered तरक. पहले के सेटअप लइसेंस क हटत है
+title: "Metered.ResetMeteredKey"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Metered मेथड। पहले सेट किए गए लाइसेंस को हटाता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/metered/resetmeteredkey/
 ---
 ## Metered.ResetMeteredKey method
 
-पहले के सेटअप लाइसेंस को हटाता है
+पहले सेट की गई लाइसेंस को हटाता है
 
 ```csharp
 public static void ResetMeteredKey()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Gis](../../metered/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

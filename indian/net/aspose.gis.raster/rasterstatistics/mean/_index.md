@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Mean
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterStatistics संपत्त. सभ गने हुए सेल य पक्सेल मनं क अंकगणतय मध्य
+title: "RasterStatistics.Mean"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterStatistics प्रॉपर्टी। सभी गिने गए सेल या पिक्सेल मानों का अंकगणितीय औसत"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.raster/rasterstatistics/mean/
 ---
 ## RasterStatistics.Mean property
 
-सभी गिने हुए सेल या पिक्सेल मानों का अंकगणितीय माध्य।
+सभी गिने गए कोशिकाओं या पिक्सेल मानों का अंकगणितीय औसत।
 
 ```csharp
 public double? Mean { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterStatistics](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterstatistics/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

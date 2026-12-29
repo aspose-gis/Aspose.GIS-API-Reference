@@ -1,40 +1,41 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. स्थनय एसआरएस बनएं.
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। स्थानीय Spatial Reference System बनाएं"
 type: docs
 weight: 370
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-स्थानीय एसआरएस बनाएं.
+स्थानीय स्थानिक संदर्भ प्रणाली बनाएं।
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
     ICollection<Axis> axises, Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | एसआरएस का नाम। |
-| datum | LocalDatum | एसआरएस में इस्तेमाल किया जाने वाला डेटाम। |
-| unit | Unit | SRS में उपयोग की जाने वाली इकाई। |
-| axises | ICollection`1 | SRS में उपयोग किए जाने वाले अक्ष। खाली नहीं होना चाहिए |
-| identifier | Identifier | पहचानकर्ता, जो एसआरएस से जुड़ा होगा। एक पहचानकर्ता संलग्न करने से अन्य SRS पैरामीटर संशोधित नहीं होंगे. पहचानकर्ता और SRS पैरामीटर की निरंतरता सुनिश्चित करना आप पर निर्भर है. |
+| नाम | String | Spatial Reference System का नाम। |
+| डेटम | LocalDatum | SRS में उपयोग किया जाने वाला डेटम। |
+| इकाई | इकाई | SRS में उपयोग की जाने वाली इकाई। |
+| अक्ष | ICollection`1 | SRS में उपयोग किए जाने वाले Axises। खाली नहीं होना चाहिए। |
+| पहचानकर्ता | पहचानकर्ता | पहचानकर्ता, जिसे SRS से जोड़ा जाएगा। पहचानकर्ता को जोड़ने से अन्य SRS पैरामीटर नहीं बदलेंगे। यह आपके ऊपर है कि पहचानकर्ता और SRS पैरामीटर की संगतता सुनिश्चित करें। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-नया स्थानीय एसआरएस।
+नया स्थानीय Spatial Reference System।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
+| InvalidOperationException | कम से कम एक axis होना चाहिए। |
 | InvalidOperationException | *axises* खाली है। |
-| ArgumentNullException | कोई तर्क, सिवाय*identifier* शून्य है। |
+| ArgumentNullException | कोई भी तर्क, *identifier* को छोड़कर, null है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [LocalDatum](../../localdatum/)
@@ -42,7 +43,7 @@ public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum da
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalUnit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VerticalSpatialReferenceSystem संपत्त. यूनट ज इस SRS. में उपयग क जत है
+title: "VerticalSpatialReferenceSystem.VerticalUnit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VerticalSpatialReferenceSystem प्रॉपर्टी। इस SRS में उपयोग की गई इकाई।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticalunit/
 ---
 ## VerticalSpatialReferenceSystem.VerticalUnit property
 
-यूनिट जो इस SRS. में उपयोग की जाती है
+इस SRS में उपयोग किया गया इकाई।
 
 ```csharp
 public Unit VerticalUnit { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

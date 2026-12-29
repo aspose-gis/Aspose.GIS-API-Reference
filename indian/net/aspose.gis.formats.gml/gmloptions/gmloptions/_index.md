@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.GmlOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GmlOptions नर्मत. नय उदहरण बनएं
+title: "GmlOptions.GmlOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GmlOptions कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.gml/gmloptions/gmloptions/
 ---
 ## GmlOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public GmlOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,66 +1,66 @@
 ---
-title: VectorLayer.NearestTo
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. प्रदन कए गए नर्देशंक के नकटतम वशेषत प्रप्त करें
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। प्रदान किए गए निर्देशांक के निकटतम फीचर प्राप्त करता है।"
 type: docs
-weight: 150
+weight: 170
 url: /hi/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-प्रदान किए गए निर्देशांक के निकटतम विशेषता प्राप्त करें।
+प्रदान किए गए निर्देशांक के निकटतम फीचर प्राप्त करता है।
 
 ```csharp
 public Feature NearestTo(double x, double y)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| x | Double | निर्देशांक का एक्स। |
-| y | Double | समन्वय का वाई। |
+| x | Double | निर्देशांक का X। |
+| y | Double | निर्देशांक का Y। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-प्रदान किए गए समन्वय के लिए निकटतम सुविधा।
+प्रदान किए गए निर्देशांक का निकटतम फीचर।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-प्रदान किए गए बिंदु के निकटतम सुविधा प्राप्त करता है।
+प्रदान किए गए बिंदु के निकटतम फीचर प्राप्त करता है।
 
 ```csharp
 public Feature NearestTo(IPoint point)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| point | IPoint | बिंदु। |
+| बिंदु | IPoint | बिंदु। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-प्रदान किए गए बिंदु के लिए निकटतम सुविधा।
+प्रदान किए गए बिंदु का निकटतम फीचर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | मुद्दा यह है`null`. |
+| ArgumentNullException | बिंदु `null` है। |
 | ArgumentException | बिंदु खाली है या मान्य नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: CurvePolygon.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon तरक. ऑपरेटर क लगू करत है.
+title: "CurvePolygon.op_Inequality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon मेथड। ऑपरेटर को लागू करता है"
 type: docs
 weight: 190
 url: /hi/net/aspose.gis.geometries/curvepolygon/op_inequality/
 ---
 ## CurvePolygon Inequality operator
 
-ऑपरेटर को लागू करता है!=.
+ऑपरेटर != को लागू करता है।
 
 ```csharp
 public static bool operator !=(CurvePolygon a, CurvePolygon b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | CurvePolygon | ए उदाहरण। |
-| b | CurvePolygon | बी उदाहरण। |
+| a | CurvePolygon | A इंस्टेंस। |
+| b | CurvePolygon | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

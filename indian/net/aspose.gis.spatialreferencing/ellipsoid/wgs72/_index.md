@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Wgs72
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Ellipsoid संपत्त. WGS 72 दर्घवृत्त
+title: "Ellipsoid.Wgs72"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Ellipsoid प्रॉपर्टी। WGS 72 ellipsoid।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.spatialreferencing/ellipsoid/wgs72/
 ---
 ## Ellipsoid.Wgs72 property
 
-WGS 72 दीर्घवृत्त।
+WGS 72 अण्डाकार।
 
 ```csharp
 public static Ellipsoid Wgs72 { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Ellipsoid](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

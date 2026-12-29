@@ -1,24 +1,24 @@
 ---
-title: VectorMapLayer.FeaturesSequence
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorMapLayer संपत्त. इसके द्वर प्रस्तुत सुवधओं क क्रमवेक्टर मैपलेयर .
+title: "VectorMapLayer.FeaturesSequence"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorMapLayer प्रॉपर्टी। इस VectorMapLayer द्वारा प्रतिनिधित्व किया गया फीचर अनुक्रम"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering/vectormaplayer/featuressequence/
 ---
 ## VectorMapLayer.FeaturesSequence property
 
-इसके द्वारा प्रस्तुत सुविधाओं का क्रम`वेक्टर मैपलेयर` .
+इस `VectorMapLayer` द्वारा प्रतिनिधित्व किया गया फीचर्स अनुक्रम।
 
 ```csharp
 public FeaturesSequence FeaturesSequence { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

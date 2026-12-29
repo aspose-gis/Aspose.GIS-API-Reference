@@ -1,14 +1,14 @@
 ---
-title: Class License
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.License कक्ष. घटक क लइसेंस देने के तरके प्रदन करत है
+title: "क्लास License"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.License क्लास। घटक को लाइसेंस करने के लिए मेथड्स प्रदान करता है।"
 type: docs
-weight: 1270
+weight: 3410
 url: /hi/net/aspose.gis/license/
 ---
 ## License class
 
-घटक को लाइसेंस देने के तरीके प्रदान करता है।
+घटक को लाइसेंस करने के लिए मेथड्स प्रदान करता है।
 
 ```csharp
 public class License
@@ -18,18 +18,18 @@ public class License
 
 | नाम | विवरण |
 | --- | --- |
-| [License](license/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [License](license/)() | इस क्लास की नई इंस्टेंस को इनिशियलाइज़ करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | घटक को लाइसेंस देता है। |
-| [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | घटक को लाइसेंस देता है। |
+| [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | घटक को लाइसेंस करता है। |
+| [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | घटक को लाइसेंस करता है। |
 
-### उदाहरण
+## उदाहरण
 
-इस उदाहरण में, MyLicense.lic नामक एक लाइसेंस फ़ाइल को उस फ़ोल्डर में खोजने का प्रयास किया जाएगा जिसमें घटक शामिल है, उस फ़ोल्डर में जिसमें कॉलिंग असेंबली, प्रविष्टि असेंबली के फ़ोल्डर में और उसके बाद कॉलिंग असेंबली के एम्बेडेड संसाधन।
+इस उदाहरण में, घटक वाली फ़ोल्डर, कॉलिंग असेंबली वाली फ़ोल्डर, एंट्री असेंबली वाली फ़ोल्डर और फिर कॉलिंग असेंबली के एम्बेडेड रिसोर्सेज़ में MyLicense.lic नाम की लाइसेंस फ़ाइल खोजने का प्रयास किया जाएगा।
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-### यह सभी देखें
+घटक जार फ़ाइल:
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### साथ ही देखें
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

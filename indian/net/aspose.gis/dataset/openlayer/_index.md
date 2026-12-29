@@ -1,44 +1,44 @@
 ---
-title: Dataset.OpenLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Dataset तरक. नर्दष्ट नम वल परत क पढ़ने के लए खलत है.
+title: "Dataset.OpenLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Dataset मेथड। निर्दिष्ट नाम वाले लेयर को पढ़ने के लिए खोलता है"
 type: docs
-weight: 110
+weight: 130
 url: /hi/net/aspose.gis/dataset/openlayer/
 ---
 ## Dataset.OpenLayer method
 
-निर्दिष्ट नाम वाली परत को पढ़ने के लिए खोलता है.
+निर्दिष्ट नाम वाले लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | खोली जाने वाली परत का नाम. |
-| options | DriverOptions | खुले विकल्प। |
+| नाम | String | खोलने के लिए लेयर का नाम। |
+| विकल्प | DriverOptions | खोलने के विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-परत पढ़ने के लिए खुल गई।
+पढ़ने के लिए खोला गया लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | निर्दिष्ट नाम वाली परत मौजूद नहीं है; विकल्प ऑब्जेक्ट में इस डेटासेट के लिए गलत प्रकार है। |
-| ArgumentException | इस डेटासेट के लिए विकल्प ऑब्जेक्ट का प्रकार गलत है। |
-| ArgumentNullException | नाम है`null`. |
-| [GisException](../../gisexception/) | परत से सुविधा पढ़ने में त्रुटि. |
+| ArgumentException | निर्दिष्ट नाम वाला लेयर मौजूद नहीं है; Options object इस डेटासेट के लिए गलत प्रकार का है। |
+| ArgumentException | Options object इस डेटासेट के लिए गलत प्रकार का है। |
+| ArgumentNullException | नाम `null` है। |
+| [GisException](../../gisexception/) | लेयर से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* नाम स्थान [Aspose.Gis](../../dataset/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

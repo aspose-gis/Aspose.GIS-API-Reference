@@ -1,42 +1,42 @@
 ---
-title: GeoConvert.ParsePointText
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoConvert तरक. नर्देशंक वल स्ट्रंग क IPoint ऑब्जेक्ट में कनवर्ट करत है.
+title: "GeoConvert.ParsePointText"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoConvert मेथड। स्ट्रिंग जिसमें निर्देशांक होते हैं उसे IPoint ऑब्जेक्ट में बदलता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/geoconvert/parsepointtext/
 ---
 ## GeoConvert.ParsePointText method
 
-निर्देशांक वाली स्ट्रिंग को IPoint ऑब्जेक्ट में कनवर्ट करता है.
+निर्देशांक वाली स्ट्रिंग को IPoint ऑब्जेक्ट में परिवर्तित करता है।
 
 ```csharp
 public static IPoint ParsePointText(string text)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| text | String | एक स्ट्रिंग जिसमें कन्वर्ट करने के लिए निर्देशांक होते हैं। |
+| पाठ | String | एक स्ट्रिंग जिसमें परिवर्तित करने के लिए निर्देशांक होते हैं। स्ट्रिंग में अक्षांश और देशांतर दोनों निर्देशांक होने चाहिए। निर्देशांक को व्हाइटस्पेस, कॉमा या सेमीकोलन द्वारा अलग किया जाना चाहिए। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-IPoint ऑब्जेक्ट निर्देशांक के साथ जो इनपुट स्ट्रिंग के समतुल्य हैं।
+इनपुट स्ट्रिंग के बराबर निर्देशांक वाला IPoint ऑब्जेक्ट।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | [GisException](../../gisexception/) |  |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-उदाहरण: "80° 151°", "74°50.82', 172°08.21'", "80°;151°", "2CMB", "2CMB6682893142", "2C MB 66828 93142", "WMAQ12405535".
+उदाहरण: "80° 151°", "74°50.82', 172°08.21'", "80°;151°", "2CMB", "2CMB6682893142", "2C MB 66828 93142", "WMAQ12405535"।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [GeoConvert](../)
-* नाम स्थान [Aspose.Gis](../../geoconvert/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

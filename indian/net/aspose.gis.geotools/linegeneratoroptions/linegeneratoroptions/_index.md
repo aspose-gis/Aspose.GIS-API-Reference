@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.LineGeneratorOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineGeneratorOptions नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "LineGeneratorOptions.LineGeneratorOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineGeneratorOptions कंस्ट्रक्टर। डिफ़ॉल्ट रूप से इनिशियल फ़ील्ड्स के साथ एक इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geotools/linegeneratoroptions/linegeneratoroptions/
 ---
 ## LineGeneratorOptions constructor
 
-डिफ़ॉल्ट कंस्ट्रक्टर।
+डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं।
 
 ```csharp
 public LineGeneratorOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LineGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Metered.SetMeteredKey
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Metered तरक. सर्वजनक और नज कुंज सेट करत है
+title: "Metered.SetMeteredKey"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Metered मेथड। मीटरड सार्वजनिक और निजी कुंजी सेट करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-सार्वजनिक और निजी कुंजी सेट करता है
+मीटर सार्वजनिक और निजी कुंजी सेट करता है
 
 ```csharp
 public static void SetMeteredKey(string publicKey, string privateKey)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | publicKey | String | सार्वजनिक कुंजी |
-| privateKey | String | निजी चाबी |
+| privateKey | String | निजी कुंजी |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Metered](../)
-* नाम स्थान [Aspose.Gis](../../metered/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

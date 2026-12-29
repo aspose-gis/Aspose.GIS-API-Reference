@@ -1,147 +1,147 @@
 ---
-title: RasterDriver.OpenLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterDriver तरक. परत क पढ़ने के लए खलत है.
+title: "RasterDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterDriver मेथड। पढ़ने के लिए लेयर खोलता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/rasterdriver/openlayer/
 ---
 ## OpenLayer(AbstractPath, RasterDriverOptions) {#openlayer_1}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | RasterDriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | RasterDriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+एक इंस्टेंस [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर रेखापुंज परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर रास्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* नाम स्थान [Aspose.Gis](../../rasterdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string) {#openlayer_2}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public RasterLayer OpenLayer(string path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+एक इंस्टेंस [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentNullException | पाथ `null` है। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर रेखापुंज परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर रास्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriver](../)
-* नाम स्थान [Aspose.Gis](../../rasterdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+एक इंस्टेंस [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentNullException | पाथ `null` है। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर रेखापुंज परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर रास्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriver](../)
-* नाम स्थान [Aspose.Gis](../../rasterdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, RasterDriverOptions) {#openlayer_3}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | RasterDriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | RasterDriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+एक इंस्टेंस [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर रेखापुंज परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर रास्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* नाम स्थान [Aspose.Gis](../../rasterdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

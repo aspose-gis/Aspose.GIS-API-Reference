@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Shapefile
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Shapefile नेमस्पेस शेपफइल फर्मेट के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Formats.Shapefile"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Shapefile नेमस्पेस Shapefile फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है"
 type: docs
-weight: 180
+weight: 420
 url: /hi/net/aspose.gis.formats.shapefile/
 ---
-`Aspose.Gis.Formats.Shapefile` नेमस्पेस शेपफाइल फॉर्मेट के साथ काम करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Formats.Shapefile` नेमस्पेस Shapefile फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [ShapefileDriver](./shapefiledriver/) | शेपफाइल फॉर्मेट के लिए एक ड्राइवर। |
-| [ShapefileOptions](./shapefileoptions/) | शेपफाइल फॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। फिलहाल, ड्राइवर कोई अनुकूलन विकल्प प्रदान नहीं करता है। |
+| [ShapefileDriver](./shapefiledriver/) | Shapefile फ़ॉर्मेट के लिए एक ड्राइवर। |
+| [ShapefileOptions](./shapefileoptions/) | Shapefile फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। वर्तमान में, ड्राइवर कोई अनुकूलन योग्य विकल्प प्रदान नहीं करता है। |
 
 

@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.RasterCellSize
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterCellSize नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "RasterCellSize.RasterCellSize"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterCellSize कंस्ट्रक्टर। RasterCellSize का एक इंस्टेंस बनाएं।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster/rastercellsize/rastercellsize/
 ---
 ## RasterCellSize constructor
 
-डिफ़ॉल्ट कंस्ट्रक्टर।
+एक इंस्टेंस बनाएं [`RasterCellSize`](../)।
 
 ```csharp
 public RasterCellSize()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterCellSize](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rastercellsize/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

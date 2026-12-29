@@ -1,27 +1,27 @@
 ---
-title: Identifier.GetEpsgCode
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Identifier तरक. यद यह वस्तु एक वैध ईपएसज पहचनकर्त क प्रतनधत्व करत है जैसे  प्रधकरण क नम ईपएसज है और प्रधकरण अद्वतय पहचनकर्त पूर्णंक है  इसे वपस करें अन्यथ  वपस 1.
+title: "Identifier.GetEpsgCode"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Identifier मेथड। यदि यह ऑब्जेक्ट एक वैध EPSG पहचानकर्ता दर्शाता है, उदाहरण के लिए अधिकार का नाम EPSG है और अधिकार का यूनिक आइडेंटिफायर एक पूर्णांक है, तो उसे लौटाएँ। अन्यथा 1 लौटाएँ।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.spatialreferencing/identifier/getepsgcode/
 ---
 ## Identifier.GetEpsgCode method
 
-यदि यह वस्तु एक वैध ईपीएसजी पहचानकर्ता का प्रतिनिधित्व करती है (जैसे - प्राधिकरण का नाम "ईपीएसजी" है और प्राधिकरण अद्वितीय पहचानकर्ता पूर्णांक है) - इसे वापस करें। अन्यथा - वापसी -1.
+यदि यह वस्तु एक मान्य EPSG पहचानकर्ता का प्रतिनिधित्व करती है (उदा. - प्राधिकरण नाम "EPSG" है और प्राधिकरण अद्वितीय पहचानकर्ता पूर्णांक है) - इसे लौटाएँ। अन्यथा -1 लौटाएँ।
 
 ```csharp
 public int GetEpsgCode()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-ईपीएसजी पहचानकर्ता इस वस्तु द्वारा दर्शाया गया है। यदि यह वस्तु EPSG पहचानकर्ता का प्रतिनिधित्व नहीं करती है - वापसी -1.
+इस ऑब्जेक्ट द्वारा दर्शाया गया EPSG पहचानकर्ता। यदि यह ऑब्जेक्ट EPSG पहचानकर्ता नहीं दर्शाता है - तो -1 लौटाएँ।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../identifier/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

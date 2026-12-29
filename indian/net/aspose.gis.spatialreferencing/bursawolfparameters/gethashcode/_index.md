@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.GetHashCode
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BursaWolfParameters तरक. डफ़ल्ट हैश फ़ंक्शन के रूप में कर्य करत है
+title: "BursaWolfParameters.GetHashCode"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BursaWolfParameters मेथड। डिफ़ॉल्ट हैश फ़ंक्शन के रूप में कार्य करता है"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
@@ -14,18 +14,18 @@ url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
 public override int GetHashCode()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 वर्तमान वस्तु के लिए एक हैश कोड।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-चूंकि इस वर्ग के बराबर डेल्टा के साथ युगल की तुलना का उपयोग करते हैं, इससे बेहतर कुछ नहीं है तो इस विधि के लिए एक स्थिरांक का उपयोग किया जा सकता है।
+चूँकि इस क्लास का Equals डेल्टा के साथ डबल्स की तुलना करता है, इस मेथड के लिए स्थिरांक से बेहतर कुछ नहीं उपयोग किया जा सकता। प्रदर्शन हानि से बचने के लिए, इस क्लास की ऑब्जेक्ट्स को हैश टेबल में कुंजी के रूप में उपयोग न करने की सलाह दी जाती है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

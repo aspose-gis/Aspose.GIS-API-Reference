@@ -1,49 +1,49 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MarkerPatternFill नर्मत. क एक नय उदहरण प्ररंभ करत हैMarkerPatternFill वर्ग.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MarkerPatternFill कंस्ट्रक्टर। MarkerPatternFill क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`MarkerPatternFill`](../) वर्ग.
+[`MarkerPatternFill`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public MarkerPatternFill()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MarkerPatternFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`MarkerPatternFill`](../) वर्ग.
+[`MarkerPatternFill`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | MarkerPatternFill | अन्य[`MarkerPatternFill`](../) से डेटा कॉपी करने के लिए। |
+| other | MarkerPatternFill | डेटा कॉपी करने के लिए अन्य [`MarkerPatternFill`](../) । |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MarkerPatternFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,36 +1,36 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileDriver तरक. नर्धरत करत है क नर्दष्ट स्थनक संदर्भ प्रणल ड्रइवर द्वर समर्थत है य नहं
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileDriver मेथड। निर्धारित करता है कि निर्दिष्ट स्पैशियल रेफरेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis/filedriver/supportsspatialreferencesystem/
 ---
 ## FileDriver.SupportsSpatialReferenceSystem method
 
-निर्धारित करता है कि निर्दिष्ट स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित है या नहीं।
+निर्धारित करता है कि निर्दिष्ट स्पैशियल रेफ़रेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं।
 
 ```csharp
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूलियन मान, यह दर्शाता है कि क्या निर्दिष्ट स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित है। `null` किसी भी ड्राइवर द्वारा समर्थित माना जाता है।
+बूलियन मान, जो दर्शाता है कि निर्दिष्ट स्पैशियल रेफरेंस सिस्टम ड्राइवर द्वारा समर्थित है या नहीं। `null` को किसी भी ड्राइवर द्वारा समर्थित माना जाता है।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि स्थानिक संदर्भ प्रणाली समर्थित नहीं है, और आप इसे पास करते हैं[`CreateLayer`](../createlayer/) विधि, एNotSupportedException फेंक दिया जाएगा.
+यदि स्पैशियल रेफरेंस सिस्टम समर्थित नहीं है, और आप इसे [`CreateLayer`](../createlayer/) मेथड को पास करते हैं, तो NotSupportedException फेंका जाएगा।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

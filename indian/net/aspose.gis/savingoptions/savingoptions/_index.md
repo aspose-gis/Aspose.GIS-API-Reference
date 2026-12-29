@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SavingOptions नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "SavingOptions.SavingOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SavingOptions कन्स्ट्रक्टर। डिफ़ॉल्ट कन्स्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/savingoptions/savingoptions/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis/savingoptions/savingoptions/
 public SavingOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SavingOptions](../)
-* नाम स्थान [Aspose.Gis](../../savingoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

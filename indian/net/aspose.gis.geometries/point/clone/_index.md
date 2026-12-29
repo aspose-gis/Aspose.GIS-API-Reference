@@ -1,28 +1,28 @@
 ---
-title: Point.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Point तरक. इस उदहरण क क्लन करत है
+title: "Point.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Point मेथड। इस उदाहरण की प्रतिलिपि बनाता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.geometries/point/clone/
 ---
 ## Point.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का क्लोन
+इस इंस्टेंस की क्लोन
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../../geometry/)
 * class [Point](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../point/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

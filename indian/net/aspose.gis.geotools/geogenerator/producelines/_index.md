@@ -1,42 +1,42 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoGenerator तरक. एक द गई यदृच्छक वस्तुओं क संख्य के सथ एक नय IlineString एन्युमरेटर बनत है सभ एक नश्चत सम के भतर
+title: "GeoGenerator.ProduceLines"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoGenerator मेथड। एक नया ILineString Enumerator बनाता है जिसमें दिए गए संख्या में रैंडम आइटम होते हैं, सभी एक दिए गए एक्सटेंट के भीतर।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-एक दी गई यादृच्छिक वस्तुओं की संख्या के साथ एक नया IlineString एन्युमरेटर बनाता है, सभी एक निश्चित सीमा के भीतर।
+दिए गए संख्या में रैंडम आइटम्स के साथ एक नया ILineString एन्यूमरेटर बनाता है, सभी एक निर्दिष्ट सीमा के भीतर होते हैं।
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| rect | Extent | निर्दिष्ट क्षेत्र (देखें[`क्षेत्र`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | रेखा निर्माण विकल्प (देखें[`लाइन जेनरेटर विकल्प`](../../linegeneratoroptions/)) |
+| rect | Extent | निर्दिष्ट क्षेत्र (देखें [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | लाइन निर्माण विकल्प (देखें [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-लाइनों की सरणी (की गणना देखें[`IlineString`](../../../aspose.gis.geometries/ilinestring/))
+लाइन की एरे (देखें [`ILineString`](../../../aspose.gis.geometries/ilinestring/) का एन्ह्यूमरेशन)
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | पंक्तियों की संख्या एक से अधिक होनी चाहिए। |
-| NullReferenceException | सीमा का एक मान होना चाहिए (NULL नहीं होना चाहिए) |
+| ArgumentOutOfRangeException | लाइन की संख्या एक से अधिक होनी चाहिए। |
+| NullReferenceException | Extent का मान होना चाहिए (NULL नहीं होना चाहिए) |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILineString](../../../aspose.gis.geometries/ilinestring/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../geogenerator/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

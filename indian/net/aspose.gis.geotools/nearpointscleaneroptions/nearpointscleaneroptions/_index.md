@@ -1,43 +1,43 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: NearPointsCleanerOptions नर्मत. डफ़ल्ट रूप से init फ़ल्ड्स के सथ एक उदहरण बनएँ
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NearPointsCleanerOptions कन्स्ट्रक्टर। डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-डिफ़ॉल्ट रूप से init फ़ील्ड्स के साथ एक उदाहरण बनाएँ।
+डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं।
 
 ```csharp
 public NearPointsCleanerOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NearPointsCleanerOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-इंस्टेंस की कॉपी बनाएं[`NearPointsCleanerOptions`](../) .
+इंस्टेंस की कॉपी बनाएं [`NearPointsCleanerOptions`](../)।
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | स्रोत वस्तु। |
+| स्रोत | NearPointsCleanerOptions | स्रोत ऑब्जेक्ट। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NearPointsCleanerOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

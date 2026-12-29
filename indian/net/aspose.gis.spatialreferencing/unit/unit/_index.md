@@ -1,30 +1,30 @@
 ---
-title: Unit.Unit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit नर्मत. नय उदहरण बनएं
+title: "Unit.Unit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/unit/unit/
 ---
 ## Unit constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public Unit(string name, double factor, Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | इकाई का नाम। |
-| factor | Double | यदि यह लंबाई इकाई है, या रेडियन है, यदि यह कोण इकाई है, तो मीटर का कारक। |
-| identifier | Identifier | इकाई की पहचानकर्ता। |
+| नाम | String | Unit का नाम। |
+| factor | Double | मीटर के लिए फ़ैक्टर, यदि यह लंबाई यूनिट है, या रेडियन के लिए, यदि यह कोण यूनिट है। |
+| पहचानकर्ता | पहचानकर्ता | Unit का पहचानकर्ता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontSize
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. पठ क आकर
+title: "SimpleLabeling.FontSize"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। टेक्स्ट का आकार"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
@@ -16,15 +16,15 @@ public Measurement FontSize { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | मान धनात्मक नहीं है। |
+| ArgumentException | मान सकारात्मक नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeDashPattern
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleFill संपत्त. दूर क एक सरण नर्दष्ट करत है ज वैकल्पक डैश क लंबई और धरशय लइनं में रक्त स्थन नर्दष्ट करत है
+title: "SimpleFill.StrokeDashPattern"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleFill प्रॉपर्टी। एक दूरीयों की एरे निर्दिष्ट करता है जो डैश्ड लाइनों में वैकल्पिक डैश और स्पेस की लंबाई को परिभाषित करती है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/
 ---
 ## SimpleFill.StrokeDashPattern property
 
-दूरी की एक सरणी निर्दिष्ट करता है जो वैकल्पिक डैश की लंबाई और धराशायी लाइनों में रिक्त स्थान निर्दिष्ट करता है।
+एक दूरीयों की सरणी निर्दिष्ट करता है जो डैश वाली रेखाओं में वैकल्पिक डैश और स्पेस की लंबाई को दर्शाती है।
 
 ```csharp
 public IEnumerable<Measurement> StrokeDashPattern { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

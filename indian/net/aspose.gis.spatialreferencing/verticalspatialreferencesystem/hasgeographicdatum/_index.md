@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.HasGeographicDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VerticalSpatialReferenceSystem संपत्त. रटर्नfalse  चूंक वर्टकल SRS में भगलक डेटम नहं है.
+title: "VerticalSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VerticalSpatialReferenceSystem प्रॉपर्टी। false लौटाता है क्योंकि Vertical SRS में भौगोलिक डेटम नहीं है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/hasgeographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.HasGeographicDatum property
 
-रिटर्न`false` , चूंकि वर्टिकल SRS में भौगोलिक डेटाम नहीं है.
+`false` लौटाता है, क्योंकि ऊर्ध्वाधर SRS में भौगोलिक डेटम नहीं है।
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VerticalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

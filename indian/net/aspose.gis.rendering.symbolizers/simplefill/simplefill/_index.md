@@ -1,49 +1,49 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleFill नर्मत. नय उदहरण बनत है
+title: "SimpleFill.SimpleFill"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleFill कंस्ट्रक्टर. नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
 ---
 ## SimpleFill() {#constructor}
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public SimpleFill()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleFill`](../) वर्ग.
+एक नया इंस्टेंस इनिशियलाइज़ करता है [`SimpleFill`](../) क्लास का.
 
 ```csharp
 public SimpleFill(SimpleFill other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | SimpleFill | अन्य[`SimpleFill`](../) से डेटा कॉपी करने के लिए। |
+| other | SimpleFill | डेटा कॉपी करने के लिए अन्य [`SimpleFill`](../). |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

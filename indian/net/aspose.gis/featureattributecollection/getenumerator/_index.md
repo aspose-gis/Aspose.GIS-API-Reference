@@ -1,28 +1,28 @@
 ---
-title: FeatureAttributeCollection.GetEnumerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttributeCollection तरक. एक एन्यूमरेटर लटत है ज संग्रह के मध्यम से पुनरवृत करत है
+title: "FeatureAttributeCollection.GetEnumerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttributeCollection मेथड। एक एनेमरेटर लौटाता है जो संग्रह के माध्यम से इटररेट करता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis/featureattributecollection/getenumerator/
 ---
 ## FeatureAttributeCollection.GetEnumerator method
 
-एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है।
+एक इटरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है।
 
 ```csharp
 public IEnumerator<FeatureAttribute> GetEnumerator()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक प्रगणक जिसका उपयोग संग्रह के माध्यम से पुनरावृति करने के लिए किया जा सकता है।
+एक एनेमरेटर जो संग्रह के माध्यम से इटररेट करने के लिए उपयोग किया जा सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

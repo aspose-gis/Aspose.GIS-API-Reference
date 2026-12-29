@@ -1,14 +1,14 @@
 ---
-title: Enum LineJoin
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.LineJoin एनुम. नर्धरत करत है क रेखखंडं के प्रतच्छेदनं पर रेखएँ कैसे प्रस्तुत क जत हैं
+title: "Enum LineJoin"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.LineJoin enum. निर्धारित करता है कि रेखा खंडों के अंतर्संयोजन पर रेखाएँ कैसे रेंडर की जाती हैं।"
 type: docs
-weight: 1710
+weight: 4160
 url: /hi/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-निर्धारित करता है कि रेखाखंडों के प्रतिच्छेदनों पर रेखाएँ कैसे प्रस्तुत की जाती हैं।
+निर्धारित करता है कि रेखा खंडों के प्रतिच्छेदन पर रेखाएँ कैसे प्रदर्शित होती हैं।
 
 ```csharp
 public enum LineJoin
@@ -16,15 +16,15 @@ public enum LineJoin
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Miter | `0` | तेज़ कोने। |
+| Miter | `0` | तीखा कोना। |
 | Round | `1` | गोल कोना। |
-| Bevel | `2` | तिरछा कोना। |
+| Bevel | `2` | विकर्ण कोना। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

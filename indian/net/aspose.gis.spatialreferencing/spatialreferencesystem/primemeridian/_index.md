@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.PrimeMeridian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. इस SRS. क प्रमुख यम्यत्तर लटत है
+title: "SpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। इस SRS का प्राइम मेरिडियन लौटाती है।"
 type: docs
 weight: 160
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
 ---
 ## SpatialReferenceSystem.PrimeMeridian property
 
-इस SRS. की प्रमुख याम्योत्तर लौटाता है
+इस SRS का प्राइम मेरिडियन लौटाता है।
 
 ```csharp
 public abstract PrimeMeridian PrimeMeridian { get; }
@@ -16,15 +16,15 @@ public abstract PrimeMeridian PrimeMeridian { get; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | इस SRS में प्रधान याम्योत्तर नहीं है।[`HasPrimeMeridian`](../hasprimemeridian/) |
+| InvalidOperationException | इस SRS में प्राइम मेरिडियन नहीं है। [`HasPrimeMeridian`](../hasprimemeridian/) |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

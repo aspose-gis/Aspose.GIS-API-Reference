@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.FromStream
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. एक बनत हैAbstractPath एक सेStream .
+title: "AbstractPath.FromStream"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। एक Stream से AbstractPath बनाता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-एक बनाता है[`AbstractPath`](../) एक सेStream .
+एक Stream से [`AbstractPath`](../) बनाता है।
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| stream | Stream | एक धारा बनाने के लिए[`AbstractPath`](../) से।`Aspose.GIS` धारा का निस्तारण नहीं करता। |
+| stream | Stream | एक Stream जिससे [`AbstractPath`](../) बनाया जा सके। `Aspose.GIS` Stream को डिस्पोज नहीं करता। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`AbstractPath`](../) निर्दिष्ट के साथStream इसकी सामग्री के रूप में.
+निर्दिष्ट Stream को सामग्री के रूप में रखने वाला [`AbstractPath`](../) का एक इंस्टेंस।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि एकल-फ़ाइल प्रारूप (जैसे कि GeoJSON या KML) में डेटा की एक धारा को पारित करने के लिए उपयोगी है जो अपेक्षा करती है[`AbstractPath`](../) .
+यह मेथड एकल-फ़ाइल फ़ॉर्मेट (जैसे GeoJSON या KML) में डेटा की स्ट्रीम को उन मेथड्स को पास करने के लिए उपयोगी है जो [`AbstractPath`](../) की अपेक्षा करते हैं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

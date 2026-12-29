@@ -1,14 +1,14 @@
 ---
-title: Class MixedGeometrySymbolizer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer कक्ष. कस फचर ज्यमत के लए उसके ज्यमत प्रकर के अनुसर सह प्रतक चन्ह लगू करत है
+title: "क्लास MixedGeometrySymbolizer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer क्लास। सही सिम्बोलाइज़र को फीचर जियोमेट्री पर उसके जियोमेट्री प्रकार के अनुसार लागू करता है।"
 type: docs
-weight: 1880
+weight: 4330
 url: /hi/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer class
 
-किसी फीचर ज्यामिति के लिए उसके ज्यामिति प्रकार के अनुसार सही प्रतीक चिन्ह लागू करता है।
+फ़ीचर की ज्योमेट्री प्रकार के अनुसार सही सिम्बोलाइज़र को फ़ीचर की ज्योमेट्री पर लागू करता है।
 
 ```csharp
 public class MixedGeometrySymbolizer : VectorSymbolizer
@@ -18,24 +18,24 @@ public class MixedGeometrySymbolizer : VectorSymbolizer
 
 | नाम | विवरण |
 | --- | --- |
-| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | परत में रेखा ज्यामिति के लिए उपयोग करने के लिए एक प्रतीक चिन्ह निर्दिष्ट करता है। |
-| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | परत में बिंदु ज्यामिति के लिए उपयोग करने के लिए एक प्रतीक चिन्ह निर्दिष्ट करता है। |
-| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | परत में बहुभुज ज्यामिति के लिए उपयोग करने के लिए एक प्रतीक निर्दिष्ट करता है। |
+| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | लेयर में लाइन जियोमेट्री के लिए उपयोग करने वाले सिम्बोलाइज़र को निर्दिष्ट करता है। |
+| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | लेयर में पॉइंट जियोमेट्री के लिए उपयोग करने वाले सिम्बोलाइज़र को निर्दिष्ट करता है। |
+| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | लेयर में पॉलीगॉन जियोमेट्री के लिए उपयोग करने वाले सिम्बोलाइज़र को निर्दिष्ट करता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह मिश्रित ज्यामिति प्रकार की परतों या ज्यामिति संग्रह वाली परतों के लिए उपयोगी है।
+यह मिश्रित जियोमेट्री प्रकार की लेयर्स या जियोमेट्री कलेक्शन वाली लेयर्स के लिए उपयोगी है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

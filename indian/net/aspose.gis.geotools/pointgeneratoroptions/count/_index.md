@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PointGeneratorOptions संपत्त. बनने के लए अंकं क संख्य
+title: "PointGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PointGeneratorOptions property. बनाने के लिए बिंदुओं की संख्या"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geotools/pointgeneratoroptions/count/
 ---
 ## PointGeneratorOptions.Count property
 
-बनाने के लिए अंकों की संख्या।
+बनाने के लिए बिंदुओं की संख्या।
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PointGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CompoundCurve.Reverse
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundCurve तरक. इसे उल्ट करत हैCompoundCurve . वह है  वक्रं क उल्ट क्रम और इस यगक वक्र के अंदर प्रत्येक वक्र
+title: "CompoundCurve.Reverse"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundCurve मेथड। इस CompoundCurve को उल्टा करता है। अर्थात् वक्रों का क्रम उलटा और इस संयोजित वक्र के भीतर प्रत्येक वक्र उलटा हो जाता है।"
 type: docs
 weight: 170
 url: /hi/net/aspose.gis.geometries/compoundcurve/reverse/
 ---
 ## CompoundCurve.Reverse method
 
-इसे उल्टा करता है[`CompoundCurve`](../) . वह है - वक्रों का उल्टा क्रम और इस यौगिक वक्र के अंदर प्रत्येक वक्र।
+इस [`CompoundCurve`](../) को उलटता है। अर्थात - वक्रों का क्रम उलटें और इस संयुक्त वक्र के भीतर प्रत्येक वक्र को उलटें।
 
 ```csharp
 public override void Reverse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

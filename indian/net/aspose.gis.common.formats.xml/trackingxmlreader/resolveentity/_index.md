@@ -1,0 +1,21 @@
+---
+title: "TrackingXmlReader.ResolveEntity"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TrackingXmlReader विधि."
+type: docs
+weight: 260
+url: /hi/net/aspose.gis.common.formats.xml/trackingxmlreader/resolveentity/
+---
+## TrackingXmlReader.ResolveEntity method
+
+```csharp
+public override void ResolveEntity()
+```
+
+### साथ ही देखें
+
+* class [TrackingXmlReader](../)
+* namespace [Aspose.Gis.Common.Formats.Xml](../../trackingxmlreader/)
+* assembly [Aspose.GIS](../../../)
+
+

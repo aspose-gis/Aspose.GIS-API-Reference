@@ -1,64 +1,64 @@
 ---
-title: TransformationException.TransformationException
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TransformationException नर्मत. नय उदहरण बनएं
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TransformationException कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
 ---
 ## TransformationException() {#constructor}
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public TransformationException()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TransformationException](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string) {#constructor_1}
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public TransformationException(string message)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | message | String | त्रुटि संदेश। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TransformationException](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string, Exception) {#constructor_2}
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public TransformationException(string message, Exception inner)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | message | String | त्रुटि संदेश। |
-| inner | Exception | आंतरिक अपवाद |
+| inner | अपवाद | आंतरिक अपवाद |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TransformationException](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

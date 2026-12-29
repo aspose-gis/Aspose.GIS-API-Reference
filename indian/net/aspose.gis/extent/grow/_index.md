@@ -1,59 +1,59 @@
 ---
-title: Extent.Grow
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent तरक. इस हद तक बढ़त है इसलए इसमें तर्क शमल है
+title: "Extent.Grow"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent विधि। इस विस्तार को बढ़ाता है ताकि यह तर्क को शामिल करे।"
 type: docs
 weight: 160
 url: /hi/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-इस हद तक बढ़ता है इसलिए इसमें तर्क शामिल है।
+इस विस्तार को बढ़ाता है ताकि यह तर्क को सम्मिलित करे।
 
 ```csharp
 public void Grow(Extent extent)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| extent | Extent | अन्य हद। |
+| एक्स्टेंट | एक्स्टेंट | अन्य विस्तार। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) इस हद तक और तर्क दोनों नहीं हैं`null` और एक दूसरे के बराबर नहीं। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) इस एक्स्टेंट और तर्क दोनों `null` नहीं हैं और एक दूसरे के बराबर नहीं हैं। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-अगर[`SpatialReferenceSystem`](../spatialreferencesystem/) इसका एसआरएस है`null` तो यह तर्क के एसआरएस के साथ अद्यतन किया जाता है।
+यदि इस SRS का [`SpatialReferenceSystem`](../spatialreferencesystem/) `null` है तो इसे तर्क के SRS से अपडेट किया जाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-इस हद तक बढ़ता है इसलिए इसमें निर्दिष्ट बिंदु शामिल होता है।
+इस विस्तार को बढ़ाता है ताकि यह निर्दिष्ट बिंदु को सम्मिलित करे।
 
 ```csharp
 public void Grow(double x, double y)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| x | Double | X शामिल करने के लिए समन्वय करता है। |
-| y | Double | Y शामिल करने के लिए समन्वय करता है। |
+| x | Double | शामिल करने के लिए X निर्देशांक। |
+| y | Double | शामिल करने के लिए Y निर्देशांक। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

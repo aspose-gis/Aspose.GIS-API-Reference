@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Osgb36BritishNationalGrid
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. OSGB 36 / ब्रटश नेशनल ग्रड EPSG27700 स्थनक संदर्भ प्रणल
+title: "SpatialReferenceSystem.Osgb36BritishNationalGrid"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। OSGB 36 / British National Grid EPSG27700 स्पैशियल रेफ़रेंस सिस्टम"
 type: docs
 weight: 300
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36britishnationalgrid/
@@ -14,11 +14,11 @@ OSGB 36 / ब्रिटिश नेशनल ग्रिड (EPSG:27700) स
 public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

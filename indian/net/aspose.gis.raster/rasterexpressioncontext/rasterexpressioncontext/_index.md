@@ -1,28 +1,28 @@
 ---
-title: RasterExpressionContext.RasterExpressionContext
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterExpressionContext नर्मत. क उदहरण बनएंRasterExpressionContext
+title: "RasterExpressionContext.RasterExpressionContext"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterExpressionContext कंस्ट्रक्टर। RasterExpressionContext का एक इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster/rasterexpressioncontext/rasterexpressioncontext/
 ---
 ## RasterExpressionContext constructor
 
-का उदाहरण बनाएं[`RasterExpressionContext`](../)
+[`RasterExpressionContext`](../) का एक इंस्टेंस बनाएं
 
 ```csharp
 public RasterExpressionContext(int cellX, int cellY)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| cellX | Int32 | स्तंभ मान (x-निर्देशांक)। |
-| cellY | Int32 | पंक्ति मान (y-निर्देशांक)। |
+| cellX | Int32 | कॉलम मान (x-कोऑर्डिनेट)। |
+| cellY | Int32 | रो मान (y-कोऑर्डिनेट)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [RasterExpressionContext](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

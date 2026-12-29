@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.EnsureValidCoordinatesRange
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileGdbOptions संपत्त. क्य नर्देशंक मन्य सम में हने चहए.
+title: "FileGdbOptions.EnsureValidCoordinatesRange"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileGdbOptions प्रॉपर्टी। क्या कोऑर्डिनेट्स को वैध रेंज में होना चाहिए"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesrange/
 ---
 ## FileGdbOptions.EnsureValidCoordinatesRange property
 
-क्या निर्देशांक मान्य सीमा में होने चाहिए.
+क्या निर्देशांकों को वैध रेंज में होना चाहिए।
 
 ```csharp
 public bool EnsureValidCoordinatesRange { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह एक निर्माण विकल्प है और यह पढ़ने को प्रभावित नहीं करता है। यदि पर सेट है`true` मान्य सीमा से बाहर value के साथ एक निर्देशांक लिखने के प्रयास पर एक अपवाद फेंका जाएगा। अगर सेट है`false` इस तरह के निर्देशांक चुपचाप लिखे जाएंगे। मान्य सीमा द्वारा परिभाषित किया गया है[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) . को देखें[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) दस्तावेज़ इस बारे में पढ़ने के लिए कि समन्वय सटीक ग्रिड से मान्य सीमा कैसे निर्धारित की जाती है। डिफ़ॉल्ट है`false` .
+यह एक निर्माण विकल्प है और यह पढ़ने और संपादन को प्रभावित नहीं करता है। यदि इसे `true` पर सेट किया जाता है तो वैध रेंज से बाहर मानों वाले कोऑर्डिनेट को लिखने के प्रयास पर एक अपवाद फेंका जाएगा। यदि इसे `false` पर सेट किया जाता है तो ऐसा कोऑर्डिनेट चुपचाप लिखा जाएगा। वैध रेंज को [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) द्वारा परिभाषित किया गया है। वैध रेंज कैसे निर्धारित होती है, इसके बारे में पढ़ने के लिए [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) दस्तावेज़ देखें। डिफ़ॉल्ट `false` है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileGdbOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: VectorLayer.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. द्वर उपयग कए गए संसधनं क जर करत हैVectorLayer .
+title: "VectorLayer.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer विधि। VectorLayer द्वारा उपयोग किए गए संसाधनों को मुक्त करता है"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis/vectorlayer/dispose/
 ---
 ## VectorLayer.Dispose method
 
-द्वारा उपयोग किए गए संसाधनों को जारी करता है[`VectorLayer`](../) .
+[`VectorLayer`](../) द्वारा उपयोग किए गए संसाधनों को मुक्त करता है।
 
 ```csharp
 public void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,313 +1,313 @@
 ---
-title: VectorLayer.Create
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. परत बनत है और नई सुवधओं क जड़ने के लए इसे खलत है
+title: "VectorLayer.Create"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। लेयर बनाता है और नई सुविधाएँ जोड़ने के लिए इसे खोलता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/vectorlayer/create/
 ---
 ## Create(string, FileDriver) {#create_4}
 
-परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+लेयर बनाता है और नई फीचर्स जोड़ने के लिए इसे खोलता है।
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-लिखने वाली परत।
+एक केवल-लेखन लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में सुविधा लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल में फीचर लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions) {#create_5}
 
-परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+लेयर बनाता है और नई फीचर्स जोड़ने के लिए इसे खोलता है।
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-लिखने वाली परत।
+एक केवल-लेखन लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में सुविधा लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल में फीचर लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+लेयर बनाता है और नई फीचर्स जोड़ने के लिए इसे खोलता है।
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-लिखने वाली परत।
+एक केवल-लेखन लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में सुविधा लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल में फीचर लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+लेयर बनाता है और नई फीचर्स जोड़ने के लिए इसे खोलता है।
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-केवल-लिखने वाली परत।
+एक केवल-लेखन लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में सुविधा लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल में फीचर लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, SpatialReferenceSystem) {#create_7}
 
-परत बनाता है और इसे जोड़ने के लिए खोलता है।
+लेयर बनाता है और उसे जोड़ने के लिए खोलता है।
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../).
+एक [`VectorLayer`](../) का उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित नहीं है। उपयोग करें[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) यह जाँचने के लिए कि स्थानिक संदर्भ प्रणाली समर्थित है या नहीं। |
+| NotSupportedException | ड्राइवर द्वारा स्पैशियल रेफ़रेंस सिस्टम समर्थित नहीं है। यह जांचने के लिए कि स्पैशियल रेफ़रेंस सिस्टम समर्थित है या नहीं, [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) का उपयोग करें। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, SpatialReferenceSystem) {#create_3}
 
-परत बनाता है और इसे जोड़ने के लिए खोलता है।
+लेयर बनाता है और उसे जोड़ने के लिए खोलता है।
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../).
+एक [`VectorLayer`](../) का उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित नहीं है। उपयोग करें[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) यह जाँचने के लिए कि स्थानिक संदर्भ प्रणाली समर्थित है या नहीं। |
+| NotSupportedException | ड्राइवर द्वारा स्पैशियल रेफ़रेंस सिस्टम समर्थित नहीं है। यह जांचने के लिए कि स्पैशियल रेफ़रेंस सिस्टम समर्थित है या नहीं, [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) का उपयोग करें। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_6}
 
-परत बनाता है और इसे जोड़ने के लिए खोलता है।
+लेयर बनाता है और उसे जोड़ने के लिए खोलता है।
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../).
+एक [`VectorLayer`](../) का उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित नहीं है। उपयोग करें[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) यह जाँचने के लिए कि स्थानिक संदर्भ प्रणाली समर्थित है या नहीं। |
+| NotSupportedException | ड्राइवर द्वारा स्पैशियल रेफ़रेंस सिस्टम समर्थित नहीं है। यह जांचने के लिए कि स्पैशियल रेफ़रेंस सिस्टम समर्थित है या नहीं, [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) का उपयोग करें। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions, SpatialReferenceSystem) {#create_2}
 
-परत बनाता है और इसे जोड़ने के लिए खोलता है।
+लेयर बनाता है और उसे जोड़ने के लिए खोलता है।
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 | driver | FileDriver | उपयोग करने के लिए ड्राइवर। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../).
+एक [`VectorLayer`](../) का उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | स्थानिक संदर्भ प्रणाली ड्राइवर द्वारा समर्थित नहीं है। उपयोग करें[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) यह जाँचने के लिए कि स्थानिक संदर्भ प्रणाली समर्थित है या नहीं। |
+| NotSupportedException | ड्राइवर द्वारा स्पैशियल रेफ़रेंस सिस्टम समर्थित नहीं है। यह जांचने के लिए कि स्पैशियल रेफ़रेंस सिस्टम समर्थित है या नहीं, [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) का उपयोग करें। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

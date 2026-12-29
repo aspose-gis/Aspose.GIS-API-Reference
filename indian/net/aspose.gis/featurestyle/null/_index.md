@@ -1,24 +1,24 @@
 ---
-title: FeatureStyle.Null
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureStyle संपत्त. अशक्त शैल क एक उदहरण प्रप्त करत है
+title: "FeatureStyle.Null"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureStyle प्रॉपर्टी। null शैली का एक इंस्टेंस प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/featurestyle/null/
 ---
 ## FeatureStyle.Null property
 
-अशक्त शैली का एक उदाहरण प्राप्त करता है।
+null शैली का एक उदाहरण प्राप्त करता है।
 
 ```csharp
 public static IFeatureStyle Null { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* नाम स्थान [Aspose.Gis](../../featurestyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

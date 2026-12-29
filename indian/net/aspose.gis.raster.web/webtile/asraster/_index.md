@@ -1,28 +1,28 @@
 ---
-title: WebTile.AsRaster
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WebTile तरक. टइल समग्र क रेखपुंज परत के रूप में प्रस्तुत करत है
+title: "WebTile.AsRaster"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WebTile मेथड। टाइल कंटेंट को एक रास्टर लेयर के रूप में प्रस्तुत करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.raster.web/webtile/asraster/
 ---
 ## WebTile.AsRaster method
 
-टाइल सामग्री को रेखापुंज परत के रूप में प्रस्तुत करता है।
+टाइल की सामग्री को रास्टर लेयर के रूप में प्रस्तुत करता है।
 
 ```csharp
 public abstract RasterLayer AsRaster()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-रेखापुंज।
+रास्टर।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [WebTile](../)
-* नाम स्थान [Aspose.Gis.Raster.Web](../../webtile/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

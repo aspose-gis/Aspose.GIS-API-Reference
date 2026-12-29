@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileGdbDriver तरक. डेटसेट खलत है
+title: "FileGdbDriver.OpenDataset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileGdbDriver मेथड. डेटासेट खोलता है"
 type: docs
-weight: 70
+weight: 80
 url: /hi/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
@@ -14,32 +14,32 @@ url: /hi/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 public Dataset OpenDataset(string path, FileGdbOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | डेटासेट का पथ। |
-| options | FileGdbOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | डेटासेट का पाथ। |
+| विकल्प | FileGdbOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../../aspose.gis/dataset/).
+एक उदाहरण [`Dataset`](../../../aspose.gis/dataset/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | डेटासेट से परत पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../../aspose.gis/gisexception/) | डेटासेट से लेयर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,33 +51,33 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | डेटासेट का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | डेटासेट का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../../aspose.gis/dataset/).
+एक उदाहरण [`Dataset`](../../../aspose.gis/dataset/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | डेटासेट से परत पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../../aspose.gis/gisexception/) | डेटासेट से लेयर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -89,32 +89,32 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | डेटासेट का पथ। |
-| options | FileGdbOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | डेटासेट का पाथ। |
+| विकल्प | FileGdbOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../../aspose.gis/dataset/).
+एक उदाहरण [`Dataset`](../../../aspose.gis/dataset/) का।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | डेटासेट से परत पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../../aspose.gis/gisexception/) | डेटासेट से लेयर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

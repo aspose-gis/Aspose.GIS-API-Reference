@@ -1,23 +1,23 @@
 ---
-title: LocalSpatialReferenceSystem.AsLocal
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LocalSpatialReferenceSystem संपत्त. इसे वपस करें
+title: "LocalSpatialReferenceSystem.AsLocal"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LocalSpatialReferenceSystem प्रॉपर्टी। इसे लौटाएँ।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
 ---
 ## LocalSpatialReferenceSystem.AsLocal property
 
-इसे वापस करें।
+इसे लौटाएँ।
 
 ```csharp
 public override LocalSpatialReferenceSystem AsLocal { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LocalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MapLayer.Opacity
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MapLayer संपत्त. परत क अपरदर्शत.
+title: "MapLayer.Opacity"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MapLayer प्रॉपर्टी। लेयर की अपारदर्शिता"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering/maplayer/opacity/
 ---
 ## MapLayer.Opacity property
 
-परत की अपारदर्शिता.
+लेयर की अपारदर्शिता।
 
 ```csharp
 public double Opacity { get; set; }
@@ -16,14 +16,14 @@ public double Opacity { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | तर्क 0 से कम या 1 से अधिक है। |
+| ArgumentOutOfRangeException | आर्ग्युमेंट 0 से कम या 1 से अधिक है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../maplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

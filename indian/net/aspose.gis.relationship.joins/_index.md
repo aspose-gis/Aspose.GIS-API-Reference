@@ -1,17 +1,18 @@
 ---
-title: Aspose.Gis.Relationship.Joins
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Relationship.Joins नेमस्पेस परतं में शमल हने के लए कक्षएं प्रदन करत है.
+title: "Aspose.Gis.Relationship.Joins"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Relationship.Joins नेमस्पेस लेयर्स को जोड़ने के लिए क्लासेज़ प्रदान करता है"
 type: docs
-weight: 270
+weight: 650
 url: /hi/net/aspose.gis.relationship.joins/
 ---
-`Aspose.Gis.Relationship.Joins` नेमस्पेस परतों में शामिल होने के लिए कक्षाएं प्रदान करता है.
+`Aspose.Gis.Relationship.Joins` नेमस्पेस लेयर्स को जोड़ने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [JoinOptions](./joinoptions/) | जोड़ने वाली परतों के लिए विकल्प. |
+| [JoinByGeometryOptions](./joinbygeometryoptions/) | लेयर्स को जोड़ने के विकल्प। |
+| [JoinOptions](./joinoptions/) | लेयर्स को जोड़ने के विकल्प। |
 
 

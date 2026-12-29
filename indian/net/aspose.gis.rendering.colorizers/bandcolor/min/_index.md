@@ -1,7 +1,7 @@
 ---
-title: BandColor.Min
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BandColor संपत्त. न्यूनतम मन नर्दष्ट करत है
+title: "BandColor.Min"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BandColor प्रॉपर्टी। न्यूनतम मान निर्दिष्ट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/min/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/min/
 public double Min { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BandColor](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

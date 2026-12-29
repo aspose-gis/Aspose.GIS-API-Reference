@@ -1,23 +1,23 @@
 ---
-title: BandColor.BandIndex
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BandColor संपत्त. बैंड के सूचकंक क नर्दष्ट करत है नंबरंग 0 से शुरू हत है
+title: "BandColor.BandIndex"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BandColor प्रॉपर्टी। बैंड का इंडेक्स निर्दिष्ट करता है। क्रमांकन 0 से शुरू होता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/bandindex/
 ---
 ## BandColor.BandIndex property
 
-बैंड के सूचकांक को निर्दिष्ट करता है। नंबरिंग 0 से शुरू होती है।
+बैंड का इंडेक्स निर्दिष्ट करता है। क्रमांकन 0 से शुरू होता है।
 
 ```csharp
 public int BandIndex { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BandColor](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

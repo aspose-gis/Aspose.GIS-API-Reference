@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.DefaultValue
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. वशेषत के लए एक मन प्रप्त य सेट करत है ज लपत डेट क इंगत करत है
+title: "FeatureAttribute.DefaultValue"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। एट्रिब्यूट के लिए वह मान प्राप्त करता है या सेट करता है जो अनुपलब्ध डेटा को दर्शाता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis/featureattribute/defaultvalue/
 ---
 ## FeatureAttribute.DefaultValue property
 
-विशेषता के लिए एक मान प्राप्त या सेट करता है, जो लापता डेटा को इंगित करता है।
+विशेषता के लिए वह मान प्राप्त करता है या सेट करता है, जो अनुपलब्ध डेटा को दर्शाता है।
 
 ```csharp
 public object DefaultValue { get; set; }
@@ -16,19 +16,19 @@ public object DefaultValue { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक है। |
-| InvalidOperationException | विशेषता अनुमति नहीं देती है`व्यर्थ` मान। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
+| InvalidOperationException | यह एट्रिब्यूट `null` मानों की अनुमति नहीं देता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह वह मान है जो जानकारी के लापता हिस्से को दर्शाता है, जब कोई विशेषता इसकी अनुमति नहीं देती है`व्यर्थ`value. उन विशेषताओं के लिए जो अनुमति देते हैं`व्यर्थ` मान ([`CanBeNull`](../canbenull/) ==`सत्य` ),`DefaultValue` है`व्यर्थ` जब तक कि स्पष्ट रूप से परिवर्तित न किया गया हो.
+यह वह मान है जो जानकारी के गायब हिस्से का प्रतिनिधित्व करता है, जब कोई एट्रिब्यूट `null` मान की अनुमति नहीं देता है। उन एट्रिब्यूट्स के लिए जो `null` मानों की अनुमति देते हैं ([`CanBeNull`](../canbenull/) == `true`), `DefaultValue` `null` रहता है जब तक कि स्पष्ट रूप से बदला न जाए।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

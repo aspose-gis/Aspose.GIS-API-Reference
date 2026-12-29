@@ -1,29 +1,29 @@
 ---
-title: Interface IMultiPolygon
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.IMultiPolygon इंटरफेस. एIMultiPolygon एक आयम हैIGeometryCollection जसके तत्व हैंIPolygon s.
+title: "इंटरफ़ेस IMultiPolygon"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.IMultiPolygon इंटरफ़ेस। एक IMultiPolygon एक-आयामी IGeometryCollection है जिसके तत्व IPolygons होते हैं।"
 type: docs
-weight: 1070
+weight: 2850
 url: /hi/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-ए`IMultiPolygon` एक आयामी है[`IGeometryCollection`](../igeometrycollection/) जिसके तत्व हैं[`IPolygon`](../ipolygon/) s.
+`IMultiPolygon` एक-आयामी [`IGeometryCollection`](../igeometrycollection/) है जिसके तत्व [`IPolygon`](../ipolygon/) हैं।
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IMultiSurface](../imultisurface/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

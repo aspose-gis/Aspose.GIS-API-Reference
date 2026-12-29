@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.ValidateGeometriesOnWrite
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: DriverOptions संपत्त. यह नर्धरत करत है क क्य ज्यमत क परत में जड़े जने पर मन्य कय जन चहए यद पर सेट कय गय हैtrue IsValid प्रत्येक ज्यमत के लए कह जत है जब इसे परत में जड़ जत है और यद सत्यपन वफल ह जत है IsValid हैfalse GisException फेंक दय जत है
+title: "DriverOptions.ValidateGeometriesOnWrite"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "DriverOptions प्रॉपर्टी। निर्धारित करता है कि जब ज्यामितियों को लेयर में जोड़ा जाता है तो उन्हें मान्य किया जाना चाहिए या नहीं। यदि true सेट किया जाता है तो लेयर में जोड़ते समय प्रत्येक ज्यामिति के लिए IsValid कॉल किया जाता है और यदि मान्यकरण विफल होता है तो IsValid false हो जाता है और GisException फेंका जाता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/driveroptions/validategeometriesonwrite/
 ---
 ## DriverOptions.ValidateGeometriesOnWrite property
 
-यह निर्धारित करता है कि क्या ज्यामिति को परत में जोड़े जाने पर मान्य किया जाना चाहिए। यदि पर सेट किया गया है`true` ,[`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) प्रत्येक ज्यामिति के लिए कहा जाता है जब इसे परत में जोड़ा जाता है, और यदि सत्यापन विफल हो जाता है ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) है`false` ),[`GisException`](../../gisexception/) फेंक दिया जाता है।
+निर्धारित करता है कि जब ज्यामितियों को लेयर में जोड़ा जाता है तो उन्हें मान्य किया जाना चाहिए या नहीं। यदि `true` सेट किया जाता है, तो प्रत्येक ज्यामिति के लिए लेयर में जोड़ते समय [`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) कॉल किया जाता है, और यदि मान्यकरण विफल होता है ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) `false` है), तो [`GisException`](../../gisexception/) फेंका जाता है।
 
 ```csharp
 public bool ValidateGeometriesOnWrite { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह एक निर्माण विकल्प है - यह खुलने को प्रभावित नहीं करता है।
+यह एक निर्माण विकल्प है - यह खोलने को प्रभावित नहीं करता।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [DriverOptions](../)
-* नाम स्थान [Aspose.Gis](../../driveroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

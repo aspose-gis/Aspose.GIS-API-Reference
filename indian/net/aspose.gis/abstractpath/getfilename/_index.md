@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileName
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. इसक फ़इल नम और एक्सटेंशन लटत हैAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। इस AbstractPath का फ़ाइल नाम और एक्सटेंशन लौटाता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-इसका फ़ाइल नाम और एक्सटेंशन लौटाता है[`AbstractPath`](../) .
+इस [`AbstractPath`](../) का फ़ाइल नाम और एक्सटेंशन लौटाता है।
 
 ```csharp
 public string GetFileName()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-अंतिम के बाद के वर्ण[`Separator`](../separator/) चरित्र में[`Location`](../location/) . यदि the अंतिम वर्ण है[`Separator`](../separator/) चरित्र, एक खाली स्ट्रिंग लौटा दी जाती है। अगर कोई नहीं है[`Separator`](../separator/) वर्णों में[`Location`](../location/) , द[`Location`](../location/) खुद वापस आ गया है।
+[`Location`](../location/) में अंतिम [`Separator`](../separator/) अक्षर के बाद के अक्षर। यदि अंतिम अक्षर [`Separator`](../separator/) है, तो एक खाली स्ट्रिंग लौटाई जाती है। यदि [`Location`](../location/) में कोई भी [`Separator`](../separator/) अक्षर नहीं है, तो स्वयं [`Location`](../location/) लौटाया जाता है।
 
-### उदाहरण
+## उदाहरण
 
-एक के लिए`सारपथ` साथ[`Location`](../location/) के बराबर`"/निर्देशिका/file.txt"` और[`Separator`](../separator/) के बराबर`/'` , यह विधि वापस आती है`"file.txt"` .
+`AbstractPath` के लिए, जहाँ [`Location`](../location/) `"/directory/file.txt"` के बराबर है और [`Separator`](../separator/) `'/'` के बराबर है, यह मेथड `"file.txt"` लौटाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

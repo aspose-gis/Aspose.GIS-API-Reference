@@ -1,186 +1,223 @@
 ---
-title: VectorMapLayer.VectorMapLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorMapLayer नर्मत. डफ़ल्ट प्रतक चह्न के सथ नय उदहरण बनत है
+title: "VectorMapLayer.VectorMapLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorMapLayer कंस्ट्रक्टर। डिफ़ॉल्ट Symbolizer के साथ नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering/vectormaplayer/vectormaplayer/
 ---
 ## VectorMapLayer(FeaturesSequence) {#constructor}
 
-डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है।
+डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है।
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | सुविधाएँ अनुक्रम। |
+| featuresSequence | FeaturesSequence | विशेषताएँ अनुक्रम। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## VectorMapLayer(FeaturesSequence, VectorSymbolizer) {#constructor_1}
 
-डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है।
+डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है।
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | सुविधाएँ अनुक्रम। |
-| symbolizer | VectorSymbolizer | परत को रेंडर करने के लिए उपयोग किया जाने वाला सिंबलाइज़र। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाएगा। |
+| featuresSequence | FeaturesSequence | विशेषताएँ अनुक्रम। |
+| सिंबोलाइज़र | VectorSymbolizer | लेयर को रेंडर करने के लिए उपयोग करने वाला Symbolizer। यदि `null` हो, तो डिफ़ॉल्ट Symbolizer उपयोग किया जाएगा। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling) {#constructor_2}
+## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) {#constructor_2}
 
-डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है।
+डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है।
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
-    Labeling labeling)
+    Labeling labeling, SpatialReferenceSystem defaultReferenceSystem = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | सुविधाएँ अनुक्रम। |
-| symbolizer | VectorSymbolizer | परत को रेंडर करने के लिए उपयोग किया जाने वाला सिंबलाइज़र। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाएगा। |
-| labeling | Labeling | परत में सुविधाओं को लेबल करने के लिए उपयोग करने के लिए लेबलिंग। अगर`null` , गलती करना[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) इस्तेमाल किया जाएगा. |
+| featuresSequence | FeaturesSequence | विशेषताएँ अनुक्रम। |
+| सिंबोलाइज़र | VectorSymbolizer | लेयर को रेंडर करने के लिए उपयोग करने वाला Symbolizer। यदि `null` हो, तो डिफ़ॉल्ट Symbolizer उपयोग किया जाएगा। |
+| labeling | Labeling | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि `null` है, तो डिफ़ॉल्ट [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| defaultReferenceSystem | SpatialReferenceSystem | यदि स्रोत स्पैशियल रेफ़रेंस (layer\sequence) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट **null** उपयोग किया जाएगा। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, bool) {#constructor_5}
+## VectorMapLayer(VectorLayer, bool) {#constructor_6}
 
-डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है।
+डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है।
 
 ```csharp
 public VectorMapLayer(VectorLayer layer, bool keepOpen = true)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | वेक्टर परत। |
-| keepOpen | Boolean | `true` के बाद परत को खुला छोड़ने के लिए[`VectorMapLayer`](../) वस्तु का निपटान किया जाता है; अन्यथा,`false` . |
+| लेयर | VectorLayer | वेक्टर लेयर। |
+| keepOpen | Boolean | `true` लेयर को खुला रखने के लिए जब [`VectorMapLayer`](../) ऑब्जेक्ट डिस्पोज़ हो जाए; अन्यथा, `false`। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, VectorSymbolizer, bool) {#constructor_4}
+## VectorMapLayer(VectorLayer, VectorSymbolizer, bool) {#constructor_5}
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = true)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | वेक्टर परत। |
-| symbolizer | VectorSymbolizer | परत को रेंडर करने के लिए उपयोग किया जाने वाला सिंबलाइज़र। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाएगा। |
-| keepOpen | Boolean | `true` के बाद परत को खुला छोड़ने के लिए[`VectorMapLayer`](../) वस्तु का निपटान किया जाता है; अन्यथा,`false` . |
+| लेयर | VectorLayer | वेक्टर लेयर। |
+| सिंबोलाइज़र | VectorSymbolizer | लेयर को रेंडर करने के लिए उपयोग करने वाला Symbolizer। यदि `null` हो, तो डिफ़ॉल्ट Symbolizer उपयोग किया जाएगा। |
+| keepOpen | Boolean | `true` लेयर को खुला रखने के लिए जब [`VectorMapLayer`](../) ऑब्जेक्ट डिस्पोज़ हो जाए; अन्यथा, `false`। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, bool) {#constructor_3}
+## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, bool) {#constructor_4}
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
     bool keepOpen = true)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | वेक्टर परत। |
-| symbolizer | VectorSymbolizer | प्रतीक परत को रेंडर करने के लिए उपयोग करने के लिए। अगर`null` डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाएगा. |
-| labeling | Labeling | परत में सुविधाओं को लेबल करने के लिए उपयोग करने के लिए लेबलिंग। अगर`null` , गलती करना[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) इस्तेमाल किया जाएगा. |
-| keepOpen | Boolean | `true` के बाद परत को खुला छोड़ने के लिए[`VectorMapLayer`](../) वस्तु का निपटान किया जाता है; अन्यथा,`false` . |
+| लेयर | VectorLayer | वेक्टर लेयर। |
+| सिंबोलाइज़र | VectorSymbolizer | लेयर को रेंडर करने के लिए उपयोग करने वाला Symbolizer। यदि `null` हो, तो डिफ़ॉल्ट Symbolizer उपयोग किया जाएगा। |
+| labeling | Labeling | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि `null` है, तो डिफ़ॉल्ट [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| keepOpen | Boolean | `true` लेयर को खुला रखने के लिए जब [`VectorMapLayer`](../) ऑब्जेक्ट डिस्पोज़ हो जाए; अन्यथा, `false`। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#constructor_3}
+
+नया इंस्टेंस बनाता है।
+
+```csharp
+public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = true)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| लेयर | VectorLayer | वेक्टर लेयर। |
+| सिंबोलाइज़र | VectorSymbolizer | लेयर को रेंडर करने के लिए उपयोग करने वाला Symbolizer। यदि `null` हो, तो डिफ़ॉल्ट Symbolizer उपयोग किया जाएगा। |
+| labeling | Labeling | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि `null` है, तो डिफ़ॉल्ट [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| defaultReferenceSystem | SpatialReferenceSystem | यदि स्रोत स्पैशियल रेफ़रेंस (layer\sequence) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट **null** उपयोग किया जाएगा। |
+| keepOpen | Boolean | `true` लेयर को खुला रखने के लिए जब [`VectorMapLayer`](../) ऑब्जेक्ट डिस्पोज़ हो जाए; अन्यथा, `false`। |
+
+### अपवाद
+
+| अपवाद | शर्त |
+| --- | --- |
+| ArgumentNullException | लेयर `null` है। |
+
+### साथ ही देखें
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [VectorMapLayer](../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

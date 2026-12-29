@@ -1,23 +1,23 @@
 ---
-title: Unit.Degree
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit संपत्त. यूनट प्रप्त करें ज डग्र क प्रतनधत्व करत है
+title: "Unit.Degree"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit प्रॉपर्टी। वह Unit प्राप्त करें जो डिग्री का प्रतिनिधित्व करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/unit/degree/
 ---
 ## Unit.Degree property
 
-यूनिट प्राप्त करें जो डिग्री का प्रतिनिधित्व करता है।
+डिग्री दर्शाने वाला Unit प्राप्त करें।
 
 ```csharp
 public static Unit Degree { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

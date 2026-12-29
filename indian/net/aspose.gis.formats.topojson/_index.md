@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.TopoJson
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.TopoJson नमस्थन TopoJSON प्ररूप के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Formats.TopoJson"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.TopoJson नेमस्पेस TopoJSON फ़ॉर्मेट के साथ काम करने के लिए क्लासेज़ प्रदान करता है।"
 type: docs
-weight: 200
+weight: 450
 url: /hi/net/aspose.gis.formats.topojson/
 ---
-`Aspose.Gis.Formats.TopoJson` नामस्थान TopoJSON प्रारूप के साथ काम करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Formats.TopoJson` नेमस्पेस TopoJSON फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [TopoJsonDriver](./topojsondriver/) | TopoJSON प्रारूप के लिए एक ड्राइवर। |
-| [TopoJsonOptions](./topojsonoptions/) | TopoJSON प्रारूप के लिए ड्राइवर-विशिष्ट विकल्प। |
-| [TopoJsonTransform](./topojsontransform/) | एक ट्रांसफ़ॉर्म ऑब्जेक्ट जिसका उपयोग TopoJSON फ़ाइल लिखते समय निर्देशांक को परिमाणित करने के लिए किया जा सकता है। |
+| [TopoJsonDriver](./topojsondriver/) | TopoJSON फ़ॉर्मेट के लिए एक ड्राइवर। |
+| [TopoJsonOptions](./topojsonoptions/) | TopoJSON फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। |
+| [TopoJsonTransform](./topojsontransform/) | एक ट्रांसफ़ॉर्म ऑब्जेक्ट जो TopoJSON फ़ाइल लिखते समय निर्देशांक को क्वांटाइज़ करने के लिए उपयोग किया जा सकता है। |
 
 

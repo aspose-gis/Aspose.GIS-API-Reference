@@ -1,27 +1,27 @@
 ---
-title: RasterRect.ToString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterRect तरक. एक स्ट्रंग रटर्न ज मजूद वस्तु क प्रतनधत्व करत है
+title: "RasterRect.ToString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterRect मेथड। वर्तमान ऑब्जेक्ट का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.raster/rasterrect/tostring/
 ---
 ## RasterRect.ToString method
 
-एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है।
+वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 एक स्ट्रिंग जो वर्तमान वस्तु का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterRect](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterrect/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

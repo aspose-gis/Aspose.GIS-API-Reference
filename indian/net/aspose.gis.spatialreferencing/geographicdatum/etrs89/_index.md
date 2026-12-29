@@ -1,23 +1,23 @@
 ---
-title: GeographicDatum.Etrs89
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicDatum संपत्त. ETRS 89 दनंक.
+title: "GeographicDatum.Etrs89"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicDatum प्रॉपर्टी। ETRS 89 डेटम"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/geographicdatum/etrs89/
 ---
 ## GeographicDatum.Etrs89 property
 
-ETRS 89 दिनांक.
+ETRS 89 datum।
 
 ```csharp
 public static GeographicDatum Etrs89 { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

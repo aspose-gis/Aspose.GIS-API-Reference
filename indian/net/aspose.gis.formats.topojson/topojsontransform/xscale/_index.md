@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.XScale
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonTransform संपत्त. एक्स नर्देशंक पर लगू करने के लए स्केल
+title: "TopoJsonTransform.XScale"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonTransform प्रॉपर्टी। X निर्देशांक पर लागू करने के लिए स्केल करें"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.topojson/topojsontransform/xscale/
 ---
 ## TopoJsonTransform.XScale property
 
-एक्स निर्देशांक पर लागू करने के लिए स्केल।
+X निर्देशांक पर लागू करने के लिए स्केल।
 
 ```csharp
 public double XScale { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonTransform](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.DashOffset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLine संपत्त. रेख क शुरुआत से डैश पैटर्न क शुरुआत तक क दूर नर्दष्ट करत है
+title: "SimpleLine.DashOffset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLine प्रॉपर्टी। यह रेखा की शुरुआत से डैश पैटर्न की शुरुआत तक की दूरी निर्दिष्ट करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/dashoffset/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/dashoffset/
 public Measurement DashOffset { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

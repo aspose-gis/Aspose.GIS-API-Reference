@@ -1,27 +1,27 @@
 ---
-title: VectorLayer.AsInMemory
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. इनमेमर प्ररूप के रूप में एक परत क्लन बनएं
+title: "VectorLayer.AsInMemory"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। InMemory फ़ॉर्मेट में एक लेयर क्लोन बनाता है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/vectorlayer/asinmemory/
 ---
 ## VectorLayer.AsInMemory method
 
-इनमेमोरी प्रारूप के रूप में एक परत क्लोन बनाएं।
+InMemory फ़ॉर्मेट के रूप में लेयर क्लोन बनाएं।
 
 ```csharp
 public VectorLayer AsInMemory()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इनमेमोरी परत।
+InMemory लेयर।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

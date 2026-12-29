@@ -1,23 +1,23 @@
 ---
-title: IGeometry.IsValid
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry संपत्त. यह इंगत करने वल मन प्रप्त करत है क यह उदहरण मन्य है य नहं
+title: "IGeometry.IsValid"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry प्रॉपर्टी. एक मान प्राप्त करता है जो दर्शाता है कि यह इंस्टेंस वैध है या नहीं"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.geometries/igeometry/isvalid/
 ---
 ## IGeometry.IsValid property
 
-यह इंगित करने वाला मान प्राप्त करता है कि यह उदाहरण मान्य है या नहीं।
+एक मान प्राप्त करता है जो यह दर्शाता है कि यह उदाहरण वैध है या नहीं।
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

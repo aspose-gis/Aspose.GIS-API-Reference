@@ -1,7 +1,7 @@
 ---
-title: CircularString.Equals
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString तरक. नर्धरत करत है क नर्दष्ट वस्तु वर्तमन वस्तु के बरबर है य नहं
+title: "CircularString.Equals"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString मेथड। निर्धारित करता है कि निर्दिष्ट ऑब्जेक्ट वर्तमान ऑब्जेक्ट के बराबर है या नहीं"
 type: docs
 weight: 140
 url: /hi/net/aspose.gis.geometries/circularstring/equals/
@@ -14,43 +14,43 @@ url: /hi/net/aspose.gis.geometries/circularstring/equals/
 public override bool Equals(object obj)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| obj | Object | वर्तमान वस्तु के साथ तुलना की जाने वाली वस्तु। |
+| obj | Object | वर्तमान ऑब्जेक्ट के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सत्य यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है; अन्यथा झूठा।
+यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ICircularString) {#equals}
 
-इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है।
+संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं।
 
 ```csharp
 public bool Equals(ICircularString other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | ICircularString | इस वस्तु के साथ तुलना करने के लिए एक वस्तु। |
+| अन्य | ICircularString | इस वस्तु की तुलना के लिए एक वस्तु। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सच है अगर वर्तमान वस्तु के बराबर है*other* पैरामीटर; अन्यथा झूठा।
+यदि वर्तमान वस्तु *other* पैरामीटर के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

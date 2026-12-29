@@ -1,31 +1,31 @@
 ---
-title: GmlOptions.SchemaLocation
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GmlOptions संपत्त. अंतरक्ष से अलग यूआरआई जड़े क सूच प्रत्येक जड़ में पहल यूआरआई नेमस्पेस क यूआरआई है दूसर यूआरआई नेमस्पेस के एक्सएमएल स्कम क पथ है यद सेट कय गय हैnull GmlDriver दस्तवेज़ के मूल तत्व से स्कम स्थन पढ़ने क प्रयस करेग डफ़ल्ट हैnull .
+title: "GmlOptions.SchemaLocation"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GmlOptions प्रॉपर्टी। स्पेस से अलग किए गए URI जोड़े की सूची। प्रत्येक जोड़े में पहला URI नेमस्पेस का URI है और दूसरा URI नेमस्पेस के XML स्कीमा का पाथ है। यदि इसे null पर सेट किया जाता है तो GmlDriver दस्तावेज़ के रूट एलिमेंट से schemaLocation पढ़ने का प्रयास करेगा। डिफ़ॉल्ट मान null है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.gml/gmloptions/schemalocation/
 ---
 ## GmlOptions.SchemaLocation property
 
-अंतरिक्ष से अलग यूआरआई जोड़े की सूची। प्रत्येक जोड़ी में पहला यूआरआई नेमस्पेस का यूआरआई है, दूसरा यूआरआई नेमस्पेस के एक्सएमएल स्कीमा का पथ है। यदि सेट किया गया है`null` ,[`GmlDriver`](../../gmldriver/) दस्तावेज़ के मूल तत्व से स्कीमा स्थान पढ़ने का प्रयास करेगा। डिफ़ॉल्ट है`null` .
+स्पेस से अलग किए गए URI जोड़े की सूची। प्रत्येक जोड़े में पहला URI नेमस्पेस का URI है, दूसरा URI नेमस्पेस के XML स्कीमा का पाथ है। यदि इसे `null` पर सेट किया जाता है, तो [`GmlDriver`](../../gmldriver/) रूट एलिमेंट से schemaLocation पढ़ने का प्रयास करेगा। डिफ़ॉल्ट मान `null` है।
 
 ```csharp
 public string SchemaLocation { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-Aspose.GIS बनाने के लिए GML फ़ाइल के XML स्कीमा का उपयोग करता है[`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) डिफ़ॉल्ट रूप से, स्कीमा स्थान विशेषता से निकाला जाता है। यदि ऐसी कोई विशेषता नहीं है या यह अमान्य स्थान की ओर इशारा करता है, Aspose.GIS GML फ़ाइल को पढ़ने में विफल रहेगा। इस स्थिति में - इस विकल्प को सेट करें, ताकि Aspose.GIS स्कीमा को लोड कर सके।
+Aspose.GIS GML फ़ाइल के XML स्कीमा का उपयोग करके [`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) बनाता है। डिफ़ॉल्ट रूप से, स्कीमा लोकेशन schemaLocation एट्रिब्यूट से निकाली जाती है। यदि ऐसा एट्रिब्यूट नहीं है या वह अमान्य स्थान की ओर इशारा करता है, तो Aspose.GIS GML फ़ाइल को पढ़ने में विफल रहेगा। इस स्थिति में - इस विकल्प को सेट करें, ताकि Aspose.GIS स्कीमा लोड कर सके।
 
-### उदाहरण
+## उदाहरण
 
 "http://site.com/namespace http://site.com/schema.xsd"
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

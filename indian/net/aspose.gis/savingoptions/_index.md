@@ -1,14 +1,14 @@
 ---
-title: Class SavingOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SavingOptions कक्ष. बचत के वकल्पFeaturesSequence फइल करने के लए.
+title: "क्लास SavingOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SavingOptions क्लास। फ़ाइल में FeaturesSequence को सहेजने के विकल्प"
 type: docs
-weight: 2010
+weight: 4460
 url: /hi/net/aspose.gis/savingoptions/
 ---
 ## SavingOptions class
 
-बचत के विकल्प[`FeaturesSequence`](../featuressequence/) फाइल करने के लिए.
+फ़ाइल में [`FeaturesSequence`](../featuressequence/) को सहेजने के विकल्प।
 
 ```csharp
 public class SavingOptions
@@ -24,13 +24,13 @@ public class SavingOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | विशेषताओं के लिए एक कस्टम कन्वर्टर। यदि नहीं`null` , इसे स्रोत परत की प्रत्येक विशेषता के लिए बुलाया जाता है और यदि आवश्यक हो तो इसे बदलने की अपेक्षा की जाती है। |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | एट्रिब्यूट्स के लिए एक कस्टम कन्वर्टर। यदि `null` नहीं है, तो इसे स्रोत लेयर के प्रत्येक एट्रिब्यूट के लिए बुलाया जाता है और आवश्यक होने पर उसे बदलने की अपेक्षा की जाती है। |
 | [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | आउटपुट लेयर के लिए ड्राइवर-विशिष्ट विकल्प। |
 | [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | आउटपुट लेयर के लिए ड्राइवर-विशिष्ट विकल्प। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

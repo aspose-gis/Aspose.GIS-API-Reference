@@ -1,24 +1,24 @@
 ---
-title: Drivers.GeoJson
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Drivers संपत्त. जयजन प्ररूप के लए एक ड्रइवर
+title: "Drivers.GeoJson"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Drivers प्रॉपर्टी। GeoJSON फ़ॉर्मेट के लिए एक ड्राइवर।"
 type: docs
-weight: 60
+weight: 70
 url: /hi/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
 
-जियोजॉन प्रारूप के लिए एक ड्राइवर।
+GeoJSON फ़ॉर्मेट के लिए एक ड्राइवर।
 
 ```csharp
 public static GeoJsonDriver GeoJson { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* नाम स्थान [Aspose.Gis](../../drivers/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

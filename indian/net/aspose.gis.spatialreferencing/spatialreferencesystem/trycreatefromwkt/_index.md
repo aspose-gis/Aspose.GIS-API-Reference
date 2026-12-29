@@ -1,33 +1,33 @@
 ---
-title: SpatialReferenceSystem.TryCreateFromWkt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. एक नय बनत हैस्थनक संदर्भ प्रणल WKT जनेपहचने टेक्स्ट स्ट्रंग पर आधरत.
+title: "SpatialReferenceSystem.TryCreateFromWkt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। WKT WellKnown Text स्ट्रिंग के आधार पर नया SpatialReferenceSystem बनाता है।"
 type: docs
 weight: 410
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromwkt/
 ---
 ## SpatialReferenceSystem.TryCreateFromWkt method
 
-एक नया बनाता है`स्थानिक संदर्भ प्रणाली` WKT (जाने-पहचाने टेक्स्ट) स्ट्रिंग पर आधारित.
+`SpatialReferenceSystem` को WKT (Well-Known Text) स्ट्रिंग के आधार पर नया बनाता है।
 
 ```csharp
 public static bool TryCreateFromWkt(string wkt, out SpatialReferenceSystem value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| wkt | String | डब्ल्यूकेटी स्ट्रिंग। |
-| value | SpatialReferenceSystem& | जब यह विधि वापस आती है`true` , WKT से निर्मित SRS शामिल है; अन्यथा, में शामिल है`null` . |
+| wkt | String | WKT स्ट्रिंग। |
+| मान | SpatialReferenceSystem& | जब यह मेथड `true` लौटाता है, तो इसमें WKT से निर्मित SRS होता है; अन्यथा, इसमें `null` होता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` अगर एसआरएस सफलतापूर्वक बनाया गया था;`false` अन्यथा।
+`true` यदि SRS सफलतापूर्वक बनाया गया; अन्यथा `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * method [CreateFromWkt](../createfromwkt/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

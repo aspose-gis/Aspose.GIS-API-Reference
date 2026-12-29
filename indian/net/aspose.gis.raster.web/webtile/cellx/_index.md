@@ -1,23 +1,23 @@
 ---
-title: WebTile.CellX
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WebTile संपत्त. एक टइल क एक्सकलम
+title: "WebTile.CellX"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WebTile प्रॉपर्टी। टाइल की XColumn"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster.web/webtile/cellx/
 ---
 ## WebTile.CellX property
 
-एक टाइल का एक्स-कॉलम।
+टाइल का X-स्तंभ।
 
 ```csharp
 public abstract int CellX { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WebTile](../)
-* नाम स्थान [Aspose.Gis.Raster.Web](../../webtile/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

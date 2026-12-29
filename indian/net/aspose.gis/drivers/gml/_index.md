@@ -1,24 +1,24 @@
 ---
-title: Drivers.Gml
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Drivers संपत्त. जएमएल प्ररूप के लए एक ड्रइवर
+title: "Drivers.Gml"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Drivers प्रॉपर्टी। GML फ़ॉर्मेट के लिए एक ड्राइवर"
 type: docs
-weight: 80
+weight: 100
 url: /hi/net/aspose.gis/drivers/gml/
 ---
 ## Drivers.Gml property
 
-जीएमएल प्रारूप के लिए एक ड्राइवर।
+GML फ़ॉर्मेट के लिए एक ड्राइवर।
 
 ```csharp
 public static GmlDriver Gml { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GmlDriver](../../../aspose.gis.formats.gml/gmldriver/)
 * class [Drivers](../)
-* नाम स्थान [Aspose.Gis](../../drivers/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum RenderingOrder
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.RenderingOrder एनुम. रेंडरंग ऑर्डर नर्धरत करत है
+title: "एनम RenderingOrder"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Symbolizers.RenderingOrder एनम। रेंडरिंग क्रम निर्धारित करता है"
 type: docs
-weight: 1910
+weight: 4360
 url: /hi/net/aspose.gis.rendering.symbolizers/renderingorder/
 ---
 ## RenderingOrder enumeration
 
-रेंडरिंग ऑर्डर निर्धारित करता है।
+रेंडरिंग क्रम निर्धारित करता है।
 
 ```csharp
 public enum RenderingOrder
@@ -16,14 +16,14 @@ public enum RenderingOrder
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| ByFeatures | `0` | सभी प्रतीकों के साथ रेंडर फीचर, फिर अगले फीचर पर जाएं। |
-| ByLayers | `1` | एक सिंबलाइज़र के साथ सभी सुविधाओं को प्रस्तुत करें, फिर ड्राइंग सुविधाओं के साथ अगले सिंबलाइज़र के लिए आगे बढ़ें। |
+| ByFeatures | `0` | सभी सिम्बोलाइज़र के साथ फीचर को रेंडर करें, फिर अगले फीचर पर आगे बढ़ें। |
+| ByLayers | `1` | एक सिम्बोलाइज़र के साथ सभी फीचर को रेंडर करें, फिर अगले सिम्बोलाइज़र पर फीचर ड्रॉ करना जारी रखें। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

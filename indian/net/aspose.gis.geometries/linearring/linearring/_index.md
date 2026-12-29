@@ -1,77 +1,77 @@
 ---
-title: LinearRing.LinearRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LinearRing नर्मत. क एक नय उदहरण प्ररंभ करत हैLinearRing वर्ग.
+title: "LinearRing.LinearRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LinearRing कंस्ट्रक्टर. LinearRing क्लास का एक नया इंस्टेंस प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/linearring/linearring/
 ---
 ## LinearRing() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearRing`](../) वर्ग.
+[`LinearRing`](../) क्लास का एक नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public LinearRing()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LinearRing](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linearring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(ILineString) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearRing`](../) वर्ग.
+[`LinearRing`](../) क्लास का एक नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public LinearRing(ILineString other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | ILineString | डेटा कॉपी करने के लिए दूसरी पंक्ति। |
+| अन्य | ILineString | डेटा कॉपी करने के लिए अन्य रेखा। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILineString](../../ilinestring/)
 * class [LinearRing](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linearring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`LinearRing`](../) वर्ग.
+[`LinearRing`](../) क्लास का एक नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public LinearRing(IEnumerable<IPoint> collection)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| collection | IEnumerable`1 | अंकों का संग्रह। |
+| संग्रह | IEnumerable`1 | बिंदुओं का संग्रह। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [LinearRing](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linearring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: DatabaseDriverOptions संपत्त. यह नर्धरत करत है क जब वे परत में जड़े जते हैं त डेटबेस के लए अज्ञत ज्यमत के SRS क कैसे संभलन चहए डफ़ल्ट मन हैThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "DatabaseDriverOptions प्रॉपर्टी। निर्धारित करती है कि डेटाबेस के लिए अज्ञात ज्यामितियों का SRS लेयर में जोड़ते समय कैसे संभाला जाए। डिफ़ॉल्ट मान ThrowException है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-यह निर्धारित करता है कि जब वे परत में जोड़े जाते हैं तो डेटाबेस के लिए अज्ञात ज्यामिति के SRS को कैसे संभालना चाहिए। डिफ़ॉल्ट मान हैThrowException .
+निर्धारित करता है कि जब अज्ञात ज्यामितियों की SRS को डेटाबेस में लेयर में जोड़ते समय कैसे संभाला जाए। डिफ़ॉल्ट मान ThrowException है।
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह एक निर्माण विकल्प है - यह खुलने को प्रभावित नहीं करता है।
+यह एक निर्माण विकल्प है - यह खोलने को प्रभावित नहीं करता।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* नाम स्थान [Aspose.Gis](../../databasedriveroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

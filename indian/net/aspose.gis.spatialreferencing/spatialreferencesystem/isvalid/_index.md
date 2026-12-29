@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsValid
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. समनValidate  लेकन त्रुट संदेश वपस न करें.
+title: "SpatialReferenceSystem.IsValid"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। Validate के समान है लेकिन त्रुटि संदेश नहीं लौटाता।"
 type: docs
 weight: 150
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/
 ---
 ## SpatialReferenceSystem.IsValid property
 
-समान[`Validate`](../validate/) , लेकिन त्रुटि संदेश वापस न करें.
+[`Validate`](../validate/) के समान है, लेकिन त्रुटि संदेश नहीं लौटाता।
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` अगर एसआरएस वैध है,`false` अन्यथा।
+`true` यदि SRS वैध है, अन्यथा `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

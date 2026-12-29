@@ -1,23 +1,23 @@
 ---
-title: CircularString.Reverse
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString तरक. इसमें अंकं के क्रम क उलट देत हैCircularString .
+title: "CircularString.Reverse"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString मेथड। इस CircularString में पॉइंट्स के क्रम को उल्टा करता है"
 type: docs
 weight: 170
 url: /hi/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-इसमें अंकों के क्रम को उलट देता है[`CircularString`](../) .
+इस [`CircularString`](../) में पॉइंट्स के क्रम को उल्टा करता है।
 
 ```csharp
 public override void Reverse()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,40 +1,40 @@
 ---
-title: LabelingRule.CreateFilterRule
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LabelingRule तरक. नय नयम बनत है ज फ़ल्टर पस करने पर वशेषत पर लेबलंग लगू करत है
+title: "LabelingRule.CreateFilterRule"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LabelingRule मेथड। एक नया नियम बनाता है जो फीचर पर लेबलिंग लागू करता है जब भी वह फ़िल्टर पास करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.labelings/labelingrule/createfilterrule/
 ---
 ## LabelingRule.CreateFilterRule method
 
-नया नियम बनाता है जो फ़िल्टर पास करने पर विशेषता पर लेबलिंग लागू करता है।
+एक नया नियम बनाता है जो फीचर पर लेबलिंग लागू करता है जब भी वह फ़िल्टर पास करता है।
 
 ```csharp
 public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| filter | Func`2 | निर्धारित करता है कि लेबलिंग का उपयोग कब किया जाना चाहिए। |
-| labeling | Labeling | लागू करने के लिए लेबलिंग। |
+| फ़िल्टर | Func`2 | निर्धारित करता है कि लेबलिंग कब उपयोग की जानी चाहिए। |
+| लेबलिंग | लेबलिंग | लागू करने के लिए लेबलिंग। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-नया लेबलिंग नियम ऑब्जेक्ट।
+नया LabelingRule ऑब्जेक्ट।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | फिल्टर है`null`. |
+| ArgumentNullException | फ़िल्टर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

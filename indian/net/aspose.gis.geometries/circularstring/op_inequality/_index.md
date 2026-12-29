@@ -1,32 +1,32 @@
 ---
-title: CircularString.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString तरक. ऑपरेटर क लगू करत है.
+title: "CircularString.op_Inequality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString मेथड। ऑपरेटर को इम्प्लीमेंट करता है"
 type: docs
 weight: 210
 url: /hi/net/aspose.gis.geometries/circularstring/op_inequality/
 ---
 ## CircularString Inequality operator
 
-ऑपरेटर को लागू करता है!=.
+ऑपरेटर != को लागू करता है।
 
 ```csharp
 public static bool operator !=(CircularString a, CircularString b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | CircularString | ए उदाहरण। |
-| b | CircularString | बी उदाहरण। |
+| a | CircularString | A इंस्टेंस। |
+| b | CircularString | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class GeometryGenerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.GeometryGenerator कक्ष. रेंडरंग से पहले फचर क ज्यमत क संशधत करने के लए एक प्रतक चन्ह क सजएं
+title: "क्लास GeometryGenerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Symbolizers.GeometryGenerator क्लास। रेंडरिंग से पहले फीचर ज्योमेट्री को संशोधित करने के लिए सिम्बोलाइज़र को सजाएँ"
 type: docs
-weight: 1810
+weight: 4260
 url: /hi/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-रेंडरिंग से पहले फीचर की ज्यामिति को संशोधित करने के लिए एक प्रतीक चिन्ह को सजाएं।
+रेंडरिंग से पहले फीचर की ज्योमेट्री को संशोधित करने के लिए एक सिम्बोलाइज़र को डेकोरेट करें।
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
@@ -24,13 +24,13 @@ public class GeometryGenerator : VectorSymbolizer
 
 | नाम | विवरण |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | फीचर ज्योमेट्री को प्रतीक के लिए संशोधित एक के साथ बदलने का एक तरीका प्रदान करता है। डिफ़ॉल्ट है`null` (फ़ीचर ज्योमेट्री का उपयोग यथा-है) करें. |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | संशोधित ज्यामिति पर लागू करने के लिए एक प्रतीक चिन्ह निर्दिष्ट करता है। डिफ़ॉल्ट है`NullVectorSymbolizer` . |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | सिम्बोलाइज़र के लिए संशोधित एक के साथ फीचर ज्योमेट्री को बदलने का तरीका प्रदान करता है। डिफ़ॉल्ट `null` है (फीचर ज्योमेट्री को जैसा है वैसा उपयोग करें)। |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | संशोधित ज्योमेट्री पर लागू करने के लिए सिम्बोलाइज़र निर्दिष्ट करता है। डिफ़ॉल्ट `NullVectorSymbolizer` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

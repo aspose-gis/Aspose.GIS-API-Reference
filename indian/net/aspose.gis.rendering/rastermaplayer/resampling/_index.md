@@ -1,24 +1,24 @@
 ---
-title: RasterMapLayer.Resampling
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterMapLayer संपत्त. मनचत्र पर परत के तन वकल्प नर्दष्ट करत है
+title: "RasterMapLayer.Resampling"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterMapLayer प्रॉपर्टी। मानचित्र पर लेयर के वॉर्प विकल्पों को निर्दिष्ट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.rendering/rastermaplayer/resampling/
 ---
 ## RasterMapLayer.Resampling property
 
-मानचित्र पर परत के ताना विकल्प निर्दिष्ट करता है।
+मानचित्र पर लेयर के वॉर्प विकल्प निर्दिष्ट करता है।
 
 ```csharp
 public RasterMapResampling Resampling { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterMapResampling](../../rastermapresampling/)
 * class [RasterMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../rastermaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

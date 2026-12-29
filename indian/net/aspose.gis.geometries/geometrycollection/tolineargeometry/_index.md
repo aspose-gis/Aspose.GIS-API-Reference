@@ -1,66 +1,66 @@
 ---
-title: GeometryCollection.ToLinearGeometry
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection तरक. डफ़ल्ट क उपयग करके इस ज्यमत क अनुमनत य समतुल्य गैरवक्र संस्करण प्रप्त करत हैसहनशलत .
+title: "GeometryCollection.ToLinearGeometry"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection मेथड। डिफ़ॉल्ट टॉलरेंस का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है"
 type: docs
 weight: 220
 url: /hi/net/aspose.gis.geometries/geometrycollection/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-डिफ़ॉल्ट का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` .
+डिफ़ॉल्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है।
 
 ```csharp
 public IGeometryCollection ToLinearGeometry()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक ज्यामिति, जिसमें कोई वक्र ज्यामिति नहीं है। यह के बराबर है[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) with डिफ़ॉल्ट`सहनशीलता` . गलती करना`सहनशीलता` का मान निर्भर करता है[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) इस ज्यामिति का :  अनुमानित SRS के लिए सहनशीलता 0.001 मीटर (SRS इकाइयों में) है भौगोलिक एसआरएस सहिष्णुता के लिए है`1e-5` डिग्री (एसआरएस इकाइयों में) अज्ञात एसआरएस के लिए सहिष्णुता है`1e-5` किन परिवर्तनों को लागू किया जाता है, इसके बारे में अधिक जानकारी के लिए देखें[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) विशिष्टता.
+एक ज्यामिति, जिसमें कोई कर्व ज्यामिति नहीं है। यह डिफ़ॉल्ट `tolerance` के साथ [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) के समतुल्य है। डिफ़ॉल्ट `tolerance` का मान इस ज्यामिति के [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) पर निर्भर करता है:  प्रोजेक्टेड SRS के लिए टॉलरेंस 0.001 मीटर (SRS इकाइयों में)  जियोग्राफिक SRS के लिए टॉलरेंस `1e-5` डिग्री (SRS इकाइयों में)  अज्ञात SRS के लिए टॉलरेंस `1e-5`  लागू किए गए परिवर्तन के बारे में अधिक विवरण के लिए [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) विनिर्देशन देखें।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यह ज्यामिति इस तरह से अमान्य है, कि ऑपरेशन पूरा नहीं किया जा सकता है। |
+| InvalidOperationException | यह ज्योमेट्री इस प्रकार अमान्य है कि ऑपरेशन पूरा नहीं हो सकता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-निर्दिष्ट का उपयोग करके इस ज्यामिति का अनुमानित या समकक्ष गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` .
+निर्दिष्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है।
 
 ```csharp
 public IGeometryCollection ToLinearGeometry(double tolerance)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| tolerance | Double | द`सहनशीलता`उपयोग करने के लिए। परिणाम से कम होने की गारंटी है`सहनशीलता` दूर घुमावदार ज्यामिति से. |
+| टॉलरेंस | Double | `tolerance` उपयोग करने के लिए। परिणाम यह गारंटी देता है कि यह वक्र ज्यामिति से `tolerance` से कम दूरी पर है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक ज्यामिति, जिसमें कोई वक्र ज्यामिति नहीं है। निम्नलिखित परिवर्तन लागू होते हैं: CircularString s रेखीयकृत हैं (रूपांतरितLineString निर्दिष्ट के साथ*tolerance* )CompoundCurve स में शामिल हो गए हैं`लाइनस्ट्रिंग` एसCurvePolygon स में परिवर्तित हो जाते हैंPolygon एसMultiCurve स में परिवर्तित हो जाते हैंMultiCurve एसMultiSurface स में परिवर्तित हो जाते हैंMultiPolygon एस परिणामस्वरूप,[`HasCurveGeometry`](../../igeometry/hascurvegeometry/) आउटपुट ज्यामिति का है`false` .
+एक ज्यामिति, जिसमें कोई कर्व ज्यामिति नहीं है। निम्नलिखित परिवर्तन लागू किए जाते हैं: CircularStrings को रैखिक किया जाता है (निर्दिष्ट *tolerance* के साथ LineStrings में परिवर्तित किया जाता है) CompoundCurves को `LineString`s में जोड़ा जाता है CurvePolygons को Polygons में परिवर्तित किया जाता है MultiCurves को MultiCurves में परिवर्तित किया जाता है MultiSurfaces को MultiPolygons में परिवर्तित किया जाता है  परिणामस्वरूप, आउटपुट ज्यामिति का [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) `false` है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | `सहनशीलता` से कम या बराबर है`0` . |
-| InvalidOperationException | यह ज्यामिति इस तरह से अमान्य है, कि ऑपरेशन पूरा नहीं किया जा सकता है। |
+| ArgumentOutOfRangeException | `tolerance` `0` से कम या बराबर है। |
+| InvalidOperationException | यह ज्योमेट्री इस प्रकार अमान्य है कि ऑपरेशन पूरा नहीं हो सकता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

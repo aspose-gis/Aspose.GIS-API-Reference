@@ -1,155 +1,155 @@
 ---
-title: FileDriver.CreateDataset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileDriver तरक. डेटसेट बनत है
+title: "FileDriver.CreateDataset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileDriver मेथड। एक डेटासेट बनाता है।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis/filedriver/createdataset/
 ---
 ## CreateDataset(string) {#createdataset_2}
 
-डेटासेट बनाता है।
+एक डेटासेट बनाता है।
 
 ```csharp
 public Dataset CreateDataset(string path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | डेटासेट का पथ। |
+| पाथ | String | डेटासेट का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | डेटासेट बनाने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | डेटासेट बनाते समय त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | डेटासेट पहले से मौजूद है. |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | डेटासेट पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(AbstractPath) {#createdataset}
 
-डेटासेट बनाता है।
+एक डेटासेट बनाता है।
 
 ```csharp
 public Dataset CreateDataset(AbstractPath path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | डेटासेट का पथ। |
+| पाथ | AbstractPath | डेटासेट का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | डेटासेट बनाने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | डेटासेट बनाते समय त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | डेटासेट पहले से मौजूद है. |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | डेटासेट पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(string, DriverOptions) {#createdataset_3}
 
-डेटासेट बनाता है।
+एक डेटासेट बनाता है।
 
 ```csharp
 public Dataset CreateDataset(string path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | डेटासेट का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | डेटासेट का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | डेटासेट बनाने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | डेटासेट बनाते समय त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | डेटासेट पहले से मौजूद है. |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | डेटासेट पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateDataset(AbstractPath, DriverOptions) {#createdataset_1}
 
-डेटासेट बनाता है।
+एक डेटासेट बनाता है।
 
 ```csharp
 public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | डेटासेट का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | डेटासेट का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | डेटासेट बनाने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | डेटासेट बनाते समय त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | डेटासेट पहले से मौजूद है. |
+| NotSupportedException | ड्राइवर डेटासेट नहीं खोल सकता (देखें [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | डेटासेट पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

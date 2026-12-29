@@ -1,38 +1,38 @@
 ---
-title: CurvePolygon.GetInteriorRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon तरक. इसक अनुक्रमणक द्वर आंतरक रंग प्रप्त करत है
+title: "CurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon मेथड। इंडेक्स द्वारा आंतरिक रिंग प्राप्त करता है"
 type: docs
 weight: 140
 url: /hi/net/aspose.gis.geometries/curvepolygon/getinteriorring/
 ---
 ## CurvePolygon.GetInteriorRing method
 
-इसकी अनुक्रमणिका द्वारा आंतरिक रिंग प्राप्त करता है।
+इंडेक्स द्वारा आंतरिक रिंग प्राप्त करता है।
 
 ```csharp
 public ICurve GetInteriorRing(int index)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | अनुक्रमणिका। |
+| index | Int32 | इंडेक्स। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 आंतरिक रिंग।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

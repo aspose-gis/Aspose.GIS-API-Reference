@@ -1,23 +1,23 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PostGisOptions नर्मत. नय उदहरण बनएँ
+title: "PostGisOptions.PostGisOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PostGisOptions कंस्ट्रक्टर। नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
 ---
 ## PostGisOptions constructor
 
-नया उदाहरण बनाएँ।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public PostGisOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PostGisOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

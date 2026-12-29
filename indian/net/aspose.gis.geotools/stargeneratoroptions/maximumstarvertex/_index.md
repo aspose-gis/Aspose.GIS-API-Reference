@@ -1,23 +1,23 @@
 ---
-title: StarGeneratorOptions.MaximumStarVertex
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: StarGeneratorOptions संपत्त. उत्पन्न पक्ष क अधकतम बहर शर्ष
+title: "StarGeneratorOptions.MaximumStarVertex"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "StarGeneratorOptions प्रॉपर्टी। उत्पन्न पक्ष का अधिकतम बाहरी शीर्ष बिंदु"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/
 ---
 ## StarGeneratorOptions.MaximumStarVertex property
 
-उत्पन्न पक्ष का अधिकतम बाहरी शीर्ष।
+जनरेट किए गए पक्ष का अधिकतम बाहरी शीर्ष बिंदु।
 
 ```csharp
 public int MaximumStarVertex { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [StarGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

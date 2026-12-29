@@ -1,23 +1,23 @@
 ---
-title: ShapefileOptions.ShapefileOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ShapefileOptions नर्मत. नय उदहरण बनएं
+title: "ShapefileOptions.ShapefileOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ShapefileOptions कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.shapefile/shapefileoptions/shapefileoptions/
 ---
 ## ShapefileOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public ShapefileOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ShapefileOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

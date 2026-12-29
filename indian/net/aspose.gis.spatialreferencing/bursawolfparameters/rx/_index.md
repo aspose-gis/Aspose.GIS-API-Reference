@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Rx
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BursaWolfParameters संपत्त. सेकंड में आरएक्स
+title: "BursaWolfParameters.Rx"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BursaWolfParameters प्रॉपर्टी। Rx सेकंड में"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/rx/
 ---
 ## BursaWolfParameters.Rx property
 
-सेकंड में आरएक्स।
+Rx सेकंड में।
 
 ```csharp
 public double Rx { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

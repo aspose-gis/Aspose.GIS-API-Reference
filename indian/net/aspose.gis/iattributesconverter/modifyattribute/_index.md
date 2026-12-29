@@ -1,30 +1,30 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IAttributesConverter तरक. समयजत करत हैFeatureAttribute लक्ष्य परत के लए आवश्यक के रूप में.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IAttributesConverter मेथड। लक्ष्य लेयर के लिए आवश्यकतानुसार एक FeatureAttribute को समायोजित करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-समायोजित करता है[`FeatureAttribute`](../../featureattribute/) लक्ष्य परत के लिए आवश्यक के रूप में.
+एक [`FeatureAttribute`](../../featureattribute/) को लक्ष्य लेयर के लिए आवश्यकतानुसार समायोजित करता है।
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| attribute | FeatureAttribute | स्रोत परत की एक विशेषता की एक प्रति। |
-| actions | AttributesConverterActions | गंतव्य परत की विशेषताओं के साथ वैकल्पिक क्रियाओं को निर्दिष्ट करता है। उदाहरण के लिए, हमें अपनी विशेषता को बाहर करने की अनुमति देता है। |
+| विशेषता | FeatureAttribute | स्रोत लेयर के एक एट्रिब्यूट की प्रतिलिपि। |
+| क्रियाएँ | AttributesConverterActions | गंतव्य लेयर के एट्रिब्यूट्स के साथ वैकल्पिक क्रियाओं को निर्दिष्ट करता है। उदाहरण के लिए, हमें अपना एट्रिब्यूट बाहर रखने की अनुमति देता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* नाम स्थान [Aspose.Gis](../../iattributesconverter/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon तरक. एक बंदु ढूँढत है ज इस घुमवदर बहुभुज पर हने क गरंट है
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon मेथड। एक बिंदु खोजता है जो इस वक्र बहुभुज पर होने की गारंटी देता है"
 type: docs
 weight: 150
 url: /hi/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-एक बिंदु ढूँढता है जो इस घुमावदार बहुभुज पर होने की गारंटी है।
+एक बिंदु खोजता है जो इस वक्र बहुभुज पर होने की गारंटी देता है।
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस घुमावदार बहुभुज पर एक बिंदु। एक खाली बिंदु अगर इस घुमावदार बहुभुज का कोई इंटीरियर नहीं है।
+इस वक्र बहुभुज पर एक बिंदु। यदि इस वक्र बहुभुज में कोई आंतरिक भाग नहीं है तो यह एक खाली बिंदु होगा।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | घुमावदार बहुभुज इस प्रकार अमान्य है कि संक्रिया पूर्ण नहीं की जा सकती। |
+| InvalidOperationException | वक्र बहुभुज इस तरह अमान्य है कि ऑपरेशन पूरा नहीं किया जा सकता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IRasterValues.GetDataType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IRasterValues तरक. मनं क प्रकर प्रप्त करत है
+title: "IRasterValues.GetDataType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IRasterValues मेथड। मानों का प्रकार प्राप्त करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.raster/irastervalues/getdatatype/
@@ -14,19 +14,19 @@ url: /hi/net/aspose.gis.raster/irastervalues/getdatatype/
 public BandTypes GetDataType(int bandIndex = 0)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| bandIndex | Int32 | बैंड का सूचकांक। नंबरिंग 0 से शुरू होती है। |
+| bandIndex | Int32 | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 मानों का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterValues](../)
-* नाम स्थान [Aspose.Gis.Raster](../../irastervalues/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 
