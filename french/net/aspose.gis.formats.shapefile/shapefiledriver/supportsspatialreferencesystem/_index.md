@@ -1,9 +1,9 @@
 ---
-title: ShapefileDriver.SupportsSpatialReferenceSystem
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ShapefileDriver méthode. Détermine si le système de référence spatiale spécifié est pris en charge par le pilote.
+title: "ShapefileDriver.SupportsSpatialReferenceSystem"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ShapefileDriver méthode. Détermine si le système de référence spatiale spécifié est pris en charge par le pilote"
 type: docs
-weight: 70
+weight: 60
 url: /fr/net/aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/
 ---
 ## ShapefileDriver.SupportsSpatialReferenceSystem method
@@ -14,23 +14,23 @@ Détermine si le système de référence spatiale spécifié est pris en charge 
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur booléenne indiquant si le système de références spatiales spécifié est pris en charge par le pilote.
+Valeur booléenne, indiquant si le système de référence spatiale spécifié est pris en charge par le pilote.
 
-### Remarques
+## Remarques
 
-Pour Shapefile, tout SRS est pris en charge. Shapefile a également son propre mode d'édition de calque plus optimal.
+Pour Shapefile, tout SRS est pris en charge. De plus, Shapefile possède son propre mode d'édition de couche plus optimal.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ShapefileDriver](../)
-* espace de noms [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

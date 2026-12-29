@@ -1,7 +1,7 @@
 ---
-title: LineString.op_Equality
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineString méthode. Implémente lopérateur .
+title: "LineString.op_Equality"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode LineString. Implémente l'opérateur"
 type: docs
 weight: 190
 url: /fr/net/aspose.gis.geometries/linestring/op_equality/
@@ -14,19 +14,19 @@ Implémente l'opérateur ==.
 public static bool operator ==(LineString a, LineString b)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| a | LineString | L'exemple A. |
+| a | LineString | L'instance A. |
 | b | LineString | L'instance B. |
 
-### Return_Value
+### Valeur de retour
 
 Le résultat de l'opérateur.
 
-### Voir également
+### Voir aussi
 
 * class [LineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../linestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

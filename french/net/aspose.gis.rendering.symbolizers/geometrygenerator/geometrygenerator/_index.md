@@ -1,23 +1,23 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeometryGenerator constructeur. Default_Constructor
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur GeometryGenerator. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
 ---
 ## GeometryGenerator constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public GeometryGenerator()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GeometryGenerator](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

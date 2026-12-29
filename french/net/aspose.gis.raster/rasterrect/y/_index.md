@@ -1,7 +1,7 @@
 ---
-title: RasterRect.Y
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterRect propriété. Obtient la ligne de départ coordonnée y.
+title: "RasterRect.Y"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterRect. Obtient la coordonnée y de la ligne de départ"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.raster/rasterrect/y/
@@ -14,10 +14,10 @@ Obtient la ligne de départ (coordonnée y).
 public int Y { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterRect](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterrect/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

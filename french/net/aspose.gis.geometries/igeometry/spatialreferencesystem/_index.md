@@ -1,24 +1,24 @@
 ---
-title: IGeometry.SpatialReferenceSystem
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry propriété. Obtient SpatialReferenceSystem de cette instance. Cette propriété peut êtrenull  si SpatialReferenceSystem est inconnu.
+title: "IGeometry.SpatialReferenceSystem"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IGeometry. Obtient le SpatialReferenceSystem de cette instance. Cette propriété peut être nulle si le SpatialReferenceSystem est inconnu"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.geometries/igeometry/spatialreferencesystem/
 ---
 ## IGeometry.SpatialReferenceSystem property
 
-Obtient SpatialReferenceSystem de cette instance. Cette propriété peut être`null` , si SpatialReferenceSystem est inconnu.
+Obtient le SpatialReferenceSystem de cette instance. Cette propriété peut être `null` si le SpatialReferenceSystem est inconnu.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

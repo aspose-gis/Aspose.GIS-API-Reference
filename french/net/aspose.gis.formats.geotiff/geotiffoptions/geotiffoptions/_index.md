@@ -1,7 +1,7 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoTiffOptions constructeur. Créer une nouvelle instance.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "GeoTiffOptions constructeur. Créez une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
@@ -14,10 +14,10 @@ Créer une nouvelle instance.
 public GeoTiffOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GeoTiffOptions](../)
-* espace de noms [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

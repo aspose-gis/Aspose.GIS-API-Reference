@@ -1,14 +1,14 @@
 ---
-title: Class TopoJsonTransform
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.TopoJson.TopoJsonTransform classe. Un objet de transformation qui peut être utilisé pour quantifier les coordonnées lors de lécriture dun fichier TopoJSON.
+title: "Classe TopoJsonTransform"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Formats.TopoJson.TopoJsonTransform. Un objet de transformation qui peut être utilisé pour quantifier les coordonnées lors de l'écriture d'un fichier TopoJSON"
 type: docs
-weight: 720
+weight: 2380
 url: /fr/net/aspose.gis.formats.topojson/topojsontransform/
 ---
 ## TopoJsonTransform class
 
-Un objet de transformation qui peut être utilisé pour quantifier les coordonnées lors de l'écriture d'un fichier TopoJSON.
+Un objet de transformation pouvant être utilisé pour quantifier les coordonnées lors de l'écriture d'un fichier TopoJSON.
 
 ```csharp
 public class TopoJsonTransform
@@ -16,26 +16,26 @@ public class TopoJsonTransform
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Créer une nouvelle instance de`TopoJsonTransform` . |
+| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Créer une nouvelle instance de `TopoJsonTransform`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Echelle à appliquer à la coordonnée X. |
-| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Traduire pour appliquer à la coordonnée X. |
-| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Echelle à appliquer à la coordonnée Y. |
-| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Traduire pour appliquer à la coordonnée Y. |
+| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Échelle à appliquer à la coordonnée X. |
+| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Translation à appliquer à la coordonnée X. |
+| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Échelle à appliquer à la coordonnée Y. |
+| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Translation à appliquer à la coordonnée Y. |
 
-### Remarques
+## Remarques
 
 Reportez-vous à la spécification TopoJSON pour plus de détails sur l'objet de transformation.
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
+* assembly [Aspose.GIS](../../)
 
 

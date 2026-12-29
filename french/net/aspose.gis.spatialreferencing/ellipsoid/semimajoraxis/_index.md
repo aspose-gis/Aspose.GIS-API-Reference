@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.SemiMajorAxis
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Ellipsoid propriété. Demi grand axe de lellipsoïde.
+title: "Ellipsoid.SemiMajorAxis"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Ellipsoid. Axe semi‑majeur de l'ellipsoïde"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/
 ---
 ## Ellipsoid.SemiMajorAxis property
 
-Demi grand axe de l'ellipsoïde.
+Axe semi‑majeur de l'ellipsoïde.
 
 ```csharp
 public double SemiMajorAxis { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Ellipsoid](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

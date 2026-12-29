@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SpatialReferenceSystem méthode. Déterminez si ce SRS est valide.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SpatialReferenceSystem. Détermine si ce SRS est valide"
 type: docs
 weight: 240
 url: /fr/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
@@ -14,22 +14,22 @@ Déterminez si ce SRS est valide.
 public abstract bool Validate(out string errorMessage)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| errorMessage | String& | Si la méthode revient`false` alors c'est la description de l'invalidité. |
+| errorMessage | String& | Si la méthode renvoie `false`, alors voici la description de l'invalidité. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si SRS est valide,`false` sinon.
+`true` si le SRS est valide, `false` sinon.
 
-### Remarques
+## Remarques
 
-Un SRS valide doit avoir un ellipsoïde valide. - Le SRS géographique doit avoir exactement un axe Est/Ouest, exactement un axe Nord/Sud et un axe Haut/Bas facultatif (l'axe facultatif est présent lorsque le SRS géographique est composé d'un SRS géographique 2D et SRS vertical). - Le SRS projeté doit avoir exactement un axe Est/Ouest, exactement un axe Nord/Sud et un axe haut/bas facultatif (l'axe facultatif est présent lorsque le SRS projeté est composé d'un SRS géographique 2D et d'un SRS vertical). - Le SRS géocentrique doit avoir exactement un axe Est/Ouest, exactement un axe Nord/Sud et exactement un autre axe. - Le SRS vertical doit avoir exactement un axe Haut/Bas. - Le SRS local doit avoir au moins un axe. Les directions des axes ne mesurent pas. - Le SRS composé doit être une combinaison d'un SRS géographique/projeté valide et d'un SRS vertical valide.
+SRS valide doit avoir un ellipsoïde valide. - SRS géographique doit avoir exactement un axe Est/Ouest, exactement un axe Nord/Sud, et un axe Optionnel Haut/Bas (l'axe optionnel est présent lorsque le SRS géographique est un composé d'un SRS géographique 2D et d'un SRS vertical). - SRS projeté doit avoir exactement un axe Est/Ouest, exactement un axe Nord/Sud, et un axe Optionnel Haut/Bas (l'axe optionnel est présent lorsque le SRS projeté est un composé d'un SRS géographique 2D et d'un SRS vertical). - SRS géocentrique doit avoir exactement un axe Est/Ouest, exactement un axe Nord/Sud et exactement un autre axe. - SRS vertical doit avoir exactement un axe Haut/Bas. - SRS local doit avoir au moins un axe. Les directions des axes ne sont pas mesurées. - SRS composé doit être une combinaison d'un SRS Géographique/Projeté valide et d'un SRS Vertical valide.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

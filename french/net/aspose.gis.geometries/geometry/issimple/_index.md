@@ -1,7 +1,7 @@
 ---
-title: Geometry.IsSimple
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry propriété. Obtient une valeur indiquant si cette instance est simple du point de vue SFA.
+title: "Geometry.IsSimple"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Geometry. Obtient une valeur indiquant si cette instance est simple du point de vue SFA."
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.geometries/geometry/issimple/
@@ -14,10 +14,10 @@ Obtient une valeur indiquant si cette instance est simple du point de vue SFA.
 public bool IsSimple { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

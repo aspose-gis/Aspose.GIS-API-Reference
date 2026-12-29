@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeDriver.CanCreateDatasets
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MapInfoInterchangeDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
+title: "MapInfoInterchangeDriver.CanCreateDatasets"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MapInfoInterchangeDriver. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/cancreatedatasets/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
 public override bool CanCreateDatasets { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des ensembles de données ; sinon,`false` .
+`true`, si ce pilote peut créer des ensembles de données ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [MapInfoInterchangeDriver](../)
-* espace de noms [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

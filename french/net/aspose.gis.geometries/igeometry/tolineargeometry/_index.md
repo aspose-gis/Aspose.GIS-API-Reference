@@ -1,64 +1,64 @@
 ---
-title: IGeometry.ToLinearGeometry
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur par défauttolérance .
+title: "IGeometry.ToLinearGeometry"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la tolérance par défaut."
 type: docs
 weight: 350
 url: /fr/net/aspose.gis.geometries/igeometry/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur par défaut`tolérance` .
+Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la `tolerance` par défaut.
 
 ```csharp
 public IGeometry ToLinearGeometry()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Une géométrie qui n'a pas de géométries de courbe. C'est l'équivalent de`ToLinearGeometry` with par défaut`tolérance` . Défaut`tolérance` est défini par[`SpatialReferenceSystem`](../spatialreferencesystem/) de cette géométrie :  Pour la tolérance SRS projetée est de 0,001 mètre (en unités SRS) Pour la tolérance géographique SRS est`1e-5` degrés (en unités SRS) Pour une tolérance SRS inconnue est`1e-5` Pour plus de détails sur les transformations appliquées, reportez-vous à`ToLinearGeometry` spécification.
+Une géométrie qui ne possède aucune géométrie courbe. C'est l'équivalent de `ToLinearGeometry` avec la `tolerance` par défaut. La `tolerance` par défaut est définie par le [`SpatialReferenceSystem`](../spatialreferencesystem/) de cette géométrie :  Pour un SRS projeté, la tolérance est de 0,001 mètres (dans les unités du SRS)  Pour un SRS géographique, la tolérance est de `1e-5` degrés (dans les unités du SRS)  Pour un SRS inconnu, la tolérance est de `1e-5`  Pour plus de détails sur les transformations appliquées, consultez la spécification `ToLinearGeometry`.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | Cette géométrie est invalide de telle sorte que cette opération ne peut pas être terminée. |
+| InvalidOperationException | Cette géométrie est invalide d'une telle manière que l'opération ne peut pas être terminée. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur spécifiée`tolérance` .
+Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la `tolerance` spécifiée.
 
 ```csharp
 public IGeometry ToLinearGeometry(double tolerance)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| tolerance | Double | Le`tolérance`utiliser. Le résultat est garanti inférieur à`tolérance` loin de la géométrie courbe, sauf si le nombre de points nécessaires pour linéariser la géométrie dépasse le maximum par quadrant qui est actuellement égal à 10000 points. |
+| tolérance | Double | La `tolerance` à utiliser. Le résultat est garanti d’être inférieur à `tolerance` de la géométrie courbe, sauf si le nombre de points nécessaire pour linéariser la géométrie dépasse le maximum par quadrant, actuellement égal à 10000 points. |
 
-### Return_Value
+### Valeur de retour
 
-Une géométrie, qui n'a pas de géométries de courbe. Les transformations suivantes sont appliquées : CircularString s sont linéarisés (transformés enLineString s avec spécifié*tolerance* )CompoundCurve s sont joints dans`ChaîneLigne` sCurvePolygon s sont transformés enPolygon sMultiCurve s sont transformés enMultiLineString sMultiSurface s sont transformés enMultiPolygon s En conséquence,[`HasCurveGeometry`](../hascurvegeometry/) de la géométrie de sortie est`false` .
+Une géométrie qui ne possède aucune géométrie courbe. Les transformations suivantes sont appliquées : les CircularStrings sont linéarisés (transformés en LineStrings avec la *tolerance* spécifiée) les CompoundCurves sont fusionnés en `LineString`s les CurvePolygons sont transformés en Polygons les MultiCurves sont transformés en MultiLineStrings les MultiSurfaces sont transformés en MultiPolygons  En conséquence, le [`HasCurveGeometry`](../hascurvegeometry/) de la géométrie de sortie est `false`.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolérance` est inférieur ou égal à`0` . |
-| InvalidOperationException | Cette géométrie est invalide de telle sorte que cette opération ne peut pas être terminée. |
+| ArgumentOutOfRangeException | `tolerance` est inférieur ou égal à `0`. |
+| InvalidOperationException | Cette géométrie est invalide d'une telle manière que l'opération ne peut pas être terminée. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

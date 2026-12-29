@@ -1,27 +1,27 @@
 ---
-title: Projection.TryGetParameterValue
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Projection méthode. Obtient le paramètre avec le nom spécifié de cette projection. Sil ny a pas un tel paramètre  renvoienull .
+title: "Projection.TryGetParameterValue"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Projection. Obtient le paramètre avec le nom spécifié de cette projection. Si aucun paramètre de ce type n'existe, retourne null"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.spatialreferencing/projection/trygetparametervalue/
 ---
 ## Projection.TryGetParameterValue method
 
-Obtient le paramètre avec le nom spécifié de cette projection. S'il n'y a pas un tel paramètre - renvoie`null` .
+Obtient le paramètre avec le nom spécifié de cette projection. S'il n'existe aucun paramètre de ce type - renvoie `null`.
 
 ```csharp
 public double? TryGetParameterValue(string name, ParameterType type = ParameterType.Other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom du paramètre. |
-| type | ParameterType | Type de paramètre. Définit le facteur unitaire qui sera appliqué : si le type estLinear alors[`LinearParametersUnit`](../linearparametersunit/) sera désappliqué et le résultat sera en mètres. si le type estAngular alors[`AngularParametersUnit`](../angularparametersunit/) sera désappliqué et le résultat sera en radians. si le type estOtherla valeur du paramètre sera renvoyée "telle quelle". |
+| nom | String | Nom du paramètre. |
+| type | ParameterType | Type de paramètre. Définit le facteur d'unité qui sera appliqué : si le type est Linear alors [`LinearParametersUnit`](../linearparametersunit/) sera appliqué et le résultat sera en mètres. si le type est Angular alors [`AngularParametersUnit`](../angularparametersunit/) sera appliqué et le résultat sera en radians. si le type est Other la valeur du paramètre sera retournée 'as is'. |
 
-### Return_Value
+### Valeur de retour
 
-Paramètre avec le nom spécifié ou`null` s'il n'est pas présent.
+Paramètre avec le nom spécifié ou `null` s'il n'est pas présent.
 
 ### Exceptions
 
@@ -29,11 +29,11 @@ Paramètre avec le nom spécifié ou`null` s'il n'est pas présent.
 | --- | --- |
 | ArgumentNullException | L'argument est nul. |
 
-### Voir également
+### Voir aussi
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MapGeneratorOptions propriété. Hauteur de la carte nombre de lignes.
+title: "MapGeneratorOptions.Height"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MapGeneratorOptions. Hauteur du nombre de lignes de la carte"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
@@ -14,10 +14,10 @@ Hauteur de la carte (nombre de lignes).
 public int Height { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [MapGeneratorOptions](../)
-* espace de noms [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

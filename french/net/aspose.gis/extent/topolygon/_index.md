@@ -1,7 +1,7 @@
 ---
-title: Extent.ToPolygon
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Convertit cette étendue en un polygone rectangulaire qui la représente.
+title: "Extent.ToPolygon"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Convertit cette étendue en un polygone rectangulaire qui la représente"
 type: docs
 weight: 210
 url: /fr/net/aspose.gis/extent/topolygon/
@@ -14,15 +14,15 @@ Convertit cette étendue en un polygone rectangulaire qui la représente.
 public Polygon ToPolygon()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Un rectangle[`Polygon`](../../../aspose.gis.geometries/polygon/)qui représente cette étendue. Pour les étendues non valides , un polygone vide est renvoyé.
+Un [`Polygon`](../../../aspose.gis.geometries/polygon/) rectangulaire qui représente cette étendue. Pour les étendues invalides, un polygone vide est renvoyé.
 
-### Voir également
+### Voir aussi
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

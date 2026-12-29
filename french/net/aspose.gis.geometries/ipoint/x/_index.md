@@ -1,7 +1,7 @@
 ---
-title: IPoint.X
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IPoint propriété. Obtient la coordonnée x.
+title: "IPoint.X"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "IPoint propriété. Obtient la coordonnée x"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geometries/ipoint/x/
@@ -14,10 +14,10 @@ Obtient la coordonnée x.
 public double X { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../)
-* espace de noms [Aspose.Gis.Geometries](../../ipoint/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

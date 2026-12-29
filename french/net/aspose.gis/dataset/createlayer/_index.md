@@ -1,165 +1,165 @@
 ---
-title: Dataset.CreateLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Dataset méthode. Crée un nouveau calque vectoriel et louvre pour lajout.
+title: "Dataset.CreateLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Dataset méthode. Crée une nouvelle couche vectorielle et l'ouvre en mode ajout"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis/dataset/createlayer/
 ---
 ## CreateLayer() {#createlayer}
 
-Crée un nouveau calque vectoriel et l'ouvre pour l'ajout.
+Crée une nouvelle couche vectorielle et l'ouvre en mode ajout.
 
 ```csharp
 public virtual VectorLayer CreateLayer()
 ```
 
-### Return_Value
+### Valeur de retour
 
-UN[`VectorLayer`](../../vectorlayer/) ouvert pour l'écriture.
+Un [`VectorLayer`](../../vectorlayer/) ouvert en écriture.
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(SpatialReferenceSystem) {#createlayer_2}
 
-Crée un nouveau calque vectoriel et l'ouvre pour l'ajout.
+Crée une nouvelle couche vectorielle et l'ouvre en mode ajout.
 
 ```csharp
 public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale de la nouvelle couche. |
 
-### Return_Value
+### Valeur de retour
 
-UN[`VectorLayer`](../../vectorlayer/) ouvert pour l'écriture.
+Un [`VectorLayer`](../../vectorlayer/) ouvert en écriture.
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(DriverOptions, SpatialReferenceSystem) {#createlayer_1}
 
-Crée un nouveau calque vectoriel et l'ouvre pour l'ajout.
+Crée une nouvelle couche vectorielle et l'ouvre en mode ajout.
 
 ```csharp
 public virtual VectorLayer CreateLayer(DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| options | DriverOptions | Options ouvertes. |
+| options | DriverOptions | Options d'ouverture. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale de la nouvelle couche. |
 
-### Return_Value
+### Valeur de retour
 
-UN[`VectorLayer`](../../vectorlayer/) ouvert pour l'écriture.
+Un [`VectorLayer`](../../vectorlayer/) ouvert en écriture.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| NotSupportedException | La création de couches n'est pas prise en charge pour ce jeu de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| [GisException](../../gisexception/) | Erreur lors de la création du calque. |
+| NotSupportedException | La création de couche n'est pas prise en charge pour cet ensemble de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| [GisException](../../gisexception/) | Erreur lors de la création de la couche. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-Crée un nouveau calque vectoriel avec le nom spécifié et l'ouvre pour l'ajout.
+Crée une nouvelle couche vectorielle avec le nom spécifié et l'ouvre en mode ajout.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de la couche. |
+| nom | String | Nom de la couche. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale de la nouvelle couche. |
 
-### Return_Value
+### Valeur de retour
 
-UN[`VectorLayer`](../../vectorlayer/) ouvert pour l'écriture.
+Un [`VectorLayer`](../../vectorlayer/) ouvert en écriture.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| NotSupportedException | La création de couches n'est pas prise en charge pour ce jeu de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| [GisException](../../gisexception/) | Erreur lors de la création du calque. |
+| NotSupportedException | La création de couche n'est pas prise en charge pour cet ensemble de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| [GisException](../../gisexception/) | Erreur lors de la création de la couche. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Crée un nouveau calque vectoriel avec le nom spécifié et l'ouvre pour l'ajout.
+Crée une nouvelle couche vectorielle avec le nom spécifié et l'ouvre en mode ajout.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de la couche. |
-| options | DriverOptions | Options ouvertes. |
+| nom | String | Nom de la couche. |
+| options | DriverOptions | Options d'ouverture. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale de la nouvelle couche. |
 
-### Return_Value
+### Valeur de retour
 
-UN[`VectorLayer`](../../vectorlayer/) ouvert pour l'écriture.
+Un [`VectorLayer`](../../vectorlayer/) ouvert en écriture.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| NotSupportedException | La création de couches n'est pas prise en charge pour ce jeu de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| [GisException](../../gisexception/) | Erreur lors de la création du calque. |
+| NotSupportedException | La création de couche n'est pas prise en charge pour cet ensemble de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| [GisException](../../gisexception/) | Erreur lors de la création de la couche. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrimeMeridian.PrimeMeridian
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PrimeMeridian constructeur. Crée une nouvelle instance.
+title: "PrimeMeridian.PrimeMeridian"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur PrimeMeridian. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/primemeridian/primemeridian/
@@ -14,17 +14,17 @@ Crée une nouvelle instance.
 public PrimeMeridian(string name, double longitude, Identifier identifier = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de ce premier méridien. |
-| longitude | Double | Longitude du premier méridien par rapport à Greenwich en degrés. |
-| identifier | Identifier | Identifiant du premier méridien. |
+| nom | String | Nom de ce méridien principal. |
+| longitude | Double | Longitude du méridien principal par rapport à Greenwich en degrés. |
+| identifiant | Identifiant | Identifiant du méridien principal. |
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../../identifier/)
 * class [PrimeMeridian](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

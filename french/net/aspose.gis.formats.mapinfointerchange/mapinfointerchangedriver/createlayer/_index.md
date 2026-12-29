@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CreateLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MapInfoInterchangeDriver méthode. Crée une couche et louvre pour ajouter de nouvelles fonctionnalités.
+title: "MapInfoInterchangeDriver.CreateLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode MapInfoInterchangeDriver. Crée une couche et l'ouvre pour ajouter de nouvelles entités"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/createlayer/
 ---
 ## CreateLayer(string, MapInfoInterchangeOptions) {#createlayer_7}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | MapInfoInterchangeOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -29,34 +29,34 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* espace de noms [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -64,36 +64,36 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* espace de noms [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, MapInfoInterchangeOptions, SpatialReferenceSystem) {#createlayer_8}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | MapInfoInterchangeOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -102,13 +102,13 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | InvalidOperationException | La couche existe déjà. |
 | NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* espace de noms [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

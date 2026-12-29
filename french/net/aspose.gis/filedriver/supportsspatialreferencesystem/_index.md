@@ -1,7 +1,7 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileDriver méthode. Détermine si le système de référence spatiale spécifié est pris en charge par le pilote.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FileDriver. Détermine si le système de référence spatiale spécifié est pris en charge par le pilote"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis/filedriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ Détermine si le système de référence spatiale spécifié est pris en charge 
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur booléenne indiquant si le système de références spatiales spécifié est pris en charge par le pilote. `null` est considéré comme pris en charge par n'importe quel pilote.
+Valeur booléenne indiquant si le système de référence spatiale spécifié est pris en charge par le pilote. `null` est considéré comme pris en charge par tout pilote.
 
-### Remarques
+## Remarques
 
-Si le système de référence spatiale n'est pas pris en charge et que vous le transmettez à[`CreateLayer`](../createlayer/) méthode, aNotSupportedException sera lancé.
+Si le système de référence spatiale n'est pas pris en charge et que vous le transmettez à la méthode [`CreateLayer`](../createlayer/), une NotSupportedException sera levée.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

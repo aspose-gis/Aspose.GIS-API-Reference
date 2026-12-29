@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.LocalDatum
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LocalSpatialReferenceSystem propriété. Datum qui décrit la méthode de mesure.
+title: "LocalSpatialReferenceSystem.LocalDatum"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LocalSpatialReferenceSystem. Datum qui décrit la méthode de mesures."
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/localdatum/
 ---
 ## LocalSpatialReferenceSystem.LocalDatum property
 
-Datum, qui décrit la méthode de mesure.
+Datum qui décrit la méthode de mesure.
 
 ```csharp
 public LocalDatum LocalDatum { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [LocalDatum](../../localdatum/)
 * class [LocalSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

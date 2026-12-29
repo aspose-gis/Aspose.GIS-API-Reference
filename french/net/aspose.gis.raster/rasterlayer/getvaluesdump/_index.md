@@ -1,33 +1,33 @@
 ---
-title: RasterLayer.GetValuesDump
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterLayer méthode. Lit les valeurs dans le bloc spécifié sous la forme dun tableau à une dimension.
+title: "RasterLayer.GetValuesDump"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterLayer. Lit les valeurs dans le bloc spécifié sous forme de tableau unidimensionnel."
 type: docs
 weight: 180
 url: /fr/net/aspose.gis.raster/rasterlayer/getvaluesdump/
 ---
 ## RasterLayer.GetValuesDump method
 
-Lit les valeurs dans le bloc spécifié sous la forme d'un tableau à une dimension.
+Lit les valeurs dans le bloc spécifié sous forme de tableau unidimensionnel.
 
 ```csharp
 public IRasterValues[] GetValuesDump(RasterRect rect)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | rect | RasterRect | Bloc de cellules raster où le vidage est lu. |
 
-### Return_Value
+### Valeur de retour
 
-Le dépotoir des valeurs.
+Le vidage des valeurs.
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

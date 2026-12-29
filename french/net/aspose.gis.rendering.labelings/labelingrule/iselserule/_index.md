@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsElseRule
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LabelingRule propriété. Obtient une valeur indiquant si cette règle est elserule.
+title: "LabelingRule.IsElseRule"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LabelingRule. Obtient une valeur indiquant si cette règle est elserule"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.rendering.labelings/labelingrule/iselserule/
 ---
 ## LabelingRule.IsElseRule property
 
-Obtient une valeur indiquant si cette règle est "else-rule".
+Obtient une valeur indiquant si cette règle est une "else-rule".
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### Remarques
+## Remarques
 
-"Else-rule" applique l'étiquetage à une fonctionnalité si la fonctionnalité ne correspond à aucune règle de filtrage.
+\"Else-rule\" applique l'étiquetage à une entité si l'entité ne correspond à aucune règle de filtre.
 
-### Voir également
+### Voir aussi
 
 * class [LabelingRule](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

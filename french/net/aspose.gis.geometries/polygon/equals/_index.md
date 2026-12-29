@@ -1,7 +1,7 @@
 ---
-title: Polygon.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Polygon méthode. Détermine si lobjet spécifié est égal à lobjet actuel.
+title: "Polygon.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Polygon. Détermine si l'objet spécifié est égal à l'objet actuel"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.geometries/polygon/equals/
@@ -14,20 +14,20 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public bool Equals(ICurvePolygon other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | ICurvePolygon | Objet à comparer avec l'objet actuel. |
+| autre | ICurvePolygon | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,20 +39,20 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public bool Equals(IPolygon other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IPolygon | Objet à comparer avec l'objet actuel. |
+| autre | IPolygon | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -64,18 +64,18 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'objet actuel. |
+| obj | Objet | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

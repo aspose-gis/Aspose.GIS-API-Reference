@@ -1,69 +1,69 @@
 ---
-title: SimpleLabeling.SimpleLabeling
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling constructeur. Initialise une nouvelle instance duSimpleLabeling classe.
+title: "SimpleLabeling.SimpleLabeling"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur SimpleLabeling. Initialise une nouvelle instance de la classe SimpleLabeling."
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-Initialise une nouvelle instance du[`SimpleLabeling`](../) classe.
+Initialise une nouvelle instance de la classe [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(string) {#constructor_2}
 
-Initialise une nouvelle instance du[`SimpleLabeling`](../) classe.
+Initialise une nouvelle instance de la classe [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| labelAttribute | String | Nom d'attribut à utiliser comme source d'étiquettes. |
+| labelAttribute | String | Nom de l'attribut à utiliser comme source d'étiquettes. |
 
-### Voir également
+### Voir aussi
 
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-Initialise une nouvelle instance du[`SimpleLabeling`](../) classe.
+Initialise une nouvelle instance de la classe [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | SimpleLabeling | L'autre[`SimpleLabeling`](../) à partir duquel copier des données. |
+| other | SimpleLabeling | L'autre [`SimpleLabeling`](../) dont les données sont copiées. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

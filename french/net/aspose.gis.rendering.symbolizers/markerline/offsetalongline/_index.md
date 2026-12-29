@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.OffsetAlongLine
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MarkerLine propriété. Spécifie le décalage le long de la ligne pour le premier marqueur.
+title: "MarkerLine.OffsetAlongLine"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MarkerLine. Spécifie le décalage le long de la ligne pour le premier marqueur"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
@@ -14,11 +14,11 @@ Spécifie le décalage le long de la ligne pour le premier marqueur.
 public Measurement OffsetAlongLine { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

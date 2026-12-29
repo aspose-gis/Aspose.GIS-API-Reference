@@ -1,7 +1,7 @@
 ---
-title: TopoJsonOptions.NestedPropertiesSeparator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: TopoJsonOptions propriété. Obtient ou définit une chaîne utilisée pour séparer les composants des attributs imbriqués. La valeur par défaut est _.
+title: "TopoJsonOptions.NestedPropertiesSeparator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété TopoJsonOptions. Obtient ou définit une chaîne utilisée pour séparer les composants des attributs imbriqués. La valeur par défaut est _"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.formats.topojson/topojsonoptions/nestedpropertiesseparator/
@@ -14,14 +14,14 @@ Obtient ou définit une chaîne utilisée pour séparer les composants des attri
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-Ceci est une option de lecture - cela n'affecte pas l'écriture.
+Ceci est une option de lecture - elle n'affecte pas l'écriture.
 
-### Voir également
+### Voir aussi
 
 * class [TopoJsonOptions](../)
-* espace de noms [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.EqualsNoData
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IRasterValues méthode. Vérifie si la valeur représente larrièreplan ou aucune donnée dans la bande spécifiée.
+title: "IRasterValues.EqualsNoData"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IRasterValues. Vérifie si la valeur représente le fond ou aucune donnée dans la bande spécifiée"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.raster/irastervalues/equalsnodata/
 ---
 ## IRasterValues.EqualsNoData method
 
-Vérifie si la valeur représente l'arrière-plan ou 'aucune donnée' dans la bande spécifiée.
+Vérifie si la valeur représente le fond ou « no data » dans la bande spécifiée.
 
 ```csharp
 public bool EqualsNoData(int bandIndex = 0)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| bandIndex | Int32 | L'indice de la bande. La numérotation commence à 0. |
+| bandIndex | Int32 | L'index de la bande. Le comptage commence à 0. |
 
-### Return_Value
+### Valeur de retour
 
-Renvoie 'true' si représente l'arrière-plan ou 'pas de données'.
+Renvoie 'true' si elle représente le fond ou 'no data'.
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterValues](../)
-* espace de noms [Aspose.Gis.Raster](../../irastervalues/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

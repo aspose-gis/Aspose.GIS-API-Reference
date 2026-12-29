@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.GeocentricSpatialReferenceSystemParameters
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeocentricSpatialReferenceSystemParameters constructeur. Default_Constructor
+title: "GeocentricSpatialReferenceSystemParameters.GeocentricSpatialReferenceSystemParameters"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur GeocentricSpatialReferenceSystemParameters. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/geocentricspatialreferencesystemparameters/
 ---
 ## GeocentricSpatialReferenceSystemParameters constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public GeocentricSpatialReferenceSystemParameters()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

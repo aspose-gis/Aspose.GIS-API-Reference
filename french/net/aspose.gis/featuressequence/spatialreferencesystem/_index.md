@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeaturesSequence propriété. Obtient le système de référence spatiale de cette séquence dentités.
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FeaturesSequence. Obtient le système de référence spatiale de cette séquence d'entités"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/featuressequence/spatialreferencesystem/
@@ -14,15 +14,15 @@ Obtient le système de référence spatiale de cette séquence d'entités.
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-Système de référence spatiale. Peut être`null` s'il est inconnu.
+Système de référence spatiale. Peut être `null` s'il est inconnu.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* espace de noms [Aspose.Gis](../../featuressequence/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

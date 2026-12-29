@@ -1,7 +1,7 @@
 ---
-title: Axis.IsNorthSouthAxis
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Axis propriété. Détecte si la direction de laxe est Nord ou Sud.
+title: "Axis.IsNorthSouthAxis"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Axis. Détecte si la direction de l'axe est Nord ou Sud"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.spatialreferencing/axis/isnorthsouthaxis/
@@ -14,10 +14,10 @@ Détecte si la direction de l'axe est Nord ou Sud.
 public bool IsNorthSouthAxis { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Axis](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../axis/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

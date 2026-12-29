@@ -1,7 +1,7 @@
 ---
-title: TransformationException.TransformationException
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: TransformationException constructeur. Créer une nouvelle instance.
+title: "TransformationException.TransformationException"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur TransformationException. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
@@ -14,11 +14,11 @@ Créer une nouvelle instance.
 public TransformationException()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [TransformationException](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ Créer une nouvelle instance.
 public TransformationException(string message)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | message | String | Message d'erreur. |
 
-### Voir également
+### Voir aussi
 
 * class [TransformationException](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,15 +50,15 @@ Créer une nouvelle instance.
 public TransformationException(string message, Exception inner)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | message | String | Message d'erreur. |
-| inner | Exception | Exception intérieure |
+| inner | Exception | Exception interne |
 
-### Voir également
+### Voir aussi
 
 * class [TransformationException](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

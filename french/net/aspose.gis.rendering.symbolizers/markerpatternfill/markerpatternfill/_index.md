@@ -1,49 +1,49 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MarkerPatternFill constructeur. Initialise une nouvelle instance duMarkerPatternFill classe.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur MarkerPatternFill. Initialise une nouvelle instance de la classe MarkerPatternFill."
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-Initialise une nouvelle instance du[`MarkerPatternFill`](../) classe.
+Initialise une nouvelle instance de la classe [`MarkerPatternFill`](../).
 
 ```csharp
 public MarkerPatternFill()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [MarkerPatternFill](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-Initialise une nouvelle instance du[`MarkerPatternFill`](../) classe.
+Initialise une nouvelle instance de la classe [`MarkerPatternFill`](../).
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | MarkerPatternFill | L'autre[`MarkerPatternFill`](../) à partir duquel copier des données. |
+| other | MarkerPatternFill | L'autre [`MarkerPatternFill`](../) à partir duquel copier les données. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [MarkerPatternFill](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

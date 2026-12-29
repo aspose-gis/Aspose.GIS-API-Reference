@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.Seed
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineGeneratorOptions propriété. Nombre utilisé pour calculer la valeur de départ dune séquence de nombres pseudoaléatoires.
+title: "LineGeneratorOptions.Seed"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LineGeneratorOptions. Un nombre utilisé pour calculer la valeur de graine d'une séquence de nombres pseudo‑aléatoires"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.geotools/linegeneratoroptions/seed/
 ---
 ## LineGeneratorOptions.Seed property
 
-Nombre utilisé pour calculer la valeur de départ d'une séquence de nombres pseudo-aléatoires.
+Un nombre utilisé pour calculer la valeur de graine d'une séquence de nombres pseudo‑aléatoires.
 
 ```csharp
 public int Seed { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [LineGeneratorOptions](../)
-* espace de noms [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class RasterBand
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster.RasterBand classe. Contient des données sur une bande raster.
+title: "Classe RasterBand"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Raster.RasterBand. Contient des données sur une bande raster"
 type: docs
-weight: 1360
+weight: 3800
 url: /fr/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
@@ -16,26 +16,26 @@ public class RasterBand : IRasterBand
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Créer une instance de`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Créez une instance de `RasterBand`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Obtient le type de valeurs stockées dans chaque cellule. |
+| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Obtient le type des valeurs stockées dans chaque cellule. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Retourne une chaîne qui représente l'objet actuel. |
+| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Renvoie une chaîne qui représente l'objet actuel. |
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterBand](../irasterband/)
-* espace de noms [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

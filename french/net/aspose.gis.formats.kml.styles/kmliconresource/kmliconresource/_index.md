@@ -1,23 +1,23 @@
 ---
-title: KmlIconResource.KmlIconResource
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: KmlIconResource constructeur. Default_Constructor
+title: "KmlIconResource.KmlIconResource"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur KmlIconResource. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.kml.styles/kmliconresource/kmliconresource/
 ---
 ## KmlIconResource constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public KmlIconResource()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [KmlIconResource](../)
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

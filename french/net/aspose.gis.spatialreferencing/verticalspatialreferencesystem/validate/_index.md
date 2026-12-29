@@ -1,31 +1,31 @@
 ---
-title: VerticalSpatialReferenceSystem.Validate
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VerticalSpatialReferenceSystem méthode. Déterminez si ce SRS est valide. VoirValidate pour la description de la validité.
+title: "VerticalSpatialReferenceSystem.Validate"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VerticalSpatialReferenceSystem. Détermine si ce SRS est valide. Voir Validate pour la description de la validité"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/validate/
 ---
 ## VerticalSpatialReferenceSystem.Validate method
 
-Déterminez si ce SRS est valide. Voir[`Validate`](../../spatialreferencesystem/validate/) pour la description de la validité.
+Détermine si ce SRS est valide. Voir [`Validate`](../../spatialreferencesystem/validate/) pour la description de la validité.
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| errorMessage | String& | Description de l'invalidité (si le résultat est`false`) |
+| errorMessage | String& | Description de l'invalidité (si le résultat est `false`) |
 
-### Return_Value
+### Valeur de retour
 
-Si ce SRS est valide -`true` , sinon -`false`.
+Si ce SRS est valide - `true`, sinon - `false`.
 
-### Voir également
+### Voir aussi
 
 * class [VerticalSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

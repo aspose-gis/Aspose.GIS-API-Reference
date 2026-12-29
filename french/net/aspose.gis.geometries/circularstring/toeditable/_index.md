@@ -1,7 +1,7 @@
 ---
-title: CircularString.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CircularString méthode. Obtient une copie modifiable de cette géométrie.
+title: "CircularString.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "CircularString méthode. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 190
 url: /fr/net/aspose.gis.geometries/circularstring/toeditable/
@@ -14,14 +14,14 @@ Obtient une copie modifiable de cette géométrie.
 public CircularString ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

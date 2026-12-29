@@ -1,23 +1,23 @@
 ---
-title: LocalSpatialReferenceSystem.HasGeographicDatum
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LocalSpatialReferenceSystem propriété. Retoursfalse puisque le SRS local na pas de données géographiques.
+title: "LocalSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LocalSpatialReferenceSystem. Retourne false car le SRS local n'a pas de datum géographique."
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasgeographicdatum/
 ---
 ## LocalSpatialReferenceSystem.HasGeographicDatum property
 
-Retours`false` puisque le SRS local n'a pas de données géographiques.
+Renvoie `false`, car le SRS local n'a pas de datum géographique.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [LocalSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

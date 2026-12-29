@@ -1,7 +1,7 @@
 ---
-title: Measurement.Measurement
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Measurement constructeur. Crée une nouvelle instance.
+title: "Measurement.Measurement"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur Measurement. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering/measurement/measurement/
@@ -14,16 +14,16 @@ Crée une nouvelle instance.
 public Measurement(double value, Unit unit)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| value | Double | Un nombre qui indique la longueur de la mesure. |
-| unit | Unit | Une unité de mesure. |
+| valeur | Double | Un nombre qui indique la longueur de la mesure. |
+| unité | Unité | Une unité de mesure. |
 
-### Voir également
+### Voir aussi
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* espace de noms [Aspose.Gis.Rendering](../../measurement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

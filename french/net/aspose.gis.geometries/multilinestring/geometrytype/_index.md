@@ -1,7 +1,7 @@
 ---
-title: MultiLineString.GeometryType
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiLineString propriété. Obtient le type de la géométrie.
+title: "MultiLineString.GeometryType"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MultiLineString. Obtient le type de la géométrie"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geometries/multilinestring/geometrytype/
@@ -14,15 +14,15 @@ Obtient le type de la géométrie.
 public override GeometryType GeometryType { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le type de la géométrie.
 
-### Voir également
+### Voir aussi
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiLineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../multilinestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

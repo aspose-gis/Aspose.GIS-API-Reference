@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineLabelPlacement méthode. Clone cette instance.
+title: "LineLabelPlacement.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode LineLabelPlacement. Clone cette instance"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.rendering.labelings/linelabelplacement/clone/
@@ -14,15 +14,15 @@ Clone cette instance.
 public override LabelPlacement Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Un clone de cette instance.
 
-### Voir également
+### Voir aussi
 
 * class [LabelPlacement](../../labelplacement/)
 * class [LineLabelPlacement](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

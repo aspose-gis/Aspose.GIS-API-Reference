@@ -1,14 +1,14 @@
 ---
-title: Enum AltitudeModes
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Kml.AltitudeModes énumération. Mode altitude pour les géométries KML.
+title: "Énumération AltitudeModes"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Énumération Aspose.Gis.Formats.Kml.AltitudeModes. Mode d'altitude pour les géométries KML"
 type: docs
-weight: 390
+weight: 2030
 url: /fr/net/aspose.gis.formats.kml/altitudemodes/
 ---
 ## AltitudeModes enumeration
 
-Mode altitude pour les géométries KML.
+Mode d'altitude pour les géométries KML.
 
 ```csharp
 public enum AltitudeModes
@@ -16,16 +16,16 @@ public enum AltitudeModes
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
-| None | `0` | Sans mode altitude. |
+| None | `0` | Sans mode d'altitude. |
 | RelativeToGround | `1` | Interprète l'altitude comme une valeur en mètres au-dessus du sol. |
-| ClampToGround | `2` | Pour une caméra, ce paramètre place également la caméra relativeToGround, puisque mettre la caméra exactement à la hauteur du terrain signifierait que l'œil croiserait le terrain (et la vue serait bloquée). |
+| ClampToGround | `2` | Pour une caméra, ce paramètre place également la caméra relativeToGround, car placer la caméra exactement à la hauteur du terrain signifierait que l'œil intersecterait le terrain (et la vue serait bloquée). |
 | Absolute | `3` | Interprète l'altitude comme une valeur en mètres au-dessus du niveau de la mer. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
+* assembly [Aspose.GIS](../../)
 
 

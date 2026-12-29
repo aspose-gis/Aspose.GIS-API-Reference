@@ -1,7 +1,7 @@
 ---
-title: LineString.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineString méthode. Obtient une copie modifiable de cette géométrie.
+title: "LineString.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode LineString. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 180
 url: /fr/net/aspose.gis.geometries/linestring/toeditable/
@@ -14,14 +14,14 @@ Obtient une copie modifiable de cette géométrie.
 public LineString ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [LineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../linestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

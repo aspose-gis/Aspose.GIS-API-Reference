@@ -1,9 +1,9 @@
 ---
-title: Interface IPoint
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Geometries.IPoint interface. Un emplacement unique dans lespace de coordonnées.
+title: "Interface IPoint"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Geometries.IPoint interface. Un emplacement unique dans l'espace de coordonnées"
 type: docs
-weight: 1090
+weight: 2870
 url: /fr/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
@@ -16,7 +16,7 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Obtient la coordonnée m. |
 | [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Obtient la coordonnée x. |
@@ -25,14 +25,14 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Obtient une copie modifiable de cette géométrie. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../igeometry/)
-* espace de noms [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

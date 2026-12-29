@@ -1,7 +1,7 @@
 ---
-title: IGeometry.CoveredBy
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Détermine si cette géométrie est couverte par une géométrie spécifiée.
+title: "IGeometry.CoveredBy"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Détermine si cette géométrie est couverte par une géométrie spécifiée"
 type: docs
 weight: 140
 url: /fr/net/aspose.gis.geometries/igeometry/coveredby/
@@ -14,36 +14,36 @@ Détermine si cette géométrie est couverte par une géométrie spécifiée.
 public bool CoveredBy(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie. |
+| autre | IGeometry | Une géométrie. |
 
-### Return_Value
+### Valeur de retour
 
-`true`si cette géométrie est "couverte spatialement par" une autre géométrie.`false` sinon.
+`true` si cette géométrie est "spatialement couverte par" une autre géométrie. `false` sinon.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalents. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Remarques
+## Remarques
 
-Cette méthode teste si une géométrie est couverte par une autre en termes de matrice d'intersection DE-9IM. Cette méthode équivaut à :
+Cette méthode teste si une géométrie est couverte par une autre selon la matrice d'intersection DE-9IM. Cette méthode est équivalente à:
 
 ```csharp
 other.Covers(this);
 ```
 
-### Voir également
+### Voir aussi
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [Covers](../covers/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

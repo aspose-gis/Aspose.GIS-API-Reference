@@ -1,9 +1,9 @@
 ---
-title: Class GeoGenerator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.GeoTools.GeoGenerator classe. Générateur de points lignes et polygones aléatoires sur des plans donnés.
+title: "Classe GeoGenerator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.GeoTools.GeoGenerator class. Générateur de points, lignes et polygones aléatoires sur des plans donnés"
 type: docs
-weight: 780
+weight: 2480
 url: /fr/net/aspose.gis.geotools/geogenerator/
 ---
 ## GeoGenerator class
@@ -16,16 +16,16 @@ public static class GeoGenerator
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | Crée un nouvel énumérateur ILineString avec un nombre donné d'éléments aléatoires, tous dans une étendue donnée. |
+| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | Crée un nouvel énumérateur ILineString avec un nombre donné d'éléments aléatoires, tous situés dans une étendue donnée. |
 | static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | Crée un tableau de points appartenant à la zone spécifiée. |
-| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | Crée un nouvel énumérateur IPolygon avec un nombre donné d'éléments aléatoires, tous dans une étendue donnée. |
-| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | Crée un tableau d'étoiles, toutes dans une étendue donnée. |
+| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | Crée un nouvel énumérateur IPolygon avec un nombre donné d'éléments aléatoires, tous situés dans une étendue donnée. |
+| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | Crée un tableau d'étoiles, toutes situées dans une étendue donnée. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

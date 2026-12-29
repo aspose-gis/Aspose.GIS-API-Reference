@@ -1,14 +1,14 @@
 ---
-title: Enum AxisDirection
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.SpatialReferencing.AxisDirection énumération. Axis direction définit la direction dans laquelle laxe pointe.
+title: "Enum AxisDirection"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Enum Aspose.Gis.SpatialReferencing.AxisDirection. La direction de l'axe définit la direction vers laquelle l'axe pointe."
 type: docs
-weight: 2040
+weight: 4490
 url: /fr/net/aspose.gis.spatialreferencing/axisdirection/
 ---
 ## AxisDirection enumeration
 
-Axis direction définit la direction dans laquelle l'axe pointe.
+La direction de l'axe définit la direction vers laquelle l'axe pointe.
 
 ```csharp
 public enum AxisDirection
@@ -16,7 +16,7 @@ public enum AxisDirection
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
 | Invalid | `0` | Valeur par défaut. |
 | North | `1` | Axe pointant vers le nord. |
@@ -27,9 +27,9 @@ public enum AxisDirection
 | Down | `6` | Axe pointant vers le bas. |
 | Other | `7` | Axe pointant vers une autre direction. Cela pourrait être l'axe 'X' dans le SRS géocentrique (il pointe vers le méridien principal). |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

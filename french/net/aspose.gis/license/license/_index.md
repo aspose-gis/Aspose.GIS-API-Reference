@@ -1,23 +1,47 @@
 ---
-title: License.License
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: License constructeur. Default_Constructor
+title: "License.License"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur License. Initialise une nouvelle instance de cette classe"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/license/license/
 ---
 ## License constructor
 
-Default_Constructor
+Initialise une nouvelle instance de cette classe.
 
 ```csharp
 public License()
 ```
 
-### Voir également
+## Exemples
+
+Dans cet exemple, une tentative sera faite pour trouver un fichier de licence nommé MyLicense.lic dans le dossier contenant le composant, dans le dossier contenant l'assembly appelant, dans le dossier de l'assembly d'entrée, puis dans les ressources intégrées de l'assembly appelant.
+
+```csharp
+[C#]
+
+License license = new License();
+license.SetLicense("MyLicense.lic");
+
+
+[Visual Basic]
+
+Dim license As license = New license
+License.SetLicense("MyLicense.lic")
+```
+
+le fichier jar du composant:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### Voir aussi
 
 * class [License](../)
-* espace de noms [Aspose.Gis](../../license/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

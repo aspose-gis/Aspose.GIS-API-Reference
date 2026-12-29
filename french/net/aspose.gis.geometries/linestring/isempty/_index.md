@@ -1,7 +1,7 @@
 ---
-title: LineString.IsEmpty
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineString propriété. Obtient une valeur indiquant si cette instance est vide.
+title: "LineString.IsEmpty"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LineString. Obtient une valeur indiquant si cette instance est vide"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.geometries/linestring/isempty/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette instance est vide.
 public override bool IsEmpty { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance est vide ; sinon,`false` .
+`true` si cette instance est vide ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [LineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../linestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

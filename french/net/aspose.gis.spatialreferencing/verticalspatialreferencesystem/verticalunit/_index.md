@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalUnit
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VerticalSpatialReferenceSystem propriété. Unité utilisée dans ce SRS.
+title: "VerticalSpatialReferenceSystem.VerticalUnit"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété VerticalSpatialReferenceSystem. Unité utilisée dans ce SRS"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticalunit/
@@ -14,11 +14,11 @@ Unité utilisée dans ce SRS.
 public Unit VerticalUnit { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

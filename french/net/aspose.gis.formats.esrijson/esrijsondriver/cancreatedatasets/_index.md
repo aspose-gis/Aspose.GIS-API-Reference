@@ -1,7 +1,7 @@
 ---
-title: EsriJsonDriver.CanCreateDatasets
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: EsriJsonDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
+title: "EsriJsonDriver.CanCreateDatasets"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété EsriJsonDriver. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.esrijson/esrijsondriver/cancreatedatasets/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
 public override bool CanCreateDatasets { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des ensembles de données ; sinon,`false` .
+`true`, si ce pilote peut créer des ensembles de données ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [EsriJsonDriver](../)
-* espace de noms [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

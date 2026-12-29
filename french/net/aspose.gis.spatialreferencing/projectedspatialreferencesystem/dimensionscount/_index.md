@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.DimensionsCount
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ProjectedSpatialReferenceSystem propriété. Renvoie le nombre de dimensions dans ce SRS. Pour le SRS projeté cela peut être  deux  sil sagit dun SRS projeté unique. trois  sil sagit dun SRS composé qui se compose dun SRS projeté à deux dimensions et dun SRS vertical qui ajoute une troisième dimension.
+title: "ProjectedSpatialReferenceSystem.DimensionsCount"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ProjectedSpatialReferenceSystem propriété. Retourne le nombre de dimensions dans ce SRS. Pour un SRS projeté, cela peut être deux si c'est un SRS projeté unique. trois si c'est un SRS composé qui consiste en un SRS projeté bidimensionnel unique et un SRS vertical qui ajoute une troisième dimension."
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/dimensionscount/
 ---
 ## ProjectedSpatialReferenceSystem.DimensionsCount property
 
-Renvoie le nombre de dimensions dans ce SRS. Pour le SRS projeté, cela peut être : deux - s'il s'agit d'un SRS projeté unique. trois - s'il s'agit d'un SRS composé, qui se compose d'un SRS projeté à deux dimensions et d'un SRS vertical, qui ajoute une troisième dimension.
+Renvoie le nombre de dimensions dans ce SRS. Pour un SRS projeté, cela peut être : deux - si c'est un seul SRS projeté. trois - si c'est un SRS composé, qui consiste en un SRS projeté bidimensionnel unique et un SRS vertical, ajoutant ainsi une troisième dimension.
 
 ```csharp
 public abstract int DimensionsCount { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [ProjectedSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

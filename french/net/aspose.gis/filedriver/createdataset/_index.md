@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CreateDataset
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileDriver méthode. Crée un ensemble de données.
+title: "FileDriver.CreateDataset"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FileDriver. Crée un jeu de données."
 type: docs
 weight: 50
 url: /fr/net/aspose.gis/filedriver/createdataset/
@@ -14,30 +14,30 @@ Crée un ensemble de données.
 public Dataset CreateDataset(string path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au jeu de données. |
+| chemin | String | Chemin vers le jeu de données. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`Dataset`](../../dataset/).
+Une instance de [`Dataset`](../../dataset/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la création de l'ensemble de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les ensembles de données (voir[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | L'ensemble de données existe déjà. |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la création du jeu de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les jeux de données (voir [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Le jeu de données existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,31 +49,31 @@ Crée un ensemble de données.
 public Dataset CreateDataset(AbstractPath path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au jeu de données. |
+| chemin | AbstractPath | Chemin vers le jeu de données. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`Dataset`](../../dataset/).
+Une instance de [`Dataset`](../../dataset/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la création de l'ensemble de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les ensembles de données (voir[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | L'ensemble de données existe déjà. |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la création du jeu de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les jeux de données (voir [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Le jeu de données existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,33 +85,33 @@ Crée un ensemble de données.
 public Dataset CreateDataset(string path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au jeu de données. |
+| chemin | String | Chemin vers le jeu de données. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`Dataset`](../../dataset/).
+Une instance de [`Dataset`](../../dataset/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la création de l'ensemble de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les ensembles de données (voir[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | L'ensemble de données existe déjà. |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la création du jeu de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les jeux de données (voir [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Le jeu de données existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -123,33 +123,33 @@ Crée un ensemble de données.
 public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au jeu de données. |
+| chemin | AbstractPath | Chemin vers le jeu de données. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`Dataset`](../../dataset/).
+Une instance de [`Dataset`](../../dataset/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la création de l'ensemble de données. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les ensembles de données (voir[`CanOpenDatasets`](../canopendatasets/)). |
-| InvalidOperationException | L'ensemble de données existe déjà. |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la création du jeu de données. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les jeux de données (voir [`CanOpenDatasets`](../canopendatasets/)). |
+| InvalidOperationException | Le jeu de données existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Geometry.IsEmpty
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry propriété. Obtient une valeur indiquant si cette instance est vide.
+title: "Geometry.IsEmpty"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Geometry. Obtient une valeur indiquant si cette instance est vide"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.geometries/geometry/isempty/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette instance est vide.
 public virtual bool IsEmpty { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance est vide ; sinon,`false` .
+`true` si cette instance est vide ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

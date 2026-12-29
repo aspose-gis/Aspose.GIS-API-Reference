@@ -1,7 +1,7 @@
 ---
-title: Extent.Height
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent propriété. Hauteur de létendue.
+title: "Extent.Height"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Extent. Hauteur de l'étendue"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis/extent/height/
@@ -14,10 +14,10 @@ Hauteur de l'étendue.
 public double Height { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

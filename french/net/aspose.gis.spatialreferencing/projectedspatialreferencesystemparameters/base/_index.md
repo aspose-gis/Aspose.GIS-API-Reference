@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Base
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ProjectedSpatialReferenceSystemParameters propriété. SRS géographique de base SRS auquel la projection est appliquée. Vous DEVEZ définir cette propriété sur nonnull valeur afin de créer un SRS valide cette propriété na pas de valeur par défaut.
+title: "ProjectedSpatialReferenceSystemParameters.Base"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. SRS géographique de base auquel la projection est appliquée. Vous DEVEZ définir cette propriété sur une valeur non nulle afin de créer un SRS valide ; cette propriété n’a aucune valeur par défaut."
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Base property
 
-SRS géographique de base (SRS auquel la projection est appliquée). Vous DEVEZ définir cette propriété sur non`null` valeur afin de créer un SRS valide, cette propriété n'a pas de valeur par défaut.
+SRS géographique de base (SRS auquel la projection est appliquée). Vous DEVEZ définir cette propriété à une valeur non `null` afin de créer un SRS valide, cette propriété n'a aucune valeur par défaut.
 
 ```csharp
 public GeographicSpatialReferenceSystem Base { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

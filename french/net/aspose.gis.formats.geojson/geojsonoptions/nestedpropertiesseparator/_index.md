@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.NestedPropertiesSeparator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoJsonOptions propriété. Obtient ou définit une chaîne utilisée pour séparer les composants des attributs imbriqués. La valeur par défaut est _.
+title: "GeoJsonOptions.NestedPropertiesSeparator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GeoJsonOptions. Obtient ou définit une chaîne utilisée pour séparer les composants des attributs imbriqués. La valeur par défaut est _"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.formats.geojson/geojsonoptions/nestedpropertiesseparator/
@@ -14,14 +14,14 @@ Obtient ou définit une chaîne utilisée pour séparer les composants des attri
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-Ceci est une option de lecture - cela n'affecte pas l'écriture.
+Ceci est une option de lecture - elle n'affecte pas l'écriture.
 
-### Voir également
+### Voir aussi
 
 * class [GeoJsonOptions](../)
-* espace de noms [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

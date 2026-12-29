@@ -1,27 +1,27 @@
 ---
-title: VectorLayer.Join
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer méthode. Joint un calque au calque actuel.
+title: "VectorLayer.Join"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VectorLayer. Joint une couche à la couche actuelle"
 type: docs
-weight: 140
+weight: 150
 url: /fr/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Joint un calque au calque actuel.
+Joint une couche à la couche actuelle.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| layer | VectorLayer | Une couche à joindre. |
+| couche | VectorLayer | Une couche à joindre. |
 | options | JoinOptions | Paramètres de jointure. |
 
-### Return_Value
+### Valeur de retour
 
-Un nouveau calque à la suite de joindre deux calques.
+Une nouvelle couche résultant de la jointure de deux couches.
 
 ### Exceptions
 
@@ -29,11 +29,11 @@ Un nouveau calque à la suite de joindre deux calques.
 | --- | --- |
 | ArgumentNullException | L'argument est nul. |
 
-### Voir également
+### Voir aussi
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Point.op_Inequality
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Point méthode. Implémente lopérateur .
+title: "Point.op_Inequality"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Point méthode. Implémente l'opérateur"
 type: docs
 weight: 170
 url: /fr/net/aspose.gis.geometries/point/op_inequality/
@@ -14,19 +14,19 @@ Implémente l'opérateur !=.
 public static bool operator !=(Point a, Point b)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| a | Point | L'exemple A. |
+| a | Point | L'instance A. |
 | b | Point | L'instance B. |
 
-### Return_Value
+### Valeur de retour
 
 Le résultat de l'opérateur.
 
-### Voir également
+### Voir aussi
 
 * class [Point](../)
-* espace de noms [Aspose.Gis.Geometries](../../point/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

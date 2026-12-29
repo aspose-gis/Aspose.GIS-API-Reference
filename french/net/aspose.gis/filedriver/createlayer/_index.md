@@ -1,307 +1,307 @@
 ---
-title: FileDriver.CreateLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileDriver méthode. Crée le calque et louvre pour lajout.
+title: "FileDriver.CreateLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FileDriver. Crée la couche et l'ouvre en ajout."
 type: docs
 weight: 60
 url: /fr/net/aspose.gis/filedriver/createlayer/
 ---
 ## CreateLayer(string) {#createlayer_4}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(string path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas créer de calques vectoriels (voir[`CanCreateLayers`](../cancreatelayers/)). |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas créer des couches vectorielles (voir [`CanCreateLayers`](../cancreatelayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath) {#createlayer}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas créer de calques vectoriels (voir[`CanCreateLayers`](../cancreatelayers/)). |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas créer des couches vectorielles (voir [`CanCreateLayers`](../cancreatelayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions) {#createlayer_5}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(string path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
+| ArgumentNullException | Le chemin est `null`. |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas créer de calques vectoriels (voir[`CanCreateLayers`](../cancreatelayers/)). |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas créer des couches vectorielles (voir [`CanCreateLayers`](../cancreatelayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions) {#createlayer_1}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
+| ArgumentNullException | Le chemin est `null`. |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas créer de calques vectoriels (voir[`CanCreateLayers`](../cancreatelayers/)). |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas créer des couches vectorielles (voir [`CanCreateLayers`](../cancreatelayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_7}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(string path, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisation[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisez [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, SpatialReferenceSystem) {#createlayer_3}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisation[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisez [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_6}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public VectorLayer CreateLayer(string path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
+| ArgumentNullException | Le chemin est `null`. |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisation[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
-| NotSupportedException | Le pilote ne peut pas créer de calques vectoriels (voir[`CanCreateLayers`](../cancreatelayers/)). |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisez [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
+| NotSupportedException | Le pilote ne peut pas créer des couches vectorielles (voir [`CanCreateLayers`](../cancreatelayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crée le calque et l'ouvre pour l'ajout.
+Crée la couche et l'ouvre en mode ajout.
 
 ```csharp
 public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
+| ArgumentNullException | Le chemin est `null`. |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| [GisException](../../gisexception/) | Erreur lors de l'écriture de la fonctionnalité dans le fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisation[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
-| NotSupportedException | Le pilote ne peut pas créer de calques vectoriels (voir[`CanCreateLayers`](../cancreatelayers/)). |
+| [GisException](../../gisexception/) | Erreur d'écriture de l'entité dans le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. Utilisez [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) pour vérifier si le système de référence spatiale est pris en charge. |
+| NotSupportedException | Le pilote ne peut pas créer des couches vectorielles (voir [`CanCreateLayers`](../cancreatelayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

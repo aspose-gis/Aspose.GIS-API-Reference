@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.ExportToWkt
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SpatialReferenceSystem méthode. Renvoie la représentation de ce SRS sous forme de chaîne WKT. La chaîne WKT résultante correspondra à la spécification OGC 01009 généralement nommée WKT1.
+title: "SpatialReferenceSystem.ExportToWkt"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SpatialReferenceSystem. Retourne la représentation de ce SRS sous forme de chaîne WKT. La chaîne WKT résultante correspondra à la spécification OGC 01009 généralement nommée WKT1."
 type: docs
 weight: 190
 url: /fr/net/aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/
@@ -14,7 +14,7 @@ Renvoie la représentation de ce SRS sous forme de chaîne WKT. La chaîne WKT r
 public string ExportToWkt()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Représentation WKT de ce SRS.
 
@@ -22,12 +22,12 @@ Représentation WKT de ce SRS.
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | Cette représentation SRS contiendraitNaN ,PositiveInfinity ouNegativeInfinity . |
+| InvalidOperationException | Cette représentation du SRS pourrait contenir NaN, PositiveInfinity ou NegativeInfinity. |
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

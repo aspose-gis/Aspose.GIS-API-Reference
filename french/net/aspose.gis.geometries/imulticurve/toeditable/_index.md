@@ -1,7 +1,7 @@
 ---
-title: IMultiCurve.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IMultiCurve méthode. Obtient une copie modifiable de cette géométrie.
+title: "IMultiCurve.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IMultiCurve. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geometries/imulticurve/toeditable/
@@ -14,15 +14,15 @@ Obtient une copie modifiable de cette géométrie.
 public MultiCurve ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [MultiCurve](../../multicurve/)
 * interface [IMultiCurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../imulticurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.OsmXml
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.OsmXml lespace de noms fournit des classes pour travailler avec le format XML OSM.
+title: "Aspose.Gis.Formats.OsmXml"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Formats.OsmXml fournit des classes pour travailler avec le format OSM XML"
 type: docs
-weight: 160
+weight: 390
 url: /fr/net/aspose.gis.formats.osmxml/
 ---
-`Aspose.Gis.Formats.OsmXml` l'espace de noms fournit des classes pour travailler avec le format XML OSM.
+`Aspose.Gis.Formats.OsmXml` namespace fournit des classes pour travailler avec le format OSM XML.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [OsmXmlDriver](./osmxmldriver/) | Un pilote pour le format XML OSM. |
+| [OsmXmlDriver](./osmxmldriver/) | Un pilote pour le format OSM XML. |
 | [OsmXmlOptions](./osmxmloptions/) | Options spécifiques au pilote pour le format OSM XML. |
 
 

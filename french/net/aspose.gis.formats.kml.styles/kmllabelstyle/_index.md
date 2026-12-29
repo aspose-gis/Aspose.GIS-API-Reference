@@ -1,9 +1,9 @@
 ---
-title: Class KmlLabelStyle
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle classe. Spécifie comment létiquette est dessinée dans la vue géographique.
+title: "Classe KmlLabelStyle"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle. Spécifie comment l'étiquette est dessinée dans la vue géographique"
 type: docs
-weight: 530
+weight: 2170
 url: /fr/net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ---
 ## KmlLabelStyle class
@@ -16,22 +16,22 @@ public class KmlLabelStyle : KmlAbstractColorStyle
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [KmlLabelStyle](kmllabelstyle/)() | Default_Constructor |
+| [KmlLabelStyle](kmllabelstyle/)() | Le constructeur par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Spécifie la couleur de l'élément graphique. Valeur par défautWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normale. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Spécifie la couleur de l'élément graphique. Valeur par défaut Blanc. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normal. |
 | [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Spécifie un facteur d'échelle à appliquer à l'étiquette. La valeur par défaut est '1'. |
 
-### Voir également
+### Voir aussi
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

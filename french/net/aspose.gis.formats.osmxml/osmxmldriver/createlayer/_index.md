@@ -1,27 +1,27 @@
 ---
-title: OsmXmlDriver.CreateLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: OsmXmlDriver méthode. Crée une couche et louvre pour ajouter de nouvelles fonctionnalités.
+title: "OsmXmlDriver.CreateLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode OsmXmlDriver. Crée une couche et l'ouvre pour ajouter de nouvelles entités"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.formats.osmxml/osmxmldriver/createlayer/
 ---
-## CreateLayer(string, OsmXmlOptions) {#createlayer_7}
+## CreateLayer(string, OsmXmlOptions) {#createlayer_8}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(string path, OsmXmlOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | OsmXmlOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -29,34 +29,34 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [OsmXmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -64,36 +64,36 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## CreateLayer(string, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_8}
+## CreateLayer(string, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_9}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(string path, OsmXmlOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | OsmXmlOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -102,13 +102,51 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | InvalidOperationException | La couche existe déjà. |
 | NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [OsmXmlOptions](../../osmxmloptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(AbstractPath, OsmXmlOptions, SpatialReferenceSystem) {#createlayer_3}
+
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
+
+```csharp
+public VectorLayer CreateLayer(AbstractPath path, OsmXmlOptions options, 
+    SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| chemin | AbstractPath | Chemin vers le fichier. |
+| options | OsmXmlOptions | Options spécifiques au pilote. |
+| spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
+
+### Valeur de retour
+
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| InvalidOperationException | La couche existe déjà. |
+| NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. |
+
+### Voir aussi
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [AbstractPath](../../../aspose.gis/abstractpath/)
+* class [OsmXmlOptions](../../osmxmloptions/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [OsmXmlDriver](../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

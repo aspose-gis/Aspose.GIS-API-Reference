@@ -1,7 +1,7 @@
 ---
-title: Geometry.Difference
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Soustrait une géométrie spécifiée de cette géométrie.
+title: "Geometry.Difference"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Soustrait une géométrie spécifiée de cette géométrie."
 type: docs
 weight: 180
 url: /fr/net/aspose.gis.geometries/geometry/difference/
@@ -14,27 +14,27 @@ Soustrait une géométrie spécifiée de cette géométrie.
 public IGeometry Difference(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie à soustraire. |
+| autre | IGeometry | Une géométrie à soustraire. |
 
-### Return_Value
+### Valeur de retour
 
-Une géométrie qui représente une différence entre cette géométrie et un argument. La géométrie résultante contient ensemble de points présents dans cette géométrie mais non présents dans un argument.
+Une géométrie qui représente la différence entre cette géométrie et un argument. La géométrie résultante contient l’ensemble de points présents dans cette géométrie mais pas dans l’argument.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *other* est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | *other* est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries n'est pas équivalent. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

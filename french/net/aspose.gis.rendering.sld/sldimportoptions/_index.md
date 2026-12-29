@@ -1,14 +1,14 @@
 ---
-title: Class SldImportOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Sld.SldImportOptions classe. Options dimportation du fichier de description de calque stylisé Sld.
+title: "Classe SldImportOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Sld.SldImportOptions. Options pour l'import du fichier Styled Layer Descriptor Sld"
 type: docs
-weight: 1790
+weight: 4240
 url: /fr/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
 
-Options d'importation du fichier de description de calque stylisé (Sld).
+Options pour l'importation du fichier Styled Layer Descriptor (Sld).
 
 ```csharp
 public class SldImportOptions
@@ -16,19 +16,19 @@ public class SldImportOptions
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [SldImportOptions](sldimportoptions/)() | Default_Constructor |
+| [SldImportOptions](sldimportoptions/)() | Le constructeur par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Détermine si Aspose.GIS est autorisé à charger des sources depuis Internet. Si défini sur`false` les schémas avec des URI absolus qui ne commencent pas par 'file://' ne seraient pas chargés. La valeur par défaut est`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Détermine si Aspose.GIS est autorisé à charger des sources depuis Internet. Si la valeur est `false`, les schémas avec des URI absolus qui ne commencent pas par 'file://' ne seront pas chargés. La valeur par défaut est `false`. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

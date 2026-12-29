@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DefaultValue
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttribute propriété. Obtient ou définit une valeur pour lattribut qui indique des données manquantes.
+title: "FeatureAttribute.DefaultValue"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FeatureAttribute. Obtient ou définit une valeur pour l'attribut qui indique des données manquantes"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis/featureattribute/defaultvalue/
@@ -19,16 +19,16 @@ public object DefaultValue { get; set; }
 | exception | condition |
 | --- | --- |
 | InvalidOperationException | L'attribut est verrouillé. |
-| InvalidOperationException | L'attribut ne permet pas`nul` valeurs. |
+| InvalidOperationException | L'attribut n'autorise pas les valeurs `null`. |
 
-### Remarques
+## Remarques
 
-C'est la valeur représentant une information manquante, lorsqu'un attribut ne permet pas`nul`value. Pour les attributs qui autorisent`nul` valeurs ([`CanBeNull`](../canbenull/) ==`vrai` ),`DefaultValue` est`nul` sauf modification explicite.
+Il s'agit de la valeur représentant une information manquante, lorsqu'un attribut n'autorise pas la valeur `null`. Pour les attributs qui autorisent les valeurs `null` ([`CanBeNull`](../canbenull/) == `true`), `DefaultValue` est `null` sauf si elle est explicitement modifiée.
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttribute](../)
-* espace de noms [Aspose.Gis](../../featureattribute/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

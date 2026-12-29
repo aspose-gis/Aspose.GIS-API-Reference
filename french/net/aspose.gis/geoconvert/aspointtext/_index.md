@@ -1,61 +1,61 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoConvert méthode. Renvoie la position calculée sous forme de chaîne au format spécifié.
+title: "GeoConvert.AsPointText"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeoConvert. Retourne la position calculée sous forme de chaîne dans le format spécifié"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/geoconvert/aspointtext/
 ---
 ## AsPointText(double, double, PointFormats) {#aspointtext_1}
 
-Renvoie la position calculée sous forme de chaîne au format spécifié.
+Renvoie la position calculée sous forme de chaîne dans le format spécifié.
 
 ```csharp
 public static string AsPointText(double latitude, double longitude, PointFormats format)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| latitude | Double | Latitude de positionnement. |
-| longitude | Double | Longitude du poste. |
+| latitude | Double | Latitude de la position. |
+| longitude | Double | Longitude de la position. |
 | format | PointFormats | Format du résultat. |
 
-### Return_Value
+### Valeur de retour
 
-Positionner en tant que chaîne.
+Position sous forme de chaîne.
 
-### Voir également
+### Voir aussi
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* espace de noms [Aspose.Gis](../../geoconvert/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsPointText(IPoint, PointFormats) {#aspointtext}
 
-Renvoie la position calculée sous forme de chaîne au format spécifié.
+Renvoie la position calculée sous forme de chaîne dans le format spécifié.
 
 ```csharp
 public static string AsPointText(IPoint point, PointFormats format)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | point | IPoint | Objet IPoint. |
 | format | PointFormats | Format du résultat. |
 
-### Return_Value
+### Valeur de retour
 
-Positionner en tant que chaîne.
+Position sous forme de chaîne.
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* espace de noms [Aspose.Gis](../../geoconvert/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

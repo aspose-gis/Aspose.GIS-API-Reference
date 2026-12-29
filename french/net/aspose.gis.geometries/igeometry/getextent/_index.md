@@ -1,28 +1,28 @@
 ---
-title: IGeometry.GetExtent
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Calcule et renvoie une étendue de délimitation de cette géométrie.
+title: "IGeometry.GetExtent"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Calcule et renvoie l'étendue englobante de cette géométrie"
 type: docs
 weight: 240
 url: /fr/net/aspose.gis.geometries/igeometry/getextent/
 ---
 ## IGeometry.GetExtent method
 
-Calcule et renvoie une étendue de délimitation de cette géométrie.
+Calcule et renvoie l'étendue de délimitation de cette géométrie.
 
 ```csharp
 public Extent GetExtent()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Une étendue limitative de cette géométrie.
+Une étendue englobante de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

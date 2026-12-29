@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.RasterCellSize
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterCellSize constructeur. Default_Constructor
+title: "RasterCellSize.RasterCellSize"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur RasterCellSize. Crée une instance de RasterCellSize"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.raster/rastercellsize/rastercellsize/
 ---
 ## RasterCellSize constructor
 
-Default_Constructor
+Créez une instance de [`RasterCellSize`](../).
 
 ```csharp
 public RasterCellSize()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterCellSize](../)
-* espace de noms [Aspose.Gis.Raster](../../rastercellsize/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

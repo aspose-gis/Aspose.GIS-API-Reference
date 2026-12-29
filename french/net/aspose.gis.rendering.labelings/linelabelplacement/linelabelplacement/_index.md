@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineLabelPlacement constructeur. Crée une nouvelle instance.
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur de LineLabelPlacement. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
@@ -14,11 +14,11 @@ Crée une nouvelle instance.
 public LineLabelPlacement()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [LineLabelPlacement](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,20 +30,20 @@ Crée une nouvelle instance.
 public LineLabelPlacement(LineLabelPlacement other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | LineLabelPlacement | L'autre[`LineLabelPlacement`](../) à partir duquel copier des données. |
+| other | LineLabelPlacement | L'autre [`LineLabelPlacement`](../) dont copier les données. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [LineLabelPlacement](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

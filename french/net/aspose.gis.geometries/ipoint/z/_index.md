@@ -1,7 +1,7 @@
 ---
-title: IPoint.Z
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IPoint propriété. Obtient la coordonnée z.
+title: "IPoint.Z"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "IPoint propriété. Obtient la zcoordinate"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.geometries/ipoint/z/
@@ -14,10 +14,10 @@ Obtient la coordonnée z.
 public double Z { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../)
-* espace de noms [Aspose.Gis.Geometries](../../ipoint/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

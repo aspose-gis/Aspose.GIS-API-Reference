@@ -1,31 +1,31 @@
 ---
-title: Measurement.MapUnits
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Measurement méthode. Renvoie une nouvelle instance deLa mesure qui représente la longueur dans les cartes Unités de référence spatiale.
+title: "Measurement.MapUnits"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Measurement. Retourne une nouvelle instance de Measurement qui représente une longueur en unités de référence spatiale des cartes"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.rendering/measurement/mapunits/
 ---
 ## Measurement.MapUnits method
 
-Renvoie une nouvelle instance de`La mesure` qui représente la longueur dans les cartes Unités de référence spatiale.
+Renvoie une nouvelle instance de `Measurement` qui représente la longueur en unités de référence spatiale des cartes.
 
 ```csharp
 public static Measurement MapUnits(double value)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| value | Double | Nombre d'unités. |
+| valeur | Double | Nombre d'unités. |
 
-### Return_Value
+### Valeur de retour
 
-Nouvelle instance de`La mesure` classe.
+Nouvelle instance de la classe `Measurement`.
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../)
-* espace de noms [Aspose.Gis.Rendering](../../measurement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

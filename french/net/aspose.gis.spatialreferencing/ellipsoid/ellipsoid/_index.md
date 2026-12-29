@@ -1,32 +1,32 @@
 ---
-title: Ellipsoid.Ellipsoid
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Ellipsoid constructeur. Crée un nouvel ellipsoïde.
+title: "Ellipsoid.Ellipsoid"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur Ellipsoid. Crée un nouvel ellipsoïde"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/ellipsoid/ellipsoid/
 ---
 ## Ellipsoid constructor
 
-Crée un nouvel ellipsoïde.
+Crée un nouvel Ellipsoid.
 
 ```csharp
 public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening, 
     Identifier identifier = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de l'ellipsoïde. |
-| semiMajorAxis | Double | Demi grand axe de l'ellipsoïde. |
+| nom | String | Nom de l'ellipsoïde. |
+| semiMajorAxis | Double | Axe semi‑majeur de l'ellipsoïde. |
 | inverseFlattening | Double | Aplatissement inverse de l'ellipsoïde. Doit être 0 pour créer un sphéroïde. |
-| identifier | Identifier | Identifiant de l'ellipsoïde. |
+| identifiant | Identifiant | Identifiant de l'ellipsoïde. |
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../../identifier/)
 * class [Ellipsoid](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

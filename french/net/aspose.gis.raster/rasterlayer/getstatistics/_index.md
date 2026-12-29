@@ -1,33 +1,33 @@
 ---
-title: RasterLayer.GetStatistics
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterLayer méthode. Calculer des statistiques récapitulatives consistant en nombre somme moyenne min max.
+title: "RasterLayer.GetStatistics"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterLayer. Calcule les statistiques récapitulatives comprenant le nombre, la somme, la moyenne, le minimum et le maximum"
 type: docs
 weight: 160
 url: /fr/net/aspose.gis.raster/rasterlayer/getstatistics/
 ---
 ## RasterLayer.GetStatistics method
 
-Calculer des statistiques récapitulatives consistant en nombre, somme, moyenne, min, max.
+Calcule les statistiques récapitulatives comprenant le compte, la somme, la moyenne, le minimum, le maximum.
 
 ```csharp
 public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue = true)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| bandIndex | Int32 | L'indice de la bande. La numérotation commence à 0. |
-| excludeNodataValue | Boolean | Permet d'exclure les valeurs 'nodata'. Si 'excludeNodataValue' est défini sur false, tous les pixels sont pris en compte. |
+| bandIndex | Int32 | L'index de la bande. Le comptage commence à 0. |
+| excludeNodataValue | Booléen | Permet d'exclure les valeurs 'nodata'. Si 'excludeNodataValue' est défini sur false, alors tous les pixels sont pris en compte. |
 
-### Return_Value
+### Valeur de retour
 
-Les statistiques sommaires.
+Les statistiques récapitulatives.
 
-### Voir également
+### Voir aussi
 
 * class [RasterStatistics](../../rasterstatistics/)
 * class [RasterLayer](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

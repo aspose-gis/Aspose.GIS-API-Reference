@@ -1,7 +1,7 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Polygon propriété. Obtient le nombre danneaux intérieurs.
+title: "Polygon.InteriorRingsCount"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Polygon. Obtient le nombre d'anneaux intérieurs"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.geometries/polygon/interiorringscount/
@@ -14,14 +14,14 @@ Obtient le nombre d'anneaux intérieurs.
 public int InteriorRingsCount { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le nombre d'anneaux intérieurs.
 
-### Voir également
+### Voir aussi
 
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

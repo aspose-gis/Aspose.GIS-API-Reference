@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.SkewY
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IRasterCellSize propriété. Obtient le composant y de la cellule ou la largeur en pixels yskew.
+title: "IRasterCellSize.SkewY"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IRasterCellSize. Obtient le composant y de la largeur de la cellule ou du pixel yskew"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.raster/irastercellsize/skewy/
 ---
 ## IRasterCellSize.SkewY property
 
-Obtient le composant y de la cellule ou la largeur en pixels (y-skew).
+Obtient la composante y de la largeur de la cellule ou du pixel (décalage y).
 
 ```csharp
 public double SkewY { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterCellSize](../)
-* espace de noms [Aspose.Gis.Raster](../../irastercellsize/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

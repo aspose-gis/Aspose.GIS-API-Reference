@@ -1,7 +1,7 @@
 ---
-title: OsmXmlDriver.CanCreateDatasets
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: OsmXmlDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
+title: "OsmXmlDriver.CanCreateDatasets"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété OsmXmlDriver. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.osmxml/osmxmldriver/cancreatedatasets/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
 public override bool CanCreateDatasets { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des ensembles de données ; sinon,`false` .
+`true`, si ce pilote peut créer des ensembles de données ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [OsmXmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

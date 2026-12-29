@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeDriver.SupportsSpatialReferenceSystem
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MapInfoInterchangeDriver méthode. Détermine si le système de référence spatiale spécifié est pris en charge par le pilote.
+title: "MapInfoInterchangeDriver.SupportsSpatialReferenceSystem"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode MapInfoInterchangeDriver. Détermine si le système de référence spatiale spécifié est pris en charge par le pilote"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/supportsspatialreferencesystem/
@@ -14,19 +14,19 @@ Détermine si le système de référence spatiale spécifié est pris en charge 
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur booléenne indiquant si le système de références spatiales spécifié est pris en charge par le pilote.
+Valeur booléenne, indiquant si le système de référence spatiale spécifié est pris en charge par le pilote.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* espace de noms [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

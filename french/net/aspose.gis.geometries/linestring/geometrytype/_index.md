@@ -1,7 +1,7 @@
 ---
-title: LineString.GeometryType
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineString propriété. Obtient le type de la géométrie.
+title: "LineString.GeometryType"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LineString. Obtient le type de la géométrie"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.geometries/linestring/geometrytype/
@@ -14,15 +14,15 @@ Obtient le type de la géométrie.
 public override GeometryType GeometryType { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le type de la géométrie.
 
-### Voir également
+### Voir aussi
 
 * enum [GeometryType](../../geometrytype/)
 * class [LineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../linestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

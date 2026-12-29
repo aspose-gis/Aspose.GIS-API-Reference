@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.CanCreateDatasets
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: KmlDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
+title: "KmlDriver.CanCreateDatasets"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété KmlDriver. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.kml/kmldriver/cancreatedatasets/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
 public override bool CanCreateDatasets { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des ensembles de données ; sinon,`false` .
+`true`, si ce pilote peut créer des ensembles de données ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [KmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

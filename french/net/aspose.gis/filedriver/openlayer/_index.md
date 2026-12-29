@@ -1,151 +1,151 @@
 ---
-title: FileDriver.OpenLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileDriver méthode. Ouvre le calque pour la lecture.
+title: "FileDriver.OpenLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FileDriver. Ouvre la couche en lecture."
 type: docs
 weight: 90
 url: /fr/net/aspose.gis/filedriver/openlayer/
 ---
 ## OpenLayer(string) {#openlayer_2}
 
-Ouvre le calque pour la lecture.
+Ouvre la couche en lecture.
 
 ```csharp
 public VectorLayer OpenLayer(string path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la lecture de la fonctionnalité à partir du fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les calques vectoriels (voir[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la lecture de l'entité depuis le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les couches vectorielles (voir [`CanOpenLayers`](../canopenlayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-Ouvre le calque pour la lecture.
+Ouvre la couche en lecture.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la lecture de la fonctionnalité à partir du fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les calques vectoriels (voir[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la lecture de l'entité depuis le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les couches vectorielles (voir [`CanOpenLayers`](../canopenlayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, DriverOptions) {#openlayer_3}
 
-Ouvre le calque pour la lecture.
+Ouvre la couche en lecture.
 
 ```csharp
 public VectorLayer OpenLayer(string path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la lecture de la fonctionnalité à partir du fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les calques vectoriels (voir[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la lecture de l'entité depuis le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les couches vectorielles (voir [`CanOpenLayers`](../canopenlayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Ouvre le calque pour la lecture.
+Ouvre la couche en lecture.
 
 ```csharp
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../vectorlayer/).
+Une instance de [`VectorLayer`](../../vectorlayer/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentException | L'objet Options a un type incorrect pour ce pilote. |
-| ArgumentNullException | Le chemin est`null`. |
-| [GisException](../../gisexception/) | Erreur lors de la lecture de la fonctionnalité à partir du fichier. |
-| IOException | Une erreur d'E/S s'est produite. |
-| NotSupportedException | Le pilote ne peut pas ouvrir les calques vectoriels (voir[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Le chemin est `null`. |
+| [GisException](../../gisexception/) | Erreur lors de la lecture de l'entité depuis le fichier. |
+| IOException | Une erreur d’E/S s’est produite. |
+| NotSupportedException | Le pilote ne peut pas ouvrir les couches vectorielles (voir [`CanOpenLayers`](../canopenlayers/)). |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

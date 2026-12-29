@@ -1,9 +1,9 @@
 ---
-title: Class SimpleFill
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Symbolizers.SimpleFill classe. Symboliseur de polygone simple.
+title: "Classe SimpleFill"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.SimpleFill. Symboleur de polygone simple"
 type: docs
-weight: 1940
+weight: 4390
 url: /fr/net/aspose.gis.rendering.symbolizers/simplefill/
 ---
 ## SimpleFill class
@@ -16,37 +16,37 @@ public class SimpleFill : VectorSymbolizer
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [SimpleFill](simplefill/#constructor)() | Crée une nouvelle instance. |
-| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Initialise une nouvelle instance du`SimpleFill` classe. |
+| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Initialise une nouvelle instance de la classe `SimpleFill`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Un rappel utilisé pour configurer ce symboliseur avant de rendre une entité. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Un rappel utilisé pour configurer ce symboleur avant le rendu d'une entité. |
 | [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Spécifie la couleur et la transparence du remplissage. |
 | [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Spécifie le style de remplissage. |
-| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Spécifie le décalage horizontal d'un emplacement de point à la forme rendue. |
-| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Spécifie la couleur et la transparence données à la ligne. |
-| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Spécifie la distance entre le début d'une ligne et le début d'un motif en tirets. |
-| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Spécifie un tableau de distances qui spécifie les longueurs des tirets et des espaces alternés dans les lignes en pointillés. |
+| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Spécifie le décalage horizontal d'un emplacement de point vers la forme rendue. |
+| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Spécifie la couleur et la transparence appliquées à la ligne. |
+| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Spécifie la distance du début d'une ligne au commencement d'un motif de tirets. |
+| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Spécifie un tableau de distances qui définit les longueurs des tirets et espaces alternés dans les lignes pointillées. |
 | [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Détermine comment les lignes sont rendues à l'intersection des segments de ligne. |
-| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Spécifie comment les lignes de symbole doivent être dessinées. |
+| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Spécifie comment les lignes du symbole doivent être dessinées. |
 | [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplefill/strokewidth/) { get; set; } | Spécifie la largeur de la ligne. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Spécifie le décalage vertical entre un emplacement de polygone et la forme rendue. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Spécifie le décalage vertical d'un emplacement de polygone vers la forme rendue. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Clone cette instance. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,66 +1,66 @@
 ---
-title: IMultiSurface.ToLinearGeometry
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IMultiSurface méthode. Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur par défauttolérance .
+title: "IMultiSurface.ToLinearGeometry"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IMultiSurface. Obtient une version approximative ou équivalente non courbe de cette géométrie en utilisant la tolérance par défaut"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geometries/imultisurface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur par défaut`tolérance` .
+Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la `tolerance` par défaut.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry()
 ```
 
-### Return_Value
+### Valeur de retour
 
-A[`IMultiPolygon`](../../imultipolygon/) qui se rapproche ou équivaut à ceci[`IMultiSurface`](../). C'est l'équivalent de`ToLinearGeometry` with par défaut`tolérance` . Défaut`tolérance` la valeur de s dépend de[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) de cette géométrie :  Pour la tolérance SRS projetée est de 0,001 mètre (en unités SRS) Pour la tolérance géographique SRS est`1e-5` degrés (en unités SRS) Pour une tolérance SRS inconnue est`1e-5` Pour plus de détails sur les transformations appliquées, reportez-vous à`ToLinearGeometry` spécification.
+Un [`IMultiPolygon`](../../imultipolygon/) qui approxime ou équivaut à ce [`IMultiSurface`](../). C'est l'équivalent de `ToLinearGeometry` avec la `tolerance` par défaut. La valeur de la `tolerance` par défaut dépend du [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) de cette géométrie :  Pour les SRS projetés, la tolérance est de 0,001 mètres (dans les unités du SRS)  Pour les SRS géographiques, la tolérance est de `1e-5` degrés (dans les unités du SRS)  Pour les SRS inconnus, la tolérance est de `1e-5`  Pour plus de détails sur les transformations appliquées, consultez la spécification `ToLinearGeometry`.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | Cette géométrie est invalide de telle sorte que cette opération ne peut pas être terminée. |
+| InvalidOperationException | Cette géométrie est invalide d'une telle manière que l'opération ne peut pas être terminée. |
 
-### Voir également
+### Voir aussi
 
 * interface [IMultiPolygon](../../imultipolygon/)
 * interface [IMultiSurface](../)
-* espace de noms [Aspose.Gis.Geometries](../../imultisurface/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultisurface/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur spécifiée`tolérance` .
+Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la `tolerance` spécifiée.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry(double tolerance)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| tolerance | Double | Le`tolérance`utiliser. Le résultat est garanti inférieur à`tolérance` loin de la géométrie courbe, sauf si le nombre de points nécessaires pour linéariser la géométrie dépasse le maximum par quadrant, actuellement égal à 10000 points. |
+| tolérance | Double | La `tolerance` à utiliser. Le résultat est garanti d'être inférieur à `tolerance` de la géométrie courbe, sauf si le nombre de points nécessaires pour linéariser la géométrie dépasse le maximum par quadrant, actuellement égal à 10000 points. |
 
-### Return_Value
+### Valeur de retour
 
-A[`IMultiPolygon`](../../imultipolygon/) qui se rapproche ou équivaut à ceci[`IMultiSurface`](../) :  Si cet objet est[`IMultiPolygon`](../../imultipolygon/) lui-même le résultat est équivalent à cet objet Si cet objet n'est pas[`IMultiPolygon`](../../imultipolygon/) - toutes les surfaces sont linéarisées et neuves`IMultiPolygone` est créé
+A [`IMultiPolygon`](../../imultipolygon/) qui approximatif ou équivalent à ce [`IMultiSurface`](../) : si cet objet est lui‑même un [`IMultiPolygon`](../../imultipolygon/) le résultat est équivalent à cet objet. Si cet objet n’est pas un [`IMultiPolygon`](../../imultipolygon/) – toutes les surfaces sont linéarisées et un nouveau `IMultiPolygon` est créé
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolérance` est inférieur ou égal à`0` . |
-| InvalidOperationException | Cette géométrie est invalide de telle sorte que cette opération ne peut pas être terminée. |
+| ArgumentOutOfRangeException | `tolerance` est inférieur ou égal à `0`. |
+| InvalidOperationException | Cette géométrie est invalide d'une telle manière que l'opération ne peut pas être terminée. |
 
-### Voir également
+### Voir aussi
 
 * interface [IMultiPolygon](../../imultipolygon/)
 * interface [IMultiSurface](../)
-* espace de noms [Aspose.Gis.Geometries](../../imultisurface/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

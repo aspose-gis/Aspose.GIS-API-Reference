@@ -1,42 +1,42 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoGenerator méthode. Crée un nouvel énumérateur ILineString avec un nombre donné déléments aléatoires tous dans une étendue donnée.
+title: "GeoGenerator.ProduceLines"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeoGenerator. Crée un nouvel énumérateur ILineString avec un nombre donné d'éléments aléatoires, tous situés dans une étendue donnée."
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-Crée un nouvel énumérateur ILineString avec un nombre donné d'éléments aléatoires, tous dans une étendue donnée.
+Crée un nouvel énumérateur ILineString avec un nombre donné d'éléments aléatoires, tous situés dans une étendue donnée.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| rect | Extent | Zone spécifiée (voir[`Étendue`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | Options de création de ligne (voir[`Options du générateur de ligne`](../../linegeneratoroptions/)) |
+| rect | Extent | Zone spécifiée (voir [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | Options de création de lignes (voir [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
-### Return_Value
+### Valeur de retour
 
-Tableau de lignes (voir énumération des[`ILineString`](../../../aspose.gis.geometries/ilinestring/))
+Tableau de lignes (voir l'énumération de [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentOutOfRangeException | Le nombre de lignes doit être supérieur à un. |
-| NullReferenceException | L'étendue doit avoir une valeur (et non NULL) |
+| NullReferenceException | Extent doit avoir une valeur (ne doit pas être NULL) |
 
-### Voir également
+### Voir aussi
 
 * interface [ILineString](../../../aspose.gis.geometries/ilinestring/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* espace de noms [Aspose.Gis.GeoTools](../../geogenerator/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

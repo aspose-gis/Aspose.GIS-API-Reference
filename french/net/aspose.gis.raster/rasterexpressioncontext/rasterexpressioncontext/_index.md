@@ -1,28 +1,28 @@
 ---
-title: RasterExpressionContext.RasterExpressionContext
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterExpressionContext constructeur. Créer une instance deRasterExpressionContext
+title: "RasterExpressionContext.RasterExpressionContext"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur RasterExpressionContext. Crée une instance de RasterExpressionContext"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.raster/rasterexpressioncontext/rasterexpressioncontext/
 ---
 ## RasterExpressionContext constructor
 
-Créer une instance de[`RasterExpressionContext`](../)
+Créer une instance de [`RasterExpressionContext`](../)
 
 ```csharp
 public RasterExpressionContext(int cellX, int cellY)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| cellX | Int32 | Valeur de colonne (coordonnée x). |
-| cellY | Int32 | Valeur de ligne (coordonnée y). |
+| cellX | Int32 | Valeur de colonne (x-coordinate). |
+| cellY | Int32 | Valeur de ligne (y-coordinate). |
 
-### Voir également
+### Voir aussi
 
 * struct [RasterExpressionContext](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

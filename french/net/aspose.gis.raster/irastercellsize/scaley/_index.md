@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.ScaleY
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IRasterCellSize propriété. Obtient la composante y de la hauteur de cellule ou de pixel échelle y généralement négative.
+title: "IRasterCellSize.ScaleY"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IRasterCellSize. Obtient le composant y de la hauteur de la cellule ou du pixel yscale généralement négatif"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.raster/irastercellsize/scaley/
 ---
 ## IRasterCellSize.ScaleY property
 
-Obtient la composante y de la hauteur de cellule ou de pixel (échelle y), généralement négative.
+Obtient la composante y de la hauteur de la cellule ou du pixel (échelle y), généralement négative.
 
 ```csharp
 public double ScaleY { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterCellSize](../)
-* espace de noms [Aspose.Gis.Raster](../../irastercellsize/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.SymDifference
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Construit une différence symétrique entre cette géométrie et une géométrie spécifiée.
+title: "IGeometry.SymDifference"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Construit une différence symétrique entre cette géométrie et une géométrie spécifiée"
 type: docs
 weight: 330
 url: /fr/net/aspose.gis.geometries/igeometry/symdifference/
@@ -14,26 +14,26 @@ Construit une différence symétrique entre cette géométrie et une géométrie
 public IGeometry SymDifference(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie avec laquelle calculer la différence symétrique. |
+| autre | IGeometry | Une géométrie avec laquelle calculer la différence symétrique. |
 
-### Return_Value
+### Valeur de retour
 
-Une géométrie qui représente une différence symétrique de cette géométrie et un argument. La géométrie résultante contient ensemble de points présents dans l'une des géométries mais absents dans les deux.
+Une géométrie qui représente la différence symétrique de cette géométrie et d'un argument. La géométrie résultante contient l'ensemble des points présents dans l'une des géométries mais pas dans les deux.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *other* est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | *other* est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalents. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

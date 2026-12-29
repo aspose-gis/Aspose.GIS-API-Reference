@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.VerticalOffset
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleFill propriété. Spécifie le décalage vertical entre un emplacement de polygone et la forme rendue.
+title: "SimpleFill.VerticalOffset"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleFill. Spécifie le décalage vertical depuis la position d'un polygone jusqu'à la forme rendue"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.rendering.symbolizers/simplefill/verticaloffset/
 ---
 ## SimpleFill.VerticalOffset property
 
-Spécifie le décalage vertical entre un emplacement de polygone et la forme rendue.
+Spécifie le décalage vertical d'un emplacement de polygone vers la forme rendue.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

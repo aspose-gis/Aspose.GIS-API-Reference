@@ -1,7 +1,7 @@
 ---
-title: IGeometry.IsSimple
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry propriété. Obtient une valeur indiquant si cette instance est simple du point de vue SFA.
+title: "IGeometry.IsSimple"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "IGeometry propriété. Obtient une valeur indiquant si cette instance est simple du point de vue SFA"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.geometries/igeometry/issimple/
@@ -14,10 +14,10 @@ Obtient une valeur indiquant si cette instance est simple du point de vue SFA.
 public bool IsSimple { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

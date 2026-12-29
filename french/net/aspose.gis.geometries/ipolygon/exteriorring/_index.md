@@ -1,7 +1,7 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IPolygon propriété. Obtient lanneau extérieur.
+title: "IPolygon.ExteriorRing"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IPolygon. Obtient l'anneau extérieur"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geometries/ipolygon/exteriorring/
@@ -14,15 +14,19 @@ Obtient l'anneau extérieur.
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Valeur de la propriété
+### Valeur de retour
 
 L'anneau extérieur.
 
-### Voir également
+### Property Value
+
+L'anneau extérieur.
+
+### Voir aussi
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../ipolygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

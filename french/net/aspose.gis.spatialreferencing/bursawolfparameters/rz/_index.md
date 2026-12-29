@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Rz
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BursaWolfParameters propriété. Rz en secondes.
+title: "BursaWolfParameters.Rz"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété BursaWolfParameters. Rz en secondes"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/rz/
@@ -14,10 +14,10 @@ Rz en secondes.
 public double Rz { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BursaWolfParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

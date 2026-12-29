@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CreateLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GpxDriver méthode. Crée une couche et louvre pour ajouter de nouvelles fonctionnalités.
+title: "GpxDriver.CreateLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GpxDriver. Crée une couche et l'ouvre pour ajouter de nouvelles entités"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.formats.gpx/gpxdriver/createlayer/
 ---
 ## CreateLayer(string, GpxOptions) {#createlayer_9}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(string path, GpxOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | GpxOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -29,32 +29,32 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GpxOptions](../../gpxoptions/)
 * class [GpxDriver](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, GpxOptions) {#createlayer_3}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, GpxOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | GpxOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -62,35 +62,35 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GpxOptions](../../gpxoptions/)
 * class [GpxDriver](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -98,36 +98,36 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | La couche existe déjà. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GpxDriver](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, GpxOptions, SpatialReferenceSystem) {#createlayer_4}
 
-Crée une couche et l'ouvre pour ajouter de nouvelles fonctionnalités.
+Crée une couche et l'ouvre pour ajouter de nouvelles entités.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, GpxOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | GpxOptions | Options spécifiques au pilote. |
 | spatialReferenceSystem | SpatialReferenceSystem | Système de référence spatiale. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Exceptions
 
@@ -136,14 +136,14 @@ Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | InvalidOperationException | La couche existe déjà. |
 | NotSupportedException | Le système de référence spatiale n'est pas pris en charge par le pilote. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GpxOptions](../../gpxoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GpxDriver](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

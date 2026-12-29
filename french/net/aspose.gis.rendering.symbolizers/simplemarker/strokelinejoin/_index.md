@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeLineJoin
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleMarker propriété. Détermine comment les lignes sont rendues à lintersection des segments de ligne.
+title: "SimpleMarker.StrokeLineJoin"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleMarker. Détermine comment les lignes sont rendues à l'intersection des segments de ligne"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.rendering.symbolizers/simplemarker/strokelinejoin/
@@ -14,11 +14,11 @@ Détermine comment les lignes sont rendues à l'intersection des segments de lig
 public LineJoin StrokeLineJoin { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.Type
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeocentricSpatialReferenceSystem propriété. RetourGeocentric .
+title: "GeocentricSpatialReferenceSystem.Type"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "GeocentricSpatialReferenceSystem propriété. Retourne Geocentric"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/type/
 ---
 ## GeocentricSpatialReferenceSystem.Type property
 
-RetourGeocentric .
+Retourne Geocentric.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeocentricSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

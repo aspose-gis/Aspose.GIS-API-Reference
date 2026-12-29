@@ -1,23 +1,23 @@
 ---
-title: MultiPoint.MultiPoint
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiPoint constructeur. Initialise une nouvelle instance duMultiPoint classe.
+title: "MultiPoint.MultiPoint"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur MultiPoint. Initialise une nouvelle instance de la classe MultiPoint"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geometries/multipoint/multipoint/
 ---
 ## MultiPoint constructor
 
-Initialise une nouvelle instance du[`MultiPoint`](../) classe.
+Initialise une nouvelle instance de la classe [`MultiPoint`](../).
 
 ```csharp
 public MultiPoint()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [MultiPoint](../)
-* espace de noms [Aspose.Gis.Geometries](../../multipoint/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

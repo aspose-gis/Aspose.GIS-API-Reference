@@ -1,24 +1,24 @@
 ---
-title: NumericFormat.Flat
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: NumericFormat méthode. Convertit un nombre en texte à virgule fixe sans notation scientifique.
+title: "NumericFormat.Flat"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode NumericFormat. Convertit un nombre en texte à point fixe sans notation scientifique"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-Convertit un nombre en texte à virgule fixe sans notation scientifique.
+Convertit un nombre en texte à point fixe sans notation scientifique.
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | significantDigits | Int32 | Nombre de chiffres significatifs. La précision maximale disponible est "308" |
 
-### Return_Value
+### Valeur de retour
 
 Le spécificateur de précision d'arrondi.
 
@@ -28,14 +28,14 @@ Le spécificateur de précision d'arrondi.
 | --- | --- |
 | ArgumentOutOfRangeException | Le nombre de chiffres significatifs est inférieur à 0 ou supérieur à 308. |
 
-### Remarques
+## Remarques
 
-Le code interne génère des chaînes de nombres pour WKT via :ordinate.ToString("0.##..", CultureInfo.InvariantCulture) decision.
+En interne, le code génère des chaînes de nombres pour le WKT via : coordinate.ToString("0.##..", CultureInfo.InvariantCulture) décision.
 
-### Voir également
+### Voir aussi
 
 * class [NumericFormat](../)
-* espace de noms [Aspose.Gis](../../numericformat/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

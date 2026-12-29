@@ -1,56 +1,56 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Ellipsoid méthode. Détermine si deux ellipsoïdes sont équivalents. Si lellipsoïde A est équivalent à lellipsoïde B alors ils ont le même demigrand axe et un aplatissement inverse.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Ellipsoid. Détermine si deux ellipsoïdes sont équivalents. Si l'ellipsoïde A est équivalent à l'ellipsoïde B alors ils ont le même axe semi‑majeur et l’aplatissement inverse"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-Détermine si deux ellipsoïdes sont équivalents. Si l'ellipsoïde A est équivalent à l'ellipsoïde B, alors ils ont le même demi-grand axe et un aplatissement inverse.
+Détermine si deux ellipsoïdes sont équivalents. Si l'ellipsoïde A est équivalent à l'ellipsoïde B, alors ils ont le même axe semi‑majeur et le même aplatissement inverse.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | ellipsoid1 | Ellipsoid | Premier ellipsoïde. |
 | ellipsoid2 | Ellipsoid | Deuxième ellipsoïde. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si deux ellipsoïdes sont équivalents.
+bool valeur, indiquant si deux ellipsoïdes sont équivalents.
 
-### Voir également
+### Voir aussi
 
 * class [Ellipsoid](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-Détermine si deux ellipsoïdes sont équivalents. Si l'ellipsoïde A est équivalent à l'ellipsoïde B, alors ils ont le même demi-grand axe et un aplatissement inverse.
+Détermine si deux ellipsoïdes sont équivalents. Si l'ellipsoïde A est équivalent à l'ellipsoïde B, alors ils ont le même axe semi‑majeur et le même aplatissement inverse.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | Ellipsoid | Autre ellipsoïde. |
+| autre | Ellipsoid | Autre ellipsoïde. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si deux ellipsoïdes sont équivalents.
+bool valeur, indiquant si deux ellipsoïdes sont équivalents.
 
-### Voir également
+### Voir aussi
 
 * class [Ellipsoid](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

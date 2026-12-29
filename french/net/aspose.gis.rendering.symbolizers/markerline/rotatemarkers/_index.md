@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.RotateMarkers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MarkerLine propriété. Spécifie si les marqueurs doivent être pivotés le long de la ligne.
+title: "MarkerLine.RotateMarkers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MarkerLine. Spécifie si les marqueurs doivent être rotés le long de la ligne"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.rendering.symbolizers/markerline/rotatemarkers/
@@ -14,10 +14,10 @@ Spécifie si les marqueurs doivent être pivotés le long de la ligne.
 public bool RotateMarkers { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [MarkerLine](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

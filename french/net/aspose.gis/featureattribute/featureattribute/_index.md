@@ -1,58 +1,58 @@
 ---
-title: FeatureAttribute.FeatureAttribute
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttribute constructeur. Initialise une nouvelle instance duFeatureAttribute classe.
+title: "FeatureAttribute.FeatureAttribute"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur FeatureAttribute. Initialise une nouvelle instance de la classe FeatureAttribute."
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-Initialise une nouvelle instance du[`FeatureAttribute`](../) classe.
+Initialise une nouvelle instance de la classe [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Le nom de l'attribut. |
+| nom | String | Le nom de l'attribut. |
 | dataType | AttributeDataType | Le type de données de l'attribut. |
 
-### Voir également
+### Voir aussi
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* espace de noms [Aspose.Gis](../../featureattribute/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-Initialise une nouvelle instance du[`FeatureAttribute`](../) classe.
+Initialise une nouvelle instance de la classe [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Le nom de l'attribut. |
+| nom | String | Le nom de l'attribut. |
 | dataType | AttributeDataType | Le type de données de l'attribut. |
-| canBeNull | Boolean | `true` si cette instance peut être nulle ; sinon,`false`. |
+| canBeNull | Booléen | `true` si cette instance peut être nulle ; sinon, `false`. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le nom de l'attribut est`null`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 
-### Voir également
+### Voir aussi
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* espace de noms [Aspose.Gis](../../featureattribute/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

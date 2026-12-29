@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling propriété. Famille de polices à utiliser pour rendre le texte. La valeur par défaut est la valeur dépendante du système.
+title: "SimpleLabeling.FontFamily"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleLabeling. Famille de polices à utiliser pour rendre le texte. La valeur par défaut dépend du système."
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-Famille de polices à utiliser pour rendre le texte. La valeur par défaut est la valeur dépendante du système.
+Famille de police à utiliser pour rendre le texte. La valeur par défaut dépend du système.
 
 ```csharp
 public string FontFamily { get; set; }
@@ -18,12 +18,12 @@ public string FontFamily { get; set; }
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeographicSpatialReferenceSystemParameters propriété. Premier méridien de ce SRS. La valeur par défaut estGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GeographicSpatialReferenceSystemParameters. Méridien principal de ce SRS. La valeur par défaut est Greenwich"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-Premier méridien de ce SRS. La valeur par défaut est[`Greenwich`](../../primemeridian/greenwich/) .
+Méridien principal de ce SRS. La valeur par défaut est [`Greenwich`](../../primemeridian/greenwich/).
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

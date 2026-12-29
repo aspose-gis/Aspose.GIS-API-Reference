@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.CanOpenLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CsvDriver propriété. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
+title: "CsvDriver.CanOpenLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété CsvDriver. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.formats.csv/csvdriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
 public override bool CanOpenLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut ouvrir des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut ouvrir des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [CsvDriver](../)
-* espace de noms [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

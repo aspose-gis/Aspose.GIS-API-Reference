@@ -1,14 +1,14 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions classe. Options pourSimplifySegments .
+title: "Classe SimplifySegmentsOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.GeoTools.SimplifySegmentsOptions. Options pour SimplifySegments"
 type: docs
-weight: 860
+weight: 2620
 url: /fr/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-Options pour[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+Options pour [`SimplifySegments`](../geometryoperations/simplifysegments/).
 
 ```csharp
 public class SimplifySegmentsOptions
@@ -16,26 +16,26 @@ public class SimplifySegmentsOptions
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Créer une instance avec des champs d'initialisation par défaut. |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Créer une copie de l'instance`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Créer une instance avec les champs d'initialisation par défaut. |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Créer une copie de l'instance `SimplifySegmentsOptions`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Le paramètre de contrôle est le point proche du segment de ligne. La valeur par défaut est 0. |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Paramètre pour vérifier si le point est proche du segment de ligne. Valeur par défaut : 0. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Créer une copie de l'objet. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

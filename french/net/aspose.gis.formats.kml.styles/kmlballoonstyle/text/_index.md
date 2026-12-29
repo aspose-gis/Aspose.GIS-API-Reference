@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.Text
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: KmlBalloonStyle propriété. Spécifie le texte affiché dans la bulle. La valeur par défaut estnull .
+title: "KmlBalloonStyle.Text"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété KmlBalloonStyle. Spécifie le texte affiché dans la bulle. La valeur par défaut est null"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.formats.kml.styles/kmlballoonstyle/text/
 ---
 ## KmlBalloonStyle.Text property
 
-Spécifie le texte affiché dans la bulle. La valeur par défaut est`null` .
+Spécifie le texte affiché dans le ballon. La valeur par défaut est `null`.
 
 ```csharp
 public string Text { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [KmlBalloonStyle](../)
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: RasterRect.ToString
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterRect méthode. Retourne une chaîne qui représente lobjet actuel.
+title: "RasterRect.ToString"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterRect. Retourne une chaîne qui représente l'objet actuel"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.raster/rasterrect/tostring/
 ---
 ## RasterRect.ToString method
 
-Retourne une chaîne qui représente l'objet actuel.
+Renvoie une chaîne qui représente l'objet actuel.
 
 ```csharp
 public override string ToString()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une chaîne qui représente l'objet actuel.
 
-### Voir également
+### Voir aussi
 
 * class [RasterRect](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterrect/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

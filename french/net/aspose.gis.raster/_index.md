@@ -1,39 +1,39 @@
 ---
-title: Aspose.Gis.Raster
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster lespace de noms fournit des classes pour travailler avec les formats raster.
+title: "Aspose.Gis.Raster"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Raster fournit des classes pour travailler avec les formats raster"
 type: docs
-weight: 250
+weight: 630
 url: /fr/net/aspose.gis.raster/
 ---
-`Aspose.Gis.Raster` l'espace de noms fournit des classes pour travailler avec les formats raster.
+`Aspose.Gis.Raster` namespace fournit des classes pour travailler avec les formats raster.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
 | [RasterBand](./rasterband/) | Contient des données sur une bande raster. |
 | [RasterCellSize](./rastercellsize/) | Décrit la taille, l'échelle et la rotation d'une cellule raster sur une carte. |
 | [RasterLayer](./rasterlayer/) | Représente une couche raster. |
 | [RasterReadExpression](./rasterreadexpression/) | Représente un délégué, qui lit une expression. |
 | [RasterRect](./rasterrect/) | Bloc de cellules raster. |
-| [RasterStatistics](./rasterstatistics/) | Les statistiques pour n'importe quelle couche raster. |
-| [WarpOptions](./warpoptions/) | Options de déformation raster. |
-## Ouvrages
+| [RasterStatistics](./rasterstatistics/) | Les statistiques pour toute couche raster. |
+| [WarpOptions](./warpoptions/) | Options pour le redressement raster. |
+## Structures
 
-| Structure | La description |
+| Structure | Description |
 | --- | --- |
-| [RasterExpressionContext](./rasterexpressioncontext/) | Cette classe décrit le contexte de valeur lorsqu'elle lit raster une bande. |
+| [RasterExpressionContext](./rasterexpressioncontext/) | Cette classe décrit le contexte de valeur lorsqu'elle lit une bande raster. |
 ## Interfaces
 
-| Interface | La description |
+| Interface | Description |
 | --- | --- |
 | [IRasterBand](./irasterband/) | Contient des métadonnées sur une bande raster. |
 | [IRasterCellSize](./irastercellsize/) | Décrit la taille, l'échelle et la rotation d'une cellule raster sur une carte. |
-| [IRasterValues](./irastervalues/) | Permet d'accéder aux valeurs des canaux raster. |
+| [IRasterValues](./irastervalues/) | Fournit un accès aux valeurs des bandes raster. |
 ## Énumération
 
-| Énumération | La description |
+| Énumération | Description |
 | --- | --- |
 | [BandTypes](./bandtypes/) | Les types d'une bande raster. |
 

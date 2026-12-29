@@ -1,23 +1,23 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SingleBandColor constructeur. Default_Constructor
+title: "SingleBandColor.SingleBandColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur SingleBandColor. Initialise une nouvelle instance de la classe SingleBandColor"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-Default_Constructor
+Initialise une nouvelle instance de la classe [`SingleBandColor`](../).
 
 ```csharp
 public SingleBandColor()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SingleBandColor](../)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

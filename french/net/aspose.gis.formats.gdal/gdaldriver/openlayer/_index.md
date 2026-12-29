@@ -1,62 +1,62 @@
 ---
-title: GdalDriver.OpenLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GdalDriver méthode. Ouvre un calque pour la lecture.
+title: "GdalDriver.OpenLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GdalDriver. Ouvre une couche en lecture"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.formats.gdal/gdaldriver/openlayer/
 ---
 ## OpenLayer(string, GdalOptions) {#openlayer_4}
 
-Ouvre un calque pour la lecture.
+Ouvre une couche en lecture.
 
 ```csharp
 public VectorLayer OpenLayer(string path, GdalOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | GdalOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GdalOptions](../../gdaloptions/)
 * class [GdalDriver](../)
-* espace de noms [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Ouvre un calque pour la lecture.
+Ouvre une couche en lecture.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GdalDriver](../)
-* espace de noms [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

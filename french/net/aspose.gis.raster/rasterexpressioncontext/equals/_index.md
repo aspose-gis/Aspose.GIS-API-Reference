@@ -1,32 +1,32 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterExpressionContext méthode. Indique si lobjet courant est égal à un autre objet du même type.
+title: "RasterExpressionContext.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterExpressionContext. Indique si l'objet actuel est égal à un autre objet du même type"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.raster/rasterexpressioncontext/equals/
 ---
 ## Equals(RasterExpressionContext) {#equals}
 
-Indique si l'objet courant est égal à un autre objet du même type.
+Indique si l'objet actuel est égal à un autre objet du même type.
 
 ```csharp
 public bool Equals(RasterExpressionContext other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | RasterExpressionContext | Un objet à comparer avec cet objet. |
+| autre | RasterExpressionContext | Un objet à comparer avec cet objet. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet courant est égal à*other* paramètre; sinon, faux.
+true si l'objet actuel est égal au paramètre *other* ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * struct [RasterExpressionContext](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Indique si cette instance et un objet spécifié sont égaux.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'instance actuelle. |
+| obj | Objet | L'objet à comparer avec l'instance actuelle. |
 
-### Return_Value
+### Valeur de retour
 
-vrai si*obj* et cette instance sont du même type et représentent la même valeur ; sinon, faux.
+vrai si *obj* et cette instance sont du même type et représentent la même valeur; sinon, faux.
 
-### Voir également
+### Voir aussi
 
 * struct [RasterExpressionContext](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

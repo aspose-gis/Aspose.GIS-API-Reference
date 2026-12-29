@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.HasCurveGeometry
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CompoundCurve propriété. Obtient une valeur indiquant si cette géométrie est ou contient une géométrie courbe non linéaire.
+title: "CompoundCurve.HasCurveGeometry"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "CompoundCurve propriété. Obtient une valeur indiquant si cette géométrie est ou contient une courbe qui n'est pas une géométrie linéaire"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.geometries/compoundcurve/hascurvegeometry/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette géométrie est ou contient une géométri
 public override bool HasCurveGeometry { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`false` si cette géométrie et toutes les géométries qu'elle contient sont linéaires ; sinon,`true` .
+`false` si cette géométrie et toutes les géométries qu'elle contient sont linéaires ; sinon, `true`.
 
-### Voir également
+### Voir aussi
 
 * class [CompoundCurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../compoundcurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

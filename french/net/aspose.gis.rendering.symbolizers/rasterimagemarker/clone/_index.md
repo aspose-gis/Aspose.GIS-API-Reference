@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterImageMarker méthode. Clone cette instance.
+title: "RasterImageMarker.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterImageMarker. Clone cette instance."
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/clone/
@@ -14,14 +14,14 @@ Clone cette instance.
 public RasterImageMarker Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Un clone de cette instance.
 
-### Voir également
+### Voir aussi
 
 * class [RasterImageMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

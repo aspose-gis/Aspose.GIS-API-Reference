@@ -1,40 +1,40 @@
 ---
-title: PostGisDriver.OpenDataset
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PostGisDriver méthode. Ouvre le jeu de données.
+title: "PostGisDriver.OpenDataset"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode PostGisDriver. Ouvre l'ensemble de données"
 type: docs
-weight: 10
+weight: 30
 url: /fr/net/aspose.gis.formats.postgis/postgisdriver/opendataset/
 ---
 ## PostGisDriver.OpenDataset method
 
-Ouvre le jeu de données.
+Ouvre l'ensemble de données.
 
 ```csharp
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| connection | IDbConnection | Connexion ouverte à la base de données. |
+| connexion | IDbConnection | Connexion ouverte à la base de données. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`Dataset`](../../../aspose.gis/dataset/).
+Une instance de [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | La connexion est`null`. |
+| ArgumentNullException | La connexion est `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Erreur lors de la lecture de l'ensemble de données. |
-| IOException | Une erreur d'E/S s'est produite. |
+| IOException | Une erreur d’E/S s’est produite. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [PostGisDriver](../)
-* espace de noms [Aspose.Gis.Formats.PostGis](../../postgisdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

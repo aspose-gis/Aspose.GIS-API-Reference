@@ -1,31 +1,31 @@
 ---
-title: Unit.Deapply
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Unit méthode. Convertit largument de lunité décrite par cette instance en radians ou en mètres.
+title: "Unit.Deapply"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Unit. Convertit l'argument de l'unité décrite par cette instance vers des radians ou des mètres"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.spatialreferencing/unit/deapply/
 ---
 ## Unit.Deapply method
 
-Convertit l'argument de l'unité, décrite par cette instance, en radians ou en mètres.
+Convertit l'argument depuis l'unité, décrite par cette instance, vers les radians ou les mètres.
 
 ```csharp
 public double Deapply(double value)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| value | Double | Valeur à convertir. |
+| valeur | Double | Valeur à convertir. |
 
-### Return_Value
+### Valeur de retour
 
 Valeur convertie en radians ou en mètres.
 
-### Voir également
+### Voir aussi
 
 * class [Unit](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../unit/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

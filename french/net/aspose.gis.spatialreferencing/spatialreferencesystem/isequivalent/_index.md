@@ -1,56 +1,56 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SpatialReferenceSystem méthode. Détecte si ce SRS est équivalent à un autre SRS. .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SpatialReferenceSystem. Détecte si ce SRS est équivalent à un autre SRS."
 type: docs
 weight: 220
 url: /fr/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-Détecte si ce SRS est équivalent à un autre SRS. .
+Détecte si ce SRS est équivalent à un autre SRS.
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Autre SRS. |
+| autre | SpatialReferenceSystem | Autre SRS. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si ce SRS est équivalent à un autre SRS.
+Valeur booléenne, indiquant si ce SRS est équivalent à un autre SRS.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-Détermine si deux SRS sont équivalents. Les mêmes coordonnées de SRS équivalent correspondent au même endroit sur Terre. Certains paramètres de SRS équivalents peuvent être différents, par exemple[`Name`](../../identifiableobject/name/) .
+Détermine si deux SRS sont équivalents. Les mêmes coordonnées d'un SRS équivalent correspondent au même endroit sur Terre. Certains paramètres d'un SRS équivalent peuvent différer, par exemple [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | srs1 | SpatialReferenceSystem | Premier SRS. |
 | srs2 | SpatialReferenceSystem | Deuxième SRS. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si deux SRS sont équivalents.
+Valeur booléenne, indiquant si deux SRS sont équivalents.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

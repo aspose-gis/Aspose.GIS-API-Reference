@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Count
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer propriété. Obtient le nombre dentités dans cette couche.
+title: "VectorLayer.Count"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété VectorLayer. Obtient le nombre d'entités dans cette couche"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis/vectorlayer/count/
@@ -14,7 +14,7 @@ Obtient le nombre d'entités dans cette couche.
 public virtual int Count { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le nombre d'entités dans cette couche.
 
@@ -24,10 +24,10 @@ Le nombre d'entités dans cette couche.
 | --- | --- |
 | InvalidOperationException | est levée si la couche est ouverte en écriture seule. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Map.Height
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Map propriété. Hauteur visuelle de la carte.
+title: "Map.Height"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Map. Hauteur visuelle de la carte"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.rendering/map/height/
@@ -18,14 +18,14 @@ public Measurement Height { get; set; }
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) de la valeur estMapUnits ouMetersOnEarth . |
+| ArgumentException | [`Unit`](../../measurement/unit/) de la valeur est MapUnits ou MetersOnEarth. |
 | ArgumentOutOfRangeException | La valeur est négative ou nulle. |
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

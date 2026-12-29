@@ -1,7 +1,7 @@
 ---
-title: Extent.Contains
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Détermine si cette étendue contient une coordonnée définie par les arguments.
+title: "Extent.Contains"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Détermine si cette étendue contient une coordonnée définie par les arguments"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis/extent/contains/
@@ -14,94 +14,94 @@ Détermine si cette étendue contient une coordonnée définie par les arguments
 public bool Contains(double x, double y)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | x | Double | X de la coordonnée. |
 | y | Double | Y de la coordonnée. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur, indiquant si la coordonnée est à l'intérieur de la boîte englobante.
+Valeur indiquant si la coordonnée se trouve à l'intérieur de la boîte englobante.
 
-### Remarques
+## Remarques
 
-Coordonnées situées aux limites de ce[`Extent`](../) sont considérés comme contenus par ceci[`Extent`](../) .
+Les coordonnées situées sur les limites de cet [`Extent`](../) sont considérées comme contenues par cet [`Extent`](../).
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(Extent) {#contains}
 
-Détermine si cette extension contient l'argument.
+Détermine si cette étendue contient l'argument.
 
 ```csharp
 public bool Contains(Extent extent)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| extent | Extent | Une autre mesure. |
+| étendue | Étendue | Un autre extent. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur, indiquant si cette extension contient l'argument.
+Valeur indiquant si cette étendue contient l'argument.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cette ampleur et l'argument n'est pas`null` et pas égaux les uns aux autres. |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cet extent et de l'argument ne sont tous deux pas `null` et ne sont pas égaux. |
 
-### Remarques
+## Remarques
 
-Coordonnées situées aux limites de ce[`Extent`](../) sont considérés comme contenus par ceci[`Extent`](../) . Pour cette raison, des étendues égales sont considérées pour se contenir.
+Les coordonnées situées sur les limites de cet [`Extent`](../) sont considérées comme contenues par cet [`Extent`](../). Pour cette raison, les étendues égales sont considérées comme se contenant mutuellement.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(IGeometry) {#contains_1}
 
-Détermine si cette extension contient l'argument.
+Détermine si cette étendue contient l'argument.
 
 ```csharp
 public bool Contains(IGeometry geometry)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| geometry | IGeometry | Une géométrie à tester pour le confinement. |
+| géométrie | IGeometry | Une géométrie pour tester la contenance. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur, indiquant si cette extension contient l'argument.
+Valeur indiquant si cette étendue contient l'argument.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cette ampleur et l'argument n'est pas`null` et pas égaux les uns aux autres. |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cet extent et de l'argument ne sont tous deux pas `null` et ne sont pas égaux. |
 
-### Remarques
+## Remarques
 
-Coordonnées situées aux limites de ce[`Extent`](../) sont considérés comme contenus par ceci[`Extent`](../) .
+Les coordonnées situées sur les limites de cet [`Extent`](../) sont considérées comme contenues par cet [`Extent`](../).
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

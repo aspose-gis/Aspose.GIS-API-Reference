@@ -1,7 +1,7 @@
 ---
-title: Feature.CopyValues
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Feature méthode. Copie les valeurs des attributs dune autre entité.
+title: "Feature.CopyValues"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Feature. Copie les valeurs des attributs d'une autre entité"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/feature/copyvalues/
@@ -14,28 +14,28 @@ Copie les valeurs des attributs d'une autre entité.
 public void CopyValues(Feature inputFeature)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| inputFeature | Feature | Fonctionnalité à partir de laquelle copier les valeurs. |
+| inputFeature | Feature | L'entité dont il faut copier les valeurs. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 | ArgumentException | L'attribut portant ce nom n'existe pas dans cette couche. |
 | InvalidOperationException | L'attribut n'est pas verrouillé. |
-| InvalidOperationException | La valeur d'entrée est nulle et l'attribut de cette entité ne peut pas être nul. |
+| InvalidOperationException | La valeur d'entrée est nulle et l'attribut dans cette entité ne peut pas être nul. |
 | [GisException](../../gisexception/) | Un attribut a le même nom mais des types de données différents dans les entités. |
 
-### Remarques
+## Remarques
 
-Cette méthode copie uniquement les attributs avec des noms correspondants.
+Cette méthode ne copie que les attributs dont les noms correspondent.
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../)
-* espace de noms [Aspose.Gis](../../feature/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

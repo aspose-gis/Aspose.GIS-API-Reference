@@ -1,9 +1,9 @@
 ---
-title: Class KmlCoordinate
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlCoordinate classe. Spécifie un système de coordonnées dimage.
+title: "Classe KmlCoordinate"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Formats.Kml.Styles.KmlCoordinate. Spécifie un système de coordonnées d'image."
 type: docs
-weight: 450
+weight: 2090
 url: /fr/net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ---
 ## KmlCoordinate class
@@ -16,22 +16,22 @@ public class KmlCoordinate
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [KmlCoordinate](kmlcoordinate/)() | Default_Constructor |
+| [KmlCoordinate](kmlcoordinate/)() | Le constructeur par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | La composante X d'un point. La valeur par défaut est 0,5. |
-| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | Unités dans lesquelles la valeur X est spécifiée. La valeur par défaut estFraction . |
-| [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | La composante Y d'un point. La valeur par défaut est 0,5. |
-| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Unités dans lesquelles la valeur Y est spécifiée. La valeur par défaut estFraction. |
+| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | Le composant X d'un point. La valeur par défaut est 0,5. |
+| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | Unités dans lesquelles la valeur X est spécifiée. La valeur par défaut est Fraction. |
+| [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | Le composant Y d'un point. La valeur par défaut est 0,5. |
+| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Unités dans lesquelles la valeur Y est spécifiée. La valeur par défaut est Fraction. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

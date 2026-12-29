@@ -1,14 +1,14 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: TopoJsonOptions propriété. Spécifie le numéro de quantification à utiliser pour quantifier les coordonnées et encoder les arcs en delta dans la sortie TopoJSON.
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété TopoJsonOptions. Spécifie le nombre de quantification à utiliser pour quantifier les coordonnées et delta‑encoder les arcs dans le TopoJSON de sortie."
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-Spécifie le numéro de quantification à utiliser pour quantifier les coordonnées et encoder les arcs en delta dans la sortie TopoJSON.
+Spécifie le nombre de quantification à utiliser pour quantifier les coordonnées et encoder en delta les arcs dans le TopoJSON de sortie.
 
 ```csharp
 public int? QuantizationNumber { get; set; }
@@ -20,14 +20,14 @@ public int? QuantizationNumber { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | L'argument est inférieur à deux. |
 
-### Remarques
+## Remarques
 
-Ceci est une option d'écriture - cela n'affecte pas la lecture. Cette option est mutuellement exclusive avec[`Transform`](../transform/) - une seule de ces deux options ne peut pas être`null` . Si ce n'est pas`null` - Les coordonnées TopoJSON de sortie sont quantifiées et les arcs sont encodés en delta avec le numéro de quantification spécifié . Le nombre de quantification détermine le nombre maximum de valeurs exprimables par dimension dans les coordonnées quantifiées résultantes ; généralement une puissance de dix est choisie. Par défaut à`null` .
+Il s'agit d'une option d'écriture - elle n'affecte pas la lecture. Cette option est mutuellement exclusive avec [`Transform`](../transform/) - une seule de ces deux options peut être non `null`. Si elle n'est pas `null`, les coordonnées du TopoJSON de sortie sont quantifiées et les arcs sont delta‑encodés avec le nombre de quantification spécifié. Le nombre de quantification détermine le nombre maximal de valeurs exprimables par dimension dans les coordonnées quantifiées résultantes ; généralement une puissance de dix est choisie. La valeur par défaut est `null`.
 
-### Voir également
+### Voir aussi
 
 * class [TopoJsonOptions](../)
-* espace de noms [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

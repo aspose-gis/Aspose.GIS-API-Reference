@@ -1,7 +1,7 @@
 ---
-title: IPoint.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IPoint méthode. Obtient une copie modifiable de cette géométrie.
+title: "IPoint.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "IPoint méthode. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.geometries/ipoint/toeditable/
@@ -14,15 +14,15 @@ Obtient une copie modifiable de cette géométrie.
 public Point ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [Point](../../point/)
 * interface [IPoint](../)
-* espace de noms [Aspose.Gis.Geometries](../../ipoint/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterMapLayer.Resampling
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterMapLayer propriété. Spécifie les options de déformation de la couche sur une carte.
+title: "RasterMapLayer.Resampling"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterMapLayer. Spécifie les options de déformation du calque sur une carte"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.rendering/rastermaplayer/resampling/
@@ -14,11 +14,11 @@ Spécifie les options de déformation de la couche sur une carte.
 public RasterMapResampling Resampling { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterMapResampling](../../rastermapresampling/)
 * class [RasterMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../rastermaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

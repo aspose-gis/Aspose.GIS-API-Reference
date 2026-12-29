@@ -1,7 +1,7 @@
 ---
-title: KmlOptions.AltitudeMode
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: KmlOptions propriété. Vous permet de spécifier les AltitudeModes à utiliser pour les géométries KML
+title: "KmlOptions.AltitudeMode"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété KmlOptions. Vous permet de spécifier les AltitudeModes à utiliser pour les géométries KML"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.kml/kmloptions/altitudemode/
@@ -14,11 +14,11 @@ Vous permet de spécifier les AltitudeModes à utiliser pour les géométries KM
 public AltitudeModes AltitudeMode { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * enum [AltitudeModes](../../altitudemodes/)
 * class [KmlOptions](../)
-* espace de noms [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

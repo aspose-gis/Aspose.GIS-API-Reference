@@ -1,14 +1,14 @@
 ---
-title: Map.Resolution
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Map propriété. Résolution à utiliser pour rendre cette carte et pour convertir entreMeasurement . La valeur par défaut est 96.
+title: "Map.Resolution"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Map. Résolution à utiliser pour rendre cette carte et pour convertir entre Measurement. Valeur par défaut : 96"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.rendering/map/resolution/
 ---
 ## Map.Resolution property
 
-Résolution à utiliser pour rendre cette carte et pour convertir entre[`Measurement`](../../measurement/) . La valeur par défaut est 96.
+Résolution à utiliser pour rendre cette carte et pour convertir entre [`Measurement`](../../measurement/). Valeur par défaut : 96.
 
 ```csharp
 public double Resolution { get; set; }
@@ -20,10 +20,10 @@ public double Resolution { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | L'argument est négatif ou égal à 0. |
 
-### Voir également
+### Voir aussi
 
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

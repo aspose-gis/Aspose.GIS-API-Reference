@@ -1,7 +1,7 @@
 ---
-title: Polygon.IsEmpty
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Polygon propriété. Obtient une valeur indiquant si cette instance est vide.
+title: "Polygon.IsEmpty"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Polygon. Obtient une valeur indiquant si cette instance est vide"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.geometries/polygon/isempty/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette instance est vide.
 public override bool IsEmpty { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance est vide ; sinon,`false` .
+`true` si cette instance est vide ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

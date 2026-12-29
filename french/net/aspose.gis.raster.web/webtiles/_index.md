@@ -1,14 +1,14 @@
 ---
-title: Class WebTiles
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster.Web.WebTiles classe. Fournit un accès aux vignettes Web.
+title: "Classe WebTiles"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Raster.Web.WebTiles. Fournit l'accès aux tuiles web"
 type: docs
-weight: 1450
+weight: 3890
 url: /fr/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-Fournit un accès aux vignettes Web.
+Fournit l'accès aux tuiles web.
 
 ```csharp
 public abstract class WebTiles : IDisposable
@@ -16,13 +16,13 @@ public abstract class WebTiles : IDisposable
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Effectue des tâches définies par l'application associées à la libération, à la libération ou à la réinitialisation des ressources non gérées. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Effectue les tâches définies par l'application associées à la libération, la remise en état ou la réinitialisation des ressources non gérées. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttributeCollection méthode. Recherche lattribut et renvoie son index de base zéro.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FeatureAttributeCollection. Recherche l'attribut et renvoie son index basé sur zéro."
 type: docs
 weight: 70
 url: /fr/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-Recherche l'attribut et renvoie son index de base zéro.
+Recherche l'attribut et renvoie son indice zéro.
 
 ```csharp
 public int IndexOf(string name)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de l'attribut. |
+| nom | String | Nom de l'attribut. |
 
-### Return_Value
+### Valeur de retour
 
-Index de base zéro de l'attribut dans la collection, s'il est trouvé ; sinon, -1.
+L'index basé sur zéro de l'attribut dans la collection, s'il est trouvé; sinon, –1.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le nom de l'attribut est`null`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttributeCollection](../)
-* espace de noms [Aspose.Gis](../../featureattributecollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

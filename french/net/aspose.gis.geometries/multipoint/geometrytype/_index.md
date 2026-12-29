@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.GeometryType
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiPoint propriété. Obtient le type de la géométrie.
+title: "MultiPoint.GeometryType"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MultiPoint. Obtient le type de la géométrie"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.geometries/multipoint/geometrytype/
@@ -14,15 +14,15 @@ Obtient le type de la géométrie.
 public override GeometryType GeometryType { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le type de la géométrie.
 
-### Voir également
+### Voir aussi
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPoint](../)
-* espace de noms [Aspose.Gis.Geometries](../../multipoint/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ICurve.StartPoint
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ICurve propriété. Renvoie une copie du point de départ de la courbe.
+title: "ICurve.StartPoint"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ICurve propriété. Retourne une copie du point de départ de la courbe"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.geometries/icurve/startpoint/
@@ -20,11 +20,11 @@ public IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | La géométrie est vide. |
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../icurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

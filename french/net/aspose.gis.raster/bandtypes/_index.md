@@ -1,9 +1,9 @@
 ---
-title: Enum BandTypes
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster.BandTypes énumération. Les types dune bande raster.
+title: "Énumération BandTypes"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Énumération Aspose.Gis.Raster.BandTypes. Les types d'une bande raster"
 type: docs
-weight: 1320
+weight: 3760
 url: /fr/net/aspose.gis.raster/bandtypes/
 ---
 ## BandTypes enumeration
@@ -16,24 +16,24 @@ public enum BandTypes
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
-| RawBits | `0` | Type de bande inconnu. Voir[`AsRawBits`](../irastervalues/asrawbits/) pour les valeurs. |
-| Bit | `1` | 1 bit. Il connu sous le nomBoolean . |
-| SByte | `2` | Entier signé 8 bits. Il connu sous le nomSByte . |
-| Byte | `3` | Entier non signé 8 bits. Il connu sous le nomByte . |
-| Short | `4` | Entier signé 16 bits. Il connu sous le nomInt16 . |
-| UShort | `5` | Entier non signé 16 bits. Il connu sous le nomUInt16 . |
-| Integer | `6` | Entier 32 bits. Il connu sous le nomInt32 . |
-| UInteger | `7` | Entier non signé 32 bits. Il connu sous le nomUInt32 . |
-| Long | `8` | Entier 64 bits. Il connu sous le nomInt64 . |
-| ULong | `9` | Entier non signé 64 bits. Il connu sous le nomUInt64 . |
-| Float | `10` | Flottant 64 bits. flotter. Il connu sous le nomSingle . |
-| Double | `11` | Flottant 64 bits. Il connu sous le nomDouble . |
+| RawBits | `0` | Type de bande inconnu. Voir [`AsRawBits`](../irastervalues/asrawbits/) pour les valeurs. |
+| Bit | `1` | 1 bit. Il est connu sous le nom de Boolean. |
+| SByte | `2` | Entier signé de 8 bits. Il est connu sous le nom de SByte. |
+| Byte | `3` | Entier non signé de 8 bits. Il est connu sous le nom de Byte. |
+| Short | `4` | Entier signé de 16 bits. Il est connu sous le nom de Int16. |
+| UShort | `5` | Entier non signé de 16 bits. Il est connu sous le nom de UInt16. |
+| Integer | `6` | Entier de 32 bits. Il est connu sous le nom de Int32. |
+| UInteger | `7` | Entier non signé de 32 bits. Il est connu sous le nom de UInt32. |
+| Long | `8` | Entier de 64 bits. Il est connu sous le nom de Int64. |
+| ULong | `9` | Entier non signé de 64 bits. Il est connu sous le nom de UInt64. |
+| Float | `10` | Flottant de 64 bits. float. Il est connu sous le nom de Single. |
+| Double | `11` | Nombre à virgule flottante de 64 bits. Il est connu sous le nom de Double. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

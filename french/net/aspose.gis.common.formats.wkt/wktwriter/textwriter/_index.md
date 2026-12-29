@@ -1,0 +1,21 @@
+---
+title: "WktWriter.TextWriter"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété WktWriter."
+type: docs
+weight: 30
+url: /fr/net/aspose.gis.common.formats.wkt/wktwriter/textwriter/
+---
+## WktWriter.TextWriter property
+
+```csharp
+public TextWriter TextWriter { get; }
+```
+
+### Voir aussi
+
+* class [WktWriter](../)
+* namespace [Aspose.Gis.Common.Formats.Wkt](../../wktwriter/)
+* assembly [Aspose.GIS](../../../)
+
+

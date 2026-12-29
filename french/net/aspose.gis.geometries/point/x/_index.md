@@ -1,7 +1,7 @@
 ---
-title: Point.X
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Point propriété. Obtient ou définit une valeur pour la coordonnée x.
+title: "Point.X"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Point propriété. Obtient ou définit une valeur pour la coordonnée x"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.geometries/point/x/
@@ -14,10 +14,10 @@ Obtient ou définit une valeur pour la coordonnée x.
 public double X { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Point](../)
-* espace de noms [Aspose.Gis.Geometries](../../point/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

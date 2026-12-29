@@ -1,32 +1,32 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendu lespace de noms fournit des classes pour le rendu des cartes.
+title: "Aspose.Gis.Rendering"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Rendering fournit des classes pour le rendu des cartes."
 type: docs
-weight: 280
+weight: 660
 url: /fr/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Rendu` l'espace de noms fournit des classes pour le rendu des cartes.
+`Aspose.Gis.Rendering` namespace fournit des classes pour le rendu des cartes.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [Map](./map/) | Map est une collection de couches qui peuvent être rendues les unes sur les autres via[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | UN`MapLayer` est une classe de base pour les calques à l'intérieur du[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | Une couche à l'intérieur[`Map`](../aspose.gis.rendering/map/) qui représente une couche raster data. |
+| [Map](./map/) | La carte est une collection de couches qui peuvent être rendues les unes sur les autres via [`Renderer`](../aspose.gis.rendering/renderer/). |
+| [MapLayer](./maplayer/) | Un `MapLayer` est une classe de base pour les couches à l'intérieur du [`Map`](../aspose.gis.rendering/map/). |
+| [RasterMapLayer](./rastermaplayer/) | Une couche à l'intérieur du [`Map`](../aspose.gis.rendering/map/) qui représente des données de couche raster. |
 | [RasterMapResampling](./rastermapresampling/) | Cette classe décrit comment rééchantillonner une couche raster lors du rendu d'une carte. |
-| [Renderer](./renderer/) | Une classe de base pour les rendus. |
-| [Renderers](./renderers/) | Moteurs de rendu pour tous les formats pris en charge. |
-| [VectorMapLayer](./vectormaplayer/) | Une couche à l'intérieur[`Map`](../aspose.gis.rendering/map/) qui représente une couche vectorielle data. |
-## Ouvrages
+| [Renderer](./renderer/) | Une classe de base pour les renderers. |
+| [Renderers](./renderers/) | Renderers pour tous les formats pris en charge. |
+| [VectorMapLayer](./vectormaplayer/) | Une couche à l'intérieur du [`Map`](../aspose.gis.rendering/map/) qui représente des données de couche vectorielle. |
+## Structures
 
-| Structure | La description |
+| Structure | Description |
 | --- | --- |
 | [Measurement](./measurement/) | Un nombre qui indique une mesure de rendu. |
 ## Énumération
 
-| Énumération | La description |
+| Énumération | Description |
 | --- | --- |
 | [CapStyle](./capstyle/) | Spécifie comment les lignes sont rendues à leurs extrémités. |
 | [FillStyle](./fillstyle/) | Spécifie un motif de remplissage. |

@@ -1,7 +1,7 @@
 ---
-title: VerticalDatum.DatumType
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VerticalDatum propriété. Un nombre entier indiquant la méthode qui a été utilisée.
+title: "VerticalDatum.DatumType"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété VerticalDatum. Un nombre entier indiquant la méthode qui a été utilisée"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.spatialreferencing/verticaldatum/datumtype/
@@ -14,10 +14,10 @@ Un nombre entier, indiquant la méthode qui a été utilisée.
 public int DatumType { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [VerticalDatum](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

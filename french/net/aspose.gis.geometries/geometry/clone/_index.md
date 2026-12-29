@@ -1,7 +1,7 @@
 ---
-title: Geometry.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Clone cette instance.
+title: "Geometry.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Clone cette instance"
 type: docs
 weight: 140
 url: /fr/net/aspose.gis.geometries/geometry/clone/
@@ -14,14 +14,14 @@ Clone cette instance.
 public abstract Geometry Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le clone de cette instance
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

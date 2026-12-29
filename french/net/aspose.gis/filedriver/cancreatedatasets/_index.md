@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CanCreateDatasets
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
+title: "FileDriver.CanCreateDatasets"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FileDriver. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/filedriver/cancreatedatasets/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
 public abstract bool CanCreateDatasets { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des ensembles de données ; sinon,`false` .
+`true`, si ce pilote peut créer des ensembles de données ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [FileDriver](../)
-* espace de noms [Aspose.Gis](../../filedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

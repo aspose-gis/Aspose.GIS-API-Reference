@@ -1,7 +1,7 @@
 ---
-title: Identifier.op_Equality
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Identifier méthode. Implémente lopérateur .
+title: "Identifier.op_Equality"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Identifier. Implémente l'opérateur"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.spatialreferencing/identifier/op_equality/
@@ -14,19 +14,19 @@ Implémente l'opérateur ==.
 public static bool operator ==(Identifier a, Identifier b)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| a | Identifier | L'exemple A. |
-| b | Identifier | L'instance B. |
+| a | Identifiant | L'instance A. |
+| b | Identifiant | L'instance B. |
 
-### Return_Value
+### Valeur de retour
 
 Le résultat de l'opérateur.
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../identifier/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

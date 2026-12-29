@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ProjectedSpatialReferenceSystemParameters constructeur. Default_Constructor
+title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur ProjectedSpatialReferenceSystemParameters. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters constructor
 
-Default_Constructor
+Crée une nouvelle instance.
 
 ```csharp
 public ProjectedSpatialReferenceSystemParameters()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

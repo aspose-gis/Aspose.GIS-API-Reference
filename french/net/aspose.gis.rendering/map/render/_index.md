@@ -1,7 +1,7 @@
 ---
-title: Map.Render
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Map méthode. Rend la carte dans un fichier.
+title: "Map.Render"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Map. Rend la carte dans un fichier"
 type: docs
 weight: 140
 url: /fr/net/aspose.gis.rendering/map/render/
@@ -14,17 +14,17 @@ Rend la carte dans un fichier.
 public void Render(string outputPath, Renderer renderer)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| outputPath | String | Chemin d'accès au fichier de sortie. |
-| renderer | Renderer | Moteur de rendu à utiliser. |
+| outputPath | String | Chemin du fichier de sortie. |
+| renderer | Renderer | Renderer à utiliser. |
 
-### Voir également
+### Voir aussi
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -36,25 +36,25 @@ Rend la carte dans un fichier.
 public void Render(AbstractPath outputPath, Renderer renderer)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| outputPath | AbstractPath | Chemin d'accès au fichier de sortie. |
-| renderer | Renderer | Moteur de rendu à utiliser. |
+| outputPath | AbstractPath | Chemin du fichier de sortie. |
+| renderer | Renderer | Renderer à utiliser. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | N'importe quel argument`null`. |
-| IOException | Une erreur d'E/S s'est produite. |
+| ArgumentNullException | Tout argument `null`. |
+| IOException | Une erreur d’E/S s’est produite. |
 | [GisException](../../../aspose.gis/gisexception/) | Une erreur lors du traitement ou de la lecture des données SIG. |
 
-### Voir également
+### Voir aussi
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

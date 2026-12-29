@@ -1,26 +1,26 @@
 ---
-title: Feature.IsValueSet
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Feature méthode. Vérifie si la valeur dattribut est définie dans cette fonctionnalité.
+title: "Feature.IsValueSet"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Feature. Vérifie si la valeur de l'attribut est définie dans cette entité"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-Vérifie si la valeur d'attribut est définie dans cette fonctionnalité.
+Vérifie si la valeur de l'attribut est définie dans cette entité.
 
 ```csharp
 public bool IsValueSet(string attributeName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | attributeName | String | Nom de l'attribut. |
 
-### Return_Value
+### Valeur de retour
 
-`true`si la valeur de l'attribut spécifié est définie ; sinon,`false` .
+`true` si la valeur de l'attribut spécifié est définie ; sinon, `false`.
 
 ### Exceptions
 
@@ -28,12 +28,12 @@ public bool IsValueSet(string attributeName)
 | --- | --- |
 | InvalidOperationException | L'attribut n'est pas verrouillé. |
 | ArgumentException | L'attribut portant ce nom n'existe pas dans cette couche. |
-| ArgumentNullException | Le nom de l'attribut est`null`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../)
-* espace de noms [Aspose.Gis](../../feature/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Unit.Unit
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Unit constructeur. Créer une nouvelle instance.
+title: "Unit.Unit"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur Unit. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/unit/unit/
@@ -14,17 +14,17 @@ Créer une nouvelle instance.
 public Unit(string name, double factor, Identifier identifier = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de l'unité. |
-| factor | Double | Facteur en mètre, s'il s'agit d'une unité de longueur, ou en radian, s'il s'agit d'une unité d'angle. |
-| identifier | Identifier | Identifiant de l'unité. |
+| nom | String | Nom de l'unité. |
+| factor | Double | Facteur vers le mètre, si c'est une unité de longueur, ou vers le radian, si c'est une unité d'angle. |
+| identifiant | Identifiant | Identifiant de l'unité. |
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../unit/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

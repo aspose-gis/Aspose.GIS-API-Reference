@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.op_Equality
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BursaWolfParameters méthode. Implémente lopérateur .
+title: "BursaWolfParameters.op_Equality"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode BursaWolfParameters. Implémente l'opérateur"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/op_equality/
@@ -14,19 +14,19 @@ Implémente l'opérateur ==.
 public static bool operator ==(BursaWolfParameters a, BursaWolfParameters b)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| a | BursaWolfParameters | L'exemple A. |
+| a | BursaWolfParameters | L'instance A. |
 | b | BursaWolfParameters | L'instance B. |
 
-### Return_Value
+### Valeur de retour
 
 Le résultat de l'opérateur.
 
-### Voir également
+### Voir aussi
 
 * class [BursaWolfParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

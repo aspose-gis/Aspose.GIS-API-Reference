@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PointLabelPlacement constructeur. Crée une nouvelle instance.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur PointLabelPlacement. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
@@ -14,11 +14,11 @@ Crée une nouvelle instance.
 public PointLabelPlacement()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PointLabelPlacement](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,20 +30,20 @@ Crée une nouvelle instance.
 public PointLabelPlacement(PointLabelPlacement other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | PointLabelPlacement | L'autre[`PointLabelPlacement`](../) à partir duquel copier des données. |
+| other | PointLabelPlacement | L'autre [`PointLabelPlacement`](../) dont les données seront copiées. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [PointLabelPlacement](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

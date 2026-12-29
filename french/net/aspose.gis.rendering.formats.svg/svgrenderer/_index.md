@@ -1,14 +1,14 @@
 ---
-title: Class SvgRenderer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Formats.Svg.SvgRenderer classe. ARenderer qui rendMap dans le fichier SVG.
+title: "Classe SvgRenderer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Rendering.Formats.Svg.SvgRenderer classe. Un Renderer qui rend Map dans un fichier SVG."
 type: docs
-weight: 1590
+weight: 4040
 url: /fr/net/aspose.gis.rendering.formats.svg/svgrenderer/
 ---
 ## SvgRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) qui rend[`Map`](../../aspose.gis.rendering/map/) dans le fichier SVG.
+Un [`Renderer`](../../aspose.gis.rendering/renderer/) qui rend [`Map`](../../aspose.gis.rendering/map/) dans un fichier SVG.
 
 ```csharp
 public class SvgRenderer : Renderer
@@ -16,15 +16,15 @@ public class SvgRenderer : Renderer
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Rend la carte. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Rend la carte. |
 
-### Voir également
+### Voir aussi
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* espace de noms [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,70 +1,70 @@
 ---
-title: Extent.Intersects
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Détermine si cette étendue croise largument.
+title: "Extent.Intersects"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Détermine si cet extent intersecte l'argument"
 type: docs
 weight: 190
 url: /fr/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Détermine si cette étendue croise l'argument.
+Détermine si cette étendue intersecte l'argument.
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| extent | Extent | Une autre mesure. |
+| étendue | Étendue | Un autre extent. |
 
-### Return_Value
+### Valeur de retour
 
-Valeur, indiquant si cette étendue croise l'argument.
+Valeur, indiquant si cet extent intersecte l'argument.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cette ampleur et l'argument n'est pas`null` et pas égaux les uns aux autres. |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cet extent et de l'argument ne sont tous deux pas `null` et ne sont pas égaux. |
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Détermine si cette étendue croise l'argument.
+Détermine si cette étendue intersecte l'argument.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| geometry | IGeometry | Une géométrie pour tester l'intersection |
+| géométrie | IGeometry | Une géométrie à tester pour l'intersection |
 
-### Return_Value
+### Valeur de retour
 
-Valeur, indiquant si cette étendue croise l'argument.
+Valeur, indiquant si cet extent intersecte l'argument.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cette ampleur et l'argument n'est pas`null` et pas égaux les uns aux autres. |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cet extent et de l'argument ne sont tous deux pas `null` et ne sont pas égaux. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

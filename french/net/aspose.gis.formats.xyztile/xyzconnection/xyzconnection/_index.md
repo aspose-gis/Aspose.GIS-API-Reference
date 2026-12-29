@@ -1,27 +1,27 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: XyzConnection constructeur. Créer une nouvelle instance deXyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur XyzConnection. Créez une nouvelle instance de XyzConnection"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-Créer une nouvelle instance de[`XyzConnection`](../) .
+Créez une nouvelle instance de [`XyzConnection`](../).
 
 ```csharp
 public XyzConnection(string urlTemplate)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| urlTemplate | String | Modèle d'URL du serveur de tuiles. Ce modèle contient des espaces réservés {z}, {x} et {y}. |
+| urlTemplate | String | Modèle d'URL du serveur de tuiles. Ce modèle contient les espaces réservés {z}, {x} et {y}. |
 
-### Voir également
+### Voir aussi
 
 * class [XyzConnection](../)
-* espace de noms [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

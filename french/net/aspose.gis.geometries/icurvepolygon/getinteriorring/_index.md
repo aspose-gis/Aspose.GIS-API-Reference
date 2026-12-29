@@ -1,32 +1,32 @@
 ---
-title: ICurvePolygon.GetInteriorRing
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ICurvePolygon méthode. Obtient lanneau intérieur par son index.
+title: "ICurvePolygon.GetInteriorRing"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ICurvePolygon méthode. Obtient l'anneau intérieur par son indice"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
 ---
 ## ICurvePolygon.GetInteriorRing method
 
-Obtient l'anneau intérieur par son index.
+Obtient l'anneau intérieur par son indice.
 
 ```csharp
 public ICurve GetInteriorRing(int index)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| index | Int32 | L'index. |
+| indice | Int32 | L'indice. |
 
-### Return_Value
+### Valeur de retour
 
-L'anneau intérieur.
+La valeur de l'anneau intérieur
 
-### Voir également
+### Voir aussi
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../icurvepolygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

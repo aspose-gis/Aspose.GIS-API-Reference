@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.YAxis
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeocentricSpatialReferenceSystemParameters propriété. Axe du SRS géocentrique qui décrit la dimension  Y  axe qui pointe vers la gauche ou vers la droite de laxe X sur le plan équatorial. Par défaut laxe avecEast direction.
+title: "GeocentricSpatialReferenceSystemParameters.YAxis"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GeocentricSpatialReferenceSystemParameters. Axe du SRS géocentrique qui décrit l'axe de la dimension Y pointant vers la gauche ou la droite de l'axe X sur le plan équatorial. La valeur par défaut est l'axe avec la direction Est"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/yaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.YAxis property
 
-Axe du SRS géocentrique qui décrit la dimension « Y » (axe qui pointe vers la gauche ou vers la droite de l'axe X sur le plan équatorial). Par défaut, l'axe avecEast direction.
+Axe du SRS géocentrique qui décrit la dimension 'Y' (axe qui pointe à gauche ou à droite de l'axe X sur le plan équatorial). Par défaut, axe orienté vers l'est.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis YAxis { get; set; }
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | La direction de l'axe n'est pasWest ouEast . |
+| ArgumentException | La direction de l'axe n'est pas Ouest ou Est. |
 
-### Voir également
+### Voir aussi
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Dataset.LayersCount
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Dataset propriété. Obtient le nombre de couches dans ce jeu de données.
+title: "Dataset.LayersCount"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Dataset. Obtient le nombre de couches dans cet ensemble de données"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis/dataset/layerscount/
@@ -14,10 +14,10 @@ Obtient le nombre de couches dans ce jeu de données.
 public abstract int LayersCount { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

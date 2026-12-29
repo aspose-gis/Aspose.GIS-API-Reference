@@ -1,7 +1,7 @@
 ---
-title: IGeometry.IsValid
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry propriété. Obtient une valeur indiquant si cette instance est valide.
+title: "IGeometry.IsValid"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IGeometry. Obtient une valeur indiquant si cette instance est valide"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.geometries/igeometry/isvalid/
@@ -14,10 +14,10 @@ Obtient une valeur indiquant si cette instance est valide.
 public bool IsValid { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

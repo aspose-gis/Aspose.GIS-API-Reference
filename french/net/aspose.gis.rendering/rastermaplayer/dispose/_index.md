@@ -1,23 +1,23 @@
 ---
-title: RasterMapLayer.Dispose
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterMapLayer méthode. Dispose des ressources.
+title: "RasterMapLayer.Dispose"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterMapLayer. Libère les ressources"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.rendering/rastermaplayer/dispose/
 ---
 ## RasterMapLayer.Dispose method
 
-Dispose des ressources.
+Libère les ressources.
 
 ```csharp
 public override void Dispose()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../rastermaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum HorizontalAnchor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor énumération. Spécifie le côté à aligner horizontalement.
+title: "Énumération HorizontalAnchor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Énumération Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor. Spécifie le côté à aligner horizontalement"
 type: docs
-weight: 1820
+weight: 4270
 url: /fr/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
@@ -16,15 +16,15 @@ public enum HorizontalAnchor
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
 | Center | `0` | Spécifie que les centres seront alignés. |
-| Left | `1` | Spécifie que les côtés gauches seront alignés. |
-| Right | `2` | Spécifie que les côtés droits seront alignés. |
+| Left | `1` | Spécifie que les côtés gauche seront alignés. |
+| Right | `2` | Spécifie que les côtés droit seront alignés. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

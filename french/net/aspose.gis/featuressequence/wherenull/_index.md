@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeaturesSequence méthode. Sélectionne les entités avec un attribut égal à null.
+title: "FeaturesSequence.WhereNull"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FeaturesSequence. Sélectionne les entités dont l'attribut est égal à null"
 type: docs
-weight: 130
+weight: 140
 url: /fr/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-Sélectionne les entités avec un attribut égal à null.
+Sélectionne les features dont l'attribut est nul.
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| attributeName | String | Attribut par lequel filtrer. |
+| attributeName | String | Attribut à filtrer. |
 
-### Return_Value
+### Valeur de retour
 
-Entités avec une valeur d'attribut égale à null.
+Entités dont la valeur d'attribut est égale à null.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | Aucun attribut avec un tel nom n'existe dans cette séquence de caractéristiques. |
+| ArgumentException | Aucun attribut de ce nom n'existe dans cette séquence d'entités. |
 
-### Voir également
+### Voir aussi
 
 * class [FeaturesSequence](../)
-* espace de noms [Aspose.Gis](../../featuressequence/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,35 +1,35 @@
 ---
-title: IRasterValues.Item
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IRasterValues propriété. Obtient la valeur de la bande sous forme dedouble tapez.
+title: "IRasterValues.Item"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IRasterValues. Obtient la valeur de la bande sous forme de type double"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-Obtient la valeur de la bande sous forme de`double` tapez.
+Obtient la valeur de la bande en tant que type `double`.
 
 ```csharp
 public double this[int bandIndex] { get; }
 ```
 
-| Paramètre | La description |
+| Paramètre | Description |
 | --- | --- |
-| bandIndex | L'indice de la bande. La numérotation commence à 0. |
+| bandIndex | L'index de la bande. Le comptage commence à 0. |
 
-### Return_Value
+### Valeur de retour
 
 Les valeurs converties.
 
-### Remarques
+## Remarques
 
-Si le type de bande estRawBits envisager d'utiliser[`AsRawBits`](../asrawbits/) méthode pour éviter les exceptions.
+Si le type de bande est RawBits, envisagez d'utiliser la méthode [`AsRawBits`](../asrawbits/) pour éviter les exceptions.
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterValues](../)
-* espace de noms [Aspose.Gis.Raster](../../irastervalues/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

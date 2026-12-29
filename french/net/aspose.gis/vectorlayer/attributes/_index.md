@@ -1,28 +1,28 @@
 ---
-title: VectorLayer.Attributes
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer propriété. Obtient la collection dattributs personnalisés pour les fonctionnalités de ceVectorLayer .
+title: "VectorLayer.Attributes"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété VectorLayer. Obtient la collection d'attributs personnalisés pour les entités de ce VectorLayer"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-Obtient la collection d'attributs personnalisés pour les fonctionnalités de ce[`VectorLayer`](../) .
+Obtient la collection d'attributs personnalisés pour les entités de ce [`VectorLayer`](../).
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 La collection d'attributs.
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

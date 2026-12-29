@@ -1,40 +1,40 @@
 ---
-title: SqlServerDriver.OpenDataset
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SqlServerDriver méthode. Ouvre le jeu de données.
+title: "SqlServerDriver.OpenDataset"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SqlServerDriver. Ouvre l'ensemble de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
 ---
 ## SqlServerDriver.OpenDataset method
 
-Ouvre le jeu de données.
+Ouvre l'ensemble de données.
 
 ```csharp
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| connection | IDbConnection | Connexion ouverte à la base de données. |
+| connexion | IDbConnection | Connexion ouverte à la base de données. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`Dataset`](../../../aspose.gis/dataset/).
+Une instance de [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | La connexion est`null`. |
+| ArgumentNullException | La connexion est `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Erreur lors de la lecture de l'ensemble de données. |
-| IOException | Une erreur d'E/S s'est produite. |
+| IOException | Une erreur d’E/S s’est produite. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [SqlServerDriver](../)
-* espace de noms [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

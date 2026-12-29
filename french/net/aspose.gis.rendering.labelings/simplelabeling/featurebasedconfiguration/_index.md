@@ -1,28 +1,28 @@
 ---
-title: SimpleLabeling.FeatureBasedConfiguration
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling propriété. Un rappel utilisé pour configurer cet étiquetage avant de gérer une fonctionnalité.
+title: "SimpleLabeling.FeatureBasedConfiguration"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleLabeling. Un rappel utilisé pour configurer ce libellage avant le traitement d'une entité"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/featurebasedconfiguration/
 ---
 ## SimpleLabeling.FeatureBasedConfiguration property
 
-Un rappel utilisé pour configurer cet étiquetage avant de gérer une fonctionnalité.
+Un rappel utilisé pour configurer cet étiquetage avant le traitement d'une entité.
 
 ```csharp
 public Action<Feature, SimpleLabeling> FeatureBasedConfiguration { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-Ce rappel est invoqué avant d'étiqueter chaque fonctionnalité. Il accepte une fonctionnalité qui est sur le point d'être étiquetée et un clone de cet étiquetage. En modifiant les propriétés du clone, il est possible de mettre à jour le comportement de l'étiquetage en fonction des attributs de l'entité.
+Ce rappel est invoqué avant l'étiquetage de chaque entité. Il accepte une entité qui est sur le point d'être étiquetée ainsi qu'un clone de cet étiquetage. En modifiant les propriétés du clone, il est possible de mettre à jour le comportement de l'étiquetage en fonction des attributs de l'entité.
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

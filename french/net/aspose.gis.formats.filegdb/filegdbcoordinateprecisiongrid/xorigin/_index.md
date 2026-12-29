@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.XOrigin
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileGdbCoordinatePrecisionGrid propriété. Obtient ou définit lorigine de la coordonnée X. Si réglé surnull la valeur par défaut est utilisée.
+title: "FileGdbCoordinatePrecisionGrid.XOrigin"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FileGdbCoordinatePrecisionGrid. Obtient ou définit l'origine de la coordonnée X. Si elle est définie sur null, la valeur par défaut est utilisée"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.XOrigin property
 
-Obtient ou définit l'origine de la coordonnée X. Si réglé sur`null` la valeur par défaut est utilisée.
+Obtient ou définit l'origine de la coordonnée X. Si elle est définie sur `null`, la valeur par défaut est utilisée.
 
 ```csharp
 public double? XOrigin { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-La valeur par défaut est -400 pour[`VectorLayer`](../../../aspose.gis/vectorlayer/)avec géographique[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) et -2147483647 pour[`VectorLayer`](../../../aspose.gis/vectorlayer/) avec projection[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+La valeur par défaut est -400 pour [`VectorLayer`](../../../aspose.gis/vectorlayer/) avec le système de référence spatiale géographique [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) et -2147483647 pour [`VectorLayer`](../../../aspose.gis/vectorlayer/) avec le système de référence spatiale projeté [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/).
 
-### Voir également
+### Voir aussi
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* espace de noms [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

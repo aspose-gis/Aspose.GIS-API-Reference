@@ -1,7 +1,7 @@
 ---
-title: Identifier.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Identifier méthode. Détermine si lobjet spécifié est égal à lobjet actuel.
+title: "Identifier.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Identifier. Détermine si l'objet spécifié est égal à l'objet actuel"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.spatialreferencing/identifier/equals/
@@ -14,42 +14,42 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'objet actuel. |
+| obj | Objet | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../identifier/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(Identifier) {#equals}
 
-Indique si l'objet courant est égal à un autre objet du même type.
+Indique si l'objet actuel est égal à un autre objet du même type.
 
 ```csharp
 public bool Equals(Identifier other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | Identifier | Un objet à comparer avec cet objet. |
+| autre | Identifiant | Un objet à comparer avec cet objet. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet courant est égal à*other* paramètre; sinon, faux.
+true si l'objet actuel est égal au paramètre *other* ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../identifier/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

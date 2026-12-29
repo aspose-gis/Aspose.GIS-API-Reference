@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.Height
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: WarpOptions propriété. Spécifie la hauteur du raster en sortie en pixels et en colonnes. Si la valeur est définie sur 0 la hauteur est automatiquement calculée. La valeur par défaut est 0.
+title: "WarpOptions.Height"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété WarpOptions. Spécifie la hauteur du raster de sortie en pixels et colonnes. Si la valeur est définie à 0, la hauteur est calculée automatiquement. La valeur par défaut est 0."
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.raster/warpoptions/height/
 ---
 ## WarpOptions.Height property
 
-Spécifie la hauteur du raster en sortie en pixels et en colonnes. Si la valeur est définie sur 0, la hauteur est automatiquement calculée. La valeur par défaut est "0".
+Spécifie la hauteur raster de sortie en pixels et colonnes. Si la valeur est définie à 0, la hauteur est calculée automatiquement. La valeur par défaut est "0".
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-Si la hauteur est définie sur 0, la valeur sera prise à partir de la hauteur d'origine ou calculée à partir de[`CellHeight`](../cellheight/) . Notez que`Height` ne peut pas être utilisé avec[`CellHeight`](../cellheight/) .
+Si la hauteur est définie à 0, la valeur sera prise à partir de la hauteur originale ou calculée à partir de [`CellHeight`](../cellheight/). Notez que le `Height` ne peut pas être utilisé avec [`CellHeight`](../cellheight/).
 
-### Voir également
+### Voir aussi
 
 * class [WarpOptions](../)
-* espace de noms [Aspose.Gis.Raster](../../warpoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

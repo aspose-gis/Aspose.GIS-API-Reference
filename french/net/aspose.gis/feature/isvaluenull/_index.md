@@ -1,26 +1,26 @@
 ---
-title: Feature.IsValueNull
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Feature méthode. Détermine si lattribut spécifié a été explicitement défini surnul valeur.
+title: "Feature.IsValueNull"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Feature. Détermine si l'attribut spécifié a été explicitement défini sur une valeur nulle"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis/feature/isvaluenull/
 ---
 ## Feature.IsValueNull method
 
-Détermine si l'attribut spécifié a été explicitement défini sur`nul` valeur.
+Détermine si l'attribut spécifié a été explicitement défini sur la valeur `null`.
 
 ```csharp
 public bool IsValueNull(string attributeName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | attributeName | String | Nom de l'attribut. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si la valeur de l'attribut est`nul` ; sinon,`false` .
+`true` si la valeur de l'attribut est `null` ; sinon, `false`.
 
 ### Exceptions
 
@@ -28,12 +28,12 @@ public bool IsValueNull(string attributeName)
 | --- | --- |
 | InvalidOperationException | L'attribut n'est pas verrouillé. |
 | ArgumentException | L'attribut portant ce nom n'existe pas dans cette couche. |
-| ArgumentNullException | Le nom de l'attribut est`nul`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../)
-* espace de noms [Aspose.Gis](../../feature/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

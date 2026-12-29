@@ -1,7 +1,7 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry propriété. Obtient une valeur indiquant si cette instance est vide représente lensemble de points vide.
+title: "IGeometry.IsEmpty"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IGeometry. Obtient une valeur indiquant si cette instance est vide, ce qui représente l'ensemble de points vide"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.geometries/igeometry/isempty/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette instance est vide (représente l'ensemble 
 public bool IsEmpty { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance est vide ; sinon,`false` .
+`true` si cette instance est vide ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

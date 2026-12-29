@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.SkewY
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterCellSize propriété. Obtient ou définit le composant y de la largeur en pixels yskew.
+title: "RasterCellSize.SkewY"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterCellSize. Obtient ou définit le composant y de la largeur du pixel yskew"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.raster/rastercellsize/skewy/
 ---
 ## RasterCellSize.SkewY property
 
-Obtient ou définit le composant y de la largeur en pixels (y-skew).
+Obtient ou définit le composant y de la largeur du pixel (y-skew).
 
 ```csharp
 public double SkewY { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterCellSize](../)
-* espace de noms [Aspose.Gis.Raster](../../rastercellsize/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

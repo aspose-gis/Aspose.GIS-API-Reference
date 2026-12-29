@@ -1,7 +1,7 @@
 ---
-title: Geometry.Disjoint
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Détermine si cette géométrie est disjointe dune géométrie spécifiée.
+title: "Geometry.Disjoint"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Détermine si cette géométrie est disjointe d'une géométrie spécifiée."
 type: docs
 weight: 190
 url: /fr/net/aspose.gis.geometries/geometry/disjoint/
@@ -14,36 +14,38 @@ Détermine si cette géométrie est disjointe d'une géométrie spécifiée.
 public bool Disjoint(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie. |
+| autre | IGeometry | Une géométrie. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si cette géométrie est "spatialement disjointe" d'une autre géométrie.`false` sinon.
+`true` si cette géométrie "spatialement disjointe" d'une autre géométrie. `false` sinon.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries n'est pas équivalent. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Remarques
+## Remarques
 
-Cette méthode teste si les géométries sont disjointes en termes de matrice d'intersection DE-9IM. Fondamentalement, elle teste que deux géométries n'ont pas de points communs. Cette méthode équivaut à : Voir OpenGIS Simple Features Specification pour plus de détails sur DE-9IM.
+Cette méthode teste si des géométries sont disjointes selon la matrice d'intersection DE-9IM. En gros, elle teste que deux géométries n'ont aucun point commun. Cette méthode est équivalente à :
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
-### Voir également
+Voir la spécification OpenGIS Simple Features pour plus de détails sur le DE-9IM.
+
+### Voir aussi
 
 * method [Intersects](../../igeometry/intersects/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

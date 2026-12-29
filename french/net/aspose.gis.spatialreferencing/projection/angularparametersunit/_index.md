@@ -1,7 +1,7 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Projection propriété. Unité utilisée pour les paramètres angulaires.
+title: "Projection.AngularParametersUnit"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Projection. Unité utilisée pour les paramètres angulaires"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
@@ -14,11 +14,11 @@ Unité utilisée pour les paramètres angulaires.
 public Unit AngularParametersUnit { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

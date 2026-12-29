@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Clone cette instance.
+title: "IGeometry.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Clone cette instance"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis.geometries/igeometry/clone/
@@ -14,15 +14,15 @@ Clone cette instance.
 public Geometry Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le clone de cette instance
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

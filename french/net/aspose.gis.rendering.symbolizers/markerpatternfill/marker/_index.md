@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.Marker
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MarkerPatternFill propriété. Spécifie le symboliseur de marqueur pour le remplissage.
+title: "MarkerPatternFill.Marker"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MarkerPatternFill. Spécifie le symboliseur de marqueur pour le remplissage."
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.rendering.symbolizers/markerpatternfill/marker/
@@ -14,11 +14,11 @@ Spécifie le symboliseur de marqueur pour le remplissage.
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerPatternFill](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

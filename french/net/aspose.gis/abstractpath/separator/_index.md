@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: AbstractPath propriété. Obtient un caractère de séparation utilisé pour séparer les niveaux de répertoire duLocation chaîne.
+title: "AbstractPath.Separator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété AbstractPath. Obtient un caractère séparateur utilisé pour séparer les niveaux de répertoires de la chaîne Location."
 type: docs
 weight: 40
 url: /fr/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-Obtient un caractère de séparation utilisé pour séparer les niveaux de répertoire du[`Location`](../location/) chaîne.
+Obtient un caractère séparateur utilisé pour séparer les niveaux de répertoires de la chaîne [`Location`](../location/).
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-Un caractère de séparation utilisé pour séparer les niveaux de répertoire du[`Location`](../location/) chaîne.
+Un caractère séparateur utilisé pour séparer les niveaux de répertoires de la chaîne [`Location`](../location/).
 
-### Remarques
+## Remarques
 
-Habituellement, cela équivaut à un '/' ou à une barre oblique inverse '\\'.
+Habituellement, cela correspond à la barre oblique '/' ou à la barre oblique inverse '\\\\'.
 
-### Voir également
+### Voir aussi
 
 * class [AbstractPath](../)
-* espace de noms [Aspose.Gis](../../abstractpath/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

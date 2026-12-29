@@ -1,39 +1,39 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: XyzTilesDriver méthode. Ouvre le jeu de tuiles.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode XyzTilesDriver. Ouvre l'ensemble de tuiles"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
 ---
 ## XyzTilesDriver.OpenLayer method
 
-Ouvre le jeu de tuiles.
+Ouvre l'ensemble de tuiles.
 
 ```csharp
 public XyzTiles OpenLayer(XyzConnection connection)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| connection | XyzConnection | Une connexion pour le format XyzTiles. |
+| connexion | XyzConnection | Une connexion pour le format XyzTiles. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`XyzTiles`](../../xyztiles/).
+Une instance de [`XyzTiles`](../../xyztiles/).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | La connexion est`null`. |
+| ArgumentNullException | La connexion est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* espace de noms [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

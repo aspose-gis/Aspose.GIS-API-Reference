@@ -1,7 +1,7 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoGenerator méthode. Crée un tableau de points appartenant à la zone spécifiée.
+title: "GeoGenerator.ProducePoints"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeoGenerator. Crée un tableau de points appartenant à la zone spécifiée"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geotools/geogenerator/producepoints/
@@ -14,29 +14,29 @@ Crée un tableau de points appartenant à la zone spécifiée.
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| rect | Extent | Zone spécifiée (voir[`Étendue`](../../../aspose.gis/extent/)). |
-| options | PointGeneratorOptions | Options de création de points (voir[`Options du générateur de points`](../../pointgeneratoroptions/)). |
+| rect | Extent | Zone spécifiée (voir [`Extent`](../../../aspose.gis/extent/)). |
+| options | PointGeneratorOptions | Options de création de points (voir [`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
 
-### Return_Value
+### Valeur de retour
 
-Tableau de points (voir énumération des[`IGéométrie`](../../../aspose.gis.geometries/igeometry/)).
+Tableau de points (voir l'énumération de [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentOutOfRangeException | Le nombre de points doit être supérieur à un. |
-| NullReferenceException | L'étendue doit avoir une valeur (et non NULL). |
+| NullReferenceException | L'étendue doit avoir une valeur (ne doit pas être NULL). |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* espace de noms [Aspose.Gis.GeoTools](../../geogenerator/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

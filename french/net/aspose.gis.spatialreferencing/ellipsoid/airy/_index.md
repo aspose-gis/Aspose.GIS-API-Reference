@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Airy
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Ellipsoid propriété. Ellipsoïde aérien.
+title: "Ellipsoid.Airy"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Ellipsoid. Ellipsoïde Airy"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.spatialreferencing/ellipsoid/airy/
 ---
 ## Ellipsoid.Airy property
 
-Ellipsoïde aérien.
+Ellipsoïde Airy.
 
 ```csharp
 public static Ellipsoid Airy { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Ellipsoid](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

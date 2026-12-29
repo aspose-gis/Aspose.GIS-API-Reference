@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.ZAxis
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeocentricSpatialReferenceSystemParameters propriété. Axe du SRS géocentrique qui décrit la dimension  Z  axe qui pointe vers le pôle nord ou sud. Par défaut laxe avecNorth direction.
+title: "GeocentricSpatialReferenceSystemParameters.ZAxis"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GeocentricSpatialReferenceSystemParameters. Axe du SRS géocentrique qui décrit l'axe de la dimension Z pointant vers le pôle nord ou sud. La valeur par défaut est l'axe avec la direction Nord"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/zaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.ZAxis property
 
-Axe du SRS géocentrique qui décrit la dimension « Z » (axe qui pointe vers le pôle nord ou sud). Par défaut, l'axe avecNorth direction.
+Axe du SRS géocentrique qui décrit la dimension 'Z' (axe qui pointe vers le pôle nord ou sud). Par défaut, axe orienté vers le nord.
 
 ```csharp
 public Axis ZAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis ZAxis { get; set; }
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | La direction de l'axe n'est pasNorth ouSouth . |
+| ArgumentException | La direction de l'axe n'est pas Nord ou Sud. |
 
-### Voir également
+### Voir aussi
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

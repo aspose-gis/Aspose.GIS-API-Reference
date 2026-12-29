@@ -1,27 +1,27 @@
 ---
-title: IGeometry.GetArea
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Calcule laire de cette géométrie.
+title: "IGeometry.GetArea"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Calcule l'aire de cette géométrie"
 type: docs
 weight: 190
 url: /fr/net/aspose.gis.geometries/igeometry/getarea/
 ---
 ## IGeometry.GetArea method
 
-Calcule l'aire de cette géométrie.
+Calcule la surface de cette géométrie.
 
 ```csharp
 public double GetArea()
 ```
 
-### Return_Value
+### Valeur de retour
 
-L'aire de cette géométrie. Somme des aires des éléments de cette géométrie si cette géométrie est une[`GeometryCollection`](../../geometrycollection/) .
+La surface de cette géométrie. Somme des surfaces des éléments de cette géométrie si cette géométrie est une [`GeometryCollection`](../../geometrycollection/).
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

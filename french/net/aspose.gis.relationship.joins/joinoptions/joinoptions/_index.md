@@ -1,7 +1,7 @@
 ---
-title: JoinOptions.JoinOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: JoinOptions constructeur. Créer une nouvelle instance.
+title: "JoinOptions.JoinOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur JoinOptions. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
@@ -14,10 +14,10 @@ Créer une nouvelle instance.
 public JoinOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [JoinOptions](../)
-* espace de noms [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.GetEnumerator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeometryCollection méthode. Retourne un énumérateur qui parcourt la collection.
+title: "GeometryCollection.GetEnumerator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeometryCollection. Retourne un énumérateur qui parcourt la collection"
 type: docs
 weight: 150
 url: /fr/net/aspose.gis.geometries/geometrycollection/getenumerator/
 ---
 ## GeometryCollection.GetEnumerator method
 
-Retourne un énumérateur qui parcourt la collection.
+Renvoie un énumérateur qui parcourt la collection.
 
 ```csharp
 public IEnumerator<IGeometry> GetEnumerator()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Un énumérateur qui peut être utilisé pour parcourir la collection.
+Un itérateur qui peut être utilisé pour parcourir la collection.
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometrycollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

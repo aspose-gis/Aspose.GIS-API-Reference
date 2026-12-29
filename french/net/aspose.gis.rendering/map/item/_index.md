@@ -1,7 +1,7 @@
 ---
-title: Map.Item
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Map propriété. Obtient la couche à lindex spécifié.
+title: "Map.Item"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Map. Obtient la couche à l'index spécifié"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.rendering/map/item/
@@ -14,11 +14,11 @@ Obtient la couche à l'index spécifié.
 public MapLayer this[int index] { get; }
 ```
 
-| Paramètre | La description |
+| Paramètre | Description |
 | --- | --- |
-| index | L'indice de la couche à obtenir. |
+| indice | L'index de la couche à obtenir. |
 
-### Return_Value
+### Valeur de retour
 
 La couche à l'index spécifié.
 
@@ -26,13 +26,13 @@ La couche à l'index spécifié.
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException | L'index est hors plage. |
+| ArgumentOutOfRangeException | L'indice est hors limites. |
 
-### Voir également
+### Voir aussi
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

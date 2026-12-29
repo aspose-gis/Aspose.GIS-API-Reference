@@ -1,44 +1,44 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoGenerator méthode. Crée un tableau détoiles toutes dans une étendue donnée.
+title: "GeoGenerator.ProduceStars"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeoGenerator. Crée un tableau d'étoiles, toutes situées dans une étendue donnée"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Crée un tableau d'étoiles, toutes dans une étendue donnée.
+Crée un tableau d'étoiles, toutes situées dans une étendue donnée.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| rect | Extent | Zone spécifiée (voir[`Étendue`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Options de création de polygones (voir[`StarGeneratorOptions`](../../stargeneratoroptions/)) |
+| rect | Extent | Zone spécifiée (voir [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Options de création de polygone (voir [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
-### Return_Value
+### Valeur de retour
 
-Réseau d'étoiles (voir énumération des[`IPolygone`](../../../aspose.gis.geometries/ipolygon/))
+Tableau d'étoiles (voir l'énumération de [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentOutOfRangeException | Le nombre d'étoiles doit être supérieur à un. |
-| NullReferenceException | L'étendue doit avoir une valeur (et non NULL) |
-| ArgumentException | Les longueurs minimale et maximale doivent être inégales et supérieures à 3 |
-| ArgumentException | La longueur maximale doit être supérieure à la longueur minimale |
+| NullReferenceException | Extent doit avoir une valeur (ne doit pas être NULL) |
+| ArgumentException | Les longueurs minimale et maximale doivent être différentes et supérieures à 3 |
+| ArgumentException | La longueur maximale doit être supérieure à la minimale |
 
-### Voir également
+### Voir aussi
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* espace de noms [Aspose.Gis.GeoTools](../../geogenerator/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

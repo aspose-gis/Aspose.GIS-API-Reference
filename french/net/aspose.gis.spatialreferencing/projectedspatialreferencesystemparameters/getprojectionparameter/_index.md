@@ -1,7 +1,7 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ProjectedSpatialReferenceSystemParameters méthode. Obtient le paramètre de projection avec le nom spécifié.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode ProjectedSpatialReferenceSystemParameters. Obtient le paramètre de projection avec le nom spécifié"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
@@ -14,11 +14,11 @@ Obtient le paramètre de projection avec le nom spécifié.
 public double GetProjectionParameter(string parameterName)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | parameterName | String | Nom du paramètre. |
 
-### Return_Value
+### Valeur de retour
 
 Valeur du paramètre de projection.
 
@@ -27,12 +27,12 @@ Valeur du paramètre de projection.
 | exception | condition |
 | --- | --- |
 | ArgumentNullException | Le nom du paramètre est nul. |
-| InvalidOperationException | Le paramètre portant ce nom n'est pas défini. |
+| InvalidOperationException | Le paramètre avec ce nom n'est pas défini. |
 
-### Voir également
+### Voir aussi
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 
