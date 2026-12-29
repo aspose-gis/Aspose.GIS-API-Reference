@@ -1,14 +1,14 @@
 ---
-title: KmlListStyle.ItemIcons
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlListStyle ιδιοκτησία. Εικονίδιο που χρησιμοποιείται στην προβολή λίστας που αντικατοπτρίζει την κατάσταση ανάκτησης φακέλου ή συνδέσμου. Η προεπιλεγμένη τιμή είναιnull σημαίνει ότι τα εικονίδια δεν είναι κανένα.
+title: "KmlListStyle.ItemIcons"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlListStyle. Εικονίδιο που χρησιμοποιείται στην προβολή Λίστας και αντικατοπτρίζει την κατάσταση ενός Φακέλου ή της λήψης Συνδέσμου. Η προεπιλεγμένη τιμή είναι null, που σημαίνει ότι δεν υπάρχουν εικονίδια"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.kml.styles/kmlliststyle/itemicons/
 ---
 ## KmlListStyle.ItemIcons property
 
-Εικονίδιο που χρησιμοποιείται στην προβολή λίστας που αντικατοπτρίζει την κατάσταση ανάκτησης φακέλου ή συνδέσμου. Η προεπιλεγμένη τιμή είναι`null` σημαίνει ότι τα εικονίδια δεν είναι κανένα.
+Εικονίδιο που χρησιμοποιείται στην προβολή λίστας και αντικατοπτρίζει την κατάσταση ενός Folder ή Link fetch. Η προεπιλεγμένη τιμή είναι `null` σημαίνει ότι δεν υπάρχουν εικονίδια.
 
 ```csharp
 public IReadOnlyList<KmlItemIcon> ItemIcons { get; set; }
@@ -18,7 +18,7 @@ public IReadOnlyList<KmlItemIcon> ItemIcons { get; set; }
 
 * class [KmlItemIcon](../../kmlitemicon/)
 * class [KmlListStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

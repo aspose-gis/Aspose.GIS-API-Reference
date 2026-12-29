@@ -1,7 +1,7 @@
 ---
-title: RasterDriver.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterDriver μέθοδος. Ανοίγει το επίπεδο για ανάγνωση.
+title: "RasterDriver.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "RasterDriver μέθοδος. Ανοίγει το στρώμα για ανάγνωση"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/rasterdriver/openlayer/
@@ -16,21 +16,21 @@ public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | RasterDriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | RasterDriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει επίπεδα ράστερ (βλ[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει επίπεδα raster (δείτε [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Δείτε επίσης
 
@@ -38,8 +38,8 @@ public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../rasterdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,26 +53,26 @@ public RasterLayer OpenLayer(string path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει επίπεδα ράστερ (βλ[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει επίπεδα raster (δείτε [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../rasterdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -86,27 +86,27 @@ public RasterLayer OpenLayer(AbstractPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει επίπεδα ράστερ (βλ[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει επίπεδα raster (δείτε [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../rasterdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,28 +120,28 @@ public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | RasterDriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | RasterDriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει επίπεδα ράστερ (βλ[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει επίπεδα raster (δείτε [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../rasterdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

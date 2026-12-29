@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Ellipsoid μέθοδος. Προσδιορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα. Αν το ελλειψοειδές Α είναι ισοδύναμο με το ελλειψοειδές Β τότε έχουν τον ίδιο ημιμείζονα άξονα και αντίστροφη ισοπέδωση.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Ellipsoid. Καθορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα. Εάν το ελλειψοειδές A είναι ισοδύναμο με το ελλειψοειδές B, τότε έχουν τον ίδιο ημιάξονα και αντίστροφη επίπεδωση"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-Προσδιορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα. Αν το ελλειψοειδές Α είναι ισοδύναμο με το ελλειψοειδές Β, τότε έχουν τον ίδιο ημιμείζονα άξονα και αντίστροφη ισοπέδωση.
+Καθορίζει εάν δύο έλλειψη είναι ισοδύναμα. Εάν το έλλειψο A είναι ισοδύναμο με το έλλειψο B, τότε έχουν τον ίδιο ημι-μεγάλο άξονα και την ίδια αντίστροφη επίπεδωση.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
@@ -19,21 +19,21 @@ public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 | ellipsoid1 | Ellipsoid | Πρώτο ελλειψοειδές. |
 | ellipsoid2 | Ellipsoid | Δεύτερο ελλειψοειδές. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-τιμή bool, που υποδεικνύει εάν δύο ελλειψοειδή είναι ισοδύναμα.
+Τιμή bool, που υποδεικνύει εάν δύο ελλειψοειδή είναι ισοδύναμα.
 
 ### Δείτε επίσης
 
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-Προσδιορίζει εάν δύο ελλειψοειδή είναι ισοδύναμα. Αν το ελλειψοειδές Α είναι ισοδύναμο με το ελλειψοειδές Β, τότε έχουν τον ίδιο ημιμείζονα άξονα και αντίστροφη ισοπέδωση.
+Καθορίζει εάν δύο έλλειψη είναι ισοδύναμα. Εάν το έλλειψο A είναι ισοδύναμο με το έλλειψο B, τότε έχουν τον ίδιο ημι-μεγάλο άξονα και την ίδια αντίστροφη επίπεδωση.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
@@ -41,16 +41,16 @@ public bool IsEquivalent(Ellipsoid other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | Ellipsoid | Άλλο ελλειψοειδές. |
+| άλλο | Ellipsoid | Άλλο ελλειψοειδές. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-τιμή bool, που υποδεικνύει εάν δύο ελλειψοειδή είναι ισοδύναμα.
+Τιμή bool, που υποδεικνύει εάν δύο ελλειψοειδή είναι ισοδύναμα.
 
 ### Δείτε επίσης
 
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

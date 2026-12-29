@@ -1,14 +1,14 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlBalloonStyle ιδιοκτησία. Ελέγχει εάν το μπαλόνι εμφανίζεται ή κρύβεται. Η προεπιλεγμένη τιμή είναιShow
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlBalloonStyle. Ελέγχει αν η φούσκα εμφανίζεται ή κρύβεται. Η προεπιλεγμένη τιμή είναι Show"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-Ελέγχει εάν το μπαλόνι εμφανίζεται ή κρύβεται. Η προεπιλεγμένη τιμή είναιShow
+Ελέγχει αν το μπαλόνι εμφανίζεται ή κρύβεται. Η προεπιλεγμένη τιμή είναι Show
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
@@ -18,7 +18,7 @@ public KmlDisplayModes DisplayMode { get; set; }
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

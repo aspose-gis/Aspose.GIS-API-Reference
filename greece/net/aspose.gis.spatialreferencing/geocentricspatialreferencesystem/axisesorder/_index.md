@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.AxisesOrder
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeocentricSpatialReferenceSystem ιδιοκτησία. Σειρά αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λάθος κατευθύνσεις αξόνωνInvalid επιστρέφεται.
+title: "GeocentricSpatialReferenceSystem.AxisesOrder"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeocentricSpatialReferenceSystem ιδιότητα. Σειρά των αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λανθασμένες κατευθύνσεις αξόνων, επιστρέφεται Invalid"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystem.AxisesOrder property
 
-Σειρά αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λάθος κατευθύνσεις αξόνων,Invalid επιστρέφεται.
+Σειρά των αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λανθασμένες κατευθύνσεις αξόνων, επιστρέφεται Invalid.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; }
@@ -18,7 +18,7 @@ public GeocentricAxisesOrder AxisesOrder { get; }
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

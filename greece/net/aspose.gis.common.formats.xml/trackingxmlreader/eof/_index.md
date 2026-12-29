@@ -1,0 +1,21 @@
+---
+title: "TrackingXmlReader.EOF"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "TrackingXmlReader ιδιότητα."
+type: docs
+weight: 50
+url: /el/net/aspose.gis.common.formats.xml/trackingxmlreader/eof/
+---
+## TrackingXmlReader.EOF property
+
+```csharp
+public override bool EOF { get; }
+```
+
+### Δείτε επίσης
+
+* class [TrackingXmlReader](../)
+* namespace [Aspose.Gis.Common.Formats.Xml](../../trackingxmlreader/)
+* assembly [Aspose.GIS](../../../)
+
+

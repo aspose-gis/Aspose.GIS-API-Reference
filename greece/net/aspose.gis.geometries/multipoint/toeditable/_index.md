@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiPoint μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "MultiPoint.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος MultiPoint. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geometries/multipoint/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/multipoint/toeditable/
 public MultiPoint ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [MultiPoint](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multipoint/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

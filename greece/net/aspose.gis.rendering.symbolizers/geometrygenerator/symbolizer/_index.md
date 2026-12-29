@@ -1,14 +1,14 @@
 ---
-title: GeometryGenerator.Symbolizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryGenerator ιδιοκτησία. Καθορίζει έναν συμβολοποιητή που θα εφαρμοστεί στην τροποποιημένη γεωμετρία. Η προεπιλογή είναιNullVectorSymbolizer .
+title: "GeometryGenerator.Symbolizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeometryGenerator. Καθορίζει έναν συμβολιστή που θα εφαρμοστεί στην τροποποιημένη γεωμετρία. Η προεπιλογή είναι NullVectorSymbolizer."
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/
 ---
 ## GeometryGenerator.Symbolizer property
 
-Καθορίζει έναν συμβολοποιητή που θα εφαρμοστεί στην τροποποιημένη γεωμετρία. Η προεπιλογή είναι`NullVectorSymbolizer` .
+Καθορίζει έναν συμβολιστή που θα εφαρμοστεί στη τροποποιημένη γεωμετρία. Η προεπιλογή είναι `NullVectorSymbolizer`.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Symbolizer { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [GeometryGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

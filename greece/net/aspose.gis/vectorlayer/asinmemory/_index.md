@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.AsInMemory
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Δημιουργήστε ένα κλώνο στρώματος ως μορφή InMemory.
+title: "VectorLayer.AsInMemory"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Δημιουργεί ένα κλώνο στρώματος σε μορφή InMemory"
 type: docs
 weight: 90
 url: /el/net/aspose.gis/vectorlayer/asinmemory/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis/vectorlayer/asinmemory/
 public VectorLayer AsInMemory()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το επίπεδο InMemory.
+Το στρώμα InMemory.
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

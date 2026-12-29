@@ -1,14 +1,14 @@
 ---
-title: Curve.StartPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Curve ιδιοκτησία. Επιστρέφει ένα αντίγραφο του σημείου εκκίνησης της καμπύλης.
+title: "Curve.StartPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Curve. Επιστρέφει ένα αντίγραφο του αρχικού σημείου της καμπύλης."
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/curve/startpoint/
 ---
 ## Curve.StartPoint property
 
-Επιστρέφει ένα αντίγραφο του σημείου εκκίνησης της καμπύλης.
+Επιστρέφει ένα αντίγραφο του αρχικού σημείου της καμπύλης.
 
 ```csharp
 public abstract IPoint StartPoint { get; }
@@ -16,15 +16,15 @@ public abstract IPoint StartPoint { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η γεωμετρία είναι άδεια. |
+| InvalidOperationException | Η γεωμετρία είναι κενή. |
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

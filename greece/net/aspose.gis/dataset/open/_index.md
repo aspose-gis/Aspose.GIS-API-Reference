@@ -1,7 +1,7 @@
 ---
-title: Dataset.Open
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Ανοίγει το σύνολο δεδομένων.
+title: "Dataset.Open"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Dataset. Ανοίγει το σύνολο δεδομένων"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/dataset/open/
@@ -16,18 +16,18 @@ public static Dataset Open(string path, FileDriver driver)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το σύνολο δεδομένων. |
-| driver | FileDriver | Πρόγραμμα οδήγησης προς χρήση. |
+| διαδρομή | String | Διαδρομή προς το σύνολο δεδομένων. |
+| οδηγός | FileDriver | Οδηγός προς χρήση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../).
+Μια παρουσία του [`Dataset`](../).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -35,8 +35,8 @@ public static Dataset Open(string path, FileDriver driver)
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,18 +50,18 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
-| driver | FileDriver | Πρόγραμμα οδήγησης προς χρήση. |
+| διαδρομή | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
+| οδηγός | FileDriver | Οδηγός προς χρήση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../).
+Μια παρουσία του [`Dataset`](../).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -70,8 +70,8 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,20 +85,20 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το σύνολο δεδομένων. |
-| driver | FileDriver | Πρόγραμμα οδήγησης προς χρήση. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το σύνολο δεδομένων. |
+| οδηγός | FileDriver | Οδηγός προς χρήση. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../).
+Μια παρουσία του [`Dataset`](../).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -107,8 +107,8 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,20 +122,20 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
-| driver | FileDriver | Πρόγραμμα οδήγησης προς χρήση. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
+| οδηγός | FileDriver | Οδηγός προς χρήση. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../).
+Μια παρουσία του [`Dataset`](../).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -145,8 +145,8 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -160,19 +160,19 @@ public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| connection | IDbConnection | Άνοιξε σύνδεση με τη βάση δεδομένων. |
-| driver | DatabaseDriver | Πρόγραμμα οδήγησης προς χρήση. |
+| σύνδεση | IDbConnection | Ανοιχτή σύνδεση στη βάση δεδομένων. |
+| οδηγός | DatabaseDriver | Οδηγός προς χρήση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../).
+Μια παρουσία του [`Dataset`](../).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -180,7 +180,7 @@ public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

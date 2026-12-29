@@ -1,14 +1,14 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: OsmXmlOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "OsmXmlOptions κατασκευαστής. Δημιουργεί νέο αντικείμενο"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
 ---
 ## OsmXmlOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public OsmXmlOptions()
@@ -17,7 +17,7 @@ public OsmXmlOptions()
 ### Δείτε επίσης
 
 * class [OsmXmlOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

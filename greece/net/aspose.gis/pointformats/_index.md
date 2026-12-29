@@ -1,9 +1,9 @@
 ---
-title: Enum PointFormats
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.PointFormats αρίθμηση. PointFormats χρησιμοποιούνται για τη μετατροπή συντεταγμένων σε κείμενο.
+title: "Απαρίθμηση PointFormats"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.PointFormats enum. Τα PointFormats χρησιμοποιούνται για τη μετατροπή συντεταγμένων σε κείμενο"
 type: docs
-weight: 1300
+weight: 3690
 url: /el/net/aspose.gis/pointformats/
 ---
 ## PointFormats enumeration
@@ -14,20 +14,24 @@ url: /el/net/aspose.gis/pointformats/
 public enum PointFormats
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| DecimalDegrees | `0` | Μορφή δεκαδικών μοιρών (DD). |
-| DegreeMinutesSeconds | `1` | Μορφή Degree Minutes Seconds (DMS). |
-| DegreeDecimalMinutes | `2` | Μορφή δεκαδικών λεπτών πτυχίου (DDM). |
+| DecimalDegrees | `0` | Δεκαδικοί Βαθμοί (DD) μορφή. |
+| DegreeMinutesSeconds | `1` | Βαθμοί Λεπτά Δευτερόλεπτα (DMS) μορφή. |
+| DegreeDecimalMinutes | `2` | Βαθμοί Δεκαδικά Λεπτά (DDM) μορφή. |
 | GeoRef | `3` | Παγκόσμιο Γεωγραφικό Σύστημα Αναφοράς. |
-| Mgrs | `4` | Σύστημα Αναφοράς Στρατιωτικού Πλέγματος με δεδομένο WGS 84. |
-| Usng | `5` | Εθνικό πλέγμα Ηνωμένων Πολιτειών με δεδομένο WGS 84. |
+| Mgrs | `4` | Στρατιωτικό Σύστημα Πλέγματος Αναφοράς με δεδομένο WGS 84. |
+| Usng | `5` | Εθνικό Πλέγμα των Ηνωμένων Πολιτειών με δεδομένο WGS 84. |
+| Gars | `6` | Παγκόσμιο Σύστημα Αναφοράς Περιοχής |
+| PlusCode | `7` | Ο Ανοιχτός Κώδικας Τοποθεσίας (OLC) ή Plus Code |
+| Maidenhead | `8` | Το Σύστημα Εντοπισμού Maidenhead (γνωστό επίσης ως QTH Locator και IARU Locator) |
+| Utm | `9` | Καθολικός Οριζόντιος Μερκάτορ |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

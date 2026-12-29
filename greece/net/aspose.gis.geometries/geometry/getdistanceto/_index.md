@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetDistanceTo
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Υπολογίζει την ελάχιστη απόσταση μεταξύ αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας.
+title: "Geometry.GetDistanceTo"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Υπολογίζει την ελάχιστη απόσταση μεταξύ αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας"
 type: docs
 weight: 240
 url: /el/net/aspose.gis.geometries/geometry/getdistanceto/
@@ -16,24 +16,24 @@ public double GetDistanceTo(IGeometry other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | IGeometry | Μια γεωμετρία προς εύρεση απόστασης. |
+| άλλο | IGeometry | Μια γεωμετρία για την οποία θα βρεθεί η απόσταση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Αν δεν είναι και οι δύο γεωμετρίες[`IsEmpty`](../isempty/) - μια απόσταση μεταξύ των πλησιέστερων σημείων των γεωμετριών. Εάν τουλάχιστον μία γεωμετρία είναι κενή, επιστρέφεται -1.
+Εάν και οι δύο γεωμετρίες δεν είναι [`IsEmpty`](../isempty/) - υπολογίζεται η απόσταση μεταξύ των πλησιέστερων σημείων των γεωμετριών. Εάν τουλάχιστον μία γεωμετρία είναι κενή, επιστρέφεται -1.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμες. Μπορείτε να χρησιμοποιήσετε[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) προκειμένου να μετατραπούν οι γεωμετρίες στο ίδιο σύστημα αναφοράς spatial . |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμα. Μπορείτε να χρησιμοποιήσετε το [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) για να μετατρέψετε τις γεωμετρίες στο ίδιο σύστημα αναφοράς χώρου. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

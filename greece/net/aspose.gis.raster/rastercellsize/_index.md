@@ -1,14 +1,14 @@
 ---
-title: Class RasterCellSize
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Raster.RasterCellSize τάξη. Περιγράφει το μέγεθος την κλίμακα και την περιστροφή ενός κελιού ράστερ σε έναν χάρτη.
+title: "Κλάση RasterCellSize"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.Raster.RasterCellSize. Περιγράφει την κλίμακα μεγέθους και την περιστροφή ενός κελιού raster σε χάρτη."
 type: docs
-weight: 1370
+weight: 3810
 url: /el/net/aspose.gis.raster/rastercellsize/
 ---
 ## RasterCellSize class
 
-Περιγράφει το μέγεθος, την κλίμακα και την περιστροφή ενός κελιού ράστερ σε έναν χάρτη.
+Περιγράφει το μέγεθος, την κλίμακα και την περιστροφή ενός κελιού raster σε χάρτη.
 
 ```csharp
 public class RasterCellSize : IRasterCellSize
@@ -16,31 +16,31 @@ public class RasterCellSize : IRasterCellSize
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | Ο προεπιλεγμένος κατασκευαστής. |
+| [RasterCellSize](rastercellsize/)() | Δημιουργήστε μια παρουσία του `RasterCellSize`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Υπολογίστε το ύψος pixel. |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Λαμβάνει ή ορίζει το x-συστατικό του πλάτους pixel (κλίμακα x). |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Λαμβάνει ή ορίζει το y-συστατικό του ύψους pixel (κλίμακα y), συνήθως αρνητικό. |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Λαμβάνει ή ορίζει το x-συστατικό του ύψους pixel (x-skew). |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Λαμβάνει ή ορίζει το y-συστατικό του πλάτους pixel (y-skew). |
-| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Υπολογίστε το πλάτος pixel. |
+| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Υπολογίστε το ύψος του pixel. |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Λαμβάνει ή ορίζει το x-συστατικό του πλάτους pixel (x-κλίμακα). |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Λαμβάνει ή ορίζει το y-συστατικό του ύψους pixel (y-κλίμακα), συνήθως αρνητικό. |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Λαμβάνει ή ορίζει το x-συστατικό του ύψους pixel (x-κλίση). |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Λαμβάνει ή ορίζει το y-συστατικό του πλάτους pixel (y-κλίση). |
+| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Υπολογίστε το πλάτος του pixel. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο. |
 
 ### Δείτε επίσης
 
 * interface [IRasterCellSize](../irastercellsize/)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.GetHashCode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: BursaWolfParameters μέθοδος. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού.
+title: "BursaWolfParameters.GetHashCode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος BursaWolfParameters. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
@@ -14,18 +14,18 @@ url: /el/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένας κωδικός κατακερματισμού για το τρέχον αντικείμενο.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εφόσον το Equals αυτής της κλάσης χρησιμοποιεί σύγκριση διπλών με δέλτα, τίποτα καλύτερο, τότε μπορεί να χρησιμοποιηθεί μια σταθερά για αυτήν τη μέθοδο. Σας ενθαρρύνουμε να μην χρησιμοποιείτε αντικείμενα αυτής της κλάσης ως κλειδιά στον πίνακα κατακερματισμού, για να αποφύγετε το losidentifier2s απόδοσης.
+Δεδομένου ότι η μέθοδος Equals αυτής της κλάσης χρησιμοποιεί σύγκριση διπλών με δέλτα, τίποτα καλύτερο από μια σταθερά δεν μπορεί να χρησιμοποιηθεί για αυτή τη μέθοδο. Συνιστάται να μην χρησιμοποιείτε αντικείμενα αυτής της κλάσης ως κλειδιά σε πίνακα κατακερματισμού, για να αποφύγετε απώλειες απόδοσης.
 
 ### Δείτε επίσης
 
 * class [BursaWolfParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

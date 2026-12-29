@@ -1,7 +1,7 @@
 ---
-title: Polygon.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "Polygon.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Polygon. Επιστρέφει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 160
 url: /el/net/aspose.gis.geometries/polygon/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/polygon/toeditable/
 public Polygon ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum CapStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.CapStyle αρίθμηση. Καθορίζει πώς αποδίδονται οι γραμμές στα άκρα τους.
+title: "Απαρίθμηση CapStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.CapStyle απαρίθμηση. Καθορίζει πώς αποδίδονται οι γραμμές στα άκρα τους."
 type: docs
-weight: 1490
+weight: 3940
 url: /el/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
@@ -14,17 +14,17 @@ url: /el/net/aspose.gis.rendering/capstyle/
 public enum CapStyle
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Butt | `0` | Αιχμηρό τετράγωνο άκρο. |
-| Round | `1` | Στρογγυλεμένη άκρη. |
-| Square | `2` | Ελαφρώς επιμήκη τετράγωνη άκρη. |
+| Butt | `0` | Οξύ τετράγωνο άκρο. |
+| Round | `1` | Στρογγυλεμένο άκρο. |
+| Square | `2` | Ελαφρώς παρατεταμένο τετράγωνο άκρο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

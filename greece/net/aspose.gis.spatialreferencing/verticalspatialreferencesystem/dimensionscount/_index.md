@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.DimensionsCount
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VerticalSpatialReferenceSystem ιδιοκτησία. Επιστρέφει 1 καθώς το κάθετο SRS είναι πάντα μονοδιάστατο.
+title: "VerticalSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VerticalSpatialReferenceSystem ιδιότητα. Επιστρέφει 1 επειδή το vertical SRS είναι πάντα μοδιάστατο"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/dimensionscount/
 ---
 ## VerticalSpatialReferenceSystem.DimensionsCount property
 
-Επιστρέφει 1, καθώς το κάθετο SRS είναι πάντα μονοδιάστατο.
+Επιστρέφει 1, επειδή το κάθετο SRS είναι πάντα μοδιάστατο.
 
 ```csharp
 public override int DimensionsCount { get; }
@@ -17,7 +17,7 @@ public override int DimensionsCount { get; }
 ### Δείτε επίσης
 
 * class [VerticalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

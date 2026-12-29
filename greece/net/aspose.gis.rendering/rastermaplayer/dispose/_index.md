@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.Dispose
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterMapLayer μέθοδος. Διαθέτει πόρους.
+title: "RasterMapLayer.Dispose"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterMapLayer. Απελευθερώνει πόρους"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering/rastermaplayer/dispose/
 ---
 ## RasterMapLayer.Dispose method
 
-Διαθέτει πόρους.
+Αποδεσμεύει πόρους.
 
 ```csharp
 public override void Dispose()
@@ -17,7 +17,7 @@ public override void Dispose()
 ### Δείτε επίσης
 
 * class [RasterMapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../rastermaplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

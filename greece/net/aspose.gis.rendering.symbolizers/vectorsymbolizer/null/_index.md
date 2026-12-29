@@ -1,14 +1,14 @@
 ---
-title: VectorSymbolizer.Null
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorSymbolizer ιδιοκτησία. ΤοNullVectorSymbolizer δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται.
+title: "VectorSymbolizer.Null"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα VectorSymbolizer. Ο NullVectorSymbolizer δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/null/
 ---
 ## VectorSymbolizer.Null property
 
-Το[`NullVectorSymbolizer`](../../nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται.
+Ο [`NullVectorSymbolizer`](../../nullvectorsymbolizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται.
 
 ```csharp
 public static NullVectorSymbolizer Null { get; }
@@ -18,7 +18,7 @@ public static NullVectorSymbolizer Null { get; }
 
 * class [NullVectorSymbolizer](../../nullvectorsymbolizer/)
 * class [VectorSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../vectorsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../vectorsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

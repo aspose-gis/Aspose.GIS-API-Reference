@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.DashOffset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine ιδιοκτησία. Καθορίζει την απόσταση από την αρχή μιας γραμμής έως την αρχή ενός σχεδίου παύλας.
+title: "SimpleLine.DashOffset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLine. Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του προτύπου παύλας."
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/dashoffset/
 ---
 ## SimpleLine.DashOffset property
 
-Καθορίζει την απόσταση από την αρχή μιας γραμμής έως την αρχή ενός σχεδίου παύλας.
+Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του μοτίβου παύλας.
 
 ```csharp
 public Measurement DashOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement DashOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

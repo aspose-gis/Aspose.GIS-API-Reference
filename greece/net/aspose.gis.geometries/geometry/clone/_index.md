@@ -1,27 +1,27 @@
 ---
-title: Geometry.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "Geometry.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Δημιουργεί ένα αντίγραφο αυτού του αντικειμένου"
 type: docs
 weight: 140
 url: /el/net/aspose.gis.geometries/geometry/clone/
 ---
 ## Geometry.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public abstract Geometry Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κλώνος αυτής της περίπτωσης
+Το κλώνο αυτής της παρουσίας
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

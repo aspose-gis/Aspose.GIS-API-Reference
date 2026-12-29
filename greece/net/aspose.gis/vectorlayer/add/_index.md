@@ -1,41 +1,41 @@
 ---
-title: VectorLayer.Add
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Προσθέτει μια νέα δυνατότητα στο επίπεδο εάν υποστηρίζεται από τοVectorLayer μικρόDriver .
+title: "VectorLayer.Add"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Προσθέτει ένα νέο χαρακτηριστικό στο στρώμα εάν υποστηρίζεται από τον οδηγό VectorLayers."
 type: docs
 weight: 80
 url: /el/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-Προσθέτει μια νέα δυνατότητα στο επίπεδο, εάν υποστηρίζεται από το[`VectorLayer`](../) μικρό[`Driver`](../driver/) .
+Προσθέτει ένα νέο χαρακτηριστικό στο στρώμα, εάν υποστηρίζεται από το [`VectorLayer`](../) του [`Driver`](../driver/).
 
 ```csharp
-public void Add(Feature feature)
+public virtual void Add(Feature feature)
 ```
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| feature | Feature | Η δυνατότητα προσθήκης. |
+| feature | Feature | Το χαρακτηριστικό προς προσθήκη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | ρίχνεται εάν το επίπεδο είναι μόνο για ανάγνωση. |
+| InvalidOperationException | εμφανίζεται εάν το στρώμα είναι μόνο για ανάγνωση. |
 
 ### Δείτε επίσης
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-Προσθέτει μια νέα δυνατότητα με το καθορισμένο στυλ στο επίπεδο, εάν υποστηρίζεται από το[`VectorLayer`](../) μικρό[`Driver`](../driver/) .
+Προσθέτει ένα νέο χαρακτηριστικό με το καθορισμένο στυλ στο στρώμα, εάν υποστηρίζεται από το [`VectorLayer`](../) του [`Driver`](../driver/).
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
@@ -43,23 +43,23 @@ public virtual void Add(Feature feature, IFeatureStyle style)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| feature | Feature | Η δυνατότητα προσθήκης. |
-| style | IFeatureStyle | Το χαρακτηριστικό στυλ. Χρήση`null` για να υποδείξει το στυλ που λείπει. |
+| feature | Feature | Το χαρακτηριστικό προς προσθήκη. |
+| style | IFeatureStyle | Το στυλ του χαρακτηριστικού. Χρησιμοποιήστε `null` για να υποδείξετε ότι λείπει το στυλ. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | ρίχνεται εάν το επίπεδο δεν υποστηρίζει στυλ ή το επίπεδο είναι μόνο για ανάγνωση. |
-| InvalidOperationException | εμφανίζεται εάν τα επεξεργάσιμα επίπεδα δεν υποστηρίζουν στυλ. |
-| ArgumentException | εκτινάσσεται εάν το στυλ δεν ταιριάζει με τον τύπο του προγράμματος οδήγησης. |
+| InvalidOperationException | εμφανίζεται εάν το στρώμα δεν υποστηρίζει στυλ ή το στρώμα είναι μόνο για ανάγνωση. |
+| InvalidOperationException | εμφανίζεται εάν τα επεξεργάσιμα στρώματα δεν υποστηρίζουν στυλ. |
+| ArgumentException | εμφανίζεται εάν το στυλ δεν ταιριάζει με τον τύπο του οδηγού. |
 
 ### Δείτε επίσης
 
 * class [Feature](../../feature/)
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

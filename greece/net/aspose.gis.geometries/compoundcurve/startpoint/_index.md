@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.StartPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundCurve ιδιοκτησία. Επιστρέφει ένα αντίγραφο του σημείου εκκίνησης της καμπύλης.
+title: "CompoundCurve.StartPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundCurve property. Επιστρέφει ένα αντίγραφο του αρχικού σημείου της καμπύλης"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.geometries/compoundcurve/startpoint/
 ---
 ## CompoundCurve.StartPoint property
 
-Επιστρέφει ένα αντίγραφο του σημείου εκκίνησης της καμπύλης.
+Επιστρέφει ένα αντίγραφο του αρχικού σημείου της καμπύλης.
 
 ```csharp
 public override IPoint StartPoint { get; }
@@ -16,15 +16,15 @@ public override IPoint StartPoint { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η γεωμετρία είναι άδεια. |
+| InvalidOperationException | Η γεωμετρία είναι κενή. |
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../compoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

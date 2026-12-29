@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.Unit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LocalSpatialReferenceSystem ιδιοκτησία. Μονάδα αυτού του SRS.
+title: "LocalSpatialReferenceSystem.Unit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LocalSpatialReferenceSystem. Μονάδα αυτού του SRS"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
@@ -18,7 +18,7 @@ public Unit Unit { get; }
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

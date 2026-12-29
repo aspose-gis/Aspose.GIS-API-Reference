@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute ιδιοκτησία. Λαμβάνει τον τύπο δεδομένων του χαρακτηριστικού.
+title: "FeatureAttribute.DataType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα FeatureAttribute. Αποκτά τον τύπο δεδομένων του χαρακτηριστικού."
 type: docs
 weight: 40
 url: /el/net/aspose.gis/featureattribute/datatype/
@@ -14,13 +14,13 @@ url: /el/net/aspose.gis/featureattribute/datatype/
 public AttributeDataType DataType { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ο τύπος δεδομένων του χαρακτηριστικού.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το χαρακτηριστικό είναι κλειδωμένο. |
 
@@ -28,7 +28,7 @@ public AttributeDataType DataType { get; set; }
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

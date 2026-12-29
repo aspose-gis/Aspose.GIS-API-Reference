@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Identifier
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IdentifiableObject ιδιοκτησία. Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου.
+title: "IdentifiableObject.Identifier"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IdentifiableObject. Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/identifiableobject/identifier/
@@ -18,7 +18,7 @@ public Identifier Identifier { get; }
 
 * class [Identifier](../../identifier/)
 * class [IdentifiableObject](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

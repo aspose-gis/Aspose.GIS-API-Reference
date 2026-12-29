@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.DashPattern
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine ιδιοκτησία. Καθορίζει έναν πίνακα αποστάσεων που καθορίζει τα μήκη των εναλλασσόμενων παύλων και των διαστημάτων σε διακεκομμένες γραμμές.
+title: "SimpleLine.DashPattern"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLine. Καθορίζει έναν πίνακα αποστάσεων που ορίζει τα μήκη των εναλλασσόμενων παύλων και κενών σε γραμμές με παύλες."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/dashpattern/
 ---
 ## SimpleLine.DashPattern property
 
-Καθορίζει έναν πίνακα αποστάσεων που καθορίζει τα μήκη των εναλλασσόμενων παύλων και των διαστημάτων σε διακεκομμένες γραμμές.
+Καθορίζει έναν πίνακα αποστάσεων που ορίζει τα μήκη των εναλλασσόμενων παυλών και κενών σε γραμμές με παύλες.
 
 ```csharp
 public IEnumerable<Measurement> DashPattern { get; set; }
@@ -18,7 +18,7 @@ public IEnumerable<Measurement> DashPattern { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

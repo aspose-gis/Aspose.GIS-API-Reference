@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ConversionOptions ιδιοκτησία. Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά. Μας επιτρέπει να μετονομάσουμε ή να εξαιρέσουμε χαρακτηριστικά προορισμού. Εάν όχιnull καλείται για κάθε χαρακτηριστικό του επιπέδου πηγής και αναμένεται να το αλλάξει εάν είναι απαραίτητο.
+title: "ConversionOptions.AttributesConverter"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα ConversionOptions. Προσαρμοσμένος μετατροπέας για ιδιότητες. Επιτρέπει την μετονομασία ή την εξαίρεση των ιδιοτήτων προορισμού. Εάν δεν είναι null, καλείται για κάθε ιδιότητα του επιπέδου προέλευσης και αναμένεται να την τροποποιήσει εάν είναι απαραίτητο"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά. Μας επιτρέπει να μετονομάσουμε ή να εξαιρέσουμε χαρακτηριστικά προορισμού. Εάν όχι`null` καλείται για κάθε χαρακτηριστικό του επιπέδου πηγής και αναμένεται να το αλλάξει εάν είναι απαραίτητο.
+Ένας προσαρμοσμένος μετατροπέας για ιδιότητες. Επιτρέπει την μετονομασία ή την εξαίρεση των ιδιοτήτων προορισμού. Εάν δεν είναι `null`, καλείται για κάθε ιδιότητα του επιπέδου προέλευσης και αναμένεται να την αλλάξει εάν είναι απαραίτητο.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Ο τύπος δεδομένων χαρακτηριστικού μπορεί επίσης να αλλάξει.
+Ο τύπος δεδομένων της ιδιότητας μπορεί επίσης να αλλάξει.
 
 ### Δείτε επίσης
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../conversionoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

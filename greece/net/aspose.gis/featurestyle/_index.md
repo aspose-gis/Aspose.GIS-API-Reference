@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.FeatureStyle τάξη. Η αφηρημένη ρίζα της ιεραρχίας των στυλ χαρακτηριστικών.
+title: "Κλάση FeatureStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.FeatureStyle κλάση. Η αφηρημένη ριζική κλάση της ιεραρχίας στυλ χαρακτηριστικών"
 type: docs
-weight: 160
+weight: 1650
 url: /el/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-Η αφηρημένη ρίζα της ιεραρχίας των στυλ χαρακτηριστικών.
+Η αφηρημένη κλάση ρίζας της ιεραρχίας στυλ χαρακτηριστικών.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -16,14 +16,14 @@ public abstract class FeatureStyle : IFeatureStyle
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Λαμβάνει ένα παράδειγμα μηδενικού στυλ. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Λαμβάνει μια παρουσία του null στυλ. |
 
 ### Δείτε επίσης
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

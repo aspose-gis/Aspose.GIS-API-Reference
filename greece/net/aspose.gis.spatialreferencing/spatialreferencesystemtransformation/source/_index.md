@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystemTransformation ιδιοκτησία. Πηγή χωρικού συστήματος αναφοράς.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystemTransformation ιδιότητα. Πηγαίο σύστημα αναφοράς χώρου"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
 ---
 ## SpatialReferenceSystemTransformation.Source property
 
-Πηγή χωρικού συστήματος αναφοράς.
+Σύστημα αναφοράς χώρου προέλευσης.
 
 ```csharp
 public SpatialReferenceSystem Source { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Source { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

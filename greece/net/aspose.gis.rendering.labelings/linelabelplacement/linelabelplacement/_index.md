@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineLabelPlacement κατασκευαστής. Δημιουργεί νέο παράδειγμα.
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineLabelPlacement constructor. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
 ---
 ## LineLabelPlacement() {#constructor}
 
-Δημιουργεί νέο παράδειγμα.
+Δημιουργεί νέα παρουσία.
 
 ```csharp
 public LineLabelPlacement()
@@ -17,14 +17,14 @@ public LineLabelPlacement()
 ### Δείτε επίσης
 
 * class [LineLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineLabelPlacement(LineLabelPlacement) {#constructor_1}
 
-Δημιουργεί νέο παράδειγμα.
+Δημιουργεί νέα παρουσία.
 
 ```csharp
 public LineLabelPlacement(LineLabelPlacement other)
@@ -32,18 +32,18 @@ public LineLabelPlacement(LineLabelPlacement other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | LineLabelPlacement | Το άλλο[`LineLabelPlacement`](../) για να αντιγράψετε δεδομένα από. |
+| other | LineLabelPlacement | Η άλλη [`LineLabelPlacement`](../) για αντιγραφή δεδομένων από αυτήν. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [LineLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

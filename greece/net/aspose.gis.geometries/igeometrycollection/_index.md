@@ -1,14 +1,14 @@
 ---
-title: Interface IGeometryCollection
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.IGeometryCollection διεπαφή. ΑIGeometryCollection είναι έναIGeometry που είναι μια συλλογή από μία ή περισσότερες γεωμετρίες.
+title: "Διεπαφή IGeometryCollection"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Διεπαφή Aspose.Gis.Geometries.IGeometryCollection. Ένα IGeometryCollection είναι ένα IGeometry που είναι μια συλλογή ενός ή περισσότερων γεωμετριών."
 type: docs
-weight: 1010
+weight: 2790
 url: /el/net/aspose.gis.geometries/igeometrycollection/
 ---
 ## IGeometryCollection interface
 
-Α`IGeometryCollection` είναι ένα[`IGeometry`](../igeometry/) που είναι μια συλλογή από μία ή περισσότερες γεωμετρίες.
+Ένα `IGeometryCollection` είναι ένα [`IGeometry`](../igeometry/) που είναι μια συλλογή ενός ή περισσότερων γεωμετριών.
 
 ```csharp
 public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeometryCollection>, 
@@ -17,25 +17,25 @@ public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeome
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Λαμβάνει τον αριθμό των γεωμετριών σε αυτήν τη συλλογή. |
-| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Παίρνει ένα[`IGeometry`](../igeometry/) στον καθορισμένο δείκτη. |
+| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Επιστρέφει τον αριθμό των γεωμετριών σε αυτή τη συλλογή. |
+| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Επιστρέφει ένα [`IGeometry`](../igeometry/) στον καθορισμένο δείκτη. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Βρίσκει ένα σημείο που είναι εγγυημένο ότι βρίσκεται σε μία από τις επιφάνειες αυτής της συλλογής. |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Λαμβάνει τα πολύγωνα που αντιπροσωπεύονται ως γραμμές αυτής της γεωμετρίας. |
+| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Βρίσκει ένα σημείο που είναι εγγυημένα πάνω σε μία από τις επιφάνειες σε αυτή τη συλλογή. |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Λαμβάνει πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας. |
 | [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Λαμβάνει κατά προσέγγιση ή ισοδύναμη μη καμπύλη έκδοση αυτής της γεωμετρίας χρησιμοποιώντας την προεπιλογή`ανοχή` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Λαμβάνει κατά προσέγγιση ή ισοδύναμη μη καμπύλη έκδοση αυτής της γεωμετρίας χρησιμοποιώντας την καθορισμένη`ανοχή` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Επιστρέφει προσεγγιστική ή ισοδύναμη μη-καμπύλη έκδοση αυτής της γεωμετρίας χρησιμοποιώντας την προεπιλεγμένη `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Επιστρέφει προσεγγιστική ή ισοδύναμη μη-καμπύλη έκδοση αυτής της γεωμετρίας χρησιμοποιώντας την καθορισμένη `tolerance`. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../igeometry/)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

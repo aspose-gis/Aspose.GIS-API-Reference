@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.Alignment
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineLabelPlacement ιδιοκτησία. Καθορίζει τον τρόπο με τον οποίο η ετικέτα ευθυγραμμίζεται με τη γραμμική διαδρομή. Η προεπιλογή είναιParallel .
+title: "LineLabelPlacement.Alignment"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineLabelPlacement ιδιότητα. Καθορίζει πώς ευθυγραμμίζεται η ετικέτα με τη γραμμική διαδρομή. Η προεπιλογή είναι Parallel"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering.labelings/linelabelplacement/alignment/
 ---
 ## LineLabelPlacement.Alignment property
 
-Καθορίζει τον τρόπο με τον οποίο η ετικέτα ευθυγραμμίζεται με τη γραμμική διαδρομή. Η προεπιλογή είναιParallel .
+Καθορίζει πώς η ετικέτα ευθυγραμμίζεται με τη γραμμική διαδρομή. Η προεπιλογή είναι Παράλληλη.
 
 ```csharp
 public LineLabelAlignment Alignment { get; set; }
@@ -18,7 +18,7 @@ public LineLabelAlignment Alignment { get; set; }
 
 * enum [LineLabelAlignment](../../linelabelalignment/)
 * class [LineLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

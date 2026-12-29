@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleFill κατασκευαστής. Δημιουργεί νέα παρουσία.
+title: "SimpleFill.SimpleFill"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleFill κατασκευαστής. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
@@ -17,14 +17,14 @@ public SimpleFill()
 ### Δείτε επίσης
 
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`SimpleFill`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SimpleFill`](../).
 
 ```csharp
 public SimpleFill(SimpleFill other)
@@ -32,18 +32,18 @@ public SimpleFill(SimpleFill other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | SimpleFill | Το άλλο[`SimpleFill`](../) για να αντιγράψετε δεδομένα από. |
+| other | SimpleFill | Το άλλο [`SimpleFill`](../) για αντιγραφή δεδομένων από. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

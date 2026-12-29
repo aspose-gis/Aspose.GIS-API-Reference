@@ -1,14 +1,14 @@
 ---
-title: Geometry.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry ιδιοκτησία. Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναιnull  είναι άγνωστο το SpatialReferenceSystem. Η εκχώρηση νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων αλλά μόνο η αναφορά.
+title: "Geometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Geometry. Επιστρέφει το SpatialReferenceSystem αυτής της παρουσίασης. Αυτή η ιδιότητα μπορεί να είναι `null` εάν το SpatialReferenceSystem είναι άγνωστο. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετασχηματισμό συντεταγμένων, μόνο η αναφορά θα αλλάξει"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.geometries/geometry/spatialreferencesystem/
 ---
 ## Geometry.SpatialReferenceSystem property
 
-Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναι`null` , είναι άγνωστο το SpatialReferenceSystem. Η εκχώρηση νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων, αλλά μόνο η αναφορά.
+Λαμβάνει το SpatialReferenceSystem αυτού του αντικειμένου. Αυτή η ιδιότητα μπορεί να είναι `null`, εάν το SpatialReferenceSystem είναι άγνωστο. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετασχηματισμό συντεταγμένων, μόνο η αναφορά θα αλλάξει.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public abstract SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

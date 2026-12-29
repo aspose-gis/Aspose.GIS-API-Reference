@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.HorizontalOffset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointLabelPlacement ιδιοκτησία. Καθορίζει οριζόντια μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης των ετικετών.
+title: "PointLabelPlacement.HorizontalOffset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointLabelPlacement ιδιότητα. Καθορίζει την οριζόντια μετατόπιση από τη θέση ενός σημείου στο σημείο αγκύρωσης των ετικετών"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/
 ---
 ## PointLabelPlacement.HorizontalOffset property
 
-Καθορίζει οριζόντια μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης των ετικετών.
+Καθορίζει την οριζόντια απόσταση από τη θέση ενός σημείου μέχρι το σημείο αγκύρωσης της ετικέτας.
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

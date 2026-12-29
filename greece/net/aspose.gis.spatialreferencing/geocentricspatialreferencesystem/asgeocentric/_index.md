@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.AsGeocentric
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeocentricSpatialReferenceSystem ιδιοκτησία. Επιστρέψτε αυτό.
+title: "GeocentricSpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeocentricSpatialReferenceSystem ιδιότητα. Επιστρέφει αυτό"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asgeocentric/
@@ -17,7 +17,7 @@ public override GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ### Δείτε επίσης
 
 * class [GeocentricSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

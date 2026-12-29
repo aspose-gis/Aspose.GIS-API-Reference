@@ -1,14 +1,14 @@
 ---
-title: EsriJsonDriver.CreateLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: EsriJsonDriver μέθοδος. Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+title: "EsriJsonDriver.CreateLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "EsriJsonDriver method. Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.esrijson/esrijsondriver/createlayer/
 ---
 ## CreateLayer(string, EsriJsonOptions) {#createlayer_9}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 ```csharp
 public VectorLayer CreateLayer(string path, EsriJsonOptions options)
@@ -16,16 +16,16 @@ public VectorLayer CreateLayer(string path, EsriJsonOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | EsriJsonOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | EsriJsonOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
 
@@ -34,14 +34,14 @@ public VectorLayer CreateLayer(string path, EsriJsonOptions options)
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [EsriJsonDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, EsriJsonOptions) {#createlayer_3}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options)
@@ -49,16 +49,16 @@ public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | EsriJsonOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | EsriJsonOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
 
@@ -68,14 +68,14 @@ public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [EsriJsonDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -84,17 +84,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
 
@@ -105,14 +105,14 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [EsriJsonDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, EsriJsonOptions, SpatialReferenceSystem) {#createlayer_4}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options, 
@@ -121,20 +121,20 @@ public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | EsriJsonOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | EsriJsonOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. |
 
 ### Δείτε επίσης
 
@@ -143,7 +143,7 @@ public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options,
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [EsriJsonDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

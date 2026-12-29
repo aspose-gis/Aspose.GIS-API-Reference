@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath μέθοδος. Δημιουργεί έναAbstractPath που αντιπροσωπεύει μια τοποθεσία στο τοπικό σύστημα αρχείων.
+title: "AbstractPath.FromLocalPath"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος AbstractPath. Δημιουργεί ένα AbstractPath που αντιπροσωπεύει μια θέση στο τοπικό σύστημα αρχείων"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-Δημιουργεί ένα[`AbstractPath`](../) που αντιπροσωπεύει μια τοποθεσία στο τοπικό σύστημα αρχείων.
+Δημιουργεί ένα [`AbstractPath`](../) που αντιπροσωπεύει μια θέση στο τοπικό σύστημα αρχείων.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
@@ -16,22 +16,22 @@ public static AbstractPath FromLocalPath(string path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Μια διαδρομή στο τοπικό σύστημα αρχείων, όπως`"C:\\file.shp"` ή`"D:\\κατάλογος\\"`. |
+| διαδρομή | String | Μια διαδρομή στο τοπικό σύστημα αρχείων, όπως `"C:\\file.shp"` ή `"D:\\directory\\"`. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Αν[`AbstractPath`](../) που αντιπροσωπεύει τη θέση που ορίζεται από το*path* .
+Ένα [`AbstractPath`](../) που αντιπροσωπεύει τη θέση που ορίζεται από το *path*.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

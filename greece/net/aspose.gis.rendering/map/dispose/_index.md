@@ -1,14 +1,14 @@
 ---
-title: Map.Dispose
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map μέθοδος. Διαθέτει πόρους.
+title: "Map.Dispose"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Map. Απελευθερώνει πόρους"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.rendering/map/dispose/
 ---
 ## Map.Dispose method
 
-Διαθέτει πόρους.
+Αποδεσμεύει πόρους.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

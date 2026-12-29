@@ -1,14 +1,14 @@
 ---
-title: Dataset.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Ανοίγει το επίπεδο με καθορισμένο όνομα για ανάγνωση.
+title: "Dataset.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Dataset. Ανοίγει το στρώμα με το καθορισμένο όνομα για ανάγνωση"
 type: docs
-weight: 110
+weight: 130
 url: /el/net/aspose.gis/dataset/openlayer/
 ---
 ## Dataset.OpenLayer method
 
-Ανοίγει το επίπεδο με καθορισμένο όνομα για ανάγνωση.
+Ανοίγει το στρώμα με το καθορισμένο όνομα για ανάγνωση.
 
 ```csharp
 public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
@@ -16,21 +16,21 @@ public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του επιπέδου προς άνοιγμα. |
-| options | DriverOptions | Ανοίξτε τις επιλογές. |
+| όνομα | String | Όνομα του στρώματος προς άνοιγμα. |
+| επιλογές | DriverOptions | Επιλογές ανοίγματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το επίπεδο άνοιξε για ανάγνωση.
+Το στρώμα ανοίχτηκε για ανάγνωση.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν υπάρχει επίπεδο με καθορισμένο όνομα. Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
+| ArgumentException | Το επίπεδο με το καθορισμένο όνομα δεν υπάρχει· το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
 | ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
-| ArgumentNullException | Το όνομα είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση της δυνατότητας από το επίπεδο. |
+| ArgumentNullException | Το όνομα είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του χαρακτηριστικού από το στρώμα. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
@@ -38,7 +38,7 @@ public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

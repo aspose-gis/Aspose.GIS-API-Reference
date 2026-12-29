@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.LinearUnit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters ιδιοκτησία. Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Η προεπιλογή είναιMeter .
+title: "ProjectedSpatialReferenceSystemParameters.LinearUnit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystemParameters property. Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Προεπιλογή είναι Meter."
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/linearunit/
 ---
 ## ProjectedSpatialReferenceSystemParameters.LinearUnit property
 
-Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Η προεπιλογή είναι[`Meter`](../../unit/meter/) .
+Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Προεπιλογή είναι [`Meter`](../../unit/meter/).
 
 ```csharp
 public Unit LinearUnit { get; set; }
@@ -18,7 +18,7 @@ public Unit LinearUnit { get; set; }
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

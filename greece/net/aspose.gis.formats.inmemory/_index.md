@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Formats.InMemory
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.InMemoryLayerΟ χώρος ονομάτων παρέχει κλάσεις για εργασία με το InMemoryLayer.
+title: "Aspose.Gis.Formats.InMemory"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.InMemoryLayer παρέχει κλάσεις για εργασία με το InMemoryLayer"
 type: docs
-weight: 110
+weight: 330
 url: /el/net/aspose.gis.formats.inmemory/
 ---
-`Aspose.Gis.Formats.InMemoryLayer`Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με το InMemoryLayer.
+`Aspose.Gis.Formats.InMemoryLayer` χώρος ονομάτων παρέχει κλάσεις για εργασία με το InMemoryLayer.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [InMemoryDriver](./inmemorydriver/) | Ένα πρόγραμμα οδήγησης για εργασία με δεδομένα στη μνήμη. |
+| [InMemoryDriver](./inmemorydriver/) | Ένας οδηγός για εργασία με δεδομένα στη μνήμη. |
 
 

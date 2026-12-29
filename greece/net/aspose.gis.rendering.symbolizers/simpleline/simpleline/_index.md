@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine κατασκευαστής. Δημιουργεί νέα παρουσία.
+title: "SimpleLine.SimpleLine"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleLine constructor. Δημιουργεί μια νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
@@ -17,14 +17,14 @@ public SimpleLine()
 ### Δείτε επίσης
 
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`SimpleLine`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SimpleLine`](../).
 
 ```csharp
 public SimpleLine(SimpleLine other)
@@ -32,18 +32,18 @@ public SimpleLine(SimpleLine other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | SimpleLine | Το άλλο[`SimpleLine`](../) για να αντιγράψετε δεδομένα από. |
+| other | SimpleLine | Το άλλο [`SimpleLine`](../) από το οποίο θα αντιγράψετε δεδομένα. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

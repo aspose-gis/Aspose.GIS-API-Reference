@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterValues ιδιοκτησία. Λαμβάνει την τιμή της ζώνης ως αdouble τύπος.
+title: "IRasterValues.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IRasterValues. Λαμβάνει την τιμή της ζώνης ως τύπο double"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-Λαμβάνει την τιμή της ζώνης ως α`double` τύπος.
+Λαμβάνει την τιμή της ζώνης ως τύπο `double`.
 
 ```csharp
 public double this[int bandIndex] { get; }
@@ -16,20 +16,20 @@ public double this[int bandIndex] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| bandIndex | Ο δείκτης του συγκροτήματος. Η αρίθμηση ξεκινά από το 0. |
+| bandIndex | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Οι μετατρεπόμενες τιμές.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν ο τύπος ζώνης είναιRawBits σκεφτείτε να χρησιμοποιήσετε[`AsRawBits`](../asrawbits/) μέθοδος αποφυγής εξαιρέσεων.
+Εάν ο τύπος της ζώνης είναι RawBits, εξετάστε τη χρήση της μεθόδου [`AsRawBits`](../asrawbits/) για να αποφύγετε εξαιρέσεις.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastervalues/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

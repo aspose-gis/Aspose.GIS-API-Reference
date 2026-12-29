@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection μέθοδος. Αφαιρεί το χαρακτηριστικό από τη συλλογή.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection μέθοδος. Αφαιρεί το χαρακτηριστικό από τη συλλογή"
 type: docs
 weight: 90
 url: /el/net/aspose.gis/featureattributecollection/remove/
@@ -16,20 +16,20 @@ public void Remove(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του χαρακτηριστικού. |
+| όνομα | String | Όνομα του χαρακτηριστικού. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 | InvalidOperationException | Η συλλογή είναι κλειδωμένη. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,11 +43,11 @@ public void Remove(int index)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Ευρετήριο του χαρακτηριστικού. |
+| δείκτης | Int32 | Δείκτης του χαρακτηριστικού. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Η συλλογή είναι κλειδωμένη. |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
@@ -55,7 +55,7 @@ public void Remove(int index)
 ### Δείτε επίσης
 
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

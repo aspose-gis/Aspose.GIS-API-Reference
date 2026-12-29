@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Αντιγράφει χαρακτηριστικά άλλωνVectorLayer σε αυτό.
+title: "VectorLayer.CopyAttributes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Αντιγράφει τα χαρακτηριστικά άλλου VectorLayer σε αυτόν"
 type: docs
 weight: 110
 url: /el/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-Αντιγράφει χαρακτηριστικά άλλων[`VectorLayer`](../) σε αυτό.
+Αντιγράφει τα χαρακτηριστικά άλλου [`VectorLayer`](../) σε αυτόν.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
@@ -16,26 +16,26 @@ public void CopyAttributes(FeaturesSequence featuresSequence)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Η ακολουθία χαρακτηριστικών για την αντιγραφή χαρακτηριστικών από. |
+| featuresSequence | FeaturesSequence | Η ακολουθία χαρακτηριστικών από την οποία θα αντιγραφούν τα χαρακτηριστικά. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το στρώμα εισόδου είναι`null`. |
+| ArgumentNullException | Το στρώμα εισόδου είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-Αντιγράφει χαρακτηριστικά άλλων[`VectorLayer`](../) σε αυτό.
+Αντιγράφει τα χαρακτηριστικά άλλου [`VectorLayer`](../) σε αυτόν.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
@@ -43,21 +43,21 @@ public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConvert
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Η ακολουθία χαρακτηριστικών για την αντιγραφή χαρακτηριστικών από. |
-| converter | IAttributesConverter | Ένα παράδειγμα εθίμου[`IAttributesConverter`](../../iattributesconverter/) που θα επεξεργαστεί τα χαρακτηριστικά ένα προς ένα. |
+| featuresSequence | FeaturesSequence | Η ακολουθία χαρακτηριστικών από την οποία θα αντιγραφούν τα χαρακτηριστικά. |
+| converter | IAttributesConverter | Μία παρουσία προσαρμοσμένου [`IAttributesConverter`](../../iattributesconverter/) που θα επεξεργάζεται τα χαρακτηριστικά ένα-ένα. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το στρώμα εισόδου είναι`null`. |
+| ArgumentNullException | Το στρώμα εισόδου είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

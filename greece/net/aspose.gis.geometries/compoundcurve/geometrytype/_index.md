@@ -1,20 +1,20 @@
 ---
-title: CompoundCurve.GeometryType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundCurve ιδιοκτησία. Παίρνει τον τύπο της γεωμετρίας.
+title: "CompoundCurve.GeometryType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundCurve property. Λαμβάνει τον τύπο της γεωμετρίας"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/compoundcurve/geometrytype/
 ---
 ## CompoundCurve.GeometryType property
 
-Παίρνει τον τύπο της γεωμετρίας.
+Λαμβάνει τον τύπο της γεωμετρίας.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ο τύπος της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public override GeometryType GeometryType { get; }
 
 * enum [GeometryType](../../geometrytype/)
 * class [CompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../compoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

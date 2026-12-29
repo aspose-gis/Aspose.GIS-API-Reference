@@ -1,28 +1,28 @@
 ---
-title: LineString.GetEnumerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineString μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "LineString.GetEnumerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineString μέθοδος. Επιστρέφει έναν αριθμητή που διατρέχει τη συλλογή"
 type: docs
 weight: 140
 url: /el/net/aspose.gis.geometries/linestring/getenumerator/
 ---
 ## LineString.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν επαναλήπτη που διασχίζει τη συλλογή.
 
 ```csharp
 public IEnumerator<IPoint> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας αριθμητής που μπορεί να χρησιμοποιηθεί για τη διαπέραση της συλλογής.
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

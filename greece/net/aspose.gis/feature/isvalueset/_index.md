@@ -1,7 +1,7 @@
 ---
-title: Feature.IsValueSet
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Feature μέθοδος. Ελέγχει εάν η τιμή του χαρακτηριστικού έχει οριστεί σε αυτό το χαρακτηριστικό.
+title: "Feature.IsValueSet"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Feature method. Ελέγχει εάν η τιμή του χαρακτηριστικού έχει οριστεί σε αυτό το χαρακτηριστικό"
 type: docs
 weight: 90
 url: /el/net/aspose.gis/feature/isvalueset/
@@ -18,22 +18,22 @@ public bool IsValueSet(string attributeName)
 | --- | --- | --- |
 | attributeName | String | Όνομα του χαρακτηριστικού. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true`εάν έχει οριστεί τιμή για το καθορισμένο χαρακτηριστικό. σε διαφορετική περίπτωση,`false` .
+`true` εάν η τιμή για το συγκεκριμένο χαρακτηριστικό έχει οριστεί· διαφορετικά, `false`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το χαρακτηριστικό δεν είναι κλειδωμένο. |
 | ArgumentException | Το χαρακτηριστικό με αυτό το όνομα δεν υπάρχει σε αυτό το επίπεδο. |
-| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι`null`. |
+| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [Feature](../)
-* χώρος ονομάτων [Aspose.Gis](../../feature/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Extent.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "Extent.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Extent. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 110
 url: /el/net/aspose.gis/extent/clone/
 ---
 ## Extent.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public Extent Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Κλώνος αυτής της περίπτωσης.
+Κλώνος αυτού του αντικειμένου.
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

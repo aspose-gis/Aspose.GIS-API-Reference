@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundCurve ιδιοκτησία. Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναιnull  εάν το SpatialReferenceSystem δεν έχει οριστεί. Η αντιστοίχιση του νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων θα αλλάξει μόνο η αναφορά.
+title: "CompoundCurve.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CompoundCurve. Επιστρέφει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναι null εάν το SpatialReferenceSystem δεν έχει οριστεί. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει κανέναν μετασχηματισμό συντεταγμένων, μόνο η αναφορά θα αλλάξει"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.geometries/compoundcurve/spatialreferencesystem/
 ---
 ## CompoundCurve.SpatialReferenceSystem property
 
-Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναι`null` , εάν το SpatialReferenceSystem δεν έχει οριστεί. Η αντιστοίχιση του νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων, θα αλλάξει μόνο η αναφορά.
+Ανακτά το SpatialReferenceSystem αυτής της παρουσίασης. Αυτή η ιδιότητα μπορεί να είναι `null`, εάν το SpatialReferenceSystem δεν έχει οριστεί. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετασχηματισμό συντεταγμένων, μόνο η αναφορά θα αλλάξει.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../compoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Projection.TryGetParameterValue
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Projection μέθοδος. Λαμβάνει την παράμετρο με το καθορισμένο όνομα αυτής της προβολής. Εάν δεν υπάρχει τέτοια παράμετρος  επιστρέφειnull .
+title: "Projection.TryGetParameterValue"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Projection. Λαμβάνει την παράμετρο με το συγκεκριμένο όνομα αυτής της προβολής. Εάν δεν υπάρχει τέτοια παράμετρος, επιστρέφει null"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.spatialreferencing/projection/trygetparametervalue/
 ---
 ## Projection.TryGetParameterValue method
 
-Λαμβάνει την παράμετρο με το καθορισμένο όνομα αυτής της προβολής. Εάν δεν υπάρχει τέτοια παράμετρος - επιστρέφει`null` .
+Λαμβάνει την παράμετρο με το καθορισμένο όνομα αυτής της προβολής. Εάν δεν υπάρχει τέτοια παράμετρος - επιστρέφει `null`.
 
 ```csharp
 public double? TryGetParameterValue(string name, ParameterType type = ParameterType.Other)
@@ -16,24 +16,24 @@ public double? TryGetParameterValue(string name, ParameterType type = ParameterT
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα παραμέτρου. |
-| type | ParameterType | Τύπος παραμέτρου. Καθορίζει τον συντελεστή μονάδας που θα εφαρμοστεί: εάν ο τύπος είναιLinear έπειτα[`LinearParametersUnit`](../linearparametersunit/) θα μη εφαρμοστεί και το αποτέλεσμα θα είναι σε μέτρα. εάν ο τύπος είναιAngular έπειτα[`AngularParametersUnit`](../angularparametersunit/) θα εφαρμοστεί και το αποτέλεσμα θα είναι σε ακτίνια. εάν ο τύπος είναιOtherΗ τιμή της παραμέτρου θα επιστραφεί "ως έχει". |
+| όνομα | String | Όνομα παραμέτρου. |
+| type | ParameterType | Τύπος παραμέτρου. Ορίζει τον παράγοντα μονάδας που θα εφαρμοστεί: εάν ο τύπος είναι Linear, τότε το [`LinearParametersUnit`](../linearparametersunit/) θα εφαρμοστεί και το αποτέλεσμα θα είναι σε μέτρα. εάν ο τύπος είναι Angular, τότε το [`AngularParametersUnit`](../angularparametersunit/) θα εφαρμοστεί και το αποτέλεσμα θα είναι σε ακτίνια. εάν ο τύπος είναι Other, η τιμή της παραμέτρου θα επιστραφεί όπως είναι. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Παράμετρος με καθορισμένο όνομα ή`null` αν δεν υπάρχει.
+Παράμετρος με το συγκεκριμένο όνομα ή `null` εάν δεν υπάρχει.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 
 ### Δείτε επίσης
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

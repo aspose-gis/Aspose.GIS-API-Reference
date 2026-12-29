@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Svg
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Svg Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή SVG.
+title: "Aspose.Gis.Rendering.Formats.Svg"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ο χώρος ονομάτων Aspose.Gis.Formats.Svg παρέχει κλάσεις για εργασία με τη μορφή SVG."
 type: docs
-weight: 330
+weight: 710
 url: /el/net/aspose.gis.rendering.formats.svg/
 ---
-`Aspose.Gis.Formats.Svg` Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή SVG.
+`Aspose.Gis.Formats.Svg` namespace παρέχει κλάσεις για εργασία με τη μορφή SVG.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [SvgRenderer](./svgrenderer/) | Α[`Renderer`](../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../aspose.gis.rendering/map/) σε αρχείο SVG. |
+| [SvgRenderer](./svgrenderer/) | Ένας [`Renderer`](../aspose.gis.rendering/renderer/) που αποδίδει το [`Map`](../aspose.gis.rendering/map/) σε αρχείο SVG. |
 
 

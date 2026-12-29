@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Crosses
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασταυρώνονται.
+title: "IGeometry.Crosses"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IGeometry. Καθορίζει αν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία τέμνονται"
 type: docs
 weight: 160
 url: /el/net/aspose.gis.geometries/igeometry/crosses/
 ---
 ## IGeometry.Crosses method
 
-Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασταυρώνονται.
+Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία διασχίζουν.
 
 ```csharp
 public bool Crosses(IGeometry other)
@@ -16,28 +16,28 @@ public bool Crosses(IGeometry other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | IGeometry | Μια γεωμετρία. |
+| άλλο | IGeometry | Μια γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν αυτή η γεωμετρία «διασταυρώνεται χωρικά» μια άλλη γεωμετρία.`false` διαφορετικά.
+`true` εάν αυτή η γεωμετρία "διασχίζει χωρικά" μια άλλη γεωμετρία. `false` διαφορετικά.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Μία από τις γεωμετρίες δεν είναι έγκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμες. Μπορείτε να χρησιμοποιήσετε[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) προκειμένου να μετατραπούν οι γεωμετρίες στο ίδιο σύστημα αναφοράς spatial . |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Μία από τις γεωμετρίες είναι άκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμα. Μπορείτε να χρησιμοποιήσετε [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) για να μετατρέψετε τις γεωμετρίες στο ίδιο σύστημα αναφοράς χώρου. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος ελέγχει εάν οι γεωμετρίες είναι σταυροί ως προς τον πίνακα τομής DE-9IM. Δύο γεωμετρίες διασταυρώνονται αν έχουν κοινά μερικά αλλά όχι όλα τα εσωτερικά σημεία και η διάσταση της τομής είναι μικρότερη από τη διάσταση τουλάχιστον ενός από τα γεωμετρίες. Δηλαδή: δύο[`LineString`](../../linestring/) s σταυρό, εάν σχηματίζουν ένα γράμμα 'Χ', ένα LineString και a[`Polygon`](../../polygon/) διασταυρώνεται εάν το LineString διέρχεται από το εσωτερικό ενός πολυγώνου. Δείτε το OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "χωρικών διασταυρώσεων".
+Αυτή η μέθοδος ελέγχει εάν οι γεωμετρίες διασχίζουν μεταξύ τους σύμφωνα με τη μήτρα τομής DE-9IM. Δύο γεωμετρίες διασχίζουν η μία την άλλη εάν έχουν κάποια αλλά όχι όλα τα εσωτερικά σημεία κοινά και η διάσταση της τομής είναι μικρότερη από τη διάσταση τουλάχιστον μιας από τις γεωμετρίες. Δηλαδή: δύο [`LineString`](../../linestring/) διασχίζουν, εάν σχηματίζουν το γράμμα 'X', ένα LineString και ένα [`Polygon`](../../polygon/) διασχίζουν εάν το LineString περνά μέσα από το εσωτερικό ενός Polygon. Δείτε την OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "spatially crosses".
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

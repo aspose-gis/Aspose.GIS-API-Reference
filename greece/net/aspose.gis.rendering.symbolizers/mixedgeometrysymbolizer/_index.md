@@ -1,14 +1,14 @@
 ---
-title: Class MixedGeometrySymbolizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer τάξη. Εφαρμόζει σωστό συμβολισμό σε μια γεωμετρία χαρακτηριστικών σύμφωνα με τον τύπο της γεωμετρίας του.
+title: "Κλάση MixedGeometrySymbolizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer. Εφαρμόζει το σωστό συμβολιστή σε γεωμετρία χαρακτηριστικού σύμφωνα με τον τύπο της γεωμετρίας."
 type: docs
-weight: 1880
+weight: 4330
 url: /el/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer class
 
-Εφαρμόζει σωστό συμβολισμό σε μια γεωμετρία χαρακτηριστικών σύμφωνα με τον τύπο της γεωμετρίας του.
+Εφαρμόζει τον σωστό συμβολιστή σε μια γεωμετρία χαρακτηριστικού ανάλογα με τον τύπο της γεωμετρίας.
 
 ```csharp
 public class MixedGeometrySymbolizer : VectorSymbolizer
@@ -16,26 +16,26 @@ public class MixedGeometrySymbolizer : VectorSymbolizer
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Ο προεπιλεγμένος κατασκευαστής. |
+| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Δημιουργεί νέα παρουσία. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Καθορίζει έναν συμβολοποιητή που θα χρησιμοποιηθεί για τις γεωμετρίες γραμμών στο επίπεδο. |
-| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Καθορίζει έναν συμβολοποιητή που θα χρησιμοποιηθεί για γεωμετρίες σημείων στο επίπεδο. |
-| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Καθορίζει έναν συμβολισμό που θα χρησιμοποιηθεί για γεωμετρίες πολυγώνων στο επίπεδο. |
+| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες γραμμής στο επίπεδο. |
+| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες σημείου στο επίπεδο. |
+| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες πολυγώνου στο επίπεδο. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτό είναι χρήσιμο για στρώματα του τύπου Μικτής γεωμετρίας ή για στρώματα που περιέχουν συλλογές γεωμετρίας.
+Αυτό είναι χρήσιμο για επίπεδα τύπου Mixed geometry ή για επίπεδα που περιέχουν συλλογές γεωμετριών.
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

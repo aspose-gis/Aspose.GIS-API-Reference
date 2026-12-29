@@ -1,7 +1,7 @@
 ---
-title: Extent.op_Equality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Υλοποιεί τον τελεστή .
+title: "Extent.op_Equality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Extent. Υλοποιεί τον τελεστή"
 type: docs
 weight: 230
 url: /el/net/aspose.gis/extent/op_equality/
@@ -16,17 +16,17 @@ public static bool operator ==(Extent left, Extent right)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| left | Extent | Πρώτο επιχείρημα. |
-| right | Extent | Δεύτερο επιχείρημα. |
+| αριστερό | Εμβέλεια | Πρώτο όρισμα. |
+| δεξιό | Εμβέλεια | Δεύτερο όρισμα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Τιμή που υποδεικνύει εάν τα ορίσματα είναι ίσα.
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

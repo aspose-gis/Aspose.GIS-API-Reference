@@ -1,28 +1,28 @@
 ---
-title: IGeometry.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "IGeometry.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IGeometry. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 130
 url: /el/net/aspose.gis.geometries/igeometry/clone/
 ---
 ## IGeometry.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public Geometry Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κλώνος αυτής της περίπτωσης
+Το κλώνο αυτής της παρουσίας
 
 ### Δείτε επίσης
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

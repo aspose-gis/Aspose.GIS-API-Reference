@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IdentifiableObject μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "IdentifiableObject.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IdentifiableObject. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [IdentifiableObject](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

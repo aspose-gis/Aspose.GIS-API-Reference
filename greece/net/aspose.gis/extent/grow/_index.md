@@ -1,14 +1,14 @@
 ---
-title: Extent.Grow
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Αυξάνει αυτήν την έκταση ώστε να περιλαμβάνει το όρισμα.
+title: "Extent.Grow"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Extent μέθοδος. Αυξάνει αυτό το εύρος ώστε να περιλαμβάνει το όρισμα"
 type: docs
 weight: 160
 url: /el/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Αυξάνει αυτήν την έκταση, ώστε να περιλαμβάνει το όρισμα.
+Μεγαλώνει αυτό το εύρος ώστε να περιλαμβάνει το όρισμα.
 
 ```csharp
 public void Grow(Extent extent)
@@ -16,30 +16,30 @@ public void Grow(Extent extent)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| extent | Extent | Άλλη έκταση. |
+| εμβέλεια | Εμβέλεια | Άλλο εύρος. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του βαθμού και το επιχείρημα δεν είναι και τα δύο`null` και όχι ίσα μεταξύ τους. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του εύρους και του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αν[`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του SRS είναι`null` στη συνέχεια ενημερώνεται με SRS του ορίσματος.
+Αν το [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του SRS είναι `null`, τότε ενημερώνεται με το SRS του ορίσματος.
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Αυξάνεται σε αυτόν τον βαθμό, ώστε να περιλαμβάνει το καθορισμένο σημείο.
+Μεγαλώνει αυτό το εύρος ώστε να περιλαμβάνει το καθορισμένο σημείο.
 
 ```csharp
 public void Grow(double x, double y)
@@ -47,13 +47,13 @@ public void Grow(double x, double y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Double | X συντεταγμένη για συμπερίληψη. |
-| y | Double | Y συντονίζει για να συμπεριλάβει. |
+| x | Double | Συντεταγμένη X για να συμπεριληφθεί. |
+| y | Double | Συντεταγμένη Y για να συμπεριληφθεί. |
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

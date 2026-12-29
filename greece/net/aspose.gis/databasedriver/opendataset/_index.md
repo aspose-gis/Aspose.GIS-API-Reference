@@ -1,7 +1,7 @@
 ---
-title: DatabaseDriver.OpenDataset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: DatabaseDriver μέθοδος. Ανοίγει το σύνολο δεδομένων.
+title: "DatabaseDriver.OpenDataset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος DatabaseDriver. Ανοίγει το σύνολο δεδομένων."
 type: docs
 weight: 10
 url: /el/net/aspose.gis/databasedriver/opendataset/
@@ -16,17 +16,17 @@ public abstract Dataset OpenDataset(IDbConnection connection)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| connection | IDbConnection | Άνοιξε σύνδεση με τη βάση δεδομένων. |
+| σύνδεση | IDbConnection | Ανοιχτή σύνδεση στη βάση δεδομένων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η σύνδεση είναι`null`. |
+| ArgumentNullException | Η σύνδεση είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -34,7 +34,7 @@ public abstract Dataset OpenDataset(IDbConnection connection)
 
 * class [Dataset](../../dataset/)
 * class [DatabaseDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../databasedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

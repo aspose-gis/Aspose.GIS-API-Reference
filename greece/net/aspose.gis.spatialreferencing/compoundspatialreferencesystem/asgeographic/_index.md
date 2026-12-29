@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.AsGeographic
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Επιστροφή γεωγραφικής αναπαράστασης αυτού του SRS. Εάν αυτή η ένωση SRS αντιπροσωπεύει πράγματι ένα γεωγραφικό SRS το αποτέλεσμα θα είναι τρισδιάστατο γεωγραφικό SRS με γεωγραφικό μήκος γεωγραφικό πλάτος διαστάσεις ύψους. Διαφορετικά θα γίνει εξαίρεση.
+title: "CompoundSpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundSpatialReferenceSystem ιδιότητα. Επιστρέφει τη γεωγραφική αναπαράσταση αυτού του SRS. Εάν αυτό το σύνθετο SRS πράγματι αντιπροσωπεύει ένα γεωγραφικό SRS, το αποτέλεσμα θα είναι ένα τρισδιάστατο γεωγραφικό SRS με διαστάσεις γεωγραφικού μήκους, γεωγραφικού πλάτους και ύψους. Διαφορετικά θα προκληθεί εξαίρεση"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asgeographic/
 ---
 ## CompoundSpatialReferenceSystem.AsGeographic property
 
-Επιστροφή γεωγραφικής αναπαράστασης αυτού του SRS. Εάν αυτή η ένωση SRS αντιπροσωπεύει πράγματι ένα γεωγραφικό SRS, το αποτέλεσμα θα είναι τρισδιάστατο γεωγραφικό SRS (με γεωγραφικό μήκος, γεωγραφικό πλάτος, διαστάσεις ύψους). Διαφορετικά θα γίνει εξαίρεση.
+Επιστρέφει γεωγραφική αναπαράσταση αυτού του SRS. Εάν αυτό το σύνθετο SRS πράγματι αντιπροσωπεύει ένα γεωγραφικό SRS, το αποτέλεσμα θα είναι τρισδιάστατο γεωγραφικό SRS (με διαστάσεις μήκος, πλάτος, ύψος). Διαφορετικά θα ριχθεί μια εξαίρεση.
 
 ```csharp
 public override GeographicSpatialReferenceSystem AsGeographic { get; }
@@ -18,7 +18,7 @@ public override GeographicSpatialReferenceSystem AsGeographic { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

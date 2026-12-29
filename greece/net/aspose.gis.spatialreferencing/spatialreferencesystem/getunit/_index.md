@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GetUnit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. ΠάρτεUnitδιάστασης.
+title: "SpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SpatialReferenceSystem. Λαμβάνει τη μονάδα της διάστασης."
 type: docs
 weight: 210
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/getunit/
 ---
 ## SpatialReferenceSystem.GetUnit method
 
-Πάρτε[`Unit`](../../unit/)διάστασης.
+Λάβετε το [`Unit`](../../unit/) της διάστασης.
 
 ```csharp
 public abstract Unit GetUnit(int dimension)
@@ -18,21 +18,21 @@ public abstract Unit GetUnit(int dimension)
 | --- | --- | --- |
 | dimension | Int32 | Αριθμός διάστασης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μονάδα διάστασης.
+Unit της διάστασης.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* είναι μικρότερο από 0 ή μεγαλύτερο ή ίσο με[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* είναι μικρότερο από 0 ή μεγαλύτερο ή ίσο με το [`DimensionsCount`](../dimensionscount/) |
 
 ### Δείτε επίσης
 
 * class [Unit](../../unit/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

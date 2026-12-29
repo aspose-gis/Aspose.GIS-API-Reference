@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Contains
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection μέθοδος. Καθορίζει εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το καθορισμένο όνομα.
+title: "FeatureAttributeCollection.Contains"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection method. Καθορίζει εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το καθορισμένο όνομα."
 type: docs
 weight: 50
 url: /el/net/aspose.gis/featureattributecollection/contains/
 ---
 ## FeatureAttributeCollection.Contains method
 
-Καθορίζει εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το καθορισμένο όνομα.
+Καθορίζει εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το συγκεκριμένο όνομα.
 
 ```csharp
 public bool Contains(string name)
@@ -16,22 +16,22 @@ public bool Contains(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του χαρακτηριστικού. |
+| όνομα | String | Όνομα του χαρακτηριστικού. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true`εάν η συλλογή χαρακτηριστικών περιέχει και χαρακτηριστικό με το καθορισμένο όνομα. σε διαφορετική περίπτωση,`false` .
+`true` εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το καθορισμένο όνομα· διαφορετικά, `false`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

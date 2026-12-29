@@ -1,7 +1,7 @@
 ---
-title: MultiPolygon.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiPolygon μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "MultiPolygon.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος MultiPolygon. Επιστρέφει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/multipolygon/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/multipolygon/toeditable/
 public MultiPolygon ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [MultiPolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multipolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

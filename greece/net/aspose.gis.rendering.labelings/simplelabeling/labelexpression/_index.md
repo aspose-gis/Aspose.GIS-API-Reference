@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.LabelExpression
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Παρέχει έναν τρόπο προσαρμογής και μορφοποίησης κειμένου ετικέτας. Εάν έχει οριστεί παρακάμπτεταιLabelAttribute . ΕίτεLabelAttribute ήLabelExpression πρέπει να ρυθμιστεί πριν από την απόδοση InvalidOperationException πετιέται αλλιώς.
+title: "SimpleLabeling.LabelExpression"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLabeling. Παρέχει έναν τρόπο να προσαρμόσετε και να μορφοποιήσετε το κείμενο της ετικέτας. Εάν οριστεί, παρακάμπτει το LabelAttribute. Είτε το LabelAttribute είτε το LabelExpression πρέπει να οριστούν πριν από την απόδοση· διαφορετικά θα ριχθεί InvalidOperationException."
 type: docs
 weight: 110
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-Παρέχει έναν τρόπο προσαρμογής και μορφοποίησης κειμένου ετικέτας. Εάν έχει οριστεί, παρακάμπτεται[`LabelAttribute`](../labelattribute/) . Είτε[`LabelAttribute`](../labelattribute/) ή`LabelExpression` πρέπει να ρυθμιστεί πριν από την απόδοση; InvalidOperationException πετιέται αλλιώς.
+Παρέχει έναν τρόπο να προσαρμόσετε και να μορφοποιήσετε το κείμενο της ετικέτας. Εάν οριστεί, παρακάμπτει το [`LabelAttribute`](../labelattribute/). Είτε το [`LabelAttribute`](../labelattribute/) είτε το `LabelExpression` πρέπει να οριστούν πριν από την απόδοση· διαφορετικά θα ριχθεί InvalidOperationException.
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }
@@ -18,7 +18,7 @@ public Func<Feature, string> LabelExpression { get; set; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

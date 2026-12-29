@@ -1,14 +1,14 @@
 ---
-title: Map.Padding
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map ιδιοκτησία. Καθορίζει την προσθήκη για προσθήκη στην έκταση.
+title: "Map.Padding"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Map property. Καθορίζει το περιθώριο που θα προστεθεί στο εύρος"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-Καθορίζει την προσθήκη για προσθήκη στην έκταση.
+Καθορίζει την επένδυση (padding) που θα προστεθεί στην έκταση.
 
 ```csharp
 public Measurement Padding { get; set; }
@@ -16,7 +16,7 @@ public Measurement Padding { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Η τιμή είναι αρνητική. |
 
@@ -24,7 +24,7 @@ public Measurement Padding { get; set; }
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

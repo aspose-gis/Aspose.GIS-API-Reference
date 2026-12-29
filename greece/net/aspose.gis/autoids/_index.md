@@ -1,7 +1,7 @@
 ---
-title: Enum AutoIds
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.AutoIds αρίθμηση. Αυτόματη δημιουργία αναγνωριστικών.
+title: "Απαρίθμηση AutoIds"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.AutoIds απαρίθμηση. Αυτόματη δημιουργία αναγνωριστικών"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/autoids/
@@ -14,17 +14,17 @@ url: /el/net/aspose.gis/autoids/
 public enum AutoIds
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| None | `0` | Απόκρυψη αυτόματων αναγνωριστικών. |
-| Number | `1` | Αύξηση αναγνωριστικών αριθμών. |
-| Guid | `2` | Δημιουργήστε αναγνωριστικά οδηγού. |
+| None | `0` | Απόκρυψη Auto Ids. |
+| Number | `1` | Αύξηση αριθμητικών Ids. |
+| Guid | `2` | Δημιουργήστε GUID αναγνωριστικά. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PolygonGeneratorOptions ιδιοκτησία. Αριθμός πολυγώνων προς δημιουργία.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα PolygonGeneratorOptions. Αριθμός πολυγώνων προς δημιουργία"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geotools/polygongeneratoroptions/count/
@@ -17,7 +17,7 @@ public int Count { get; set; }
 ### Δείτε επίσης
 
 * class [PolygonGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

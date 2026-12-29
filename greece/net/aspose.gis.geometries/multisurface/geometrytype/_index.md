@@ -1,20 +1,20 @@
 ---
-title: MultiSurface.GeometryType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiSurface ιδιοκτησία. Παίρνει τον τύπο της γεωμετρίας.
+title: "MultiSurface.GeometryType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MultiSurface. Λαμβάνει τον τύπο της γεωμετρίας"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geometries/multisurface/geometrytype/
 ---
 ## MultiSurface.GeometryType property
 
-Παίρνει τον τύπο της γεωμετρίας.
+Λαμβάνει τον τύπο της γεωμετρίας.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ο τύπος της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public override GeometryType GeometryType { get; }
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiSurface](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multisurface/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

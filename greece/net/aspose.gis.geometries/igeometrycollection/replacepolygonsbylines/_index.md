@@ -1,33 +1,33 @@
 ---
-title: IGeometryCollection.ReplacePolygonsByLines
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometryCollection μέθοδος. Λαμβάνει τα πολύγωνα που αντιπροσωπεύονται ως γραμμές αυτής της γεωμετρίας.
+title: "IGeometryCollection.ReplacePolygonsByLines"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IGeometryCollection. Επιστρέφει τα πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας."
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/
 ---
 ## IGeometryCollection.ReplacePolygonsByLines method
 
-Λαμβάνει τα πολύγωνα που αντιπροσωπεύονται ως γραμμές αυτής της γεωμετρίας.
+Λαμβάνει πολύγωνα που αναπαρίστανται ως γραμμές αυτής της γεωμετρίας.
 
 ```csharp
 public IGeometryCollection ReplacePolygonsByLines()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία, που δεν έχει γεωμετρίες πολυγώνων. Εφαρμόζεται ο ακόλουθος μετασχηματισμός: Polygon Τα s είναι γραμμικά (μετασχηματίζονται σεLineStringμικρό)MultiPolygon s ενώνονται σεMultiLineStringμικρό
+Μια γεωμετρία που δεν περιέχει πολύγωνα. Εφαρμόζονται οι ακόλουθοι μετασχηματισμοί: Τα πολύγωνα γραμμικοποιούνται (μετατρέπονται σε LineStrings) και τα MultiPolygons ενώνονται σε MultiLineStrings
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
 ### Δείτε επίσης
 
 * interface [IGeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

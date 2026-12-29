@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.WriteUnsetAttribute
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoJsonOptions ιδιοκτησία. Εάν θα γραφτούν μη καθορισμένα χαρακτηριστικά προσθέτοντας null value
+title: "GeoJsonOptions.WriteUnsetAttribute"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeoJsonOptions. Καθορίζει εάν θα γράφει μη ορισμένα χαρακτηριστικά προσθέτοντας τιμή null"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.formats.geojson/geojsonoptions/writeunsetattribute/
 ---
 ## GeoJsonOptions.WriteUnsetAttribute property
 
-Εάν θα γραφτούν μη καθορισμένα χαρακτηριστικά προσθέτοντας 'null' value
+Καθορίζει αν γράφονται μη ορισμένα χαρακτηριστικά προσθέτοντας την τιμή 'null'
 
 ```csharp
 public bool WriteUnsetAttribute { get; set; }
@@ -17,7 +17,7 @@ public bool WriteUnsetAttribute { get; set; }
 ### Δείτε επίσης
 
 * class [GeoJsonOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

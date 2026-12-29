@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnZ
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CsvOptions ιδιοκτησία. Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένων Z. Η προεπιλογή είναιnull .
+title: "CsvOptions.ColumnZ"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CsvOptions. Λαμβάνει ή ορίζει το όνομα της στήλης που περιέχει την τιμή του συντεταγμένου Z. Η προεπιλογή είναι null."
 type: docs
 weight: 60
 url: /el/net/aspose.gis.formats.csv/csvoptions/columnz/
 ---
 ## CsvOptions.ColumnZ property
 
-Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένων Z. Η προεπιλογή είναι`null` .
+Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή της συντεταγμένης Z. Η προεπιλογή είναι `null`.
 
 ```csharp
 public string ColumnZ { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν η τιμή της στήλης είναι`null` ή`empty string` θα εξαιρεθεί από τη γεωμετρία.
+Εάν η τιμή της στήλης είναι `null` ή `empty string`, θα εξαιρεθεί από τη γεωμετρία.
 
 ### Δείτε επίσης
 
 * class [CsvOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

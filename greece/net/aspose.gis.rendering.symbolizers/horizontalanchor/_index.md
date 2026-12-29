@@ -1,9 +1,9 @@
 ---
-title: Enum HorizontalAnchor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor αρίθμηση. Καθορίζει την πλευρά που θα ευθυγραμμιστεί οριζόντια.
+title: "Απαρίθμηση HorizontalAnchor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor enum. Καθορίζει τη πλευρά που θα ευθυγραμμιστεί οριζόντια"
 type: docs
-weight: 1820
+weight: 4270
 url: /el/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
@@ -14,17 +14,17 @@ url: /el/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 public enum HorizontalAnchor
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Center | `0` | Καθορίζει ότι τα κέντρα θα είναι ευθυγραμμισμένα. |
-| Left | `1` | Καθορίζει ότι οι αριστερές πλευρές θα είναι ευθυγραμμισμένες. |
-| Right | `2` | Καθορίζει ότι οι δεξιές πλευρές θα είναι ευθυγραμμισμένες. |
+| Center | `0` | Καθορίζει ότι τα κέντρα θα ευθυγραμμιστούν. |
+| Left | `1` | Καθορίζει ότι οι αριστερές πλευρές θα ευθυγραμμιστούν. |
+| Right | `2` | Καθορίζει ότι οι δεξιές πλευρές θα ευθυγραμμιστούν. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

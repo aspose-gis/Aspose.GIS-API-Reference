@@ -1,14 +1,14 @@
 ---
-title: NullColorizer.Instance
-second_title: Αναφορά Aspose.GIS για .NET API
-description: NullColorizer ιδιοκτησία. Λαμβάνει ένα παράδειγμα τουNullColorizer .
+title: "NullColorizer.Instance"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "NullColorizer ιδιότητα. Λαμβάνει μια παρουσία του NullColorizer"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-Λαμβάνει ένα παράδειγμα του`NullColorizer` .
+Λαμβάνει μια παρουσία του `NullColorizer`.
 
 ```csharp
 public static NullColorizer Instance { get; }
@@ -17,7 +17,7 @@ public static NullColorizer Instance { get; }
 ### Δείτε επίσης
 
 * class [NullColorizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

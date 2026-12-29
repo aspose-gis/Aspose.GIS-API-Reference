@@ -1,14 +1,14 @@
 ---
-title: RasterRect.Width
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterRect ιδιοκτησία. Λαμβάνει πλάτος καταμέτρηση στηλών.
+title: "RasterRect.Width"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterRect. Λαμβάνει τον αριθμό των στηλών του πλάτους"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-Λαμβάνει πλάτος (καταμέτρηση στηλών).
+Λαμβάνει το πλάτος (αριθμός στηλών).
 
 ```csharp
 public int Width { get; }
@@ -17,7 +17,7 @@ public int Width { get; }
 ### Δείτε επίσης
 
 * class [RasterRect](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterrect/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

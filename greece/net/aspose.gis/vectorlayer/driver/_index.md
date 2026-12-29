@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Driver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer ιδιοκτησία. Λαμβάνει τοDriver που δημιούργησε αυτό το επίπεδο.
+title: "VectorLayer.Driver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα VectorLayer. Λαμβάνει το Driver που δημιούργησε αυτό το επίπεδο"
 type: docs
 weight: 50
 url: /el/net/aspose.gis/vectorlayer/driver/
 ---
 ## VectorLayer.Driver property
 
-Λαμβάνει το`Driver` που δημιούργησε αυτό το επίπεδο.
+Λαμβάνει το `Driver` που δημιούργησε αυτό το επίπεδο.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

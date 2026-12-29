@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.VerticalOffset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointLabelPlacement ιδιοκτησία. Καθορίζει την κατακόρυφη μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης των ετικετών.
+title: "PointLabelPlacement.VerticalOffset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointLabelPlacement ιδιότητα. Καθορίζει την κάθετη μετατόπιση από τη θέση ενός σημείου στο σημείο αγκύρωσης των ετικετών"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/
 ---
 ## PointLabelPlacement.VerticalOffset property
 
-Καθορίζει την κατακόρυφη μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης των ετικετών.
+Καθορίζει την κάθετη απόσταση από τη θέση ενός σημείου μέχρι το σημείο αγκύρωσης της ετικέτας.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

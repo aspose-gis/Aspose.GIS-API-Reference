@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer ιδιοκτησία. Λαμβάνει τοFeature στον καθορισμένο δείκτη.
+title: "VectorLayer.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VectorLayer ιδιότητα. Επιστρέφει το Feature στο καθορισμένο δείκτη."
 type: docs
 weight: 70
 url: /el/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Λαμβάνει το[`Feature`](../../feature/) στον καθορισμένο δείκτη.
+Επιστρέφει το [`Feature`](../../feature/) στο καθορισμένο δείκτη.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,26 +16,26 @@ public virtual Feature this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Το ευρετήριο του χαρακτηριστικού. |
+| δείκτης | Ο δείκτης του χαρακτηριστικού. |
 
-### Αξία περιουσίας
+### Property Value
 
-Το[`Feature`](../../feature/) .
+Το [`Feature`](../../feature/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | πετιέται εάν ανοιχτεί το επίπεδο μόνο για εγγραφή. |
+| InvalidOperationException | Εκτοξεύεται εάν το στρώμα ανοίξει μόνο για εγγραφή. |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση της δυνατότητας από το αρχείο. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του χαρακτηριστικού από το αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

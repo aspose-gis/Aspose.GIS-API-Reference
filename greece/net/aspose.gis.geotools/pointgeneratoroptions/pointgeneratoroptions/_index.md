@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.PointGeneratorOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointGeneratorOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "PointGeneratorOptions.PointGeneratorOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointGeneratorOptions constructor. Δημιουργήστε μια παρουσία χρησιμοποιώντας τις προεπιλεγμένες επιλογές"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geotools/pointgeneratoroptions/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Δημιουργήστε ένα στιγμιότυπο χρησιμοποιώντας τις προεπιλεγμένες επιλογές.
 
 ```csharp
 public PointGeneratorOptions()
@@ -17,7 +17,7 @@ public PointGeneratorOptions()
 ### Δείτε επίσης
 
 * class [PointGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Drivers.SqlServer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη βάση δεδομένων του SQL Server.
+title: "Drivers.SqlServer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Drivers ιδιότητα. Ένας οδηγός για τη βάση δεδομένων SQL Server"
 type: docs
-weight: 170
+weight: 220
 url: /el/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
 
-Ένα πρόγραμμα οδήγησης για τη βάση δεδομένων του SQL Server.
+Ένας οδηγός για τη βάση δεδομένων SQL Server.
 
 ```csharp
 public static SqlServerDriver SqlServer { get; }
@@ -18,7 +18,7 @@ public static SqlServerDriver SqlServer { get; }
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "RasterLayer.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 200
 url: /el/net/aspose.gis.raster/rasterlayer/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.raster/rasterlayer/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.PrimeMeridian
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeocentricSpatialReferenceSystem ιδιοκτησία. Πρώτος μεσημβρινός επιστροφής αυτού του SRS.
+title: "GeocentricSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeocentricSpatialReferenceSystem ιδιότητα. Επιστρέφει το αρχικό μεσημβρινό αυτού του SRS"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/primemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.PrimeMeridian property
 
-Πρώτος μεσημβρινός επιστροφής αυτού του SRS.
+Επιστρέφει το πρωτεύον μεσημβρινό αυτού του SRS.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeocentricSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

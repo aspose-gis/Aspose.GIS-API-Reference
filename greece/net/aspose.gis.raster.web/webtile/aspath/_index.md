@@ -1,27 +1,27 @@
 ---
-title: WebTile.AsPath
-second_title: Αναφορά Aspose.GIS για .NET API
-description: WebTile μέθοδος. Παρουσιάζει το περιεχόμενο του πλακιδίου ως URL ή διαδρομή σε ένα αρχείο.
+title: "WebTile.AsPath"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "WebTile μέθοδος. Παρουσιάζει το περιεχόμενο του πλακιδίου ως URL ή διαδρομή σε αρχείο"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-Παρουσιάζει το περιεχόμενο του πλακιδίου ως URL ή διαδρομή σε ένα αρχείο.
+Παρουσιάζει το περιεχόμενο του πλακιδίου ως URL ή διαδρομή προς αρχείο.
 
 ```csharp
 public abstract string AsPath()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Url ή Διαδρομή προς ένα αρχείο
+URL ή διαδρομή σε αρχείο
 
 ### Δείτε επίσης
 
 * class [WebTile](../)
-* χώρος ονομάτων [Aspose.Gis.Raster.Web](../../webtile/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

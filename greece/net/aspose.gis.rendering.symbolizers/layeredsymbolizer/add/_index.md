@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.Add
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LayeredSymbolizer μέθοδος. Προσθέτει τον καθορισμένο συμβολισμό.
+title: "LayeredSymbolizer.Add"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος LayeredSymbolizer. Προσθέτει τον καθορισμένο συμβολιστή"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
 ---
 ## LayeredSymbolizer.Add method
 
-Προσθέτει τον καθορισμένο συμβολισμό.
+Προσθέτει τον καθορισμένο συμβολιστή.
 
 ```csharp
 public void Add(VectorSymbolizer symbolizer)
@@ -16,13 +16,13 @@ public void Add(VectorSymbolizer symbolizer)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Ο συμβολισμός για προσθήκη. |
+| symbolizer | VectorSymbolizer | Ο συμβολιστής προς προσθήκη. |
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

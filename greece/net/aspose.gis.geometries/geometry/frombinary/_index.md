@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromBinary
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Δημιουργεί μια γεωμετρία από τη γνωστή δυαδική αναπαράστασή του.
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Δημιουργεί μια γεωμετρία από την αναπαράσταση WellKnown Binary της"
 type: docs
-weight: 460
+weight: 470
 url: /el/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Δημιουργεί μια γεωμετρία από τη γνωστή δυαδική αναπαράστασή του.
+Δημιουργεί μια γεωμετρία από την αναπαράσταση Well-Known Binary της.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -16,32 +16,32 @@ public static IGeometry FromBinary(byte[] wkb)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| wkb | Byte[] | Γνωστή δυαδική αναπαράσταση μιας γεωμετρίας. |
+| wkb | Byte[] | Αναπαράσταση Well-Known Binary μιας γεωμετρίας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία που αντιπροσωπεύεται από το όρισμα.
+Μια γεωμετρία που αναπαρίσταται από το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 | NotSupportedException | Το όρισμα αντιπροσωπεύει μια γεωμετρία μη υποστηριζόμενου τύπου. |
-| FormatException | Το όρισμα δεν είναι έγκυρο Γνωστό Δυαδικό. |
+| FormatException | Το όρισμα δεν είναι έγκυρο Well-Known Binary. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Δημιουργεί μια γεωμετρία από τη γνωστή δυαδική αναπαράστασή του.
+Δημιουργεί μια γεωμετρία από την αναπαράσταση Well-Known Binary της.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,31 +49,31 @@ public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialRef
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| wkb | Byte[] | Γνωστή δυαδική αναπαράσταση μιας γεωμετρίας. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό Σύστημα Αναφοράς που θα εκχωρηθεί στη γεωμετρία. |
+| wkb | Byte[] | Αναπαράσταση Well-Known Binary μιας γεωμετρίας. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα Χωρικής Αναφοράς που θα εκχωρηθεί στη γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία που αντιπροσωπεύεται από το όρισμα.
+Μια γεωμετρία που αναπαρίσταται από το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 | NotSupportedException | Το όρισμα αντιπροσωπεύει μια γεωμετρία μη υποστηριζόμενου τύπου. |
-| FormatException | Το όρισμα δεν είναι έγκυρο Γνωστό Δυαδικό. |
+| FormatException | Το όρισμα δεν είναι έγκυρο Well-Known Binary. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν υπάρχουν επιπλέον byte μετά τη γεωμετρία αFormatException απορρίπτεται.
+Εάν υπάρχουν επιπλέον bytes μετά τη γεωμετρία, ρίχνεται μια εξαίρεση FormatException.
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

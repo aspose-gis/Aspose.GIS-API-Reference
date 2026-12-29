@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence μέθοδος. Επιλέγει χαρακτηριστικά με τιμή χαρακτηριστικού μικρότερη από την παρεχόμενη τιμή.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeaturesSequence μέθοδος. Επιλέγει χαρακτηριστικά με τιμή ιδιότητας μικρότερη από την παρεχόμενη τιμή"
 type: docs
-weight: 150
+weight: 160
 url: /el/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
 
-Επιλέγει χαρακτηριστικά με τιμή χαρακτηριστικού μικρότερη από την παρεχόμενη τιμή.
+Επιλέγει χαρακτηριστικά με τιμή χαρακτηριστικού μικρότερη από τη δοσμένη τιμή.
 
 ```csharp
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| T | Τύπος τιμής προς σύγκριση. |
-| attributeName | Χαρακτηριστικό για φιλτράρισμα κατά. |
-| value | Αξία προς σύγκριση. |
+| T | Τύπος της τιμής για σύγκριση. |
+| attributeName | Ιδιότητα για φιλτράρισμα. |
+| τιμή | Τιμή για σύγκριση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Λειτουργίες με τιμή χαρακτηριστικού μικρότερη από την παρεχόμενη τιμή.
+Χαρακτηριστικά με τιμή ιδιότητας μικρότερη από την παρεχόμενη τιμή.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν υπάρχει χαρακτηριστικό με τέτοιο όνομα σε αυτήν την ακολουθία χαρακτηριστικών. |
+| ArgumentException | Δεν υπάρχει ιδιότητα με αυτό το όνομα σε αυτή τη σειρά στοιχείων. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

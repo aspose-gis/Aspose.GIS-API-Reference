@@ -1,14 +1,14 @@
 ---
-title: Labeling.Null
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Labeling ιδιοκτησία. Λαμβάνει ένα παράδειγμα τουNullLabeling .
+title: "Labeling.Null"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Labeling ιδιότητα. Επιστρέφει μια παρουσία του NullLabeling"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-Λαμβάνει ένα παράδειγμα του[`NullLabeling`](../../nulllabeling/) .
+Επιστρέφει μια παρουσία του [`NullLabeling`](../../nulllabeling/).
 
 ```csharp
 public static NullLabeling Null { get; }
@@ -18,7 +18,7 @@ public static NullLabeling Null { get; }
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

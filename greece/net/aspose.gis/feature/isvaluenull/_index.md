@@ -1,14 +1,14 @@
 ---
-title: Feature.IsValueNull
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Feature μέθοδος. Καθορίζει εάν το καθορισμένο χαρακτηριστικό έχει οριστεί ρητά σεμηδενικό τιμή.
+title: "Feature.IsValueNull"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Feature method. Καθορίζει εάν το συγκεκριμένο χαρακτηριστικό έχει οριστεί ρητά σε τιμή null"
 type: docs
 weight: 80
 url: /el/net/aspose.gis/feature/isvaluenull/
 ---
 ## Feature.IsValueNull method
 
-Καθορίζει εάν το καθορισμένο χαρακτηριστικό έχει οριστεί ρητά σε`μηδενικό` τιμή.
+Καθορίζει εάν το συγκεκριμένο χαρακτηριστικό έχει οριστεί ρητά σε τιμή `null`.
 
 ```csharp
 public bool IsValueNull(string attributeName)
@@ -18,22 +18,22 @@ public bool IsValueNull(string attributeName)
 | --- | --- | --- |
 | attributeName | String | Όνομα του χαρακτηριστικού. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν η τιμή του χαρακτηριστικού είναι`μηδενικό` ; σε διαφορετική περίπτωση,`false` .
+`true` εάν η τιμή του χαρακτηριστικού είναι `null`; διαφορετικά, `false`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το χαρακτηριστικό δεν είναι κλειδωμένο. |
 | ArgumentException | Το χαρακτηριστικό με αυτό το όνομα δεν υπάρχει σε αυτό το επίπεδο. |
-| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι`μηδενικό`. |
+| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [Feature](../)
-* χώρος ονομάτων [Aspose.Gis](../../feature/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

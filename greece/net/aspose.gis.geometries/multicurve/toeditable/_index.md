@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiCurve μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "MultiCurve.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "MultiCurve μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.geometries/multicurve/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/multicurve/toeditable/
 public MultiCurve ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [MultiCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multicurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

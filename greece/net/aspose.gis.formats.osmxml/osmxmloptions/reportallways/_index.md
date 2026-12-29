@@ -1,14 +1,14 @@
 ---
-title: OsmXmlOptions.ReportAllWays
-second_title: Αναφορά Aspose.GIS για .NET API
-description: OsmXmlOptions ιδιοκτησία. Αναφέρετε όλους τους τρόπους ως χαρακτηριστικά ακόμα κι αν δεν έχουν σημαντικές ετικέτες ή δεν έχουν κόμβους.
+title: "OsmXmlOptions.ReportAllWays"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "OsmXmlOptions ιδιότητα. Αναφέρει όλα τα ways ως χαρακτηριστικά ακόμη και αν δεν έχουν σημαντικές ετικέτες ή δεν έχουν κόμβους"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.osmxml/osmxmloptions/reportallways/
 ---
 ## OsmXmlOptions.ReportAllWays property
 
-Αναφέρετε όλους τους τρόπους ως χαρακτηριστικά, ακόμα κι αν δεν έχουν σημαντικές ετικέτες ή δεν έχουν κόμβους.
+Αναφορά όλων των διαδρομών ως χαρακτηριστικά, ακόμη και αν δεν έχουν σημαντικές ετικέτες ή δεν έχουν κανέναν κόμβο.
 
 ```csharp
 public bool ReportAllWays { get; set; }
@@ -17,7 +17,7 @@ public bool ReportAllWays { get; set; }
 ### Δείτε επίσης
 
 * class [OsmXmlOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

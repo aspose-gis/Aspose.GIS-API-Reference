@@ -1,14 +1,14 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Καταργεί το διανυσματικό επίπεδο με καθορισμένο όνομα.
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Dataset method. Αφαιρεί το διανυσματικό στρώμα με το καθορισμένο όνομα"
 type: docs
-weight: 130
+weight: 150
 url: /el/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-Καταργεί το διανυσματικό επίπεδο με καθορισμένο όνομα.
+Αφαιρεί το διανυσματικό στρώμα με το καθορισμένο όνομα.
 
 ```csharp
 public virtual void RemoveLayer(string name)
@@ -16,13 +16,13 @@ public virtual void RemoveLayer(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του στρώματος |
+| όνομα | String | Όνομα του στρώματος |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν βρέθηκε επίπεδο με καθορισμένο όνομα. |
+| ArgumentException | Δεν βρέθηκε στρώμα με το καθορισμένο όνομα. |
 | NotSupportedException | Η αφαίρεση στρώματος δεν υποστηρίζεται. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την αφαίρεση του στρώματος. |
@@ -30,7 +30,7 @@ public virtual void RemoveLayer(string name)
 ### Δείτε επίσης
 
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

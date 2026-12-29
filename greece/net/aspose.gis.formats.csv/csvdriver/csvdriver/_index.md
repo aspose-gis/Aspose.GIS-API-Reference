@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.CsvDriver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CsvDriver κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "CsvDriver.CsvDriver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής CsvDriver. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.csv/csvdriver/csvdriver/
@@ -17,7 +17,7 @@ public CsvDriver()
 ### Δείτε επίσης
 
 * class [CsvDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

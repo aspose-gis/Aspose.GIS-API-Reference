@@ -1,28 +1,28 @@
 ---
-title: Geometry.GetExtent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Υπολογίζει και επιστρέφει μια οριοθέτηση αυτής της γεωμετρίας.
+title: "Geometry.GetExtent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Υπολογίζει και επιστρέφει μια περιβάλλουσα εμβέλεια αυτού του γεωμετρικού αντικειμένου."
 type: docs
 weight: 250
 url: /el/net/aspose.gis.geometries/geometry/getextent/
 ---
 ## Geometry.GetExtent method
 
-Υπολογίζει και επιστρέφει μια οριοθέτηση αυτής της γεωμετρίας.
+Υπολογίζει και επιστρέφει ένα περιβάλλον όριο αυτής της γεωμετρίας.
 
 ```csharp
 public Extent GetExtent()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια οριακή έκταση αυτής της γεωμετρίας.
+Μια περιβάλλουσα εμβέλεια αυτού του γεωμετρικού αντικειμένου.
 
 ### Δείτε επίσης
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

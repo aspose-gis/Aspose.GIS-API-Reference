@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabOptions.TextStringAttribute
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapInfoTabOptions ιδιοκτησία. Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει κείμενο του γραφικού αντικειμένου Κείμενο.
+title: "MapInfoTabOptions.TextStringAttribute"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MapInfoTabOptions. Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει το κείμενο του γραφικού αντικειμένου Text"
 type: docs
-weight: 30
+weight: 40
 url: /el/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/textstringattribute/
 ---
 ## MapInfoTabOptions.TextStringAttribute property
 
-Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει κείμενο του γραφικού αντικειμένου "Κείμενο".
+Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει το κείμενο του γραφικού αντικειμένου 'Text'.
 
 ```csharp
 public string TextStringAttribute { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Η μορφή της καρτέλας MapInfo Format καθορίζει ένα γραφικό αντικείμενο τύπου "Κείμενο". Το γραφικό αντικείμενο "Κείμενο" αντιπροσωπεύει μια ετικέτα σε έναν χάρτη. Εξάγουμε γραφικά αντικείμενα «Κείμενο» ως a[`Feature`](../../../aspose.gis/feature/) με[`Polygon`](../../../aspose.gis.geometries/polygon/) γεωμετρία που περιορίζει την ετικέτα. Το κείμενο της ετικέτας εξάγεται ως[`FeatureAttribute`](../../../aspose.gis/featureattribute/) . Αυτή η ιδιότητα καθορίζει το όνομα του χαρακτηριστικού που χρησιμοποιείται για την εξαγωγή κειμένου της ετικέτας. Η προεπιλεγμένη τιμή είναι`"συμβολοσειρά κειμένου"` .
+Η μορφή MapInfo Tab καθορίζει ένα γραφικό αντικείμενο τύπου 'Text'. Το γραφικό αντικείμενο 'Text' αντιπροσωπεύει μια ετικέτα σε χάρτη. Εξάγουμε τα γραφικά αντικείμενα 'Text' ως ένα [`Feature`](../../../aspose.gis/feature/) με γεωμετρία [`Polygon`](../../../aspose.gis.geometries/polygon/) που περιβάλλει την ετικέτα. Το κείμενο της ετικέτας εξάγεται ως [`FeatureAttribute`](../../../aspose.gis/featureattribute/). Αυτή η ιδιότητα καθορίζει το όνομα του χαρακτηριστικού που χρησιμοποιείται για την εξαγωγή του κειμένου της ετικέτας. Η προεπιλεγμένη τιμή είναι `\"textstring\"`.
 
 ### Δείτε επίσης
 
 * class [MapInfoTabOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

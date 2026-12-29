@@ -1,14 +1,14 @@
 ---
-title: Metered.ResetMeteredKey
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Metered μέθοδος. Καταργεί την προηγούμενη άδεια εγκατάστασης
+title: "Metered.ResetMeteredKey"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Metered μέθοδος. Αφαιρεί την προηγουμένως ρυθμισμένη άδεια"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/metered/resetmeteredkey/
 ---
 ## Metered.ResetMeteredKey method
 
-Καταργεί την προηγούμενη άδεια εγκατάστασης
+Αφαιρεί την προηγουμένως ρυθμισμένη άδεια
 
 ```csharp
 public static void ResetMeteredKey()
@@ -17,7 +17,7 @@ public static void ResetMeteredKey()
 ### Δείτε επίσης
 
 * class [Metered](../)
-* χώρος ονομάτων [Aspose.Gis](../../metered/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

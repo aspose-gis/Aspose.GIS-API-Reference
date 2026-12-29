@@ -1,14 +1,14 @@
 ---
-title: Class GeoTiffDriver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.GeoTiff.GeoTiffDriver τάξη. Ένα πρόγραμμα οδήγησης για το ράστερ Geo TIFF.
+title: "Κλάση GeoTiffDriver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.GeoTiff.GeoTiffDriver κλάση. Ένας οδηγός για το ραστέρ Geo TIFF"
 type: docs
-weight: 320
+weight: 1930
 url: /el/net/aspose.gis.formats.geotiff/geotiffdriver/
 ---
 ## GeoTiffDriver class
 
-Ένα πρόγραμμα οδήγησης για το ράστερ Geo TIFF.
+Ένας οδηγός για το raster Geo TIFF.
 
 ```csharp
 public class GeoTiffDriver : RasterDriver
@@ -16,25 +16,25 @@ public class GeoTiffDriver : RasterDriver
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει επίπεδα ράστερ. |
+| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει ραστερικά επίπεδα. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(AbstractPath) | Ανοίγει το επίπεδο για ανάγνωση. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | Ανοίγει το επίπεδο για ανάγνωση. |
-| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_1)(AbstractPath, GeoTiffOptions) | Ανοίγει ένα επίπεδο για ανάγνωση. |
+| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_1)(AbstractPath, GeoTiffOptions) | Ανοίγει ένα στρώμα για ανάγνωση. |
 | override [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | Ανοίγει το επίπεδο για ανάγνωση. |
-| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_4)(string, GeoTiffOptions) | Ανοίγει ένα επίπεδο για ανάγνωση. |
+| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_4)(string, GeoTiffOptions) | Ανοίγει ένα στρώμα για ανάγνωση. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | Ανοίγει το επίπεδο για ανάγνωση. |
 
 ### Δείτε επίσης
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
+* assembly [Aspose.GIS](../../)
 
 

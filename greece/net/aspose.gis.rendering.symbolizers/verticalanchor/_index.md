@@ -1,30 +1,30 @@
 ---
-title: Enum VerticalAnchor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.VerticalAnchor αρίθμηση. Καθορίζει την πλευρά που θα ευθυγραμμιστεί κατακόρυφα.
+title: "Απαρίθμηση VerticalAnchor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Καθορίζει τη πλευρά που θα ευθυγραμμιστεί κάθετα"
 type: docs
-weight: 1980
+weight: 4430
 url: /el/net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 ## VerticalAnchor enumeration
 
-Καθορίζει την πλευρά που θα ευθυγραμμιστεί κατακόρυφα.
+Καθορίζει την πλευρά που θα ευθυγραμμιστεί κάθετα.
 
 ```csharp
 public enum VerticalAnchor
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Center | `0` | Καθορίζει ότι τα κέντρα θα είναι ευθυγραμμισμένα. |
-| Top | `1` | Καθορίζει ότι οι επάνω πλευρές θα είναι ευθυγραμμισμένες. |
-| Bottom | `2` | Καθορίζει ότι οι κάτω πλευρές θα είναι ευθυγραμμισμένες |
+| Center | `0` | Καθορίζει ότι τα κέντρα θα ευθυγραμμιστούν. |
+| Top | `1` | Καθορίζει ότι οι άνω πλευρές θα ευθυγραμμιστούν. |
+| Bottom | `2` | Καθορίζει ότι οι κάτω πλευρές θα ευθυγραμμιστούν |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

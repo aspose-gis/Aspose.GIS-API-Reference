@@ -1,27 +1,27 @@
 ---
-title: SimplifySegmentsOptions.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimplifySegmentsOptions μέθοδος. Δημιουργία αντιγράφου αντικειμένου.
+title: "SimplifySegmentsOptions.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimplifySegmentsOptions method. Δημιουργήστε αντίγραφο του αντικειμένου"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geotools/simplifysegmentsoptions/clone/
 ---
 ## SimplifySegmentsOptions.Clone method
 
-Δημιουργία αντιγράφου αντικειμένου.
+Δημιουργήστε αντίγραφο του αντικειμένου.
 
 ```csharp
 public SimplifySegmentsOptions Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Οι επιλογές κλώνος.
+Το αντίγραφο των επιλογών.
 
 ### Δείτε επίσης
 
 * class [SimplifySegmentsOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

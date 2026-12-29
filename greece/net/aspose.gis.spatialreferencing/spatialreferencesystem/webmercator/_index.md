@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.WebMercator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. Web Mercator EPSG3857 χωρικό σύστημα αναφοράς.
+title: "SpatialReferenceSystem.WebMercator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SpatialReferenceSystem. Σύστημα αναφοράς χώρου Web Mercator EPSG3857."
 type: docs
 weight: 310
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/webmercator/
 ---
 ## SpatialReferenceSystem.WebMercator property
 
-Web Mercator (EPSG:3857) χωρικό σύστημα αναφοράς.
+Σύστημα αναφοράς χώρου Web Mercator (EPSG:3857).
 
 ```csharp
 public static ProjectedSpatialReferenceSystem WebMercator { get; }
@@ -18,7 +18,7 @@ public static ProjectedSpatialReferenceSystem WebMercator { get; }
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

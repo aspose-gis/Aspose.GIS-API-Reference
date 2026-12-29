@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LatitudeAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystemParameters ιδιοκτησία. Άξονας που περιγράφει γεωγραφικό πλάτος. Οι προεπιλογές είναι άξονας με βόρεια κατεύθυνση.
+title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystemParameters. Άξονας που περιγράφει το γεωγραφικό πλάτος. Η προεπιλογή είναι άξονας με βόρειο προσανατολισμό"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LatitudeAxis property
 
-Άξονας που περιγράφει γεωγραφικό πλάτος. Οι προεπιλογές είναι άξονας με βόρεια κατεύθυνση.
+Άξονας που περιγράφει το γεωγραφικό πλάτος. Η προεπιλογή είναι άξονας με κατεύθυνση βορρά.
 
 ```csharp
 public Axis LatitudeAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis LatitudeAxis { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Πετάχτηκε από τον ρυθμιστή εάν η κατεύθυνση του άξονα δεν είναιNorth ήSouth . |
+| ArgumentException | Εκτοπίζεται από το setter εάν η κατεύθυνση του άξονα δεν είναι Βορρά ή Νότο. |
 
 ### Δείτε επίσης
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

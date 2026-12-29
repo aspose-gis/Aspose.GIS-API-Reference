@@ -1,14 +1,14 @@
 ---
-title: Curve.Dimension
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Curve ιδιοκτησία. Λαμβάνει την τοπολογική διάσταση αυτούGeometry .
+title: "Curve.Dimension"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Curve. Επιστρέφει τη τοπολογική διάσταση αυτής της Geometry."
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/curve/dimension/
 ---
 ## Curve.Dimension property
 
-Λαμβάνει την τοπολογική διάσταση αυτού[`Geometry`](../../geometry/) .
+Λαμβάνει τη τοπολογική διάσταση αυτής της [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Curve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

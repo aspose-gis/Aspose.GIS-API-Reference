@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.CellSize
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer ιδιοκτησία. Λαμβάνει το μέγεθος κελιού ή pixel του ράστερ.
+title: "RasterLayer.CellSize"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterLayer. Λαμβάνει το μέγεθος κελιού ή pixel του ραστερ"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.raster/rasterlayer/cellsize/
 ---
 ## RasterLayer.CellSize property
 
-Λαμβάνει το μέγεθος κελιού ή pixel του ράστερ.
+Λαμβάνει το μέγεθος του κελιού ή του pixel του raster.
 
 ```csharp
 public abstract IRasterCellSize CellSize { get; }
@@ -18,7 +18,7 @@ public abstract IRasterCellSize CellSize { get; }
 
 * interface [IRasterCellSize](../../irastercellsize/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

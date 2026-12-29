@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.IPolygon διεπαφή. ΑICurvePolygon των οποίων τα όρια ορίζονται από γραμμικούς δακτυλίους.
+title: "Διεπαφή IPolygon"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Διεπαφή Aspose.Gis.Geometries.IPolygon. Ένα IPolygon των οποίων τα όρια ορίζονται από γραμμικούς δακτυλίους"
 type: docs
-weight: 1100
+weight: 2880
 url: /el/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-Α[`ICurvePolygon`](../icurvepolygon/) των οποίων τα όρια ορίζονται από γραμμικούς δακτυλίους.
+Ένα `IPolygon` των οποίων τα όρια ορίζονται από γραμμικούς δακτυλίους.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -16,21 +16,21 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Παίρνει το εξωτερικό δαχτυλίδι. |
+| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Αποκτά το εξωτερικό δακτύλιο. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Παίρνει τον εσωτερικό δακτύλιο από τον δείκτη του. |
+| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Αποκτά τον εσωτερικό δακτύλιο με βάση το ευρετήριο του. |
 | [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας. |
 
 ### Δείτε επίσης
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

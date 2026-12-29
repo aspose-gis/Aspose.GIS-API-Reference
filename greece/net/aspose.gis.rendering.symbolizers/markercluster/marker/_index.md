@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.Marker
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MarkerCluster ιδιοκτησία. Καθορίζει το σύμβολο του δείκτη στο κέντρο του συμπλέγματος.
+title: "MarkerCluster.Marker"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MarkerCluster. Καθορίζει το σύμβολο σημειωτή στο κέντρο του συμπλέγματος"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 ---
 ## MarkerCluster.Marker property
 
-Καθορίζει το σύμβολο του δείκτη στο κέντρο του συμπλέγματος.
+Καθορίζει τον συμβολιστή σημείου στο κέντρο του συγκρότηματος.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

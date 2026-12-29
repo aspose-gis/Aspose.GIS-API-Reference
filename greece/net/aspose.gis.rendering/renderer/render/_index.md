@@ -1,7 +1,7 @@
 ---
-title: Renderer.Render
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Renderer μέθοδος. Αποδίδει χάρτη.
+title: "Renderer.Render"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Renderer. Απεικονίζει χάρτη"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering/renderer/render/
@@ -16,22 +16,22 @@ public void Render(Map map, string outputPath)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| map | Map | Χάρτης για απόδοση. |
+| χάρτης | Χάρτης | Χάρτης για απόδοση. |
 | outputPath | String | Διαδρομή προς το αρχείο εξόδου. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα είναι`null`. |
+| ArgumentNullException | Κάθε όρισμα είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
 
 * class [Map](../../map/)
 * class [Renderer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../renderer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -45,14 +45,14 @@ public void Render(Map map, AbstractPath outputPath)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| map | Map | Χάρτης για απόδοση. |
+| χάρτης | Χάρτης | Χάρτης για απόδοση. |
 | outputPath | AbstractPath | Διαδρομή προς το αρχείο εξόδου. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα είναι`null`. |
+| ArgumentNullException | Κάθε όρισμα είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
@@ -60,7 +60,7 @@ public void Render(Map map, AbstractPath outputPath)
 * class [Map](../../map/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../renderer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderer/)
+* assembly [Aspose.GIS](../../../)
 
 

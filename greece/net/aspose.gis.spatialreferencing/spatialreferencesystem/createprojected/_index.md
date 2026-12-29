@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateProjected
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργία προβαλλόμενου SRS από προσαρμοσμένες παραμέτρους.
+title: "SpatialReferenceSystem.CreateProjected"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem μέθοδος. Δημιουργήστε προβλεπόμενο SRS από προσαρμοσμένες παραμέτρους"
 type: docs
 weight: 380
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-Δημιουργία προβαλλόμενου SRS από προσαρμοσμένες παραμέτρους.
+Δημιουργήστε προβλεπόμενο SRS από προσαρμοσμένες παραμέτρους.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(
@@ -17,18 +17,18 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| parameters | ProjectedSpatialReferenceSystemParameters | Παράμετροι για δημιουργία από. |
-| identifier | Identifier | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η επισύναψη ενός αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους SRS. Εναπόκειται σε εσάς να διασφαλίσετε τη συνοχή του αναγνωριστικού και των παραμέτρων SRS. |
+| παράμετροι | ProjectedSpatialReferenceSystemParameters | Παράμετροι για δημιουργία |
+| αναγνωριστικό | Αναγνωριστικό | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η προσθήκη ενός Αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους του SRS. Εξαρτάται από εσάς να διασφαλίσετε τη συνέπεια του αναγνωριστικού και των παραμέτρων του SRS. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέο Προβαλλόμενο SRS.
+Νέο προβλεπόμενο SRS.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η βάση SRS στις παραμέτρους είναι`null` . Μέθοδος προβολής σε παραμέτρους είναι`null` . |
+| InvalidOperationException | Η βασική SRS στις παραμέτρους είναι `null`. Η μέθοδος προβολής στις παραμέτρους είναι `null`. |
 
 ### Δείτε επίσης
 
@@ -36,7 +36,7 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 * class [ProjectedSpatialReferenceSystemParameters](../../projectedspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

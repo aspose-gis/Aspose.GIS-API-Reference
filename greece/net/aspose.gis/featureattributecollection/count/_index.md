@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection ιδιοκτησία. Παίρνει τον αριθμό των χαρακτηριστικών στο aFeature .
+title: "FeatureAttributeCollection.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection ιδιότητα. Επιστρέφει τον αριθμό των χαρακτηριστικών σε ένα Feature"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-Παίρνει τον αριθμό των χαρακτηριστικών στο a[`Feature`](../../feature/) .
+Επιστρέφει τον αριθμό των χαρακτηριστικών σε ένα [`Feature`](../../feature/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο αριθμός των χαρακτηριστικών στο α[`Feature`](../../feature/) .
+Ο αριθμός των χαρακτηριστικών σε ένα [`Feature`](../../feature/).
 
 ### Δείτε επίσης
 
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

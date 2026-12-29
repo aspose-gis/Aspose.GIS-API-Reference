@@ -1,28 +1,28 @@
 ---
-title: LayeredSymbolizer.GetEnumerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LayeredSymbolizer μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "LayeredSymbolizer.GetEnumerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος LayeredSymbolizer. Επιστρέφει έναν απαριθμητή που διατρέχει τη συλλογή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/
 ---
 ## LayeredSymbolizer.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν επαναλήπτη που διασχίζει τη συλλογή.
 
 ```csharp
 public IEnumerator<VectorSymbolizer> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας αριθμητής που μπορεί να χρησιμοποιηθεί για τη διαπέραση της συλλογής.
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

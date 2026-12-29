@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RuleBasedSymbolizer ιδιοκτησία. Λαμβάνει τον αριθμό των κανόνων.
+title: "RuleBasedSymbolizer.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RuleBasedSymbolizer. Παίρνει τον αριθμό των κανόνων"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
 public int Count { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ο αριθμός των κανόνων.
 
 ### Δείτε επίσης
 
 * class [RuleBasedSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

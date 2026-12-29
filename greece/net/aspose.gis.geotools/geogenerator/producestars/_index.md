@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoGenerator μέθοδος. Δημιουργεί μια σειρά από αστέρια όλα σε μια δεδομένη έκταση.
+title: "GeoGenerator.ProduceStars"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeoGenerator. Δημιουργεί έναν πίνακα αστεριών, όλα εντός ενός δεδομένου εμβέλειας"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Δημιουργεί μια σειρά από αστέρια, όλα σε μια δεδομένη έκταση.
+Δημιουργεί έναν πίνακα αστεριών, όλα εντός ενός δεδομένου εύρους.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
@@ -16,20 +16,20 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Extent | Καθορισμένη περιοχή (βλ[`Εκταση`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Επιλογές δημιουργίας πολυγώνου (βλ[`StarGeneratorOptions`](../../stargeneratoroptions/)) |
+| rect | Extent | Καθορισμένη περιοχή (δείτε [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Επιλογές δημιουργίας πολυγώνου (δείτε [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Συστοιχία αστεριών (βλ. απαρίθμηση των[`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
+Πίνακας αστεριών (δείτε την απαρίθμηση του [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο αριθμός των αστεριών πρέπει να είναι μεγαλύτερος από ένα. |
-| NullReferenceException | Η έκταση πρέπει να έχει τιμή (όχι NULL) |
-| ArgumentException | Το ελάχιστο και το μέγιστο μήκη πρέπει να είναι άνισα και μεγαλύτερα από 3 |
+| NullReferenceException | Το Extent πρέπει να έχει τιμή (να μην είναι NULL) |
+| ArgumentException | Το ελάχιστο και το μέγιστο μήκος πρέπει να είναι διαφορετικά και μεγαλύτερα από 3 |
 | ArgumentException | Το μέγιστο μήκος πρέπει να είναι μεγαλύτερο από το ελάχιστο |
 
 ### Δείτε επίσης
@@ -38,7 +38,7 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geogenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

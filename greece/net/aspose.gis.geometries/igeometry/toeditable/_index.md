@@ -1,7 +1,7 @@
 ---
-title: IGeometry.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "IGeometry.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IGeometry. Επιστρέφει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 340
 url: /el/net/aspose.gis.geometries/igeometry/toeditable/
@@ -14,7 +14,7 @@ url: /el/net/aspose.gis.geometries/igeometry/toeditable/
 public Geometry ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
@@ -22,8 +22,8 @@ public Geometry ToEditable()
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,23 +38,23 @@ public T ToEditable<T>()
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| T | Τύπος γεωμετρίας προς λήψη. Πρέπει να είναι κληρονόμος του[`Geometry`](../../geometry/) τάξη. |
+| T | Τύπος της γεωμετρίας που θα ληφθεί. Πρέπει να είναι κληρονόμος της κλάσης [`Geometry`](../../geometry/) |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidCastException | Δεν είναι δυνατή η μετάδοση ενός επεξεργάσιμου αντιγράφου αυτής της γεωμετρίας για πληκτρολόγηση*T* . |
+| InvalidCastException | Αδυναμία μετατροπής ενός επεξεργάσιμου αντιγράφου αυτής της γεωμετρίας στον τύπο *T*. |
 
 ### Δείτε επίσης
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

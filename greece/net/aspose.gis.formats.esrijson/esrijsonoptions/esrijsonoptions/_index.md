@@ -1,14 +1,14 @@
 ---
-title: EsriJsonOptions.EsriJsonOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: EsriJsonOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "EsriJsonOptions.EsriJsonOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "EsriJsonOptions Κατασκευαστής. Δημιουργήστε νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.esrijson/esrijsonoptions/esrijsonoptions/
 ---
 ## EsriJsonOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public EsriJsonOptions()
@@ -17,7 +17,7 @@ public EsriJsonOptions()
 ### Δείτε επίσης
 
 * class [EsriJsonOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

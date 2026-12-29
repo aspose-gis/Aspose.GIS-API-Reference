@@ -1,27 +1,27 @@
 ---
-title: PointGeneratorOptions.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointGeneratorOptions μέθοδος. Κλωνοποίηση αντικειμένου μεταξύ τους.
+title: "PointGeneratorOptions.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointGeneratorOptions method. Κλωνοποιήστε το αντικείμενο σε άλλο"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geotools/pointgeneratoroptions/clone/
 ---
 ## PointGeneratorOptions.Clone method
 
-Κλωνοποίηση αντικειμένου μεταξύ τους.
+Κλωνοποιήστε το αντικείμενο σε άλλο.
 
 ```csharp
 public PointGeneratorOptions Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Αντικείμενο κλώνου ο ένας στον άλλο[`PointGeneratorOptions`](../).
+Κλωνοποιήστε το αντικείμενο σε άλλο [`PointGeneratorOptions`](../).
 
 ### Δείτε επίσης
 
 * class [PointGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CircularString.HasZ
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CircularString ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+title: "CircularString.HasZ"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CircularString. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη Z"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.geometries/circularstring/hasz/
 ---
 ## CircularString.HasZ property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτή η περίπτωση έχει συντεταγμένη Z. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη Z· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

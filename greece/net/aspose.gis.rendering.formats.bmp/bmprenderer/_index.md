@@ -1,14 +1,14 @@
 ---
-title: Class BmpRenderer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer τάξη. ΑRenderer που αποδίδειMap σε αρχείο BMP.
+title: "Κλάση BmpRenderer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer κλάση. Ένας Renderer που αποδίδει το Map σε αρχείο BMP"
 type: docs
-weight: 1560
+weight: 4010
 url: /el/net/aspose.gis.rendering.formats.bmp/bmprenderer/
 ---
 ## BmpRenderer class
 
-Α[`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../../aspose.gis.rendering/map/) σε αρχείο BMP.
+Ένας [`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει το [`Map`](../../aspose.gis.rendering/map/) σε αρχείο BMP.
 
 ```csharp
 public class BmpRenderer : Renderer
@@ -16,7 +16,7 @@ public class BmpRenderer : Renderer
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Αποδίδει χάρτη. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Αποδίδει χάρτη. |
@@ -24,7 +24,7 @@ public class BmpRenderer : Renderer
 ### Δείτε επίσης
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
+* assembly [Aspose.GIS](../../)
 
 

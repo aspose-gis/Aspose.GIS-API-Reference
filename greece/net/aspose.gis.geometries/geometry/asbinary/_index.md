@@ -1,38 +1,38 @@
 ---
-title: Geometry.AsBinary
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Μεταφράζει αυτή τη γεωμετρία στη γνωστή δυαδική αναπαράστασή της.
+title: "Geometry.AsBinary"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Μεταφράζει αυτή τη γεωμετρία στην αναπαράσταση WellKnown Binary της"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.geometries/geometry/asbinary/
 ---
 ## AsBinary() {#asbinary}
 
-Μεταφράζει αυτή τη γεωμετρία στη γνωστή δυαδική αναπαράστασή της.
+Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Binary.
 
 ```csharp
 public byte[] AsBinary()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Γνωστή δυαδική αναπαράσταση αυτής της γεωμετρίας.
+Αναπαράσταση Well-Known Binary αυτής της γεωμετρίας.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Η έξοδος αυτής της μεθόδου είναι μέσαIso Παραλλαγή WKB.
+Η έξοδος αυτής της μεθόδου είναι σε παραλλαγή Iso WKB.
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsBinary(WkbVariant) {#asbinary_1}
 
-Μεταφράζει αυτή τη γεωμετρία στη γνωστή δυαδική αναπαράστασή της.
+Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Binary.
 
 ```csharp
 public byte[] AsBinary(WkbVariant variant)
@@ -40,24 +40,24 @@ public byte[] AsBinary(WkbVariant variant)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| variant | WkbVariant | Γνωστή δυαδική παραλλαγή προς χρήση. |
+| παραλλαγή | WkbVariant | Παραλλαγή Well-Known Binary για χρήση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Γνωστή δυαδική αναπαράσταση αυτής της γεωμετρίας.
+Αναπαράσταση Well-Known Binary αυτής της γεωμετρίας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Η γεωμετρία δεν μπορεί να αναπαρασταθεί στην παραλλαγή WKB που ζητήθηκε. Προς το παρόν αυτό συμβαίνει όταν [`HasCurveGeometry`](../hascurvegeometry/) της γεωμετρίας είναι`true` και η παραλλαγή WKB είναι SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* δεν είναι έγκυρο[`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | Η Geometry δεν μπορεί να αναπαρασταθεί στην αιτούμενη παραλλαγή WKB. Αυτή τη στιγμή αυτό συμβαίνει όταν το [`HasCurveGeometry`](../hascurvegeometry/) της γεωμετρίας είναι `true` και η παραλλαγή WKB είναι SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *παραλλαγή* δεν είναι έγκυρη [`WkbVariant`](../../wkbvariant/). |
 
 ### Δείτε επίσης
 
 * enum [WkbVariant](../../wkbvariant/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

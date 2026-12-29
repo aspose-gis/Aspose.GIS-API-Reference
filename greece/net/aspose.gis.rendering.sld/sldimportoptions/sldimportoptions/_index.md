@@ -1,7 +1,7 @@
 ---
-title: SldImportOptions.SldImportOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SldImportOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "SldImportOptions.SldImportOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής SldImportOptions. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
@@ -17,7 +17,7 @@ public SldImportOptions()
 ### Δείτε επίσης
 
 * class [SldImportOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

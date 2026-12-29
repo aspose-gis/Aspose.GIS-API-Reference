@@ -1,14 +1,14 @@
 ---
-title: MixedGeometrySymbolizer.PolygonSymbolizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MixedGeometrySymbolizer ιδιοκτησία. Καθορίζει έναν συμβολισμό που θα χρησιμοποιηθεί για γεωμετρίες πολυγώνων στο επίπεδο.
+title: "MixedGeometrySymbolizer.PolygonSymbolizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MixedGeometrySymbolizer. Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες πολυγώνου στο επίπεδο"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PolygonSymbolizer property
 
-Καθορίζει έναν συμβολισμό που θα χρησιμοποιηθεί για γεωμετρίες πολυγώνων στο επίπεδο.
+Καθορίζει έναν συμβολιστή για χρήση σε γεωμετρίες πολυγώνου στο επίπεδο.
 
 ```csharp
 public VectorSymbolizer PolygonSymbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer PolygonSymbolizer { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

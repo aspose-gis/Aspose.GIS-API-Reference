@@ -1,14 +1,14 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SqlServerOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής SqlServerOptions. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
 ---
 ## SqlServerOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public SqlServerOptions()
@@ -17,7 +17,7 @@ public SqlServerOptions()
 ### Δείτε επίσης
 
 * class [SqlServerOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουSimpleMarker τάξη.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής SimpleMarker. Αρχικοποιεί μια νέα παρουσία της κλάσης SimpleMarker"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`SimpleMarker`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker()
@@ -17,14 +17,14 @@ public SimpleMarker()
 ### Δείτε επίσης
 
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`SimpleMarker`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
@@ -32,18 +32,18 @@ public SimpleMarker(SimpleMarker other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | SimpleMarker | Το άλλο[`SimpleMarker`](../) για να αντιγράψετε δεδομένα από. |
+| other | SimpleMarker | Το άλλο [`SimpleMarker`](../) από το οποίο θα αντιγραφούν τα δεδομένα. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

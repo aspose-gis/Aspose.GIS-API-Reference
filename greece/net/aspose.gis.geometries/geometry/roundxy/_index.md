@@ -1,14 +1,14 @@
 ---
-title: Geometry.RoundXY
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Στρογγυλές συντεταγμένες X και Y σε έναν καθορισμένο αριθμό κλασματικών ψηφίων.
+title: "Geometry.RoundXY"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Στρογγυλοποιεί τις συντεταγμένες X και Y σε έναν καθορισμένο αριθμό δεκαδικών ψηφίων."
 type: docs
 weight: 330
 url: /el/net/aspose.gis.geometries/geometry/roundxy/
 ---
 ## Geometry.RoundXY method
 
-Στρογγυλές συντεταγμένες X και Y σε έναν καθορισμένο αριθμό κλασματικών ψηφίων.
+Στρογγυλοποιεί τις συντεταγμένες X και Y σε έναν καθορισμένο αριθμό δεκαδικών ψηφίων.
 
 ```csharp
 public void RoundXY(int digits)
@@ -16,18 +16,18 @@ public void RoundXY(int digits)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| digits | Int32 | Αριθμός κλασματικών ψηφίων. |
+| ψηφία | Int32 | Αριθμός δεκαδικών ψηφίων. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | *digits* είναι μικρότερο από 0 ή μεγαλύτερο από 15. |
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

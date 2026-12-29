@@ -1,14 +1,14 @@
 ---
-title: RasterStatistics.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterStatistics ιδιοκτησία. Αριθμός κελιών ή εικονοστοιχείων που καταμετρήθηκαν για τα συνοπτικά στατιστικά στοιχεία.
+title: "RasterStatistics.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterStatistics. Αριθμός κελιών ή εικονοστοιχείων που μετρήθηκαν για τα συνοπτικά στατιστικά"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster/rasterstatistics/count/
 ---
 ## RasterStatistics.Count property
 
-Αριθμός κελιών ή εικονοστοιχείων που καταμετρήθηκαν για τα συνοπτικά στατιστικά στοιχεία.
+Αριθμός κελιών ή pixel που μετρήθηκαν για τα συνοπτικά στατιστικά.
 
 ```csharp
 public double? Count { get; }
@@ -17,7 +17,7 @@ public double? Count { get; }
 ### Δείτε επίσης
 
 * class [RasterStatistics](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterstatistics/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

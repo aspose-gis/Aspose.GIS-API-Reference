@@ -1,14 +1,14 @@
 ---
-title: Class GeometryGenerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.GeometryGenerator τάξη. Διακοσμήστε έναν συμβολισμό για να τροποποιήσετε τη γεωμετρία του χαρακτηριστικού πριν από την απόδοση.
+title: "Κλάση GeometryGenerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.GeometryGenerator κλάση. Διακοσμήστε έναν συμβολιστή για να τροποποιήσετε τη γεωμετρία των χαρακτηριστικών πριν από την απόδοση"
 type: docs
-weight: 1810
+weight: 4260
 url: /el/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-Διακοσμήστε έναν συμβολισμό για να τροποποιήσετε τη γεωμετρία του χαρακτηριστικού πριν από την απόδοση.
+Διακοσμήστε έναν συμβολιστή για να τροποποιήσετε τη γεωμετρία του χαρακτηριστικού πριν από την απόδοση.
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
@@ -16,21 +16,21 @@ public class GeometryGenerator : VectorSymbolizer
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [GeometryGenerator](geometrygenerator/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Παρέχει έναν τρόπο αντικατάστασης της γεωμετρίας χαρακτηριστικών με μια τροποποιημένη για έναν συμβολοποιητή. Η προεπιλογή είναι`null` (χρησιμοποιήστε τη γεωμετρία χαρακτηριστικών ως έχει). |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Καθορίζει έναν συμβολοποιητή που θα εφαρμοστεί στην τροποποιημένη γεωμετρία. Η προεπιλογή είναι`NullVectorSymbolizer` . |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Παρέχει έναν τρόπο αντικατάστασης της γεωμετρίας του χαρακτηριστικού με μια τροποποιημένη για έναν συμβολιστή. Η προεπιλογή είναι `null` (χρησιμοποιήστε τη γεωμετρία του χαρακτηριστικού όπως είναι). |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Καθορίζει έναν συμβολιστή που θα εφαρμοστεί στη τροποποιημένη γεωμετρία. Η προεπιλογή είναι `NullVectorSymbolizer`. |
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

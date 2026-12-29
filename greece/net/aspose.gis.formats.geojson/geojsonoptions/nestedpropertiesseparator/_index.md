@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.NestedPropertiesSeparator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoJsonOptions ιδιοκτησία. Λαμβάνει ή ορίζει μια συμβολοσειρά που χρησιμοποιείται για τον διαχωρισμό στοιχείων ένθετων χαρακτηριστικών. Η προεπιλογή είναι _.
+title: "GeoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeoJsonOptions. Λαμβάνει ή ορίζει μια συμβολοσειρά που χρησιμοποιείται για το διαχωρισμό των στοιχείων των ένθετων χαρακτηριστικών. Η προεπιλογή είναι _"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.formats.geojson/geojsonoptions/nestedpropertiesseparator/
 ---
 ## GeoJsonOptions.NestedPropertiesSeparator property
 
-Λαμβάνει ή ορίζει μια συμβολοσειρά που χρησιμοποιείται για τον διαχωρισμό στοιχείων ένθετων χαρακτηριστικών. Η προεπιλογή είναι "_".
+Λαμβάνει ή ορίζει μια συμβολοσειρά που χρησιμοποιείται για το διαχωρισμό των στοιχείων των ένθετων χαρακτηριστικών. Η προεπιλογή είναι "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή είναι η επιλογή ανάγνωσης - δεν επηρεάζει τη γραφή.
+Αυτή είναι επιλογή ανάγνωσης - δεν επηρεάζει τη γραφή.
 
 ### Δείτε επίσης
 
 * class [GeoJsonOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

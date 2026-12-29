@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontSize
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Μέγεθος κειμένου.
+title: "SimpleLabeling.FontSize"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleLabeling ιδιότητα. Μέγεθος του κειμένου"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
 ---
 ## SimpleLabeling.FontSize property
 
-Μέγεθος κειμένου.
+Μέγεθος του κειμένου.
 
 ```csharp
 public Measurement FontSize { get; set; }
@@ -16,7 +16,7 @@ public Measurement FontSize { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentException | Η τιμή δεν είναι θετική. |
 
@@ -24,7 +24,7 @@ public Measurement FontSize { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Datum
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystemParameters ιδιοκτησία. Σημείο γεωγραφικού SRS. Η προεπιλογή είναιWgs84 .
+title: "GeographicSpatialReferenceSystemParameters.Datum"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystemParameters. Δεδομένο του γεωγραφικού SRS. Η προεπιλογή είναι Wgs84"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/
 ---
 ## GeographicSpatialReferenceSystemParameters.Datum property
 
-Σημείο γεωγραφικού SRS. Η προεπιλογή είναι[`Wgs84`](../../geographicdatum/wgs84/) .
+Δεδομένο του γεωγραφικού SRS. Η προεπιλογή είναι [`Wgs84`](../../geographicdatum/wgs84/).
 
 ```csharp
 public GeographicDatum Datum { get; set; }
@@ -18,7 +18,7 @@ public GeographicDatum Datum { get; set; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

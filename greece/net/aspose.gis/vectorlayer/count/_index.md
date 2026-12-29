@@ -1,33 +1,33 @@
 ---
-title: VectorLayer.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer ιδιοκτησία. Λαμβάνει τον αριθμό των χαρακτηριστικών σε αυτό το επίπεδο.
+title: "VectorLayer.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VectorLayer ιδιότητα. Επιστρέφει τον αριθμό των στοιχείων σε αυτό το στρώμα."
 type: docs
 weight: 40
 url: /el/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-Λαμβάνει τον αριθμό των χαρακτηριστικών σε αυτό το επίπεδο.
+Αποκτά τον αριθμό των χαρακτηριστικών σε αυτό το στρώμα.
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο αριθμός των χαρακτηριστικών σε αυτό το επίπεδο.
+Ο αριθμός των στοιχείων σε αυτό το στρώμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | πετιέται εάν ανοιχτεί το επίπεδο μόνο για εγγραφή. |
+| InvalidOperationException | Εκτοξεύεται εάν το στρώμα ανοίξει μόνο για εγγραφή. |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

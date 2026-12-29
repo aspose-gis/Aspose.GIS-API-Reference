@@ -1,7 +1,7 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointGeneratorOptions ιδιοκτησία. Αριθμός σημείων προς δημιουργία.
+title: "PointGeneratorOptions.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointGeneratorOptions property. Αριθμός σημείων για δημιουργία"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geotools/pointgeneratoroptions/count/
@@ -17,7 +17,7 @@ public int Count { get; set; }
 ### Δείτε επίσης
 
 * class [PointGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

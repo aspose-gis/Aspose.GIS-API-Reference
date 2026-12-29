@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.Validate
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LocalSpatialReferenceSystem μέθοδος. Προσδιορίστε εάν αυτό το SRS είναι έγκυρο. ΒλέπωValidate για περιγραφή εγκυρότητας.
+title: "LocalSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος LocalSpatialReferenceSystem. Προσδιορίζει εάν αυτό το SRS είναι έγκυρο. Δείτε το Validate για την περιγραφή της εγκυρότητας."
 type: docs
 weight: 130
 url: /el/net/aspose.gis.spatialreferencing/localspatialreferencesystem/validate/
 ---
 ## LocalSpatialReferenceSystem.Validate method
 
-Προσδιορίστε εάν αυτό το SRS είναι έγκυρο. Βλέπω[`Validate`](../../spatialreferencesystem/validate/) για περιγραφή εγκυρότητας.
+Καθορίστε εάν αυτό το SRS είναι έγκυρο. Δείτε το [`Validate`](../../spatialreferencesystem/validate/) για περιγραφή εγκυρότητας.
 
 ```csharp
 public override bool Validate(out string errorMessage)
@@ -16,16 +16,16 @@ public override bool Validate(out string errorMessage)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| errorMessage | String& | Περιγραφή ακυρότητας (εάν το αποτέλεσμα είναι`false`) |
+| errorMessage | String& | Περιγραφή της μη εγκυρότητας (αν το αποτέλεσμα είναι `false`) |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Εάν αυτό το SRS είναι έγκυρο -`true` , σε διαφορετική περίπτωση -`false`.
+Εάν αυτό το SRS είναι έγκυρο - `true`, διαφορετικά - `false`.
 
 ### Δείτε επίσης
 
 * class [LocalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

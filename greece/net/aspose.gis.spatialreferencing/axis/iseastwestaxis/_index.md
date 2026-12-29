@@ -1,14 +1,14 @@
 ---
-title: Axis.IsEastWestAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Axis ιδιοκτησία. Ανιχνεύει εάν η κατεύθυνση του άξονα είναι ανατολική ή δυτική.
+title: "Axis.IsEastWestAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Axis. Εντοπίζει εάν η κατεύθυνση του άξονα είναι Ανατολή ή Δύση."
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/axis/iseastwestaxis/
 ---
 ## Axis.IsEastWestAxis property
 
-Ανιχνεύει εάν η κατεύθυνση του άξονα είναι ανατολική ή δυτική.
+Ανιχνεύει εάν η κατεύθυνση του άξονα είναι Ανατολή ή Δύση.
 
 ```csharp
 public bool IsEastWestAxis { get; }
@@ -17,7 +17,7 @@ public bool IsEastWestAxis { get; }
 ### Δείτε επίσης
 
 * class [Axis](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../axis/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Enum GeometryDimension
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.GeometryDimension αρίθμηση. Τοπολογική διάσταση του αGeometry .
+title: "Απαρίθμηση GeometryDimension"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Geometries.GeometryDimension enum. Η τοπολογική διάσταση μιας Geometry."
 type: docs
-weight: 940
+weight: 2720
 url: /el/net/aspose.gis.geometries/geometrydimension/
 ---
 ## GeometryDimension enumeration
 
-Τοπολογική διάσταση του α[`Geometry`](../geometry/) .
+Τοπολογική διάσταση μιας [`Geometry`](../geometry/).
 
 ```csharp
 public enum GeometryDimension
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Point | `0` | 0-διάστατο (ένα σημείο). |
-| Line | `1` | 1-διάστατο (μια γραμμή). |
-| Surface | `2` | 2-διάστατο (μια επιφάνεια). |
+| Point | `0` | Διάσταση 0 (ένα σημείο). |
+| Line | `1` | Διάσταση 1 (μια γραμμή). |
+| Surface | `2` | Διάσταση 2 (μια επιφάνεια). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

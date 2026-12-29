@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Crop
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Περικόπτει το επίπεδο ράστερ χρησιμοποιώντας μια φόρμα σχήματος και μάσκα ζώνης.
+title: "RasterLayer.Crop"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Κόβει το raster layer χρησιμοποιώντας μια μορφή σχήματος και μάσκα ζώνης"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-Περικόπτει το επίπεδο ράστερ χρησιμοποιώντας μια φόρμα σχήματος (και μάσκα ζώνης).
+Κόβει τη στρώση raster χρησιμοποιώντας μορφή σχήματος (και μάσκα ζώνης).
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
@@ -16,34 +16,34 @@ public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Η γεωμετρία αντιπροσώπευε τη μορφή σχήματος. |
-| masks | Double[] | Μάσκα για στρώμα καλλιέργειας |
+| γεωμετρία | IGeometry | Η Geometry αντιπροσωπεύει τη μορφή σχήματος. |
+| μάσκες | Double[] | Μάσκα για το στρώμα κοπής |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το κομμένο στρώμα ράστερ. Εάν δεν βρέθηκαν διασταυρώσεις επιστρέφει`null`.
+Η περικομμένη στρώση ραστερ. Εάν δεν βρεθούν τομές, επιστρέφει `null`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα δεν μπορεί να είναι μηδενικό. Όνομα παραμέτρου: γεωμετρία. |
-| NotSupportedException | Το όρισμα δεν μπορεί να είναι διαφορετικό από το πολύγωνο ή την επιφάνεια. Όνομα παραμέτρου: γεωμετρία. |
-| InvalidOperationException | Το αρχικό επίπεδο δεν μπορεί να είναι άλλο CropRasterLayer. |
-| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την περικοπή του επιπέδου. |
+| ArgumentNullException | Το όρισμα δεν μπορεί να είναι null. Όνομα παραμέτρου: geometry. |
+| NotSupportedException | Το όρισμα δεν μπορεί να διαφέρει από πολύγωνο ή επιφάνεια. Όνομα παραμέτρου: geometry. |
+| InvalidOperationException | Η αρχική στρώση δεν μπορεί να είναι άλλη CropRasterLayer. |
+| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την περικοπή της στρώσης. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Crop(double[]) {#crop_1}
 
-Περικόπτει το επίπεδο ράστερ χρησιμοποιώντας μια μάσκα ζώνης).
+Κόβει τη στρώση raster χρησιμοποιώντας μάσκα ζώνης).
 
 ```csharp
 public RasterLayer Crop(double[] masks)
@@ -51,22 +51,22 @@ public RasterLayer Crop(double[] masks)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| masks | Double[] | Μάσκα για στρώμα καλλιέργειας |
+| μάσκες | Double[] | Μάσκα για το στρώμα κοπής |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το κομμένο στρώμα ράστερ. Εάν δεν βρέθηκαν διασταυρώσεις επιστρέφει`null`.
+Η περικομμένη στρώση ραστερ. Εάν δεν βρεθούν τομές, επιστρέφει `null`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException |  |
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

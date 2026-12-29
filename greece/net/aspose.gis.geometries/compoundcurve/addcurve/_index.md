@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.AddCurve
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundCurve μέθοδος. Προσθέτει μια καμπύλη στο τέλος αυτούCompoundCurve .
+title: "CompoundCurve.AddCurve"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundCurve μέθοδος. Προσθέτει μια καμπύλη στο τέλος αυτού του CompoundCurve."
 type: docs
 weight: 120
 url: /el/net/aspose.gis.geometries/compoundcurve/addcurve/
 ---
 ## CompoundCurve.AddCurve method
 
-Προσθέτει μια καμπύλη στο τέλος αυτού[`CompoundCurve`](../) .
+Προσθέτει μια καμπύλη στο τέλος αυτού του [`CompoundCurve`](../).
 
 ```csharp
 public void AddCurve(ICurve curve)
@@ -16,20 +16,20 @@ public void AddCurve(ICurve curve)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| curve | ICurve | Καμπύλη για προσθήκη. |
+| καμπύλη | ICurve | Καμπύλη για προσθήκη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Ο τύπος επιχειρημάτων είναι[`CompoundCurve`](../) Το επιχείρημα είναι κενό[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και [`SpatialReferenceSystem`](../spatialreferencesystem/) του επιχειρήματος δεν είναι και τα δύο`null` και δεν είναι ίσα μεταξύ τους |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Ο τύπος των ορισμάτων είναι [`CompoundCurve`](../) Το όρισμα είναι κενό [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και [`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους |
 
 ### Δείτε επίσης
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../compoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

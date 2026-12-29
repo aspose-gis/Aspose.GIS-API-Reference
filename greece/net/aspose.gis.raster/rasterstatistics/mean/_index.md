@@ -1,14 +1,14 @@
 ---
-title: RasterStatistics.Mean
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterStatistics ιδιοκτησία. Αριθμητικός μέσος όρος όλων των καταμετρημένων κελιών ή τιμών εικονοστοιχείων.
+title: "RasterStatistics.Mean"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterStatistics. Μέσος όρος όλων των μετρημένων κελιών ή τιμών εικονοστοιχείων"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.raster/rasterstatistics/mean/
 ---
 ## RasterStatistics.Mean property
 
-Αριθμητικός μέσος όρος όλων των καταμετρημένων κελιών ή τιμών εικονοστοιχείων.
+Αριθμητικός μέσος όλων των μετρημένων κελιών ή τιμών pixel.
 
 ```csharp
 public double? Mean { get; }
@@ -17,7 +17,7 @@ public double? Mean { get; }
 ### Δείτε επίσης
 
 * class [RasterStatistics](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterstatistics/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

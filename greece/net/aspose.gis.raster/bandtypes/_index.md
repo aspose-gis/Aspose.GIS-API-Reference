@@ -1,39 +1,39 @@
 ---
-title: Enum BandTypes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Raster.BandTypes αρίθμηση. Οι τύποι μιας μπάντας ράστερ.
+title: "Απαρίθμηση BandTypes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Raster.BandTypes απαρίθμηση. Οι τύποι μιας ζώνης raster"
 type: docs
-weight: 1320
+weight: 3760
 url: /el/net/aspose.gis.raster/bandtypes/
 ---
 ## BandTypes enumeration
 
-Οι τύποι μιας μπάντας ράστερ.
+Οι τύποι μιας ζώνης raster.
 
 ```csharp
 public enum BandTypes
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| RawBits | `0` | Άγνωστος τύπος μπάντας. Βλέπω[`AsRawBits`](../irastervalues/asrawbits/) για αξίες. |
-| Bit | `1` | 1-bit. Είναι γνωστό ωςBoolean . |
-| SByte | `2` | Ακέραιος υπογεγραμμένος 8-bit. Είναι γνωστό ωςSByte . |
-| Byte | `3` | Ανυπόγραφος ακέραιος 8-bit. Είναι γνωστό ωςByte . |
-| Short | `4` | 16-bit υπογεγραμμένος ακέραιος. Είναι γνωστό ωςInt16 . |
-| UShort | `5` | Ανυπόγραφος ακέραιος 16-bit. Είναι γνωστό ωςUInt16 . |
-| Integer | `6` | 32-bit ακέραιος. Είναι γνωστό ωςInt32 . |
-| UInteger | `7` | Ακέραιος 32-bit χωρίς υπογραφή. Είναι γνωστό ωςUInt32 . |
-| Long | `8` | 64-bit ακέραιος αριθμός. Είναι γνωστό ωςInt64 . |
-| ULong | `9` | Ανυπόγραφος ακέραιος 64-bit. Είναι γνωστό ωςUInt64 . |
-| Float | `10` | 64-bit float. φλοτέρ. Είναι γνωστό ωςSingle . |
-| Double | `11` | 64-bit float. Είναι γνωστό ωςDouble . |
+| RawBits | `0` | Άγνωστος τύπος ζώνης. Δείτε [`AsRawBits`](../irastervalues/asrawbits/) για τιμές. |
+| Bit | `1` | 1-bit. Είναι γνωστό ως Boolean. |
+| SByte | `2` | 8-bit ακέραιος με πρόσημο. Είναι γνωστό ως SByte. |
+| Byte | `3` | 8-bit ακέραιος χωρίς πρόσημο. Είναι γνωστό ως Byte. |
+| Short | `4` | 16-bit ακέραιος με πρόσημο. Είναι γνωστό ως Int16. |
+| UShort | `5` | 16-bit ακέραιος χωρίς πρόσημο. Είναι γνωστό ως UInt16. |
+| Integer | `6` | 32-bit ακέραιος. Είναι γνωστό ως Int32. |
+| UInteger | `7` | Ακέραιος 32-bit χωρίς πρόσημο. Είναι γνωστό ως UInt32. |
+| Long | `8` | Ακέραιος 64-bit. Είναι γνωστό ως Int64. |
+| ULong | `9` | Ακέραιος 64-bit χωρίς πρόσημο. Είναι γνωστό ως UInt64. |
+| Float | `10` | Δεκαδικός 64-bit. float. Είναι γνωστό ως Single. |
+| Double | `11` | Δεκαδικός 64-bit. Είναι γνωστό ως Double. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

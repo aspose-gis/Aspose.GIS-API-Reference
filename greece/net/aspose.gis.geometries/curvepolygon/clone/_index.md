@@ -1,28 +1,28 @@
 ---
-title: CurvePolygon.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "CurvePolygon.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος CurvePolygon. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.geometries/curvepolygon/clone/
 ---
 ## CurvePolygon.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κλώνος αυτής της περίπτωσης
+Το κλώνο αυτής της παρουσίας
 
 ### Δείτε επίσης
 
 * class [Geometry](../../geometry/)
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

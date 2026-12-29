@@ -1,14 +1,14 @@
 ---
-title: Drivers.XyzTiles
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τον χάρτη ιστού με πλακάκια όπως OpenStreetMaps Google Maps κ.λπ.
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τον πλακιδωτό χάρτη ιστού όπως OpenStreetMaps, Google Maps κλπ"
 type: docs
-weight: 190
+weight: 260
 url: /el/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-Ένα πρόγραμμα οδήγησης για τον χάρτη ιστού με πλακάκια όπως OpenStreetMaps, Google Maps, κ.λπ.
+Ένας οδηγός για τον πλακιδωτό χάρτη ιστού όπως το OpenStreetMaps, το Google Maps κ.ά.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
@@ -18,7 +18,7 @@ public static XyzTilesDriver XyzTiles { get; }
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

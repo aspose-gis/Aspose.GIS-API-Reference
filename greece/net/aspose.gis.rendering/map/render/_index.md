@@ -1,14 +1,14 @@
 ---
-title: Map.Render
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map μέθοδος. Αποδίδει χάρτη σε αρχείο.
+title: "Map.Render"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Map. Αποδίδει το χάρτη σε ένα αρχείο"
 type: docs
 weight: 140
 url: /el/net/aspose.gis.rendering/map/render/
 ---
 ## Render(string, Renderer) {#render_1}
 
-Αποδίδει χάρτη σε αρχείο.
+Αποδίδει τον χάρτη σε ένα αρχείο.
 
 ```csharp
 public void Render(string outputPath, Renderer renderer)
@@ -23,14 +23,14 @@ public void Render(string outputPath, Renderer renderer)
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Render(AbstractPath, Renderer) {#render}
 
-Αποδίδει χάρτη σε αρχείο.
+Αποδίδει τον χάρτη σε ένα αρχείο.
 
 ```csharp
 public void Render(AbstractPath outputPath, Renderer renderer)
@@ -43,18 +43,18 @@ public void Render(AbstractPath outputPath, Renderer renderer)
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα`null`. |
+| ArgumentNullException | Οποιοδήποτε όρισμα `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή την ανάγνωση δεδομένων GIS. |
+| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή ανάγνωση δεδομένων GIS. |
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

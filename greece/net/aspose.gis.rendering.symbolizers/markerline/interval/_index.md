@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.Interval
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MarkerLine ιδιοκτησία. Καθορίζει το διάστημα μεταξύ των δεικτών κατά μήκος της γραμμής.
+title: "MarkerLine.Interval"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MarkerLine. Καθορίζει το διάστημα μεταξύ των σημείων κατά μήκος της γραμμής"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.symbolizers/markerline/interval/
@@ -18,7 +18,7 @@ public Measurement Interval { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

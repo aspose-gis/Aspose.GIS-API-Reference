@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriJson
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.EsriJson Το namespace παρέχει κλάσεις για εργασία με μορφή EsriJson.
+title: "Aspose.Gis.Formats.EsriJson"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.EsriJson παρέχει κλάσεις για εργασία με τη μορφή EsriJson."
 type: docs
-weight: 40
+weight: 240
 url: /el/net/aspose.gis.formats.esrijson/
 ---
-`Aspose.Gis.Formats.EsriJson` Το namespace παρέχει κλάσεις για εργασία με μορφή EsriJson.
+`Aspose.Gis.Formats.EsriJson` χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή EsriJson.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [EsriJsonDriver](./esrijsondriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή EsriJson. |
-| [EsriJsonOptions](./esrijsonoptions/) | Επιλογές ειδικά για προγράμματα οδήγησης για μορφή EsriJson. |
+| [EsriJsonDriver](./esrijsondriver/) | Ένας οδηγός για τη μορφή EsriJson. |
+| [EsriJsonOptions](./esrijsonoptions/) | Επιλογές ειδικές για τον οδηγό της μορφής EsriJson. |
 
 

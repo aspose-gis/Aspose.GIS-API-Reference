@@ -1,14 +1,14 @@
 ---
-title: Extent.XMin
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent ιδιοκτησία. Ελάχιστη τιμή της συντεταγμένης Χ.
+title: "Extent.XMin"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Extent. Ελάχιστη τιμή της συντεταγμένης X"
 type: docs
 weight: 80
 url: /el/net/aspose.gis/extent/xmin/
 ---
 ## Extent.XMin property
 
-Ελάχιστη τιμή της συντεταγμένης Χ.
+Ελάχιστη τιμή της συντεταγμένης X.
 
 ```csharp
 public double XMin { get; set; }
@@ -17,7 +17,7 @@ public double XMin { get; set; }
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

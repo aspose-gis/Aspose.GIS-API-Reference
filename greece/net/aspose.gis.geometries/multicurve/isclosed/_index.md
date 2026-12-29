@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiCurve ιδιοκτησία. Καθορίζει εάν αυτή η καμπύλη είναι κλειστή.
+title: "MultiCurve.IsClosed"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "MultiCurve ιδιότητα. Καθορίζει εάν αυτή η καμπύλη είναι κλειστή"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/multicurve/isclosed/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/multicurve/isclosed/
 public virtual bool IsClosed { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτή η περίπτωση είναι κλειστή. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία είναι κλειστή· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [MultiCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multicurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.Equals
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrecisionModel μέθοδος. Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+title: "PrecisionModel.Equals"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PrecisionModel μέθοδος. Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με ένα άλλο αντικείμενο του ίδιου τύπου."
 type: docs
 weight: 60
 url: /el/net/aspose.gis/precisionmodel/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
 
 ```csharp
 public override bool Equals(object other)
@@ -16,23 +16,23 @@ public override bool Equals(object other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | Object | Ένα αντικείμενο προς σύγκριση με αυτό το αντικείμενο. |
+| άλλο | Object | Ένα αντικείμενο για σύγκριση με αυτό το αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές αν το τρέχον αντικείμενο είναι ίσο με το*other* παράμετρος? διαφορετικά, ψευδής.
+true εάν το τρέχον αντικείμενο είναι ίσο με την παράμετρο *other*· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [PrecisionModel](../)
-* χώρος ονομάτων [Aspose.Gis](../../precisionmodel/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(PrecisionModel) {#equals}
 
-Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
 
 ```csharp
 public bool Equals(PrecisionModel other)
@@ -40,16 +40,16 @@ public bool Equals(PrecisionModel other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | PrecisionModel | Ένα αντικείμενο προς σύγκριση με αυτό το αντικείμενο. |
+| άλλο | PrecisionModel | Ένα αντικείμενο για σύγκριση με αυτό το αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές αν το τρέχον αντικείμενο είναι ίσο με το*other* παράμετρος? διαφορετικά, ψευδής.
+true εάν το τρέχον αντικείμενο είναι ίσο με την παράμετρο *other*· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [PrecisionModel](../)
-* χώρος ονομάτων [Aspose.Gis](../../precisionmodel/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

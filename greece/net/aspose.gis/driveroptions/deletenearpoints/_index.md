@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPoints
-second_title: Αναφορά Aspose.GIS για .NET API
-description: DriverOptions ιδιοκτησία. Καθορίζει εάν διαγράφονται κοντινά σημεία σε κάθε γεωμετρία. Προεπιλογές σεfalse .
+title: "DriverOptions.DeleteNearPoints"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα DriverOptions. Καθορίζει αν διαγράφονται κοντινά σημεία σε κάθε γεωμετρία. Η προεπιλογή είναι ψευδής."
 type: docs
 weight: 30
 url: /el/net/aspose.gis/driveroptions/deletenearpoints/
 ---
 ## DriverOptions.DeleteNearPoints property
 
-Καθορίζει εάν διαγράφονται κοντινά σημεία σε κάθε γεωμετρία. Προεπιλογές σε`false` .
+Καθορίζει αν διαγραφούν τα κοντινά σημεία σε κάθε γεωμετρία. Η προεπιλογή είναι `false`.
 
 ```csharp
 public bool DeleteNearPoints { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
 Αυτή είναι μια επιλογή ανοίγματος - δεν επηρεάζει τη δημιουργία.
 
 ### Δείτε επίσης
 
 * class [DriverOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../driveroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: Enum SpatialReferenceSystemType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType αρίθμηση. Αντιπροσωπεύει τύπο χωρικού συστήματος αναφοράς.
+title: "Απαρίθμηση SpatialReferenceSystemType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType enum. Αντιπροσωπεύει τον τύπο του συστήματος αναφοράς χώρου"
 type: docs
-weight: 2270
+weight: 4720
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystemtype/
 ---
 ## SpatialReferenceSystemType enumeration
 
-Αντιπροσωπεύει τύπο χωρικού συστήματος αναφοράς.
+Αναπαριστά τον τύπο του συστήματος αναφοράς χώρου.
 
 ```csharp
 public enum SpatialReferenceSystemType
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Unknown | `0` | Προεπιλεγμένη τιμή. Μπορεί να επιστραφεί από[`Type`](../spatialreferencesystem/type/) εάν πρόκειται για σύνθετο SRS με μη έγκυρο συνδυασμό υποκείμενων SRS. Βλέπω[`IsCompound`](../spatialreferencesystem/iscompound/) . |
-| Geographic | `1` | Το Το γεωγραφικό SRS βασίζεται στο γωνιακό γεωγραφικό μήκος και το γωνιακό γεωγραφικό πλάτος. Το γεωγραφικό SRS μπορεί να μετατραπεί σε[`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) μέσω[`AsGeographic`](../spatialreferencesystem/asgeographic/) μέθοδος. |
-| Geocentric | `2` | Το Geocentric SRS είναι τρισδιάστατο καρτεσιανό SRS με αρχή στο κέντρο της Γης. Το Geocentric SRS μπορεί να μετατραπεί σε[`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) μέσω[`AsGeocentric`](../spatialreferencesystem/asgeocentric/) μέθοδος. |
-| Projected | `3` | Το προβαλλόμενο SRS βασίζεται στη γραμμική Χ και στη γραμμική Υ. Είναι το αποτέλεσμα εφαρμογής μιας προβολής σεGeographic SRS. Το προβαλλόμενο SRS μπορεί να μετατραπεί σε[`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) μέσω[`AsProjected`](../spatialreferencesystem/asprojected/) μέθοδος. |
-| Vertical | `4` | Το Το κάθετο SRS περιγράφει τη γραμμική συντεταγμένη ύψους. Το κατακόρυφο SRS μπορεί να μετατραπεί σε[`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) μέσω[`AsVertical`](../spatialreferencesystem/asvertical/) μέθοδος. |
-| Local | `5` | Το Το τοπικό SRS συσχετίζει τις συντεταγμένες με κάποιο αντικείμενο, άλλο το Γη. Το τοπικό SRS μπορεί να μετατραπεί σε[`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) μέσω[`AsLocal`](../spatialreferencesystem/aslocal/) μέθοδος. |
+| Unknown | `0` | Προεπιλεγμένη τιμή. Μπορεί να επιστραφεί από το [`Type`](../spatialreferencesystem/type/) εάν αυτό είναι ένα σύνθετο SRS με μη έγκυρο συνδυασμό των υποκείμενων SRS. Δείτε το [`IsCompound`](../spatialreferencesystem/iscompound/). |
+| Geographic | `1` | Το Geographic SRS βασίζεται σε γωνιακό μήκος και γωνιακό πλάτος. Το Geographic SRS μπορεί να μετατραπεί σε [`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) μέσω της μεθόδου [`AsGeographic`](../spatialreferencesystem/asgeographic/). |
+| Geocentric | `2` | Το Geocentric SRS είναι τρισδιάστατο καρτεσιανό SRS με προέλευση στο κέντρο της Γης. Το Geocentric SRS μπορεί να μετατραπεί σε [`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) μέσω της μεθόδου [`AsGeocentric`](../spatialreferencesystem/asgeocentric/). |
+| Projected | `3` | Το Projected SRS βασίζεται σε γραμμικό X και γραμμικό Y. Είναι το αποτέλεσμα της εφαρμογής μιας προβολής σε ένα Geographic SRS. Το Projected SRS μπορεί να μετατραπεί σε [`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) μέσω της μεθόδου [`AsProjected`](../spatialreferencesystem/asprojected/). |
+| Vertical | `4` | Το Vertical SRS περιγράφει τη γραμμική συντεταγμένη ύψους. Το Vertical SRS μπορεί να μετατραπεί σε [`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) μέσω της μεθόδου [`AsVertical`](../spatialreferencesystem/asvertical/). |
+| Local | `5` | Το Local SRS συνδέει τις συντεταγμένες με κάποιο αντικείμενο, εκτός από τη Γη. Το Local SRS μπορεί να μετατραπεί σε [`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) μέσω της μεθόδου [`AsLocal`](../spatialreferencesystem/aslocal/). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

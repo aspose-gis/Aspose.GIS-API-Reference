@@ -1,14 +1,14 @@
 ---
-title: MapLayer.Dispose
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapLayer μέθοδος. Διαθέτει πόρους.
+title: "MapLayer.Dispose"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "MapLayer μέθοδος. Απελευθερώνει πόρους"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering/maplayer/dispose/
 ---
 ## MapLayer.Dispose method
 
-Διαθέτει πόρους.
+Αποδεσμεύει πόρους.
 
 ```csharp
 public abstract void Dispose()
@@ -17,7 +17,7 @@ public abstract void Dispose()
 ### Δείτε επίσης
 
 * class [MapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../maplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

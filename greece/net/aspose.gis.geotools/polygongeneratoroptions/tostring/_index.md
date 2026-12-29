@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PolygonGeneratorOptions μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "PolygonGeneratorOptions.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος PolygonGeneratorOptions. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [PolygonGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

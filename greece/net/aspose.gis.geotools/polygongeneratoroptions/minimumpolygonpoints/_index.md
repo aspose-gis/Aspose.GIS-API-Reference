@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.MinimumPolygonPoints
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PolygonGeneratorOptions ιδιοκτησία. Το ελάχιστο μήκος του παραγόμενου πολυγώνου.
+title: "PolygonGeneratorOptions.MinimumPolygonPoints"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα PolygonGeneratorOptions. Το ελάχιστο μήκος του παραγόμενου πολύγωνου"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/
@@ -17,7 +17,7 @@ public int MinimumPolygonPoints { get; set; }
 ### Δείτε επίσης
 
 * class [PolygonGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

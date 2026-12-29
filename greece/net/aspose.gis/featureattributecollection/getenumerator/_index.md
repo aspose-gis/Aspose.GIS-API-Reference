@@ -1,28 +1,28 @@
 ---
-title: FeatureAttributeCollection.GetEnumerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "FeatureAttributeCollection.GetEnumerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection μέθοδος. Επιστρέφει έναν επαναλήπτη που διατρέχει τη συλλογή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis/featureattributecollection/getenumerator/
 ---
 ## FeatureAttributeCollection.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν επαναλήπτη που διασχίζει τη συλλογή.
 
 ```csharp
 public IEnumerator<FeatureAttribute> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας αριθμητής που μπορεί να χρησιμοποιηθεί για τη διαπέραση της συλλογής.
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργεί μετασχηματισμό από αυτόSpatialReferenceSystem σε άλλοSpatialReferenceSystem .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem μέθοδος. Δημιουργεί μετασχηματισμό από αυτό το SpatialReferenceSystem σε άλλο SpatialReferenceSystem"
 type: docs
 weight: 180
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-Δημιουργεί μετασχηματισμό από αυτό`SpatialReferenceSystem` σε άλλο`SpatialReferenceSystem` .
+Δημιουργεί μετασχηματισμό από αυτό το `SpatialReferenceSystem` σε άλλο `SpatialReferenceSystem`.
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
@@ -16,25 +16,25 @@ public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialRefere
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Αλλο`SpatialReferenceSystem`. |
+| targetSrs | SpatialReferenceSystem | Άλλο `SpatialReferenceSystem`. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μεταμόρφωση από αυτό`SpatialReferenceSystem` σε άλλο`SpatialReferenceSystem`.
+Μετασχηματισμός από αυτό το `SpatialReferenceSystem` σε άλλο `SpatialReferenceSystem`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Μετασχηματισμός μεταξύ αυτού`SpatialReferenceSystem` και το όρισμα δεν υποστηρίζεται. Αυτό μπορεί να συμβεί, επειδή μια από τις προβολές δεν υποστηρίζεται ή ένα από τα συστήματα είναι[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) ή [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | Ο μετασχηματισμός απέτυχε να δημιουργηθεί λόγω εσφαλμένων παραμέτρων στο εσωτερικό`SpatialReferenceSystem` . |
+| NotSupportedException | Ο μετασχηματισμός μεταξύ αυτού του `SpatialReferenceSystem` και του ορίσματος δεν υποστηρίζεται. Αυτό μπορεί να συμβεί επειδή μία από τις προβολές δεν υποστηρίζεται, ή ένα από τα συστήματα είναι [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) ή [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). |
+| [TransformationException](../../transformationexception/) | Απέτυχε η δημιουργία του μετασχηματισμού λόγω λανθασμένων παραμέτρων μέσα στο `SpatialReferenceSystem`. |
 
 ### Δείτε επίσης
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

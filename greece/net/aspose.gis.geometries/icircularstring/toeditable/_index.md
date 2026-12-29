@@ -1,7 +1,7 @@
 ---
-title: ICircularString.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ICircularString μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "ICircularString.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος ICircularString. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/icircularstring/toeditable/
@@ -14,7 +14,7 @@ url: /el/net/aspose.gis.geometries/icircularstring/toeditable/
 public CircularString ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public CircularString ToEditable()
 
 * class [CircularString](../../circularstring/)
 * interface [ICircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../icircularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icircularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

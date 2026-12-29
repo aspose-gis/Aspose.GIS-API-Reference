@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystemParameters ιδιοκτησία. Πρωταρχικός μεσημβρινός αυτού του SRS. Η προεπιλογή είναιGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystemParameters. Πρωτεύον μεσημβρινό αυτού του SRS. Η προεπιλογή είναι Greenwich"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-Πρωταρχικός μεσημβρινός αυτού του SRS. Η προεπιλογή είναι[`Greenwich`](../../primemeridian/greenwich/) .
+Πρωτεύουσα μεσημβρία αυτού του SRS. Η προεπιλογή είναι [`Greenwich`](../../primemeridian/greenwich/).
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
@@ -18,7 +18,7 @@ public PrimeMeridian PrimeMeridian { get; set; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

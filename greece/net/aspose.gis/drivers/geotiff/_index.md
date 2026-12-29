@@ -1,14 +1,14 @@
 ---
-title: Drivers.GeoTiff
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή ράστερ GeoTIFF ή TIFF.
+title: "Drivers.GeoTiff"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Drivers ιδιότητα. Ένας οδηγός για τη μορφή raster GeoTIFF ή TIFF"
 type: docs
-weight: 70
+weight: 90
 url: /el/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή ράστερ GeoTIFF ή TIFF.
+Ένας οδηγός για τη μορφή raster GeoTIFF ή TIFF.
 
 ```csharp
 public static GeoTiffDriver GeoTiff { get; }
@@ -18,7 +18,7 @@ public static GeoTiffDriver GeoTiff { get; }
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

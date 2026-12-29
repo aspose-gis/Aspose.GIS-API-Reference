@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.LocalDatum
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LocalSpatialReferenceSystem ιδιοκτησία. Στοιχείο που περιγράφει τη μέθοδο μετρήσεων.
+title: "LocalSpatialReferenceSystem.LocalDatum"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LocalSpatialReferenceSystem. Datum που περιγράφει τη μέθοδο μέτρησης."
 type: docs
 weight: 60
 url: /el/net/aspose.gis.spatialreferencing/localspatialreferencesystem/localdatum/
 ---
 ## LocalSpatialReferenceSystem.LocalDatum property
 
-Στοιχείο, που περιγράφει τη μέθοδο μετρήσεων.
+Datum, που περιγράφει τη μέθοδο μέτρησης.
 
 ```csharp
 public LocalDatum LocalDatum { get; }
@@ -18,7 +18,7 @@ public LocalDatum LocalDatum { get; }
 
 * class [LocalDatum](../../localdatum/)
 * class [LocalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

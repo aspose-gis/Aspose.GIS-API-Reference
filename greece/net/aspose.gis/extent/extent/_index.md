@@ -1,7 +1,7 @@
 ---
-title: Extent.Extent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent κατασκευαστής. Δημιουργεί νέα παρουσία.
+title: "Extent.Extent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής Extent. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/extent/extent/
@@ -17,8 +17,8 @@ public Extent()
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,14 +32,14 @@ public Extent(SpatialReferenceSystem srs)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) σχετίζεται με αυτήν την έκταση. Μπορεί να είναι`null` για να υποδείξετε ότι το SRS είναι άγνωστο. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) που σχετίζεται με αυτό το εύρος. Μπορεί να είναι `null` για να υποδείξει ότι το SRS είναι άγνωστο. |
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -57,13 +57,13 @@ public Extent(double xMin, double yMin, double xMax, double yMax, SpatialReferen
 | yMin | Double | Ελάχιστη τιμή Y. |
 | xMax | Double | Μέγιστη τιμή X. |
 | yMax | Double | Μέγιστη τιμή Y. |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) σχετίζεται με αυτήν την έκταση. Μπορεί να είναι`null` για να υποδείξετε ότι το SRS είναι άγνωστο. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) που σχετίζεται με αυτό το εύρος. Μπορεί να είναι `null` για να υποδείξει ότι το SRS είναι άγνωστο. |
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

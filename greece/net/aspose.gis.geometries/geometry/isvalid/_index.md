@@ -1,14 +1,14 @@
 ---
-title: Geometry.IsValid
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη.
+title: "Geometry.IsValid"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Geometry. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.geometries/geometry/isvalid/
 ---
 ## Geometry.IsValid property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο είναι έγκυρο.
 
 ```csharp
 public bool IsValid { get; }
@@ -17,7 +17,7 @@ public bool IsValid { get; }
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

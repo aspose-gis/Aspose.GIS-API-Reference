@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetStatistics
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Υπολογισμός συνοπτικών στατιστικών που αποτελούνται από πλήθος άθροισμα μέσο όρο ελάχ. μέγ.
+title: "RasterLayer.GetStatistics"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Υπολογίζει συνοπτικά στατιστικά που αποτελούνται από καταμέτρηση, άθροισμα, μέσο, ελάχιστο, μέγιστο"
 type: docs
 weight: 160
 url: /el/net/aspose.gis.raster/rasterlayer/getstatistics/
 ---
 ## RasterLayer.GetStatistics method
 
-Υπολογισμός συνοπτικών στατιστικών που αποτελούνται από πλήθος, άθροισμα, μέσο όρο, ελάχ., μέγ.
+Υπολογίζει συνοπτικά στατιστικά που περιλαμβάνουν καταμέτρηση, άθροισμα, μέσο, ελάχιστο, μέγιστο.
 
 ```csharp
 public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue = true)
@@ -16,18 +16,18 @@ public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bandIndex | Int32 | Ο δείκτης του συγκροτήματος. Η αρίθμηση ξεκινά από το 0. |
-| excludeNodataValue | Boolean | Επιτρέπει τον αποκλεισμό τιμών "nodata". Εάν το 'excludeNodataValue' έχει οριστεί σε false, τότε λαμβάνονται υπόψη όλα τα pixel. |
+| bandIndex | Int32 | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
+| excludeNodataValue | Boolean | Επιτρέπει την εξαίρεση τιμών 'nodata'. Εάν το 'excludeNodataValue' οριστεί σε false, τότε όλα τα pixel λαμβάνονται υπόψη. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τα συνοπτικά στατιστικά στοιχεία.
+Τα συνοπτικά στατιστικά.
 
 ### Δείτε επίσης
 
 * class [RasterStatistics](../../rasterstatistics/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

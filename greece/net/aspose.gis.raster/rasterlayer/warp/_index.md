@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Warp
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Παραμορφώνει το επίπεδο ράστερ σε άλλο.
+title: "RasterLayer.Warp"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Παραμορφώνει τη στρώση raster σε άλλη"
 type: docs
 weight: 210
 url: /el/net/aspose.gis.raster/rasterlayer/warp/
 ---
 ## RasterLayer.Warp method
 
-Παραμορφώνει το επίπεδο ράστερ σε άλλο.
+Μετασχηματίζει τη στρώση raster σε άλλη.
 
 ```csharp
 public RasterLayer Warp(WarpOptions options)
@@ -16,25 +16,25 @@ public RasterLayer Warp(WarpOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| options | WarpOptions | Επιλογές για τη διαδικασία επαναπροβολής. |
+| επιλογές | WarpOptions | Επιλογές για τη διαδικασία επαναπροβολής. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το στρώμα ράστερ στημόνι.
+Η στρώση warp raster.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα δεν μπορεί να είναι μηδενικό. Όνομα παραμέτρου: επιλογές. |
-| ArgumentException | Χωρικό σύστημα αναφοράς άγνωστης πηγής. |
-| InvalidOperationException | Το αρχικό επίπεδο δεν μπορεί να είναι άλλο WarpRasterLayer. |
+| ArgumentNullException | Το όρισμα δεν μπορεί να είναι null. Όνομα παραμέτρου: options. |
+| ArgumentException | Άγνωστο σύστημα αναφοράς χωρικών δεδομένων πηγής. |
+| InvalidOperationException | Η αρχική στρώση δεν μπορεί να είναι άλλη WarpRasterLayer. |
 
 ### Δείτε επίσης
 
 * class [WarpOptions](../../warpoptions/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

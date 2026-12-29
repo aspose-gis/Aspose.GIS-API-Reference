@@ -1,14 +1,14 @@
 ---
-title: PrimeMeridian.Greenwich
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrimeMeridian ιδιοκτησία. Μεσημβρινός Γκρίνουιτς.
+title: "PrimeMeridian.Greenwich"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα PrimeMeridian. Μεσημβρία Greenwich"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/primemeridian/greenwich/
 ---
 ## PrimeMeridian.Greenwich property
 
-Μεσημβρινός Γκρίνουιτς.
+Γραμμή του Γκρίνουιτς.
 
 ```csharp
 public static PrimeMeridian Greenwich { get; }
@@ -17,7 +17,7 @@ public static PrimeMeridian Greenwich { get; }
 ### Δείτε επίσης
 
 * class [PrimeMeridian](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

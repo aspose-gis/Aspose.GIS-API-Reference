@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Width
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute ιδιοκτησία. Λαμβάνει ή ορίζει το μέγιστο επιτρεπόμενο πλάτος της αναπαράστασης χαρακτήρων του χαρακτηριστικού.
+title: "FeatureAttribute.Width"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttribute ιδιότητα. Λαμβάνει ή ορίζει το μέγιστο επιτρεπόμενο πλάτος της αναπαράστασης χαρακτήρων του χαρακτηριστικού"
 type: docs
-weight: 100
+weight: 110
 url: /el/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
@@ -16,14 +16,14 @@ public int? Width { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το χαρακτηριστικό είναι κλειδωμένο. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

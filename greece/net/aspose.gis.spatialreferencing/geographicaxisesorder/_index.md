@@ -1,30 +1,30 @@
 ---
-title: Enum GeographicAxisesOrder
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.SpatialReferencing.GeographicAxisesOrder αρίθμηση. Αντιπροσωπεύει τη σειρά των αξόνων σε γεωγραφικό SRS.
+title: "Απαρίθμηση GeographicAxisesOrder"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.SpatialReferencing.GeographicAxisesOrder enum. Αντιπροσωπεύει τη σειρά των αξόνων στο γεωγραφικό SRS"
 type: docs
-weight: 2110
+weight: 4560
 url: /el/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
 
-Αντιπροσωπεύει τη σειρά των αξόνων σε γεωγραφικό SRS.
+Αναπαριστά τη σειρά των αξόνων στο γεωγραφικό SRS.
 
 ```csharp
 public enum GeographicAxisesOrder
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Invalid | `-1` | Το γεωγραφικό SRS δεν είναι έγκυρο και η σειρά των αξόνων δεν μπορεί να προσδιοριστεί. |
-| LongitudeLatitude | `0` | Η παραγγελία είναι (Γεωγραφικό μήκος, Γεωγραφικό πλάτος). |
-| LatitudeLongitude | `1` | Η σειρά είναι (Γεωγραφικό πλάτος, γεωγραφικό μήκος). |
+| Invalid | `-1` | Το γεωγραφικό SRS είναι μη έγκυρο και η σειρά των αξόνων δεν μπορεί να προσδιοριστεί. |
+| LongitudeLatitude | `0` | Η σειρά είναι (Longitude, Latitude). |
+| LatitudeLongitude | `1` | Η σειρά είναι (Latitude, Longitude). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

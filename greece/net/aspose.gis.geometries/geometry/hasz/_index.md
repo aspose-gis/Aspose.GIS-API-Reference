@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasZ
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+title: "Geometry.HasZ"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Geometry. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη Z."
 type: docs
 weight: 60
 url: /el/net/aspose.gis.geometries/geometry/hasz/
 ---
 ## Geometry.HasZ property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη Z.
 
 ```csharp
 public virtual bool HasZ { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτή η περίπτωση έχει συντεταγμένη Z. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη Z· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

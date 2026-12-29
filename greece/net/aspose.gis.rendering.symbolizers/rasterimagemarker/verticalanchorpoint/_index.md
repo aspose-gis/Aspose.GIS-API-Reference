@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.VerticalAnchorPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterImageMarker ιδιοκτησία. Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα είναι κάθετα ευθυγραμμισμένη με τη θέση του σημείου.
+title: "RasterImageMarker.VerticalAnchorPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterImageMarker. Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί κάθετα με τη θέση του σημείου."
 type: docs
 weight: 80
 url: /el/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/
 ---
 ## RasterImageMarker.VerticalAnchorPoint property
 
-Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα είναι κάθετα ευθυγραμμισμένη με τη θέση του σημείου.
+Καθορίζει ποια πλευρά του σχήματος δείκτη θα ευθυγραμμίζεται κάθετα με τη θέση του σημείου.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

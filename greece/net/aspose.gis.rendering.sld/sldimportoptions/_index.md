@@ -1,9 +1,9 @@
 ---
-title: Class SldImportOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Sld.SldImportOptions τάξη. Επιλογές για την εισαγωγή του αρχείου Styled Layer Descriptor Sld.
+title: "Κλάση SldImportOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Sld.SldImportOptions κλάση. Επιλογές για την εισαγωγή του αρχείου Styled Layer Descriptor (Sld)"
 type: docs
-weight: 1790
+weight: 4240
 url: /el/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
@@ -16,19 +16,19 @@ public class SldImportOptions
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [SldImportOptions](sldimportoptions/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Καθορίζει εάν επιτρέπεται στο Aspose.GIS να φορτώνει πηγές από το Internet. Εάν έχει οριστεί σε`false` τα σχήματα με απόλυτα URI που δεν ξεκινούν με 'file://' δεν θα φορτωθούν. Η προεπιλογή είναι`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Καθορίζει αν το Aspose.GIS επιτρέπεται να φορτώνει πηγές από το Διαδίκτυο. Εάν οριστεί σε `false`, σχήματα με απόλυτες URI που δεν ξεκινούν με 'file://' δεν θα φορτωθούν. Η προεπιλογή είναι `false`. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

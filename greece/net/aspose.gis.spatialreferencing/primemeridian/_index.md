@@ -1,14 +1,14 @@
 ---
-title: Class PrimeMeridian
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.SpatialReferencing.PrimeMeridian τάξη. Ο PrimeMeridian αντιπροσωπεύει έναν μεσημβρινό στον οποίο το γεωγραφικό μήκος ορίζεται να είναι 0.
+title: "Κλάση PrimeMeridian"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.SpatialReferencing.PrimeMeridian κλάση. PrimeMeridian αντιπροσωπεύει ένα μεσημβρινό στο οποίο ορίζεται το γεωγραφικό μήκος ως 0"
 type: docs
-weight: 2200
+weight: 4650
 url: /el/net/aspose.gis.spatialreferencing/primemeridian/
 ---
 ## PrimeMeridian class
 
-Ο PrimeMeridian αντιπροσωπεύει έναν μεσημβρινό στον οποίο το γεωγραφικό μήκος ορίζεται να είναι 0.
+Ο Πρωτεύων Μεσημβρινός αντιπροσωπεύει ένα μεσημβρινό στο οποίο το μήκος ορίζεται ως 0.
 
 ```csharp
 public class PrimeMeridian : IdentifiableObject
@@ -16,30 +16,30 @@ public class PrimeMeridian : IdentifiableObject
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PrimeMeridian](primemeridian/)(string, double, Identifier) | Δημιουργεί νέο παράδειγμα. |
+| [PrimeMeridian](primemeridian/)(string, double, Identifier) | Δημιουργεί νέα παρουσία. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Greenwich](../../aspose.gis.spatialreferencing/primemeridian/greenwich/) { get; } | Μεσημβρινός Γκρίνουιτς. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Εάν αυτό το αναγνωριστικό αντικειμένων είναι αναγνωριστικό EPSG - επιστρέψτε τον κωδικό του. Διαφορετικά - επιστροφή -1. |
+| static [Greenwich](../../aspose.gis.spatialreferencing/primemeridian/greenwich/) { get; } | Γραμμή του Γκρίνουιτς. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Εάν το αναγνωριστικό αυτού του αντικειμένου είναι αναγνωριστικό EPSG - επιστρέψτε τον κωδικό του. Διαφορετικά - επιστρέψτε -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου. |
-| [Longitude](../../aspose.gis.spatialreferencing/primemeridian/longitude/) { get; } | Απόσταση από τον μεσημβρινό του Γκρίνουιτς στον πρώτο μεσημβρινό σε μοίρες. |
+| [Longitude](../../aspose.gis.spatialreferencing/primemeridian/longitude/) { get; } | Απόσταση από τη γραμμή του Γκρίνουιτς έως το κύριο μεσημβρινό σε μοίρες. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Όνομα αυτού του αντικειμένου. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο. |
 
 ### Δείτε επίσης
 
 * class [IdentifiableObject](../identifiableobject/)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

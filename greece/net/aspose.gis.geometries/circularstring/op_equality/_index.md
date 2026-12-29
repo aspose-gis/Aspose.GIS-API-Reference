@@ -1,7 +1,7 @@
 ---
-title: CircularString.op_Equality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CircularString μέθοδος. Υλοποιεί τον τελεστή .
+title: "CircularString.op_Equality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος CircularString. Υλοποιεί τον τελεστή"
 type: docs
 weight: 200
 url: /el/net/aspose.gis.geometries/circularstring/op_equality/
@@ -16,17 +16,17 @@ public static bool operator ==(CircularString a, CircularString b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | CircularString | Το παράδειγμα Α. |
-| b | CircularString | Η Β περίπτωση. |
+| a | CircularString | Το αντίτυπο A. |
+| b | CircularString | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

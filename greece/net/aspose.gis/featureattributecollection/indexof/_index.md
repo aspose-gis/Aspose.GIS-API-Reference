@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection μέθοδος. Αναζητά το χαρακτηριστικό και επιστρέφει το μηδενικό του ευρετήριο.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection method. Αναζητά το χαρακτηριστικό και επιστρέφει το μηδενικής βάσης δείκτη του."
 type: docs
 weight: 70
 url: /el/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-Αναζητά το χαρακτηριστικό και επιστρέφει το μηδενικό του ευρετήριο.
+Αναζητά το χαρακτηριστικό και επιστρέφει τον μηδενικό δείκτη του.
 
 ```csharp
 public int IndexOf(string name)
@@ -16,22 +16,22 @@ public int IndexOf(string name)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του χαρακτηριστικού. |
+| όνομα | String | Όνομα του χαρακτηριστικού. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το μηδενικό ευρετήριο του χαρακτηριστικού εντός της συλλογής, εάν βρεθεί. διαφορετικά, –1.
+Ο δείκτης μηδενικής βάσης του χαρακτηριστικού μέσα στη συλλογή, εάν βρεθεί· διαφορετικά, –1.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι`null`. |
+| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Null
-second_title: Αναφορά Aspose.GIS για .NET API
-description: BursaWolfParameters ιδιοκτησία. Ειδική τιμή που υποδεικνύει ότι οι παράμετροι είναι άγνωστες.
+title: "BursaWolfParameters.Null"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα BursaWolfParameters. Ειδική τιμή που υποδεικνύει ότι οι παράμετροι είναι άγνωστες"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/bursawolfparameters/null/
@@ -17,7 +17,7 @@ public static BursaWolfParameters Null { get; }
 ### Δείτε επίσης
 
 * class [BursaWolfParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

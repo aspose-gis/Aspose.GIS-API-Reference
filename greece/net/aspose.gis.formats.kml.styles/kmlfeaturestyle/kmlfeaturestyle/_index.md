@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.KmlFeatureStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlFeatureStyle κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlFeatureStyle.KmlFeatureStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής KmlFeatureStyle. Δημιουργήστε νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public KmlFeatureStyle()
@@ -17,7 +17,7 @@ public KmlFeatureStyle()
 ### Δείτε επίσης
 
 * class [KmlFeatureStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

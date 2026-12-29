@@ -1,17 +1,18 @@
 ---
-title: Aspose.Gis.Relationship.Joins
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Relationship.Joins Ο χώρος ονομάτων παρέχει κλάσεις για σύνδεση στα επίπεδα.
+title: "Aspose.Gis.Relationship.Joins"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Relationship.Joins παρέχει κλάσεις για τη σύνδεση των επιπέδων"
 type: docs
-weight: 270
+weight: 650
 url: /el/net/aspose.gis.relationship.joins/
 ---
-`Aspose.Gis.Relationship.Joins` Ο χώρος ονομάτων παρέχει κλάσεις για σύνδεση στα επίπεδα.
+`Aspose.Gis.Relationship.Joins` namespace παρέχει κλάσεις για τη συγχώνευση των επιπέδων.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [JoinOptions](./joinoptions/) | Επιλογές για ένωση στρωμάτων. |
+| [JoinByGeometryOptions](./joinbygeometryoptions/) | Επιλογές για τη σύνδεση επιπέδων. |
+| [JoinOptions](./joinoptions/) | Επιλογές για τη σύνδεση επιπέδων. |
 
 

@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.CreateLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbDriver μέθοδος. Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+title: "FileGdbDriver.CreateLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileGdbDriver. Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.formats.filegdb/filegdbdriver/createlayer/
 ---
 ## CreateLayer(string, FileGdbOptions) {#createlayer_8}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 ```csharp
 public VectorLayer CreateLayer(string path, FileGdbOptions options)
@@ -16,16 +16,16 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | FileGdbOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | FileGdbOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
 
@@ -34,14 +34,14 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options)
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, FileGdbOptions, SpatialReferenceSystem) {#createlayer_9}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα επίπεδο και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(string path, FileGdbOptions options, 
@@ -50,20 +50,20 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | FileGdbOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | FileGdbOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. |
 
 ### Δείτε επίσης
 
@@ -71,14 +71,14 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options,
 * class [FileGdbOptions](../../filegdboptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα επίπεδο και το ανοίγει για προσθήκη.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -87,20 +87,20 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. |
 
 ### Δείτε επίσης
 
@@ -109,14 +109,14 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, FileGdbOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα επίπεδο και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options, 
@@ -125,20 +125,20 @@ public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | FileGdbOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | FileGdbOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. |
 
 ### Δείτε επίσης
 
@@ -147,7 +147,7 @@ public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options,
 * class [FileGdbOptions](../../filegdboptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

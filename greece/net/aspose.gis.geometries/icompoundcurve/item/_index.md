@@ -1,14 +1,14 @@
 ---
-title: ICompoundCurve.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ICompoundCurve ιδιοκτησία. Λαμβάνει τοICurve στον καθορισμένο δείκτη.
+title: "ICompoundCurve.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα ICompoundCurve. Επιστρέφει το ICurve στο καθορισμένο δείκτη"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/icompoundcurve/item/
 ---
 ## ICompoundCurve indexer
 
-Λαμβάνει το[`ICurve`](../../icurve/) στον καθορισμένο δείκτη.
+Λαμβάνει το [`ICurve`](../../icurve/) στο καθορισμένο δείκτη.
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -16,17 +16,17 @@ public ICurve this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο δείκτης. |
+| δείκτης | Ο δείκτης. |
 
-### Αξία περιουσίας
+### Property Value
 
-Το[`ICurve`](../../icurve/) .
+Το [`ICurve`](../../icurve/).
 
 ### Δείτε επίσης
 
 * interface [ICurve](../../icurve/)
 * interface [ICompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../icompoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

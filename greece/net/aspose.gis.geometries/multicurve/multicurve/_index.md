@@ -1,14 +1,14 @@
 ---
-title: MultiCurve.MultiCurve
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiCurve κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMultiCurve τάξη.
+title: "MultiCurve.MultiCurve"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "MultiCurve κατασκευαστής. Αρχικοποιεί μια νέα παρουσία της κλάσης MultiCurve"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/multicurve/multicurve/
 ---
 ## MultiCurve constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MultiCurve`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`MultiCurve`](../).
 
 ```csharp
 public MultiCurve()
@@ -17,7 +17,7 @@ public MultiCurve()
 ### Δείτε επίσης
 
 * class [MultiCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multicurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

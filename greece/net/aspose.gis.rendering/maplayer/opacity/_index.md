@@ -1,14 +1,14 @@
 ---
-title: MapLayer.Opacity
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapLayer ιδιοκτησία. Αδιαφάνεια του στρώματος.
+title: "MapLayer.Opacity"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "MapLayer ιδιότητα. Διαφάνεια του στρώματος"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering/maplayer/opacity/
 ---
 ## MapLayer.Opacity property
 
-Αδιαφάνεια του στρώματος.
+Αδιαφάνεια του επιπέδου.
 
 ```csharp
 public double Opacity { get; set; }
@@ -16,14 +16,14 @@ public double Opacity { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | Το όρισμα είναι μικρότερο από 0 ή μεγαλύτερο από 1. |
+| ArgumentOutOfRangeException | Το επιχείρημα είναι μικρότερο από 0 ή μεγαλύτερο από 1. |
 
 ### Δείτε επίσης
 
 * class [MapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../maplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class Renderers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Renderers τάξη. Renderers για όλες τις υποστηριζόμενες μορφές.
+title: "Κλάση Renderers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Renderers κλάση. Απεικονιστές για όλες τις υποστηριζόμενες μορφές"
 type: docs
-weight: 1780
+weight: 4230
 url: /el/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
@@ -16,16 +16,16 @@ public static class Renderers
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Μια απόδοση απόδοσης που αποδίδεται σε μορφή BMP. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Μια απόδοση απόδοσης που αποδίδεται σε μορφή JPEG. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Μια απόδοση απόδοσης που αποδίδεται σε μορφή PNG. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Μια απόδοση απόδοσης που αποδίδεται σε μορφή SVG. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Ένας απεικονιστής που αποδίδει σε μορφή BMP. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Ένας απεικονιστής που αποδίδει σε μορφή JPEG. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Ένας απεικονιστής που αποδίδει σε μορφή PNG. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Ένας απεικονιστής που αποδίδει σε μορφή SVG. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

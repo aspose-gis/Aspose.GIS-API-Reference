@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointGeneratorOptions ιδιοκτησία. Λειτουργία τοποθέτησης σε δημιουργημένα κελιά.
+title: "PointGeneratorOptions.Place"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα PointGeneratorOptions. Λειτουργία τοποθέτησης στα παραγόμενα κελιά"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geotools/pointgeneratoroptions/place/
 ---
 ## PointGeneratorOptions.Place property
 
-Λειτουργία τοποθέτησης σε δημιουργημένα κελιά.
+Λειτουργία τοποθέτησης στα παραγόμενα κελιά.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

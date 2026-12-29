@@ -1,27 +1,27 @@
 ---
-title: PolygonGeneratorOptions.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PolygonGeneratorOptions μέθοδος. Κλωνοποίηση αντικειμένου μεταξύ τους.
+title: "PolygonGeneratorOptions.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος PolygonGeneratorOptions. Clone αντικείμενο σε ένα άλλο"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.geotools/polygongeneratoroptions/clone/
 ---
 ## PolygonGeneratorOptions.Clone method
 
-Κλωνοποίηση αντικειμένου μεταξύ τους.
+Κλωνοποιήστε το αντικείμενο σε άλλο.
 
 ```csharp
 public PolygonGeneratorOptions Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Αντικείμενο κλώνου ο ένας στον άλλο[`PolygonGeneratorOptions`](../).
+Clone αντικείμενο σε ένα άλλο [`PolygonGeneratorOptions`](../).
 
 ### Δείτε επίσης
 
 * class [PolygonGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

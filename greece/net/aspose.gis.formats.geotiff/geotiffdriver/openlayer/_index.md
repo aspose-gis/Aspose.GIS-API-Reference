@@ -1,7 +1,7 @@
 ---
-title: GeoTiffDriver.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoTiffDriver μέθοδος. Ανοίγει το επίπεδο για ανάγνωση.
+title: "GeoTiffDriver.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeoTiffDriver μέθοδος. Ανοίγει το επίπεδο για ανάγνωση"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.geotiff/geotiffdriver/openlayer/
@@ -16,21 +16,21 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | RasterDriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | RasterDriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει επίπεδα ράστερ (βλ[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει επίπεδα raster (δείτε [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Δείτε επίσης
 
@@ -38,14 +38,14 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterDriverOptions](../../../aspose.gis/rasterdriveroptions/)
 * class [GeoTiffDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, GeoTiffOptions) {#openlayer_4}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public RasterLayer OpenLayer(string path, GeoTiffOptions options)
@@ -53,26 +53,26 @@ public RasterLayer OpenLayer(string path, GeoTiffOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | GeoTiffOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | GeoTiffOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [GeoTiffOptions](../../geotiffoptions/)
 * class [GeoTiffDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, GeoTiffOptions) {#openlayer_1}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path, GeoTiffOptions options)
@@ -80,12 +80,12 @@ public RasterLayer OpenLayer(AbstractPath path, GeoTiffOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | GeoTiffOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | GeoTiffOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Δείτε επίσης
 
@@ -93,7 +93,7 @@ public RasterLayer OpenLayer(AbstractPath path, GeoTiffOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GeoTiffOptions](../../geotiffoptions/)
 * class [GeoTiffDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FileGdbOptions.EnsureValidCoordinatesRange
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbOptions ιδιοκτησία. Εάν οι συντεταγμένες πρέπει να βρίσκονται σε έγκυρο εύρος.
+title: "FileGdbOptions.EnsureValidCoordinatesRange"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα FileGdbOptions. Εάν οι συντεταγμένες πρέπει να βρίσκονται σε έγκυρο εύρος"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesrange/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesran
 public bool EnsureValidCoordinatesRange { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή είναι μια επιλογή δημιουργίας και δεν επηρεάζει την ανάγνωση. Εάν έχει οριστεί σε`true` θα γίνει μια εξαίρεση στην προσπάθεια να γραφτεί μια συντεταγμένη με τιμές εκτός έγκυρου εύρους. Εάν έχει οριστεί σε`false` μια τέτοια συντεταγμένη θα γραφτεί σιωπηλά. Το έγκυρο εύρος ορίζεται από[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) . Αναφέρομαι σε[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) τεκμηρίωση για να διαβάσετε πώς προσδιορίζεται το έγκυρο εύρος από το πλέγμα ακριβείας συντεταγμένων. Η προεπιλογή είναι`false` .
+Αυτή είναι μια επιλογή δημιουργίας και δεν επηρεάζει την ανάγνωση και την επεξεργασία. Εάν οριστεί σε `true`, θα εξαχθεί μια εξαίρεση κατά την προσπάθεια εγγραφής μιας συντεταγμένης με τιμές εκτός του έγκυρου εύρους. Εάν οριστεί σε `false`, η εν λόγω συντεταγμένη θα εγγραφεί σιωπηρά. Το έγκυρο εύρος ορίζεται από το [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/). Ανατρέξτε στην τεκμηρίωση του [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) για να διαβάσετε πώς καθορίζεται το έγκυρο εύρος από το πλέγμα ακρίβειας συντεταγμένων. Η προεπιλογή είναι `false`.
 
 ### Δείτε επίσης
 
 * class [FileGdbOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

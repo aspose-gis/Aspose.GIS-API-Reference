@@ -1,28 +1,28 @@
 ---
-title: MultiPolygon.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiPolygon μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "MultiPolygon.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος MultiPolygon. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geometries/multipolygon/clone/
 ---
 ## MultiPolygon.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κλώνος αυτής της περίπτωσης
+Το κλώνο αυτής της παρουσίας
 
 ### Δείτε επίσης
 
 * class [Geometry](../../geometry/)
 * class [MultiPolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multipolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

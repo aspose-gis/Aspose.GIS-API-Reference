@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegments
-second_title: Αναφορά Aspose.GIS για .NET API
-description: DriverOptions ιδιοκτησία. Καθορίζει εάν διαγράφονται σημεία που βρίσκονται στο ίδιο τμήμα σε κάθε γεωμετρία. Προεπιλογές σεfalse .
+title: "DriverOptions.SimplifySegments"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα DriverOptions. Καθορίζει αν διαγράφονται σημεία που βρίσκονται στο ίδιο τμήμα σε κάθε γεωμετρία. Η προεπιλογή είναι ψευδής."
 type: docs
 weight: 70
 url: /el/net/aspose.gis/driveroptions/simplifysegments/
 ---
 ## DriverOptions.SimplifySegments property
 
-Καθορίζει εάν διαγράφονται σημεία που βρίσκονται στο ίδιο τμήμα σε κάθε γεωμετρία. Προεπιλογές σε`false` .
+Καθορίζει αν διαγραφούν τα σημεία που βρίσκονται στο ίδιο τμήμα σε κάθε γεωμετρία. Η προεπιλογή είναι `false`.
 
 ```csharp
 public bool SimplifySegments { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
 Αυτή είναι μια επιλογή ανοίγματος - δεν επηρεάζει τη δημιουργία.
 
 ### Δείτε επίσης
 
 * class [DriverOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../driveroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

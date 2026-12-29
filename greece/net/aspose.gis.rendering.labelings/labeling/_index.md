@@ -1,14 +1,14 @@
 ---
-title: Class Labeling
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Labelings.Labeling τάξη. Η αφηρημένη ρίζα για ετικέτες κλάσεις που περιγράφουν τον τρόπο τοποθέτησης ετικετών σε χαρακτηριστικά.
+title: "Κλάση Labeling"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Labelings.Labeling κλάση. Η αφηρημένη βασική κλάση για τις κλάσεις ετικετών που περιγράφουν πώς να τοποθετούνται ετικέτες σε χαρακτηριστικά."
 type: docs
-weight: 1620
+weight: 4070
 url: /el/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
 
-Η αφηρημένη ρίζα για ετικέτες, κλάσεις που περιγράφουν τον τρόπο τοποθέτησης ετικετών σε χαρακτηριστικά.
+Η αφηρημένη βασική κλάση για τις ετικετοποιήσεις, κλάσεις που περιγράφουν πώς τοποθετούνται ετικέτες σε χαρακτηριστικά.
 
 ```csharp
 public abstract class Labeling
@@ -16,13 +16,13 @@ public abstract class Labeling
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Λαμβάνει ένα παράδειγμα του[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Λαμβάνει μια παρουσία του [`NullLabeling`](../nulllabeling/). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

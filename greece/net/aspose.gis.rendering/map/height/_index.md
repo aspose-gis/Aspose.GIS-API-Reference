@@ -1,7 +1,7 @@
 ---
-title: Map.Height
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map ιδιοκτησία. Οπτικό ύψος του χάρτη.
+title: "Map.Height"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Map property. Οπτικό ύψος του χάρτη"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering/map/height/
@@ -16,16 +16,16 @@ public Measurement Height { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) της αξίας είναιMapUnits ήMetersOnEarth . |
-| ArgumentOutOfRangeException | Η τιμή είναι αρνητική ή μηδενική. |
+| ArgumentException | [`Unit`](../../measurement/unit/) της τιμής είναι MapUnits ή MetersOnEarth. |
+| ArgumentOutOfRangeException | Η τιμή είναι αρνητική ή μηδέν. |
 
 ### Δείτε επίσης
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

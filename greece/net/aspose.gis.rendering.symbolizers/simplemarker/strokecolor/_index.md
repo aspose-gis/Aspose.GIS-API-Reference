@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeColor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker ιδιοκτησία. Καθορίζει το χρώμα και τη διαφάνεια που δίνονται στη γραμμή.
+title: "SimpleMarker.StrokeColor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleMarker. Καθορίζει το χρώμα και τη διαφάνεια που εφαρμόζονται στη γραμμή"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/strokecolor/
@@ -17,7 +17,7 @@ public Color StrokeColor { get; set; }
 ### Δείτε επίσης
 
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

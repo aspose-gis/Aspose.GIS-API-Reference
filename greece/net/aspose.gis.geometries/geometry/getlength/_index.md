@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetLength
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Υπολογίζει το μήκος αυτής της γεωμετρίας.
+title: "Geometry.GetLength"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Υπολογίζει το μήκος αυτής της γεωμετρίας"
 type: docs
 weight: 260
 url: /el/net/aspose.gis.geometries/geometry/getlength/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/geometry/getlength/
 public double GetLength()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το μήκος αυτής της γεωμετρίας. Περίμετρος αν αυτό είναι[`Polygon`](../../polygon/) . Άθροισμα μηκών στοιχείων αυτής της γεωμετρίας αν αυτή η γεωμετρία είναι[`GeometryCollection`](../../geometrycollection/) .
+Το μήκος αυτής της γεωμετρίας. Περιφέρεια εάν αυτή είναι ένα [`Polygon`](../../polygon/). Άθροισμα των μηκών των στοιχείων αυτής της γεωμετρίας εάν αυτή η γεωμετρία είναι μια [`GeometryCollection`](../../geometrycollection/).
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

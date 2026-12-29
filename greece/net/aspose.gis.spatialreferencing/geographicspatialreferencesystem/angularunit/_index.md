@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystem ιδιοκτησία. Μονάδα που χρησιμοποιείται για γωνιακές διαστάσεις σε αυτό το SRS.
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystem. Μονάδα που χρησιμοποιείται για γωνιακές διαστάσεις σε αυτό το SRS"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-Μονάδα, που χρησιμοποιείται για γωνιακές διαστάσεις, σε αυτό το SRS.
+Μονάδα, χρησιμοποιείται για γωνιακές διαστάσεις, σε αυτό το SRS.
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

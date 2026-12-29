@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsLong
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterValues μέθοδος. Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε αlong τιμή.
+title: "IRasterValues.AsLong"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IRasterValues. Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή τύπου long."
 type: docs
 weight: 70
 url: /el/net/aspose.gis.raster/irastervalues/aslong/
 ---
 ## IRasterValues.AsLong method
 
-Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε α`long` τιμή.
+Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή `long`.
 
 ```csharp
 public long AsLong(int bandIndex = 0)
@@ -16,16 +16,16 @@ public long AsLong(int bandIndex = 0)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bandIndex | Int32 | Ο δείκτης του συγκροτήματος. Η αρίθμηση ξεκινά από το 0. |
+| bandIndex | Int32 | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Η τιμή μετατροπής.
+Η μετατρεπόμενη τιμή.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastervalues/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

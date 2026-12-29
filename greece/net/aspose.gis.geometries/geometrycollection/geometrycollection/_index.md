@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryCollection κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουGeometryCollection τάξη.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής GeometryCollection. Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GeometryCollection"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`GeometryCollection`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`GeometryCollection`](../).
 
 ```csharp
 public GeometryCollection()
@@ -17,7 +17,7 @@ public GeometryCollection()
 ### Δείτε επίσης
 
 * class [GeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

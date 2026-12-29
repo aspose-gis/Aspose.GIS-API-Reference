@@ -1,7 +1,7 @@
 ---
-title: Extent.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "Extent.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Extent. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 220
 url: /el/net/aspose.gis/extent/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis/extent/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

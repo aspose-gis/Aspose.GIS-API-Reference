@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MarkerCluster κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMarkerCluster τάξη.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MarkerCluster. Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης MarkerCluster"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`MarkerCluster`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(Measurement distance)
@@ -16,26 +16,26 @@ public MarkerCluster(Measurement distance)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| distance | Measurement | Καθορίζει την απόσταση που συγκεντρώνει τα πλησιέστερα σημεία. |
+| απόσταση | Μέτρηση | Καθορίζει την απόσταση που συλλέγει τα πλησιέστερα σημεία. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | Το όρισμα είναι μικρότερο ή ίσο με μηδέν. |
+| ArgumentOutOfRangeException | Το όρισμα είναι μικρότερο ή ίσο με το μηδέν. |
 
 ### Δείτε επίσης
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`MarkerCluster`](../) τάξη.
+Αρχικοποιεί ένα νέο στιγμιότυπο της κλάσης [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
@@ -43,18 +43,18 @@ public MarkerCluster(MarkerCluster other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | MarkerCluster | Το άλλο[`MarkerCluster`](../) για να αντιγράψετε δεδομένα από. |
+| other | MarkerCluster | Το άλλο [`MarkerCluster`](../) από το οποίο θα αντιγραφούν τα δεδομένα. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [MarkerCluster](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

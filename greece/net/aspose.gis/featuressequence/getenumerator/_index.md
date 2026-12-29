@@ -1,34 +1,34 @@
 ---
-title: FeaturesSequence.GetEnumerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "FeaturesSequence.GetEnumerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FeaturesSequence. Επιστρέφει έναν απαριθμητή που διατρέχει τη συλλογή"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/featuressequence/getenumerator/
 ---
 ## FeaturesSequence.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν επαναλήπτη που διασχίζει τη συλλογή.
 
 ```csharp
 public abstract IEnumerator<Feature> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας αριθμητής που μπορεί να χρησιμοποιηθεί για τη διαπέραση της συλλογής.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | εκτινάσσεται εάν η λειτουργία δεν υποστηρίζεται από το στρώμα. |
+| InvalidOperationException | εγείρεται εάν η λειτουργία δεν υποστηρίζεται από το layer. |
 
 ### Δείτε επίσης
 
 * class [Feature](../../feature/)
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

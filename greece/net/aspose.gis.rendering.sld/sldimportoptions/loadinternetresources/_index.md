@@ -1,14 +1,14 @@
 ---
-title: SldImportOptions.LoadInternetResources
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SldImportOptions ιδιοκτησία. Καθορίζει εάν επιτρέπεται στο Aspose.GIS να φορτώνει πηγές από το Internet. Εάν έχει οριστεί σεfalse τα σχήματα με απόλυτα URI που δεν ξεκινούν με file// δεν θα φορτωθούν. Η προεπιλογή είναιfalse .
+title: "SldImportOptions.LoadInternetResources"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SldImportOptions. Καθορίζει εάν το Aspose.GIS επιτρέπεται να φορτώνει πηγές από το Διαδίκτυο. Εάν οριστεί σε false, τα σχήματα με απόλυτα URIs που δεν ξεκινούν με file// δεν θα φορτωθούν. Η προεπιλογή είναι false"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/
 ---
 ## SldImportOptions.LoadInternetResources property
 
-Καθορίζει εάν επιτρέπεται στο Aspose.GIS να φορτώνει πηγές από το Internet. Εάν έχει οριστεί σε`false` τα σχήματα με απόλυτα URI που δεν ξεκινούν με 'file://' δεν θα φορτωθούν. Η προεπιλογή είναι`false` .
+Καθορίζει αν το Aspose.GIS επιτρέπεται να φορτώνει πηγές από το Διαδίκτυο. Εάν οριστεί σε `false`, σχήματα με απόλυτες URI που δεν ξεκινούν με 'file://' δεν θα φορτωθούν. Η προεπιλογή είναι `false`.
 
 ```csharp
 public bool LoadInternetResources { get; set; }
@@ -17,7 +17,7 @@ public bool LoadInternetResources { get; set; }
 ### Δείτε επίσης
 
 * class [SldImportOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

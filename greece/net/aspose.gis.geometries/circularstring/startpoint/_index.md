@@ -1,14 +1,14 @@
 ---
-title: CircularString.StartPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CircularString ιδιοκτησία. Επιστρέφει ένα αντίγραφο του σημείου εκκίνησης της καμπύλης.
+title: "CircularString.StartPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CircularString ιδιότητα. Επιστρέφει ένα αντίγραφο του αρχικού σημείου της καμπύλης"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.geometries/circularstring/startpoint/
 ---
 ## CircularString.StartPoint property
 
-Επιστρέφει ένα αντίγραφο του σημείου εκκίνησης της καμπύλης.
+Επιστρέφει ένα αντίγραφο του αρχικού σημείου της καμπύλης.
 
 ```csharp
 public override IPoint StartPoint { get; }
@@ -16,15 +16,15 @@ public override IPoint StartPoint { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η γεωμετρία είναι άδεια. |
+| InvalidOperationException | Η γεωμετρία είναι κενή. |
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

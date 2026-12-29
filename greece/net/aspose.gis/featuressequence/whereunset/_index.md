@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence μέθοδος. Επιλέγει λειτουργίες όπου δεν έχει οριστεί το καθορισμένο χαρακτηριστικό.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FeaturesSequence. Επιλέγει στοιχεία όπου η καθορισμένη ιδιότητα δεν έχει οριστεί"
 type: docs
-weight: 170
+weight: 180
 url: /el/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Επιλέγει λειτουργίες όπου δεν έχει οριστεί το καθορισμένο χαρακτηριστικό.
+Επιλέγει χαρακτηριστικά όπου το καθορισμένο χαρακτηριστικό δεν είναι ορισμένο.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
@@ -16,16 +16,16 @@ public virtual FeaturesSequence WhereUnset(string attributeName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| attributeName | String | Χαρακτηριστικό για φιλτράρισμα κατά. |
+| attributeName | String | Ιδιότητα για φιλτράρισμα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Χαρακτηριστικά με μη καθορισμένη τιμή χαρακτηριστικού.
+Στοιχεία με μη ορισμένη τιμή ιδιότητας.
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

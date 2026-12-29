@@ -1,14 +1,14 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoTiffOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeoTiffOptions κατασκευαστής. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
 ---
 ## GeoTiffOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public GeoTiffOptions()
@@ -17,7 +17,7 @@ public GeoTiffOptions()
 ### Δείτε επίσης
 
 * class [GeoTiffOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

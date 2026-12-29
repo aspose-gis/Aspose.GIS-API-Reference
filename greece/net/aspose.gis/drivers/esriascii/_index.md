@@ -1,14 +1,14 @@
 ---
-title: Drivers.EsriAscii
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή ράστερ Esri AscII.
+title: "Drivers.EsriAscii"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Drivers ιδιότητα. Ένας οδηγός για τη μορφή raster Esri AscII"
 type: docs
-weight: 20
+weight: 30
 url: /el/net/aspose.gis/drivers/esriascii/
 ---
 ## Drivers.EsriAscii property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή ράστερ Esri AscII.
+Ένας οδηγός για τη μορφή raster Esri AscII.
 
 ```csharp
 public static EsriAsciiDriver EsriAscii { get; }
@@ -18,7 +18,7 @@ public static EsriAsciiDriver EsriAscii { get; }
 
 * class [EsriAsciiDriver](../../../aspose.gis.formats.esriascii/esriasciidriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

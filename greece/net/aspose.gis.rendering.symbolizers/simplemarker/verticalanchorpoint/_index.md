@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.VerticalAnchorPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker ιδιοκτησία. Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα είναι κάθετα ευθυγραμμισμένη με τη θέση του σημείου.
+title: "SimpleMarker.VerticalAnchorPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleMarker. Καθορίζει ποια πλευρά του σχήματος του δείκτη θα ευθυγραμμίζεται κάθετα με τη θέση του σημείου"
 type: docs
 weight: 150
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/verticalanchorpoint/
 ---
 ## SimpleMarker.VerticalAnchorPoint property
 
-Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα είναι κάθετα ευθυγραμμισμένη με τη θέση του σημείου.
+Καθορίζει ποια πλευρά του σχήματος δείκτη θα ευθυγραμμίζεται κάθετα με τη θέση του σημείου.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

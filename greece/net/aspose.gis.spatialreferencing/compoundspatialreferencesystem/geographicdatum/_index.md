@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.GeographicDatum
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Επιστρέψτε το γεωγραφικό δεδομένο αυτού του SRS. Εάν και τα δύοHead καιTail έχουν γεωγραφικό δεδομένο  επιστροφή γεωγραφικό στοιχείο κεφαλής.
+title: "CompoundSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CompoundSpatialReferenceSystem. Επιστρέφει το γεωγραφικό datum αυτού του SRS. Εάν και το Head και το Tail έχουν γεωγραφικό datum, επιστρέφει το datum του head."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/geographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.GeographicDatum property
 
-Επιστρέψτε το γεωγραφικό δεδομένο αυτού του SRS. Εάν και τα δύο[`Head`](../head/) και[`Tail`](../tail/) έχουν γεωγραφικό δεδομένο - επιστροφή γεωγραφικό στοιχείο κεφαλής.
+Επιστρέφει το γεωγραφικό datum αυτού του SRS. Εάν και το [`Head`](../head/) και το [`Tail`](../tail/) έχουν γεωγραφικό datum - επιστρέφει το datum του head.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

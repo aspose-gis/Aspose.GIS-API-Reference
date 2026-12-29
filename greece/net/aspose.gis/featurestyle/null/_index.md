@@ -1,14 +1,14 @@
 ---
-title: FeatureStyle.Null
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureStyle ιδιοκτησία. Λαμβάνει ένα παράδειγμα μηδενικού στυλ.
+title: "FeatureStyle.Null"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureStyle ιδιότητα. Λαμβάνει ένα αντικείμενο του στυλ null"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/featurestyle/null/
 ---
 ## FeatureStyle.Null property
 
-Λαμβάνει ένα παράδειγμα μηδενικού στυλ.
+Λαμβάνει μια παρουσία του null στυλ.
 
 ```csharp
 public static IFeatureStyle Null { get; }
@@ -18,7 +18,7 @@ public static IFeatureStyle Null { get; }
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* χώρος ονομάτων [Aspose.Gis](../../featurestyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface ILineString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.ILineString διεπαφή. Μια καμπύλη πολλαπλών κορυφών με γραμμική παρεμβολή μεταξύ σημείων.
+title: "Διεπαφή ILineString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Διεπαφή Aspose.Gis.Geometries.ILineString. Μία καμπύλη πολλαπλών κορυφών με γραμμική παρεμβολή μεταξύ σημείων"
 type: docs
-weight: 1020
+weight: 2800
 url: /el/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
 
-Μια καμπύλη πολλαπλών κορυφών με γραμμική παρεμβολή μεταξύ σημείων.
+Μία καμπύλη πολλαπλών κορυφών με γραμμική παρεμβολή μεταξύ των σημείων.
 
 ```csharp
 public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IPoint>
@@ -16,7 +16,7 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας. |
 
@@ -24,7 +24,7 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

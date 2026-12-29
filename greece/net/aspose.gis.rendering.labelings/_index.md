@@ -1,31 +1,31 @@
 ---
-title: Aspose.Gis.Rendering.Labelings
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Απόδοση.Ετικέτες Ο χώρος ονομάτων παρέχει κλάσεις για τη διαμόρφωση ετικετών διανυσματικών χαρακτηριστικών.
+title: "Aspose.Gis.Rendering.Labelings"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το χώρο ονομάτων Aspose.Gis.Rendering.Labelings παρέχει κλάσεις για τη διαμόρφωση της ετικετοποίησης διανυσματικών χαρακτηριστικών."
 type: docs
-weight: 340
+weight: 720
 url: /el/net/aspose.gis.rendering.labelings/
 ---
-`Aspose.Gis.Απόδοση.Ετικέτες` Ο χώρος ονομάτων παρέχει κλάσεις για τη διαμόρφωση ετικετών διανυσματικών χαρακτηριστικών.
+`Aspose.Gis.Rendering.Labelings` namespace παρέχει κλάσεις για διαμόρφωση ετικετών διανυσματικών χαρακτηριστικών.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [Labeling](./labeling/) | Η αφηρημένη ρίζα για ετικέτες, κλάσεις που περιγράφουν τον τρόπο τοποθέτησης ετικετών σε χαρακτηριστικά. |
-| [LabelingRule](./labelingrule/) | Ένας κανόνας που ορίζεται από το χρήστη για[`RuleBasedLabeling`](../aspose.gis.rendering.labelings/rulebasedlabeling/) . |
+| [Labeling](./labeling/) | Η αφηρημένη βασική κλάση για τις ετικετοποιήσεις, κλάσεις που περιγράφουν πώς τοποθετούνται ετικέτες σε χαρακτηριστικά. |
+| [LabelingRule](./labelingrule/) | Ένας κανόνας ορισμένος από τον χρήστη για το [`RuleBasedLabeling`](../aspose.gis.rendering.labelings/rulebasedlabeling/). |
 | [LabelPlacement](./labelplacement/) | Η τοποθέτηση ετικετών καθορίζει πώς τοποθετούνται οι ετικέτες σε σχέση με τη γεωμετρία του χαρακτηριστικού. |
-| [LineLabelPlacement](./linelabelplacement/) | Η τοποθέτηση ετικετών γραμμής τοποθετεί τις ετικέτες κατά μήκος της γραμμής. |
-| [NullLabeling](./nulllabeling/) | Το[`NullLabeling`](../aspose.gis.rendering.labelings/nulllabeling/) παραλείπει την επισήμανση μιας γεωμετρίας στην οποία εφαρμόζεται. |
-| [PointLabelPlacement](./pointlabelplacement/) | Σημεία τοποθέτηση ετικετών τοποθετεί ετικέτες κοντά σε κέντρα γεωμετρίας. |
-| [RuleBasedLabeling](./rulebasedlabeling/) | Εφαρμόζει μια επισήμανση στο χαρακτηριστικό σύμφωνα με κανόνες που καθορίζονται από το χρήστη. |
-| [SimpleLabeling](./simplelabeling/) | Μια απλή επισήμανση τοποθετεί ετικέτα σε κάθε χαρακτηριστικό. |
+| [LineLabelPlacement](./linelabelplacement/) | Η τοποθέτηση ετικετών σε γραμμή τοποθετεί ετικέτες κατά μήκος της γραμμής. |
+| [NullLabeling](./nulllabeling/) | Το [`NullLabeling`](../aspose.gis.rendering.labelings/nulllabeling/) παραλείπει την ετικετοποίηση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| [PointLabelPlacement](./pointlabelplacement/) | Η τοποθέτηση ετικετών σε σημεία τοποθετεί ετικέτες κοντά στα κέντρα των γεωμετριών. |
+| [RuleBasedLabeling](./rulebasedlabeling/) | Εφαρμόζει μια ετικετοποίηση σε χαρακτηριστικό σύμφωνα με κανόνες ορισμένους από τον χρήστη. |
+| [SimpleLabeling](./simplelabeling/) | Μια απλή ετικετοποίηση τοποθετεί ετικέτα σε κάθε χαρακτηριστικό. |
 ## Απαρίθμηση
 
 | Απαρίθμηση | Περιγραφή |
 | --- | --- |
 | [FontStyle](./fontstyle/) | Καθορίζει το στυλ που θα εφαρμοστεί στο κείμενο. |
-| [LineLabelAlignment](./linelabelalignment/) | Καθορίζει τον τρόπο με τον οποίο η ετικέτα ευθυγραμμίζεται με τη γραμμή. |
+| [LineLabelAlignment](./linelabelalignment/) | Καθορίζει πώς ευθυγραμμίζεται η ετικέτα με τη γραμμή. |
 | [MultipartMode](./multipartmode/) | Καθορίζει πώς αποδίδονται οι ετικέτες για χαρακτηριστικά που περιέχουν γεωμετρίες πολλαπλών τμημάτων. |
 
 

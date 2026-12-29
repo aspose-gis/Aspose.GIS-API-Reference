@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Name
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystemParameters ιδιοκτησία. Όνομα γεωγραφικού SRS. Η προεπιλογή είναι Unnamed.
+title: "GeographicSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystemParameters. Όνομα του γεωγραφικού SRS. Η προεπιλογή είναι Unnamed"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/
 ---
 ## GeographicSpatialReferenceSystemParameters.Name property
 
-Όνομα γεωγραφικού SRS. Η προεπιλογή είναι "Unnamed".
+Όνομα του γεωγραφικού SRS. Η προεπιλογή είναι "Unnamed".
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Δείτε επίσης
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

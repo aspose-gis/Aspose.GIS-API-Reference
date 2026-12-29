@@ -1,7 +1,7 @@
 ---
-title: KmlPolygonStyle.KmlPolygonStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlPolygonStyle κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlPolygonStyle.KmlPolygonStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής KmlPolygonStyle. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/kmlpolygonstyle/
@@ -17,7 +17,7 @@ public KmlPolygonStyle()
 ### Δείτε επίσης
 
 * class [KmlPolygonStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,0 +1,21 @@
+---
+title: "OrderedDictionary2.Keys"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "OrderedDictionary ιδιότητα."
+type: docs
+weight: 40
+url: /el/net/aspose.gis.common.collections/ordereddictionary-2/keys/
+---
+## OrderedDictionary&lt;TKey,TValue&gt;.Keys property
+
+```csharp
+public IEnumerable<TKey> Keys { get; }
+```
+
+### Δείτε επίσης
+
+* class [OrderedDictionary&lt;TKey,TValue&gt;](../)
+* namespace [Aspose.Gis.Common.Collections](../../ordereddictionary-2/)
+* assembly [Aspose.GIS](../../../)
+
+

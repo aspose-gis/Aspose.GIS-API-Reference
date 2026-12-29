@@ -1,14 +1,14 @@
 ---
-title: RasterRect.Height
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterRect ιδιοκτησία. Παίρνει ύψος αριθμός σειρών.
+title: "RasterRect.Height"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterRect. Λαμβάνει τον αριθμό των σειρών του ύψους"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.raster/rasterrect/height/
 ---
 ## RasterRect.Height property
 
-Παίρνει ύψος (αριθμός σειρών).
+Λαμβάνει το ύψος (αριθμός γραμμών).
 
 ```csharp
 public int Height { get; }
@@ -17,7 +17,7 @@ public int Height { get; }
 ### Δείτε επίσης
 
 * class [RasterRect](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterrect/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.Ellipsoid
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Ellipsoid κατασκευαστής. Δημιουργεί νέο Ελλειψοειδές.
+title: "Ellipsoid.Ellipsoid"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ellipsoid constructor. Δημιουργεί νέο Ellipsoid"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/ellipsoid/ellipsoid/
 ---
 ## Ellipsoid constructor
 
-Δημιουργεί νέο Ελλειψοειδές.
+Δημιουργεί νέο Ellipsoid.
 
 ```csharp
 public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening, 
@@ -17,16 +17,16 @@ public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του ελλειψοειδούς. |
-| semiMajorAxis | Double | Ημικύριος άξονας ελλειψοειδούς. |
-| inverseFlattening | Double | Αντίστροφη ισοπέδωση ελλειψοειδούς. Θα πρέπει να είναι 0 για να δημιουργήσετε ένα σφαιροειδές. |
-| identifier | Identifier | Αναγνωριστικό του ελλειψοειδούς. |
+| όνομα | String | Όνομα του ellipsoid. |
+| semiMajorAxis | Double | Ημι-μεγάλος άξονας του έλλειψου. |
+| inverseFlattening | Double | Inverse flattening του ellipsoid. Θα πρέπει να είναι 0 για τη δημιουργία σφαίρας. |
+| αναγνωριστικό | Αναγνωριστικό | Αναγνωριστικό του ellipsoid. |
 
 ### Δείτε επίσης
 
 * class [Identifier](../../identifier/)
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

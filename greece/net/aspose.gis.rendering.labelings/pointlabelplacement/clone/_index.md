@@ -1,28 +1,28 @@
 ---
-title: PointLabelPlacement.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointLabelPlacement μέθοδος. Κλωνοποιεί αυτή την περίπτωση.
+title: "PointLabelPlacement.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointLabelPlacement μέθοδος. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.rendering.labelings/pointlabelplacement/clone/
 ---
 ## PointLabelPlacement.Clone method
 
-Κλωνοποιεί αυτή την περίπτωση.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public override LabelPlacement Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [LabelPlacement](../../labelplacement/)
 * class [PointLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

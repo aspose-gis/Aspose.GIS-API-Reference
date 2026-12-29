@@ -1,14 +1,14 @@
 ---
-title: KmlBalloonStyle.Text
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlBalloonStyle ιδιοκτησία. Καθορίζει το κείμενο που εμφανίζεται στο μπαλόνι. Η προεπιλεγμένη τιμή είναιnull .
+title: "KmlBalloonStyle.Text"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlBalloonStyle. Καθορίζει το κείμενο που εμφανίζεται στη φούσκα. Η προεπιλεγμένη τιμή είναι null"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.kml.styles/kmlballoonstyle/text/
 ---
 ## KmlBalloonStyle.Text property
 
-Καθορίζει το κείμενο που εμφανίζεται στο μπαλόνι. Η προεπιλεγμένη τιμή είναι`null` .
+Καθορίζει το κείμενο που εμφανίζεται στο μπαλόνι. Η προεπιλεγμένη τιμή είναι `null`.
 
 ```csharp
 public string Text { get; set; }
@@ -17,7 +17,7 @@ public string Text { get; set; }
 ### Δείτε επίσης
 
 * class [KmlBalloonStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

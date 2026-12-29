@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.AddElseRule
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RuleBasedSymbolizer μέθοδος. Προσθέτει έναν συμβολισμό που θα εφαρμοστεί σε λειτουργίες που δεν ταιριάζουν με κανέναν κανόνα φιλτραρίσματος.
+title: "RuleBasedSymbolizer.AddElseRule"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RuleBasedSymbolizer. Προσθέτει έναν συμβολιστή που θα εφαρμοστεί σε χαρακτηριστικά που δεν ταιριάζουν με κανέναν κανόνα φιλτραρίσματος"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/
 ---
 ## RuleBasedSymbolizer.AddElseRule method
 
-Προσθέτει έναν συμβολισμό που θα εφαρμοστεί σε λειτουργίες που δεν ταιριάζουν με κανέναν κανόνα φιλτραρίσματος.
+Προσθέτει έναν συμβολιστή που θα εφαρμοστεί σε χαρακτηριστικά που δεν ταιριάζουν με κανόνα φιλτραρίσματος.
 
 ```csharp
 public void AddElseRule(VectorSymbolizer symbolizer)
@@ -16,19 +16,19 @@ public void AddElseRule(VectorSymbolizer symbolizer)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός. |
+| symbolizer | VectorSymbolizer | Ένας συμβολιστής. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

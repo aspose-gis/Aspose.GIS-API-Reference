@@ -1,7 +1,7 @@
 ---
-title: MapLayersGenerator.MapLayersGenerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapLayersGenerator κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "MapLayersGenerator.MapLayersGenerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MapLayersGenerator. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerator/
@@ -17,7 +17,7 @@ public MapLayersGenerator()
 ### Δείτε επίσης
 
 * class [MapLayersGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

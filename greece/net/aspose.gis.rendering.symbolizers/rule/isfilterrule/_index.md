@@ -1,27 +1,27 @@
 ---
-title: Rule.IsFilterRule
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Rule ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο κανόνας είναι φίλτροκανόνας.
+title: "Rule.IsFilterRule"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Rule. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο κανόνας είναι filterrule"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering.symbolizers/rule/isfilterrule/
 ---
 ## Rule.IsFilterRule property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο κανόνας είναι "φίλτρο-κανόνας".
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο κανόνας είναι "filter-rule".
 
 ```csharp
 public bool IsFilterRule { get; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Ο "κανόνας φίλτρου" του εφαρμόζει τον συμβολισμό σε ένα χαρακτηριστικό if[`Filter`](../filter/) επιστρέφει`true` για το χαρακτηριστικό.
+"filter-rule" εφαρμόζει τον συμβολιστή σε ένα χαρακτηριστικό εάν το [`Filter`](../filter/) επιστρέφει `true` για το χαρακτηριστικό.
 
 ### Δείτε επίσης
 
 * class [Rule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

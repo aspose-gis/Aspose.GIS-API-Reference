@@ -1,14 +1,14 @@
 ---
-title: Axis.IsNorthSouthAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Axis ιδιοκτησία. Ανιχνεύει εάν η κατεύθυνση του άξονα είναι Βορράς ή Νότος.
+title: "Axis.IsNorthSouthAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Axis ιδιότητα. Ανιχνεύει αν η κατεύθυνση του άξονα είναι Βόρεια ή Νότια"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/axis/isnorthsouthaxis/
 ---
 ## Axis.IsNorthSouthAxis property
 
-Ανιχνεύει εάν η κατεύθυνση του άξονα είναι Βορράς ή Νότος.
+Εντοπίζει εάν η κατεύθυνση του άξονα είναι Βόρεια ή Νότια.
 
 ```csharp
 public bool IsNorthSouthAxis { get; }
@@ -17,7 +17,7 @@ public bool IsNorthSouthAxis { get; }
 ### Δείτε επίσης
 
 * class [Axis](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../axis/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterRect.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterRect μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "RasterRect.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterRect. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.raster/rasterrect/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.raster/rasterrect/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [RasterRect](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterrect/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Name
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters ιδιοκτησία. Όνομα του προβλεπόμενου SRS. Η προεπιλογή είναι Unnamed.
+title: "ProjectedSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystemParameters property. Όνομα του προβλεπόμενου SRS. Προεπιλογή είναι Ανώνυμο."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Δείτε επίσης
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

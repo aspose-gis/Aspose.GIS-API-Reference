@@ -1,27 +1,27 @@
 ---
-title: LineGeneratorOptions.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineGeneratorOptions μέθοδος. Κλωνοποίηση αντικειμένου μεταξύ τους.
+title: "LineGeneratorOptions.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineGeneratorOptions μέθοδος. Αντιγράψτε το αντικείμενο σε ένα άλλο"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geotools/linegeneratoroptions/clone/
 ---
 ## LineGeneratorOptions.Clone method
 
-Κλωνοποίηση αντικειμένου μεταξύ τους.
+Κλωνοποιήστε το αντικείμενο σε άλλο.
 
 ```csharp
 public LineGeneratorOptions Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Αντικείμενο κλώνου ο ένας στον άλλο[`LineGeneratorOptions`](../).
+Αντιγράψτε το αντικείμενο σε ένα άλλο [`LineGeneratorOptions`](../).
 
 ### Δείτε επίσης
 
 * class [LineGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

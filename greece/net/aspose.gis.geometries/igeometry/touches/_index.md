@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Touches
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Καθορίζει εάν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία αγγίζουν.
+title: "IGeometry.Touches"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry μέθοδος. Καθορίζει αν αυτή η γεωμετρία και μια καθορισμένη γεωμετρία αγγίζουν"
 type: docs
 weight: 360
 url: /el/net/aspose.gis.geometries/igeometry/touches/
@@ -16,32 +16,34 @@ public bool Touches(IGeometry other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | IGeometry | Μια γεωμετρία. |
+| άλλο | IGeometry | Μια γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν αυτή η γεωμετρία «αγγίζει χωρικά» μια άλλη γεωμετρία.`false` διαφορετικά.
+`true` εάν αυτή η γεωμετρία είναι "spatially touches" μια άλλη γεωμετρία. `false` διαφορετικά.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Μία από τις γεωμετρίες δεν είναι έγκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμες. Μπορείτε να χρησιμοποιήσετε[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) προκειμένου να μετατραπούν οι γεωμετρίες στο ίδιο σύστημα αναφοράς spatial . |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Μία από τις γεωμετρίες είναι άκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμα. Μπορείτε να χρησιμοποιήσετε [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) για να μετατρέψετε τις γεωμετρίες στο ίδιο σύστημα αναφοράς χώρου. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος ελέγχει εάν οι γεωμετρίες αγγίζουν η μία την άλλη ως προς τον πίνακα τομής DE-9IM. Δύο γεωμετρίες ακουμπούν η μία την άλλη εάν έχουν τουλάχιστον ένα κοινό οριακό σημείο, αλλά όχι εσωτερικά σημεία. Δηλαδή: δύο[`LineString`](../../linestring/)αγγίζουν το ένα το άλλο εάν μοιράζονται ένα τελικό σημείο, αλλά δεν μοιράζονται ένα τμήμα, δύο πολύγωνα αγγίζουν το ένα το άλλο εάν μοιράζονται μέρος του εξωτερικού ή του εσωτερικού δακτυλίου, αλλά το εσωτερικό τους δεν επικαλύπτεται. Αυτή η μέθοδος είναι ισοδύναμη με: Ανατρέξτε στο OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "χωρικής επαφής".
+Αυτή η μέθοδος ελέγχει εάν τα γεωμετρικά αντικείμενα αγγίζουν το ένα το άλλο με βάση το μήτρα τομής DE-9IM. Δύο γεωμετρικά αντικείμενα αγγίζουν το ένα το άλλο εάν έχουν τουλάχιστον ένα κοινό σημείο σύνορου, αλλά κανένα εσωτερικό σημείο. Δηλαδή: δύο [`LineString`](../../linestring/) αγγίζουν το ένα το άλλο εάν μοιράζονται ένα άκρο, αλλά δεν μοιράζονται τμήμα, δύο πολύγωνα αγγίζουν το ένα το άλλο εάν μοιράζονται μέρος του εξωτερικού ή εσωτερικού δακτυλίου, αλλά τα εσωτερικά τους δεν επικαλύπτονται. Αυτή η μέθοδος είναι ισοδύναμη με:
 
 ```csharp
 this.Relate(other, "FT*******") || this.Relate(other, "F**T*****") || this.Relate(other, "F***T****");
 ```
 
+Δείτε την προδιαγραφή OpenGIS Simple Features για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "spatially touches".
+
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

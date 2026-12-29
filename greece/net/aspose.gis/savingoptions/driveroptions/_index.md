@@ -1,14 +1,14 @@
 ---
-title: SavingOptions.DriverOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SavingOptions ιδιοκτησία. Επιλογές ειδικές για το πρόγραμμα οδήγησης για το επίπεδο εξόδου.
+title: "SavingOptions.DriverOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SavingOptions. Ειδικές επιλογές οδηγού για το στρώμα εξόδου"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/savingoptions/driveroptions/
 ---
 ## SavingOptions.DriverOptions property
 
-Επιλογές ειδικές για το πρόγραμμα οδήγησης για το επίπεδο εξόδου.
+Επιλογές συγκεκριμένες για τον οδηγό για το στρώμα εξόδου.
 
 ```csharp
 public DriverOptions DriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions DriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [SavingOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../savingoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

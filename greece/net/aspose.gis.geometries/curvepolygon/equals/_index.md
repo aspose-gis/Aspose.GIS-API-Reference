@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.Equals
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon μέθοδος. Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
+title: "CurvePolygon.Equals"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος CurvePolygon. Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.geometries/curvepolygon/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
+Καθορίζει εάν το συγκεκριμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | Το αντικείμενο προς σύγκριση με το τρέχον αντικείμενο. |
+| obj | Object | Το αντικείμενο για σύγκριση με το τρέχον αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο. διαφορετικά, ψευδής.
+true εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ICurvePolygon) {#equals}
 
-Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
 
 ```csharp
 public bool Equals(ICurvePolygon other)
@@ -40,17 +40,17 @@ public bool Equals(ICurvePolygon other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | ICurvePolygon | Ένα αντικείμενο προς σύγκριση με αυτό το αντικείμενο. |
+| άλλο | ICurvePolygon | Ένα αντικείμενο για σύγκριση με αυτό το αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές αν το τρέχον αντικείμενο είναι ίσο με το*other* παράμετρος? διαφορετικά, ψευδής.
+true εάν το τρέχον αντικείμενο είναι ίσο με την παράμετρο *other*· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

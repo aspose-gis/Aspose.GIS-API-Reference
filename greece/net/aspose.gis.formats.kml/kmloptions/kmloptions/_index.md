@@ -1,14 +1,14 @@
 ---
-title: KmlOptions.KmlOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "KmlOptions.KmlOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής KmlOptions. Δημιουργήστε μια νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml/kmloptions/kmloptions/
 ---
 ## KmlOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public KmlOptions()
@@ -17,7 +17,7 @@ public KmlOptions()
 ### Δείτε επίσης
 
 * class [KmlOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

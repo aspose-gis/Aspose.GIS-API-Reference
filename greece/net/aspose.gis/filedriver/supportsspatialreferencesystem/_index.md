@@ -1,14 +1,14 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileDriver μέθοδος. Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileDriver. Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό"
 type: docs
 weight: 100
 url: /el/net/aspose.gis/filedriver/supportsspatialreferencesystem/
 ---
 ## FileDriver.SupportsSpatialReferenceSystem method
 
-Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
 ```csharp
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τιμή Boole, που υποδεικνύει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης. `null` θεωρείται ότι υποστηρίζεται από οποιοδήποτε πρόγραμμα οδήγησης.
+Τιμή Boolean, που υποδεικνύει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό. Η τιμή `null` θεωρείται υποστηριζόμενη από οποιονδήποτε οδηγό.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν το σύστημα χωρικής αναφοράς δεν υποστηρίζεται, και το μεταβιβάσετε σε[`CreateLayer`](../createlayer/) μέθοδος, αNotSupportedException θα πεταχτεί.
+Εάν το σύστημα αναφοράς χώρου δεν υποστηρίζεται και το περάσετε στη μέθοδο [`CreateLayer`](../createlayer/), θα εξαχθεί μια εξαίρεση NotSupportedException.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

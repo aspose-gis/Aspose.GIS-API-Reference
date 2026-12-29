@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργία γεωγραφικού SRS από προσαρμοσμένες παραμέτρους.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SpatialReferenceSystem. Δημιουργεί γεωγραφικό SRS από προσαρμοσμένες παραμέτρους"
 type: docs
 weight: 360
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
 ---
 ## SpatialReferenceSystem.CreateGeographic method
 
-Δημιουργία γεωγραφικού SRS από προσαρμοσμένες παραμέτρους.
+Δημιουργήστε γεωγραφικό SRS από προσαρμοσμένες παραμέτρους.
 
 ```csharp
 public static GeographicSpatialReferenceSystem CreateGeographic(
@@ -17,12 +17,12 @@ public static GeographicSpatialReferenceSystem CreateGeographic(
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| parameters | GeographicSpatialReferenceSystemParameters | Παράμετροι για δημιουργία από. |
-| identifier | Identifier | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η επισύναψη ενός αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους SRS. Εναπόκειται σε εσάς να διασφαλίσετε τη συνοχή του αναγνωριστικού και των παραμέτρων SRS. |
+| παράμετροι | GeographicSpatialReferenceSystemParameters | Παράμετροι για δημιουργία |
+| αναγνωριστικό | Αναγνωριστικό | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η προσθήκη ενός Αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους του SRS. Εξαρτάται από εσάς να διασφαλίσετε τη συνέπεια του αναγνωριστικού και των παραμέτρων του SRS. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-New Geographic SRS.
+Νέο γεωγραφικό SRS.
 
 ### Δείτε επίσης
 
@@ -30,7 +30,7 @@ New Geographic SRS.
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: IGeometry.HasM
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες M.
+title: "IGeometry.HasM"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IGeometry. Επιστρέφει μια τιμή που υποδεικνύει αν αυτή η παρουσία έχει συντεταγμένη M"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/igeometry/hasm/
 ---
 ## IGeometry.HasM property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες M.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη M.
 
 ```csharp
 public bool HasM { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτό το στιγμιότυπο έχει συντεταγμένη M. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη M· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Polygon.GetInteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon μέθοδος. Παίρνει τον εσωτερικό δακτύλιο από τον δείκτη του.
+title: "Polygon.GetInteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Polygon. Λαμβάνει τον εσωτερικό δακτύλιο με βάση τον δείκτη του"
 type: docs
 weight: 130
 url: /el/net/aspose.gis.geometries/polygon/getinteriorring/
 ---
 ## Polygon.GetInteriorRing method
 
-Παίρνει τον εσωτερικό δακτύλιο από τον δείκτη του.
+Αποκτά τον εσωτερικό δακτύλιο με βάση το ευρετήριο του.
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
@@ -16,15 +16,15 @@ public ILinearRing GetInteriorRing(int index)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Ο δείκτης. |
+| δείκτης | Int32 | Ο δείκτης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το εσωτερικό δαχτυλίδι.
+Ο εσωτερικός δακτύλιος.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 
@@ -32,7 +32,7 @@ public ILinearRing GetInteriorRing(int index)
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

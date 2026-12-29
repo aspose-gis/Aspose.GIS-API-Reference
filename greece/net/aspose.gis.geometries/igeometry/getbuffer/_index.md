@@ -1,14 +1,14 @@
 ---
-title: IGeometry.GetBuffer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Υπολογίζει μια περιοχή προσωρινής αποθήκευσης γύρω από αυτήν τη γεωμετρία.
+title: "IGeometry.GetBuffer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry μέθοδος. Υπολογίζει μια περιοχή buffer γύρω από αυτή τη γεωμετρία"
 type: docs
 weight: 200
 url: /el/net/aspose.gis.geometries/igeometry/getbuffer/
 ---
 ## IGeometry.GetBuffer method
 
-Υπολογίζει μια περιοχή προσωρινής αποθήκευσης γύρω από αυτήν τη γεωμετρία.
+Υπολογίζει μια περιοχή buffer γύρω από αυτή τη γεωμετρία.
 
 ```csharp
 public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
@@ -16,24 +16,24 @@ public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| distance | Double | Το πλάτος της περιοχής προσωρινής αποθήκευσης (σε μονάδες χωρικής αναφοράς). |
-| quadrantSegments | Int32 | Αριθμός τμημάτων που χρησιμοποιούνται για την προσέγγιση 90 μοιρών καμπυλότητας. Όσο μεγαλύτερος είναι αυτός ο αριθμός τόσο καλύτερη προσέγγιση των καμπυλών παράγεται. Η προεπιλογή είναι 30. |
+| απόσταση | Double | Το πλάτος της περιοχής buffer (σε μονάδες Αναφοράς Χώρου). |
+| quadrantSegments | Int32 | Αριθμός τμημάτων που χρησιμοποιούνται για την προσέγγιση μιας καμπυλότητας 90 μοιρών. Όσο μεγαλύτερος είναι αυτός ο αριθμός, τόσο καλύτερη είναι η προσέγγιση των καμπυλών. Η προεπιλογή είναι 30. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία που αντιπροσωπεύει όλα τα σημεία που βρίσκονται σε μια καθορισμένη απόσταση από αυτή τη γεωμετρία. Ο τύπος του αποτελέσματος είναι είτε[`Null`](../../geometry/null/) ,[`IPolygon`](../../ipolygon/) ή[`IMultiPolygon`](../../imultipolygon/) .
+Μια γεωμετρία που αντιπροσωπεύει όλα τα σημεία που βρίσκονται εντός μιας καθορισμένης απόστασης από αυτή τη γεωμετρία. Ο τύπος του αποτελέσματος είναι είτε [`Null`](../../geometry/null/), είτε [`IPolygon`](../../ipolygon/), είτε [`IMultiPolygon`](../../imultipolygon/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Αυτή η γεωμετρία δεν είναι έγκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
-| ArgumentOutOfRangeException | Τα τμήματα τεταρτημορίου είναι μικρότερα ή ίσα με 0. |
+| InvalidOperationException | Αυτή η γεωμετρία είναι άκυρη με τέτοιο τρόπο ώστε η λειτουργία δεν μπορεί να ολοκληρωθεί. |
+| ArgumentOutOfRangeException | Τα Quadrant segments είναι μικρότερα ή ίσα του 0. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

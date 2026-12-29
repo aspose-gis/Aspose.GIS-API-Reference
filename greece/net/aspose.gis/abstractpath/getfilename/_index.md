@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath μέθοδος. Επιστρέφει το όνομα του αρχείου και την επέκταση αυτούAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος AbstractPath. Επιστρέφει το όνομα αρχείου και την επέκταση αυτού του AbstractPath"
 type: docs
 weight: 80
 url: /el/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-Επιστρέφει το όνομα του αρχείου και την επέκταση αυτού[`AbstractPath`](../) .
+Επιστρέφει το όνομα αρχείου και την επέκταση αυτού του [`AbstractPath`](../).
 
 ```csharp
 public string GetFileName()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Οι χαρακτήρες μετά τον τελευταίο[`Separator`](../separator/) χαρακτήρας στο[`Location`](../location/) . Αν ο τελευταίος χαρακτήρας είναι ο[`Separator`](../separator/) χαρακτήρα, επιστρέφεται μια κενή συμβολοσειρά. Εάν δεν υπάρχει [`Separator`](../separator/) χαρακτήρες στο[`Location`](../location/) , ο[`Location`](../location/) Η ίδια επιστρέφεται.
+Οι χαρακτήρες μετά τον τελευταίο χαρακτήρα [`Separator`](../separator/) στη [`Location`](../location/). Εάν ο τελευταίος χαρακτήρας είναι ο χαρακτήρας [`Separator`](../separator/), επιστρέφεται μια κενή συμβολοσειρά. Εάν δεν υπάρχουν χαρακτήρες [`Separator`](../separator/) στη [`Location`](../location/), επιστρέφεται η ίδια η [`Location`](../location/).
 
-### Παραδείγματα
+## Παραδείγματα
 
-Για ένα`AbstractPath` με[`Location`](../location/) ίσο με`"/directory/file.txt"` και[`Separator`](../separator/) ίσο με`/'` , αυτή η μέθοδος επιστρέφει`"file.txt"` .
+Για ένα `AbstractPath` με [`Location`](../location/) ίσο με `\"/directory/file.txt\"` και [`Separator`](../separator/) ίσο με `'/'`, αυτή η μέθοδος επιστρέφει `\"file.txt\"`.
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

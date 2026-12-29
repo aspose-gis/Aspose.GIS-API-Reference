@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LayeredSymbolizer ιδιοκτησία. Παίρνει τον συμβολισμό στο καθορισμένο ευρετήριο.
+title: "LayeredSymbolizer.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LayeredSymbolizer. Επιστρέφει τον συμβολιστή στο καθορισμένο δείκτη"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
 ---
 ## LayeredSymbolizer indexer
 
-Παίρνει τον συμβολισμό στο καθορισμένο ευρετήριο.
+Λαμβάνει τον συμβολιστή στο καθορισμένο δείκτη.
 
 ```csharp
 public VectorSymbolizer this[int index] { get; }
@@ -16,17 +16,17 @@ public VectorSymbolizer this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο μηδενικός δείκτης του συμβολιστή για να πάρει. |
+| δείκτης | Ο δείκτης μηδενικής βάσης του συμβολιστή προς λήψη. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο συμβολιστής στο καθορισμένο ευρετήριο.
+Ο συμβολιστής στο καθορισμένο δείκτη.
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

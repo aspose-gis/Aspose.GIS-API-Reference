@@ -1,14 +1,14 @@
 ---
-title: KmlCoordinate.XUnits
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlCoordinate ιδιοκτησία. Μονάδες στις οποίες καθορίζεται η τιμή X. Η προεπιλεγμένη τιμή είναιFraction .
+title: "KmlCoordinate.XUnits"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlCoordinate. Μονάδες στις οποίες καθορίζεται η τιμή X. Προεπιλεγμένη τιμή είναι Κλάσμα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.kml.styles/kmlcoordinate/xunits/
 ---
 ## KmlCoordinate.XUnits property
 
-Μονάδες στις οποίες καθορίζεται η τιμή X. Η προεπιλεγμένη τιμή είναιFraction .
+Μονάδες στις οποίες καθορίζεται η τιμή X. Η προεπιλεγμένη τιμή είναι Fraction.
 
 ```csharp
 public KmlUnits XUnits { get; set; }
@@ -18,7 +18,7 @@ public KmlUnits XUnits { get; set; }
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

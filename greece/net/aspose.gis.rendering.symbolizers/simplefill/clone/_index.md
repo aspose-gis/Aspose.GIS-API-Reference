@@ -1,27 +1,27 @@
 ---
-title: SimpleFill.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleFill μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "SimpleFill.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SimpleFill. Δημιουργεί κλώνο αυτής της παρουσίας"
 type: docs
 weight: 130
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/clone/
 ---
 ## SimpleFill.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public SimpleFill Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

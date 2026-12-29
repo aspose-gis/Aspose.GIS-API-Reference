@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά επίπεδα.
+title: "Dataset.CanRemoveLayers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Dataset. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά επίπεδα"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/dataset/canremovelayers/
 ---
 ## Dataset.CanRemoveLayers property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά επίπεδα.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά στρώματα.
 
 ```csharp
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά επίπεδα. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτό το σύνολο δεδομένων μπορεί να αφαιρέσει διανυσματικά επίπεδα· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

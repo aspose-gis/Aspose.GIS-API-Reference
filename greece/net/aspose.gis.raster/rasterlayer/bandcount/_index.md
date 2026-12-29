@@ -1,27 +1,27 @@
 ---
-title: RasterLayer.BandCount
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer ιδιοκτησία. Λαμβάνει τον αριθμό των ζωνών στο επίπεδο ράστερ.
+title: "RasterLayer.BandCount"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterLayer. Λαμβάνει τον αριθμό των ζωνών στο ραστερ επίπεδο"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster/rasterlayer/bandcount/
 ---
 ## RasterLayer.BandCount property
 
-Λαμβάνει τον αριθμό των ζωνών στο επίπεδο ράστερ.
+Λαμβάνει τον αριθμό των ζωνών στη ζώνη raster.
 
 ```csharp
 public abstract int BandCount { get; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Ένα ράστερ μιας ζώνης επιστρέφει πάντα την τιμή '1'.
+Ένα μονοζώνης ραστερ πάντα επιστρέφει τιμή '1'.
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

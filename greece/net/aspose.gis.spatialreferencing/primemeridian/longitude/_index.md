@@ -1,14 +1,14 @@
 ---
-title: PrimeMeridian.Longitude
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrimeMeridian ιδιοκτησία. Απόσταση από τον μεσημβρινό του Γκρίνουιτς στον πρώτο μεσημβρινό σε μοίρες.
+title: "PrimeMeridian.Longitude"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα PrimeMeridian. Απόσταση από τη μεσημβρία Greenwich προς την πρωτεύουσα μεσημβρία σε μοίρες"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/primemeridian/longitude/
 ---
 ## PrimeMeridian.Longitude property
 
-Απόσταση από τον μεσημβρινό του Γκρίνουιτς στον πρώτο μεσημβρινό σε μοίρες.
+Απόσταση από τη γραμμή του Γκρίνουιτς έως το κύριο μεσημβρινό σε μοίρες.
 
 ```csharp
 public double Longitude { get; }
@@ -17,7 +17,7 @@ public double Longitude { get; }
 ### Δείτε επίσης
 
 * class [PrimeMeridian](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

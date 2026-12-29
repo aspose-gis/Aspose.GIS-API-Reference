@@ -1,14 +1,14 @@
 ---
-title: RasterRect.X
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterRect ιδιοκτησία. Λήψη στήλης έναρξης συντεταγμένη x.
+title: "RasterRect.X"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterRect. Λαμβάνει τη συντεταγμένη x της αρχικής στήλης"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.raster/rasterrect/x/
 ---
 ## RasterRect.X property
 
-Λήψη στήλης έναρξης (συντεταγμένη x).
+Λαμβάνει τη στήλη έναρξης (συντεταγμένη x).
 
 ```csharp
 public int X { get; }
@@ -17,7 +17,7 @@ public int X { get; }
 ### Δείτε επίσης
 
 * class [RasterRect](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterrect/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

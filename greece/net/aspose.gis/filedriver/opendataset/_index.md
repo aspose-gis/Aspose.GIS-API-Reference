@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileDriver μέθοδος. Ανοίγει το σύνολο δεδομένων.
+title: "FileDriver.OpenDataset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileDriver. Ανοίγει το σύνολο δεδομένων"
 type: docs
 weight: 80
 url: /el/net/aspose.gis/filedriver/opendataset/
@@ -16,27 +16,27 @@ public Dataset OpenDataset(string path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το σύνολο δεδομένων. |
+| διαδρομή | String | Διαδρομή προς το σύνολο δεδομένων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Δείτε επίσης
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public Dataset OpenDataset(AbstractPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
+| διαδρομή | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Δείτε επίσης
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public Dataset OpenDataset(string path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το σύνολο δεδομένων. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το σύνολο δεδομένων. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Δείτε επίσης
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,22 +122,22 @@ public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Δείτε επίσης
 
@@ -145,7 +145,7 @@ public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

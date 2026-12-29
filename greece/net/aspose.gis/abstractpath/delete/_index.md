@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Delete
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath μέθοδος. Διαγράφει ένα αρχείο στο οποίο επισημαίνεται αυτή η διαδρομή.
+title: "AbstractPath.Delete"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος AbstractPath. Διαγράφει ένα αρχείο στο οποίο δείχνει αυτή η διαδρομή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis/abstractpath/delete/
 ---
 ## AbstractPath.Delete method
 
-Διαγράφει ένα αρχείο στο οποίο επισημαίνεται αυτή η διαδρομή.
+Διαγράφει ένα αρχείο που δείχνει αυτή η διαδρομή.
 
 ```csharp
 public abstract void Delete()
@@ -16,18 +16,18 @@ public abstract void Delete()
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Το όρισμα οδηγεί σε έναν κατάλογο αντί για ένα αρχείο. |
+| InvalidOperationException | Το όρισμα δείχνει σε κατάλογο αντί για αρχείο. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Δεν υπάρχει εξαίρεση εάν το αρχείο δεν υπάρχει.
+Δεν ρίχνεται εξαίρεση εάν το αρχείο δεν υπάρχει.
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

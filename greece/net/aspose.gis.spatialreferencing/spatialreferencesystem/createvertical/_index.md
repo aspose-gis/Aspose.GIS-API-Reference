@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργία κάθετου SRS.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem μέθοδος. Δημιουργεί κάθετο SRS"
 type: docs
 weight: 390
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
 ---
 ## SpatialReferenceSystem.CreateVertical method
 
-Δημιουργία κάθετου SRS.
+Δημιουργήστε κατακόρυφο SRS.
 
 ```csharp
 public static VerticalSpatialReferenceSystem CreateVertical(string name, 
@@ -18,22 +18,22 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα SRS. Αν`null` . |
-| verticalDatum | VerticalDatum | Το δεδομένο που θα χρησιμοποιηθεί στο SRS. |
-| verticalUnit | Unit | Μονάδα που θα χρησιμοποιηθεί στο SRS. Αν`null` ,[`Meter`](../../unit/meter/) θα χρησιμοποιηθεί. |
-| verticalAxis | Axis | Άξονας με κατεύθυνση "πάνω" ή "κάτω", για χρήση σε SRS. Αν`null` , θα χρησιμοποιηθεί άξονας με κατεύθυνση προς τα πάνω. |
-| identifier | Identifier | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η επισύναψη ενός αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους SRS. Εναπόκειται σε εσάς να διασφαλίσετε τη συνοχή του αναγνωριστικού και των παραμέτρων SRS. |
+| όνομα | String | Όνομα του SRS. Εάν `null`. |
+| verticalDatum | VerticalDatum | Το Datum που θα χρησιμοποιηθεί στο SRS. |
+| verticalUnit | Unit | Μονάδα που θα χρησιμοποιηθεί στο SRS. Εάν `null`, θα χρησιμοποιηθεί το [`Meter`](../../unit/meter/). |
+| verticalAxis | Άξονας | Άξονας με "up" ή "down" κατεύθυνση, που θα χρησιμοποιηθεί στο SRS. Εάν `null`, θα χρησιμοποιηθεί άξονας με κατεύθυνση up. |
+| αναγνωριστικό | Αναγνωριστικό | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η προσθήκη ενός Αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους του SRS. Εξαρτάται από εσάς να διασφαλίσετε τη συνέπεια του αναγνωριστικού και των παραμέτρων του SRS. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέο κάθετο SRS.
+Νέο Κάθετο SRS.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* η κατεύθυνση δεν είναι πάνω ή κάτω. |
-| ArgumentNullException | Ορισμένες από τις απαιτούμενες παραμέτρους είναι μηδενικές. |
+| InvalidOperationException | Η κατεύθυνση του *verticalAxis* δεν είναι up ή down. |
+| ArgumentNullException | Κάποια από τις απαιτούμενες παραμέτρους είναι null. |
 
 ### Δείτε επίσης
 
@@ -43,7 +43,7 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

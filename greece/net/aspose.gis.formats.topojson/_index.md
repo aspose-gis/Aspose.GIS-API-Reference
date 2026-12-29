@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.TopoJson
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.TopoJson Το namespace παρέχει κλάσεις για εργασία με μορφή TopoJSON.
+title: "Aspose.Gis.Formats.TopoJson"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το χώρο ονομάτων Aspose.Gis.Formats.TopoJson παρέχει κλάσεις για εργασία με τη μορφή TopoJSON."
 type: docs
-weight: 200
+weight: 450
 url: /el/net/aspose.gis.formats.topojson/
 ---
-`Aspose.Gis.Formats.TopoJson` Το namespace παρέχει κλάσεις για εργασία με μορφή TopoJSON.
+`Aspose.Gis.Formats.TopoJson` namespace παρέχει κλάσεις για εργασία με τη μορφή TopoJSON.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [TopoJsonDriver](./topojsondriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή TopoJSON. |
-| [TopoJsonOptions](./topojsonoptions/) | Επιλογές ειδικά για προγράμματα οδήγησης για μορφή TopoJSON. |
-| [TopoJsonTransform](./topojsontransform/) | Ένα αντικείμενο μετασχηματισμού που μπορεί να χρησιμοποιηθεί για τον κβαντισμό συντεταγμένων κατά τη σύνταξη ενός αρχείου TopoJSON. |
+| [TopoJsonDriver](./topojsondriver/) | Ένας οδηγός για τη μορφή TopoJSON. |
+| [TopoJsonOptions](./topojsonoptions/) | Επιλογές ειδικές για τον οδηγό της μορφής TopoJSON. |
+| [TopoJsonTransform](./topojsontransform/) | Ένα αντικείμενο μετασχηματισμού που μπορεί να χρησιμοποιηθεί για την κβαντοποίηση των συντεταγμένων κατά τη δημιουργία ενός αρχείου TopoJSON. |
 
 

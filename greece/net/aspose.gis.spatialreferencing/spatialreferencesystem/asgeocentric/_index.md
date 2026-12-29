@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeocentric
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. Επιστρέφει αυτό το SRS που έχει μετατραπεί σεGeocentricSpatialReferenceSystem . ΧρήσηType για να μάθετε αν είναι δυνατή η μετατροπή.
+title: "SpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem ιδιότητα. Επιστρέφει αυτό το SRS μετατρεπόμενο σε GeocentricSpatialReferenceSystem. Χρησιμοποιήστε Type για να διαπιστώσετε εάν η μετατροπή είναι δυνατή"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/
 ---
 ## SpatialReferenceSystem.AsGeocentric property
 
-Επιστρέφει αυτό το SRS που έχει μετατραπεί σε[`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/) . Χρήση[`Type`](../type/) για να μάθετε αν είναι δυνατή η μετατροπή.
+Επιστρέφει αυτό το SRS μετατρεπόμενο σε [`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/). Χρησιμοποιήστε [`Type`](../type/) για να διαπιστώσετε εάν η μετατροπή είναι δυνατή.
 
 ```csharp
 public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
@@ -16,7 +16,7 @@ public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Η μετατροπή δεν είναι δυνατή. |
 
@@ -24,7 +24,7 @@ public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.AsProjected
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Επιστρέψτε την προβλεπόμενη αναπαράσταση αυτού του SRS. Εάν αυτή η ένωση SRS αντιπροσωπεύει πράγματι ένα προβαλλόμενο SRS το αποτέλεσμα θα είναι τρισδιάστατο προβαλλόμενο SRS με X Y διαστάσεις ύψους. Διαφορετικά θα γίνει εξαίρεση.
+title: "CompoundSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundSpatialReferenceSystem ιδιότητα. Επιστρέφει την προβολική αναπαράσταση αυτού του SRS. Εάν αυτό το σύνθετο SRS πράγματι αντιπροσωπεύει ένα προβολικό SRS, το αποτέλεσμα θα είναι ένα τρισδιάστατο προβολικό SRS με διαστάσεις X Y ύψους. Διαφορετικά θα προκληθεί εξαίρεση"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asprojected/
 ---
 ## CompoundSpatialReferenceSystem.AsProjected property
 
-Επιστρέψτε την προβλεπόμενη αναπαράσταση αυτού του SRS. Εάν αυτή η ένωση SRS αντιπροσωπεύει πράγματι ένα προβαλλόμενο SRS, το αποτέλεσμα θα είναι τρισδιάστατο προβαλλόμενο SRS (με X, Y, διαστάσεις ύψους). Διαφορετικά θα γίνει εξαίρεση.
+Επιστρέφει προβολική αναπαράσταση αυτού του SRS. Εάν αυτό το σύνθετο SRS πράγματι αντιπροσωπεύει ένα προβολικό SRS, το αποτέλεσμα θα είναι τρισδιάστατο προβολικό SRS (με διαστάσεις X, Y, ύψος). Διαφορετικά θα ριχθεί μια εξαίρεση.
 
 ```csharp
 public override ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -18,7 +18,7 @@ public override ProjectedSpatialReferenceSystem AsProjected { get; }
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

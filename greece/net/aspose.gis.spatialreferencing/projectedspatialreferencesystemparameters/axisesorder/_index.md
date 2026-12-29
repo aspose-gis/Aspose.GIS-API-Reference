@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters ιδιοκτησία. Σειρά αξόνων. Προεπιλογές σεXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystemParameters property. Σειρά των αξόνων. Προεπιλογή είναι XY."
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Σειρά αξόνων. Προεπιλογές σεXY .
+Σειρά αξόνων. Προεπιλογή είναι XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Εντάσσεται σε ρυθμιστή όταν το όρισμα δεν είναι έγκυρο μέλος enum. |
+| ArgumentException | Εκτοπίζεται στο setter όταν το όρισμα δεν είναι έγκυρο μέλος enum. |
 
 ### Δείτε επίσης
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

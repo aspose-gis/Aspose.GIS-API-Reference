@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath ιδιοκτησία. Παίρνει έναν διαχωριστικό χαρακτήρα που χρησιμοποιείται για τον διαχωρισμό των επιπέδων καταλόγου τουLocation σειρά.
+title: "AbstractPath.Separator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα AbstractPath. Λαμβάνει έναν χαρακτήρα διαχωριστή που χρησιμοποιείται για το διαχωρισμό επιπέδων καταλόγου της συμβολοσειράς Location."
 type: docs
 weight: 40
 url: /el/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-Παίρνει έναν διαχωριστικό χαρακτήρα που χρησιμοποιείται για τον διαχωρισμό των επιπέδων καταλόγου του[`Location`](../location/) σειρά.
+Παίρνει έναν χαρακτήρα διαχωριστή που χρησιμοποιείται για το διαχωρισμό επιπέδων καταλόγου της συμβολοσειράς [`Location`](../location/).
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ένας διαχωριστικός χαρακτήρας που χρησιμοποιείται για τον διαχωρισμό των επιπέδων καταλόγου του[`Location`](../location/) σειρά.
+Ένας χαρακτήρας διαχωριστή που χρησιμοποιείται για το διαχωρισμό επιπέδων καταλόγου της συμβολοσειράς [`Location`](../location/).
 
-### Παρατηρήσεις
+## Σχόλια
 
-Συνήθως αυτό ισούται με το "/" προς τα εμπρός ή με κάθετο "\\".
+Συνήθως αυτό ισούται με το μπροστινό '/' ή την ανάστροφη κάθετο '\\\\'.
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterColorizer.Null
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterColorizer ιδιοκτησία. ΤοNullColorizer δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση των κελιών στα οποία εφαρμόζεται.
+title: "RasterColorizer.Null"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "RasterColorizer ιδιότητα. Ο NullColorizer δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση των κελιών στα οποία εφαρμόζεται"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.colorizers/rastercolorizer/null/
 ---
 ## RasterColorizer.Null property
 
-Το[`NullColorizer`](../../nullcolorizer/) δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση των κελιών στα οποία εφαρμόζεται.
+Ο [`NullColorizer`](../../nullcolorizer/) δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση των κελιών στα οποία εφαρμόζεται.
 
 ```csharp
 public static NullColorizer Null { get; }
@@ -18,7 +18,7 @@ public static NullColorizer Null { get; }
 
 * class [NullColorizer](../../nullcolorizer/)
 * class [RasterColorizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

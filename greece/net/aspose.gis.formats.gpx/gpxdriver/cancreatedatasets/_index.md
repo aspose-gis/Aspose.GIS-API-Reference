@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanCreateDatasets
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GpxDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να δημιουργήσει σύνολα δεδομένων.
+title: "GpxDriver.CanCreateDatasets"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GpxDriver. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να δημιουργήσει σύνολα δεδομένων"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.gpx/gpxdriver/cancreatedatasets/
 ---
 ## GpxDriver.CanCreateDatasets property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να δημιουργήσει σύνολα δεδομένων.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να δημιουργήσει σύνολα δεδομένων.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να δημιουργήσει σύνολα δεδομένων. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να δημιουργήσει σύνολα δεδομένων· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [GpxDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

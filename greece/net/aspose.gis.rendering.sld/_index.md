@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Sld Ο χώρος ονομάτων παρέχει κλάσεις για τη ρύθμιση παραμέτρων εισαγωγής SLD.
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Rendering.Sld παρέχει κλάσεις για τη διαμόρφωση της εισαγωγής SLD"
 type: docs
-weight: 350
+weight: 730
 url: /el/net/aspose.gis.rendering.sld/
 ---
-`Aspose.Gis.Rendering.Sld` Ο χώρος ονομάτων παρέχει κλάσεις για τη ρύθμιση παραμέτρων εισαγωγής SLD.
+`Aspose.Gis.Rendering.Sld` χώρος ονομάτων παρέχει κλάσεις για τη διαμόρφωση εισαγωγής SLD.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
 | [SldImportOptions](./sldimportoptions/) | Επιλογές για την εισαγωγή του αρχείου Styled Layer Descriptor (Sld). |
 

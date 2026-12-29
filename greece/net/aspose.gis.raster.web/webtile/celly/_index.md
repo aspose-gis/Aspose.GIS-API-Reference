@@ -1,7 +1,7 @@
 ---
-title: WebTile.CellY
-second_title: Αναφορά Aspose.GIS για .NET API
-description: WebTile ιδιοκτησία. Η σειρά Y ενός πλακιδίου.
+title: "WebTile.CellY"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "WebTile ιδιότητα. Η YRow ενός πλακιδίου"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.raster.web/webtile/celly/
@@ -17,7 +17,7 @@ public abstract int CellY { get; }
 ### Δείτε επίσης
 
 * class [WebTile](../)
-* χώρος ονομάτων [Aspose.Gis.Raster.Web](../../webtile/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

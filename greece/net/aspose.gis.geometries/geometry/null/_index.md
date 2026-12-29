@@ -1,14 +1,14 @@
 ---
-title: Geometry.Null
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry ιδιοκτησία. Λαμβάνει ένα παράδειγμα μηδενικής γεωμετρίας.
+title: "Geometry.Null"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Geometry property. Επιστρέφει μια παρουσία null γεωμετρίας."
 type: docs
-weight: 450
+weight: 460
 url: /el/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
 
-Λαμβάνει ένα παράδειγμα μηδενικής γεωμετρίας.
+Αποκτά μια παρουσία γεωμετρίας null.
 
 ```csharp
 public static IGeometry Null { get; }
@@ -18,7 +18,7 @@ public static IGeometry Null { get; }
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

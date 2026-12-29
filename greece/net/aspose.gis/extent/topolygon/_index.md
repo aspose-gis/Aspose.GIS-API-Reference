@@ -1,28 +1,28 @@
 ---
-title: Extent.ToPolygon
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Μετατρέπει αυτήν την έκταση σε ορθογώνιο πολύγωνο που την αντιπροσωπεύει.
+title: "Extent.ToPolygon"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Extent μέθοδος. Μετατρέπει αυτό το εύρος σε ένα ορθογώνιο πολύγωνο που το αντιπροσωπεύει."
 type: docs
 weight: 210
 url: /el/net/aspose.gis/extent/topolygon/
 ---
 ## Extent.ToPolygon method
 
-Μετατρέπει αυτήν την έκταση σε ορθογώνιο πολύγωνο που την αντιπροσωπεύει.
+Μετατρέπει αυτό το εύρος σε ένα ορθογώνιο πολύγωνο που το αντιπροσωπεύει.
 
 ```csharp
 public Polygon ToPolygon()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα ορθογώνιο[`Polygon`](../../../aspose.gis.geometries/polygon/)που αντιπροσωπεύει αυτή την έκταση. Για μη έγκυρα extensions επιστρέφεται ένα κενό πολύγωνο.
+Ένα ορθογώνιο [`Polygon`](../../../aspose.gis.geometries/polygon/) που αντιπροσωπεύει αυτό το εύρος. Για μη έγκυρα εύρη επιστρέφεται ένα κενό πολύγωνο.
 
 ### Δείτε επίσης
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

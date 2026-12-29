@@ -1,27 +1,27 @@
 ---
-title: Point.HasZ
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Point ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+title: "Point.HasZ"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Point ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη Z"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geometries/point/hasz/
 ---
 ## Point.HasZ property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη Z.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτή η περίπτωση έχει συντεταγμένη Z. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη Z· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Point](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../point/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

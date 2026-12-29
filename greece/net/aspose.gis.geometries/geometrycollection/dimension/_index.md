@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Dimension
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryCollection ιδιοκτησία. Λαμβάνει την τοπολογική διάσταση αυτούGeometry . Εάν η συλλογή είναι κενήPoint επιστρέφεται.
+title: "GeometryCollection.Dimension"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryCollection ιδιότητα. Λαμβάνει τη τοπολογική διάσταση αυτού του Geometry. Εάν η συλλογή είναι κενή, επιστρέφεται Point"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geometries/geometrycollection/dimension/
 ---
 ## GeometryCollection.Dimension property
 
-Λαμβάνει την τοπολογική διάσταση αυτού[`Geometry`](../../geometry/) . Εάν η συλλογή είναι κενή,Point επιστρέφεται.
+Λαμβάνει τη τοπολογική διάσταση αυτού του [`Geometry`](../../geometry/). Εάν η συλλογή είναι κενή, επιστρέφεται Point.
 
 ```csharp
 public override GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public override GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [GeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

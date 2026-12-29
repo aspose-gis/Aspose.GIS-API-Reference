@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Type
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystem ιδιοκτησία. ΕπιστρέφειProjected .
+title: "ProjectedSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystem ιδιότητα. Επιστρέφει Projected."
 type: docs
 weight: 100
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-ΕπιστρέφειProjected .
+Επιστρέφει Projected.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [ProjectedSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

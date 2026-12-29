@@ -1,14 +1,14 @@
 ---
-title: Extent.Width
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent ιδιοκτησία. Πλάτος της έκτασης.
+title: "Extent.Width"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Extent ιδιότητα. Πλάτος του εύρους."
 type: docs
 weight: 60
 url: /el/net/aspose.gis/extent/width/
 ---
 ## Extent.Width property
 
-Πλάτος της έκτασης.
+Πλάτος του εύρους.
 
 ```csharp
 public double Width { get; }
@@ -17,7 +17,7 @@ public double Width { get; }
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

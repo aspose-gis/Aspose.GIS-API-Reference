@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters ιδιοκτησία. Αναγνωριστικό μεθόδου προβολής. Δεν υπάρχει προεπιλεγμένη τιμή μπορείτε να ορίσετε αυτήν την παράμετρο σε όχιnull τιμή εάν θέλετε να επισυνάψετε αναγνωριστικό στην προβολή. Εάν το κάνετε  εξαρτάται από εσάς να διασφαλίσετε ότι το αναγνωριστικό στο όνομα συνεπούς προβολής method το όνομα της μεθόδου προβολής δεν θα αλλάξει όταν ορίσετε αυτήν την ιδιότητα.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystemParameters property. Αναγνωριστικό της μεθόδου προβολής. Δεν υπάρχει προεπιλεγμένη τιμή· μπορείτε να ορίσετε αυτήν την παράμετρο σε μη μηδενική τιμή εάν θέλετε να συνδέσετε το αναγνωριστικό με την προβολή. Εάν το κάνετε, είναι δική σας ευθύνη να διασφαλίσετε ότι το αναγνωριστικό σε συνεπή όνομα μεθόδου προβολής δεν θα αλλάξει όταν ορίσετε αυτήν την ιδιότητα"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodidentifier/
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier property
 
-Αναγνωριστικό μεθόδου προβολής. Δεν υπάρχει προεπιλεγμένη τιμή, μπορείτε να ορίσετε αυτήν την παράμετρο σε όχι`null` τιμή, εάν θέλετε να επισυνάψετε αναγνωριστικό στην προβολή. Εάν το κάνετε - εξαρτάται από εσάς να διασφαλίσετε ότι το αναγνωριστικό στο όνομα συνεπούς προβολής method (το όνομα της μεθόδου προβολής δεν θα αλλάξει όταν ορίσετε αυτήν την ιδιότητα).
+Αναγνωριστικό της μεθόδου προβολής. Δεν υπάρχει προεπιλεγμένη τιμή, μπορείτε να ορίσετε αυτήν την παράμετρο σε μη `null` τιμή, εάν θέλετε να συνδέσετε αναγνωριστικό με την προβολή. Εάν το κάνετε αυτό, εξαρτάται από εσάς να διασφαλίσετε ότι το αναγνωριστικό είναι συνεπές με το όνομα της μεθόδου προβολής (το όνομα της μεθόδου προβολής δεν θα αλλάξει όταν ορίσετε αυτήν την ιδιότητα).
 
 ```csharp
 public Identifier ProjectionMethodIdentifier { get; set; }
@@ -18,7 +18,7 @@ public Identifier ProjectionMethodIdentifier { get; set; }
 
 * class [Identifier](../../identifier/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

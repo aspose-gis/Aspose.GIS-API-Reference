@@ -1,14 +1,14 @@
 ---
-title: CircularString.Equals
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CircularString μέθοδος. Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
+title: "CircularString.Equals"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CircularString μέθοδος. Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο"
 type: docs
 weight: 140
 url: /el/net/aspose.gis.geometries/circularstring/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
+Καθορίζει εάν το συγκεκριμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,23 +16,23 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | Το αντικείμενο προς σύγκριση με το τρέχον αντικείμενο. |
+| obj | Object | Το αντικείμενο για σύγκριση με το τρέχον αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο. διαφορετικά, ψευδής.
+true εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ICircularString) {#equals}
 
-Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
 
 ```csharp
 public bool Equals(ICircularString other)
@@ -40,17 +40,17 @@ public bool Equals(ICircularString other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | ICircularString | Ένα αντικείμενο προς σύγκριση με αυτό το αντικείμενο. |
+| άλλο | ICircularString | Ένα αντικείμενο για σύγκριση με αυτό το αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές αν το τρέχον αντικείμενο είναι ίσο με το*other* παράμετρος? διαφορετικά, ψευδής.
+true εάν το τρέχον αντικείμενο είναι ίσο με την παράμετρο *other*· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

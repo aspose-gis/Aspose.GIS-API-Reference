@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.IsEquivalent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicDatum μέθοδος. Καθορίζει εάν δύο δεδομένα είναι ισοδύναμα. Ίδιες συντεταγμένες ισοδύναμων δεδομένων ταιριάζουν με το ίδιο σημείο στη Γη. Ορισμένες παράμετροι ισοδύναμων σημείων μπορεί να είναι διαφορετικές για παράδειγμαName .
+title: "GeographicDatum.IsEquivalent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeographicDatum. Καθορίζει εάν δύο datum είναι ισοδύναμα. Οι ίδιες συντεταγμένες των ισοδύναμων datum ταιριάζουν στο ίδιο σημείο στη Γη. Ορισμένες παράμετροι των ισοδύναμων datum μπορούν να διαφέρουν, για παράδειγμα Name"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.spatialreferencing/geographicdatum/isequivalent/
 ---
 ## IsEquivalent(GeographicDatum, GeographicDatum)
 
-Καθορίζει εάν δύο δεδομένα είναι ισοδύναμα. Ίδιες συντεταγμένες ισοδύναμων δεδομένων ταιριάζουν με το ίδιο σημείο στη Γη. Ορισμένες παράμετροι ισοδύναμων σημείων μπορεί να είναι διαφορετικές, για παράδειγμα[`Name`](../../identifiableobject/name/) .
+Καθορίζει εάν δύο datum είναι ισοδύναμα. Οι ίδιες συντεταγμένες των ισοδύναμων datum ταιριάζουν στο ίδιο σημείο στη Γη. Ορισμένες παράμετροι των ισοδύναμων datum μπορούν να διαφέρουν, για παράδειγμα [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
@@ -16,24 +16,24 @@ public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| datum1 | GeographicDatum | Πρώτο δεδομένο. |
-| datum2 | GeographicDatum | Δεύτερο στοιχείο. |
+| datum1 | GeographicDatum | Πρώτο datum. |
+| datum2 | GeographicDatum | Δεύτερο datum. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-τιμή bool, που υποδεικνύει εάν δύο δεδομένα είναι ισοδύναμα.
+Τιμή bool, που υποδεικνύει εάν δύο datum είναι ισοδύναμα.
 
 ### Δείτε επίσης
 
 * class [GeographicDatum](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(GeographicDatum)
 
-Καθορίζει εάν δύο δεδομένα είναι ισοδύναμα. Ίδιες συντεταγμένες ισοδύναμων δεδομένων ταιριάζουν με το ίδιο σημείο στη Γη. Ορισμένες παράμετροι ισοδύναμων σημείων μπορεί να είναι διαφορετικές, για παράδειγμα[`Name`](../../identifiableobject/name/) .
+Καθορίζει εάν δύο datum είναι ισοδύναμα. Οι ίδιες συντεταγμένες των ισοδύναμων datum ταιριάζουν στο ίδιο σημείο στη Γη. Ορισμένες παράμετροι των ισοδύναμων datum μπορούν να διαφέρουν, για παράδειγμα [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public bool IsEquivalent(GeographicDatum other)
@@ -41,16 +41,16 @@ public bool IsEquivalent(GeographicDatum other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | GeographicDatum | Άλλα δεδομένα. |
+| άλλο | GeographicDatum | Άλλο datum. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-τιμή bool, που υποδεικνύει εάν δύο δεδομένα είναι ισοδύναμα.
+Τιμή bool, που υποδεικνύει εάν δύο datum είναι ισοδύναμα.
 
 ### Δείτε επίσης
 
 * class [GeographicDatum](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

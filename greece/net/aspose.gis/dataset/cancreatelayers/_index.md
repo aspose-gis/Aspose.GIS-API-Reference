@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanCreateLayers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά επίπεδα.
+title: "Dataset.CanCreateLayers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Dataset. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά στρώματα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/dataset/cancreatelayers/
 ---
 ## Dataset.CanCreateLayers property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά επίπεδα.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά στρώματα.
 
 ```csharp
 public virtual bool CanCreateLayers { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά επίπεδα. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτό το σύνολο δεδομένων μπορεί να δημιουργήσει διανυσματικά στρώματα· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

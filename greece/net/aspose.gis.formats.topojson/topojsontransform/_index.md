@@ -1,14 +1,14 @@
 ---
-title: Class TopoJsonTransform
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.TopoJson.TopoJsonTransform τάξη. Ένα αντικείμενο μετασχηματισμού που μπορεί να χρησιμοποιηθεί για τον κβαντισμό συντεταγμένων κατά τη σύνταξη ενός αρχείου TopoJSON.
+title: "Κλάση TopoJsonTransform"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.Formats.TopoJson.TopoJsonTransform. Ένα αντικείμενο μετασχηματισμού που μπορεί να χρησιμοποιηθεί για την κβαντοποίηση συντεταγμένων κατά τη συγγραφή αρχείου TopoJSON"
 type: docs
-weight: 720
+weight: 2380
 url: /el/net/aspose.gis.formats.topojson/topojsontransform/
 ---
 ## TopoJsonTransform class
 
-Ένα αντικείμενο μετασχηματισμού που μπορεί να χρησιμοποιηθεί για τον κβαντισμό συντεταγμένων κατά τη σύνταξη ενός αρχείου TopoJSON.
+Ένα αντικείμενο μετασχηματισμού που μπορεί να χρησιμοποιηθεί για την κβαντοποίηση των συντεταγμένων κατά τη δημιουργία ενός αρχείου TopoJSON.
 
 ```csharp
 public class TopoJsonTransform
@@ -16,26 +16,26 @@ public class TopoJsonTransform
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Δημιουργία νέας παρουσίας του`TopoJsonTransform` . |
+| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Δημιουργήστε νέα παρουσία του `TopoJsonTransform`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Κλίμακα για εφαρμογή στη συντεταγμένη Χ. |
-| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Μετάφραση για εφαρμογή στη συντεταγμένη Χ. |
-| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Κλίμακα για εφαρμογή στη συντεταγμένη Y. |
-| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Μετάφραση για εφαρμογή στη συντεταγμένη Y. |
+| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Κλίμακα που θα εφαρμοστεί στη συντεταγμένη X. |
+| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη X. |
+| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Κλίμακα που θα εφαρμοστεί στη συντεταγμένη Y. |
+| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη Y. |
 
-### Παρατηρήσεις
+## Σχόλια
 
 Ανατρέξτε στην προδιαγραφή TopoJSON για περισσότερες λεπτομέρειες σχετικά με το αντικείμενο μετασχηματισμού.
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
+* assembly [Aspose.GIS](../../)
 
 

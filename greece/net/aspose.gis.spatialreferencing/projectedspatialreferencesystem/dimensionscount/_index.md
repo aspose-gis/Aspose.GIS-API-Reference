@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.DimensionsCount
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystem ιδιοκτησία. Επιστρέφει τον αριθμό των διαστάσεων σε αυτό το SRS. Για προβαλλόμενο SRS αυτό μπορεί να είναι δύο  εάν αυτό είναι μονό προβαλλόμενο SRS. τρία  εάν αυτό είναι σύνθετο SRS το οποίο αποτελείται από μονό δισδιάστατο προβαλλόμενο SRS και κάθετο SRS που προσθέτει τρίτη διάσταση.
+title: "ProjectedSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystem ιδιότητα. Επιστρέφει τον αριθμό διαστάσεων σε αυτό το SRS. Για ένα projected SRS αυτό μπορεί να είναι δύο εάν πρόκειται για ένα μοναδικό projected SRS. τρία εάν πρόκειται για σύνθετο SRS που αποτελείται από ένα μονοδιάστατο δύο διαστάσεων projected SRS και ένα κάθετο SRS που προσθέτει τρίτη διάσταση."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/dimensionscount/
 ---
 ## ProjectedSpatialReferenceSystem.DimensionsCount property
 
-Επιστρέφει τον αριθμό των διαστάσεων σε αυτό το SRS. Για προβαλλόμενο SRS αυτό μπορεί να είναι: δύο - εάν αυτό είναι μονό προβαλλόμενο SRS. τρία - εάν αυτό είναι σύνθετο SRS, το οποίο αποτελείται από μονό, δισδιάστατο, προβαλλόμενο SRS και κάθετο SRS, που προσθέτει τρίτη διάσταση.
+Επιστρέφει τον αριθμό διαστάσεων σε αυτό το SRS. Για projected SRS αυτό μπορεί να είναι: δύο - εάν πρόκειται για ένα ενιαίο projected SRS. τρία - εάν πρόκειται για σύνθετο SRS, το οποίο αποτελείται από ένα ενιαίο, δισδιάστατο, projected SRS και ένα vertical SRS, που προσθέτει τρίτη διάσταση.
 
 ```csharp
 public abstract int DimensionsCount { get; }
@@ -17,7 +17,7 @@ public abstract int DimensionsCount { get; }
 ### Δείτε επίσης
 
 * class [ProjectedSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

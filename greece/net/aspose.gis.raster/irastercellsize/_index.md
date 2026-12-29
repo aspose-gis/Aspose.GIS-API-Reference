@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterCellSize
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Raster.IRasterCellSize διεπαφή. Περιγράφει το μέγεθος την κλίμακα και την περιστροφή ενός κελιού ράστερ σε έναν χάρτη.
+title: "Διεπαφή IRasterCellSize"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Raster.IRasterCellSize διεπαφή. Περιγράφει την κλίμακα μεγέθους και την περιστροφή ενός κελιού raster σε χάρτη"
 type: docs
-weight: 1340
+weight: 3780
 url: /el/net/aspose.gis.raster/irastercellsize/
 ---
 ## IRasterCellSize interface
 
-Περιγράφει το μέγεθος, την κλίμακα και την περιστροφή ενός κελιού ράστερ σε έναν χάρτη.
+Περιγράφει το μέγεθος, την κλίμακα και την περιστροφή ενός κελιού raster σε χάρτη.
 
 ```csharp
 public interface IRasterCellSize
@@ -16,18 +16,18 @@ public interface IRasterCellSize
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Λαμβάνει το ύψος κελιού ή εικονοστοιχείου, πάντα θετικό. |
-| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Λαμβάνει το στοιχείο x του πλάτους κελιού ή εικονοστοιχείου (κλίμακα x). |
-| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Λαμβάνει το στοιχείο y του κελιού ή το ύψος του εικονοστοιχείου (κλίμακα y), συνήθως αρνητικό. |
-| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Λαμβάνει x-συστατικό του κελιού ή ύψος pixel (x-skew). |
-| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Λαμβάνει το y-συστατικό του πλάτους κελιού ή pixel (y-skew). |
-| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Λαμβάνει το πλάτος κελιού ή εικονοστοιχείου, πάντα θετικό. |
+| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Λαμβάνει το ύψος του κελιού ή του pixel, πάντα θετικό. |
+| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Λαμβάνει το x-συστατικό του πλάτους του κελιού ή του pixel (x-κλίμακα). |
+| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Λαμβάνει το y-συστατικό του ύψους του κελιού ή του pixel (y-κλίμακα), συνήθως αρνητικό. |
+| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Λαμβάνει το x-συστατικό του ύψους του κελιού ή του pixel (x-στρέβλωση). |
+| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Λαμβάνει το y-συστατικό του πλάτους του κελιού ή του pixel (y-στρέβλωση). |
+| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Λαμβάνει το πλάτος του κελιού ή του pixel, πάντα θετικό. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

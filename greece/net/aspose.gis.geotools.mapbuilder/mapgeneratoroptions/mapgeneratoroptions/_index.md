@@ -1,14 +1,14 @@
 ---
-title: MapGeneratorOptions.MapGeneratorOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapGeneratorOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "MapGeneratorOptions.MapGeneratorOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MapGeneratorOptions. Δημιουργήστε μια παρουσία χρησιμοποιώντας τις προεπιλεγμένες επιλογές"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Δημιουργήστε ένα στιγμιότυπο χρησιμοποιώντας τις προεπιλεγμένες επιλογές.
 
 ```csharp
 public MapGeneratorOptions()
@@ -17,7 +17,7 @@ public MapGeneratorOptions()
 ### Δείτε επίσης
 
 * class [MapGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

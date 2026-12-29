@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.Place
-second_title: Αναφορά Aspose.GIS για .NET API
-description: StarGeneratorOptions ιδιοκτησία. Λειτουργία τοποθέτησης σε δημιουργημένα κελιά.
+title: "StarGeneratorOptions.Place"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα StarGeneratorOptions. Λειτουργία τοποθέτησης στα παραγόμενα κελιά"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geotools/stargeneratoroptions/place/
 ---
 ## StarGeneratorOptions.Place property
 
-Λειτουργία τοποθέτησης σε δημιουργημένα κελιά.
+Λειτουργία τοποθέτησης στα παραγόμενα κελιά.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [StarGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

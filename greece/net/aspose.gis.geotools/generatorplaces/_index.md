@@ -1,29 +1,29 @@
 ---
-title: Enum GeneratorPlaces
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.GeoTools.GeneratorPlaces αρίθμηση. Περιγράφει τις θέσεις των αντικειμένων χρησιμοποιώντας τοGeoGenerator .
+title: "Απαρίθμηση GeneratorPlaces"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.GeoTools.GeneratorPlaces απαρίθμηση. Περιγράφει τις θέσεις αντικειμένων που χρησιμοποιούνται από το GeoGenerator"
 type: docs
-weight: 770
+weight: 2450
 url: /el/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-Περιγράφει τις θέσεις των αντικειμένων χρησιμοποιώντας το[`GeoGenerator`](../geogenerator/) .
+Περιγράφει τις θέσεις αντικειμένων που χρησιμοποιούνται από το [`GeoGenerator`](../geogenerator/).
 
 ```csharp
 public enum GeneratorPlaces
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Random | `0` | Τοποθεσίες τυχαία. |
-| Regular | `1` | Θέσεις σε κέντρα |
+| Random | `0` | Θέσεις τυχαία. |
+| Regular | `1` | Θέσεις στα κέντρα |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

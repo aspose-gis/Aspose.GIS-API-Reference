@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.HorizontalOffset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleFill ιδιοκτησία. Καθορίζει οριζόντια μετατόπιση από μια θέση σημείου στο σχήμα που αποδίδεται.
+title: "SimpleFill.HorizontalOffset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleFill. Καθορίζει την οριζόντια μετατόπιση από μια θέση σημείου προς το αποδοθέν σχήμα"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/
 ---
 ## SimpleFill.HorizontalOffset property
 
-Καθορίζει οριζόντια μετατόπιση από μια θέση σημείου στο σχήμα που αποδίδεται.
+Καθορίζει την οριζόντια μετατόπιση από μια θέση σημείου προς το αποδιδόμενο σχήμα.
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής ProjectedSpatialReferenceSystemParameters. Δημιουργεί νέο αντικείμενο"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Δημιουργεί νέα παρουσία.
 
 ```csharp
 public ProjectedSpatialReferenceSystemParameters()
@@ -17,7 +17,7 @@ public ProjectedSpatialReferenceSystemParameters()
 ### Δείτε επίσης
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

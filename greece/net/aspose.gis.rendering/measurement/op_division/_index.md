@@ -1,7 +1,7 @@
 ---
-title: Measurement.op_Division
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Measurement μέθοδος. Διαιρέστε τη μέτρηση με τον παράγοντα.
+title: "Measurement.op_Division"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Measurement. Διαιρέστε τη μέτρηση με τον παράγοντα."
 type: docs
 weight: 120
 url: /el/net/aspose.gis.rendering/measurement/op_division/
@@ -16,17 +16,17 @@ public static Measurement operator /(Measurement measurement, double factor)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| measurement | Measurement | Μέτρηση για πολλαπλασιασμό. |
-| factor | Double | Συντελεστής προς διαίρεση. |
+| measurement | Μέτρηση | Measurement για πολλαπλασιασμό. |
+| παράγοντας | Double | Παράγοντας για διαίρεση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια μέτρηση με[`Value`](../value/) διαιρούμενο με συντελεστή.
+Μια μέτρηση με [`Value`](../value/) διαιρεμένη με τον παράγοντα.
 
 ### Δείτε επίσης
 
 * struct [Measurement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../measurement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

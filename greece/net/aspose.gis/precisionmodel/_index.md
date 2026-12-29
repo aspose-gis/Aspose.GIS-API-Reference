@@ -1,9 +1,9 @@
 ---
-title: Class PrecisionModel
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.PrecisionModel τάξη. PrecisionModel καθορίζει έναν αριθμό σημαντικών ψηφίων σε μια συντεταγμένη.
+title: "Κλάση PrecisionModel"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.PrecisionModel κλάση. Το PrecisionModel καθορίζει έναν αριθμό σημαντικών ψηφίων σε μια συντεταγμένη."
 type: docs
-weight: 1310
+weight: 3700
 url: /el/net/aspose.gis/precisionmodel/
 ---
 ## PrecisionModel class
@@ -16,34 +16,34 @@ public abstract class PrecisionModel : IEquatable<PrecisionModel>
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Exact](../../aspose.gis/precisionmodel/exact/) { get; } | Επιστρέφει ένα μοντέλο ακριβούς ακρίβειας. Σύμφωνα με το μοντέλο ακριβείας, όλα τα ψηφία σε διπλή τιμή είναι σημαντικά. |
-| [IsExact](../../aspose.gis/precisionmodel/isexact/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακριβείας είναι ακριβές. |
-| [IsRounding](../../aspose.gis/precisionmodel/isrounding/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακριβείας είναι στρογγυλοποιημένο. |
-| abstract [SignificantDigits](../../aspose.gis/precisionmodel/significantdigits/) { get; } | Λαμβάνει έναν αριθμό σημαντικών ψηφίων σε ένα μοντέλο ακριβείας εάν είναι στρογγυλοποιημένο. |
+| static [Exact](../../aspose.gis/precisionmodel/exact/) { get; } | Επιστρέφει ένα ακριβές μοντέλο ακρίβειας. Σύμφωνα με το ακριβές μοντέλο ακρίβειας, όλα τα ψηφία σε μια τιμή double είναι σημαντικά. |
+| [IsExact](../../aspose.gis/precisionmodel/isexact/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει αν αυτό το μοντέλο ακρίβειας είναι ακριβές. |
+| [IsRounding](../../aspose.gis/precisionmodel/isrounding/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει αν αυτό το μοντέλο ακρίβειας είναι στρογγυλοποιημένο. |
+| abstract [SignificantDigits](../../aspose.gis/precisionmodel/significantdigits/) { get; } | Λαμβάνει τον αριθμό των σημαντικών ψηφίων σε ένα μοντέλο ακρίβειας εάν είναι στρογγυλοποιημένο. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | Επιστρέφει ένα μοντέλο ακριβείας στρογγυλοποίησης. Σύμφωνα με το μοντέλο ακριβείας στρογγυλοποίησης, μόνο ένας περιορισμένος αριθμός ψηφίων είναι σημαντικός. |
-| override [Equals](../../aspose.gis/precisionmodel/equals/#equals_1)(object) | Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου. |
-| [Equals](../../aspose.gis/precisionmodel/equals/#equals)(PrecisionModel) | Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου. |
+| static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | Επιστρέφει ένα μοντέλο ακρίβειας στρογγυλοποίησης. Σύμφωνα με το μοντέλο ακρίβειας στρογγυλοποίησης, μόνο ένας περιορισμένος αριθμός ψηφίων είναι σημαντικός. |
+| override [Equals](../../aspose.gis/precisionmodel/equals/#equals_1)(object) | Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου. |
+| [Equals](../../aspose.gis/precisionmodel/equals/#equals)(PrecisionModel) | Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου. |
 | override [GetHashCode](../../aspose.gis/precisionmodel/gethashcode/)() | Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού. |
 | [operator ==](../../aspose.gis/precisionmodel/op_equality/) | Υλοποιεί τον τελεστή ==. |
 | [operator !=](../../aspose.gis/precisionmodel/op_inequality/) | Υλοποιεί τον τελεστή !=. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Υπάρχουν δύο τύποι PrecisionModel:  Ακριβής`PrecisionModel` (όλα τα ψηφία είναι σημαντικά). Στρογγυλεμένο`PrecisionModel` (ορισμένος αριθμός ψηφίων είναι σημαντικός). Α`PrecisionModel` μπορεί να ρυθμιστεί σε[`VectorLayer`](../vectorlayer/) μέσω[`DriverOptions`](../driveroptions/) για στρογγυλοποίηση συντεταγμένων κατά τη σύνταξη ή την ανάγνωση γεωμετριών.
+Υπάρχουν δύο τύποι του PrecisionModel: Exact `PrecisionModel` (όλα τα ψηφία είναι σημαντικά); Rounded `PrecisionModel` (ορισμένος αριθμός ψηφίων είναι σημαντικός). Ένα `PrecisionModel` μπορεί να οριστεί στο [`VectorLayer`](../vectorlayer/) μέσω του [`DriverOptions`](../driveroptions/) ώστε να στρογγυλοποιεί τις συντεταγμένες κατά τη γραφή ή την ανάγνωση γεωμετριών.
 
 ### Δείτε επίσης
 
 * property [XYPrecisionModel](../driveroptions/xyprecisionmodel/)
 * property [ZPrecisionModel](../driveroptions/zprecisionmodel/)
 * property [MPrecisionModel](../driveroptions/mprecisionmodel/)
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

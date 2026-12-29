@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsRounding
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrecisionModel ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακριβείας είναι στρογγυλοποιημένο.
+title: "PrecisionModel.IsRounding"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PrecisionModel ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακρίβειας είναι στρογγυλοποιημένο."
 type: docs
 weight: 40
 url: /el/net/aspose.gis/precisionmodel/isrounding/
 ---
 ## PrecisionModel.IsRounding property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακριβείας είναι στρογγυλοποιημένο.
+Λαμβάνει μια τιμή που υποδεικνύει αν αυτό το μοντέλο ακρίβειας είναι στρογγυλοποιημένο.
 
 ```csharp
 public bool IsRounding { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτό το μοντέλο ακριβείας είναι στρογγυλοποιημένο.`false` σε διαφορετική περίπτωση.
+`true` εάν αυτό το μοντέλο ακρίβειας είναι στρογγυλοποιημένο· `false` διαφορετικά.
 
 ### Δείτε επίσης
 
 * class [PrecisionModel](../)
-* χώρος ονομάτων [Aspose.Gis](../../precisionmodel/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

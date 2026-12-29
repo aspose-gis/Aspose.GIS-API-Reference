@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.Label
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlFeatureStyle ιδιοκτησία. Καθορίζει τον τρόπο σχεδίασης των ετικετών ενός Χαρακτηριστικού. Χρήσηnull για να υποδείξετε ένα στυλ που λείπει. Η προεπιλεγμένη τιμή είναιnull .
+title: "KmlFeatureStyle.Label"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlFeatureStyle. Καθορίζει πώς σχεδιάζονται οι ετικέτες ενός Feature. Χρησιμοποιήστε null για να υποδείξετε ένα ελλιπές στυλ. Η προεπιλεγμένη τιμή είναι null"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/label/
 ---
 ## KmlFeatureStyle.Label property
 
-Καθορίζει τον τρόπο σχεδίασης των ετικετών ενός Χαρακτηριστικού. Χρήση`null` για να υποδείξετε ένα στυλ που λείπει. Η προεπιλεγμένη τιμή είναι`null` .
+Καθορίζει πώς σχεδιάζονται οι ετικέτες ενός Χαρακτηριστικού. Χρησιμοποιήστε `null` για να υποδείξετε ένα ελλιπές στυλ. Η προεπιλεγμένη τιμή είναι `null`.
 
 ```csharp
 public KmlLabelStyle Label { get; set; }
@@ -18,7 +18,7 @@ public KmlLabelStyle Label { get; set; }
 
 * class [KmlLabelStyle](../../kmllabelstyle/)
 * class [KmlFeatureStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

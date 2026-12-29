@@ -1,7 +1,7 @@
 ---
-title: ILinearRing.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ILinearRing μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "ILinearRing.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ILinearRing μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/ilinearring/toeditable/
@@ -14,7 +14,7 @@ url: /el/net/aspose.gis.geometries/ilinearring/toeditable/
 public LinearRing ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public LinearRing ToEditable()
 
 * class [LinearRing](../../linearring/)
 * interface [ILinearRing](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../ilinearring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

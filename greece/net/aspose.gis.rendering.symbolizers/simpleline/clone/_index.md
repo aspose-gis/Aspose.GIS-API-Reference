@@ -1,27 +1,27 @@
 ---
-title: SimpleLine.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "SimpleLine.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SimpleLine. Κλωνοποιεί αυτήν την παρουσία."
 type: docs
 weight: 110
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/clone/
 ---
 ## SimpleLine.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public SimpleLine Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

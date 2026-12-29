@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.MaximumPolygonPoints
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PolygonGeneratorOptions ιδιοκτησία. Το μέγιστο μήκος του παραγόμενου πολυγώνου.
+title: "PolygonGeneratorOptions.MaximumPolygonPoints"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα PolygonGeneratorOptions. Το μέγιστο μήκος του παραγόμενου πολύγωνου"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/
@@ -17,7 +17,7 @@ public int MaximumPolygonPoints { get; set; }
 ### Δείτε επίσης
 
 * class [PolygonGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

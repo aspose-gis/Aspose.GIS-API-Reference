@@ -1,7 +1,7 @@
 ---
-title: XyzTilesDriver.XyzTilesDriver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: XyzTilesDriver κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "XyzTilesDriver.XyzTilesDriver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής XyzTilesDriver. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/
@@ -17,7 +17,7 @@ public XyzTilesDriver()
 ### Δείτε επίσης
 
 * class [XyzTilesDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

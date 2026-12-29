@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNotNull
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence μέθοδος. Επιλέγει χαρακτηριστικά με χαρακτηριστικό όχι ίσο με null.
+title: "FeaturesSequence.WhereNotNull"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FeaturesSequence. Επιλέγει στοιχεία με ιδιότητα διαφορετική από το null"
 type: docs
-weight: 120
+weight: 130
 url: /el/net/aspose.gis/featuressequence/wherenotnull/
 ---
 ## FeaturesSequence.WhereNotNull method
 
-Επιλέγει χαρακτηριστικά με χαρακτηριστικό όχι ίσο με null.
+Επιλέγει χαρακτηριστικά με χαρακτηριστικό διαφορετικό από το null.
 
 ```csharp
 public virtual FeaturesSequence WhereNotNull(string attributeName)
@@ -16,22 +16,22 @@ public virtual FeaturesSequence WhereNotNull(string attributeName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| attributeName | String | Χαρακτηριστικό για φιλτράρισμα κατά. |
+| attributeName | String | Ιδιότητα για φιλτράρισμα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Χαρακτηριστικά με τιμή χαρακτηριστικού όχι ίση με null.
+Στοιχεία με τιμή ιδιότητας διαφορετική από το null.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν υπάρχει χαρακτηριστικό με τέτοιο όνομα σε αυτήν την ακολουθία χαρακτηριστικών. |
+| ArgumentException | Δεν υπάρχει ιδιότητα με αυτό το όνομα σε αυτή τη σειρά στοιχείων. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

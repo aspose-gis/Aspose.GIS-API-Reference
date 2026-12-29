@@ -1,14 +1,14 @@
 ---
-title: Drivers.GeoJson
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή GeoJSON.
+title: "Drivers.GeoJson"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τη μορφή GeoJSON."
 type: docs
-weight: 60
+weight: 70
 url: /el/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή GeoJSON.
+Ένας οδηγός για τη μορφή GeoJSON.
 
 ```csharp
 public static GeoJsonDriver GeoJson { get; }
@@ -18,7 +18,7 @@ public static GeoJsonDriver GeoJson { get; }
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

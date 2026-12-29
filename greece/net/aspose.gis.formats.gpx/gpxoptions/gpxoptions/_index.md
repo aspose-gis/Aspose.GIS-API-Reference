@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.GpxOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GpxOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "GpxOptions.GpxOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GpxOptions constructor. Δημιουργήστε νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
 ---
 ## GpxOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public GpxOptions()
@@ -17,7 +17,7 @@ public GpxOptions()
 ### Δείτε επίσης
 
 * class [GpxOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

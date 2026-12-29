@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Ανιχνεύει εάν αυτό το SRS είναι ισοδύναμο με άλλο SRS. .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SpatialReferenceSystem. Ανιχνεύει εάν αυτό το SRS είναι ισοδύναμο με άλλο SRS."
 type: docs
 weight: 220
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-Ανιχνεύει εάν αυτό το SRS είναι ισοδύναμο με άλλο SRS. .
+Εντοπίζει αν αυτό το SRS είναι ισοδύναμο με άλλο SRS.
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
@@ -16,23 +16,23 @@ public virtual bool IsEquivalent(SpatialReferenceSystem other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Άλλο SRS. |
+| άλλο | SpatialReferenceSystem | Άλλο SRS. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-τιμή bool, που υποδεικνύει εάν αυτό το SRS είναι ισοδύναμο με άλλο SRS.
+`bool` τιμή, που υποδεικνύει αν αυτό το SRS είναι ισοδύναμο με άλλο SRS.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-Καθορίζει εάν δύο SRS είναι ισοδύναμα. Ίδιες συντεταγμένες ισοδύναμου SRS ταιριάζουν με το ίδιο μέρος στη Γη. Ορισμένες παράμετροι ισοδύναμου SRS μπορεί να είναι διαφορετικές, για παράδειγμα[`Name`](../../identifiableobject/name/) .
+Καθορίζει εάν δύο SRS είναι ισοδύναμα. Οι ίδιες συντεταγμένες ενός ισοδύναμου SRS ταιριάζουν με το ίδιο σημείο στη Γη. Ορισμένες παράμετροι του ισοδύναμου SRS μπορούν να διαφέρουν, για παράδειγμα [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
@@ -43,14 +43,14 @@ public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSys
 | srs1 | SpatialReferenceSystem | Πρώτο SRS. |
 | srs2 | SpatialReferenceSystem | Δεύτερο SRS. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-τιμή bool, που υποδεικνύει εάν δύο SRS είναι ισοδύναμα.
+Τιμή bool, που υποδεικνύει εάν δύο SRS είναι ισοδύναμα.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

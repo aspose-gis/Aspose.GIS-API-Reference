@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.OsmXml
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.OsmXml Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή OSM XML.
+title: "Aspose.Gis.Formats.OsmXml"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ο χώρος ονομάτων Aspose.Gis.Formats.OsmXml παρέχει κλάσεις για εργασία με τη μορφή OSM XML."
 type: docs
-weight: 160
+weight: 390
 url: /el/net/aspose.gis.formats.osmxml/
 ---
-`Aspose.Gis.Formats.OsmXml` Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή OSM XML.
+`Aspose.Gis.Formats.OsmXml` namespace παρέχει κλάσεις για εργασία με τη μορφή OSM XML.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [OsmXmlDriver](./osmxmldriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή OSM XML. |
-| [OsmXmlOptions](./osmxmloptions/) | Επιλογές ειδικές για το πρόγραμμα οδήγησης για μορφή OSM XML. |
+| [OsmXmlDriver](./osmxmldriver/) | Ένας οδηγός για τη μορφή OSM XML. |
+| [OsmXmlOptions](./osmxmloptions/) | Επιλογές ειδικές για τον οδηγό της μορφής OSM XML. |
 
 

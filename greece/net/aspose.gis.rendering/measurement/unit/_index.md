@@ -1,14 +1,14 @@
 ---
-title: Measurement.Unit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Measurement ιδιοκτησία. Μια μονάδα μέτρησης.
+title: "Measurement.Unit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Measurement. Μονάδα μέτρησης"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.rendering/measurement/unit/
 ---
 ## Measurement.Unit property
 
-Μια μονάδα μέτρησης.
+Μονάδα μέτρησης.
 
 ```csharp
 public Unit Unit { get; }
@@ -18,7 +18,7 @@ public Unit Unit { get; }
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../measurement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Dataset.Driver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset ιδιοκτησία. Λαμβάνει τοDriver που δημιούργησε αυτό το σύνολο δεδομένων.
+title: "Dataset.Driver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Dataset. Επιστρέφει τον Driver που δημιούργησε αυτό το σύνολο δεδομένων"
 type: docs
 weight: 50
 url: /el/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-Λαμβάνει το`Driver` που δημιούργησε αυτό το σύνολο δεδομένων.
+Επιστρέφει τον `Driver` που δημιούργησε αυτό το σύνολο δεδομένων.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

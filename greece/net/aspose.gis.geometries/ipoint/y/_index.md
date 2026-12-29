@@ -1,14 +1,14 @@
 ---
-title: IPoint.Y
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IPoint ιδιοκτησία. Λαμβάνει τη συντεταγμένη y.
+title: "IPoint.Y"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IPoint property. Λαμβάνει τη συντεταγμένη y"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geometries/ipoint/y/
 ---
 ## IPoint.Y property
 
-Λαμβάνει τη συντεταγμένη y.
+Λαμβάνει τη y-συντεταγμένη.
 
 ```csharp
 public double Y { get; }
@@ -17,7 +17,7 @@ public double Y { get; }
 ### Δείτε επίσης
 
 * interface [IPoint](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../ipoint/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

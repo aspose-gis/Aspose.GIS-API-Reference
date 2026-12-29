@@ -1,14 +1,14 @@
 ---
-title: Rule.Symbolizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Rule ιδιοκτησία. Συμβολιστής για εφαρμογή στο χαρακτηριστικό.
+title: "Rule.Symbolizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Rule. Συμβολιστής που θα εφαρμοστεί στο χαρακτηριστικό"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.symbolizers/rule/symbolizer/
 ---
 ## Rule.Symbolizer property
 
-Συμβολιστής για εφαρμογή στο χαρακτηριστικό.
+Συμβολιστής που θα εφαρμοστεί στο χαρακτηριστικό.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Symbolizer { get; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

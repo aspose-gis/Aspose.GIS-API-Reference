@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.op_Inequality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon μέθοδος. Υλοποιεί τον τελεστή .
+title: "CurvePolygon.op_Inequality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CurvePolygon μέθοδος. Υλοποιεί τον τελεστή"
 type: docs
 weight: 190
 url: /el/net/aspose.gis.geometries/curvepolygon/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(CurvePolygon a, CurvePolygon b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | CurvePolygon | Το παράδειγμα Α. |
-| b | CurvePolygon | Η Β περίπτωση. |
+| a | CurvePolygon | Το αντίτυπο A. |
+| b | CurvePolygon | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

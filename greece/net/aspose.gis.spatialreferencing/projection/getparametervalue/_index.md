@@ -1,7 +1,7 @@
 ---
-title: Projection.GetParameterValue
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Projection μέθοδος. Λαμβάνει την παράμετρο με το καθορισμένο όνομα αυτής της προβολής.
+title: "Projection.GetParameterValue"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Projection. Λαμβάνει την παράμετρο με το συγκεκριμένο όνομα αυτής της προβολής"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/projection/getparametervalue/
@@ -16,25 +16,25 @@ public double GetParameterValue(string name, ParameterType type = ParameterType.
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα παραμέτρου. |
-| type | ParameterType | Τύπος παραμέτρου. Καθορίζει τον συντελεστή μονάδας που θα εφαρμοστεί: εάν ο τύπος είναιLinear έπειτα[`LinearParametersUnit`](../linearparametersunit/) θα μη εφαρμοστεί και το αποτέλεσμα θα είναι σε μέτρα. εάν ο τύπος είναιAngular έπειτα[`AngularParametersUnit`](../angularparametersunit/) θα εφαρμοστεί και το αποτέλεσμα θα είναι σε ακτίνια. εάν ο τύπος είναιOtherΗ τιμή της παραμέτρου θα επιστραφεί "ως έχει". |
+| όνομα | String | Όνομα παραμέτρου. |
+| type | ParameterType | Τύπος παραμέτρου. Ορίζει τον παράγοντα μονάδας που θα εφαρμοστεί: εάν ο τύπος είναι Linear, τότε το [`LinearParametersUnit`](../linearparametersunit/) θα εφαρμοστεί και το αποτέλεσμα θα είναι σε μέτρα. εάν ο τύπος είναι Angular, τότε το [`AngularParametersUnit`](../angularparametersunit/) θα εφαρμοστεί και το αποτέλεσμα θα είναι σε ακτίνια. εάν ο τύπος είναι Other, η τιμή της παραμέτρου θα επιστραφεί όπως είναι. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Παράμετρος με καθορισμένο όνομα.
+Παράμετρος με το συγκεκριμένο όνομα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 | InvalidOperationException | Δεν υπάρχει παράμετρος με αυτό το όνομα. |
 
 ### Δείτε επίσης
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

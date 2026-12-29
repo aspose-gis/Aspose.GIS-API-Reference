@@ -1,33 +1,33 @@
 ---
-title: Enum MarkerShapeType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType αρίθμηση. Ένας τύπος σχήματος του δείκτη.
+title: "Απαρίθμηση MarkerShapeType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerShapeType απαρίθμηση. Ένας τύπος σχήματος του δείκτη"
 type: docs
-weight: 1870
+weight: 4320
 url: /el/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-Ένας τύπος σχήματος του δείκτη.
+Τύπος σχήματος του δείκτη.
 
 ```csharp
 public enum MarkerShapeType
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
 | Circle | `0` | Σχήμα κύκλου. |
 | Triangle | `1` | Σχήμα τριγώνου. |
-| Square | `2` | Τετράγωνο σχήμα. |
+| Square | `2` | Σχήμα τετραγώνου. |
 | Star | `3` | Σχήμα αστεριού. |
 | Cross | `4` | Σχήμα σταυρού. |
-| X | `5` | Σχήμα γράμματος «Χ». |
+| X | `5` | Σχήμα γράμματος 'X'. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

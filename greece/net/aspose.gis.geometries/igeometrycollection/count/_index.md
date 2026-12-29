@@ -1,27 +1,27 @@
 ---
-title: IGeometryCollection.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometryCollection ιδιοκτησία. Λαμβάνει τον αριθμό των γεωμετριών σε αυτήν τη συλλογή.
+title: "IGeometryCollection.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IGeometryCollection. Επιστρέφει τον αριθμό των γεωμετριών σε αυτή τη συλλογή."
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/igeometrycollection/count/
 ---
 ## IGeometryCollection.Count property
 
-Λαμβάνει τον αριθμό των γεωμετριών σε αυτήν τη συλλογή.
+Επιστρέφει τον αριθμό των γεωμετριών σε αυτή τη συλλογή.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Η μέτρηση εάν είναι γεωμετρία.
+Ο αριθμός των γεωμετριών.
 
 ### Δείτε επίσης
 
 * interface [IGeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

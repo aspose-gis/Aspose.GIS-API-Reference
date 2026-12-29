@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.OrderGeometryCollection
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryOperations μέθοδος. Παραγγελία συλλογής γεωμετρίας ανά τύπο σε τέσσερις συλλογή σημείο γραμμή πολύγωνο και άλλος τύπος
+title: "GeometryOperations.OrderGeometryCollection"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeometryOperations. Ταξινομήστε τη συλλογή γεωμετρίας ανά τύπο σε τέσσερις συλλογές σημείο, γραμμή, πολύγωνο και άλλου τύπου"
 type: docs
-weight: 40
+weight: 80
 url: /el/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-Παραγγελία συλλογής γεωμετρίας ανά τύπο σε τέσσερις συλλογή (σημείο, γραμμή, πολύγωνο και άλλος τύπος)
+Ταξινομήστε τη συλλογή γεωμετρίας κατά τύπο σε τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλου τύπου)
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)
@@ -16,17 +16,17 @@ public static IGeometry OrderGeometryCollection(IGeometry geometry)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Συλλογή γεωμετρίας για παραγγελία |
+| γεωμετρία | IGeometry | Συλλογή γεωμετρίας για ταξινόμηση |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Η συλλογή περιέχει τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλο τύπο)
+Η συλλογή περιέχει τέσσερις συλλογές (σημείο, γραμμή, πολύγωνο και άλλου τύπου)
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geometryoperations/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

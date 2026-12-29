@@ -1,7 +1,7 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map ιδιοκτησία. SpatialReferenceSystem του χάρτη.
+title: "Map.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Map. SpatialReferenceSystem του χάρτη"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.rendering/map/spatialreferencesystem/
@@ -16,16 +16,16 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Η τιμή δεν είναιProjected ήGeographic . |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Η τιμή δεν είναι Projected ή Geographic. |
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

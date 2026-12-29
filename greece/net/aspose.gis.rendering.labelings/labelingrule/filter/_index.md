@@ -1,14 +1,14 @@
 ---
-title: LabelingRule.Filter
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LabelingRule ιδιοκτησία. Καθορίζει εάν ο κανόνας φίλτρου θα πρέπει να εφαρμόζει ετικέτα στο χαρακτηριστικό. Εάν επιστρέφειtrue χρησιμοποιείται η επισήμανση. Διαφορετικά η δυνατότητα παραλείπεται.
+title: "LabelingRule.Filter"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LabelingRule. Καθορίζει αν το filterrule πρέπει να εφαρμόσει ετικετοποίηση στο χαρακτηριστικό. Εάν επιστρέφει true, η ετικετοποίηση χρησιμοποιείται, διαφορετικά το χαρακτηριστικό παραλείπεται."
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.labelings/labelingrule/filter/
 ---
 ## LabelingRule.Filter property
 
-Καθορίζει εάν ο "κανόνας φίλτρου" θα πρέπει να εφαρμόζει ετικέτα στο χαρακτηριστικό. Εάν επιστρέφει`true` χρησιμοποιείται η επισήμανση. Διαφορετικά, η δυνατότητα παραλείπεται.
+Καθορίζει εάν το "filter-rule" πρέπει να εφαρμόσει ετικετοποίηση στο χαρακτηριστικό. Εάν επιστρέψει `true`, η ετικετοποίηση χρησιμοποιείται· διαφορετικά, το χαρακτηριστικό παραλείπεται.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
@@ -18,7 +18,7 @@ public Func<Feature, bool> Filter { get; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [LabelingRule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

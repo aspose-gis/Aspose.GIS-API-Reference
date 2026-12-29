@@ -1,14 +1,14 @@
 ---
-title: Rule.Filter
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Rule ιδιοκτησία. Καθορίζει εάν ο κανόνας φίλτρου θα πρέπει να εφαρμόζει σύμβολο συμβολισμού στο χαρακτηριστικό. Εάν επιστρέφειtrue χρησιμοποιείται συμβολιστής. Διαφορετικά η δυνατότητα παραλείπεται.
+title: "Rule.Filter"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Rule. Καθορίζει εάν το filterrule πρέπει να εφαρμόσει τον συμβολιστή στο χαρακτηριστικό. Εάν επιστρέφει true, ο συμβολιστής χρησιμοποιείται, διαφορετικά το χαρακτηριστικό παραλείπεται"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-Καθορίζει εάν ο "κανόνας φίλτρου" θα πρέπει να εφαρμόζει σύμβολο συμβολισμού στο χαρακτηριστικό. Εάν επιστρέφει`true` χρησιμοποιείται συμβολιστής. Διαφορετικά, η δυνατότητα παραλείπεται.
+Καθορίζει αν το "filter-rule" πρέπει να εφαρμόσει τον συμβολιστή στο χαρακτηριστικό. Εάν επιστρέφει `true`, ο συμβολιστής χρησιμοποιείται· διαφορετικά, το χαρακτηριστικό παραλείπεται.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
@@ -18,7 +18,7 @@ public Func<Feature, bool> Filter { get; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Rule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

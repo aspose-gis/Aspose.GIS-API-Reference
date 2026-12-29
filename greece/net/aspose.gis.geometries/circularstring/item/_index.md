@@ -1,14 +1,14 @@
 ---
-title: CircularString.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CircularString ιδιοκτησία. Λαμβάνει ή ορίζει τοIPoint στον καθορισμένο δείκτη.
+title: "CircularString.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CircularString ιδιότητα. Λαμβάνει ή ορίζει το IPoint στο καθορισμένο δείκτη"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.geometries/circularstring/item/
 ---
 ## CircularString indexer
 
-Λαμβάνει ή ορίζει το[`IPoint`](../../ipoint/) στον καθορισμένο δείκτη.
+Λαμβάνει ή ορίζει το [`IPoint`](../../ipoint/) στο καθορισμένο δείκτη.
 
 ```csharp
 public IPoint this[int index] { get; set; }
@@ -16,26 +16,26 @@ public IPoint this[int index] { get; set; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο δείκτης. |
+| δείκτης | Ο δείκτης. |
 
-### Αξία περιουσίας
+### Property Value
 
-Το[`IPoint`](../../ipoint/) .
+Το [`IPoint`](../../ipoint/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
-| ArgumentNullException | Η τιμή είναι`null`. |
+| ArgumentNullException | Η τιμή είναι `null`. |
 | ArgumentException | Το σημείο είναι κενό. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και[`SpatialReferenceSystem`](../spatialreferencesystem/) του επιχειρήματος δεν είναι και τα δύο`null` και δεν είναι ίσα μεταξύ τους. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτού του γεωμετρικού αντικειμένου και [`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

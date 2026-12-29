@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsDouble
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterValues μέθοδος. Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε αdouble τιμή.
+title: "IRasterValues.AsDouble"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IRasterValues. Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε τιμή τύπου double"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.raster/irastervalues/asdouble/
 ---
 ## IRasterValues.AsDouble method
 
-Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε α`double` τιμή.
+Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή `double`.
 
 ```csharp
 public double AsDouble(int bandIndex = 0)
@@ -16,16 +16,16 @@ public double AsDouble(int bandIndex = 0)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bandIndex | Int32 | Ο δείκτης του συγκροτήματος. Η αρίθμηση ξεκινά από το 0. |
+| bandIndex | Int32 | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Η τιμή μετατροπής.
+Η μετατρεπόμενη τιμή.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastervalues/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

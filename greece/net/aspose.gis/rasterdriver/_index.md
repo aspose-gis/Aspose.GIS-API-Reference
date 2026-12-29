@@ -1,14 +1,14 @@
 ---
-title: Class RasterDriver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.RasterDriver τάξη. Ένα πρόγραμμα οδήγησης για μια συγκεκριμένη μορφή ράστερ.
+title: "Κλάση RasterDriver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.RasterDriver κλάση. Ένας οδηγός για συγκεκριμένη μορφή raster"
 type: docs
-weight: 1460
+weight: 3900
 url: /el/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-Ένα πρόγραμμα οδήγησης για μια συγκεκριμένη μορφή ράστερ.
+Ένας οδηγός για μια συγκεκριμένη μορφή βασισμένη σε raster.
 
 ```csharp
 public abstract class RasterDriver : Driver
@@ -16,13 +16,13 @@ public abstract class RasterDriver : Driver
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει επίπεδα ράστερ. |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει ραστερικά επίπεδα. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | Ανοίγει το επίπεδο για ανάγνωση. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | Ανοίγει το επίπεδο για ανάγνωση. |
@@ -32,7 +32,7 @@ public abstract class RasterDriver : Driver
 ### Δείτε επίσης
 
 * class [Driver](../driver/)
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

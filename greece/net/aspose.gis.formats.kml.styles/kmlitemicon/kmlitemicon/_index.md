@@ -1,7 +1,7 @@
 ---
-title: KmlItemIcon.KmlItemIcon
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlItemIcon κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlItemIcon.KmlItemIcon"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "KmlItemIcon constructor. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmlitemicon/kmlitemicon/
@@ -17,7 +17,7 @@ public KmlItemIcon()
 ### Δείτε επίσης
 
 * class [KmlItemIcon](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

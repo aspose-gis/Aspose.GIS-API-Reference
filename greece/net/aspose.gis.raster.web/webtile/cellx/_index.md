@@ -1,7 +1,7 @@
 ---
-title: WebTile.CellX
-second_title: Αναφορά Aspose.GIS για .NET API
-description: WebTile ιδιοκτησία. Η στήλη X ενός πλακιδίου.
+title: "WebTile.CellX"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "WebTile ιδιότητα. Η XColumn ενός πλακιδίου"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster.web/webtile/cellx/
@@ -17,7 +17,7 @@ public abstract int CellX { get; }
 ### Δείτε επίσης
 
 * class [WebTile](../)
-* χώρος ονομάτων [Aspose.Gis.Raster.Web](../../webtile/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

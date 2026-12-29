@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.SkewX
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterCellSize ιδιοκτησία. Λαμβάνει xσυστατικό του κελιού ή ύψος pixel xskew.
+title: "IRasterCellSize.SkewX"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IRasterCellSize. Λαμβάνει το xcomponent του ύψους του κελιού ή του pixel xskew"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.raster/irastercellsize/skewx/
 ---
 ## IRasterCellSize.SkewX property
 
-Λαμβάνει x-συστατικό του κελιού ή ύψος pixel (x-skew).
+Λαμβάνει το x-συστατικό του ύψους του κελιού ή του pixel (x-στρέβλωση).
 
 ```csharp
 public double SkewX { get; }
@@ -17,7 +17,7 @@ public double SkewX { get; }
 ### Δείτε επίσης
 
 * interface [IRasterCellSize](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastercellsize/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

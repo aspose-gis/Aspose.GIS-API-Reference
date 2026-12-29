@@ -1,14 +1,14 @@
 ---
-title: LabelingRule.CreateElseRule
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LabelingRule μέθοδος. Δημιουργεί νέο κανόνα που εφαρμόζει μια επισήμανση στο χαρακτηριστικό κάθε φορά που δεν ταιριάζει με κανέναν κανόνα φίλτρου.
+title: "LabelingRule.CreateElseRule"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος LabelingRule. Δημιουργεί νέο κανόνα που εφαρμόζει ετικετοποίηση σε χαρακτηριστικό όποτε δεν ταιριάζει με κανένα κανόνα φίλτρου"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/labelingrule/createelserule/
 ---
 ## LabelingRule.CreateElseRule method
 
-Δημιουργεί νέο κανόνα που εφαρμόζει μια επισήμανση στο χαρακτηριστικό κάθε φορά που δεν ταιριάζει με κανέναν κανόνα φίλτρου.
+Δημιουργεί νέο κανόνα που εφαρμόζει ετικετοποίηση στο χαρακτηριστικό όποτε δεν ταιριάζει με κανέναν κανόνα φίλτρου.
 
 ```csharp
 public static LabelingRule CreateElseRule(Labeling labeling)
@@ -16,9 +16,9 @@ public static LabelingRule CreateElseRule(Labeling labeling)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| labeling | Labeling | Επισήμανση για εφαρμογή. |
+| labeling | Labeling | Ετικετοποίηση προς εφαρμογή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Νέο αντικείμενο LabelingRule.
 
@@ -26,7 +26,7 @@ public static LabelingRule CreateElseRule(Labeling labeling)
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

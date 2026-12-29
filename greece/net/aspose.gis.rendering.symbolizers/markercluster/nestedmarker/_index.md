@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.NestedMarker
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MarkerCluster ιδιοκτησία. Καθορίζει το σύμβολο του δείκτη για ένθετα σημεία συμπλέγματος. Η προεπιλογή είναιNull.
+title: "MarkerCluster.NestedMarker"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MarkerCluster. Καθορίζει τον συμβολιστή σημείου για ένθετα σημεία σύμπλεξης. Η προεπιλογή είναι Null"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.symbolizers/markercluster/nestedmarker/
 ---
 ## MarkerCluster.NestedMarker property
 
-Καθορίζει το σύμβολο του δείκτη για ένθετα σημεία συμπλέγματος. Η προεπιλογή είναι[`Null`](../../vectorsymbolizer/null/).
+Καθορίζει τον συμβολιστή σημείου για ένθετα σημεία σύμπλεξης. Η προεπιλογή είναι [`Null`](../../vectorsymbolizer/null/).
 
 ```csharp
 public VectorSymbolizer NestedMarker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer NestedMarker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Map.GetEnumerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τα επίπεδα του χάρτη.
+title: "Map.GetEnumerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Map. Επιστρέφει έναν enumerator που διατρέχει τα επίπεδα στον χάρτη"
 type: docs
 weight: 130
 url: /el/net/aspose.gis.rendering/map/getenumerator/
 ---
 ## Map.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τα επίπεδα του χάρτη.
+Επιστρέφει έναν enumerator που διατρέχει τα επίπεδα στον χάρτη.
 
 ```csharp
 public IEnumerator<MapLayer> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στα επίπεδα του χάρτη.
+Ένας enumerator που μπορεί να χρησιμοποιηθεί για την επανάληψη των επιπέδων στον χάρτη.
 
 ### Δείτε επίσης
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

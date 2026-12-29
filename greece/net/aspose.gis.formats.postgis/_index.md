@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.PostGis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.PostGis Το namespace παρέχει κλάσεις για εργασία με βάση δεδομένων PostGIS.
+title: "Aspose.Gis.Formats.PostGis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.PostGis παρέχει κλάσεις για εργασία με τη βάση δεδομένων PostGIS"
 type: docs
-weight: 170
+weight: 410
 url: /el/net/aspose.gis.formats.postgis/
 ---
-`Aspose.Gis.Formats.PostGis` Το namespace παρέχει κλάσεις για εργασία με βάση δεδομένων PostGIS.
+`Aspose.Gis.Formats.PostGis` namespace παρέχει κλάσεις για εργασία με τη βάση δεδομένων PostGIS.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [PostGisDriver](./postgisdriver/) | Ένα πρόγραμμα οδήγησης για τη βάση δεδομένων PostGIS. |
-| [PostGisOptions](./postgisoptions/) | Επιλογές ειδικά για το πρόγραμμα οδήγησης για τη μορφή PostGis. Προς το παρόν, το πρόγραμμα οδήγησης δεν παρέχει προσαρμόσιμες επιλογές. |
+| [PostGisDriver](./postgisdriver/) | Ένας οδηγός για τη βάση δεδομένων PostGIS. |
+| [PostGisOptions](./postgisoptions/) | Επιλογές ειδικές για τον οδηγό της μορφής PostGis. Προς το παρόν, ο οδηγός δεν παρέχει προσαρμόσιμες επιλογές. |
 
 

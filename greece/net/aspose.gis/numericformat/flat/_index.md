@@ -1,14 +1,14 @@
 ---
-title: NumericFormat.Flat
-second_title: Αναφορά Aspose.GIS για .NET API
-description: NumericFormat μέθοδος. Μετατρέπει έναν αριθμό σε κείμενο σταθερού σημείου χωρίς επιστημονική σημείωση.
+title: "NumericFormat.Flat"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος NumericFormat. Μετατρέπει έναν αριθμό σε κείμενο σταθερού σημείου χωρίς επιστημονική σημειογραφία"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-Μετατρέπει έναν αριθμό σε κείμενο σταθερού σημείου χωρίς επιστημονική σημείωση.
+Μετατρέπει έναν αριθμό σε κείμενο σταθερής υποδιαστολής χωρίς επιστημονική σημειογραφία.
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
@@ -18,24 +18,24 @@ public static NumericFormat Flat(int significantDigits)
 | --- | --- | --- |
 | significantDigits | Int32 | Αριθμός σημαντικών ψηφίων. Η μέγιστη διαθέσιμη ακρίβεια είναι "308" |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο προσδιοριστής ακριβείας στρογγυλοποίησης.
+Ο προσδιοριστής στρογγυλοποίησης ακρίβειας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο αριθμός των σημαντικών ψηφίων είναι μικρότερος από 0 ή μεγαλύτερος από 308. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Ο εσωτερικός κώδικας δημιουργεί αριθμητικές συμβολοσειρές για το WKT μέσω: απόφαση συντονισμού.ToString("0.##..", CultureInfo.InvariantCulture).
+Εσωτερικά ο κώδικας δημιουργεί συμβολοσειρές αριθμών για WKT μέσω: coordinate.ToString(\"0.##..\", CultureInfo.InvariantCulture) απόφαση.
 
 ### Δείτε επίσης
 
 * class [NumericFormat](../)
-* χώρος ονομάτων [Aspose.Gis](../../numericformat/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

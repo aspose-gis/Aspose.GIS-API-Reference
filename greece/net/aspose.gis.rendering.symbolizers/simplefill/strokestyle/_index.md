@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.StrokeStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleFill ιδιοκτησία. Καθορίζει πώς πρέπει να σχεδιάζονται οι γραμμές συμβόλων.
+title: "SimpleFill.StrokeStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleFill ιδιότητα. Καθορίζει πώς πρέπει να σχεδιαστούν οι γραμμές του συμβόλου"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/
 ---
 ## SimpleFill.StrokeStyle property
 
-Καθορίζει πώς πρέπει να σχεδιάζονται οι γραμμές συμβόλων.
+Καθορίζει πώς πρέπει να σχεδιαστούν οι γραμμές συμβόλου.
 
 ```csharp
 public StrokeStyle StrokeStyle { get; set; }
@@ -18,7 +18,7 @@ public StrokeStyle StrokeStyle { get; set; }
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

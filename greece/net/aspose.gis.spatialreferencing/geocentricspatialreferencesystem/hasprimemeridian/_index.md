@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.HasPrimeMeridian
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeocentricSpatialReferenceSystem ιδιοκτησία. Επιστροφήtrue  αφού τα γεωκεντρικά SRS έχουν πάντα πρώτο μεσημβρινό.
+title: "GeocentricSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeocentricSpatialReferenceSystem ιδιότητα. Επιστρέφει true επειδή το γεωκεντρικό SRS πάντα έχει το αρχικό μεσημβρινό"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasprimemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.HasPrimeMeridian property
 
-Επιστροφή`true` , αφού τα γεωκεντρικά SRS έχουν πάντα πρώτο μεσημβρινό.
+Επιστρέφει `true`, επειδή το geocentric SRS πάντα έχει το πρωτεύον μεσημβρινό.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
@@ -17,7 +17,7 @@ public override bool HasPrimeMeridian { get; }
 ### Δείτε επίσης
 
 * class [GeocentricSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

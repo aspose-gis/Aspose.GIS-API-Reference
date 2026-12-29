@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.LineJoin
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine ιδιοκτησία. Καθορίζει τον τρόπο απόδοσης των γραμμών στη διασταύρωση των ευθύγραμμων τμημάτων.
+title: "SimpleLine.LineJoin"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLine. Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής."
 type: docs
 weight: 70
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/linejoin/
 ---
 ## SimpleLine.LineJoin property
 
-Καθορίζει τον τρόπο απόδοσης των γραμμών στη διασταύρωση των ευθύγραμμων τμημάτων.
+Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής.
 
 ```csharp
 public LineJoin LineJoin { get; set; }
@@ -18,7 +18,7 @@ public LineJoin LineJoin { get; set; }
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

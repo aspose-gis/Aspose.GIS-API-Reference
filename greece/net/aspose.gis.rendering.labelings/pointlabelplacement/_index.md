@@ -1,14 +1,14 @@
 ---
-title: Class PointLabelPlacement
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Labelings.PointLabelPlacement τάξη. Σημεία τοποθέτηση ετικετών τοποθετεί ετικέτες κοντά σε κέντρα γεωμετρίας.
+title: "Κλάση PointLabelPlacement"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Labelings.PointLabelPlacement κλάση. Η τοποθέτηση ετικετών σημείων τοποθετεί ετικέτες κοντά στα κέντρα των γεωμετριών."
 type: docs
-weight: 1680
+weight: 4130
 url: /el/net/aspose.gis.rendering.labelings/pointlabelplacement/
 ---
 ## PointLabelPlacement class
 
-Σημεία τοποθέτηση ετικετών τοποθετεί ετικέτες κοντά σε κέντρα γεωμετρίας.
+Η τοποθέτηση ετικετών σε σημεία τοποθετεί ετικέτες κοντά στα κέντρα των γεωμετριών.
 
 ```csharp
 public class PointLabelPlacement : LabelPlacement
@@ -16,31 +16,31 @@ public class PointLabelPlacement : LabelPlacement
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [PointLabelPlacement](pointlabelplacement/#constructor)() | Δημιουργεί νέο παράδειγμα. |
-| [PointLabelPlacement](pointlabelplacement/#constructor_1)(PointLabelPlacement) | Δημιουργεί νέο παράδειγμα. |
+| [PointLabelPlacement](pointlabelplacement/#constructor)() | Δημιουργεί νέα παρουσία. |
+| [PointLabelPlacement](pointlabelplacement/#constructor_1)(PointLabelPlacement) | Δημιουργεί νέα παρουσία. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Καθορίζει ποια πλευρά μιας ετικέτας θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου. |
-| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Καθορίζει οριζόντια μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης των ετικετών. |
+| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Καθορίζει την οριζόντια απόσταση από τη θέση ενός σημείου μέχρι το σημείο αγκύρωσης της ετικέτας. |
 | [Rotation](../../aspose.gis.rendering.labelings/pointlabelplacement/rotation/) { get; set; } | Καθορίζει την περιστροφή της ετικέτας σε μοίρες. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Καθορίζει ποια πλευρά μιας ετικέτας θα είναι κάθετα ευθυγραμμισμένη με τη θέση του σημείου. |
-| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Καθορίζει την κατακόρυφη μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης των ετικετών. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Καθορίζει ποια πλευρά μιας ετικέτας θα ευθυγραμμιστεί κάθετα με τη θέση του σημείου. |
+| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Καθορίζει την κάθετη απόσταση από τη θέση ενός σημείου μέχρι το σημείο αγκύρωσης της ετικέτας. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Κλωνοποιεί αυτή την περίπτωση. |
+| override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Κλωνοποιεί αυτό το αντικείμενο. |
 
 ### Δείτε επίσης
 
 * class [LabelPlacement](../labelplacement/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

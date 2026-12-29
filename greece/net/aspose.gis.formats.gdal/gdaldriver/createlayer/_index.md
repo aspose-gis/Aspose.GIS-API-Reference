@@ -1,14 +1,14 @@
 ---
-title: GdalDriver.CreateLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GdalDriver μέθοδος. Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+title: "GdalDriver.CreateLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GdalDriver. Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.gdal/gdaldriver/createlayer/
 ---
 ## GdalDriver.CreateLayer method
 
-Δημιουργεί ένα επίπεδο και το ανοίγει για την προσθήκη νέων χαρακτηριστικών.
+Δημιουργεί ένα στρώμα και το ανοίγει για προσθήκη νέων χαρακτηριστικών.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -17,20 +17,20 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το επίπεδο υπάρχει ήδη. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. |
 
 ### Δείτε επίσης
 
@@ -39,7 +39,7 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GdalDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

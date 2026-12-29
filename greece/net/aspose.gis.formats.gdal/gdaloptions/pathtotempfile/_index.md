@@ -1,14 +1,14 @@
 ---
-title: GdalOptions.PathToTempFile
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GdalOptions ιδιοκτησία. Διαδρομή σε προσωρινά αρχεία.
+title: "GdalOptions.PathToTempFile"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GdalOptions. Διαδρομή προς τα προσωρινά αρχεία"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.gdal/gdaloptions/pathtotempfile/
 ---
 ## GdalOptions.PathToTempFile property
 
-Διαδρομή σε προσωρινά αρχεία.
+Διαδρομή προς τα προσωρινά αρχεία.
 
 ```csharp
 public string PathToTempFile { get; }
@@ -17,7 +17,7 @@ public string PathToTempFile { get; }
 ### Δείτε επίσης
 
 * class [GdalOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

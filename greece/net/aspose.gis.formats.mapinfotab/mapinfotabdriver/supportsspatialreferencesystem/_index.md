@@ -1,14 +1,14 @@
 ---
-title: MapInfoTabDriver.SupportsSpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapInfoTabDriver μέθοδος. Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+title: "MapInfoTabDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος MapInfoTabDriver. Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/supportsspatialreferencesystem/
 ---
 ## MapInfoTabDriver.SupportsSpatialReferenceSystem method
 
-Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,17 +16,17 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Boolean τιμή, που υποδεικνύει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+Τιμή Boolean, που υποδεικνύει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoTabDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

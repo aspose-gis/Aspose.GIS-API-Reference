@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.FeatureAttribute
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουFeatureAttribute τάξη.
+title: "FeatureAttribute.FeatureAttribute"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής FeatureAttribute. Αρχικοποιεί ένα νέο αντικείμενο της κλάσης FeatureAttribute."
 type: docs
 weight: 10
 url: /el/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`FeatureAttribute`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
@@ -16,21 +16,21 @@ public FeatureAttribute(string name, AttributeDataType dataType)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| όνομα | String | Το όνομα του χαρακτηριστικού. |
 | dataType | AttributeDataType | Ο τύπος δεδομένων του χαρακτηριστικού. |
 
 ### Δείτε επίσης
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`FeatureAttribute`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
@@ -38,21 +38,21 @@ public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Το όνομα του χαρακτηριστικού. |
+| όνομα | String | Το όνομα του χαρακτηριστικού. |
 | dataType | AttributeDataType | Ο τύπος δεδομένων του χαρακτηριστικού. |
-| canBeNull | Boolean | `true` αν αυτή η περίπτωση μπορεί να είναι μηδενική? σε διαφορετική περίπτωση,`false`. |
+| canBeNull | Boolean | `true` εάν αυτή η παρουσία μπορεί να είναι `null`; διαφορετικά, `false`. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι`null`. |
+| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι `null`. |
 
 ### Δείτε επίσης
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

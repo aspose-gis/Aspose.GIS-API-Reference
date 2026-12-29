@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.VerticalDisplacement
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MarkerPatternFill ιδιοκτησία. Καθορίζει την κατακόρυφη μετατόπιση για δείκτες σε ομοιόμορφη κάθετη γραμμή.
+title: "MarkerPatternFill.VerticalDisplacement"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MarkerPatternFill. Καθορίζει την κάθετη μετατόπιση για τους συμβολιστές σε ομοιόμορφη κάθετη γραμμή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticaldisplacement/
 ---
 ## MarkerPatternFill.VerticalDisplacement property
 
-Καθορίζει την κατακόρυφη μετατόπιση για δείκτες σε ομοιόμορφη κάθετη γραμμή.
+Καθορίζει την κάθετη μετατόπιση για τα σημεία σε ζυγές κάθετες γραμμές.
 
 ```csharp
 public Measurement VerticalDisplacement { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalDisplacement { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum KmlItemIconStates
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates αρίθμηση. Καθορίζει την τρέχουσα κατάσταση ενός kmlNetworkLink ή kmlFolder.
+title: "Enum KmlItemIconStates"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates enum. Καθορίζει την τρέχουσα κατάσταση ενός kmlNetworkLink ή kmlFolder"
 type: docs
-weight: 510
+weight: 2150
 url: /el/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 ---
 ## KmlItemIconStates enumeration
@@ -14,21 +14,21 @@ url: /el/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 public enum KmlItemIconStates
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
 | None | `0` | Απροσδιόριστο (κανένα). |
-| Open | `1` | Ανοιχτός φάκελος. |
+| Open | `1` | Άνοιγμα φακέλου. |
 | Closed | `2` | Κλειστός φάκελος. |
-| Error | `3` | Σφάλμα κατά την ανάκτηση. |
-| Fetching0 | `4` | Λήψη κατάστασης 0. |
-| Fetching1 | `5` | Λήψη κατάστασης 1. |
-| Fetching2 | `6` | Λήψη κατάστασης 2. |
+| Error | `3` | Σφάλμα κατά τη λήψη. |
+| Fetching0 | `4` | Κατάσταση λήψης 0. |
+| Fetching1 | `5` | Ανάκτηση κατάστασης 1. |
+| Fetching2 | `6` | Ανάκτηση κατάστασης 2. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

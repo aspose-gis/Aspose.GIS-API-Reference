@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.GeographicDatum
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LocalSpatialReferenceSystem ιδιοκτησία. ΡίψειςInvalidOperationException αφού το Τοπικό SRS δεν έχει γεωγραφικό δεδομένο.
+title: "LocalSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LocalSpatialReferenceSystem. Εγείρει InvalidOperationException επειδή το Local SRS δεν έχει γεωγραφικό datum"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/localspatialreferencesystem/geographicdatum/
 ---
 ## LocalSpatialReferenceSystem.GeographicDatum property
 
-ΡίψειςInvalidOperationException αφού το Τοπικό SRS δεν έχει γεωγραφικό δεδομένο.
+Παράγει InvalidOperationException, επειδή το Local SRS δεν έχει γεωγραφικό datum.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [LocalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

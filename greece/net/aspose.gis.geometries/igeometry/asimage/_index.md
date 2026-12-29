@@ -1,14 +1,14 @@
 ---
-title: IGeometry.AsImage
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Εξαγωγή αυτής της γεωμετρίας σε μια αναπαράσταση εικόνας.
+title: "IGeometry.AsImage"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry μέθοδος. Εξάγετε αυτή τη γεωμετρία σε μια αναπαράσταση εικόνας"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.geometries/igeometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-Εξαγωγή αυτής της γεωμετρίας σε μια αναπαράσταση εικόνας.
+Εξάγει αυτή τη γεωμετρία σε αναπαράσταση εικόνας.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
@@ -17,20 +17,20 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| outputPath | AbstractPath | Διαδρομή προς την εικόνα εξόδου. |
-| width | Measurement | Το πλάτος του χάρτη. |
-| height | Measurement | Ύψος χάρτη. |
+| outputPath | AbstractPath | Διαδρομή προς την έξοδο εικόνας. |
+| width | Μέτρηση | Πλάτος του χάρτη. |
+| height | Μέτρηση | Ύψος του χάρτη. |
 | renderer | Renderer | Renderer προς χρήση. |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα`null`. |
+| ArgumentNullException | Οποιοδήποτε όρισμα `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή την ανάγνωση δεδομένων GIS. |
-| ArgumentException | Μονάδα πλάτους ή ύψους είναι!:SpatialReferencing.Unit.MapUnits . |
+| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή ανάγνωση δεδομένων GIS. |
+| ArgumentException | Η μονάδα του πλάτους ή του ύψους είναι !:SpatialReferencing.Unit.MapUnits. |
 | ArgumentOutOfRangeException | Το πλάτος ή το ύψος είναι αρνητικό ή μηδέν. |
 
 ### Δείτε επίσης
@@ -40,14 +40,14 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-Εξαγωγή αυτής της γεωμετρίας σε μια αναπαράσταση εικόνας.
+Εξάγει αυτή τη γεωμετρία σε αναπαράσταση εικόνας.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
@@ -56,20 +56,20 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| outputPath | String | Διαδρομή προς την εικόνα εξόδου. |
-| width | Measurement | Το πλάτος του χάρτη. |
-| height | Measurement | Ύψος χάρτη. |
+| outputPath | String | Διαδρομή προς την έξοδο εικόνας. |
+| width | Μέτρηση | Πλάτος του χάρτη. |
+| height | Μέτρηση | Ύψος του χάρτη. |
 | renderer | Renderer | Renderer προς χρήση. |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα`null`. |
+| ArgumentNullException | Οποιοδήποτε όρισμα `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή την ανάγνωση δεδομένων GIS. |
-| ArgumentException | Μονάδα πλάτους ή ύψους είναι!:SpatialReferencing.Unit.MapUnits . |
+| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή ανάγνωση δεδομένων GIS. |
+| ArgumentException | Η μονάδα του πλάτους ή του ύψους είναι !:SpatialReferencing.Unit.MapUnits. |
 | ArgumentOutOfRangeException | Το πλάτος ή το ύψος είναι αρνητικό ή μηδέν. |
 
 ### Δείτε επίσης
@@ -78,14 +78,14 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-Εξαγωγή αυτής της γεωμετρίας σε μια αναπαράσταση εικόνας.
+Εξάγει αυτή τη γεωμετρία σε αναπαράσταση εικόνας.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
@@ -94,23 +94,23 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| width | Measurement | Το πλάτος του χάρτη. |
-| height | Measurement | Ύψος χάρτη. |
+| width | Μέτρηση | Πλάτος του χάρτη. |
+| height | Μέτρηση | Ύψος του χάρτη. |
 | renderer | Renderer | Renderer προς χρήση. |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Η εικόνα ως ροή
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα`null`. |
+| ArgumentNullException | Οποιοδήποτε όρισμα `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή την ανάγνωση δεδομένων GIS. |
-| ArgumentException | Μονάδα πλάτους ή ύψους είναι!:SpatialReferencing.Unit.MapUnits . |
+| [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την επεξεργασία ή ανάγνωση δεδομένων GIS. |
+| ArgumentException | Η μονάδα του πλάτους ή του ύψους είναι !:SpatialReferencing.Unit.MapUnits. |
 | ArgumentOutOfRangeException | Το πλάτος ή το ύψος είναι αρνητικό ή μηδέν. |
 
 ### Δείτε επίσης
@@ -119,7 +119,7 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 
