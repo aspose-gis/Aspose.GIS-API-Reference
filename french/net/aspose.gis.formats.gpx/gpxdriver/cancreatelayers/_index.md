@@ -1,7 +1,7 @@
 ---
-title: GpxDriver.CanCreateLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GpxDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles.
+title: "GpxDriver.CanCreateLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "GpxDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.gpx/gpxdriver/cancreatelayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles.
 public override bool CanCreateLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut créer des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [GpxDriver](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

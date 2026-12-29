@@ -1,14 +1,14 @@
 ---
-title: Class RuleBasedLabeling
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Labelings.RuleBasedLabeling classe. Applique un étiquetage à lentité selon des règles définies par lutilisateur.
+title: "Classe RuleBasedLabeling"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Labelings.RuleBasedLabeling. Applique un libellé à l'entité selon des règles définies par l'utilisateur"
 type: docs
-weight: 1690
+weight: 4140
 url: /fr/net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ---
 ## RuleBasedLabeling class
 
-Applique un étiquetage à l'entité selon des règles définies par l'utilisateur.
+Applique un libellé à l'entité selon des règles définies par l'utilisateur.
 
 ```csharp
 public class RuleBasedLabeling : Labeling, IReadOnlyList<LabelingRule>
@@ -16,31 +16,31 @@ public class RuleBasedLabeling : Labeling, IReadOnlyList<LabelingRule>
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [RuleBasedLabeling](rulebasedlabeling/)() | Default_Constructor |
+| [RuleBasedLabeling](rulebasedlabeling/)() | Le constructeur par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Count](../../aspose.gis.rendering.labelings/rulebasedlabeling/count/) { get; } | Obtient le nombre de règles. |
 | [Item](../../aspose.gis.rendering.labelings/rulebasedlabeling/item/) { get; } | Obtient la règle à l'index spécifié. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add)(LabelingRule) | Ajoute une règle. |
-| [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add_1)(Func&lt;Feature, bool&gt;, Labeling) | Ajoute de nouveaux[`LabelingRule`](../labelingrule/) . |
-| [AddElseRule](../../aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/)(Labeling) | Ajoute un étiquetage qui sera appliqué aux fonctionnalités qui ne correspondent à aucune règle de filtrage. |
-| [GetEnumerator](../../aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/)() | Retourne un énumérateur qui parcourt les règles. |
+| [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add_1)(Func&lt;Feature, bool&gt;, Labeling) | Ajoute un nouveau [`LabelingRule`](../labelingrule/). |
+| [AddElseRule](../../aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/)(Labeling) | Ajoute un étiquetage qui sera appliqué aux entités qui ne correspondent à aucune règle de filtrage. |
+| [GetEnumerator](../../aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/)() | Renvoie un énumérateur qui parcourt les règles. |
 
-### Voir également
+### Voir aussi
 
 * class [Labeling](../labeling/)
 * class [LabelingRule](../labelingrule/)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

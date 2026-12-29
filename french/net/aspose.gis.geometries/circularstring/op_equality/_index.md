@@ -1,7 +1,7 @@
 ---
-title: CircularString.op_Equality
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CircularString méthode. Implémente lopérateur .
+title: "CircularString.op_Equality"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode CircularString. Implémente l'opérateur"
 type: docs
 weight: 200
 url: /fr/net/aspose.gis.geometries/circularstring/op_equality/
@@ -14,19 +14,19 @@ Implémente l'opérateur ==.
 public static bool operator ==(CircularString a, CircularString b)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| a | CircularString | L'exemple A. |
+| a | CircularString | L'instance A. |
 | b | CircularString | L'instance B. |
 
-### Return_Value
+### Valeur de retour
 
 Le résultat de l'opérateur.
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

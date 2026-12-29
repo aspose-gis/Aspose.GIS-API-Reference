@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Opacity
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterImageMarker propriété. Opacité du calque. La valeur par défaut est 10.
+title: "RasterImageMarker.Opacity"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterImageMarker. Opacité du calque. La valeur par défaut est 1,0."
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
@@ -20,10 +20,10 @@ public double Opacity { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | L'argument est inférieur à 0 ou supérieur à 1. |
 
-### Voir également
+### Voir aussi
 
 * class [RasterImageMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

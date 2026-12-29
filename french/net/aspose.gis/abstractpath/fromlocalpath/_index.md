@@ -1,37 +1,37 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: AbstractPath méthode. Crée unAbstractPath qui représente un emplacement sur le système de fichiers local.
+title: "AbstractPath.FromLocalPath"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode AbstractPath. Crée un AbstractPath qui représente un emplacement sur le système de fichiers local"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-Crée un[`AbstractPath`](../) qui représente un emplacement sur le système de fichiers local.
+Crée un [`AbstractPath`](../) qui représente un emplacement sur le système de fichiers local.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Un chemin sur le système de fichiers local, comme`"C:\\fichier.shp"` ou`"D:\\répertoire\\"`. |
+| chemin | String | Un chemin sur le système de fichiers local, comme `\"C:\\file.shp\"` ou `\"D:\\directory\\\"`. |
 
-### Return_Value
+### Valeur de retour
 
-Un[`AbstractPath`](../) qui représente l'emplacement défini par le*path* .
+Un [`AbstractPath`](../) qui représente l'emplacement défini par le *path*.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [AbstractPath](../)
-* espace de noms [Aspose.Gis](../../abstractpath/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

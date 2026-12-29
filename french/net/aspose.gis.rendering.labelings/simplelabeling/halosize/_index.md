@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling propriété. Taille du halo trait autour du texte.
+title: "SimpleLabeling.HaloSize"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleLabeling. Taille du contour halo autour du texte"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-Taille du halo (trait) autour du texte.
+Taille de l'auréole (trait) autour du texte.
 
 ```csharp
 public Measurement HaloSize { get; set; }
@@ -20,11 +20,11 @@ public Measurement HaloSize { get; set; }
 | --- | --- |
 | ArgumentException | La valeur est négative. |
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

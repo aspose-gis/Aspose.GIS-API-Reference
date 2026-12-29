@@ -1,14 +1,14 @@
 ---
-title: Class NullLabeling
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Labelings.NullLabeling classe. LeNullLabeling ignore létiquetage dune géométrie à laquelle il est appliqué.
+title: "Classe NullLabeling"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Rendering.Labelings.NullLabeling classe. Le NullLabeling ignore l'étiquetage d'une géométrie à laquelle il est appliqué"
 type: docs
-weight: 1670
+weight: 4120
 url: /fr/net/aspose.gis.rendering.labelings/nulllabeling/
 ---
 ## NullLabeling class
 
-Le`NullLabeling` ignore l'étiquetage d'une géométrie à laquelle il est appliqué.
+Le `NullLabeling` ignore l'étiquetage d'une géométrie à laquelle il est appliqué.
 
 ```csharp
 public class NullLabeling : Labeling
@@ -16,14 +16,14 @@ public class NullLabeling : Labeling
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Obtient une instance de`NullLabeling` . |
+| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Obtient une instance de `NullLabeling`. |
 
-### Voir également
+### Voir aussi
 
 * class [Labeling](../labeling/)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

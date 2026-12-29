@@ -1,7 +1,7 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SqlServerOptions constructeur. Créer une nouvelle instance.
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur SqlServerOptions. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
@@ -14,10 +14,10 @@ Créer une nouvelle instance.
 public SqlServerOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SqlServerOptions](../)
-* espace de noms [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

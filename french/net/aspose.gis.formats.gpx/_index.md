@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Formats.Gpx
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Gpx lespace de noms fournit des classes pour travailler avec le format GPX.
+title: "Aspose.Gis.Formats.Gpx"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Formats.Gpx fournit des classes pour travailler avec le format GPX."
 type: docs
-weight: 100
+weight: 310
 url: /fr/net/aspose.gis.formats.gpx/
 ---
-`Aspose.Gis.Formats.Gpx` l'espace de noms fournit des classes pour travailler avec le format GPX.
+`Aspose.Gis.Formats.Gpx` espace de noms fournit des classes pour travailler avec le format GPX.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
 | [GpxDriver](./gpxdriver/) | Un pilote pour le format GPX. |
 | [GpxOptions](./gpxoptions/) | Options spécifiques au pilote pour le format GPX. |

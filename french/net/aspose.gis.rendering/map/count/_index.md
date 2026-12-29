@@ -1,7 +1,7 @@
 ---
-title: Map.Count
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Map propriété. Obtient le nombre de couches dans la carte.
+title: "Map.Count"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Map. Obtient le nombre de couches dans la carte"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.rendering/map/count/
@@ -14,14 +14,14 @@ Obtient le nombre de couches dans la carte.
 public int Count { get; }
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le nombre de couches dans la carte.
 
-### Voir également
+### Voir aussi
 
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

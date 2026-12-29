@@ -1,14 +1,14 @@
 ---
-title: Class KmlPolygonStyle
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlPolygonStyle classe. Spécifie le style de dessin pour un polygone incluant un polygone et la partie extrudée dun kmlPolygon ou LineString.
+title: "Classe KmlPolygonStyle"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Formats.Kml.Styles.KmlPolygonStyle. Spécifie le style de dessin pour un Polygone, y compris un Polygone et la partie extrudée d'un kmlPolygon ou LineString"
 type: docs
-weight: 560
+weight: 2200
 url: /fr/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/
 ---
 ## KmlPolygonStyle class
 
-Spécifie le style de dessin pour un polygone, incluant un polygone et la partie extrudée d'un kml:Polygon ou LineString.
+Spécifie le style de dessin pour un Polygon, y compris un Polygon et la partie extrudée d'un kml:Polygon ou LineString.
 
 ```csharp
 public class KmlPolygonStyle : KmlAbstractColorStyle
@@ -16,23 +16,23 @@ public class KmlPolygonStyle : KmlAbstractColorStyle
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [KmlPolygonStyle](kmlpolygonstyle/)() | Default_Constructor |
+| [KmlPolygonStyle](kmlpolygonstyle/)() | Le constructeur par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Spécifie la couleur de l'élément graphique. Valeur par défautWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normale. |
-| [Fill](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/fill/) { get; set; } | Spécifie s'il faut remplir le polygone. La valeur par défaut est`true`. |
-| [Outline](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/) { get; set; } | Spécifie s'il faut délimiter le polygone. La valeur par défaut est`true`. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Spécifie la couleur de l'élément graphique. Valeur par défaut Blanc. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Spécifie le mode couleur de l'élément graphique. Valeur par défaut : normal. |
+| [Fill](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/fill/) { get; set; } | Spécifie s'il faut remplir le polygone. La valeur par défaut est `true`. |
+| [Outline](../../aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/) { get; set; } | Spécifie s'il faut tracer le contour du polygone. La valeur par défaut est `true`. |
 
-### Voir également
+### Voir aussi
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

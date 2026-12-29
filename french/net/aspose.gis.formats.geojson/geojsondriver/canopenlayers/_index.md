@@ -1,7 +1,7 @@
 ---
-title: GeoJsonDriver.CanOpenLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoJsonDriver propriété. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
+title: "GeoJsonDriver.CanOpenLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GeoJsonDriver. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.formats.geojson/geojsondriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
 public override bool CanOpenLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut ouvrir des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut ouvrir des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [GeoJsonDriver](../)
-* espace de noms [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

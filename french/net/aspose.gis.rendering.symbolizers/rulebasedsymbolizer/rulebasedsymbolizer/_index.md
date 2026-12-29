@@ -1,23 +1,23 @@
 ---
-title: RuleBasedSymbolizer.RuleBasedSymbolizer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RuleBasedSymbolizer constructeur. Default_Constructor
+title: "RuleBasedSymbolizer.RuleBasedSymbolizer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur de RuleBasedSymbolizer. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/rulebasedsymbolizer/
 ---
 ## RuleBasedSymbolizer constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public RuleBasedSymbolizer()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RuleBasedSymbolizer](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

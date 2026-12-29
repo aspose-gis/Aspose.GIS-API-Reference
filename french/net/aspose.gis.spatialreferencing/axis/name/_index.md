@@ -1,7 +1,7 @@
 ---
-title: Axis.Name
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Axis propriété. Nom de cet axe.
+title: "Axis.Name"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Axis. Nom de cet axe."
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.spatialreferencing/axis/name/
@@ -14,10 +14,10 @@ Nom de cet axe.
 public string Name { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Axis](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../axis/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

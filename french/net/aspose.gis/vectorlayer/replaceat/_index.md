@@ -1,37 +1,37 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer méthode. Remplacez leFeature à lindex spécifié.
+title: "VectorLayer.ReplaceAt"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VectorLayer. Remplace le Feature à l'index spécifié"
 type: docs
-weight: 170
+weight: 190
 url: /fr/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-Remplacez le[`Feature`](../../feature/) à l'index spécifié.
+Remplace le [`Feature`](../../feature/) à l'index spécifié.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| index | Int32 | L'index de la fonction. |
-| feature | Feature | Fonctionnalité à définir. |
+| indice | Int32 | L'index de l'entité. |
+| feature | Feature | La fonctionnalité à définir. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | est levée si le calque n'est pas modifiable. |
-| ArgumentOutOfRangeException | L'index est hors plage. |
-| IOException | Une erreur d'E/S s'est produite. |
+| InvalidOperationException | est levée si la couche n'est pas modifiable. |
+| ArgumentOutOfRangeException | L'indice est hors limites. |
+| IOException | Une erreur d’E/S s’est produite. |
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

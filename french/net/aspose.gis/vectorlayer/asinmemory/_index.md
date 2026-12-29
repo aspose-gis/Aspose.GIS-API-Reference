@@ -1,27 +1,27 @@
 ---
-title: VectorLayer.AsInMemory
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer méthode. Créer un clone de calque au format InMemory.
+title: "VectorLayer.AsInMemory"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VectorLayer. Crée une couche clone au format InMemory"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis/vectorlayer/asinmemory/
 ---
 ## VectorLayer.AsInMemory method
 
-Créer un clone de calque au format InMemory.
+Crée une couche clone au format InMemory.
 
 ```csharp
 public VectorLayer AsInMemory()
 ```
 
-### Return_Value
+### Valeur de retour
 
 La couche InMemory.
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

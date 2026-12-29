@@ -1,14 +1,14 @@
 ---
-title: Class XyzTilesDriver
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver classe. Un pilote pour les cartes Web en mosaïque XYZ.
+title: "Classe XyzTilesDriver"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "classe Aspose.Gis.Formats.XyzTile.XyzTilesDriver. Un pilote pour les cartes web en tuiles XYZ"
 type: docs
-weight: 750
+weight: 2420
 url: /fr/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-Un pilote pour les cartes Web en mosaïque XYZ.
+Un pilote pour les cartes web en tuiles XYZ.
 
 ```csharp
 public class XyzTilesDriver : Driver
@@ -16,20 +16,20 @@ public class XyzTilesDriver : Driver
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [XyzTilesDriver](xyztilesdriver/)() | Default_Constructor |
+| [XyzTilesDriver](xyztilesdriver/)() | Le constructeur par défaut. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Ouvre le jeu de tuiles. |
+| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Ouvre l'ensemble de tuiles. |
 
-### Voir également
+### Voir aussi
 
 * class [Driver](../../aspose.gis/driver/)
-* espace de noms [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.PointGeneratorOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PointGeneratorOptions constructeur. Default_Constructor
+title: "PointGeneratorOptions.PointGeneratorOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur PointGeneratorOptions. Créez une instance en utilisant les options par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geotools/pointgeneratoroptions/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions constructor
 
-Default_Constructor
+Créez une instance en utilisant les options par défaut.
 
 ```csharp
 public PointGeneratorOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PointGeneratorOptions](../)
-* espace de noms [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

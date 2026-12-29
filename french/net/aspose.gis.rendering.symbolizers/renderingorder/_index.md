@@ -1,9 +1,9 @@
 ---
-title: Enum RenderingOrder
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Symbolizers.RenderingOrder énumération. Détermine lordre de rendu.
+title: "Énumération RenderingOrder"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Énumération Aspose.Gis.Rendering.Symbolizers.RenderingOrder. Détermine l’ordre de rendu"
 type: docs
-weight: 1910
+weight: 4360
 url: /fr/net/aspose.gis.rendering.symbolizers/renderingorder/
 ---
 ## RenderingOrder enumeration
@@ -16,14 +16,14 @@ public enum RenderingOrder
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
-| ByFeatures | `0` | Fonction de rendu avec tous les symbolisateurs, puis passez à la fonction suivante. |
-| ByLayers | `1` | Restituez toutes les entités avec un symboliseur, puis passez au dessin des entités vers le symboliseur suivant. |
+| ByFeatures | `0` | Rendre l’entité avec tous les symboliseurs, puis passer à l’entité suivante. |
+| ByLayers | `1` | Rendre toutes les entités avec un symboliseur, puis continuer à dessiner les entités avec le symboliseur suivant. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.FileName
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GdalOptions propriété. Nom de lapplication à démarrer
+title: "GdalOptions.FileName"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GdalOptions. Nom de l'application à démarrer"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.gdal/gdaloptions/filename/
@@ -14,10 +14,10 @@ Nom de l'application à démarrer
 public string FileName { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GdalOptions](../)
-* espace de noms [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

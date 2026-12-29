@@ -1,7 +1,7 @@
 ---
-title: ICurve.IsClosed
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ICurve propriété. Obtient une valeur indiquant si une courbe est fermée. Une courbe est fermée si son point de départ est égal à son point final.
+title: "ICurve.IsClosed"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ICurve propriété. Obtient une valeur indiquant si une courbe est fermée. Une courbe est fermée si son point de départ est égal à son point d'arrivée"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geometries/icurve/isclosed/
@@ -14,10 +14,10 @@ Obtient une valeur indiquant si une courbe est fermée. Une courbe est fermée s
 public bool IsClosed { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [ICurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../icurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

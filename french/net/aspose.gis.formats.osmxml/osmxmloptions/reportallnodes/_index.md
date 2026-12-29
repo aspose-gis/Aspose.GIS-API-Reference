@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.ReportAllNodes
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: OsmXmlOptions propriété. Signale tous les nœuds comme entités même sils nont pas de balises significatives.
+title: "OsmXmlOptions.ReportAllNodes"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété OsmXmlOptions. Signale tous les nodes comme des entités même s'ils n'ont aucun tag significatif"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.osmxml/osmxmloptions/reportallnodes/
 ---
 ## OsmXmlOptions.ReportAllNodes property
 
-Signale tous les nœuds comme entités, même s'ils n'ont pas de balises significatives.
+Rapporte tous les nœuds en tant qu'entités, même s'ils n'ont aucun tag significatif.
 
 ```csharp
 public bool ReportAllNodes { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [OsmXmlOptions](../)
-* espace de noms [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

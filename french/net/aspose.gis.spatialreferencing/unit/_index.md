@@ -1,9 +1,9 @@
 ---
-title: Class Unit
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.SpatialReferencing.Unit classe. Représente lunité de mesure.
+title: "Classe Unit"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.SpatialReferencing.Unit class. Représente l'unité de mesure"
 type: docs
-weight: 2290
+weight: 4740
 url: /fr/net/aspose.gis.spatialreferencing/unit/
 ---
 ## Unit class
@@ -16,34 +16,34 @@ public class Unit : IdentifiableObject
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Unit](unit/)(string, double, Identifier) | Créer une nouvelle instance. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | Obtenez l'unité qui représente les degrés. |
-| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | Get Unit qui représente les mètres. |
-| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | Obtenez l'unité qui représente les radians. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Si cet identifiant d'objet est un identifiant EPSG - retourne son code. Sinon - renvoie -1. |
-| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | Facteur en mètre, s'il s'agit d'une unité de longueur, facteur en radian, s'il s'agit d'une unité d'angle. |
+| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | Obtient l'Unité qui représente les degrés. |
+| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | Obtient l'Unité qui représente les mètres. |
+| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | Obtient l'Unité qui représente les radians. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Si l'identifiant de cet objet est un identifiant EPSG, renvoyez son code. Sinon, renvoyez -1. |
+| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | Facteur vers le mètre, si c'est une unité de longueur, facteur vers le radian, si c'est une unité d'angle. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identifiant de cet objet identifiable. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Nom de cet objet. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | Convertit l'argument en unité, décrit par cette instance. |
-| [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | Convertit l'argument de l'unité, décrite par cette instance, en radians ou en mètres. |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Retourne une chaîne qui représente l'objet actuel. |
+| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | Convertit l'argument en unité, décrite par cette instance. |
+| [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | Convertit l'argument depuis l'unité, décrite par cette instance, vers les radians ou les mètres. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Renvoie une chaîne qui représente l'objet actuel. |
 
-### Voir également
+### Voir aussi
 
 * class [IdentifiableObject](../identifiableobject/)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

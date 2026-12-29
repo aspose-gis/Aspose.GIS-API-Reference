@@ -1,7 +1,7 @@
 ---
-title: OsmXmlDriver.CanCreateLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: OsmXmlDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles.
+title: "OsmXmlDriver.CanCreateLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété OsmXmlDriver. Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.osmxml/osmxmldriver/cancreatelayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des couches vectorielles.
 public override bool CanCreateLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut créer des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [OsmXmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

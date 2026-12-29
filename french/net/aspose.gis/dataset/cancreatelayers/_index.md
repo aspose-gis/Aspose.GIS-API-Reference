@@ -1,7 +1,7 @@
 ---
-title: Dataset.CanCreateLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Dataset propriété. Obtient une valeur indiquant si ce jeu de données peut créer des couches vectorielles.
+title: "Dataset.CanCreateLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Dataset. Obtient une valeur indiquant si ce dataset peut créer des couches vectorielles"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis/dataset/cancreatelayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce jeu de données peut créer des couches vecto
 public virtual bool CanCreateLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce jeu de données peut créer des couches vectorielles ; sinon,`false` .
+`true`, si ce dataset peut créer des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

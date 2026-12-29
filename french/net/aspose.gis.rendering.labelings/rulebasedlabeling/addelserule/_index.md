@@ -1,20 +1,20 @@
 ---
-title: RuleBasedLabeling.AddElseRule
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RuleBasedLabeling méthode. Ajoute un étiquetage qui sera appliqué aux fonctionnalités qui ne correspondent à aucune règle de filtrage.
+title: "RuleBasedLabeling.AddElseRule"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RuleBasedLabeling. Ajoute un étiquetage qui sera appliqué aux entités qui ne correspondent à aucune règle de filtrage"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/
 ---
 ## RuleBasedLabeling.AddElseRule method
 
-Ajoute un étiquetage qui sera appliqué aux fonctionnalités qui ne correspondent à aucune règle de filtrage.
+Ajoute un étiquetage qui sera appliqué aux entités qui ne correspondent à aucune règle de filtrage.
 
 ```csharp
 public void AddElseRule(Labeling labeling)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | labeling | Labeling | Un étiquetage. |
 
@@ -22,13 +22,13 @@ public void AddElseRule(Labeling labeling)
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Png
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Png lespace de noms fournit des classes pour travailler avec le format PNG.
+title: "Aspose.Gis.Rendering.Formats.Png"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Formats.Png fournit des classes pour travailler avec le format PNG"
 type: docs
-weight: 320
+weight: 700
 url: /fr/net/aspose.gis.rendering.formats.png/
 ---
-`Aspose.Gis.Formats.Png` l'espace de noms fournit des classes pour travailler avec le format PNG.
+`Aspose.Gis.Formats.Png` namespace fournit des classes pour travailler avec le format PNG.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [PngRenderer](./pngrenderer/) | A[`Renderer`](../aspose.gis.rendering/renderer/) qui rend[`Map`](../aspose.gis.rendering/map/) dans le fichier PNG. |
+| [PngRenderer](./pngrenderer/) | Un [`Renderer`](../aspose.gis.rendering/renderer/) qui rend [`Map`](../aspose.gis.rendering/map/) dans un fichier PNG. |
 
 

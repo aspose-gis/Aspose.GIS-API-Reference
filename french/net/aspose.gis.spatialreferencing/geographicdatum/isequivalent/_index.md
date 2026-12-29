@@ -1,56 +1,56 @@
 ---
-title: GeographicDatum.IsEquivalent
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeographicDatum méthode. Détermine si deux datums sont équivalents. Les mêmes coordonnées de datums équivalents correspondent au même endroit sur Terre. Certains paramètres de datums équivalents peuvent être différents par exempleName .
+title: "GeographicDatum.IsEquivalent"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeographicDatum. Détermine si deux datums sont équivalents. Les mêmes coordonnées des datums équivalents correspondent au même endroit sur Terre. Certains paramètres des datums équivalents peuvent être différents, par exemple Name"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.spatialreferencing/geographicdatum/isequivalent/
 ---
 ## IsEquivalent(GeographicDatum, GeographicDatum)
 
-Détermine si deux datums sont équivalents. Les mêmes coordonnées de datums équivalents correspondent au même endroit sur Terre. Certains paramètres de datums équivalents peuvent être différents, par exemple[`Name`](../../identifiableobject/name/) .
+Détermine si deux datums sont équivalents. Les mêmes coordonnées des datums équivalents correspondent au même endroit sur Terre. Certains paramètres des datums équivalents peuvent être différents, par exemple [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| datum1 | GeographicDatum | Première donnée. |
-| datum2 | GeographicDatum | Deuxième donnée. |
+| datum1 | GeographicDatum | Premier datum. |
+| datum2 | GeographicDatum | Deuxième datum. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si deux données sont équivalentes.
+bool valeur, indiquant si deux datums sont équivalents.
 
-### Voir également
+### Voir aussi
 
 * class [GeographicDatum](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(GeographicDatum)
 
-Détermine si deux datums sont équivalents. Les mêmes coordonnées de datums équivalents correspondent au même endroit sur Terre. Certains paramètres de datums équivalents peuvent être différents, par exemple[`Name`](../../identifiableobject/name/) .
+Détermine si deux datums sont équivalents. Les mêmes coordonnées des datums équivalents correspondent au même endroit sur Terre. Certains paramètres des datums équivalents peuvent être différents, par exemple [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public bool IsEquivalent(GeographicDatum other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | GeographicDatum | Autre donnée. |
+| autre | GeographicDatum | Autre datum. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si deux données sont équivalentes.
+bool valeur, indiquant si deux datums sont équivalents.
 
-### Voir également
+### Voir aussi
 
 * class [GeographicDatum](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: NumericFormat.RoundTrip
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: NumericFormat propriété. Convertit et tente de sassurer quune valeur numérique qui est convertie en une chaîne est analysée de nouveau dans la même valeur numérique.
+title: "NumericFormat.RoundTrip"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété NumericFormat. Convertit et tente de garantir qu'une valeur numérique convertie en chaîne soit à nouveau analysée en la même valeur numérique"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-Convertit et tente de s'assurer qu'une valeur numérique qui est convertie en une chaîne est analysée de nouveau dans la même valeur numérique.
+Convertit et tente de garantir qu'une valeur numérique convertie en chaîne soit à nouveau analysée en la même valeur numérique.
 
 ```csharp
 public static NumericFormat RoundTrip { get; }
 ```
 
-### Remarques
+## Remarques
 
-Le code interne génère des chaînes de nombres pour WKT via :ordinate.ToString("R", CultureInfo.InvariantCulture) decision.
+En interne, le code génère des chaînes numériques pour le WKT via : coordinate.ToString("R", CultureInfo.InvariantCulture) décision.
 
-### Voir également
+### Voir aussi
 
 * class [NumericFormat](../)
-* espace de noms [Aspose.Gis](../../numericformat/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

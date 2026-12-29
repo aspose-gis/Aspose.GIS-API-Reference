@@ -1,7 +1,7 @@
 ---
-title: GpxDriver.CanCreateDatasets
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GpxDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
+title: "GpxDriver.CanCreateDatasets"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "GpxDriver propriété. Obtient une valeur indiquant si ce pilote peut créer des ensembles de données"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.gpx/gpxdriver/cancreatedatasets/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut créer des ensembles de données.
 public override bool CanCreateDatasets { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut créer des ensembles de données ; sinon,`false` .
+`true`, si ce pilote peut créer des ensembles de données ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [GpxDriver](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

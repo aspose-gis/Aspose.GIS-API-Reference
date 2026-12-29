@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Scale
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BursaWolfParameters propriété. Échelle en parties par million.
+title: "BursaWolfParameters.Scale"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété BursaWolfParameters. Scale en parties par million"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
@@ -14,10 +14,10 @@ url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
 public double Scale { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BursaWolfParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

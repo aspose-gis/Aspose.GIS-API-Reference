@@ -1,7 +1,7 @@
 ---
-title: Curve.StartPoint
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Curve propriété. Renvoie une copie du point de départ de la courbe.
+title: "Curve.StartPoint"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Curve. Retourne une copie du point de départ de la courbe."
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.geometries/curve/startpoint/
@@ -20,11 +20,11 @@ public abstract IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | La géométrie est vide. |
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* espace de noms [Aspose.Gis.Geometries](../../curve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

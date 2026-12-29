@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.MapLayer classe. UNMapLayer est une classe de base pour les calques à lintérieur duMap.
+title: "Classe MapLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.MapLayer. Un MapLayer est une classe de base pour les couches à l'intérieur de la Carte"
 type: docs
-weight: 1730
+weight: 4180
 url: /fr/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-UN`MapLayer` est une classe de base pour les calques à l'intérieur du[`Map`](../map/).
+Un `MapLayer` est une classe de base pour les couches à l'intérieur du [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -16,19 +16,19 @@ public abstract class MapLayer : IDisposable
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opacité du calque. |
+| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opacité de la couche. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Dispose des ressources. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Libère les ressources. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

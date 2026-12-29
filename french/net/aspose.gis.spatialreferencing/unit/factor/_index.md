@@ -1,23 +1,23 @@
 ---
-title: Unit.Factor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Unit propriété. Facteur en mètre sil sagit dune unité de longueur facteur en radian sil sagit dune unité dangle.
+title: "Unit.Factor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Unit. Facteur vers le mètre si c'est une unité de longueur, facteur vers le radian si c'est une unité d'angle"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.spatialreferencing/unit/factor/
 ---
 ## Unit.Factor property
 
-Facteur en mètre, s'il s'agit d'une unité de longueur, facteur en radian, s'il s'agit d'une unité d'angle.
+Facteur vers le mètre, si c'est une unité de longueur, facteur vers le radian, si c'est une unité d'angle.
 
 ```csharp
 public double Factor { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Unit](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../unit/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

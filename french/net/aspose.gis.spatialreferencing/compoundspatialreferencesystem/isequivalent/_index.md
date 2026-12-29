@@ -1,32 +1,32 @@
 ---
-title: CompoundSpatialReferenceSystem.IsEquivalent
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CompoundSpatialReferenceSystem méthode. Détecte si ce SRS est équivalent à un autre SRS. .
+title: "CompoundSpatialReferenceSystem.IsEquivalent"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode CompoundSpatialReferenceSystem. Détecte si ce SRS est équivalent à un autre SRS."
 type: docs
 weight: 150
 url: /fr/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/isequivalent/
 ---
 ## CompoundSpatialReferenceSystem.IsEquivalent method
 
-Détecte si ce SRS est équivalent à un autre SRS. .
+Détecte si ce SRS est équivalent à un autre SRS.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Autre SRS. |
+| autre | SpatialReferenceSystem | Autre SRS. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si ce SRS est équivalent à un autre SRS.
+Valeur booléenne, indiquant si ce SRS est équivalent à un autre SRS.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

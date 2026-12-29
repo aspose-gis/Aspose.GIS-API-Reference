@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiCurve méthode. Clone cette instance.
+title: "MultiCurve.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode MultiCurve. Clone cette instance"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.geometries/multicurve/clone/
@@ -14,15 +14,15 @@ Clone cette instance.
 public override Geometry Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le clone de cette instance
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * class [MultiCurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../multicurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

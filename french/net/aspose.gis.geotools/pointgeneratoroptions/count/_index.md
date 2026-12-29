@@ -1,7 +1,7 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PointGeneratorOptions propriété. Nombre de points à créer.
+title: "PointGeneratorOptions.Count"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété PointGeneratorOptions. Nombre de points à créer"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geotools/pointgeneratoroptions/count/
@@ -14,10 +14,10 @@ Nombre de points à créer.
 public int Count { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PointGeneratorOptions](../)
-* espace de noms [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

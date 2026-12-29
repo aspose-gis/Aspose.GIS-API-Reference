@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Metered méthode. Obtient la taille du fichier de consommation
+title: "Metered.GetConsumptionQuantity"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Metered method. Obtient la taille du fichier de consommation"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/metered/getconsumptionquantity/
@@ -14,14 +14,14 @@ Obtient la taille du fichier de consommation
 public static decimal GetConsumptionQuantity()
 ```
 
-### Return_Value
+### Valeur de retour
 
-quantité consommée
+quantité de consommation
 
-### Voir également
+### Voir aussi
 
 * class [Metered](../)
-* espace de noms [Aspose.Gis](../../metered/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

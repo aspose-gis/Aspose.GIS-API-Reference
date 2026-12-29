@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeometryCollection méthode. Clone cette instance.
+title: "GeometryCollection.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeometryCollection. Clone cette instance"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis.geometries/geometrycollection/clone/
@@ -14,15 +14,15 @@ Clone cette instance.
 public override Geometry Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le clone de cette instance
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * class [GeometryCollection](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometrycollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

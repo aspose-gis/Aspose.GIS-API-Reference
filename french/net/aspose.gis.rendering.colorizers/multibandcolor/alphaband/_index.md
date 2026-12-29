@@ -1,24 +1,24 @@
 ---
-title: MultiBandColor.AlphaBand
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiBandColor propriété. Spécifie le composant alpha pour notre raster.
+title: "MultiBandColor.AlphaBand"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MultiBandColor. Spécifie le composant alpha de notre raster"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.rendering.colorizers/multibandcolor/alphaband/
 ---
 ## MultiBandColor.AlphaBand property
 
-Spécifie le composant alpha pour notre raster.
+Spécifie le composant alpha de notre raster.
 
 ```csharp
 public BandColor AlphaBand { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

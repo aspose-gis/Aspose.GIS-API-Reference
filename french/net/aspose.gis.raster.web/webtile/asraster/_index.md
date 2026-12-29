@@ -1,28 +1,28 @@
 ---
-title: WebTile.AsRaster
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: WebTile méthode. Présente le contenu des tuiles sous la forme dune couche raster.
+title: "WebTile.AsRaster"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode WebTile. Présente le contenu de la tuile sous forme d'une couche Raster"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.raster.web/webtile/asraster/
 ---
 ## WebTile.AsRaster method
 
-Présente le contenu des tuiles sous la forme d'une couche raster.
+Présente le contenu de la tuile sous forme d'une couche raster.
 
 ```csharp
 public abstract RasterLayer AsRaster()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Le raster.
+Le Raster.
 
-### Voir également
+### Voir aussi
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [WebTile](../)
-* espace de noms [Aspose.Gis.Raster.Web](../../webtile/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

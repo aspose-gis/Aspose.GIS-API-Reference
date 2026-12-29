@@ -1,14 +1,14 @@
 ---
-title: Class WebTile
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster.Web.WebTile classe. Modèle de mosaïque Web abstrait.
+title: "Classe WebTile"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Raster.Web.WebTile. Modèle abstrait de tuile web"
 type: docs
-weight: 1440
+weight: 3880
 url: /fr/net/aspose.gis.raster.web/webtile/
 ---
 ## WebTile class
 
-Modèle de mosaïque Web abstrait.
+Modèle de tuile web abstrait.
 
 ```csharp
 public abstract class WebTile
@@ -16,22 +16,22 @@ public abstract class WebTile
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | La colonne X d'une tuile. |
 | abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | La ligne Y d'une tuile. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Présente le contenu de la vignette sous la forme d'une URL ou d'un chemin vers un fichier. |
-| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Présente le contenu des tuiles sous la forme d'une couche raster. |
-| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Présente une étendue spatiale de cette couche. |
+| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Présente le contenu de la tuile sous forme d'URL ou de chemin vers un fichier. |
+| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Présente le contenu de la tuile sous forme d'une couche raster. |
+| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Présente l'étendue spatiale de cette couche. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

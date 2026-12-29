@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.FillColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleMarker propriété. Spécifie la couleur et la transparence du remplissage.
+title: "SimpleMarker.FillColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleMarker. Spécifie la couleur et la transparence pour le remplissage"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.rendering.symbolizers/simplemarker/fillcolor/
@@ -14,10 +14,10 @@ Spécifie la couleur et la transparence du remplissage.
 public Color FillColor { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [SimpleMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

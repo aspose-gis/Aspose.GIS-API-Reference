@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinAttributeName
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: JoinOptions propriété. Spécifie un nom dattribut de la couche jointe dont la valeur sera utilisée dansConditionComparer.
+title: "JoinOptions.JoinAttributeName"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété JoinOptions. Spécifie le nom d'un attribut de la couche jointe dont la valeur sera utilisée dans ConditionComparer"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.relationship.joins/joinoptions/joinattributename/
 ---
 ## JoinOptions.JoinAttributeName property
 
-Spécifie un nom d'attribut de la couche jointe dont la valeur sera utilisée dans[`ConditionComparer`](../conditioncomparer/).
+Spécifie le nom d'un attribut de la couche jointe dont la valeur sera utilisée dans [`ConditionComparer`](../conditioncomparer/).
 
 ```csharp
 public string JoinAttributeName { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [JoinOptions](../)
-* espace de noms [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

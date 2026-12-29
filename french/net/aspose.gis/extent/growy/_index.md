@@ -1,7 +1,7 @@
 ---
-title: Extent.GrowY
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Agrandit cette étendue le long de laxe Y afin quelle inclue la valeur spécifiée.
+title: "Extent.GrowY"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Étend cette étendue le long de l'axe Y afin qu'elle inclue la valeur spécifiée"
 type: docs
 weight: 180
 url: /fr/net/aspose.gis/extent/growy/
@@ -14,14 +14,14 @@ Agrandit cette étendue le long de l'axe Y afin qu'elle inclue la valeur spécif
 public void GrowY(double value)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| value | Double | Valeur à inclure. |
+| valeur | Double | Valeur à inclure. |
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

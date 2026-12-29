@@ -1,9 +1,9 @@
 ---
-title: Geometry.Within
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Détermine si cette géométrie se trouve dans une étendue spécifiée.
+title: "Geometry.Within"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Détermine si cette géométrie se trouve à l'intérieur d'une étendue spécifiée"
 type: docs
-weight: 440
+weight: 450
 url: /fr/net/aspose.gis.geometries/geometry/within/
 ---
 ## Within(Extent) {#within}
@@ -14,27 +14,27 @@ Détermine si cette géométrie se trouve dans une étendue spécifiée.
 public bool Within(Extent extent)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| extent | Extent | L'ampleur. |
+| étendue | Étendue | L'étendue. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si cette géométrie est dans l'étendue ;`false` sinon.
+`true` si cette géométrie est à l'intérieur de l'étendue ; `false` sinon.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * method [Contains](../../../aspose.gis/extent/contains/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -46,37 +46,39 @@ Détermine si cette géométrie se trouve dans une géométrie spécifiée.
 public bool Within(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie. |
+| autre | IGeometry | Une géométrie. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si cette géométrie est "spatialement à l'intérieur" d'une autre géométrie.`false` sinon.
+`true` si cette géométrie est « spatialement à l'intérieur » d'une autre géométrie. `false` sinon.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries n'est pas équivalent. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Remarques
+## Remarques
 
-Cette méthode teste si une géométrie est dans une autre en termes de matrice d'intersection DE-9IM. Une géométrie est dans une autre, si une autre géométrie contient tous les points de la géométrie et que les intérieurs geometries se croisent. Cette méthode équivaut à : Voir OpenGIS Simple Features Specification pour plus de détails sur DE-9IM et la relation "spatialement à l'intérieur".
+Cette méthode teste si une géométrie est à l'intérieur d'une autre selon la matrice d'intersection DE-9IM. Une géométrie est à l'intérieur d'une autre si cette dernière contient chaque point de la première et que les intérieurs des géométries s'intersectent. Cette méthode est équivalente à :
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
 
-### Voir également
+Voir la spécification OpenGIS Simple Features pour plus de détails sur DE-9IM et la relation « spatially within ».
+
+### Voir aussi
 
 * method [SpatiallyContains](../../igeometry/spatiallycontains/)
 * method [CoveredBy](../../igeometry/coveredby/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

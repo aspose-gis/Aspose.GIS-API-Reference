@@ -1,9 +1,9 @@
 ---
-title: Class GeoTiffDriver
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.GeoTiff.GeoTiffDriver classe. Un pilote pour le raster Geo TIFF.
+title: "Classe GeoTiffDriver"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Formats.GeoTiff.GeoTiffDriver classe. Un pilote pour le raster Geo TIFF"
 type: docs
-weight: 320
+weight: 1930
 url: /fr/net/aspose.gis.formats.geotiff/geotiffdriver/
 ---
 ## GeoTiffDriver class
@@ -16,25 +16,25 @@ public class GeoTiffDriver : RasterDriver
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | Obtient une valeur indiquant si ce pilote peut ouvrir des couches raster. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(AbstractPath) | Ouvre le calque pour la lecture. |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | Ouvre le calque pour la lecture. |
-| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_1)(AbstractPath, GeoTiffOptions) | Ouvre un calque pour la lecture. |
-| override [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | Ouvre le calque pour la lecture. |
-| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_4)(string, GeoTiffOptions) | Ouvre un calque pour la lecture. |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | Ouvre le calque pour la lecture. |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(AbstractPath) | Ouvre la couche en lecture. |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | Ouvre la couche en lecture. |
+| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_1)(AbstractPath, GeoTiffOptions) | Ouvre une couche en lecture. |
+| override [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | Ouvre la couche en lecture. |
+| [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_4)(string, GeoTiffOptions) | Ouvre une couche en lecture. |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | Ouvre la couche en lecture. |
 
-### Voir également
+### Voir aussi
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* espace de noms [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
+* assembly [Aspose.GIS](../../)
 
 

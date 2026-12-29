@@ -1,31 +1,31 @@
 ---
-title: Measurement.Inches
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Measurement méthode. Renvoie une nouvelle instance deLa mesure qui représente la longueur en pouces.
+title: "Measurement.Inches"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Measurement. Retourne une nouvelle instance de Measurement qui représente une longueur en pouces"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.rendering/measurement/inches/
 ---
 ## Measurement.Inches method
 
-Renvoie une nouvelle instance de`La mesure` qui représente la longueur en pouces.
+Renvoie une nouvelle instance de `Measurement` qui représente la longueur en pouces.
 
 ```csharp
 public static Measurement Inches(double value)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| value | Double | Nombre de pouces. |
+| valeur | Double | Nombre de pouces. |
 
-### Return_Value
+### Valeur de retour
 
-Nouvelle instance de`La mesure` classe.
+Nouvelle instance de la classe `Measurement`.
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../)
-* espace de noms [Aspose.Gis.Rendering](../../measurement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

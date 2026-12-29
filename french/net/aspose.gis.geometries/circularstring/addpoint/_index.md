@@ -1,7 +1,7 @@
 ---
-title: CircularString.AddPoint
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CircularString méthode. Ajoute un point à la fin de la chaîne circulaire.
+title: "CircularString.AddPoint"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode CircularString. Ajoute un point à la fin de la chaîne circulaire"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.geometries/circularstring/addpoint/
@@ -14,7 +14,7 @@ Ajoute un point à la fin de la chaîne circulaire.
 public void AddPoint(IPoint point)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | point | IPoint | Le point à ajouter. |
 
@@ -22,16 +22,16 @@ public void AddPoint(IPoint point)
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | L'argument est vide (son[`IsEmpty`](../../igeometry/isempty/) est`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de cette géométrie et[`SpatialReferenceSystem`](../spatialreferencesystem/) d'argument ne sont pas tous les deux`null` et ne sont pas égaux l'un à l'autre. |
+| ArgumentNullException | L’argument est `null`. |
+| ArgumentException | L’argument est vide (son [`IsEmpty`](../../igeometry/isempty/) est `true`). |
+| ArgumentException | `[SpatialReferenceSystem](../../igeometry/spatialreferencesystem/) de cette géométrie et [SpatialReferenceSystem](../spatialreferencesystem/) de l'argument ne sont pas `null` et ne sont pas égaux l'un à l'autre. |
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,16 +43,16 @@ Ajoute un point à la fin de la chaîne circulaire.
 public void AddPoint(double x, double y)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| x | Double | La valeur de la coordonnée X. |
-| y | Double | La valeur de la coordonnée Y. |
+| x | Double | La valeur pour la coordonnée X. |
+| y | Double | La valeur pour la coordonnée Y. |
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -64,17 +64,17 @@ Ajoute un point à la fin de la chaîne circulaire.
 public void AddPoint(double x, double y, double z)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| x | Double | La valeur de la coordonnée X. |
-| y | Double | La valeur de la coordonnée Y. |
-| z | Double | La valeur de la coordonnée Z. |
+| x | Double | La valeur pour la coordonnée X. |
+| y | Double | La valeur pour la coordonnée Y. |
+| z | Double | La valeur pour la coordonnée Z. |
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -86,17 +86,17 @@ Ajoute un point à la fin de la chaîne circulaire.
 public void AddPoint(double x, double y, double z, double m)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| x | Double | La valeur de la coordonnée X. |
-| y | Double | La valeur de la coordonnée Y. |
-| z | Double | La valeur de la coordonnée Z. |
-| m | Double | La valeur de la coordonnée M. |
+| x | Double | La valeur pour la coordonnée X. |
+| y | Double | La valeur pour la coordonnée Y. |
+| z | Double | La valeur pour la coordonnée Z. |
+| m | Double | La valeur pour la coordonnée M. |
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

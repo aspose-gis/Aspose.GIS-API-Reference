@@ -1,23 +1,23 @@
 ---
-title: PrimeMeridian.Longitude
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PrimeMeridian propriété. Distance du méridien de Greenwich au premier méridien en degrés.
+title: "PrimeMeridian.Longitude"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété PrimeMeridian. Distance du méridien de Greenwich au méridien principal en degrés"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.spatialreferencing/primemeridian/longitude/
 ---
 ## PrimeMeridian.Longitude property
 
-Distance du méridien de Greenwich au premier méridien en degrés.
+Distance du méridien de Greenwich au méridien principal en degrés.
 
 ```csharp
 public double Longitude { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PrimeMeridian](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

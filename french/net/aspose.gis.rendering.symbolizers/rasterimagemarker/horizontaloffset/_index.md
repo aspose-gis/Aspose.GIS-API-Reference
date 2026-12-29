@@ -1,24 +1,24 @@
 ---
-title: RasterImageMarker.HorizontalOffset
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterImageMarker propriété. Spécifie le décalage horizontal entre un emplacement de point et le point dancrage de la forme.
+title: "RasterImageMarker.HorizontalOffset"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterImageMarker. Spécifie le décalage horizontal d'un emplacement de point vers le point d'ancrage de la forme."
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/
 ---
 ## RasterImageMarker.HorizontalOffset property
 
-Spécifie le décalage horizontal entre un emplacement de point et le point d'ancrage de la forme.
+Spécifie le décalage horizontal d'un emplacement de point vers le point d'ancrage de la forme.
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

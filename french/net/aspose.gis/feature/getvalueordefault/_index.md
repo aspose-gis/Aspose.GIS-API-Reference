@@ -1,25 +1,25 @@
 ---
-title: Feature.GetValueOrDefault
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Feature méthode. Obtient la valeur dun attribut ouDefaultValue si la valeur nest pas définie ounul .
+title: "Feature.GetValueOrDefault"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Feature. Obtient la valeur d'un attribut ou DefaultValue si la valeur n'est pas définie ou est null"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis/feature/getvalueordefault/
 ---
 ## GetValueOrDefault&lt;T&gt;(string) {#getvalueordefault_1}
 
-Obtient la valeur d'un attribut, ou[`DefaultValue`](../../featureattribute/defaultvalue/) si la valeur n'est pas définie ou`nul` .
+Obtient la valeur d'un attribut, ou [`DefaultValue`](../../featureattribute/defaultvalue/) si la valeur n'est pas définie ou `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName)
 ```
 
-| Paramètre | La description |
+| Paramètre | Description |
 | --- | --- |
 | T | Type souhaité pour la valeur. |
 | attributeName | Nom de l'attribut. |
 
-### Return_Value
+### Valeur de retour
 
 Valeur de l'attribut.
 
@@ -27,41 +27,41 @@ Valeur de l'attribut.
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le nom de l'attribut est`null`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 | ArgumentException | L'attribut portant ce nom n'existe pas dans cette couche. |
 | InvalidOperationException | L'attribut n'est pas verrouillé. |
-| InvalidOperationException | La valeur de cet attribut n'est pas définie pour cette fonctionnalité. |
-| InvalidCastException | Le type demandé n'implémente pasIConvertible. |
-| InvalidCastException | La valeur de l'attribut est`null`, mais le type demandé est un type valeur. |
-| FormatException | La conversion a échoué car la valeur est dans un format incorrect. |
-| OverflowException | La conversion a échoué en raison d'un débordement. |
+| InvalidOperationException | La valeur de cet attribut n'est pas définie pour cette feature. |
+| InvalidCastException | Le type demandé n'implémente pas IConvertible. |
+| InvalidCastException | La valeur de l'attribut est `null`, mais le type demandé est un type valeur. |
+| FormatException | Échec de la conversion car la valeur est dans un format incorrect. |
+| OverflowException | Échec de la conversion en raison d'un dépassement. |
 
-### Remarques
+## Remarques
 
-Cette méthode convertit automatiquement la valeur dans le type demandé dans le paramètre de type générique.
+Cette méthode convertit automatiquement la valeur au type demandé dans le paramètre de type générique.
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../)
-* espace de noms [Aspose.Gis](../../feature/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault(string, object) {#getvalueordefault}
 
-Obtient la valeur d'un attribut, ou[`DefaultValue`](../../featureattribute/defaultvalue/) si la valeur n'est pas définie ou`nul` .
+Obtient la valeur d'un attribut, ou [`DefaultValue`](../../featureattribute/defaultvalue/) si la valeur n'est pas définie ou `null`.
 
 ```csharp
 public object GetValueOrDefault(string attributeName, object defaultValue = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | attributeName | String | Nom de l'attribut. |
-| defaultValue | Object | La valeur à renvoyer si la valeur de l'attribut est manquante. La valeur par défaut est`null` . |
+| defaultValue | Objet | La valeur à retourner si la valeur de l'attribut est manquante. La valeur par défaut est `null`. |
 
-### Return_Value
+### Valeur de retour
 
 Valeur de l'attribut.
 
@@ -69,34 +69,34 @@ Valeur de l'attribut.
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le nom de l'attribut est`null`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 | ArgumentException | L'attribut portant ce nom n'existe pas dans cette couche. |
 | InvalidOperationException | L'attribut n'est pas verrouillé. |
-| InvalidOperationException | La valeur de cet attribut n'est pas définie pour cette fonctionnalité. |
+| InvalidOperationException | La valeur de cet attribut n'est pas définie pour cette feature. |
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../)
-* espace de noms [Aspose.Gis](../../feature/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault&lt;T&gt;(string, object) {#getvalueordefault_2}
 
-Obtient la valeur d'un attribut, ou[`DefaultValue`](../../featureattribute/defaultvalue/) si la valeur n'est pas définie ou`nul` .
+Obtient la valeur d'un attribut, ou [`DefaultValue`](../../featureattribute/defaultvalue/) si la valeur n'est pas définie ou `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 ```
 
-| Paramètre | La description |
+| Paramètre | Description |
 | --- | --- |
 | T | Type souhaité pour la valeur. |
 | attributeName | Nom de l'attribut. |
-| defaultValue | La valeur à renvoyer si la valeur de l'attribut est manquante. |
+| defaultValue | La valeur à retourner si la valeur de l'attribut est manquante. |
 
-### Return_Value
+### Valeur de retour
 
 Valeur de l'attribut.
 
@@ -104,23 +104,23 @@ Valeur de l'attribut.
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le nom de l'attribut est`null`. |
+| ArgumentNullException | Le nom de l'attribut est `null`. |
 | ArgumentException | L'attribut portant ce nom n'existe pas dans cette couche. |
 | InvalidOperationException | L'attribut n'est pas verrouillé. |
-| InvalidOperationException | La valeur de cet attribut n'est pas définie pour cette fonctionnalité. |
-| InvalidCastException | Le type demandé n'implémente pasIConvertible. |
-| InvalidCastException | La valeur de l'attribut est`null`, mais le type demandé est un type valeur. |
-| FormatException | La conversion a échoué car la valeur est dans un format incorrect. |
-| OverflowException | La conversion a échoué en raison d'un débordement. |
+| InvalidOperationException | La valeur de cet attribut n'est pas définie pour cette feature. |
+| InvalidCastException | Le type demandé n'implémente pas IConvertible. |
+| InvalidCastException | La valeur de l'attribut est `null`, mais le type demandé est un type valeur. |
+| FormatException | Échec de la conversion car la valeur est dans un format incorrect. |
+| OverflowException | Échec de la conversion en raison d'un dépassement. |
 
-### Remarques
+## Remarques
 
-Cette méthode convertit automatiquement la valeur dans le type demandé dans le paramètre de type générique.
+Cette méthode convertit automatiquement la valeur au type demandé dans le paramètre de type générique.
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../)
-* espace de noms [Aspose.Gis](../../feature/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

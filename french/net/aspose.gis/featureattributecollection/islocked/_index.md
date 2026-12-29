@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.IsLocked
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttributeCollection propriété. Obtient une valeur indiquant si cette collection dattributs est verrouillée.
+title: "FeatureAttributeCollection.IsLocked"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "FeatureAttributeCollection propriété. Obtient une valeur indiquant si cette collection d'attributs est verrouillée"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/featureattributecollection/islocked/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette collection d'attributs est verrouillée.
 public bool IsLocked { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette collection d'attributs est verrouillée ; sinon,`false` .
+`true` si cette collection d'attributs est verrouillée ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttributeCollection](../)
-* espace de noms [Aspose.Gis](../../featureattributecollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

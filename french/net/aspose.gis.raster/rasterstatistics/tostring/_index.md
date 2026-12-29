@@ -1,27 +1,27 @@
 ---
-title: RasterStatistics.ToString
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterStatistics méthode. Retourne une chaîne qui représente lobjet actuel.
+title: "RasterStatistics.ToString"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode RasterStatistics. Retourne une chaîne qui représente l'objet actuel."
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.raster/rasterstatistics/tostring/
 ---
 ## RasterStatistics.ToString method
 
-Retourne une chaîne qui représente l'objet actuel.
+Renvoie une chaîne qui représente l'objet actuel.
 
 ```csharp
 public override string ToString()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une chaîne qui représente l'objet actuel.
 
-### Voir également
+### Voir aussi
 
 * class [RasterStatistics](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterstatistics/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

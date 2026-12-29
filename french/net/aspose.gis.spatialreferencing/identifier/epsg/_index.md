@@ -1,31 +1,31 @@
 ---
-title: Identifier.Epsg
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Identifier méthode. Crée un nouvel identifiant qui représente lidentifiant EPSG avec le codeepsgCode .
+title: "Identifier.Epsg"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Identifier. Crée un nouvel Identifier qui représente un identifiant EPSG avec le code epsgCode"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.spatialreferencing/identifier/epsg/
 ---
 ## Identifier.Epsg method
 
-Crée un nouvel identifiant qui représente l'identifiant EPSG avec le code*epsgCode* .
+Crée un nouvel Identifier qui représente l'identifiant EPSG avec le code *epsgCode*.
 
 ```csharp
 public static Identifier Epsg(int epsgCode)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| epsgCode | Int32 | Code Epsg. |
+| epsgCode | Int32 | Code EPSG. |
 
-### Return_Value
+### Valeur de retour
 
-Nouvel identifiant avec[`AuthorityName`](../authorityname/) "EPSG" et[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode* . Si*epsgCode* est inférieur à 0 - retour`null` ;
+Nouvel identifiant avec [`AuthorityName`](../authorityname/) "EPSG" et [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode*. Si *epsgCode* est inférieur à 0 - renvoie `null`;
 
-### Voir également
+### Voir aussi
 
 * class [Identifier](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../identifier/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

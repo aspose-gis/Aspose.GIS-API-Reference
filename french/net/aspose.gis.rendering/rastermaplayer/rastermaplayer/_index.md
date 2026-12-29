@@ -1,7 +1,7 @@
 ---
-title: RasterMapLayer.RasterMapLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterMapLayer constructeur. Crée une nouvelle instance.
+title: "RasterMapLayer.RasterMapLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur RasterMapLayer. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering/rastermaplayer/rastermaplayer/
@@ -14,24 +14,24 @@ Crée une nouvelle instance.
 public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| layer | RasterLayer | Couche raster. |
-| colorizer | RasterColorizer | Symboliseur à utiliser pour rendre la couche. Si`null`, le coloriseur par défaut sera utilisé. |
-| keepOpen | Boolean | `true` pour laisser le calque ouvert après le[`VectorMapLayer`](../../vectormaplayer/) l'objet est éliminé ; sinon,`false` . |
+| couche | RasterLayer | Couche raster. |
+| coloriseur | RasterColorizer | Symboliseur à utiliser pour rendre le calque. Si `null`, le coloriseur par défaut sera utilisé. |
+| keepOpen | Boolean | `true` pour laisser le calque ouvert après que l'objet [`VectorMapLayer`](../../vectormaplayer/) soit libéré ; sinon, `false`. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le calque est`null`. |
+| ArgumentNullException | Le calque est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../rastermaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

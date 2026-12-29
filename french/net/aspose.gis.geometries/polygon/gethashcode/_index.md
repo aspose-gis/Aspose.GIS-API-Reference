@@ -1,27 +1,27 @@
 ---
-title: Polygon.GetHashCode
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Polygon méthode. Sert de fonction de hachage par défaut.
+title: "Polygon.GetHashCode"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Polygon. Sert de fonction de hachage par défaut"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.geometries/polygon/gethashcode/
 ---
 ## Polygon.GetHashCode method
 
-Sert de fonction de hachage par défaut.
+Servir de fonction de hachage par défaut.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Un code de hachage pour l'objet actuel.
 
-### Voir également
+### Voir aussi
 
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

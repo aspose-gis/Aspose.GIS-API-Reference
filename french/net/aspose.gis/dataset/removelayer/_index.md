@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Dataset méthode. Supprime la couche vectorielle avec le nom spécifié.
+title: "Dataset.RemoveLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Dataset méthode. Supprime la couche vectorielle avec le nom spécifié"
 type: docs
-weight: 130
+weight: 150
 url: /fr/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
@@ -14,23 +14,23 @@ Supprime la couche vectorielle avec le nom spécifié.
 public virtual void RemoveLayer(string name)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de la couche |
+| nom | String | Nom de la couche |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | ArgumentException | Aucune couche avec le nom spécifié n'a été trouvée. |
-| NotSupportedException | La suppression de couches n'est pas prise en charge. |
-| IOException | Une erreur d'E/S s'est produite. |
-| [GisException](../../gisexception/) | Erreur lors de la suppression du calque. |
+| NotSupportedException | La suppression de couche n'est pas prise en charge. |
+| IOException | Une erreur d’E/S s’est produite. |
+| [GisException](../../gisexception/) | Erreur lors de la suppression de la couche. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

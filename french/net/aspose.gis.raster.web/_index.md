@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Raster.Web
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster.Weblespace de noms fournit des classes pour travailler avec la déformation Web.
+title: "Aspose.Gis.Raster.Web"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Raster.Web fournit des classes pour travailler avec le warping web"
 type: docs
-weight: 260
+weight: 640
 url: /fr/net/aspose.gis.raster.web/
 ---
-`Aspose.Gis.Raster.Web`l'espace de noms fournit des classes pour travailler avec la déformation Web.
+`Aspose.Gis.Raster.Web` namespace fournit des classes pour travailler avec le warping web.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [WebTile](./webtile/) | Modèle de mosaïque Web abstrait. |
-| [WebTiles](./webtiles/) | Fournit un accès aux vignettes Web. |
+| [WebTile](./webtile/) | Modèle de tuile web abstrait. |
+| [WebTiles](./webtiles/) | Fournit l'accès aux tuiles web. |
 
 

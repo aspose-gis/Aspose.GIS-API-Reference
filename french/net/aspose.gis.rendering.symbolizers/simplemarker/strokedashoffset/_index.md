@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.StrokeDashOffset
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleMarker propriété. Spécifie la distance entre le début dune ligne et le début dun motif en tirets.
+title: "SimpleMarker.StrokeDashOffset"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleMarker. Spécifie la distance du début d'une ligne au début d'un motif de tirets"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/
 ---
 ## SimpleMarker.StrokeDashOffset property
 
-Spécifie la distance entre le début d'une ligne et le début d'un motif en tirets.
+Spécifie la distance du début d'une ligne au commencement d'un motif de tirets.
 
 ```csharp
 public Measurement StrokeDashOffset { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

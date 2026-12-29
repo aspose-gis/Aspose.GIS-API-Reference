@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling méthode. Clone cette instance.
+title: "SimpleLabeling.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SimpleLabeling. Clone cette instance."
 type: docs
 weight: 150
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/clone/
@@ -14,14 +14,14 @@ Clone cette instance.
 public SimpleLabeling Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Un clone de cette instance.
 
-### Voir également
+### Voir aussi
 
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: VerticalSpatialReferenceSystem.IsEquivalent
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VerticalSpatialReferenceSystem méthode. Détecte si ce SRS est équivalent à un autre SRS. .
+title: "VerticalSpatialReferenceSystem.IsEquivalent"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VerticalSpatialReferenceSystem. Détecte si ce SRS est équivalent à un autre SRS."
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/isequivalent/
 ---
 ## VerticalSpatialReferenceSystem.IsEquivalent method
 
-Détecte si ce SRS est équivalent à un autre SRS. .
+Détecte si ce SRS est équivalent à un autre SRS.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Autre SRS. |
+| autre | SpatialReferenceSystem | Autre SRS. |
 
-### Return_Value
+### Valeur de retour
 
-valeur bool, indiquant si ce SRS est équivalent à un autre SRS.
+Valeur booléenne, indiquant si ce SRS est équivalent à un autre SRS.
 
-### Voir également
+### Voir aussi
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [VerticalSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

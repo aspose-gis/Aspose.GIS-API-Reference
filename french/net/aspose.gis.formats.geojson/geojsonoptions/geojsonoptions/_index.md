@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.GeoJsonOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoJsonOptions constructeur. Créer une nouvelle instance.
+title: "GeoJsonOptions.GeoJsonOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "GeoJsonOptions constructor. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.geojson/geojsonoptions/geojsonoptions/
@@ -14,10 +14,10 @@ Créer une nouvelle instance.
 public GeoJsonOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GeoJsonOptions](../)
-* espace de noms [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

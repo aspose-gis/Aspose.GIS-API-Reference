@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetConvexHull
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Calcule lenveloppe convexe de cette géométrie.
+title: "Geometry.GetConvexHull"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Calcule l'enveloppe convexe de cette géométrie"
 type: docs
 weight: 230
 url: /fr/net/aspose.gis.geometries/geometry/getconvexhull/
@@ -14,15 +14,15 @@ Calcule l'enveloppe convexe de cette géométrie.
 public IGeometry GetConvexHull()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Une géométrie qui représente une coque convexe de cette géométrie. Si cette géométrie n'a pas de points alors le résultat est[`Null`](../null/) . Si cette géométrie n'a qu'un seul point alors le résultat est ce point. Si cette géométrie n'a que deux points alors le résultat est[`ILineString`](../../ilinestring/) avec les points. Si cette géométrie a trois points ou plus alors le résultat est[`ILinearRing`](../../ilinearring/) qui représente une coque convexe autour de tous les points de géométries.
+Une géométrie qui représente l'enveloppe convexe de cette géométrie. Si cette géométrie n'a aucun point, le résultat est [`Null`](../null/). Si cette géométrie n'a qu'un seul point, le résultat est ce point. Si cette géométrie n'a que deux points, le résultat est [`ILineString`](../../ilinestring/) contenant les points. Si cette géométrie a trois points ou plus, le résultat est [`ILinearRing`](../../ilinearring/) qui représente une enveloppe convexe autour de tous les points des géométries.
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

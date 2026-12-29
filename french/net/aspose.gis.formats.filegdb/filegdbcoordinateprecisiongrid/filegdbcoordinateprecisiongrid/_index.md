@@ -1,23 +1,23 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileGdbCoordinatePrecisionGrid constructeur. Default_Constructor
+title: "FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "FileGdbCoordinatePrecisionGrid constructeur. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbcoordinateprecisiongrid/
 ---
 ## FileGdbCoordinatePrecisionGrid constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public FileGdbCoordinatePrecisionGrid()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* espace de noms [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: Geometry.ReplacePolygonsByLines
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Obtient les polygones représentés sous forme de lignes de cette géométrie.
+title: "Geometry.ReplacePolygonsByLines"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Obtient les polygones représentés sous forme de lignes de cette géométrie"
 type: docs
 weight: 310
 url: /fr/net/aspose.gis.geometries/geometry/replacepolygonsbylines/
 ---
 ## Geometry.ReplacePolygonsByLines method
 
-Obtient les polygones représentés sous forme de lignes de cette géométrie.
+Obtient les polygones représentés comme des lignes de cette géométrie.
 
 ```csharp
 public IGeometry ReplacePolygonsByLines()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Une géométrie qui n'a pas de géométries de polygone. Les transformations suivantes sont appliquées : Polygon s sont linéarisés (transformés enLineStrings)MultiPolygon s sont joints dansMultiLineStrings
+Une géométrie qui ne possède aucune géométrie de polygone. Les transformations suivantes sont appliquées : les polygones sont linéarisés (transformés en LineStrings) ; les MultiPolygons sont fusionnés en MultiLineStrings
 
 ### Exceptions
 
@@ -24,11 +24,11 @@ Une géométrie qui n'a pas de géométries de polygone. Les transformations sui
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

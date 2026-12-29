@@ -1,28 +1,28 @@
 ---
-title: XyzTiles.XyzTiles
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: XyzTiles constructeur. Créer une instance deXyzTiles .
+title: "XyzTiles.XyzTiles"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur XyzTiles. Crée une instance de XyzTiles"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.xyztile/xyztiles/xyztiles/
 ---
 ## XyzTiles constructor
 
-Créer une instance de[`XyzTiles`](../) .
+Créez une instance de [`XyzTiles`](../).
 
 ```csharp
 public XyzTiles(XyzConnection connection)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| connection | XyzConnection | Une connexion contenant des options Web. |
+| connexion | XyzConnection | Une connexion contenant des options web. |
 
-### Voir également
+### Voir aussi
 
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTiles](../)
-* espace de noms [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

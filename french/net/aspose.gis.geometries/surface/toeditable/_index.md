@@ -1,7 +1,7 @@
 ---
-title: Surface.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Surface méthode. Obtient une copie modifiable de cette géométrie.
+title: "Surface.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Surface. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.geometries/surface/toeditable/
@@ -14,14 +14,14 @@ Obtient une copie modifiable de cette géométrie.
 public Surface ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [Surface](../)
-* espace de noms [Aspose.Gis.Geometries](../../surface/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

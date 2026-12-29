@@ -1,31 +1,31 @@
 ---
-title: Measurement.Millimeters
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Measurement méthode. Renvoie une nouvelle instance deLa mesure qui représente la longueur en millimètres.
+title: "Measurement.Millimeters"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Measurement. Retourne une nouvelle instance de Measurement qui représente une longueur en millimètres"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-Renvoie une nouvelle instance de`La mesure` qui représente la longueur en millimètres.
+Renvoie une nouvelle instance de `Measurement` qui représente la longueur en millimètres.
 
 ```csharp
 public static Measurement Millimeters(double value)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| value | Double | Nombre de millimètres. |
+| valeur | Double | Nombre de millimètres. |
 
-### Return_Value
+### Valeur de retour
 
-Nouvelle instance de`La mesure` classe.
+Nouvelle instance de la classe `Measurement`.
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../)
-* espace de noms [Aspose.Gis.Rendering](../../measurement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

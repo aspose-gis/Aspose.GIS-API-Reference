@@ -1,7 +1,7 @@
 ---
-title: Geometry.RoundXY
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Arrondit les coordonnées X et Y à un nombre spécifié de chiffres fractionnaires.
+title: "Geometry.RoundXY"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Arrondit les coordonnées X et Y à un nombre spécifié de chiffres fractionnaires"
 type: docs
 weight: 330
 url: /fr/net/aspose.gis.geometries/geometry/roundxy/
@@ -14,7 +14,7 @@ Arrondit les coordonnées X et Y à un nombre spécifié de chiffres fractionnai
 public void RoundXY(int digits)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | digits | Int32 | Nombre de chiffres fractionnaires. |
 
@@ -24,10 +24,10 @@ public void RoundXY(int digits)
 | --- | --- |
 | ArgumentOutOfRangeException | *digits* est inférieur à 0 ou supérieur à 15. |
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

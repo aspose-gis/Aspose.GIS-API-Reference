@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.Width
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterCellSize propriété. Calculez la largeur en pixels.
+title: "RasterCellSize.Width"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterCellSize. Calcule la largeur du pixel"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.raster/rastercellsize/width/
 ---
 ## RasterCellSize.Width property
 
-Calculez la largeur en pixels.
+Calcule la largeur du pixel.
 
 ```csharp
 public double Width { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterCellSize](../)
-* espace de noms [Aspose.Gis.Raster](../../rastercellsize/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Ry
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BursaWolfParameters propriété. Ry en quelques secondes.
+title: "BursaWolfParameters.Ry"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "BursaWolfParameters propriété. Ry en secondes"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/ry/
 ---
 ## BursaWolfParameters.Ry property
 
-Ry en quelques secondes.
+Ry en secondes.
 
 ```csharp
 public double Ry { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BursaWolfParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

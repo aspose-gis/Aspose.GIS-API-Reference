@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeometryCollection constructeur. Initialise une nouvelle instance duGeometryCollection classe.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur GeometryCollection. Initialise une nouvelle instance de la classe GeometryCollection"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-Initialise une nouvelle instance du[`GeometryCollection`](../) classe.
+Initialise une nouvelle instance de la classe [`GeometryCollection`](../).
 
 ```csharp
 public GeometryCollection()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GeometryCollection](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometrycollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

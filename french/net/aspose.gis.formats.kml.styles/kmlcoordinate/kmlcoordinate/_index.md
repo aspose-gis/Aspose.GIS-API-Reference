@@ -1,23 +1,23 @@
 ---
-title: KmlCoordinate.KmlCoordinate
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: KmlCoordinate constructeur. Default_Constructor
+title: "KmlCoordinate.KmlCoordinate"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur KmlCoordinate. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.kml.styles/kmlcoordinate/kmlcoordinate/
 ---
 ## KmlCoordinate constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public KmlCoordinate()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [KmlCoordinate](../)
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

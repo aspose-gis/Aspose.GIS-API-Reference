@@ -1,14 +1,14 @@
 ---
-title: Class ConversionOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.ConversionOptions classe. Options de conversion de données entre formats.
+title: "Classe ConversionOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.ConversionOptions. Options pour convertir des données entre formats"
 type: docs
-weight: 50
+weight: 1400
 url: /fr/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
 
-Options de conversion de données entre formats.
+Options pour convertir des données entre formats.
 
 ```csharp
 public class ConversionOptions
@@ -16,22 +16,22 @@ public class ConversionOptions
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [ConversionOptions](conversionoptions/)() | Default_Constructor |
+| [ConversionOptions](conversionoptions/)() | Le constructeur par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Un convertisseur personnalisé pour les attributs. Cela nous permet de renommer ou d'exclure les attributs de destination. Sinon`null` il est appelé pour chaque attribut de la couche source et est censé le modifier si nécessaire. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Un convertisseur personnalisé pour les attributs. Il permet de renommer ou d'exclure les attributs de destination. S'il n'est pas `null`, il est appelé pour chaque attribut de la couche source et doit le modifier si nécessaire. |
 | [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Options spécifiques au pilote pour la couche de destination. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Système de référence spatiale à affecter à la couche de destination. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Options spécifiques au pilote pour la couche source. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Système de référence spatiale à attribuer à la couche de destination. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Options spécifiques au pilote pour la couche source |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis](../../aspose.gis/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

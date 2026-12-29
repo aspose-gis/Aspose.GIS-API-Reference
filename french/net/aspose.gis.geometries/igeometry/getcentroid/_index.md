@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetCentroid
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Calcule le centroïde de cette géométrie.
+title: "IGeometry.GetCentroid"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Calcule le centroïde de cette géométrie"
 type: docs
 weight: 210
 url: /fr/net/aspose.gis.geometries/igeometry/getcentroid/
@@ -14,15 +14,15 @@ Calcule le centroïde de cette géométrie.
 public IPoint GetCentroid()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Le centroïde de cette géométrie. Si cette géométrie est vide, un point vide est renvoyé. Le centroïde est égal au centroïde des géométries de plus grande dimension dans cette géométrie (par exemple, si des points et des lignes sont contenus dans la géométrie, seules les lignes contribuent au centroïde).
+Le centroïde de cette géométrie. Si cette géométrie est vide, un point vide est renvoyé. Le centroïde est égal au centroïde des géométries de dimension la plus élevée dans cette géométrie (par ex. si des points et des lignes sont contenus dans la géométrie, seules les lignes contribuent au centroïde).
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../../ipoint/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

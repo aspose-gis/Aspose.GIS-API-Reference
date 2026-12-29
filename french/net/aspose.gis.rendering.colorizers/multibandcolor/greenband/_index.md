@@ -1,24 +1,24 @@
 ---
-title: MultiBandColor.GreenBand
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiBandColor propriété. Spécifie le composant vert pour notre raster.
+title: "MultiBandColor.GreenBand"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MultiBandColor. Spécifie le composant vert de notre raster"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.rendering.colorizers/multibandcolor/greenband/
 ---
 ## MultiBandColor.GreenBand property
 
-Spécifie le composant vert pour notre raster.
+Spécifie le composant vert de notre raster.
 
 ```csharp
 public BandColor GreenBand { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

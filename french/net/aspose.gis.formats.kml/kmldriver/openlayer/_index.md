@@ -1,90 +1,90 @@
 ---
-title: KmlDriver.OpenLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: KmlDriver méthode. Ouvre un calque pour la lecture.
+title: "KmlDriver.OpenLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode KmlDriver. Ouvre une couche pour la lecture"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.formats.kml/kmldriver/openlayer/
 ---
 ## OpenLayer(string, KmlOptions) {#openlayer_5}
 
-Ouvre un calque pour la lecture.
+Ouvre une couche en lecture.
 
 ```csharp
 public VectorLayer OpenLayer(string path, KmlOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | String | Chemin d'accès au fichier. |
+| chemin | String | Chemin vers le fichier. |
 | options | KmlOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Ouvre un calque pour la lecture.
+Ouvre une couche en lecture.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | DriverOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [KmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, KmlOptions) {#openlayer_2}
 
-Ouvre un calque pour la lecture.
+Ouvre une couche en lecture.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, KmlOptions options)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| path | AbstractPath | Chemin d'accès au fichier. |
+| chemin | AbstractPath | Chemin vers le fichier. |
 | options | KmlOptions | Options spécifiques au pilote. |
 
-### Return_Value
+### Valeur de retour
 
-Un exemple de[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Une instance de [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* espace de noms [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

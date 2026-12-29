@@ -1,23 +1,23 @@
 ---
-title: CurvePolygon.SetEmpty
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CurvePolygon méthode. Rend ceciGeometry vide.
+title: "CurvePolygon.SetEmpty"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "CurvePolygon méthode. Rend cette géométrie vide"
 type: docs
 weight: 160
 url: /fr/net/aspose.gis.geometries/curvepolygon/setempty/
 ---
 ## CurvePolygon.SetEmpty method
 
-Rend ceci[`Geometry`](../../geometry/) vide.
+Rend cette [`Geometry`](../../geometry/) vide.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [CurvePolygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../curvepolygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

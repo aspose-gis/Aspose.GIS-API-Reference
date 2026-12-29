@@ -1,14 +1,14 @@
 ---
-title: Class BandColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Colorizers.BandColor classe. Associe des valeurs de bande et une composante de couleur pour lindex de bande spécifié. Il y a des valeurs de bande entre min et max qui seront interpolées linéairement.
+title: "Classe BandColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Rendering.Colorizers.BandColor classe. Associe les valeurs de bande et un composant couleur pour l’indice de bande spécifié. Les valeurs de bande entre le minimum et le maximum seront interpolées linéairement"
 type: docs
-weight: 1500
+weight: 3950
 url: /fr/net/aspose.gis.rendering.colorizers/bandcolor/
 ---
 ## BandColor class
 
-Associe des valeurs de bande et une composante de couleur pour l'index de bande spécifié. Il y a des valeurs de bande entre min et max qui seront interpolées linéairement.
+Associe les valeurs de bande et un composant couleur pour l'index de bande spécifié. Les valeurs de bande entre le minimum et le maximum seront interpolées linéairement.
 
 ```csharp
 public class BandColor
@@ -16,21 +16,21 @@ public class BandColor
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [BandColor](bandcolor/)() | Default_Constructor |
+| [BandColor](bandcolor/)() | Initialise une nouvelle instance de la classe `BandColor`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | Spécifie l'indice de la bande. La numérotation commence à 0. |
+| [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | Spécifie l’indice de la bande. Le comptage commence à 0. |
 | [Max](../../aspose.gis.rendering.colorizers/bandcolor/max/) { get; set; } | Spécifie la valeur maximale. |
 | [Min](../../aspose.gis.rendering.colorizers/bandcolor/min/) { get; set; } | Spécifie la valeur minimale. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

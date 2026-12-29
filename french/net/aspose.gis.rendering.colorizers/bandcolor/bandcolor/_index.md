@@ -1,23 +1,23 @@
 ---
-title: BandColor.BandColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BandColor constructeur. Default_Constructor
+title: "BandColor.BandColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur BandColor. Initialise une nouvelle instance de la classe BandColor"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.colorizers/bandcolor/bandcolor/
 ---
 ## BandColor constructor
 
-Default_Constructor
+Initialise une nouvelle instance de la classe [`BandColor`](../).
 
 ```csharp
 public BandColor()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BandColor](../)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Geometry.SpatiallyContains
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Détermine si cette géométrie contient spatialement une géométrie spécifiée.
+title: "Geometry.SpatiallyContains"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Détermine si cette géométrie contient spatialement une géométrie spécifiée."
 type: docs
 weight: 360
 url: /fr/net/aspose.gis.geometries/geometry/spatiallycontains/
@@ -14,37 +14,37 @@ Détermine si cette géométrie contient spatialement une géométrie spécifié
 public bool SpatiallyContains(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie. |
+| autre | IGeometry | Une géométrie. |
 
-### Return_Value
+### Valeur de retour
 
-`true`si cette géométrie "contient spatialement" une autre géométrie.`false` sinon.
+`true` si cette géométrie "contient spatialement" une autre géométrie. `false` sinon.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) des géométries n'est pas équivalent. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Remarques
+## Remarques
 
-Cette méthode teste si une géométrie en contient une autre en termes de matrice d'intersection DE-9IM. Cette méthode équivaut à :
+Cette méthode teste si une géométrie contient une autre selon la matrice d'intersection DE-9IM. Cette méthode est équivalente à :
 
 ```csharp
 other.Within(this);
 ```
 
-### Voir également
+### Voir aussi
 
 * method [Within](../../igeometry/within/)
 * method [Covers](../../igeometry/covers/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

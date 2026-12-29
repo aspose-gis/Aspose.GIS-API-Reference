@@ -1,27 +1,27 @@
 ---
-title: RasterLayer.BandCount
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterLayer propriété. Obtient le nombre de canaux dans la couche raster.
+title: "RasterLayer.BandCount"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterLayer. Obtient le nombre de bandes dans la couche raster"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.raster/rasterlayer/bandcount/
 ---
 ## RasterLayer.BandCount property
 
-Obtient le nombre de canaux dans la couche raster.
+Obtient le nombre de bandes dans la couche raster.
 
 ```csharp
 public abstract int BandCount { get; }
 ```
 
-### Remarques
+## Remarques
 
-Un raster monocanal renvoie toujours la valeur "1".
+Un raster à bande unique renvoie toujours la valeur '1'.
 
-### Voir également
+### Voir aussi
 
 * class [RasterLayer](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

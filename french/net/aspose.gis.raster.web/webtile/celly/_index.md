@@ -1,7 +1,7 @@
 ---
-title: WebTile.CellY
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: WebTile propriété. La ligne Y dune tuile.
+title: "WebTile.CellY"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété WebTile. La YRow d'une tuile"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.raster.web/webtile/celly/
@@ -14,10 +14,10 @@ La ligne Y d'une tuile.
 public abstract int CellY { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [WebTile](../)
-* espace de noms [Aspose.Gis.Raster.Web](../../webtile/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

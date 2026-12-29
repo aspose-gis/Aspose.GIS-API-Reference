@@ -1,27 +1,27 @@
 ---
-title: IRasterValues.AsRawBits
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IRasterValues méthode. Obtenir des bits bruts de toutes les valeurs de bandes.
+title: "IRasterValues.AsRawBits"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IRasterValues. Obtient les bits bruts de toutes les valeurs des bandes"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis.raster/irastervalues/asrawbits/
 ---
 ## IRasterValues.AsRawBits method
 
-Obtenir des bits bruts de toutes les valeurs de bandes.
+Obtient les bits bruts de toutes les valeurs des bandes.
 
 ```csharp
 public BitArray AsRawBits()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Les morceaux bruts.
+Les bits bruts.
 
-### Voir également
+### Voir aussi
 
 * interface [IRasterValues](../)
-* espace de noms [Aspose.Gis.Raster](../../irastervalues/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

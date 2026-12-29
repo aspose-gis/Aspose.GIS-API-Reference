@@ -1,32 +1,32 @@
 ---
-title: Measurement.op_Division
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Measurement méthode. Diviser la mesure par le facteur.
+title: "Measurement.op_Division"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Measurement. Divisez la mesure par le facteur"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.rendering/measurement/op_division/
 ---
 ## Measurement Division operator
 
-Diviser la mesure par le facteur.
+Diviser la mesure par un facteur.
 
 ```csharp
 public static Measurement operator /(Measurement measurement, double factor)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | measurement | Measurement | Mesure à multiplier. |
-| factor | Double | Facteur par lequel diviser. |
+| factor | Double | Facteur de division. |
 
-### Return_Value
+### Valeur de retour
 
-Une mesure avec[`Value`](../value/) divisé par facteur.
+Une mesure avec [`Value`](../value/) divisée par le facteur.
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../)
-* espace de noms [Aspose.Gis.Rendering](../../measurement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

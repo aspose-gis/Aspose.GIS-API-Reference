@@ -1,7 +1,7 @@
 ---
-title: IPoint.Y
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IPoint propriété. Obtient la coordonnée y.
+title: "IPoint.Y"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "IPoint propriété. Obtient la coordonnée y"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.geometries/ipoint/y/
@@ -14,10 +14,10 @@ Obtient la coordonnée y.
 public double Y { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../)
-* espace de noms [Aspose.Gis.Geometries](../../ipoint/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

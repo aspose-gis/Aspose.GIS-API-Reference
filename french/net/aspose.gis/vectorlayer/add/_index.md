@@ -1,22 +1,22 @@
 ---
-title: VectorLayer.Add
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer méthode. Ajoute une nouvelle fonctionnalité à la couche si elle est prise en charge par leVectorLayer sDriver .
+title: "VectorLayer.Add"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VectorLayer. Ajoute une nouvelle entité à la couche si le pilote du VectorLayers le prend en charge."
 type: docs
 weight: 80
 url: /fr/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-Ajoute une nouvelle fonctionnalité à la couche, si elle est prise en charge par le[`VectorLayer`](../) s[`Driver`](../driver/) .
+Ajoute une nouvelle entité à la couche, si le [`VectorLayer`](../) et son [`Driver`](../driver/) le prennent en charge.
 
 ```csharp
-public void Add(Feature feature)
+public virtual void Add(Feature feature)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| feature | Feature | La fonctionnalité à ajouter. |
+| feature | Feature | L'entité à ajouter. |
 
 ### Exceptions
 
@@ -24,42 +24,42 @@ public void Add(Feature feature)
 | --- | --- |
 | InvalidOperationException | est levée si la couche est en lecture seule. |
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-Ajoute une nouvelle entité avec le style spécifié au calque, si pris en charge par le[`VectorLayer`](../) s[`Driver`](../driver/) .
+Ajoute une nouvelle entité avec le style spécifié à la couche, si le [`VectorLayer`](../) et son [`Driver`](../driver/) le prennent en charge.
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| feature | Feature | La fonctionnalité à ajouter. |
-| style | IFeatureStyle | Le style de fonction. Utiliser`null` pour indiquer le style manquant. |
+| feature | Feature | L'entité à ajouter. |
+| style | IFeatureStyle | Le style de l'entité. Utilisez `null` pour indiquer l'absence de style. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | est levée si le calque ne prend pas en charge les styles ou si le calque est en lecture seule. |
-| InvalidOperationException | est levée si les calques modifiables ne prennent pas en charge les styles. |
-| ArgumentException | est lancé si le style ne correspond pas au type de pilote. |
+| InvalidOperationException | est levée si la couche ne prend pas en charge les styles ou si elle est en lecture seule. |
+| InvalidOperationException | est levée si les couches modifiables ne prennent pas en charge les styles. |
+| ArgumentException | est levée si le style ne correspond pas au type de pilote. |
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../../feature/)
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

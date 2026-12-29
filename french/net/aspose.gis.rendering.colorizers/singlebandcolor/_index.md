@@ -1,14 +1,14 @@
 ---
-title: Class SingleBandColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Colorizers.SingleBandColor classe. Le coloriseur à bande unique spécifie un composant gris pour un raster.
+title: "Classe SingleBandColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Rendering.Colorizers.SingleBandColor classe. Le coloriseur à bande unique spécifie un composant gris pour un raster"
 type: docs
-weight: 1540
+weight: 3990
 url: /fr/net/aspose.gis.rendering.colorizers/singlebandcolor/
 ---
 ## SingleBandColor class
 
-Le coloriseur à bande unique spécifie un composant gris pour un raster.
+Single band colorizer spécifie un composant gris pour un raster.
 
 ```csharp
 public class SingleBandColor : RasterColorizer
@@ -16,20 +16,20 @@ public class SingleBandColor : RasterColorizer
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [SingleBandColor](singlebandcolor/)() | Default_Constructor |
+| [SingleBandColor](singlebandcolor/)() | Initialise une nouvelle instance de la classe `SingleBandColor`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Spécifie le composant gris pour notre raster. |
 
-### Voir également
+### Voir aussi
 
 * class [RasterColorizer](../rastercolorizer/)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

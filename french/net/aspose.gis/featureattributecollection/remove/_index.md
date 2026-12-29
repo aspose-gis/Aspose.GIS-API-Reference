@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttributeCollection méthode. Supprime lattribut de la collection.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "FeatureAttributeCollection méthode. Supprime l'attribut de la collection"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis/featureattributecollection/remove/
@@ -14,22 +14,22 @@ Supprime l'attribut de la collection.
 public void Remove(string name)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom de l'attribut. |
+| nom | String | Nom de l'attribut. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L’argument est `null`. |
 | InvalidOperationException | La collection est verrouillée. |
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttributeCollection](../)
-* espace de noms [Aspose.Gis](../../featureattributecollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,21 +41,21 @@ Supprime l'attribut de la collection.
 public void Remove(int index)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| index | Int32 | Index de l'attribut. |
+| indice | Int32 | Index de l'attribut. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
 | InvalidOperationException | La collection est verrouillée. |
-| ArgumentOutOfRangeException | L'indice est hors plage. |
+| ArgumentOutOfRangeException | L'indice est hors limites. |
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttributeCollection](../)
-* espace de noms [Aspose.Gis](../../featureattributecollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

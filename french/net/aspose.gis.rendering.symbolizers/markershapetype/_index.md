@@ -1,9 +1,9 @@
 ---
-title: Enum MarkerShapeType
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType énumération. Un type de forme du marqueur.
+title: "Énumération MarkerShapeType"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Énumération Aspose.Gis.Rendering.Symbolizers.MarkerShapeType. Un type de forme du repère"
 type: docs
-weight: 1870
+weight: 4320
 url: /fr/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
@@ -16,18 +16,18 @@ public enum MarkerShapeType
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
-| Circle | `0` | Forme de cercle. |
+| Circle | `0` | Forme circulaire. |
 | Triangle | `1` | Forme triangulaire. |
-| Square | `2` | Forme carree. |
-| Star | `3` | Forme d'étoile. |
-| Cross | `4` | Forme en croix. |
-| X | `5` | Forme de lettre 'X'. |
+| Square | `2` | Forme carrée. |
+| Star | `3` | Forme étoile. |
+| Cross | `4` | Forme croix. |
+| X | `5` | Forme de la lettre « X ». |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

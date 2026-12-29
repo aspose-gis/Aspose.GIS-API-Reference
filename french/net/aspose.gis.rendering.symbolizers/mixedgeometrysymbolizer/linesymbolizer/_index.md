@@ -1,7 +1,7 @@
 ---
-title: MixedGeometrySymbolizer.LineSymbolizer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MixedGeometrySymbolizer propriété. Spécifie un symboliseur à utiliser pour les géométries de ligne dans la couche.
+title: "MixedGeometrySymbolizer.LineSymbolizer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MixedGeometrySymbolizer. Spécifie un symboliseur à utiliser pour les géométries linéaires dans la couche"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/
@@ -14,11 +14,11 @@ Spécifie un symboliseur à utiliser pour les géométries de ligne dans la couc
 public VectorSymbolizer LineSymbolizer { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

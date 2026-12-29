@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorLayer méthode. Détermine si lobjet spécifié est égal à lobjet actuel.
+title: "VectorLayer.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode VectorLayer. Détermine si l'objet spécifié est égal à l'objet actuel"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis/vectorlayer/equals/
@@ -14,18 +14,18 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'objet actuel. |
+| obj | Objet | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../)
-* espace de noms [Aspose.Gis](../../vectorlayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

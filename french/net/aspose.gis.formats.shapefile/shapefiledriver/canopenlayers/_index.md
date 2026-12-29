@@ -1,7 +1,7 @@
 ---
-title: ShapefileDriver.CanOpenLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ShapefileDriver propriété. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
+title: "ShapefileDriver.CanOpenLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ShapefileDriver propriété. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.formats.shapefile/shapefiledriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
 public override bool CanOpenLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut ouvrir des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut ouvrir des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [ShapefileDriver](../)
-* espace de noms [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

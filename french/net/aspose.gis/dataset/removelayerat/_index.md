@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayerAt
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Dataset méthode. Supprime la couche vectorielle à lindex spécifié.
+title: "Dataset.RemoveLayerAt"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Dataset. Supprime la couche vectorielle à l'index spécifié"
 type: docs
-weight: 140
+weight: 160
 url: /fr/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
@@ -14,23 +14,23 @@ Supprime la couche vectorielle à l'index spécifié.
 public virtual void RemoveLayerAt(int index)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| index | Int32 | Index de la couche |
+| indice | Int32 | Index de la couche |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice est hors plage. |
-| NotSupportedException | La suppression de couches n'est pas prise en charge. |
-| IOException | Une erreur d'E/S s'est produite. |
-| [GisException](../../gisexception/) | Erreur lors de la suppression du calque. |
+| ArgumentOutOfRangeException | L'indice est hors limites. |
+| NotSupportedException | La suppression de couche n'est pas prise en charge. |
+| IOException | Une erreur d’E/S s’est produite. |
+| [GisException](../../gisexception/) | Erreur lors de la suppression de la couche. |
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

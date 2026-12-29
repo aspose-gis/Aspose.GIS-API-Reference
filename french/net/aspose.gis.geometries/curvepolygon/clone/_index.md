@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CurvePolygon méthode. Clone cette instance.
+title: "CurvePolygon.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode CurvePolygon. Clone cette instance"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.geometries/curvepolygon/clone/
@@ -14,15 +14,15 @@ Clone cette instance.
 public override Geometry Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le clone de cette instance
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * class [CurvePolygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../curvepolygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

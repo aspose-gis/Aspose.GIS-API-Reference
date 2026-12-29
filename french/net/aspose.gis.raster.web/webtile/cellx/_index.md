@@ -1,7 +1,7 @@
 ---
-title: WebTile.CellX
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: WebTile propriété. La colonne X dune tuile.
+title: "WebTile.CellX"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété WebTile. La XColumn d'une tuile"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.raster.web/webtile/cellx/
@@ -14,10 +14,10 @@ La colonne X d'une tuile.
 public abstract int CellX { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [WebTile](../)
-* espace de noms [Aspose.Gis.Raster.Web](../../webtile/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

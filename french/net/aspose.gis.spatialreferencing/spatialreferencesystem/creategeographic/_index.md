@@ -1,36 +1,36 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SpatialReferenceSystem méthode. Créer un SRS géographique à partir de paramètres personnalisés.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SpatialReferenceSystem. Crée un SRS géographique à partir de paramètres personnalisés"
 type: docs
 weight: 360
 url: /fr/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
 ---
 ## SpatialReferenceSystem.CreateGeographic method
 
-Créer un SRS géographique à partir de paramètres personnalisés.
+Créez un SRS géographique à partir de paramètres personnalisés.
 
 ```csharp
 public static GeographicSpatialReferenceSystem CreateGeographic(
     GeographicSpatialReferenceSystemParameters parameters, Identifier identifier = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| parameters | GeographicSpatialReferenceSystemParameters | Paramètres à partir desquels créer. |
-| identifier | Identifier | Identifiant, qui sera attaché au SRS. Attacher un identifiant ne modifiera pas les autres paramètres SRS. C'est à vous d'assurer la cohérence de l'identifiant et des paramètres SRS. |
+| paramètres | GeographicSpatialReferenceSystemParameters | Paramètres à partir desquels créer. |
+| identifiant | Identifiant | Identifiant qui sera attaché au SRS. Attacher un Identifiant ne modifiera pas les autres paramètres du SRS. Il vous appartient de garantir la cohérence de l'identifiant et des paramètres du SRS. |
 
-### Return_Value
+### Valeur de retour
 
 Nouveau SRS géographique.
 
-### Voir également
+### Voir aussi
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

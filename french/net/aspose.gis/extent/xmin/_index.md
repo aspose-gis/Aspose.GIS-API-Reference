@@ -1,7 +1,7 @@
 ---
-title: Extent.XMin
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent propriété. Valeur minimale de la coordonnée X.
+title: "Extent.XMin"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Extent. Valeur minimale de la coordonnée X"
 type: docs
 weight: 80
 url: /fr/net/aspose.gis/extent/xmin/
@@ -14,10 +14,10 @@ Valeur minimale de la coordonnée X.
 public double XMin { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

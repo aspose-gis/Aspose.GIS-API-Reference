@@ -1,14 +1,14 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions classe. Options de produire des géométries sur surface ou aire.
+title: "Classe MapGeneratorOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions. Options pour produire des géométries sur une surface ou une zone"
 type: docs
-weight: 810
+weight: 2570
 url: /fr/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Options de produire des géométries sur surface ou aire.
+Options pour produire des géométries sur une surface ou une zone.
 
 ```csharp
 public class MapGeneratorOptions
@@ -16,26 +16,26 @@ public class MapGeneratorOptions
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Default_Constructor |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Créez une instance en utilisant les options par défaut. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Hauteur de la carte (nombre de lignes). |
 | [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Largeur de la carte (nombre de colonnes). |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Cloner des objets entre eux. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Cloner l'objet vers un autre. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Geometry.RoundZ
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry méthode. Arrondit la coordonnée Z à un nombre spécifié de chiffres fractionnaires.
+title: "Geometry.RoundZ"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Geometry. Arrondit la coordonnée Z à un nombre spécifié de chiffres fractionnaires"
 type: docs
 weight: 340
 url: /fr/net/aspose.gis.geometries/geometry/roundz/
@@ -14,7 +14,7 @@ Arrondit la coordonnée Z à un nombre spécifié de chiffres fractionnaires.
 public void RoundZ(int digits)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | digits | Int32 | Nombre de chiffres fractionnaires. |
 
@@ -24,10 +24,10 @@ public void RoundZ(int digits)
 | --- | --- |
 | ArgumentOutOfRangeException | *digits* est inférieur à 0 ou supérieur à 15. |
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

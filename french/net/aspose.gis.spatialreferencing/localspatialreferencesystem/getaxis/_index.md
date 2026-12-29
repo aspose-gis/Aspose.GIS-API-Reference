@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.GetAxis
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LocalSpatialReferenceSystem méthode. ObtenirAxis qui décrit la dimension.
+title: "LocalSpatialReferenceSystem.GetAxis"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode LocalSpatialReferenceSystem. Obtient l'Axe qui décrit la dimension"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.spatialreferencing/localspatialreferencesystem/getaxis/
 ---
 ## LocalSpatialReferenceSystem.GetAxis method
 
-Obtenir[`Axis`](../../axis/) qui décrit la dimension.
+Obtenez [`Axis`](../../axis/) qui décrit la dimension.
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| dimension | Int32 | Numéro de dimension. |
+| dimension | Int32 | Nombre de dimensions. |
 
-### Return_Value
+### Valeur de retour
 
 Axe qui décrit la dimension.
 
@@ -26,13 +26,13 @@ Axe qui décrit la dimension.
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* est inférieur à 0 ou supérieur ou égal à[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* est inférieur à 0 ou supérieur ou égal à [`DimensionsCount`](../dimensionscount/) |
 
-### Voir également
+### Voir aussi
 
 * class [Axis](../../axis/)
 * class [LocalSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

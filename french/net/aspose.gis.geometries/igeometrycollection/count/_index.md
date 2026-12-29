@@ -1,7 +1,7 @@
 ---
-title: IGeometryCollection.Count
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometryCollection propriété. Obtient le nombre de géométries dans cette collection.
+title: "IGeometryCollection.Count"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IGeometryCollection. Obtient le nombre de géométries dans cette collection."
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.geometries/igeometrycollection/count/
@@ -14,14 +14,14 @@ Obtient le nombre de géométries dans cette collection.
 public int Count { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le nombre de géométries.
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometryCollection](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometrycollection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

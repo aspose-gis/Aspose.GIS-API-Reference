@@ -1,27 +1,27 @@
 ---
-title: Extent.GetHashCode
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Sert de fonction de hachage par défaut.
+title: "Extent.GetHashCode"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Sert de fonction de hachage par défaut"
 type: docs
 weight: 140
 url: /fr/net/aspose.gis/extent/gethashcode/
 ---
 ## Extent.GetHashCode method
 
-Sert de fonction de hachage par défaut.
+Servir de fonction de hachage par défaut.
 
 ```csharp
 public override int GetHashCode()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Un code de hachage pour l'objet actuel.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

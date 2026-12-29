@@ -1,17 +1,18 @@
 ---
-title: Aspose.Gis.Relationship.Joins
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Relationship.Joins lespace de noms fournit des classes pour joindre les couches.
+title: "Aspose.Gis.Relationship.Joins"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Relationship.Joins fournit des classes pour joindre les couches."
 type: docs
-weight: 270
+weight: 650
 url: /fr/net/aspose.gis.relationship.joins/
 ---
-`Aspose.Gis.Relationship.Joins` l'espace de noms fournit des classes pour joindre les couches.
+`Aspose.Gis.Relationship.Joins` namespace fournit des classes pour joindre les couches.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [JoinOptions](./joinoptions/) | Options pour les couches se joignant. |
+| [JoinByGeometryOptions](./joinbygeometryoptions/) | Options pour la jointure des couches. |
+| [JoinOptions](./joinoptions/) | Options pour la jointure des couches. |
 
 

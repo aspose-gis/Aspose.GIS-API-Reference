@@ -1,24 +1,24 @@
 ---
-title: GeoConvert.ParsePointText
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GeoConvert méthode. Convertit la chaîne contenant les coordonnées en objet IPoint.
+title: "GeoConvert.ParsePointText"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode GeoConvert. Convertit la chaîne qui contient des coordonnées en objet IPoint"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/geoconvert/parsepointtext/
 ---
 ## GeoConvert.ParsePointText method
 
-Convertit la chaîne contenant les coordonnées en objet IPoint.
+Convertit la chaîne contenant des coordonnées en objet IPoint.
 
 ```csharp
 public static IPoint ParsePointText(string text)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| text | String | Une chaîne contenant les coordonnées à convertir. La chaîne doit contenir à la fois la latitude et la longitude. Les coordonnées doivent être séparées par des espaces, des virgules ou des points-virgules. |
+| texte | String | Une chaîne qui contient des coordonnées à convertir. La chaîne doit contenir à la fois la latitude et la longitude. Les coordonnées doivent être séparées par un espace, une virgule ou un point-virgule. |
 
-### Return_Value
+### Valeur de retour
 
 Objet IPoint avec des coordonnées équivalentes à la chaîne d'entrée.
 
@@ -28,15 +28,15 @@ Objet IPoint avec des coordonnées équivalentes à la chaîne d'entrée.
 | --- | --- |
 | [GisException](../../gisexception/) |  |
 
-### Remarques
+## Remarques
 
-Exemples : "80° 151°", "74°50.82', 172°08.21'", "80°;151°", "2CMB", "2CMB6682893142", "2C MB 66828 93142", "WMAQ12405535".
+Exemples : "80° 151°", "74°50.82', 172°08.21'", "80°;151°", "2CMB", "2CMB6682893142", "2C MB 66828 93142", "WMAQ12405535".
 
-### Voir également
+### Voir aussi
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [GeoConvert](../)
-* espace de noms [Aspose.Gis](../../geoconvert/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

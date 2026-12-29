@@ -1,9 +1,9 @@
 ---
-title: Class SimpleLine
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Symbolizers.SimpleLine classe. Symboliseur de ligne simple.
+title: "Classe SimpleLine"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.SimpleLine. Symbole de ligne simple"
 type: docs
-weight: 1950
+weight: 4400
 url: /fr/net/aspose.gis.rendering.symbolizers/simpleline/
 ---
 ## SimpleLine class
@@ -16,35 +16,35 @@ public class SimpleLine : VectorSymbolizer
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [SimpleLine](simpleline/#constructor)() | Crée une nouvelle instance. |
-| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Initialise une nouvelle instance du`SimpleLine` classe. |
+| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Initialise une nouvelle instance de la classe `SimpleLine`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [CapStyle](../../aspose.gis.rendering.symbolizers/simpleline/capstyle/) { get; set; } | Spécifie comment les lignes sont rendues à leurs extrémités. |
-| [Color](../../aspose.gis.rendering.symbolizers/simpleline/color/) { get; set; } | Spécifie la couleur et la transparence données à la ligne. |
-| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Spécifie la distance entre le début d'une ligne et le début d'un motif en tirets. |
-| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Spécifie un tableau de distances qui spécifie les longueurs des tirets et des espaces alternés dans les lignes en pointillés. |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Un rappel utilisé pour configurer ce symboliseur avant de rendre une entité. |
+| [Color](../../aspose.gis.rendering.symbolizers/simpleline/color/) { get; set; } | Spécifie la couleur et la transparence appliquées à la ligne. |
+| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Spécifie la distance du début d'une ligne au commencement d'un motif de tirets. |
+| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Spécifie un tableau de distances qui définit les longueurs des tirets et espaces alternés dans les lignes pointillées. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Un rappel utilisé pour configurer ce symboleur avant le rendu d'une entité. |
 | [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Détermine comment les lignes sont rendues à l'intersection des segments de ligne. |
-| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Spécifie le décalage par rapport à la ligne d'origine. Pour une distance positive, le décalage sera du côté gauche de la ligne d'entrée (par rapport à la direction de la ligne). Pour une distance négative, il sera du côté droit. |
-| [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Spécifie comment les lignes de symbole doivent être dessinées. |
+| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Spécifie le décalage par rapport à la ligne d’origine. Pour une distance positive, le décalage se situe du côté gauche de la ligne d’entrée (par rapport à la direction de la ligne). Pour une distance négative, il se situe du côté droit. |
+| [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Spécifie comment les lignes du symbole doivent être dessinées. |
 | [Width](../../aspose.gis.rendering.symbolizers/simpleline/width/) { get; set; } | Spécifie la largeur de la ligne. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Clone](../../aspose.gis.rendering.symbolizers/simpleline/clone/)() | Clone cette instance. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: PostGisOptions constructeur. Créer une nouvelle instance.
+title: "PostGisOptions.PostGisOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur PostGisOptions. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
@@ -14,10 +14,10 @@ Créer une nouvelle instance.
 public PostGisOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [PostGisOptions](../)
-* espace de noms [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

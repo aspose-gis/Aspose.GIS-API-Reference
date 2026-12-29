@@ -1,7 +1,7 @@
 ---
-title: LineString.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LineString méthode. Détermine si lobjet spécifié est égal à lobjet actuel.
+title: "LineString.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode LineString. Détermine si l'objet spécifié est égal à l'objet actuel"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis.geometries/linestring/equals/
@@ -14,43 +14,43 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'objet actuel. |
+| obj | Objet | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * class [LineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../linestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ILineString) {#equals}
 
-Indique si l'objet courant est égal à un autre objet du même type.
+Indique si l'objet actuel est égal à un autre objet du même type.
 
 ```csharp
 public bool Equals(ILineString other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | ILineString | Un objet à comparer avec cet objet. |
+| autre | ILineString | Un objet à comparer avec cet objet. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet courant est égal à*other* paramètre; sinon, faux.
+true si l'objet actuel est égal au paramètre *other* ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* espace de noms [Aspose.Gis.Geometries](../../linestring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GpxOptions.GpxOptions
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GpxOptions constructeur. Créer une nouvelle instance.
+title: "GpxOptions.GpxOptions"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur GpxOptions. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
@@ -14,10 +14,10 @@ Créer une nouvelle instance.
 public GpxOptions()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GpxOptions](../)
-* espace de noms [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

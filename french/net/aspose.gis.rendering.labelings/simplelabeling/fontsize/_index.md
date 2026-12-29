@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontSize
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling propriété. Taille du texte.
+title: "SimpleLabeling.FontSize"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleLabeling. Taille du texte"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
@@ -20,11 +20,11 @@ public Measurement FontSize { get; set; }
 | --- | --- |
 | ArgumentException | La valeur n'est pas positive. |
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LayeredSymbolizer propriété. Obtient le symboliseur à lindex spécifié.
+title: "LayeredSymbolizer.Item"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LayeredSymbolizer. Obtient le symboliseur à l'index spécifié"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
@@ -14,19 +14,19 @@ Obtient le symboliseur à l'index spécifié.
 public VectorSymbolizer this[int index] { get; }
 ```
 
-| Paramètre | La description |
+| Paramètre | Description |
 | --- | --- |
-| index | Index de base zéro du symboliseur à obtenir. |
+| indice | L'index basé sur zéro du symboliseur à obtenir. |
 
-### Return_Value
+### Valeur de retour
 
-Symboliseur à l'index spécifié.
+Le symboliseur à l'index spécifié.
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

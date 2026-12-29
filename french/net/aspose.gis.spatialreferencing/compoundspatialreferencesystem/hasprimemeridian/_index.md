@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasPrimeMeridian
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CompoundSpatialReferenceSystem propriété. Le SRS composé a un méridien principal si lun des SRS sousjacents a un méridien principal.
+title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété CompoundSpatialReferenceSystem. Le SRS composé possède un méridien principal si l'un des SRS sous-jacents possède un méridien principal."
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
 ---
 ## CompoundSpatialReferenceSystem.HasPrimeMeridian property
 
-Le SRS composé a un méridien principal si l'un des SRS sous-jacents a un méridien principal.
+Un SRS composé possède un méridien principal si l'un des SRS sous-jacents possède un méridien principal.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [CompoundSpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

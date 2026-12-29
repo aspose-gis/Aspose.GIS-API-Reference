@@ -1,23 +1,23 @@
 ---
-title: Map.Dispose
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Map méthode. Dispose des ressources.
+title: "Map.Dispose"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Map. Libère les ressources"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis.rendering/map/dispose/
 ---
 ## Map.Dispose method
 
-Dispose des ressources.
+Libère les ressources.
 
 ```csharp
 public void Dispose()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Map](../)
-* espace de noms [Aspose.Gis.Rendering](../../map/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

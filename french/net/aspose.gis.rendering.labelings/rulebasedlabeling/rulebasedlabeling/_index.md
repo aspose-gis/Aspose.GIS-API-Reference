@@ -1,23 +1,23 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RuleBasedLabeling constructeur. Default_Constructor
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur RuleBasedLabeling. Le constructeur par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
 ---
 ## RuleBasedLabeling constructor
 
-Default_Constructor
+Le constructeur par défaut.
 
 ```csharp
 public RuleBasedLabeling()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RuleBasedLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

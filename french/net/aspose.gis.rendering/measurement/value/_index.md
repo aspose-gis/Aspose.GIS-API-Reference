@@ -1,7 +1,7 @@
 ---
-title: Measurement.Value
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Measurement propriété. Un nombre qui indique la longueur de la mesure.
+title: "Measurement.Value"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Measurement. Un nombre qui indique la longueur de la mesure"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.rendering/measurement/value/
@@ -14,10 +14,10 @@ Un nombre qui indique la longueur de la mesure.
 public double Value { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../)
-* espace de noms [Aspose.Gis.Rendering](../../measurement/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

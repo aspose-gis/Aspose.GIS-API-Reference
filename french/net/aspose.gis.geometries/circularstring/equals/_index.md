@@ -1,7 +1,7 @@
 ---
-title: CircularString.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CircularString méthode. Détermine si lobjet spécifié est égal à lobjet actuel.
+title: "CircularString.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "CircularString méthode. Détermine si l'objet spécifié est égal à l'objet actuel"
 type: docs
 weight: 140
 url: /fr/net/aspose.gis.geometries/circularstring/equals/
@@ -14,43 +14,43 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'objet actuel. |
+| obj | Objet | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet spécifié est égal à l'objet actuel ; sinon, faux.
+true si l'objet spécifié est égal à l'objet actuel ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ICircularString) {#equals}
 
-Indique si l'objet courant est égal à un autre objet du même type.
+Indique si l'objet actuel est égal à un autre objet du même type.
 
 ```csharp
 public bool Equals(ICircularString other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | ICircularString | Un objet à comparer avec cet objet. |
+| autre | ICircularString | Un objet à comparer avec cet objet. |
 
-### Return_Value
+### Valeur de retour
 
-true si l'objet courant est égal à*other* paramètre; sinon, faux.
+true si l'objet actuel est égal au paramètre *other* ; sinon, false.
 
-### Voir également
+### Voir aussi
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

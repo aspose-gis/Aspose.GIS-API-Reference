@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: ProjectedSpatialReferenceSystemParameters propriété. Ordre des axes. Par défaut àXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. Ordre des axes. Par défaut, XY."
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Ordre des axes. Par défaut àXY .
+Ordre des axes. Par défaut XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | Lancé dans le setter lorsque l'argument n'est pas un membre enum valide. |
+| ArgumentException | Lancé dans le setter lorsque l’argument n’est pas un membre d’énumération valide. |
 
-### Voir également
+### Voir aussi
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

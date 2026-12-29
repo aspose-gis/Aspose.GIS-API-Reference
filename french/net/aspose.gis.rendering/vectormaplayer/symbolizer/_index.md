@@ -1,7 +1,7 @@
 ---
-title: VectorMapLayer.Symbolizer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorMapLayer propriété. Symboliseur à utiliser pour rendre les entités de la couche.
+title: "VectorMapLayer.Symbolizer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété VectorMapLayer. Symbolizer à utiliser pour rendre les entités de la couche"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.rendering/vectormaplayer/symbolizer/
@@ -14,11 +14,11 @@ Symboliseur à utiliser pour rendre les entités de la couche.
 public VectorSymbolizer Symbolizer { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

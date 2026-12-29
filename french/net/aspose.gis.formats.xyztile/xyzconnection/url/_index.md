@@ -1,7 +1,7 @@
 ---
-title: XyzConnection.Url
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: XyzConnection propriété. Modèle dURL.
+title: "XyzConnection.Url"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété XyzConnection. Modèle d'URL"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.xyztile/xyzconnection/url/
@@ -14,10 +14,10 @@ Modèle d'URL.
 public string Url { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [XyzConnection](../)
-* espace de noms [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

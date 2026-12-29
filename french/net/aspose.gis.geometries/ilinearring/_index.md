@@ -1,9 +1,9 @@
 ---
-title: Interface ILinearRing
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Geometries.ILinearRing interface. Un anneau multivertex.
+title: "Interface ILinearRing"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Interface Aspose.Gis.Geometries.ILinearRing. Un anneau à multiples sommets."
 type: docs
-weight: 1030
+weight: 2810
 url: /fr/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
@@ -16,15 +16,15 @@ public interface ILinearRing : ILineString
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Détermine si la bague a un enroulement dans le sens des aiguilles d'une montre |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Détermine si l'anneau a un enroulement horaire. |
 | [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Obtient une copie modifiable de cette géométrie. |
 
-### Voir également
+### Voir aussi
 
 * interface [ILineString](../ilinestring/)
-* espace de noms [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

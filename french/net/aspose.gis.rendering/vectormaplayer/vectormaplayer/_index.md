@@ -1,7 +1,7 @@
 ---
-title: VectorMapLayer.VectorMapLayer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: VectorMapLayer constructeur. Crée une nouvelle instance avec le symboliseur par défaut.
+title: "VectorMapLayer.VectorMapLayer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur VectorMapLayer. Crée une nouvelle instance avec le symbolizer par défaut"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering/vectormaplayer/vectormaplayer/
@@ -14,7 +14,7 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 public VectorMapLayer(FeaturesSequence featuresSequence)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | Séquence de fonctionnalités. |
 
@@ -22,14 +22,14 @@ public VectorMapLayer(FeaturesSequence featuresSequence)
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,60 +41,62 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | Séquence de fonctionnalités. |
-| symbolizer | VectorSymbolizer | Symboliseur à utiliser pour rendre la couche. Si`null`, le symboliseur par défaut sera utilisé. |
+| symbolizer | VectorSymbolizer | Symbolizer à utiliser pour rendre la couche. Si `null`, le symbolizer par défaut sera utilisé. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling) {#constructor_2}
+## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) {#constructor_2}
 
 Crée une nouvelle instance avec le symboliseur par défaut.
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
-    Labeling labeling)
+    Labeling labeling, SpatialReferenceSystem defaultReferenceSystem = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | Séquence de fonctionnalités. |
-| symbolizer | VectorSymbolizer | Symboliseur à utiliser pour rendre la couche. Si`null`, le symboliseur par défaut sera utilisé. |
-| labeling | Labeling | Étiquetage à utiliser pour étiqueter les entités dans la couche. Si`null` , défaut[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) sera utilisé. |
+| symbolizer | VectorSymbolizer | Symbolizer à utiliser pour rendre la couche. Si `null`, le symbolizer par défaut sera utilisé. |
+| labeling | Labeling | Étiquetage à utiliser pour nommer les entités du calque. Si `null`, le [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
+| defaultReferenceSystem | SpatialReferenceSystem | Spécifie une valeur pour une référence spatiale source (layer\sequence) si elle est manquante. **null** sera utilisé par défaut. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, bool) {#constructor_5}
+## VectorMapLayer(VectorLayer, bool) {#constructor_6}
 
 Crée une nouvelle instance avec le symboliseur par défaut.
 
@@ -102,27 +104,27 @@ Crée une nouvelle instance avec le symboliseur par défaut.
 public VectorMapLayer(VectorLayer layer, bool keepOpen = true)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| layer | VectorLayer | Couche vectorielle. |
-| keepOpen | Boolean | `true` pour laisser le calque ouvert après le[`VectorMapLayer`](../) l'objet est éliminé ; sinon,`false` . |
+| couche | VectorLayer | Couche vectorielle. |
+| keepOpen | Boolean | `true` pour laisser la couche ouverte après que l'objet [`VectorMapLayer`](../) soit libéré ; sinon, `false`. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le calque est`null`. |
+| ArgumentNullException | Le calque est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, VectorSymbolizer, bool) {#constructor_4}
+## VectorMapLayer(VectorLayer, VectorSymbolizer, bool) {#constructor_5}
 
 Crée une nouvelle instance.
 
@@ -130,29 +132,29 @@ Crée une nouvelle instance.
 public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = true)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| layer | VectorLayer | Couche vectorielle. |
-| symbolizer | VectorSymbolizer | Symboliseur à utiliser pour rendre la couche. Si`null`, le symboliseur par défaut sera utilisé. |
-| keepOpen | Boolean | `true` pour laisser le calque ouvert après le[`VectorMapLayer`](../) l'objet est éliminé ; sinon,`false` . |
+| couche | VectorLayer | Couche vectorielle. |
+| symbolizer | VectorSymbolizer | Symbolizer à utiliser pour rendre la couche. Si `null`, le symbolizer par défaut sera utilisé. |
+| keepOpen | Boolean | `true` pour laisser la couche ouverte après que l'objet [`VectorMapLayer`](../) soit libéré ; sinon, `false`. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le calque est`null`. |
+| ArgumentNullException | Le calque est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, bool) {#constructor_3}
+## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, bool) {#constructor_4}
 
 Crée une nouvelle instance.
 
@@ -161,26 +163,61 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
     bool keepOpen = true)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| layer | VectorLayer | Couche vectorielle. |
-| symbolizer | VectorSymbolizer | Symboliseur à utiliser pour rendre le calque. Si`null` le symboliseur par défaut sera utilisé. |
-| labeling | Labeling | Étiquetage à utiliser pour étiqueter les entités dans la couche. Si`null` , défaut[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) sera utilisé. |
-| keepOpen | Boolean | `true` pour laisser le calque ouvert après le[`VectorMapLayer`](../) l'objet est éliminé ; sinon,`false` . |
+| couche | VectorLayer | Couche vectorielle. |
+| symbolizer | VectorSymbolizer | Symbolizer à utiliser pour rendre la couche. Si `null`, le symbolizer par défaut sera utilisé. |
+| labeling | Labeling | Étiquetage à utiliser pour nommer les entités du calque. Si `null`, le [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
+| keepOpen | Boolean | `true` pour laisser la couche ouverte après que l'objet [`VectorMapLayer`](../) soit libéré ; sinon, `false`. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Le calque est`null`. |
+| ArgumentNullException | Le calque est `null`. |
 
-### Voir également
+### Voir aussi
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* espace de noms [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## VectorMapLayer(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#constructor_3}
+
+Crée une nouvelle instance.
+
+```csharp
+public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = true)
+```
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| couche | VectorLayer | Couche vectorielle. |
+| symbolizer | VectorSymbolizer | Symbolizer à utiliser pour rendre la couche. Si `null`, le symbolizer par défaut sera utilisé. |
+| labeling | Labeling | Étiquetage à utiliser pour nommer les entités du calque. Si `null`, le [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) par défaut sera utilisé. |
+| defaultReferenceSystem | SpatialReferenceSystem | Spécifie une valeur pour une référence spatiale source (layer\sequence) si elle est manquante. **null** sera utilisé par défaut. |
+| keepOpen | Boolean | `true` pour laisser la couche ouverte après que l'objet [`VectorMapLayer`](../) soit libéré ; sinon, `false`. |
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | Le calque est `null`. |
+
+### Voir aussi
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [VectorMapLayer](../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

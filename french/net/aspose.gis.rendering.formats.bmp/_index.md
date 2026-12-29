@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Bmp
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Bmp lespace de noms fournit des classes pour travailler avec le format BMP.
+title: "Aspose.Gis.Rendering.Formats.Bmp"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Formats.Bmp fournit des classes pour travailler avec le format BMP"
 type: docs
-weight: 300
+weight: 680
 url: /fr/net/aspose.gis.rendering.formats.bmp/
 ---
-`Aspose.Gis.Formats.Bmp` l'espace de noms fournit des classes pour travailler avec le format BMP.
+`Aspose.Gis.Formats.Bmp` namespace fournit des classes pour travailler avec le format BMP.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [BmpRenderer](./bmprenderer/) | A[`Renderer`](../aspose.gis.rendering/renderer/) qui rend[`Map`](../aspose.gis.rendering/map/) dans le fichier BMP. |
+| [BmpRenderer](./bmprenderer/) | Un [`Renderer`](../aspose.gis.rendering/renderer/) qui rend [`Map`](../aspose.gis.rendering/map/) dans un fichier BMP. |
 
 

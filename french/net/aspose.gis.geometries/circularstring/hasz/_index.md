@@ -1,27 +1,27 @@
 ---
-title: CircularString.HasZ
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CircularString propriété. Obtient une valeur indiquant si cette instance a la coordonnée Z.
+title: "CircularString.HasZ"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété CircularString. Obtient une valeur indiquant si cette instance possède une coordonnée Z"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.geometries/circularstring/hasz/
 ---
 ## CircularString.HasZ property
 
-Obtient une valeur indiquant si cette instance a la coordonnée Z.
+Obtient une valeur indiquant si cette instance possède une coordonnée Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance a la coordonnée Z ; sinon,`false` .
+`true` si cette instance possède une coordonnée Z ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [CircularString](../)
-* espace de noms [Aspose.Gis.Geometries](../../circularstring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

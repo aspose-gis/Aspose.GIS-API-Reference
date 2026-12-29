@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CurvePolygon propriété. Obtient le nombre danneaux intérieurs.
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "CurvePolygon propriété. Obtient le nombre d'anneaux intérieurs"
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.geometries/curvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ Obtient le nombre d'anneaux intérieurs.
 public int InteriorRingsCount { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le nombre d'anneaux intérieurs.
 
-### Voir également
+### Voir aussi
 
 * class [CurvePolygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../curvepolygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

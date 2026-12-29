@@ -1,9 +1,9 @@
 ---
-title: Class VerticalDatum
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.SpatialReferencing.VerticalDatum classe. Indique la méthode utilisée pour les mesures verticales.
+title: "Classe VerticalDatum"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.SpatialReferencing.VerticalDatum classe. Indique la méthode utilisée pour les mesures verticales."
 type: docs
-weight: 2300
+weight: 4750
 url: /fr/net/aspose.gis.spatialreferencing/verticaldatum/
 ---
 ## VerticalDatum class
@@ -16,29 +16,29 @@ public class VerticalDatum : IdentifiableObject
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [VerticalDatum](verticaldatum/)(string, int, Identifier) | Créer une nouvelle instance. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | Un nombre entier, indiquant la méthode qui a été utilisée. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Si cet identifiant d'objet est un identifiant EPSG - retourne son code. Sinon - renvoie -1. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Si l'identifiant de cet objet est un identifiant EPSG, renvoyez son code. Sinon, renvoyez -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identifiant de cet objet identifiable. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Nom de cet objet. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Retourne une chaîne qui représente l'objet actuel. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Renvoie une chaîne qui représente l'objet actuel. |
 
-### Voir également
+### Voir aussi
 
 * class [IdentifiableObject](../identifiableobject/)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

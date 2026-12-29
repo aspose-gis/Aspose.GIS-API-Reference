@@ -1,42 +1,46 @@
 ---
-title: License.SetLicense
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: License méthode. Licence du composant.
+title: "License.SetLicense"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode License. Licence le composant"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis/license/setlicense/
 ---
 ## SetLicense(string) {#setlicense_1}
 
-Licence du composant.
+Licence le composant.
 
 ```csharp
 public void SetLicense(string licenseName)
 ```
 
-### Remarques
+## Remarques
 
-Essaie de trouver la licence aux emplacements suivants :
+Essaye de trouver la licence aux emplacements suivants :
 
 1. Chemin explicite.
 
-2. Le dossier qui contient l'assemblage du composant Aspose.
+2. Le dossier contenant l'assembly du composant Aspose.
 
-3. Le dossier qui contient l'assembly appelant du client.
+3. Le dossier contenant l'assembly appelant du client.
 
-4. Le dossier qui contient l'assembly d'entrée (démarrage).
+4. Le dossier contenant l'assembly d'entrée (démarrage).
 
 5. Une ressource intégrée dans l'assembly appelant du client.
 
-**Note:**Sur le .NET Compact Framework, essaie de trouver la licence uniquement dans ces emplacements :
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. Chemin explicite.
 
 2. Une ressource intégrée dans l'assembly appelant du client.
 
-### Exemples
+2. Le dossier contenant le fichier JAR du composant Aspose.
 
-Dans cet exemple, une tentative sera faite pour trouver un fichier de licence nommé MyLicense.lic dans le dossier qui contient le composant, dans le dossier qui contient l'assembly appelant, dans le dossier de l'assembly d'entrée, puis dans les ressources embarquées de l'assembly appelant. Peut être un nom de fichier complet ou court ou le nom d'une ressource intégrée. Utilisez une chaîne vide pour passer en mode d'évaluation.
+3. Le dossier contenant le fichier JAR appelant du client.
+
+## Exemples
+
+Dans cet exemple, une tentative sera faite pour trouver un fichier de licence nommé MyLicense.lic dans le dossier contenant le composant, dans le dossier contenant l'assembly appelant, dans le dossier de l'assembly d'entrée, puis dans les ressources intégrées de l'assembly appelant.
 
 ```csharp
 [C#]
@@ -51,31 +55,40 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
-### Voir également
+le fichier jar du composant:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+Peut être un nom de fichier complet ou court ou le nom d'une ressource intégrée. Utilisez une chaîne vide pour passer en mode d'évaluation.
+
+### Voir aussi
 
 * class [License](../)
-* espace de noms [Aspose.Gis](../../license/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SetLicense(Stream) {#setlicense}
 
-Licence du composant.
+Licence le composant.
 
 ```csharp
 public void SetLicense(Stream stream)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | stream | Stream | Un flux qui contient la licence. |
 
-### Remarques
+## Remarques
 
 Utilisez cette méthode pour charger une licence à partir d'un flux.
 
-### Exemples
+## Exemples
 
 ```csharp
 [C#]
@@ -88,12 +101,15 @@ license.SetLicense(myStream);
 
 Dim license as License = new License
 license.SetLicense(myStream)
+
+License license = new License();
+license.setLicense(myStream);
 ```
 
-### Voir également
+### Voir aussi
 
 * class [License](../)
-* espace de noms [Aspose.Gis](../../license/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

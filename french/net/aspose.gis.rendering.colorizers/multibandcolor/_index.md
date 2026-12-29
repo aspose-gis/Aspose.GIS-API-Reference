@@ -1,14 +1,14 @@
 ---
-title: Class MultiBandColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor classe. Le coloriseur multibande spécifie les composants rouge vert et bleu pour un raster.
+title: "Classe MultiBandColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Colorizers.MultiBandColor. Le coloriseur multibande spécifie les composants rouge, vert et bleu d'un raster."
 type: docs
-weight: 1510
+weight: 3960
 url: /fr/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Le coloriseur multibande spécifie les composants rouge, vert et bleu pour un raster.
+Multiband colorizer spécifie les composants rouge, vert et bleu pour un raster.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -16,23 +16,23 @@ public class MultiBandColor : RasterColorizer
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Default_Constructor |
+| [MultiBandColor](multibandcolor/)() | Initialise une nouvelle instance de la classe `MultiBandColor`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Spécifie le composant alpha pour notre raster. |
-| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Spécifie le composant bleu pour notre raster. |
-| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Spécifie le composant vert pour notre raster. |
-| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Spécifie le composant rouge pour notre raster. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Spécifie le composant alpha de notre raster. |
+| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Spécifie le composant bleu de notre raster. |
+| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Spécifie le composant vert de notre raster. |
+| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Spécifie le composant rouge de notre raster. |
 
-### Voir également
+### Voir aussi
 
 * class [RasterColorizer](../rastercolorizer/)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

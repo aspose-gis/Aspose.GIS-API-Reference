@@ -1,7 +1,7 @@
 ---
-title: EsriJsonOptions.NestedPropertiesSeparator
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: EsriJsonOptions propriété. Obtient ou définit une chaîne utilisée pour séparer les composants des attributs imbriqués. La valeur par défaut est _.
+title: "EsriJsonOptions.NestedPropertiesSeparator"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété EsriJsonOptions. Obtient ou définit une chaîne utilisée pour séparer les composants des attributs imbriqués. La valeur par défaut est _"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.formats.esrijson/esrijsonoptions/nestedpropertiesseparator/
@@ -14,14 +14,14 @@ Obtient ou définit une chaîne utilisée pour séparer les composants des attri
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-Ceci est une option de lecture - cela n'affecte pas l'écriture.
+Ceci est une option de lecture - elle n'affecte pas l'écriture.
 
-### Voir également
+### Voir aussi
 
 * class [EsriJsonOptions](../)
-* espace de noms [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

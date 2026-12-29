@@ -1,7 +1,7 @@
 ---
-title: IGeometry.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Obtient une copie modifiable de cette géométrie.
+title: "IGeometry.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "IGeometry méthode. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 340
 url: /fr/net/aspose.gis.geometries/igeometry/toeditable/
@@ -14,16 +14,16 @@ Obtient une copie modifiable de cette géométrie.
 public Geometry ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -36,11 +36,11 @@ public T ToEditable<T>()
     where T : Geometry
 ```
 
-| Paramètre | La description |
+| Paramètre | Description |
 | --- | --- |
-| T | Type de la géométrie à obtenir. Doit être héritier de[`Geometry`](../../geometry/) classe. |
+| T | Type de la géométrie à obtenir. Doit être un héritier de la classe [`Geometry`](../../geometry/). |
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
@@ -48,13 +48,13 @@ Une copie modifiable de cette géométrie.
 
 | exception | condition |
 | --- | --- |
-| InvalidCastException | Impossible de convertir une copie modifiable de cette géométrie en type*T* . |
+| InvalidCastException | Impossible de convertir une copie modifiable de cette géométrie en type *T*. |
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

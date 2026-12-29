@@ -1,7 +1,7 @@
 ---
-title: Point.Clone
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Point méthode. Clone cette instance.
+title: "Point.Clone"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Point. Clone cette instance"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.geometries/point/clone/
@@ -14,15 +14,15 @@ Clone cette instance.
 public override Geometry Clone()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Le clone de cette instance
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../../geometry/)
 * class [Point](../)
-* espace de noms [Aspose.Gis.Geometries](../../point/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

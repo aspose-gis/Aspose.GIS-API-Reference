@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasZ
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Geometry propriété. Obtient une valeur indiquant si cette instance a la coordonnée Z.
+title: "Geometry.HasZ"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Geometry. Obtient une valeur indiquant si cette instance possède une coordonnée Z."
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.geometries/geometry/hasz/
 ---
 ## Geometry.HasZ property
 
-Obtient une valeur indiquant si cette instance a la coordonnée Z.
+Obtient une valeur indiquant si cette instance possède une coordonnée Z.
 
 ```csharp
 public virtual bool HasZ { get; set; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance a la coordonnée Z ; sinon,`false` .
+`true` si cette instance possède une coordonnée Z ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Geometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../geometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

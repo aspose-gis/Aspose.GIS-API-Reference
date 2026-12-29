@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeDriver.CanOpenLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MapInfoInterchangeDriver propriété. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
+title: "MapInfoInterchangeDriver.CanOpenLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MapInfoInterchangeDriver. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
 public override bool CanOpenLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut ouvrir des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut ouvrir des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [MapInfoInterchangeDriver](../)
-* espace de noms [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

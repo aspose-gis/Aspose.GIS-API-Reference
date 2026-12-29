@@ -1,28 +1,28 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: DatabaseDriverOptions propriété. Détermine comment les SRS des géométries inconnues pour la base de données doivent être gérées lorsquelles sont ajoutées à la couche. La valeur par défaut estThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété DatabaseDriverOptions. Détermine comment le SRS des géométries inconnues pour la base de données doit être géré lorsqu'elles sont ajoutées à la couche. La valeur par défaut est ThrowException"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-Détermine comment les SRS des géométries inconnues pour la base de données doivent être gérées lorsqu'elles sont ajoutées à la couche. La valeur par défaut estThrowException .
+Détermine comment le SRS des géométries inconnues pour la base de données doit être géré lorsqu'elles sont ajoutées à la couche. La valeur par défaut est ThrowException.
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### Remarques
+## Remarques
 
-Ceci est une option de création - cela n'affecte pas l'ouverture.
+Il s'agit d'une option de création - elle n'affecte pas l'ouverture.
 
-### Voir également
+### Voir aussi
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* espace de noms [Aspose.Gis](../../databasedriveroptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.MapInfoTab
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.MapInfoTab namespace fournit des classes pour travailler avec le format MapInfo Tab.
+title: "Aspose.Gis.Formats.MapInfoTab"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Formats.MapInfoTab fournit des classes pour travailler avec le format MapInfo Tab"
 type: docs
-weight: 150
+weight: 380
 url: /fr/net/aspose.gis.formats.mapinfotab/
 ---
 `Aspose.Gis.Formats.MapInfoTab` namespace fournit des classes pour travailler avec le format MapInfo Tab.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
 | [MapInfoTabDriver](./mapinfotabdriver/) | Un pilote pour le format MapInfo Tab. |
-| [MapInfoTabOptions](./mapinfotaboptions/) | Options spécifiques au pilote pour le format de l'onglet MapInfo. |
+| [MapInfoTabOptions](./mapinfotaboptions/) | Options spécifiques au pilote pour le format MapInfo Tab. |
 
 

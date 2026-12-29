@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Width
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttribute propriété. Obtient ou définit la largeur maximale autorisée de la représentation en caractères de lattribut.
+title: "FeatureAttribute.Width"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FeatureAttribute. Obtient ou définit la largeur maximale autorisée de la représentation en caractères de l'attribut"
 type: docs
-weight: 100
+weight: 110
 url: /fr/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
@@ -20,10 +20,10 @@ public int? Width { get; set; }
 | --- | --- |
 | InvalidOperationException | L'attribut est verrouillé. |
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttribute](../)
-* espace de noms [Aspose.Gis](../../featureattribute/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,59 +1,59 @@
 ---
-title: Extent.Grow
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Agrandit cette étendue afin dinclure largument.
+title: "Extent.Grow"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Étend cette étendue afin qu'elle inclue l'argument"
 type: docs
 weight: 160
 url: /fr/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Agrandit cette étendue afin d'inclure l'argument.
+Agrandit cette étendue afin qu'elle inclue l'argument.
 
 ```csharp
 public void Grow(Extent extent)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| extent | Extent | Autre mesure. |
+| étendue | Étendue | Autre étendue. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cette ampleur et l'argument n'est pas`null` et pas égaux les uns aux autres. |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) de cet extent et de l'argument ne sont tous deux pas `null` et ne sont pas égaux. |
 
-### Remarques
+## Remarques
 
-Si[`SpatialReferenceSystem`](../spatialreferencesystem/) de ce SRS est`null` puis il est mis à jour avec SRS de l'argument.
+Si le [`SpatialReferenceSystem`](../spatialreferencesystem/) de ce SRS est `null`, il est alors mis à jour avec le SRS de l'argument.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Agrandit cette étendue afin d'inclure le point spécifié.
+Agrandit cette étendue afin qu'elle inclue le point spécifié.
 
 ```csharp
 public void Grow(double x, double y)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
 | x | Double | Coordonnée X à inclure. |
 | y | Double | Coordonnée Y à inclure. |
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

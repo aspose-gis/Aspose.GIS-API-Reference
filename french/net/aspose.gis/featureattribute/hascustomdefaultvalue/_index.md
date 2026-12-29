@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeatureAttribute propriété. Obtient une valeur indiquant si la valeur par défaut prédéfinie pour cet attribut a été remplacée par une valeur personnalisée.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FeatureAttribute. Obtient une valeur indiquant si la valeur par défaut prédéfinie pour cet attribut a été remplacée par une valeur personnalisée"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Obtient une valeur indiquant si la valeur par défaut prédéfinie pour cet attribut a été remplacée par une valeur personnalisée.
+Obtient une valeur indiquant si la valeur par défaut pré‑définie pour cet attribut a été remplacée par une valeur personnalisée.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`vrai` si cette instance a une valeur par défaut personnalisée ; sinon,`FAUX` .
+`true` si cette instance possède une valeur par défaut personnalisée ; sinon, `false`.
 
-### Remarques
+## Remarques
 
-Sauf siObject) a été appelée, la valeur de cette propriété est`FAUX` .
+À moins que Object) ait été appelé, la valeur de cette propriété est `false`.
 
-### Voir également
+### Voir aussi
 
 * class [FeatureAttribute](../)
-* espace de noms [Aspose.Gis](../../featureattribute/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

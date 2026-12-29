@@ -1,81 +1,81 @@
 ---
-title: FeaturesSequence.WhereIntersects
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FeaturesSequence méthode. Filtre les entités en fonction de lunion de toutes les géométries dans dautres séquences dentités.
+title: "FeaturesSequence.WhereIntersects"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode FeaturesSequence. Filtre les entités en fonction de l'union de toutes les géométries dans une autre séquence d'entités"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis/featuressequence/whereintersects/
 ---
 ## WhereIntersects(FeaturesSequence) {#whereintersects_1}
 
-Filtre les entités en fonction de l'union de toutes les géométries dans d'autres séquences d'entités.
+Filtre les features en fonction de l'union de toutes les géométries dans une autre séquence de features.
 
 ```csharp
 public FeaturesSequence WhereIntersects(FeaturesSequence sequence)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| sequence | FeaturesSequence | Séquence d'autres fonctionnalités. |
+| séquence | FeaturesSequence | Autre séquence d'entités. |
 
-### Return_Value
+### Valeur de retour
 
-Entités qui se croisent avec l'union de toutes les géométries dans d'autres séquences d'entités.
+Entités qui intersectent l'union de toutes les géométries dans une autre séquence d'entités.
 
-### Voir également
+### Voir aussi
 
 * class [FeaturesSequence](../)
-* espace de noms [Aspose.Gis](../../featuressequence/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(IGeometry) {#whereintersects_2}
 
-Filtre les entités en fonction de la géométrie fournie.
+Filtre les features en fonction de la géométrie fournie.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(IGeometry geometry)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| geometry | IGeometry | Géométrie du filtre. |
+| géométrie | IGeometry | Filtrer la géométrie. |
 
-### Return_Value
+### Valeur de retour
 
-Entités qui croisent la géométrie fournie.
+Entités qui intersectent la géométrie fournie.
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [FeaturesSequence](../)
-* espace de noms [Aspose.Gis](../../featuressequence/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(Extent) {#whereintersects}
 
-Filtre les entités en fonction de l'étendue.
+Filtre les features en fonction de l'étendue.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(Extent extent)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| extent | Extent | Étendue du filtre. |
+| étendue | Étendue | Filtrer l'étendue. |
 
-### Return_Value
+### Valeur de retour
 
-Entités qui croisent la géométrie fournie.
+Entités qui intersectent la géométrie fournie.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* espace de noms [Aspose.Gis](../../featuressequence/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

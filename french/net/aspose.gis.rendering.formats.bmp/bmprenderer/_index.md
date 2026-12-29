@@ -1,14 +1,14 @@
 ---
-title: Class BmpRenderer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer classe. ARenderer qui rendMap dans le fichier BMP.
+title: "Classe BmpRenderer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer. Un Renderer qui rend la Map dans un fichier BMP"
 type: docs
-weight: 1560
+weight: 4010
 url: /fr/net/aspose.gis.rendering.formats.bmp/bmprenderer/
 ---
 ## BmpRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) qui rend[`Map`](../../aspose.gis.rendering/map/) dans le fichier BMP.
+Un [`Renderer`](../../aspose.gis.rendering/renderer/) qui rend le [`Map`](../../aspose.gis.rendering/map/) dans un fichier BMP.
 
 ```csharp
 public class BmpRenderer : Renderer
@@ -16,15 +16,15 @@ public class BmpRenderer : Renderer
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Rend la carte. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Rend la carte. |
 
-### Voir également
+### Voir aussi
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* espace de noms [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
+* assembly [Aspose.GIS](../../)
 
 

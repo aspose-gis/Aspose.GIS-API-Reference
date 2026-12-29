@@ -1,32 +1,32 @@
 ---
-title: Extent.Equals
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Indique si lobjet courant est égal à un autre objet du même type.
+title: "Extent.Equals"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Indique si l'objet actuel est égal à un autre objet du même type"
 type: docs
 weight: 130
 url: /fr/net/aspose.gis/extent/equals/
 ---
 ## Equals(Extent) {#equals}
 
-Indique si l'objet courant est égal à un autre objet du même type.
+Indique si l'objet actuel est égal à un autre objet du même type.
 
 ```csharp
 public bool Equals(Extent other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | Extent | Un objet à comparer avec cet objet. |
+| autre | Étendue | Un objet à comparer avec cet objet. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si l'objet courant est égal à*other* paramètre; sinon,`false`.
+`true` si l'objet actuel est égal au paramètre *other* ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Détermine si l'objet spécifié est égal à l'objet actuel.
 public override bool Equals(object obj)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | Object | Objet à comparer avec l'objet actuel. |
+| obj | Objet | L'objet à comparer avec l'objet actuel. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si l'objet spécifié est égal à l'objet courant ; sinon,`false`.
+`true` si l'objet spécifié est égal à l'objet actuel ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

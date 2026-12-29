@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.VerticalInterval
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MarkerPatternFill propriété. Spécifie lintervalle vertical entre les marqueurs.
+title: "MarkerPatternFill.VerticalInterval"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MarkerPatternFill. Spécifie l'intervalle vertical entre les marqueurs."
 type: docs
 weight: 70
 url: /fr/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticalinterval/
@@ -14,11 +14,11 @@ Spécifie l'intervalle vertical entre les marqueurs.
 public Measurement VerticalInterval { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

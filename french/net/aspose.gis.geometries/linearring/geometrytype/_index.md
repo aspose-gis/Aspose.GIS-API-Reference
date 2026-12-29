@@ -1,7 +1,7 @@
 ---
-title: LinearRing.GeometryType
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LinearRing propriété. Obtient le type de la géométrie.
+title: "LinearRing.GeometryType"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "LinearRing propriété. Obtient le type de la géométrie"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geometries/linearring/geometrytype/
@@ -14,15 +14,15 @@ Obtient le type de la géométrie.
 public override GeometryType GeometryType { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
 Le type de la géométrie.
 
-### Voir également
+### Voir aussi
 
 * enum [GeometryType](../../geometrytype/)
 * class [LinearRing](../)
-* espace de noms [Aspose.Gis.Geometries](../../linearring/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

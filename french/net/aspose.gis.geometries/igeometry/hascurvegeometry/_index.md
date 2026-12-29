@@ -1,7 +1,7 @@
 ---
-title: IGeometry.HasCurveGeometry
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry propriété. Obtient une valeur indiquant si cette géométrie est ou contient une géométrie courbe non linéaire.
+title: "IGeometry.HasCurveGeometry"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété IGeometry. Obtient une valeur indiquant si cette géométrie est ou contient une courbe, pas une géométrie linéaire"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.geometries/igeometry/hascurvegeometry/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si cette géométrie est ou contient une géométri
 public bool HasCurveGeometry { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`false` si cette géométrie et toutes les géométries qu'elle contient sont linéaires ; sinon,`true` .
+`false` si cette géométrie et toutes les géométries qu'elle contient sont linéaires ; sinon, `true`.
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

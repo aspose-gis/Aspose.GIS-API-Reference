@@ -1,7 +1,7 @@
 ---
-title: Point.Z
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Point propriété. Obtient ou définit une valeur pour la coordonnée z.
+title: "Point.Z"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Point propriété. Obtient ou définit une valeur pour la coordonnée z"
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.geometries/point/z/
@@ -18,12 +18,12 @@ public double Z { get; set; }
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | La géométrie n'a pas de coordonnée Z. |
+| InvalidOperationException | La géométrie ne possède pas de coordonnée Z. |
 
-### Voir également
+### Voir aussi
 
 * class [Point](../)
-* espace de noms [Aspose.Gis.Geometries](../../point/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

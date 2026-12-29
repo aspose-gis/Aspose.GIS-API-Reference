@@ -1,7 +1,7 @@
 ---
-title: Extent.op_Inequality
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Extent méthode. Implémente lopérateur .
+title: "Extent.op_Inequality"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Extent. Implémente l'opérateur"
 type: docs
 weight: 240
 url: /fr/net/aspose.gis/extent/op_inequality/
@@ -14,19 +14,19 @@ Implémente l'opérateur '!='.
 public static bool operator !=(Extent left, Extent right)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| left | Extent | Première argumentation. |
-| right | Extent | Deuxième argument. |
+| gauche | Étendue | Premier argument. |
+| droite | Étendue | Deuxième argument. |
 
-### Return_Value
+### Valeur de retour
 
 Valeur indiquant si les arguments ne sont pas égaux.
 
-### Voir également
+### Voir aussi
 
 * class [Extent](../)
-* espace de noms [Aspose.Gis](../../extent/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

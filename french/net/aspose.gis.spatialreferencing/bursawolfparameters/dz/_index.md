@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Dz
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BursaWolfParameters propriété. Dz en mètres.
+title: "BursaWolfParameters.Dz"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "BursaWolfParameters propriété. Dz en mètres"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/dz/
@@ -14,10 +14,10 @@ Dz en mètres.
 public double Dz { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BursaWolfParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

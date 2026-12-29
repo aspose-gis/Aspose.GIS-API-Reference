@@ -1,7 +1,7 @@
 ---
-title: LabelingRule.Labeling
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LabelingRule propriété. Libellé à appliquer à lentité.
+title: "LabelingRule.Labeling"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété LabelingRule. Étiquetage à appliquer à l'entité"
 type: docs
 weight: 60
 url: /fr/net/aspose.gis.rendering.labelings/labelingrule/labeling/
@@ -14,11 +14,11 @@ Libellé à appliquer à l'entité.
 public Labeling Labeling { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

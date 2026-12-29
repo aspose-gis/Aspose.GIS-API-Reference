@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: AbstractPath méthode. Ouvre ceciRésuméCheminsous forme de fichier.
+title: "AbstractPath.Open"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode AbstractPath. Ouvre cet AbstractPath en tant que fichier"
 type: docs
 weight: 120
 url: /fr/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-Ouvre ceci`RésuméChemin`sous forme de fichier.
+Ouvre ce `AbstractPath` en tant que fichier.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| access | FileAccess | Spécifie un sous-ensemble d'opérations pouvant être effectuées sur unStream. |
+| accès | FileAccess | Spécifie un sous-ensemble d'opérations pouvant être effectuées sur un Stream. |
 
-### Return_Value
+### Valeur de retour
 
-UNStream ouvert avec le spécifiéFileAccess .
+Un flux (Stream) ouvert avec le FileAccess spécifié.
 
-### Remarques
+## Remarques
 
-Si*access* a le drapeauWrite défini et que le fichier n'existe pas, un héritier doit le créer. Un`RésuméChemin` peut être ouvert plusieurs fois par`Aspose.GIS` . Ceci est nécessaire pour lire un file indépendamment avec plusieurs flux. Vous ne devez pas mettre en cache le résultat mais plutôt renvoyer newStream chaque fois cette méthode est appelée.
+Si *access* possède le drapeau Write activé, et que le fichier n'existe pas, un implémenteur doit le créer.  Un `AbstractPath` peut être ouvert plusieurs fois par `Aspose.GIS`. Cela est nécessaire afin de lire un fichier indépendamment avec plusieurs flux. Vous ne devez pas mettre en cache le résultat mais plutôt renvoyer un nouveau Stream à chaque appel de cette méthode.
 
-### Voir également
+### Voir aussi
 
 * class [AbstractPath](../)
-* espace de noms [Aspose.Gis](../../abstractpath/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

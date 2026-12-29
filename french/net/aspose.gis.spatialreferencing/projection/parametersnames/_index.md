@@ -1,23 +1,23 @@
 ---
-title: Projection.ParametersNames
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Projection propriété. Obtient une collection énumérable de noms de paramètres donnés à cette projection
+title: "Projection.ParametersNames"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Projection. Obtient une collection énumérable des noms des paramètres fournis à cette projection"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.spatialreferencing/projection/parametersnames/
 ---
 ## Projection.ParametersNames property
 
-Obtient une collection énumérable de noms de paramètres donnés à cette projection
+Obtient une collection énumérable des noms des paramètres fournis à cette projection
 
 ```csharp
 public IList<string> ParametersNames { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Projection](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../projection/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

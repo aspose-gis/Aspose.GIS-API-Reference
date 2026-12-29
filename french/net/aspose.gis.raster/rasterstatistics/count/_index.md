@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Count
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterStatistics propriété. Nombre de cellules ou de pixels comptés pour les statistiques récapitulatives.
+title: "RasterStatistics.Count"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterStatistics. Nombre de cellules ou de pixels comptés pour les statistiques récapitulatives."
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.raster/rasterstatistics/count/
@@ -14,10 +14,10 @@ Nombre de cellules ou de pixels comptés pour les statistiques récapitulatives.
 public double? Count { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [RasterStatistics](../)
-* espace de noms [Aspose.Gis.Raster](../../rasterstatistics/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetExtension
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: AbstractPath méthode. Renvoie lextension de ceAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode AbstractPath. Retourne l'extension de cet AbstractPath."
 type: docs
 weight: 70
 url: /fr/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-Renvoie l'extension de ce[`AbstractPath`](../) .
+Retourne l'extension de ce [`AbstractPath`](../).
 
 ```csharp
 public string GetExtension()
 ```
 
-### Return_Value
+### Valeur de retour
 
-L'extension de ce[`AbstractPath`](../) (y compris le point ".") ou une chaîne vide si le[`AbstractPath`](../) n'a pas d'extension.
+L'extension de ce [`AbstractPath`](../) (y compris le point \".\") ou une chaîne vide si le [`AbstractPath`](../) n'a pas d'extension.
 
-### Exemples
+## Exemples
 
-Pour un`RésuméChemin` avec[`Location`](../location/) égal à`"/répertoire/fichier.txt"` la propriété this renvoie`".SMS"` .
+Pour un `AbstractPath` avec [`Location`](../location/) égal à `\"/directory/file.txt\"`, cette propriété renvoie `\".txt\"`.
 
-### Voir également
+### Voir aussi
 
 * class [AbstractPath](../)
-* espace de noms [Aspose.Gis](../../abstractpath/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

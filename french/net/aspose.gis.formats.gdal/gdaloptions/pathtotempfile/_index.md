@@ -1,23 +1,23 @@
 ---
-title: GdalOptions.PathToTempFile
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: GdalOptions propriété. Chemin daccès aux fichiers temporaires.
+title: "GdalOptions.PathToTempFile"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété GdalOptions. Chemin vers les fichiers temporaires"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.formats.gdal/gdaloptions/pathtotempfile/
 ---
 ## GdalOptions.PathToTempFile property
 
-Chemin d'accès aux fichiers temporaires.
+Chemin vers les fichiers temporaires.
 
 ```csharp
 public string PathToTempFile { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [GdalOptions](../)
-* espace de noms [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

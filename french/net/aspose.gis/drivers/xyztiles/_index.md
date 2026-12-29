@@ -1,24 +1,24 @@
 ---
-title: Drivers.XyzTiles
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Drivers propriété. Un pilote pour la carte Web tuilée comme OpenStreetMaps Google Maps etc.
+title: "Drivers.XyzTiles"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Drivers. Un pilote pour les cartes web en tuiles comme OpenStreetMaps, Google Maps, etc."
 type: docs
-weight: 190
+weight: 260
 url: /fr/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-Un pilote pour la carte Web tuilée comme OpenStreetMaps, Google Maps, etc.
+Un pilote pour la carte web en tuiles comme OpenStreetMaps, Google Maps, etc.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* espace de noms [Aspose.Gis](../../drivers/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

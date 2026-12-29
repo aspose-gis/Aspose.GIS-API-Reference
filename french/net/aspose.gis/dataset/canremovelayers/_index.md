@@ -1,7 +1,7 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Dataset propriété. Obtient une valeur indiquant si ce jeu de données peut supprimer des couches vectorielles.
+title: "Dataset.CanRemoveLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété Dataset. Obtient une valeur indiquant si cet ensemble de données peut supprimer des couches vectorielles"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis/dataset/canremovelayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce jeu de données peut supprimer des couches ve
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce jeu de données peut supprimer des couches vectorielles ; sinon,`false` .
+`true`, si cet ensemble de données peut supprimer des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Dataset](../)
-* espace de noms [Aspose.Gis](../../dataset/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

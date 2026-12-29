@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Geometries.IPolygon interface. AICurvePolygon dont les limites sont définies par des anneaux linéaires.
+title: "Interface IPolygon"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Interface Aspose.Gis.Geometries.IPolygon. Un IPolygon dont les limites sont définies par des anneaux linéaires"
 type: docs
-weight: 1100
+weight: 2880
 url: /fr/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/) dont les limites sont définies par des anneaux linéaires.
+Un `IPolygon` dont les limites sont définies par des anneaux linéaires.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -16,21 +16,21 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Obtient l'anneau extérieur. |
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Obtient l'anneau intérieur par son index. |
+| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Obtient l'anneau intérieur par son indice. |
 | [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Obtient une copie modifiable de cette géométrie. |
 
-### Voir également
+### Voir aussi
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* espace de noms [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

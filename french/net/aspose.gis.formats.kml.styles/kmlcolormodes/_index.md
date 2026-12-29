@@ -1,14 +1,14 @@
 ---
-title: Enum KmlColorModes
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlColorModes énumération. Spécifie le mode couleur dun élément graphique.
+title: "Enum KmlColorModes"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlColorModes enum. Spécifie le mode couleur pour un élément graphique."
 type: docs
-weight: 440
+weight: 2080
 url: /fr/net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 ## KmlColorModes enumeration
 
-Spécifie le mode couleur d'un élément graphique.
+Spécifie le mode couleur pour un élément graphique.
 
 ```csharp
 public enum KmlColorModes
@@ -16,14 +16,14 @@ public enum KmlColorModes
 
 ### Valeurs
 
-| Nom | Évaluer | La description |
+| Nom | Valeur | Description |
 | --- | --- | --- |
-| Normal | `0` | Spécifie une seule valeur de couleur. |
+| Normal | `0` | Spécifie une valeur de couleur unique. |
 | Random | `1` | Spécifie d'utiliser une valeur de couleur aléatoire. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

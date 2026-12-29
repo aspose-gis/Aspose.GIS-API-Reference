@@ -1,9 +1,9 @@
 ---
-title: Class RasterRect
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Raster.RasterRect classe. Bloc de cellules raster.
+title: "Classe RasterRect"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Raster.RasterRect. Bloc de cellules raster"
 type: docs
-weight: 1410
+weight: 3850
 url: /fr/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
@@ -16,13 +16,13 @@ public class RasterRect
 
 ## Constructeurs
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | Créer une instance de`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | Crée une instance de `RasterRect`. |
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Obtient la hauteur (nombre de lignes). |
 | [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Obtient la largeur (nombre de colonnes). |
@@ -31,13 +31,13 @@ public class RasterRect
 
 ## Méthodes
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Retourne une chaîne qui représente l'objet actuel. |
+| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Renvoie une chaîne qui représente l'objet actuel. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

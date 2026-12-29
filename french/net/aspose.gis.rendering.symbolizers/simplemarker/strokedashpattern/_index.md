@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.StrokeDashPattern
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleMarker propriété. Spécifie un tableau de distances qui spécifie les longueurs des tirets et des espaces alternés dans les lignes en pointillés.
+title: "SimpleMarker.StrokeDashPattern"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleMarker. Spécifie un tableau de distances qui indique les longueurs des tirets et des espaces alternés dans les lignes pointillées"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashpattern/
 ---
 ## SimpleMarker.StrokeDashPattern property
 
-Spécifie un tableau de distances qui spécifie les longueurs des tirets et des espaces alternés dans les lignes en pointillés.
+Spécifie un tableau de distances qui définit les longueurs des tirets et espaces alternés dans les lignes pointillées.
 
 ```csharp
 public IEnumerable<Measurement> StrokeDashPattern { get; set; }
@@ -19,13 +19,13 @@ public IEnumerable<Measurement> StrokeDashPattern { get; set; }
 | exception | condition |
 | --- | --- |
 | ArgumentOutOfRangeException | Toute valeur dans le tableau est inférieure ou égale à zéro. |
-| ArgumentNullException | L'argument est`null` . |
+| ArgumentNullException | L'argument est `null`. |
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

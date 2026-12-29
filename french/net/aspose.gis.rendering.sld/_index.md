@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Sld lespace de noms fournit des classes pour configurer limportation SLD.
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "L'espace de noms Aspose.Gis.Rendering.Sld fournit des classes pour configurer l'importation SLD."
 type: docs
-weight: 350
+weight: 730
 url: /fr/net/aspose.gis.rendering.sld/
 ---
-`Aspose.Gis.Rendering.Sld` l'espace de noms fournit des classes pour configurer l'importation SLD.
+`Aspose.Gis.Rendering.Sld` espace de noms fournit des classes pour configurer l'importation SLD.
 
-## Des classes
+## Classes
 
-| Classer | La description |
+| Classe | Description |
 | --- | --- |
-| [SldImportOptions](./sldimportoptions/) | Options d'importation du fichier de description de calque stylisé (Sld). |
+| [SldImportOptions](./sldimportoptions/) | Options pour l'importation du fichier Styled Layer Descriptor (Sld). |
 
 

@@ -1,27 +1,27 @@
 ---
-title: Point.HasZ
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Point propriété. Obtient une valeur indiquant si cette instance a la coordonnée Z.
+title: "Point.HasZ"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Point propriété. Obtient une valeur indiquant si cette instance possède une coordonnée Z"
 type: docs
 weight: 50
 url: /fr/net/aspose.gis.geometries/point/hasz/
 ---
 ## Point.HasZ property
 
-Obtient une valeur indiquant si cette instance a la coordonnée Z.
+Obtient une valeur indiquant si cette instance possède une coordonnée Z.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` si cette instance a la coordonnée Z ; sinon,`false` .
+`true` si cette instance possède une coordonnée Z ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [Point](../)
-* espace de noms [Aspose.Gis.Geometries](../../point/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

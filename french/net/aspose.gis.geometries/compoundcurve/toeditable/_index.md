@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.ToEditable
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: CompoundCurve méthode. Obtient une copie modifiable de cette géométrie.
+title: "CompoundCurve.ToEditable"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "CompoundCurve méthode. Obtient une copie modifiable de cette géométrie"
 type: docs
 weight: 190
 url: /fr/net/aspose.gis.geometries/compoundcurve/toeditable/
@@ -14,14 +14,14 @@ Obtient une copie modifiable de cette géométrie.
 public CompoundCurve ToEditable()
 ```
 
-### Return_Value
+### Valeur de retour
 
 Une copie modifiable de cette géométrie.
 
-### Voir également
+### Voir aussi
 
 * class [CompoundCurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../compoundcurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Polygon méthode. Ajoute un anneau intérieur.
+title: "Polygon.AddInteriorRing"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode Polygon. Ajoute un anneau intérieur"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.geometries/polygon/addinteriorring/
@@ -14,22 +14,22 @@ Ajoute un anneau intérieur.
 public void AddInteriorRing(ILinearRing ring)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| ring | ILinearRing | La bague à ajouter. |
+| anneau | ILinearRing | L'anneau à ajouter. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) de cette géométrie et[`SpatialReferenceSystem`](../spatialreferencesystem/) d'argument sont tous les deux not `null` et ne sont pas égaux les uns aux autres. |
+| ArgumentNullException | L’argument est `null`. |
+| ArgumentException | `[SpatialReferenceSystem](../../igeometry/spatialreferencesystem/) de cette géométrie et [SpatialReferenceSystem](../spatialreferencesystem/) de l'argument ne sont pas `null` et ne sont pas égaux l'un à l'autre. |
 
-### Voir également
+### Voir aussi
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* espace de noms [Aspose.Gis.Geometries](../../polygon/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

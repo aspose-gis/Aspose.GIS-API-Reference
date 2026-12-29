@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetDistanceTo
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Calcule la distance minimale entre cette géométrie et une géométrie spécifiée.
+title: "IGeometry.GetDistanceTo"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Calcule la distance minimale entre cette géométrie et une géométrie spécifiée"
 type: docs
 weight: 230
 url: /fr/net/aspose.gis.geometries/igeometry/getdistanceto/
@@ -14,25 +14,25 @@ Calcule la distance minimale entre cette géométrie et une géométrie spécifi
 public double GetDistanceTo(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie à laquelle trouver la distance. |
+| autre | IGeometry | Une géométrie vers laquelle calculer la distance. |
 
-### Return_Value
+### Valeur de retour
 
-Si les deux géométries ne sont pas[`IsEmpty`](../isempty/) - une distance entre les points les plus proches des géométries. Si au moins une géométrie est vide -1 est renvoyé.
+Si les deux géométries ne sont pas [`IsEmpty`](../isempty/), une distance entre les points les plus proches des géométries est renvoyée. Si au moins une géométrie est vide, -1 est renvoyé.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalents. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Voir également
+### Voir aussi
 
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: AbstractPath méthode. Renvoie les chemins situés à lintérieur de ceRésuméChemin  si cest un répertoire.
+title: "AbstractPath.ListDirectory"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode AbstractPath. Retourne les chemins situés à l'intérieur de cet AbstractPath s'il s'agit d'un répertoire"
 type: docs
 weight: 110
 url: /fr/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-Renvoie les chemins situés à l'intérieur de ce`RésuméChemin` , si c'est un répertoire.
+Renvoie les chemins situés à l'intérieur de ce `AbstractPath`, s'il s'agit d'un répertoire.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Chemins situés à l'intérieur de ce`RésuméChemin` .
+Chemins situés à l'intérieur de ce `AbstractPath`.
 
-### Voir également
+### Voir aussi
 
 * class [AbstractPath](../)
-* espace de noms [Aspose.Gis](../../abstractpath/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Covers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IGeometry méthode. Détermine si cette géométrie couvre une géométrie spécifiée.
+title: "IGeometry.Covers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IGeometry. Détermine si cette géométrie couvre une géométrie spécifiée"
 type: docs
 weight: 150
 url: /fr/net/aspose.gis.geometries/igeometry/covers/
@@ -14,36 +14,36 @@ Détermine si cette géométrie couvre une géométrie spécifiée.
 public bool Covers(IGeometry other)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| other | IGeometry | Une géométrie. |
+| autre | IGeometry | Une géométrie. |
 
-### Return_Value
+### Valeur de retour
 
-`true` si cette géométrie "couvre spatialement" une autre géométrie.`false` sinon.
+`true` si cette géométrie "spatially covers" une autre géométrie. `false` sinon.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | L'argument est`null`. |
-| ArgumentException | L'une des géométries est invalide de sorte que l'opération ne peut pas être terminée. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalentes. Vous pouvez utiliser[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir des géométries dans le même système de référence spatial . |
+| ArgumentNullException | L'argument est `null`. |
+| ArgumentException | L'une des géométries est invalide d'une manière qui empêche l'opération de se terminer. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) des géométries ne sont pas équivalents. Vous pouvez utiliser [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) afin de convertir les géométries vers le même système de référence spatiale. |
 
-### Remarques
+## Remarques
 
-Cette méthode teste si une géométrie en recouvre une autre en termes de matrice d'intersection DE-9IM. Une géométrie en recouvre une autre, si la géométrie contient tous les points d'une autre géométrie. Cette méthode est similaire à[`SpatiallyContains`](../spatiallycontains/) , mais revient`true` plus souvent, car il ne fait pas la distinction entre les points intérieurs et les points limites. Donc, si la géométrie A se trouve sur la limite de géométrie B,[`SpatiallyContains`](../spatiallycontains/) Retour`false` , alors que cette méthode retourne`true`. Cette méthode équivaut à :
+Cette méthode teste si une géométrie couvre une autre selon la matrice d'intersection DE-9IM. Une géométrie couvre une autre si elle contient chaque point de l'autre géométrie. Cette méthode est similaire à [`SpatiallyContains`](../spatiallycontains/), mais renvoie `true` plus souvent, car elle ne fait pas la distinction entre les points intérieurs et les points de bordure. Ainsi, si la géométrie A se trouve sur la bordure de la géométrie B, [`SpatiallyContains`](../spatiallycontains/) renvoie `false`, tandis que cette méthode renvoie `true`. Cette méthode est équivalente à :
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
 ```
 
-### Voir également
+### Voir aussi
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* espace de noms [Aspose.Gis.Geometries](../../igeometry/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

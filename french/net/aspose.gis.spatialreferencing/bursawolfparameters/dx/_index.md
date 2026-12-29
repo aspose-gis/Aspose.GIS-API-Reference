@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Dx
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: BursaWolfParameters propriété. Dx en mètres.
+title: "BursaWolfParameters.Dx"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété BursaWolfParameters. Dx en mètres"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.spatialreferencing/bursawolfparameters/dx/
@@ -14,10 +14,10 @@ Dx en mètres.
 public double Dx { get; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [BursaWolfParameters](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

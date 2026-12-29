@@ -1,24 +1,24 @@
 ---
-title: MarkerCluster.Marker
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MarkerCluster propriété. Spécifie le symboliseur ponctuel au centre du cluster.
+title: "MarkerCluster.Marker"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété MarkerCluster. Spécifie le symboliseur de marqueur dans le centre du groupe"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 ---
 ## MarkerCluster.Marker property
 
-Spécifie le symboliseur ponctuel au centre du cluster.
+Spécifie le symboliseur de marqueur dans le centre du groupe.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

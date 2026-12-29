@@ -1,14 +1,14 @@
 ---
-title: Class Renderers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: Aspose.Gis.Rendering.Renderers classe. Moteurs de rendu pour tous les formats pris en charge.
+title: "Classe Renderers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Classe Aspose.Gis.Rendering.Renderers. Moteurs de rendu pour tous les formats pris en charge."
 type: docs
-weight: 1780
+weight: 4230
 url: /fr/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
 
-Moteurs de rendu pour tous les formats pris en charge.
+Renderers pour tous les formats pris en charge.
 
 ```csharp
 public static class Renderers
@@ -16,16 +16,16 @@ public static class Renderers
 
 ## Propriétés
 
-| Nom | La description |
+| Nom | Description |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Un moteur de rendu qui rend au format BMP. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Un moteur de rendu qui effectue le rendu au format JPEG. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Un moteur de rendu qui s'affiche au format PNG. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Un moteur de rendu qui effectue le rendu au format SVG. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Un moteur de rendu qui génère le format BMP. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Un moteur de rendu qui génère le format JPEG. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Un moteur de rendu qui génère le format PNG. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Un moteur de rendu qui génère le format SVG. |
 
-### Voir également
+### Voir aussi
 
-* espace de noms [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* Assemblée [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

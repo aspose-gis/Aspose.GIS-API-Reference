@@ -1,66 +1,66 @@
 ---
-title: IMultiCurve.ToLinearGeometry
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: IMultiCurve méthode. Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur par défauttolérance .
+title: "IMultiCurve.ToLinearGeometry"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode IMultiCurve. Obtient une version approximative ou équivalente non courbe de cette géométrie en utilisant la tolérance par défaut"
 type: docs
 weight: 20
 url: /fr/net/aspose.gis.geometries/imulticurve/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur par défaut`tolérance` .
+Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la `tolerance` par défaut.
 
 ```csharp
 public IMultiLineString ToLinearGeometry()
 ```
 
-### Return_Value
+### Valeur de retour
 
-A[`IMultiLineString`](../../imultilinestring/) qui se rapproche ou équivaut à ceci[`IMultiCurve`](../). C'est l'équivalent de`ToLinearGeometry` with par défaut`tolérance` . Défaut`tolérance` la valeur de s dépend de[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) de cette géométrie :  Pour la tolérance SRS projetée est de 0,001 mètre (en unités SRS) Pour la tolérance géographique SRS est`1e-5` degrés (en unités SRS) Pour une tolérance SRS inconnue est`1e-5` Pour plus de détails sur les transformations appliquées, reportez-vous à`ToLinearGeometry` spécification.
+Un [`IMultiLineString`](../../imultilinestring/) qui approxime ou équivaut à ce [`IMultiCurve`](../). C’est l’équivalent de `ToLinearGeometry` avec la `tolerance` par défaut. La valeur de la `tolerance` par défaut dépend du [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) de cette géométrie :  Pour un SRS projeté, la tolérance est de 0,001 mètres (dans les unités du SRS)  Pour un SRS géographique, la tolérance est de `1e-5` degrés (dans les unités du SRS)  Pour un SRS inconnu, la tolérance est de `1e-5`  Pour plus de détails sur les transformations appliquées, reportez‑vous à la spécification `ToLinearGeometry`.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | Cette géométrie est invalide de telle sorte que cette opération ne peut pas être terminée. |
+| InvalidOperationException | Cette géométrie est invalide d'une telle manière que l'opération ne peut pas être terminée. |
 
-### Voir également
+### Voir aussi
 
 * interface [IMultiLineString](../../imultilinestring/)
 * interface [IMultiCurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../imulticurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Obtient une version non courbe approximative ou équivalente de cette géométrie en utilisant la valeur spécifiée`tolérance` .
+Obtient une version approximative ou équivalente sans courbe de cette géométrie en utilisant la `tolerance` spécifiée.
 
 ```csharp
 public IMultiLineString ToLinearGeometry(double tolerance)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| tolerance | Double | Le`tolérance`utiliser. Le résultat est garanti inférieur à`tolérance` loin de la géométrie courbe, sauf si le nombre de points nécessaires pour linéariser la géométrie dépasse le maximum par quadrant, actuellement égal à 10000 points. |
+| tolérance | Double | La `tolerance` à utiliser. Le résultat est garanti d'être inférieur à `tolerance` de la géométrie courbe, sauf si le nombre de points nécessaires pour linéariser la géométrie dépasse le maximum par quadrant, actuellement égal à 10000 points. |
 
-### Return_Value
+### Valeur de retour
 
-A[`IMultiLineString`](../../imultilinestring/) qui se rapproche ou équivaut à ceci[`IMultiCurve`](../) :  Si cet objet est[`IMultiLineString`](../../imultilinestring/) lui-même le résultat est équivalent à cet objet Si cet objet n'est pas[`IMultiLineString`](../../imultilinestring/) - toutes les courbes sont linéarisées et nouvelles`IMultiLineString` est créé
+Un [`IMultiLineString`](../../imultilinestring/) qui approxime ou équivaut à ce [`IMultiCurve`](../) : si cet objet est lui‑même un [`IMultiLineString`](../../imultilinestring/) le résultat est équivalent à cet objet. Si cet objet n'est pas un [`IMultiLineString`](../../imultilinestring/) – toutes les courbes sont linéarisées et un nouveau `IMultiLineString` est créé
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolérance` est inférieur ou égal à`0` . |
-| InvalidOperationException | Cette géométrie est invalide de telle sorte que cette opération ne peut pas être terminée. |
+| ArgumentOutOfRangeException | `tolerance` est inférieur ou égal à `0`. |
+| InvalidOperationException | Cette géométrie est invalide d'une telle manière que l'opération ne peut pas être terminée. |
 
-### Voir également
+### Voir aussi
 
 * interface [IMultiLineString](../../imultilinestring/)
 * interface [IMultiCurve](../)
-* espace de noms [Aspose.Gis.Geometries](../../imulticurve/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 

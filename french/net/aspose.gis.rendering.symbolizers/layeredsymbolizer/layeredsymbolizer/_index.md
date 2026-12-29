@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.LayeredSymbolizer
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: LayeredSymbolizer constructeur. Crée une nouvelle instance.
+title: "LayeredSymbolizer.LayeredSymbolizer"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur LayeredSymbolizer. Crée une nouvelle instance"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/layeredsymbolizer/
@@ -14,11 +14,11 @@ Crée une nouvelle instance.
 public LayeredSymbolizer()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [LayeredSymbolizer](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ Crée une nouvelle instance.
 public LayeredSymbolizer(RenderingOrder renderingOrder)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| renderingOrder | RenderingOrder | Détermine l'ordre de rendu. ByFeatures - fonction de rendu avec tous les symboliseurs, puis passez à la fonction suivante.ByLayers - rend toutes les entités avec un symboliseur, puis continue avec le dessin des entités vers le symboliseur suivant. |
+| renderingOrder | RenderingOrder | Détermine l'ordre de rendu. ByFeatures - rend la fonctionnalité avec tous les symboliseurs, puis passe à la fonctionnalité suivante. ByLayers - rend toutes les fonctionnalités avec un symboliseur, puis continue le dessin des fonctionnalités vers le symboliseur suivant. |
 
-### Voir également
+### Voir aussi
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

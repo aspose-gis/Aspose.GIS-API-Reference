@@ -1,27 +1,27 @@
 ---
-title: WebTile.AsPath
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: WebTile méthode. Présente le contenu de la vignette sous la forme dune URL ou dun chemin vers un fichier.
+title: "WebTile.AsPath"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode WebTile. Présente le contenu de la tuile sous forme d'un Url ou d'un Path vers un fichier"
 type: docs
 weight: 30
 url: /fr/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-Présente le contenu de la vignette sous la forme d'une URL ou d'un chemin vers un fichier.
+Présente le contenu de la tuile sous forme d'URL ou de chemin vers un fichier.
 
 ```csharp
 public abstract string AsPath()
 ```
 
-### Return_Value
+### Valeur de retour
 
-Url ou chemin vers un fichier
+Url ou Path vers un fichier
 
-### Voir également
+### Voir aussi
 
 * class [WebTile](../)
-* espace de noms [Aspose.Gis.Raster.Web](../../webtile/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

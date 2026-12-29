@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.LabelExpression
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleLabeling propriété. Fournit un moyen de personnaliser et de formater le texte de létiquette. Si défini remplaceLabelAttribute . SoitLabelAttribute ouLabelExpression doit être défini avant le rendu  InvalidOperationException est lancé autrement.
+title: "SimpleLabeling.LabelExpression"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleLabeling. Fournit un moyen de personnaliser et formater le texte de l'étiquette. Si définie, elle remplace LabelAttribute. Soit LabelAttribute, soit LabelExpression doit être défini avant le rendu, sinon une InvalidOperationException est levée."
 type: docs
 weight: 110
 url: /fr/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-Fournit un moyen de personnaliser et de formater le texte de l'étiquette. Si défini, remplace[`LabelAttribute`](../labelattribute/) . Soit[`LabelAttribute`](../labelattribute/) ou`LabelExpression` doit être défini avant le rendu ; InvalidOperationException est lancé autrement.
+Fournit un moyen de personnaliser et formater le texte de l'étiquette. Si définie, elle remplace [`LabelAttribute`](../labelattribute/). Soit [`LabelAttribute`](../labelattribute/), soit `LabelExpression` doit être défini avant le rendu ; une InvalidOperationException est levée sinon.
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* espace de noms [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

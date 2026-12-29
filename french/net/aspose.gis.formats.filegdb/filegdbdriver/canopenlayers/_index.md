@@ -1,7 +1,7 @@
 ---
-title: FileGdbDriver.CanOpenLayers
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: FileGdbDriver propriété. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
+title: "FileGdbDriver.CanOpenLayers"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété FileGdbDriver. Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles"
 type: docs
 weight: 40
 url: /fr/net/aspose.gis.formats.filegdb/filegdbdriver/canopenlayers/
@@ -14,14 +14,14 @@ Obtient une valeur indiquant si ce pilote peut ouvrir des couches vectorielles.
 public override bool CanOpenLayers { get; }
 ```
 
-### Valeur de la propriété
+### Property Value
 
-`true` , si ce pilote peut ouvrir des calques vectoriels ; sinon,`false` .
+`true`, si ce pilote peut ouvrir des couches vectorielles ; sinon, `false`.
 
-### Voir également
+### Voir aussi
 
 * class [FileGdbDriver](../)
-* espace de noms [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,40 +1,41 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SpatialReferenceSystem méthode. Créer un SRS local.
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Méthode SpatialReferenceSystem. Créer un système de référence spatiale local"
 type: docs
 weight: 370
 url: /fr/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-Créer un SRS local.
+Créez un système de référence spatiale local.
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
     ICollection<Axis> axises, Identifier identifier = null)
 ```
 
-| Paramètre | Taper | La description |
+| Paramètre | Type | Description |
 | --- | --- | --- |
-| name | String | Nom du SRS. |
-| datum | LocalDatum | Données à utiliser dans SRS. |
-| unit | Unit | Unité à utiliser dans SRS. |
-| axises | ICollection`1 | Axes à utiliser dans SRS. Doit être non vide |
-| identifier | Identifier | Identifiant, qui sera attaché au SRS. Attacher un identifiant ne modifiera pas les autres paramètres SRS. C'est à vous d'assurer la cohérence de l'identifiant et des paramètres SRS. |
+| nom | String | Nom du système de référence spatiale. |
+| référentiel | LocalDatum | Datum à utiliser dans le SRS. |
+| unité | Unité | Unité à utiliser dans le SRS. |
+| axes | ICollection`1 | Axes à utiliser dans le SRS. Doit être non vide |
+| identifiant | Identifiant | Identifiant qui sera attaché au SRS. Attacher un Identifiant ne modifiera pas les autres paramètres du SRS. Il vous appartient de garantir la cohérence de l'identifiant et des paramètres du SRS. |
 
-### Return_Value
+### Valeur de retour
 
-Nouveau SRS local.
+Nouveau système de référence spatiale local.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | *axises* est vide. |
-| ArgumentNullException | N'importe quel argument, sauf*identifier* est nul. |
+| InvalidOperationException | Il doit y avoir au moins un axe. |
+| InvalidOperationException | *axes* est vide. |
+| ArgumentNullException | Tout argument, sauf *identifier*, est nul. |
 
-### Voir également
+### Voir aussi
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [LocalDatum](../../localdatum/)
@@ -42,7 +43,7 @@ Nouveau SRS local.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* espace de noms [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

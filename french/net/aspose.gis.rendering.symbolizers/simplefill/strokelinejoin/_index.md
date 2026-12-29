@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeLineJoin
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: SimpleFill propriété. Détermine comment les lignes sont rendues à lintersection des segments de ligne.
+title: "SimpleFill.StrokeLineJoin"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété SimpleFill. Détermine comment les lignes sont rendues à l'intersection des segments de ligne"
 type: docs
 weight: 90
 url: /fr/net/aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/
@@ -14,11 +14,11 @@ Détermine comment les lignes sont rendues à l'intersection des segments de lig
 public LineJoin StrokeLineJoin { get; set; }
 ```
 
-### Voir également
+### Voir aussi
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleFill](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

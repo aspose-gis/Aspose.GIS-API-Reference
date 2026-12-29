@@ -1,23 +1,23 @@
 ---
-title: MultiBandColor.MultiBandColor
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: MultiBandColor constructeur. Default_Constructor
+title: "MultiBandColor.MultiBandColor"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Constructeur MultiBandColor. Initialise une nouvelle instance de la classe MultiBandColor"
 type: docs
 weight: 10
 url: /fr/net/aspose.gis.rendering.colorizers/multibandcolor/multibandcolor/
 ---
 ## MultiBandColor constructor
 
-Default_Constructor
+Initialise une nouvelle instance de la classe [`MultiBandColor`](../).
 
 ```csharp
 public MultiBandColor()
 ```
 
-### Voir également
+### Voir aussi
 
 * class [MultiBandColor](../)
-* espace de noms [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Width
-second_title: Référence de l'API Aspose.GIS pour .NET
-description: RasterImageMarker propriété. Spécifie la largeur du marqueur.
+title: "RasterImageMarker.Width"
+second_title: "Référence de l'API Aspose.GIS pour .NET"
+description: "Propriété RasterImageMarker. Spécifie la largeur du marqueur."
 type: docs
 weight: 100
 url: /fr/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
 ---
 ## RasterImageMarker.Width property
 
-Spécifie la largeur du marqueur.
+Spécifie la largeur du repère.
 
 ```csharp
 public Measurement Width { get; set; }
@@ -20,11 +20,11 @@ public Measurement Width { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | La valeur est inférieure à zéro. |
 
-### Voir également
+### Voir aussi
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* espace de noms [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Assemblée [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 
