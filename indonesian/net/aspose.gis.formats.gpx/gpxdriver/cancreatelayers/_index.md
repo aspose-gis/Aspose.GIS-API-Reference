@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanCreateLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GpxDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+title: "GpxDriver.CanCreateLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "properti GpxDriver. Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.gpx/gpxdriver/cancreatelayers/
 ---
 ## GpxDriver.CanCreateLayers property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat lapisan vektor; jika tidak,`false` .
+`true`, jika driver ini dapat membuat lapisan vektor; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GpxDriver](../)
-* ruang nama [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

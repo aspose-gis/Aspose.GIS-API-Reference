@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection metode. Menggandakan instance ini.
+title: "GeometryCollection.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection metode. Mengkloning instance ini."
 type: docs
 weight: 130
 url: /id/net/aspose.gis.geometries/geometrycollection/clone/
 ---
 ## GeometryCollection.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

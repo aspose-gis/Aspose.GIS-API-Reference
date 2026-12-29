@@ -1,40 +1,40 @@
 ---
-title: IGeometry.Within
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menentukan apakah geometri ini berada dalam batas tertentu.
+title: "IGeometry.Within"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menentukan apakah geometri ini berada dalam rentang yang ditentukan"
 type: docs
 weight: 380
 url: /id/net/aspose.gis.geometries/igeometry/within/
 ---
 ## Within(Extent) {#within}
 
-Menentukan apakah geometri ini berada dalam batas tertentu.
+Menentukan apakah geometri ini berada dalam rentang yang ditentukan.
 
 ```csharp
 public bool Within(Extent extent)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| extent | Extent | Luasnya. |
+| extent | Extent | Extent tersebut. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini berada dalam jangkauan;`false` sebaliknya.
+`true` jika geometry ini berada dalam rentang; `false` jika tidak.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
+| ArgumentNullException | Argumen adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * method [Contains](../../../aspose.gis/extent/contains/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -46,36 +46,38 @@ Menentukan apakah geometri ini berada dalam geometri yang ditentukan.
 public bool Within(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini "secara spasial di dalam" geometri lain.`false` sebaliknya.
+`true` jika geometry ini "spatially within" geometry lain. `false` jika tidak.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari geometri tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji apakah satu geometri berada di dalam geometri lain dalam hal matriks persimpangan DE-9IM. Satu geometri berada di dalam geometri lain, jika geometri lain berisi setiap titik geometri dan geometri interior berpotongan. Metode ini setara dengan: Lihat Spesifikasi Fitur Sederhana OpenGIS untuk detail lebih lanjut tentang DE-9IM dan relasi "spasial dalam".
+Metode ini menguji apakah satu geometry berada dalam geometry lain dalam hal matriks irisan DE-9IM. Satu geometry berada dalam geometry lain, jika geometry lain mencakup setiap titik dari geometry tersebut dan interior geometry beririsan. Metode ini setara dengan:
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
 
-### Lihat juga
+Lihat OpenGIS Simple Features Specification untuk detail lebih lanjut tentang DE-9IM dan hubungan "spatially within".
+
+### Lihat Juga
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

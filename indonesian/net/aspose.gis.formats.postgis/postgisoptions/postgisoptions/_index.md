@@ -1,23 +1,23 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PostGisOptions konstruktor. Buat contoh baru.
+title: "PostGisOptions.PostGisOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor PostGisOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
 ---
 ## PostGisOptions constructor
 
-Buat contoh baru.
+Buat instance baru.
 
 ```csharp
 public PostGisOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PostGisOptions](../)
-* ruang nama [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

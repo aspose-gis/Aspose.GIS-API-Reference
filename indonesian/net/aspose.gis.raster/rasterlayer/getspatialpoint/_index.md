@@ -1,37 +1,37 @@
 ---
-title: RasterLayer.GetSpatialPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Mengubah kolom dan baris tertentu menjadi koordinat spasial.
+title: "RasterLayer.GetSpatialPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterLayer. Mengonversi kolom dan baris yang ditentukan ke koordinat spasial"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.raster/rasterlayer/getspatialpoint/
 ---
 ## RasterLayer.GetSpatialPoint method
 
-Mengubah kolom dan baris tertentu menjadi koordinat spasial.
+Mengonversi kolom dan baris yang ditentukan ke koordinat spasial.
 
 ```csharp
 public IPoint GetSpatialPoint(int cellX, int cellY)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| cellX | Int32 | Nilai untuk kolom (koordinat x). Penomoran dimulai dari 0. |
-| cellY | Int32 | Nilai untuk baris (koordinat y). Penomoran dimulai dari 0. |
+| cellX | Int32 | Nilai untuk kolom (koordinat-x). Penomoran dimulai dari 0. |
+| cellY | Int32 | Nilai untuk baris (koordinat-y). Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengembalikan koordinat x sudut kiri atas yang diberi kolom dan baris.
+Mengembalikan koordinat-x dari sudut kiri atas berdasarkan kolom dan baris.
 
-### Perkataan
+## Catatan
 
-Jika salah satu parameter dilewatkan di luar rentang dimensi masing-masing raster, ia akan mengembalikan koordinat di luar raster dengan asumsi kisi raster berlaku di luar batas raster.
+Jika salah satu parameter diberikan di luar jangkauan dimensi masing‑masing raster, maka akan mengembalikan koordinat di luar raster dengan asumsi grid raster berlaku di luar batas raster.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

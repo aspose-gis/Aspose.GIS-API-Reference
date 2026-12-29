@@ -1,7 +1,7 @@
 ---
-title: ConversionOptions.ConversionOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ConversionOptions konstruktor. Konstruktor default.
+title: "ConversionOptions.ConversionOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor ConversionOptions. Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.gis/conversionoptions/conversionoptions/
@@ -14,10 +14,10 @@ Konstruktor default.
 public ConversionOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ConversionOptions](../)
-* ruang nama [Aspose.Gis](../../conversionoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

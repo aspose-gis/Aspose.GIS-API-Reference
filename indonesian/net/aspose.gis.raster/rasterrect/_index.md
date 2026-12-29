@@ -1,9 +1,9 @@
 ---
-title: Class RasterRect
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.RasterRect kelas. Blok sel raster.
+title: "Kelas RasterRect"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Raster.RasterRect. Blok sel raster"
 type: docs
-weight: 1410
+weight: 3850
 url: /id/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
@@ -16,28 +16,28 @@ public class RasterRect
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | Buat instance dari`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | Buat sebuah instance dari `RasterRect`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Mendapat tinggi (jumlah baris). |
-| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Mendapat lebar (jumlah kolom). |
-| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Mendapat kolom awal (koordinat x). |
-| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Mendapat baris awal (koordinat y). |
+| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Mendapatkan tinggi (jumlah baris). |
+| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Mendapatkan lebar (jumlah kolom). |
+| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Mendapatkan kolom awal (koordinat x). |
+| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Mendapatkan baris awal (koordinat y). |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Mengembalikan string yang mewakili objek saat ini. |
+| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Mengembalikan string yang merepresentasikan objek saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

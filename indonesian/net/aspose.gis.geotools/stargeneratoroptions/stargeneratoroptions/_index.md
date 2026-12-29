@@ -1,23 +1,23 @@
 ---
-title: StarGeneratorOptions.StarGeneratorOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: StarGeneratorOptions konstruktor. Konstruktor default.
+title: "StarGeneratorOptions.StarGeneratorOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor StarGeneratorOptions. Membuat sebuah instance dengan bidang inisialisasi secara default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-Konstruktor default.
+Buat sebuah instance dengan bidang inisialisasi secara default.
 
 ```csharp
 public StarGeneratorOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [StarGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapResampling
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.RasterMapResampling kelas. Kelas ini menjelaskan cara membuat sampel ulang layer raster saat merender peta.
+title: "Kelas RasterMapResampling"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.RasterMapResampling. Kelas ini menjelaskan cara melakukan resampling lapisan raster saat merender peta."
 type: docs
-weight: 1760
+weight: 4210
 url: /id/net/aspose.gis.rendering/rastermapresampling/
 ---
 ## RasterMapResampling class
 
-Kelas ini menjelaskan cara membuat sampel ulang layer raster saat merender peta.
+Kelas ini menjelaskan cara melakukan resampling pada lapisan raster saat merender peta.
 
 ```csharp
 public class RasterMapResampling
@@ -16,20 +16,20 @@ public class RasterMapResampling
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [RasterMapResampling](rastermapresampling/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Menentukan tinggi raster pada peta dalam piksel dan kolom. Jika nilainya disetel ke 0, tingginya dihitung secara otomatis. Nilai defaultnya adalah "0". |
-| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Menentukan lebar raster pada peta dalam piksel dan kolom. Jika nilainya disetel ke 0, lebarnya otomatis dihitung. Nilai defaultnya adalah "0". |
+| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Menentukan tinggi raster pada peta dalam piksel dan kolom. Jika nilai diatur ke 0, tinggi akan dihitung secara otomatis. Nilai default adalah "0". |
+| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Menentukan lebar raster pada peta dalam piksel dan kolom. Jika nilai diatur ke 0, lebar akan dihitung secara otomatis. Nilai default adalah "0". |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.IsValid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Ellipsoid Properti. Mendeteksi apakah ellipsoid valid sumbu semi mayornya lebih dari 0 dan perataan terbaliknya positif atau sama dengan 0.
+title: "Ellipsoid.IsValid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Ellipsoid. Mendeteksi apakah ellipsoid valid, sumbu semi mayornya lebih dari 0 dan inverse flattening positif atau sama dengan 0"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.spatialreferencing/ellipsoid/isvalid/
 ---
 ## Ellipsoid.IsValid property
 
-Mendeteksi apakah ellipsoid valid: sumbu semi mayornya lebih dari 0 dan perataan terbaliknya positif atau sama dengan 0.
+Mendeteksi apakah ellipsoid valid: sumbu semi mayornya lebih dari 0 dan flattening inversnya positif atau sama dengan 0.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

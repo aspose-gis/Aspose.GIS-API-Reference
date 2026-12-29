@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SaveTo
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Menyimpan urutan fitur ke lapisan.
+title: "FeaturesSequence.SaveTo"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Menyimpan urutan fitur ke lapisan"
 type: docs
 weight: 50
 url: /id/net/aspose.gis/featuressequence/saveto/
@@ -14,26 +14,26 @@ Menyimpan urutan fitur ke lapisan.
 public void SaveTo(string destinationPath, FileDriver destinationDriver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | destinationPath | String | Jalur ke lapisan keluaran. |
-| destinationDriver | FileDriver | Driver format untuk lapisan output. |
+| destinationDriver | FileDriver | Driver format untuk lapisan keluaran. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen apa pun`null`. |
+| ArgumentNullException | Setiap argumen adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformasi geometri fitur dari sistem referensi spasial sumber ke sistem referensi spasial target gagal. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -45,10 +45,10 @@ Menyimpan urutan fitur ke lapisan.
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | destinationPath | AbstractPath | Jalur ke lapisan keluaran. |
-| destinationDriver | FileDriver | Driver format untuk lapisan output. |
+| destinationDriver | FileDriver | Driver format untuk lapisan keluaran. |
 
 ### Pengecualian
 
@@ -58,13 +58,13 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 | IOException | Terjadi kesalahan I/O. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformasi geometri fitur dari sistem referensi spasial sumber ke sistem referensi spasial target gagal. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -76,11 +76,11 @@ Menyimpan urutan fitur ke lapisan.
 public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | destinationPath | String | Jalur ke lapisan keluaran. |
-| destinationDriver | FileDriver | Driver format untuk lapisan output. |
-| options | SavingOptions | Opsi untuk prosedur penyimpanan. |
+| destinationDriver | FileDriver | Driver format untuk lapisan keluaran. |
+| opsi | SavingOptions | Opsi untuk prosedur penyimpanan. |
 
 ### Pengecualian
 
@@ -89,15 +89,15 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingO
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformasi geometri fitur dari sistem referensi spasial sumber ke sistem referensi spasial target gagal. |
-| NotSupportedException | Sistem referensi spasial ditentukan di*options* tidak didukung oleh*destinationDriver* . |
+| NotSupportedException | Sistem referensi spasial yang ditentukan dalam *options* tidak didukung oleh *destinationDriver*. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -110,11 +110,11 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
     SavingOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | destinationPath | AbstractPath | Jalur ke lapisan keluaran. |
-| destinationDriver | FileDriver | Driver format untuk lapisan output. |
-| options | SavingOptions | Opsi untuk prosedur penyimpanan. |
+| destinationDriver | FileDriver | Driver format untuk lapisan keluaran. |
+| opsi | SavingOptions | Opsi untuk prosedur penyimpanan. |
 
 ### Pengecualian
 
@@ -123,15 +123,15 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 | IOException | Terjadi kesalahan I/O. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformasi geometri fitur dari sistem referensi spasial sumber ke sistem referensi spasial target gagal. |
-| NotSupportedException | Sistem referensi spasial ditentukan di*options* tidak didukung oleh*destinationDriver* . |
+| NotSupportedException | Sistem referensi spasial yang ditentukan dalam *options* tidak didukung oleh *destinationDriver*. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,46 +1,46 @@
 ---
-title: Feature.SetValues
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Menetapkan nilai baru untuk semua atribut. Pertimbangkan juga untuk menggunakanCopyValues metode untuk merampingkan nilai pengaturan dalam satu panggilan.
+title: "Feature.SetValues"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Mengatur nilai baru untuk semua atribut. Pertimbangkan juga untuk menggunakan metode CopyValues untuk menyederhanakan pengaturan nilai dalam satu panggilan"
 type: docs
 weight: 120
 url: /id/net/aspose.gis/feature/setvalues/
 ---
 ## Feature.SetValues method
 
-Menetapkan nilai baru untuk semua atribut. Pertimbangkan juga untuk menggunakan[`CopyValues`](../copyvalues/) metode untuk merampingkan nilai pengaturan dalam satu panggilan.
+Mengatur nilai baru untuk semua atribut. Pertimbangkan juga untuk menggunakan metode [`CopyValues`](../copyvalues/) untuk menyederhanakan pengaturan nilai dalam satu panggilan.
 
 ```csharp
 public int SetValues(object[] values)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| values | Object[] | Array nilai baru. |
+| nilai | Object[] | Array nilai baru. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Jumlah nilai atribut yang ditetapkan.
+Jumlah nilai atribut yang diatur.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen tidak bisa`null`. |
+| ArgumentNullException | Argumen tidak boleh `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidCastException | Jenis nilai tidak diterapkanIConvertible. |
-| FormatException | Konversi gagal karena nilai dalam format yang salah. |
-| OverflowException | Konversi gagal karena luapan. |
+| InvalidCastException | Tipe nilai tidak mengimplementasikan IConvertible. |
+| FormatException | Konversi gagal karena nilai dalam format yang tidak tepat. |
+| OverflowException | Konversi gagal karena overflow. |
 
-### Perkataan
+## Catatan
 
-Metode ini mengonversi setiap nilai secara otomatis menjadi tipe atribut.  Panjang larik nilai tidak harus sama dengan jumlah atribut dalam fitur. Jika panjang larik lebih besar dari jumlah atribut, semua nilai larik disalin ke dalam atribut; jika kurang, hanya jumlah nilai panjang array yang disalin ke dalam atribut, dimulai dari nilai atribut dengan ordinal 0.
+Metode ini mengonversi setiap nilai secara otomatis ke tipe atribut. Panjang array nilai tidak perlu cocok dengan jumlah atribut dalam fitur. Jika panjang array lebih besar dari jumlah atribut, semua nilai dalam array disalin ke atribut; jika lebih kecil, hanya sejumlah nilai sesuai panjang array yang disalin ke atribut, dimulai dari nilai atribut dengan urutan 0.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

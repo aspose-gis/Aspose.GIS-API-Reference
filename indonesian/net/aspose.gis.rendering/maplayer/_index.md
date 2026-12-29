@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.MapLayer kelas. ALapisan Peta adalah kelas dasar untuk lapisan di dalamMap.
+title: "Kelas MapLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.MapLayer. Sebuah MapLayer adalah kelas dasar untuk lapisan di dalam Map."
 type: docs
-weight: 1730
+weight: 4180
 url: /id/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-A`Lapisan Peta` adalah kelas dasar untuk lapisan di dalam[`Map`](../map/).
+`MapLayer` adalah kelas dasar untuk lapisan di dalam [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -16,19 +16,19 @@ public abstract class MapLayer : IDisposable
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opacity layer. |
+| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opasitas lapisan. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Membuang sumber daya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

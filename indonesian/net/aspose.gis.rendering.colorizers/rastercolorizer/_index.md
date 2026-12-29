@@ -1,14 +1,14 @@
 ---
-title: Class RasterColorizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Colorizers.RasterColorizer kelas. Kelas root abstrak untuk colorizer yang merender raster.
+title: "Kelas RasterColorizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Colorizers.RasterColorizer. Kelas akar abstrak untuk colorizer yang merender raster"
 type: docs
-weight: 1530
+weight: 3980
 url: /id/net/aspose.gis.rendering.colorizers/rastercolorizer/
 ---
 ## RasterColorizer class
 
-Kelas root abstrak untuk colorizer yang merender raster.
+Kelas akar abstrak untuk colorizer yang merender sebuah raster.
 
 ```csharp
 public abstract class RasterColorizer
@@ -16,13 +16,13 @@ public abstract class RasterColorizer
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | Itu[`NullColorizer`](../nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan rendering sel yang diterapkan. |
+| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | [`NullColorizer`](../nullcolorizer/) tidak menggambar apa pun dan secara efektif melewatkan proses rendering sel yang diterapkannya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

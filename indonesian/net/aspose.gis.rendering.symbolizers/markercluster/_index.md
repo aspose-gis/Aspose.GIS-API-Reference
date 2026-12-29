@@ -1,14 +1,14 @@
 ---
-title: Class MarkerCluster
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MarkerCluster kelas. Simbol cluster penanda.
+title: "Kelas MarkerCluster"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerCluster kelas. Symbolizer klaster penanda"
 type: docs
-weight: 1840
+weight: 4290
 url: /id/net/aspose.gis.rendering.symbolizers/markercluster/
 ---
 ## MarkerCluster class
 
-Simbol cluster penanda.
+Simbolizer klaster penanda.
 
 ```csharp
 public class MarkerCluster : VectorSymbolizer
@@ -16,23 +16,23 @@ public class MarkerCluster : VectorSymbolizer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Menginisialisasi instance baru dari`MarkerCluster` kelas. |
-| [MarkerCluster](markercluster/#constructor)(Measurement) | Menginisialisasi instance baru dari`MarkerCluster` kelas. |
+| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Menginisialisasi instance baru dari kelas `MarkerCluster`. |
+| [MarkerCluster](markercluster/#constructor)(Measurement) | Menginisialisasi instance baru dari kelas `MarkerCluster`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengonfigurasi simbol ini sebelum merender pusat cluster. |
-| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Menentukan simbol penanda di pusat cluster. |
-| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | Menentukan simbol penanda untuk titik cluster bersarang. Standarnya adalah[`Null`](../vectorsymbolizer/null/). |
+| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengkonfigurasi symbolizer ini sebelum merender pusat klaster. |
+| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Menentukan symbolizer penanda di pusat klaster. |
+| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | Menentukan symbolizer penanda untuk titik klaster bersarang. Defaultnya adalah [`Null`](../vectorsymbolizer/null/). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

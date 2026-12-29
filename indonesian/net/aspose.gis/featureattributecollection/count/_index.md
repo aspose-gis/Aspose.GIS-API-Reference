@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection Properti. Mendapat jumlah atribut di aFeature .
+title: "FeatureAttributeCollection.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FeatureAttributeCollection. Mendapatkan jumlah atribut dalam sebuah Feature"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-Mendapat jumlah atribut di a[`Feature`](../../feature/) .
+Mendapatkan jumlah atribut dalam sebuah [`Feature`](../../feature/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jumlah atribut dalam a[`Feature`](../../feature/) .
+Jumlah atribut dalam sebuah [`Feature`](../../feature/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

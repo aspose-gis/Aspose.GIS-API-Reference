@@ -1,7 +1,7 @@
 ---
-title: Map.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map Properti. Lebar visual peta.
+title: "Map.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Map. Lebar visual peta"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.rendering/map/width/
@@ -18,14 +18,14 @@ public Measurement Width { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) dari nilai adalahMapUnits atauMetersOnEarth . |
-| ArgumentOutOfRangeException | Nilai negatif atau nol. |
+| ArgumentException | [`Unit`](../../measurement/unit/) nilai adalah MapUnits atau MetersOnEarth. |
+| ArgumentOutOfRangeException | Nilai bernilai negatif atau nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IPoint.X
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPoint Properti. Mendapatkan koordinat x.
+title: "IPoint.X"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IPoint. Mengembalikan koordinat x"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/ipoint/x/
@@ -14,10 +14,10 @@ Mendapatkan koordinat x.
 public double X { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection Properti. Mendapat jumlah geometri dalam koleksi ini.
+title: "GeometryCollection.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeometryCollection. Mendapatkan jumlah geometri dalam koleksi ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/geometrycollection/count/
 ---
 ## GeometryCollection.Count property
 
-Mendapat jumlah geometri dalam koleksi ini.
+Mendapatkan jumlah geometri dalam koleksi ini.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Hitungan geometri.
+Jumlah geometri.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

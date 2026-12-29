@@ -1,32 +1,32 @@
 ---
-title: Polygon.op_Equality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Menerapkan operator .
+title: "Polygon.op_Equality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Polygon. Mengimplementasikan operator"
 type: docs
 weight: 170
 url: /id/net/aspose.gis.geometries/polygon/op_equality/
 ---
 ## Polygon Equality operator
 
-Menerapkan operator ==.
+Mengimplementasikan operator ==.
 
 ```csharp
 public static bool operator ==(Polygon a, Polygon b)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| a | Polygon | Contoh A. |
-| b | Polygon | Contoh B. |
+| a | Polygon | Instansi A. |
+| b | Polygon | Instansi B. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Hasil operator.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: LineGeneratorOptions.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineGeneratorOptions metode. Mengembalikan string yang mewakili objek saat ini.
+title: "LineGeneratorOptions.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LineGeneratorOptions. Mengembalikan string yang merepresentasikan objek saat ini"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.geotools/linegeneratoroptions/tostring/
 ---
 ## LineGeneratorOptions.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

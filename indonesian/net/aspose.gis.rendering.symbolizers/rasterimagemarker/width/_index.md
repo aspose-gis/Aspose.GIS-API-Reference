@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterImageMarker Properti. Menentukan lebar penanda.
+title: "RasterImageMarker.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterImageMarker. Menentukan lebar penanda."
 type: docs
 weight: 100
 url: /id/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
@@ -20,11 +20,11 @@ public Measurement Width { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Nilai kurang dari nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

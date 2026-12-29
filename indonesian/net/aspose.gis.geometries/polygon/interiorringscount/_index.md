@@ -1,27 +1,27 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon Properti. Mendapat jumlah cincin interior.
+title: "Polygon.InteriorRingsCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Polygon. Mendapatkan jumlah cincin interior"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.geometries/polygon/interiorringscount/
 ---
 ## Polygon.InteriorRingsCount property
 
-Mendapat jumlah cincin interior.
+Mendapatkan jumlah cincin dalam.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jumlah cincin bagian dalam.
+Jumlah cincin interior.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CircularString.EndPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString Properti. Mengembalikan salinan titik akhir kurva.
+title: "CircularString.EndPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CircularString. Mengembalikan salinan titik akhir dari kurva"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/circularstring/endpoint/
@@ -20,11 +20,11 @@ public override IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

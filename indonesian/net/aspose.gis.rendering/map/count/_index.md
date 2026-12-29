@@ -1,27 +1,27 @@
 ---
-title: Map.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map Properti. Mendapat jumlah lapisan di peta.
+title: "Map.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Map. Mendapatkan jumlah lapisan dalam peta"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering/map/count/
 ---
 ## Map.Count property
 
-Mendapat jumlah lapisan di peta.
+Mendapatkan jumlah lapisan dalam peta.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Jumlah lapisan dalam peta.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

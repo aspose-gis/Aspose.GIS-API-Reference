@@ -1,7 +1,7 @@
 ---
-title: Curve.EndPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Curve Properti. Mengembalikan salinan titik akhir kurva.
+title: "Curve.EndPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Curve. Mengembalikan salinan titik akhir dari kurva."
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/curve/endpoint/
@@ -20,11 +20,11 @@ public abstract IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* ruang nama [Aspose.Gis.Geometries](../../curve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

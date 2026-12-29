@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.Target
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystemTransformation Properti. Sistem referensi spasial target.
+title: "SpatialReferenceSystemTransformation.Target"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystemTransformation. Sistem referensi spasial target"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/
@@ -14,11 +14,11 @@ Sistem referensi spasial target.
 public SpatialReferenceSystem Target { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

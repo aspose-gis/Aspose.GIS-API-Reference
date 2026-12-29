@@ -1,23 +1,23 @@
 ---
-title: GpxOptions.ReadNestedAttributes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GpxOptions Properti. Menentukan apakah poin GPX seperti trkpt dan rtept berisi atribut dalam dan apakah harus dibaca. Default kefalse .
+title: "GpxOptions.ReadNestedAttributes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GpxOptions. Menentukan apakah titik GPX seperti trkpt dan rtept mengandung atribut internal dan apakah harus dibaca. Nilai default false"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.gpx/gpxoptions/readnestedattributes/
 ---
 ## GpxOptions.ReadNestedAttributes property
 
-Menentukan apakah poin GPX, seperti 'trkpt' dan 'rtept', berisi atribut dalam dan apakah harus dibaca. Default ke`false` .
+Menentukan apakah titik GPX, seperti 'trkpt' dan 'rtept', mengandung atribut internal dan apakah harus dibaca. Defaultnya `false`.
 
 ```csharp
 public bool ReadNestedAttributes { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GpxOptions](../)
-* ruang nama [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

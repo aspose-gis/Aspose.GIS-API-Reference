@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.Warp
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Melengkungkan lapisan raster ke lapisan lain.
+title: "RasterLayer.Warp"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterLayer. Membengkokkan lapisan raster ke lapisan lain"
 type: docs
 weight: 210
 url: /id/net/aspose.gis.raster/rasterlayer/warp/
 ---
 ## RasterLayer.Warp method
 
-Melengkungkan lapisan raster ke lapisan lain.
+Membengkokkan lapisan raster ke lapisan lain.
 
 ```csharp
 public RasterLayer Warp(WarpOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| options | WarpOptions | Opsi untuk prosedur proyeksi ulang. |
+| opsi | WarpOptions | Opsi untuk prosedur reproyeksi. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Lapisan raster warp.
 
@@ -26,15 +26,15 @@ Lapisan raster warp.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen tidak boleh nol. Nama parameter: opsi. |
+| ArgumentNullException | Argumen tidak boleh null. Nama parameter: options. |
 | ArgumentException | Sistem referensi spasial sumber tidak diketahui. |
-| InvalidOperationException | Lapisan asli tidak boleh berupa WarpRasterLayer lain. |
+| InvalidOperationException | Lapisan asli tidak boleh menjadi WarpRasterLayer lain. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [WarpOptions](../../warpoptions/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

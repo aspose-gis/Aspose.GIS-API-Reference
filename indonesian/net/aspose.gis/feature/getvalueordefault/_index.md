@@ -1,25 +1,25 @@
 ---
-title: Feature.GetValueOrDefault
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Mendapat nilai atribut atauDefaultValue jika nilainya tidak disetel ataubatal .
+title: "Feature.GetValueOrDefault"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Mendapatkan nilai atribut atau DefaultValue jika nilai belum diatur atau null"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/feature/getvalueordefault/
 ---
 ## GetValueOrDefault&lt;T&gt;(string) {#getvalueordefault_1}
 
-Mendapat nilai atribut, atau[`DefaultValue`](../../featureattribute/defaultvalue/) jika nilainya tidak disetel atau`batal` .
+Mendapatkan nilai atribut, atau [`DefaultValue`](../../featureattribute/defaultvalue/) jika nilai belum diatur atau `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName)
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| T | Jenis yang diinginkan untuk nilai. |
+| T | Tipe yang diinginkan untuk nilai. |
 | attributeName | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai atribut.
 
@@ -27,41 +27,41 @@ Nilai atribut.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidOperationException | Nilai atribut ini tidak disetel untuk fitur ini. |
-| InvalidCastException | Jenis yang diminta tidak diterapkanIConvertible. |
-| InvalidCastException | Nilai atributnya adalah`null`, tetapi tipe yang diminta adalah tipe nilai. |
-| FormatException | Konversi gagal karena nilai dalam format yang salah. |
-| OverflowException | Konversi gagal karena luapan. |
+| InvalidOperationException | Nilai atribut ini belum diatur untuk fitur ini. |
+| InvalidCastException | Tipe yang diminta tidak mengimplementasikan IConvertible. |
+| InvalidCastException | Nilai atribut adalah `null`, tetapi tipe yang diminta adalah tipe nilai. |
+| FormatException | Konversi gagal karena nilai dalam format yang tidak tepat. |
+| OverflowException | Konversi gagal karena overflow. |
 
-### Perkataan
+## Catatan
 
-Metode ini mengonversi nilai secara otomatis ke tipe yang diminta di parameter tipe umum.
+Metode ini mengonversi nilai secara otomatis ke tipe yang diminta dalam parameter tipe generik.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault(string, object) {#getvalueordefault}
 
-Mendapat nilai atribut, atau[`DefaultValue`](../../featureattribute/defaultvalue/) jika nilainya tidak disetel atau`batal` .
+Mendapatkan nilai atribut, atau [`DefaultValue`](../../featureattribute/defaultvalue/) jika nilai belum diatur atau `null`.
 
 ```csharp
 public object GetValueOrDefault(string attributeName, object defaultValue = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | attributeName | String | Nama atribut. |
-| defaultValue | Object | Nilai yang akan dikembalikan jika nilai atribut tidak ada. Nilai default adalah`null` . |
+| defaultValue | Objek | Nilai yang akan dikembalikan jika nilai atribut tidak ada. Nilai default adalah `null`. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai atribut.
 
@@ -69,34 +69,34 @@ Nilai atribut.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidOperationException | Nilai atribut ini tidak disetel untuk fitur ini. |
+| InvalidOperationException | Nilai atribut ini belum diatur untuk fitur ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault&lt;T&gt;(string, object) {#getvalueordefault_2}
 
-Mendapat nilai atribut, atau[`DefaultValue`](../../featureattribute/defaultvalue/) jika nilainya tidak disetel atau`batal` .
+Mendapatkan nilai atribut, atau [`DefaultValue`](../../featureattribute/defaultvalue/) jika nilai belum diatur atau `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| T | Jenis yang diinginkan untuk nilai. |
+| T | Tipe yang diinginkan untuk nilai. |
 | attributeName | Nama atribut. |
 | defaultValue | Nilai yang akan dikembalikan jika nilai atribut tidak ada. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai atribut.
 
@@ -104,23 +104,23 @@ Nilai atribut.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidOperationException | Nilai atribut ini tidak disetel untuk fitur ini. |
-| InvalidCastException | Jenis yang diminta tidak diterapkanIConvertible. |
-| InvalidCastException | Nilai atributnya adalah`null`, tetapi tipe yang diminta adalah tipe nilai. |
-| FormatException | Konversi gagal karena nilai dalam format yang salah. |
-| OverflowException | Konversi gagal karena luapan. |
+| InvalidOperationException | Nilai atribut ini belum diatur untuk fitur ini. |
+| InvalidCastException | Tipe yang diminta tidak mengimplementasikan IConvertible. |
+| InvalidCastException | Nilai atribut adalah `null`, tetapi tipe yang diminta adalah tipe nilai. |
+| FormatException | Konversi gagal karena nilai dalam format yang tidak tepat. |
+| OverflowException | Konversi gagal karena overflow. |
 
-### Perkataan
+## Catatan
 
-Metode ini mengonversi nilai secara otomatis ke tipe yang diminta di parameter tipe umum.
+Metode ini mengonversi nilai secara otomatis ke tipe yang diminta dalam parameter tipe generik.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

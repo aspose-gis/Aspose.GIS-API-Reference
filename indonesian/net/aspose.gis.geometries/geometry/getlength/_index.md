@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetLength
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menghitung panjang geometri ini.
+title: "Geometry.GetLength"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menghitung panjang geometry ini"
 type: docs
 weight: 260
 url: /id/net/aspose.gis.geometries/geometry/getlength/
@@ -14,14 +14,14 @@ Menghitung panjang geometri ini.
 public double GetLength()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Panjang geometri ini. Perimeter jika ini a[`Polygon`](../../polygon/) . Jumlah panjang elemen geometri ini jika geometri ini adalah a[`GeometryCollection`](../../geometrycollection/) .
+Panjang geometry ini. Keliling jika ini adalah [`Polygon`](../../polygon/). Jumlah panjang elemen-elemen geometry ini jika geometry ini adalah [`GeometryCollection`](../../geometrycollection/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

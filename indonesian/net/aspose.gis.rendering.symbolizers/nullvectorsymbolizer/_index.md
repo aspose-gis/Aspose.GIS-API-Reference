@@ -1,14 +1,14 @@
 ---
-title: Class NullVectorSymbolizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer kelas. ItuNullSymbolizer tidak menggambar apa pun dan secara efektif melewatkan rendering geometri yang diterapkan.
+title: "Kelas NullVectorSymbolizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer. NullSymbolizer tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkannya."
 type: docs
-weight: 1890
+weight: 4340
 url: /id/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ---
 ## NullVectorSymbolizer class
 
-Itu`NullSymbolizer` tidak menggambar apa pun dan secara efektif melewatkan rendering geometri yang diterapkan.
+`NullSymbolizer` tidak menggambar apa pun dan secara efektif melewatkan perenderan geometri yang diterapkan padanya.
 
 ```csharp
 public class NullVectorSymbolizer : VectorSymbolizer
@@ -16,14 +16,14 @@ public class NullVectorSymbolizer : VectorSymbolizer
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Mendapat instance dari`NullSymbolizer` . |
+| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Mendapatkan sebuah instance dari `NullSymbolizer`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

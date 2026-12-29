@@ -1,14 +1,14 @@
 ---
-title: Class VectorSymbolizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer kelas. Kelas root abstrak untuk simbol yang merender fitur vektor.
+title: "Kelas VectorSymbolizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer kelas. Kelas akar abstrak untuk symbolizer yang merender fitur vektor."
 type: docs
-weight: 1970
+weight: 4420
 url: /id/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/
 ---
 ## VectorSymbolizer class
 
-Kelas root abstrak untuk simbol yang merender fitur vektor.
+Kelas akar abstrak untuk simbolizer yang merender fitur vektor.
 
 ```csharp
 public abstract class VectorSymbolizer
@@ -16,13 +16,13 @@ public abstract class VectorSymbolizer
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | Itu[`NullVectorSymbolizer`](../nullvectorsymbolizer/) tidak menggambar apa pun dan secara efektif melewatkan rendering geometri yang diterapkan. |
+| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | [`NullVectorSymbolizer`](../nullvectorsymbolizer/) tidak menggambar apa pun dan secara efektif melewatkan rendering geometri yang diterapkannya. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

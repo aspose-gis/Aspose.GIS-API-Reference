@@ -1,33 +1,33 @@
 ---
-title: VectorLayer.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer Properti. Mendapat jumlah fitur di lapisan ini.
+title: "VectorLayer.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VectorLayer. Mendapatkan jumlah fitur dalam lapisan ini"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-Mendapat jumlah fitur di lapisan ini.
+Mendapatkan jumlah fitur dalam lapisan ini.
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jumlah fitur pada layer ini.
+Jumlah fitur dalam lapisan ini.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | dilemparkan jika lapisan dibuka tulis-saja. |
+| InvalidOperationException | dilemparkan jika lapisan dibuka hanya-tulis. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class XyzTilesDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver kelas. Driver untuk peta web ubin XYZ.
+title: "Kelas XyzTilesDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.XyzTile.XyzTilesDriver. Sebuah driver untuk peta web berubin XYZ"
 type: docs
-weight: 750
+weight: 2420
 url: /id/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-Driver untuk peta web ubin XYZ.
+Driver untuk peta web berubin XYZ.
 
 ```csharp
 public class XyzTilesDriver : Driver
@@ -16,20 +16,20 @@ public class XyzTilesDriver : Driver
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [XyzTilesDriver](xyztilesdriver/)() | Konstruktor default. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Membuka set ubin. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Driver](../../aspose.gis/driver/)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

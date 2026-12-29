@@ -1,24 +1,24 @@
 ---
-title: FeatureStyle.Null
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureStyle Properti. Mendapat instance dari gaya null.
+title: "FeatureStyle.Null"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureStyle properti. Mendapatkan sebuah instance dari gaya null"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/featurestyle/null/
 ---
 ## FeatureStyle.Null property
 
-Mendapat instance dari gaya null.
+Mendapatkan sebuah instance dari gaya null.
 
 ```csharp
 public static IFeatureStyle Null { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* ruang nama [Aspose.Gis](../../featurestyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinAttributeName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: JoinOptions Properti. Menentukan nama atribut dari lapisan gabungan yang nilainya akan digunakanConditionComparer.
+title: "JoinOptions.JoinAttributeName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti JoinOptions. Menentukan nama atribut dari lapisan yang digabungkan yang nilainya akan digunakan dalam ConditionComparer"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.relationship.joins/joinoptions/joinattributename/
 ---
 ## JoinOptions.JoinAttributeName property
 
-Menentukan nama atribut dari lapisan gabungan yang nilainya akan digunakan[`ConditionComparer`](../conditioncomparer/).
+Menentukan nama atribut dari lapisan yang digabungkan yang nilainya akan digunakan dalam [`ConditionComparer`](../conditioncomparer/).
 
 ```csharp
 public string JoinAttributeName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [JoinOptions](../)
-* ruang nama [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

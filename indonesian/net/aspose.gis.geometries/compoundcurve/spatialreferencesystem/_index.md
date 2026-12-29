@@ -1,24 +1,24 @@
 ---
-title: CompoundCurve.SpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve Properti. Mendapat Sistem Referensi Spasial dari instance ini. Properti ini dapat berupanull  jika SpatialReferenceSystem tidak disetel. Menetapkan SpatialReferenceSystem baru tidak akan melakukan transformasi koordinat apa pun hanya referensi yang akan berubah.
+title: "CompoundCurve.SpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CompoundCurve properti. Mengambil SpatialReferenceSystem dari instance ini. Properti ini dapat bernilai null jika SpatialReferenceSystem belum disetel. Menetapkan SpatialReferenceSystem baru tidak akan melakukan transformasi koordinat, hanya referensi yang akan berubah"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.geometries/compoundcurve/spatialreferencesystem/
 ---
 ## CompoundCurve.SpatialReferenceSystem property
 
-Mendapat Sistem Referensi Spasial dari instance ini. Properti ini dapat berupa`null` , jika SpatialReferenceSystem tidak disetel. Menetapkan SpatialReferenceSystem baru tidak akan melakukan transformasi koordinat apa pun, hanya referensi yang akan berubah.
+Mendapatkan SpatialReferenceSystem dari instance ini. Properti ini dapat bernilai `null`, jika SpatialReferenceSystem belum diatur. Menetapkan SpatialReferenceSystem baru tidak akan melakukan transformasi koordinat apa pun, hanya referensi yang akan berubah.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class SldImportOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Sld.SldImportOptions kelas. Opsi untuk mengimpor file Styled Layer Descriptor Sld.
+title: "Kelas SldImportOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Sld.SldImportOptions. Opsi untuk mengimpor file Styled Layer Descriptor (Sld)."
 type: docs
-weight: 1790
+weight: 4240
 url: /id/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
 
-Opsi untuk mengimpor file Styled Layer Descriptor (Sld).
+Opsi untuk impor file Styled Layer Descriptor (Sld).
 
 ```csharp
 public class SldImportOptions
@@ -16,19 +16,19 @@ public class SldImportOptions
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [SldImportOptions](sldimportoptions/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet. Jika diatur ke`false` skema dengan URI absolut yang tidak dimulai dengan 'file://' tidak akan dimuat. Defaultnya adalah`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet. Jika disetel ke `false`, skema dengan URI absolut yang tidak dimulai dengan 'file://' tidak akan dimuat. Defaultnya adalah `false`. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

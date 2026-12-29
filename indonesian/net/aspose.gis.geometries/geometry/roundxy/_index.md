@@ -1,22 +1,22 @@
 ---
-title: Geometry.RoundXY
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Membulatkan koordinat X dan Y ke sejumlah digit pecahan tertentu.
+title: "Geometry.RoundXY"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Membulatkan koordinat X dan Y ke jumlah digit pecahan yang ditentukan"
 type: docs
 weight: 330
 url: /id/net/aspose.gis.geometries/geometry/roundxy/
 ---
 ## Geometry.RoundXY method
 
-Membulatkan koordinat X dan Y ke sejumlah digit pecahan tertentu.
+Membulatkan koordinat X dan Y ke jumlah digit pecahan yang ditentukan.
 
 ```csharp
 public void RoundXY(int digits)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| digits | Int32 | Jumlah digit pecahan. |
+| digit | Int32 | Jumlah digit pecahan. |
 
 ### Pengecualian
 
@@ -24,10 +24,10 @@ public void RoundXY(int digits)
 | --- | --- |
 | ArgumentOutOfRangeException | *digits* kurang dari 0 atau lebih besar dari 15. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

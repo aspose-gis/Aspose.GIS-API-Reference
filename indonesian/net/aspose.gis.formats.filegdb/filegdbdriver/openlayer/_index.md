@@ -1,90 +1,90 @@
 ---
-title: FileGdbDriver.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbDriver metode. Membuka lapisan untuk dibaca.
+title: "FileGdbDriver.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FileGdbDriver. Membuka lapisan untuk membaca"
 type: docs
-weight: 80
+weight: 90
 url: /id/net/aspose.gis.formats.filegdb/filegdbdriver/openlayer/
 ---
 ## OpenLayer(string, FileGdbOptions) {#openlayer_5}
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public VectorLayer OpenLayer(string path, FileGdbOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | FileGdbOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | FileGdbOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, FileGdbOptions) {#openlayer_2}
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | FileGdbOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | FileGdbOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

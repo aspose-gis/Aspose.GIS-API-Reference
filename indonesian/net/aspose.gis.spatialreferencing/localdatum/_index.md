@@ -1,9 +1,9 @@
 ---
-title: Class LocalDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferencing.LocalDatum kelas. Menunjukkan metode yang digunakan untuk pengukuran dalam sistem referensi spasial lokal.
+title: "Kelas LocalDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.SpatialReferencing.LocalDatum. Menunjukkan metode yang digunakan untuk pengukuran dalam sistem referensi spasial lokal."
 type: docs
-weight: 2170
+weight: 4620
 url: /id/net/aspose.gis.spatialreferencing/localdatum/
 ---
 ## LocalDatum class
@@ -16,29 +16,29 @@ public class LocalDatum : IdentifiableObject
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [LocalDatum](localdatum/)(string, int, Identifier) | Buat instance baru. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DatumType](../../aspose.gis.spatialreferencing/localdatum/datumtype/) { get; } | Angka integer, menunjukkan metode pengukuran yang telah digunakan. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Jika pengenal objek ini adalah pengenal EPSG - kembalikan kodenya. Jika tidak - kembalikan -1. |
+| [DatumType](../../aspose.gis.spatialreferencing/localdatum/datumtype/) { get; } | Bilangan bulat, menunjukkan metode pengukuran yang telah digunakan. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Jika pengidentifikasi objek ini adalah pengidentifikasi EPSG - kembalikan kodenya. Jika tidak - kembalikan -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Pengidentifikasi objek yang dapat diidentifikasi ini. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Nama objek ini. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Mengembalikan string yang mewakili objek saat ini. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Mengembalikan string yang merepresentasikan objek saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [IdentifiableObject](../identifiableobject/)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

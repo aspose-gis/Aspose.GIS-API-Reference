@@ -1,7 +1,7 @@
 ---
-title: KmlAbstractColorStyle.KmlAbstractColorStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlAbstractColorStyle konstruktor. Konstruktor default.
+title: "KmlAbstractColorStyle.KmlAbstractColorStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlAbstractColorStyle konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/kmlabstractcolorstyle/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlAbstractColorStyle()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlAbstractColorStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

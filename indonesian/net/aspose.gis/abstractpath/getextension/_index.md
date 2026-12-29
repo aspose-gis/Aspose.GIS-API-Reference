@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetExtension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Mengembalikan ekstensi iniAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Mengembalikan ekstensi dari AbstractPath ini"
 type: docs
 weight: 70
 url: /id/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-Mengembalikan ekstensi ini[`AbstractPath`](../) .
+Mengembalikan ekstensi dari [`AbstractPath`](../) ini.
 
 ```csharp
 public string GetExtension()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Perpanjangan ini[`AbstractPath`](../) (termasuk periode ".") or string kosong jika[`AbstractPath`](../) tidak memiliki ekstensi.
+Ekstensi dari [`AbstractPath`](../) ini (termasuk titik ".") atau string kosong jika [`AbstractPath`](../) tidak memiliki ekstensi.
 
-### Contoh
+## Contoh
 
-Untuk sebuah`Jalur Abstrak` dengan[`Location`](../location/) sama dengan`"/direktori/file.txt"` properti this kembali`".txt"` .
+Untuk sebuah `AbstractPath` dengan [`Location`](../location/) yang sama dengan `"/directory/file.txt"` properti ini mengembalikan `".txt"`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

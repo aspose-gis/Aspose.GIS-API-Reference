@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry Properti. Mendapat jumlah dimensi koordinat untuk iniGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Geometry. Mendapatkan jumlah dimensi koordinat untuk Geometry ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-Mendapat jumlah dimensi koordinat untuk ini[`Geometry`](../) .
+Mendapatkan jumlah dimensi koordinat untuk [`Geometry`](../).
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### Nilai properti
+### Property Value
 
 Jumlah dimensi koordinat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

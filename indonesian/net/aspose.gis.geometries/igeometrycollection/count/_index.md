@@ -1,27 +1,27 @@
 ---
-title: IGeometryCollection.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometryCollection Properti. Mendapat jumlah geometri dalam koleksi ini.
+title: "IGeometryCollection.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IGeometryCollection. Mengembalikan jumlah geometry dalam koleksi ini."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/igeometrycollection/count/
 ---
 ## IGeometryCollection.Count property
 
-Mendapat jumlah geometri dalam koleksi ini.
+Mendapatkan jumlah geometri dalam koleksi ini.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Hitungan geometri.
+Jumlah geometri.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

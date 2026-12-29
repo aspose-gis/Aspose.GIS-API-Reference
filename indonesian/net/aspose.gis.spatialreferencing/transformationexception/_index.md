@@ -1,14 +1,14 @@
 ---
-title: Class TransformationException
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferencing.TransformationException kelas. Pengecualian transformasi dilemparkan saat kesalahan terjadi selama transformasi koordinat atau selama pembuatan transformasi.
+title: "Kelas TransformationException"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.SpatialReferencing.TransformationException. Pengecualian transformasi dilemparkan ketika terjadi kesalahan selama transformasi koordinat atau selama pembuatan transformasi."
 type: docs
-weight: 2280
+weight: 4730
 url: /id/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
 
-Pengecualian transformasi dilemparkan saat kesalahan terjadi selama transformasi koordinat atau selama pembuatan transformasi.
+Pengecualian transformasi dilemparkan ketika terjadi kesalahan selama transformasi koordinat atau selama pembuatan transformasi.
 
 ```csharp
 public class TransformationException : Exception
@@ -16,15 +16,15 @@ public class TransformationException : Exception
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [TransformationException](transformationexception/#constructor)() | Buat instance baru. |
 | [TransformationException](transformationexception/#constructor_1)(string) | Buat instance baru. |
 | [TransformationException](transformationexception/#constructor_2)(string, Exception) | Buat instance baru. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

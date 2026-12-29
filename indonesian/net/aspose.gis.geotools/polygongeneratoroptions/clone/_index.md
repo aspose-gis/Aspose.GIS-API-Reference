@@ -1,27 +1,27 @@
 ---
-title: PolygonGeneratorOptions.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PolygonGeneratorOptions metode. Menggandakan objek satu sama lain.
+title: "PolygonGeneratorOptions.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode PolygonGeneratorOptions. Mengkloning objek satu sama lain"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geotools/polygongeneratoroptions/clone/
 ---
 ## PolygonGeneratorOptions.Clone method
 
-Menggandakan objek satu sama lain.
+Klon objek satu sama lain.
 
 ```csharp
 public PolygonGeneratorOptions Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengkloning objek satu sama lain[`PolygonGeneratorOptions`](../).
+Mengkloning objek satu sama lain [`PolygonGeneratorOptions`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * class [PolygonGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

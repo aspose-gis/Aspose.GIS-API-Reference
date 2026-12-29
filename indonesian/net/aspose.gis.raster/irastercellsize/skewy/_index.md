@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.SkewY
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterCellSize Properti. Mendapat komponen y dari sel atau lebar piksel kemiringan y.
+title: "IRasterCellSize.SkewY"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IRasterCellSize. Mendapatkan komponen y dari lebar sel atau piksel yskew"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.raster/irastercellsize/skewy/
 ---
 ## IRasterCellSize.SkewY property
 
-Mendapat komponen y dari sel atau lebar piksel (kemiringan y).
+Mendapatkan komponen y dari lebar sel atau piksel (y-skew).
 
 ```csharp
 public double SkewY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterCellSize](../)
-* ruang nama [Aspose.Gis.Raster](../../irastercellsize/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

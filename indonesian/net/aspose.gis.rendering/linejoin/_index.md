@@ -1,14 +1,14 @@
 ---
-title: Enum LineJoin
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.LineJoin enum. Menentukan bagaimana garis dirender pada persimpangan segmen garis.
+title: "Enum LineJoin"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Rendering.LineJoin enum. Menentukan bagaimana garis dirender pada pertemuan segmen garis"
 type: docs
-weight: 1710
+weight: 4160
 url: /id/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-Menentukan bagaimana garis dirender pada persimpangan segmen garis.
+Menentukan bagaimana garis ditampilkan pada pertemuan segmen garis.
 
 ```csharp
 public enum LineJoin
@@ -16,15 +16,15 @@ public enum LineJoin
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Miter | `0` | Sudut tajam. |
-| Round | `1` | Sudut membulat. |
+| Round | `1` | Sudut melengkung. |
 | Bevel | `2` | Sudut diagonal. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

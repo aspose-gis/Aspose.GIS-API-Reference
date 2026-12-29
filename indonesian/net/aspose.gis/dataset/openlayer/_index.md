@@ -1,44 +1,44 @@
 ---
-title: Dataset.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Membuka layer dengan nama tertentu untuk dibaca.
+title: "Dataset.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Membuka lapisan dengan nama yang ditentukan untuk dibaca"
 type: docs
-weight: 110
+weight: 130
 url: /id/net/aspose.gis/dataset/openlayer/
 ---
 ## Dataset.OpenLayer method
 
-Membuka layer dengan nama tertentu untuk dibaca.
+Membuka lapisan dengan nama yang ditentukan untuk membaca.
 
 ```csharp
 public abstract VectorLayer OpenLayer(string name, DriverOptions options = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama layer yang akan dibuka. |
-| options | DriverOptions | Buka opsi. |
+| nama | String | Nama lapisan yang akan dibuka. |
+| opsi | DriverOptions | Opsi buka. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan dibuka untuk dibaca.
+Lapisan yang dibuka untuk dibaca.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Lapisan dengan nama tertentu tidak ada; Objek opsi memiliki jenis yang salah untuk kumpulan data ini. |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk kumpulan data ini. |
-| ArgumentNullException | Namanya adalah`null`. |
+| ArgumentException | Lapisan dengan nama yang ditentukan tidak ada; objek Options memiliki tipe yang tidak tepat untuk dataset ini. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk dataset ini. |
+| ArgumentNullException | Namanya adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari lapisan. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

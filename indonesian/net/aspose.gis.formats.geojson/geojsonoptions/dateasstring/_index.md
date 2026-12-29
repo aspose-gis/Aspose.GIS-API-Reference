@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.DateAsString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Apakah akan mengekspos tanggal/waktu/tanggalwaktu JSon sebagai string.
+title: "GeoJsonOptions.DateAsString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions properti. Apakah mengekspor tanggal/waktu/datetime JSon sebagai string"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/dateasstring/
 ---
 ## GeoJsonOptions.DateAsString property
 
-Apakah akan mengekspos tanggal/waktu/tanggal-waktu JSon sebagai string.
+Apakah akan mengekspos tanggal/waktu/date-time JSon sebagai string.
 
 ```csharp
 public bool DateAsString { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

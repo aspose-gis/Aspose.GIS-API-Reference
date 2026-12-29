@@ -1,27 +1,27 @@
 ---
-title: LineString.HasM
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString Properti. Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat M.
+title: "LineString.HasM"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineString. Mengambil nilai yang menunjukkan apakah instance ini memiliki koordinat M"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/linestring/hasm/
 ---
 ## LineString.HasM property
 
-Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat M.
+Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat M.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini memiliki koordinat M; jika tidak,`false` .
+`true` jika instance ini memiliki koordinat M; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

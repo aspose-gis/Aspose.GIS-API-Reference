@@ -1,24 +1,24 @@
 ---
-title: Dataset.GetLayerName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Mendapatkan nama layer pada indeks yang ditentukan.
+title: "Dataset.GetLayerName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Mendapatkan nama lapisan pada indeks yang ditentukan"
 type: docs
-weight: 100
+weight: 110
 url: /id/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
 
-Mendapatkan nama layer pada indeks yang ditentukan.
+Mendapatkan nama lapisan pada indeks yang ditentukan.
 
 ```csharp
 public abstract string GetLayerName(int index)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks lapisan. |
+| indeks | Int32 | Indeks lapisan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nama lapisan.
 
@@ -28,10 +28,10 @@ Nama lapisan.
 | --- | --- |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

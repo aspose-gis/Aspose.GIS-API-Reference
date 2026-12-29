@@ -1,27 +1,27 @@
 ---
-title: FileGdbDriver.CanCreateLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+title: "FileGdbDriver.CanCreateLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbDriver. Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.filegdb/filegdbdriver/cancreatelayers/
 ---
 ## FileGdbDriver.CanCreateLayers property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat lapisan vektor.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat lapisan vektor; jika tidak,`false` .
+`true`, jika driver ini dapat membuat lapisan vektor; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbDriver](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

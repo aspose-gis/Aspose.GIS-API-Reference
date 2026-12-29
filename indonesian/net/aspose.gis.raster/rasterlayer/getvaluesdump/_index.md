@@ -1,33 +1,33 @@
 ---
-title: RasterLayer.GetValuesDump
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Membaca nilai dalam blok yang ditentukan sebagai larik 1 dimensi.
+title: "RasterLayer.GetValuesDump"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterLayer. Membaca nilai dalam blok yang ditentukan sebagai array 1dimension."
 type: docs
 weight: 180
 url: /id/net/aspose.gis.raster/rasterlayer/getvaluesdump/
 ---
 ## RasterLayer.GetValuesDump method
 
-Membaca nilai dalam blok yang ditentukan sebagai larik 1 dimensi.
+Membaca nilai dalam blok yang ditentukan sebagai array satu dimensi.
 
 ```csharp
 public IRasterValues[] GetValuesDump(RasterRect rect)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | rect | RasterRect | Blok sel raster tempat dump dibaca. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Tumpukan nilai.
+Dump nilai.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

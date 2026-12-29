@@ -1,9 +1,9 @@
 ---
-title: Class ConversionOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.ConversionOptions kelas. Opsi untuk mengonversi data antar format.
+title: "Class ConversionOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.ConversionOptions class. Opsi untuk mengonversi data antar format"
 type: docs
-weight: 50
+weight: 1400
 url: /id/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
@@ -16,22 +16,22 @@ public class ConversionOptions
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [ConversionOptions](conversionoptions/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Pengonversi khusus untuk atribut. Itu memungkinkan kita untuk mengganti nama atau mengecualikan atribut tujuan. Jika tidak`null` dipanggil untuk setiap atribut dari layer sumber dan diharapkan untuk mengubahnya jika perlu. |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Opsi khusus driver untuk layer tujuan. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Sistem referensi spasial untuk ditetapkan ke layer tujuan. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Opsi khusus driver untuk layer sumber. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Konverter khusus untuk atribut. Ini memungkinkan kita untuk mengganti nama atau mengecualikan atribut tujuan. Jika tidak `null`, ia dipanggil untuk setiap atribut pada lapisan sumber dan diharapkan mengubahnya bila diperlukan. |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Opsi khusus driver untuk lapisan tujuan. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Sistem referensi spasial untuk ditetapkan ke lapisan tujuan. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Opsi khusus driver untuk lapisan sumber. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: MarkerLine.FeatureBasedConfiguration
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerLine Properti. Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur.
+title: "MarkerLine.FeatureBasedConfiguration"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MarkerLine. Sebuah callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender sebuah fitur"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.symbolizers/markerline/featurebasedconfiguration/
 ---
 ## MarkerLine.FeatureBasedConfiguration property
 
-Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur.
+Callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender fitur.
 
 ```csharp
 public Action<Feature, MarkerLine> FeatureBasedConfiguration { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Callback ini dipanggil sebelum merender setiap fitur. Ini menerima fitur yang akan dirender dan tiruan dari simbol ini. Dengan mengubah properti klon, dimungkinkan untuk memperbarui perilaku simbol berdasarkan atribut fitur.
+Callback ini dipanggil sebelum merender setiap fitur. Ia menerima sebuah fitur yang akan dirender dan sebuah klon dari simbolizer ini. Dengan mengubah properti klon, dimungkinkan untuk memperbarui perilaku simbolizer berdasarkan atribut fitur.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [MarkerLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class SimpleFill
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.SimpleFill kelas. Simbol poligon sederhana.
+title: "Kelas SimpleFill"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Symbolizers.SimpleFill. Simbolizer poligon sederhana"
 type: docs
-weight: 1940
+weight: 4390
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/
 ---
 ## SimpleFill class
 
-Simbol poligon sederhana.
+Simbolizer poligon sederhana.
 
 ```csharp
 public class SimpleFill : VectorSymbolizer
@@ -16,37 +16,37 @@ public class SimpleFill : VectorSymbolizer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [SimpleFill](simplefill/#constructor)() | Membuat instance baru. |
-| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Menginisialisasi instance baru dari`SimpleFill` kelas. |
+| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Menginisialisasi instance baru dari kelas `SimpleFill`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengonfigurasi simbol ini sebelum menampilkan fitur. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Callback yang digunakan untuk mengkonfigurasi simbolizer ini sebelum merender fitur. |
 | [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Menentukan warna dan transparansi untuk pengisian. |
-| [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Menentukan gaya isian. |
+| [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Menentukan gaya pengisian. |
 | [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Menentukan offset horizontal dari lokasi titik ke bentuk yang dirender. |
 | [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Menentukan warna dan transparansi yang diberikan pada garis. |
-| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Menentukan jarak dari awal garis ke awal pola garis putus-putus. |
-| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Menentukan larik jarak yang menentukan panjang garis putus-putus dan spasi dalam garis putus-putus. |
-| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Menentukan bagaimana garis dirender pada persimpangan segmen garis. |
+| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Menentukan jarak dari awal garis ke permulaan pola dash. |
+| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus. |
+| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Menentukan bagaimana garis dirender pada perpotongan segmen garis. |
 | [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Menentukan bagaimana garis simbol harus digambar. |
 | [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplefill/strokewidth/) { get; set; } | Menentukan lebar garis. |
 | [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Menentukan offset vertikal dari lokasi poligon ke bentuk yang dirender. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Menggandakan instance ini. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Mengkloning instance ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

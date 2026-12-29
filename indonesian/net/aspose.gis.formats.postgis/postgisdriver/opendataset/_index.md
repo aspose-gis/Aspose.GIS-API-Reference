@@ -1,40 +1,40 @@
 ---
-title: PostGisDriver.OpenDataset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PostGisDriver metode. Membuka kumpulan data.
+title: "PostGisDriver.OpenDataset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode PostGisDriver. Membuka dataset"
 type: docs
-weight: 10
+weight: 30
 url: /id/net/aspose.gis.formats.postgis/postgisdriver/opendataset/
 ---
 ## PostGisDriver.OpenDataset method
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public override Dataset OpenDataset(IDbConnection connection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| connection | IDbConnection | Membuka koneksi ke database. |
+| koneksi | IDbConnection | Koneksi terbuka ke basis data. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../../aspose.gis/dataset/).
+Sebuah instance dari [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Sambungannya adalah`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan membaca set data. |
+| ArgumentNullException | Koneksi adalah `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [PostGisDriver](../)
-* ruang nama [Aspose.Gis.Formats.PostGis](../../postgisdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

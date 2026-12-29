@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.GeoJsonOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions konstruktor. Buat instance baru.
+title: "GeoJsonOptions.GeoJsonOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions konstruktor. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/geojsonoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public GeoJsonOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

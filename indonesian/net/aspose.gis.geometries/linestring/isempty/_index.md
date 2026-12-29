@@ -1,27 +1,27 @@
 ---
-title: LineString.IsEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString Properti. Mendapat nilai yang menunjukkan apakah instance ini kosong.
+title: "LineString.IsEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineString. Mendapatkan nilai yang menunjukkan apakah instance ini kosong"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geometries/linestring/isempty/
 ---
 ## LineString.IsEmpty property
 
-Mendapat nilai yang menunjukkan apakah instance ini kosong.
+Mendapatkan nilai yang menunjukkan apakah instance ini kosong.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini kosong; jika tidak,`false` .
+`true` jika instance ini kosong; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,105 +1,105 @@
 ---
-title: Geometry.AsImage
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Ekspor geometri ini ke representasi gambar.
+title: "Geometry.AsImage"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Mengekspor geometri ini ke representasi gambar"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.geometries/geometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-Ekspor geometri ini ke representasi gambar.
+Mengekspor geometri ini ke representasi gambar.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
     Renderer renderer, VectorSymbolizer symbolizer = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| outputPath | AbstractPath | Jalur ke gambar keluaran. |
-| width | Measurement | Lebar peta. |
-| height | Measurement | Ketinggian peta. |
-| renderer | Renderer | Penyaji untuk digunakan. |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. Jika`null`, simbol default digunakan. |
+| outputPath | AbstractPath | Jalur ke gambar output. |
+| width | Pengukuran | Lebar peta. |
+| height | Pengukuran | Tinggi peta. |
+| renderer | Renderer | Renderer yang akan digunakan. |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen apapun`null`. |
+| ArgumentNullException | Setiap argumen `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat memproses atau membaca data GIS. |
-| ArgumentException | Satuan lebar atau tinggi adalah!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | Lebar atau tinggi adalah negatif atau nol. |
+| [GisException](../../../aspose.gis/gisexception/) | Terjadi kesalahan saat memproses atau membaca data GIS. |
+| ArgumentException | Satuan lebar atau tinggi adalah !:Unit.MapUnits. |
+| ArgumentOutOfRangeException | Lebar atau tinggi bernilai negatif atau nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-Ekspor geometri ini ke representasi gambar.
+Mengekspor geometri ini ke representasi gambar.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
     VectorSymbolizer symbolizer = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| outputPath | String | Jalur ke gambar keluaran. |
-| width | Measurement | Lebar peta. |
-| height | Measurement | Ketinggian peta. |
-| renderer | Renderer | Penyaji untuk digunakan. |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. Jika`null`, simbol default digunakan. |
+| outputPath | String | Jalur ke gambar output. |
+| width | Pengukuran | Lebar peta. |
+| height | Pengukuran | Tinggi peta. |
+| renderer | Renderer | Renderer yang akan digunakan. |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen apapun`null`. |
+| ArgumentNullException | Setiap argumen `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat memproses atau membaca data GIS. |
-| ArgumentException | Satuan lebar atau tinggi adalah!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | Lebar atau tinggi adalah negatif atau nol. |
+| [GisException](../../../aspose.gis/gisexception/) | Terjadi kesalahan saat memproses atau membaca data GIS. |
+| ArgumentException | Satuan lebar atau tinggi adalah !:Unit.MapUnits. |
+| ArgumentOutOfRangeException | Lebar atau tinggi bernilai negatif atau nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-Ekspor geometri ini ke representasi gambar.
+Mengekspor geometri ini ke representasi gambar.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
     VectorSymbolizer symbolizer = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| width | Measurement | Lebar peta. |
-| height | Measurement | Ketinggian peta. |
-| renderer | Renderer | Penyaji untuk digunakan. |
-| symbolizer | VectorSymbolizer | Symboler yang digunakan untuk rendering. Jika`null`, simbol default digunakan. |
+| width | Pengukuran | Lebar peta. |
+| height | Pengukuran | Tinggi peta. |
+| renderer | Renderer | Renderer yang akan digunakan. |
+| symbolizer | VectorSymbolizer | Symbolizer yang digunakan untuk merender. Jika `null`, symbolizer default akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Gambar sebagai aliran
 
@@ -107,19 +107,19 @@ Gambar sebagai aliran
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen apapun`null`. |
+| ArgumentNullException | Setiap argumen `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat memproses atau membaca data GIS. |
-| ArgumentException | Satuan lebar atau tinggi adalah!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | Lebar atau tinggi adalah negatif atau nol. |
+| [GisException](../../../aspose.gis/gisexception/) | Terjadi kesalahan saat memproses atau membaca data GIS. |
+| ArgumentException | Satuan lebar atau tinggi adalah !:Unit.MapUnits. |
+| ArgumentOutOfRangeException | Lebar atau tinggi bernilai negatif atau nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

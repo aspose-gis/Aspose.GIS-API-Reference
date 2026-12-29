@@ -1,9 +1,9 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memilih fitur dengan nilai atribut lebih kecil dari nilai yang diberikan.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Memilih fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan"
 type: docs
-weight: 150
+weight: 160
 url: /id/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
@@ -14,26 +14,26 @@ Memilih fitur dengan nilai atribut lebih kecil dari nilai yang diberikan.
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| T | Jenis nilai yang akan dibandingkan. |
-| attributeName | Atribut yang akan difilter menurut. |
-| value | Nilai untuk dibandingkan. |
+| T | Tipe nilai untuk dibandingkan. |
+| attributeName | Atribut untuk difilter. |
+| nilai | Nilai untuk dibandingkan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur dengan nilai atribut lebih kecil dari nilai yang diberikan.
+Fitur dengan nilai atribut lebih kecil daripada nilai yang diberikan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada atribut dengan nama seperti itu dalam urutan fitur ini. |
+| ArgumentException | Tidak ada atribut dengan nama tersebut dalam urutan fitur ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

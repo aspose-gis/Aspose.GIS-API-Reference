@@ -1,28 +1,28 @@
 ---
-title: XyzTiles.XyzTiles
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzTiles konstruktor. Buat instance dariXyzTiles .
+title: "XyzTiles.XyzTiles"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor XyzTiles. Membuat sebuah instance dari XyzTiles"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.xyztile/xyztiles/xyztiles/
 ---
 ## XyzTiles constructor
 
-Buat instance dari[`XyzTiles`](../) .
+Buat sebuah instance dari [`XyzTiles`](../).
 
 ```csharp
 public XyzTiles(XyzConnection connection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| connection | XyzConnection | Koneksi yang berisi opsi web. |
+| koneksi | XyzConnection | Sebuah koneksi yang berisi opsi web. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTiles](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,34 +1,38 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon Properti. Mendapat ring luar.
+title: "Polygon.ExteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon properti. Mendapatkan cincin luar"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/polygon/exteriorring/
 ---
 ## Polygon.ExteriorRing property
 
-Mendapat ring luar.
+Mendapatkan cincin luar.
 
 ```csharp
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### Nilai properti
+### Nilai Kembali
 
-Cincin bagian luar.
+Cincin luar. Mengembalikan [`ILinearRing`](../../ilinearring/)
+
+### Property Value
+
+Cincin luar. Mengembalikan [`ILinearRing`](../../ilinearring/)
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

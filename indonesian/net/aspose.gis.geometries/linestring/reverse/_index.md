@@ -1,23 +1,23 @@
 ---
-title: LineString.Reverse
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString metode. Membalik urutan poin dalam hal iniLineString .
+title: "LineString.Reverse"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LineString. Membalik urutan titik dalam LineString ini"
 type: docs
 weight: 160
 url: /id/net/aspose.gis.geometries/linestring/reverse/
 ---
 ## LineString.Reverse method
 
-Membalik urutan poin dalam hal ini[`LineString`](../) .
+Membalik urutan titik dalam [`LineString`](../) ini.
 
 ```csharp
 public override void Reverse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BursaWolfParameters metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
+title: "BursaWolfParameters.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "BursaWolfParameters metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.spatialreferencing/bursawolfparameters/equals/
@@ -14,19 +14,19 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan objek saat ini. |
+| obj | Objek | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public bool Equals(BursaWolfParameters other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | BursaWolfParameters | Objek untuk dibandingkan dengan objek ini. |
+| lain | BursaWolfParameters | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek saat ini sama dengan*other* parameter; jika tidak, salah.
+true jika objek saat ini sama dengan parameter *other*; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

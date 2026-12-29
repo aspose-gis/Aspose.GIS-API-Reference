@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Lock
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute metode. Mengunci atribut ini.
+title: "FeatureAttribute.Lock"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute metode. Mengunci atribut ini"
 type: docs
-weight: 110
+weight: 120
 url: /id/net/aspose.gis/featureattribute/lock/
 ---
 ## FeatureAttribute.Lock method
@@ -14,10 +14,10 @@ Mengunci atribut ini.
 public void Lock()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

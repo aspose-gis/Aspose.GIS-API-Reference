@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.PointGeneratorOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PointGeneratorOptions konstruktor. Konstruktor default.
+title: "PointGeneratorOptions.PointGeneratorOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor PointGeneratorOptions. Buat sebuah instance menggunakan opsi default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/pointgeneratoroptions/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions constructor
 
-Konstruktor default.
+Buat sebuah instance menggunakan opsi default.
 
 ```csharp
 public PointGeneratorOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PointGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

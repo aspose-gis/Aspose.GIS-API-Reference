@@ -1,27 +1,27 @@
 ---
-title: LabelPlacement.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LabelPlacement metode. Menggandakan instance ini.
+title: "LabelPlacement.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LabelPlacement. Mengkloning instance ini."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.labelings/labelplacement/clone/
 ---
 ## LabelPlacement.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public abstract LabelPlacement Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Klon dari instance ini.
+Sebuah klon dari instance ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelPlacement](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

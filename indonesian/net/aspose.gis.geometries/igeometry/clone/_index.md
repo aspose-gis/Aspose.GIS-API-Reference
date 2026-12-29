@@ -1,28 +1,28 @@
 ---
-title: IGeometry.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menggandakan instance ini.
+title: "IGeometry.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Mengkloning instance ini"
 type: docs
 weight: 130
 url: /id/net/aspose.gis.geometries/igeometry/clone/
 ---
 ## IGeometry.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

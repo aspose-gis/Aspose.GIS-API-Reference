@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset Properti. Mendapat nilai yang menunjukkan apakah kumpulan data ini dapat menghapus lapisan vektor.
+title: "Dataset.CanRemoveLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Dataset. Mengembalikan nilai yang menunjukkan apakah dataset ini dapat menghapus lapisan vektor."
 type: docs
 weight: 40
 url: /id/net/aspose.gis/dataset/canremovelayers/
 ---
 ## Dataset.CanRemoveLayers property
 
-Mendapat nilai yang menunjukkan apakah kumpulan data ini dapat menghapus lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah dataset ini dapat menghapus lapisan vektor.
 
 ```csharp
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika kumpulan data ini dapat menghapus lapisan vektor; jika tidak,`false` .
+`true`, jika dataset ini dapat menghapus lapisan vektor; sebaliknya, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

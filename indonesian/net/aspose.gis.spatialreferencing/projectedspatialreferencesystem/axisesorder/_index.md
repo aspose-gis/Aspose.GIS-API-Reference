@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.AxisesOrder
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystem Properti. Urutan sumbu pada SRS ini. Jika SRS ini tidak valid dan arah sumbunya salahInvalid dikembalikan.
+title: "ProjectedSpatialReferenceSystem.AxisesOrder"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "ProjectedSpatialReferenceSystem property. Urutan sumbu dalam SRS ini. Jika SRS ini tidak valid dan memiliki arah sumbu yang salah, Invalid dikembalikan."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystem.AxisesOrder property
 
-Urutan sumbu pada SRS ini. Jika SRS ini tidak valid dan arah sumbunya salah,Invalid dikembalikan.
+Urutan sumbu dalam SRS ini. Jika SRS ini tidak valid dan memiliki arah sumbu yang salah, Invalid dikembalikan.
 
 ```csharp
 public abstract ProjectedAxisesOrder AxisesOrder { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Axis.Name
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Axis Properti. Nama sumbu ini.
+title: "Axis.Name"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Axis. Nama sumbu ini"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/axis/name/
@@ -14,10 +14,10 @@ Nama sumbu ini.
 public string Name { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../axis/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

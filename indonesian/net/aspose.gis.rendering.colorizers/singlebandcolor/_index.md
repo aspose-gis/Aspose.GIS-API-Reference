@@ -1,14 +1,14 @@
 ---
-title: Class SingleBandColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Colorizers.SingleBandColor kelas. Single band colorizer menentukan komponen abuabu untuk raster.
+title: "Kelas SingleBandColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Colorizers.SingleBandColor. Colorizer pita tunggal menentukan komponen abu-abu untuk raster"
 type: docs
-weight: 1540
+weight: 3990
 url: /id/net/aspose.gis.rendering.colorizers/singlebandcolor/
 ---
 ## SingleBandColor class
 
-Single band colorizer menentukan komponen abu-abu untuk raster.
+Colorizer pita tunggal menentukan komponen abu-abu untuk sebuah raster.
 
 ```csharp
 public class SingleBandColor : RasterColorizer
@@ -16,20 +16,20 @@ public class SingleBandColor : RasterColorizer
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [SingleBandColor](singlebandcolor/)() | Konstruktor default. |
+| [SingleBandColor](singlebandcolor/)() | Menginisialisasi sebuah instance baru dari kelas `SingleBandColor`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Menentukan komponen abu-abu untuk raster kita. |
+| [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | Menentukan komponen abu-abu untuk raster kami. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterColorizer](../rastercolorizer/)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

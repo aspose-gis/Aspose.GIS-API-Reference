@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsSingle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan apakah SRS ini tunggal bukan gabungan dari dua SRS.
+title: "SpatialReferenceSystem.IsSingle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan apakah SRS ini tunggal, bukan gabungan dari dua SRS"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/issingle/
 ---
 ## SpatialReferenceSystem.IsSingle property
 
-Mengembalikan apakah SRS ini tunggal (bukan gabungan dari dua SRS).
+Mengembalikan apakah SRS ini tunggal (bukan gabungan dua SRS).
 
 ```csharp
 public bool IsSingle { get; }
 ```
 
-### Perkataan
+## Catatan
 
-Di WKT ini adalah sistem koordinat apapun, kecuali COMPD_CS.
+Dalam WKT ini adalah sistem koordinat apa pun, kecuali COMPD_CS.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

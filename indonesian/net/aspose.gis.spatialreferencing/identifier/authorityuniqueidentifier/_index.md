@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityUniqueIdentifier
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Identifier Properti. Cara unik untuk merepresentasikan objek dalam aAuthorityName .
+title: "Identifier.AuthorityUniqueIdentifier"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Identifier. Cara unik untuk merepresentasikan objek dalam AuthorityName"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.spatialreferencing/identifier/authorityuniqueidentifier/
 ---
 ## Identifier.AuthorityUniqueIdentifier property
 
-Cara unik untuk merepresentasikan objek dalam a[`AuthorityName`](../authorityname/) .
+Cara unik untuk merepresentasikan sebuah objek dalam [`AuthorityName`](../authorityname/).
 
 ```csharp
 public string AuthorityUniqueIdentifier { get; }
 ```
 
-### Contoh
+## Contoh
 
 4326
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../identifier/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

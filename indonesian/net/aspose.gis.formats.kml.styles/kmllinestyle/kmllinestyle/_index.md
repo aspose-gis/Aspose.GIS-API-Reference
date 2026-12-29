@@ -1,7 +1,7 @@
 ---
-title: KmlLineStyle.KmlLineStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlLineStyle konstruktor. Konstruktor default.
+title: "KmlLineStyle.KmlLineStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlLineStyle constructor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmllinestyle/kmllinestyle/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlLineStyle()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlLineStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

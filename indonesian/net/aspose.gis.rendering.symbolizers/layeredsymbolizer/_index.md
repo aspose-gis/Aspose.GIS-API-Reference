@@ -1,14 +1,14 @@
 ---
-title: Class LayeredSymbolizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer kelas. Simbol yang merender beberapa simbol lainnya.
+title: "Kelas LayeredSymbolizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer kelas. Sebuah symbolizer yang merender beberapa symbolizer lainnya."
 type: docs
-weight: 1830
+weight: 4280
 url: /id/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ---
 ## LayeredSymbolizer class
 
-Simbol yang merender beberapa simbol lainnya.
+Sebuah simbolizer yang merender beberapa simbolizer lainnya.
 
 ```csharp
 public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolizer>
@@ -16,30 +16,30 @@ public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolize
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [LayeredSymbolizer](layeredsymbolizer/#constructor)() | Membuat instance baru. |
 | [LayeredSymbolizer](layeredsymbolizer/#constructor_1)(RenderingOrder) | Membuat instance baru. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Mendapat jumlah simbol. |
-| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Mendapatkan simbol pada indeks yang ditentukan . |
-| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Menentukan urutan rendering. ByFeatures - render semua simbol untuk fitur tersebut, lalu lanjutkan ke fitur berikutnya.ByLayers - render semua fitur dengan simbol, lalu lanjutkan ke simbol berikutnya. |
+| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Mendapatkan jumlah symbolizer. |
+| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Mendapatkan symbolizer pada indeks yang ditentukan. |
+| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Menentukan urutan rendering. ByFeatures - merender semua symbolizer untuk fitur, kemudian melanjutkan ke fitur berikutnya. ByLayers - merender semua fitur dengan symbolizer, kemudian melanjutkan ke symbolizer berikutnya. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Menambahkan simbol yang ditentukan. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Mengembalikan pencacah yang mengulang melalui koleksi. |
+| [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Menambahkan symbolizer yang ditentukan. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Mengembalikan enumerator yang mengiterasi koleksi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SavingOptions.DriverOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SavingOptions Properti. Opsi khusus driver untuk lapisan keluaran.
+title: "SavingOptions.DriverOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SavingOptions. Opsi spesifik driver untuk lapisan output"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/savingoptions/driveroptions/
 ---
 ## SavingOptions.DriverOptions property
 
-Opsi khusus driver untuk lapisan keluaran.
+Opsi khusus driver untuk lapisan output.
 
 ```csharp
 public DriverOptions DriverOptions { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [DriverOptions](../../driveroptions/)
 * class [SavingOptions](../)
-* ruang nama [Aspose.Gis](../../savingoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

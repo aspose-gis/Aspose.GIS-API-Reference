@@ -1,23 +1,23 @@
 ---
-title: SldImportOptions.LoadInternetResources
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SldImportOptions Properti. Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet. Jika diatur kefalse skema dengan URI absolut yang tidak dimulai dengan file// tidak akan dimuat. Defaultnya adalahfalse .
+title: "SldImportOptions.LoadInternetResources"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SldImportOptions. Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet. Jika disetel ke false, skema dengan URI absolut yang tidak dimulai dengan file// tidak akan dimuat. Defaultnya false."
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/
 ---
 ## SldImportOptions.LoadInternetResources property
 
-Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet. Jika diatur ke`false` skema dengan URI absolut yang tidak dimulai dengan 'file://' tidak akan dimuat. Defaultnya adalah`false` .
+Menentukan apakah Aspose.GIS diizinkan memuat sumber dari Internet. Jika disetel ke `false`, skema dengan URI absolut yang tidak dimulai dengan 'file://' tidak akan dimuat. Defaultnya adalah `false`.
 
 ```csharp
 public bool LoadInternetResources { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SldImportOptions](../)
-* ruang nama [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

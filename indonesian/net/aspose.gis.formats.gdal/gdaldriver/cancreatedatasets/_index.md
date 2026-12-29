@@ -1,27 +1,27 @@
 ---
-title: GdalDriver.CanCreateDatasets
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GdalDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat kumpulan data.
+title: "GdalDriver.CanCreateDatasets"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GdalDriver. Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat dataset"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.gdal/gdaldriver/cancreatedatasets/
 ---
 ## GdalDriver.CanCreateDatasets property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat kumpulan data.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat kumpulan data; jika tidak,`false` .
+`true`, jika driver ini dapat membuat dataset; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GdalDriver](../)
-* ruang nama [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

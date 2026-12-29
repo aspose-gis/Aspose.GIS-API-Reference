@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.ReadBoundingBoxes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Menentukan apakah Bounding Boxes bbox harus dibaca sebagai atribut dengan nama bbox_0 bbox_1 dll. Nilai defaultnya adalahfalse . ItuNestedPropertiesSeparator string digunakan di bbox_0 bbox_1.. nama.
+title: "GeoJsonOptions.ReadBoundingBoxes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions properti. Menentukan apakah Bounding Boxes bbox harus dibaca sebagai atribut dengan nama bbox_0 bbox_1 dll. Nilai default adalah false. String NestedPropertiesSeparator digunakan dalam nama bbox_0 bbox_1.."
 type: docs
 weight: 100
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/readboundingboxes/
 ---
 ## GeoJsonOptions.ReadBoundingBoxes property
 
-Menentukan apakah Bounding Boxes ('bbox') harus dibaca sebagai atribut dengan nama 'bbox_0', 'bbox_1', dll. Nilai defaultnya adalah`false` . Itu[`NestedPropertiesSeparator`](../nestedpropertiesseparator/) string digunakan di bbox_0, bbox_1,.. nama.
+Menentukan apakah Bounding Boxes ('bbox') harus dibaca sebagai atribut dengan nama 'bbox_0', 'bbox_1', dll. Nilai default adalah `false`. String [`NestedPropertiesSeparator`](../nestedpropertiesseparator/) digunakan dalam nama bbox_0, bbox_1,..
 
 ```csharp
 public bool ReadBoundingBoxes { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
 Ini adalah opsi membaca - tidak memengaruhi penulisan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

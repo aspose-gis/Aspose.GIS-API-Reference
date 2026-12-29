@@ -1,22 +1,22 @@
 ---
-title: Geometry.RoundM
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Membulatkan koordinat M ke sejumlah digit pecahan yang ditentukan.
+title: "Geometry.RoundM"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Membulatkan koordinat M ke sejumlah digit pecahan yang ditentukan."
 type: docs
 weight: 320
 url: /id/net/aspose.gis.geometries/geometry/roundm/
 ---
 ## Geometry.RoundM method
 
-Membulatkan koordinat M ke sejumlah digit pecahan yang ditentukan.
+Membulatkan koordinat M ke jumlah digit pecahan yang ditentukan.
 
 ```csharp
 public void RoundM(int digits)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| digits | Int32 | Jumlah digit pecahan. |
+| digit | Int32 | Jumlah digit pecahan. |
 
 ### Pengecualian
 
@@ -24,10 +24,10 @@ public void RoundM(int digits)
 | --- | --- |
 | ArgumentOutOfRangeException | *digits* kurang dari 0 atau lebih besar dari 15. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

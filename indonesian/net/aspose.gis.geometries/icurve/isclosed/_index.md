@@ -1,23 +1,23 @@
 ---
-title: ICurve.IsClosed
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICurve Properti. Mendapat nilai yang menunjukkan apakah suatu kurva tertutup. Kurva ditutup jika titik awalnya sama dengan titik akhirnya.
+title: "ICurve.IsClosed"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ICurve. Mendapatkan nilai yang menunjukkan apakah sebuah kurva tertutup. Sebuah kurva tertutup jika titik awalnya sama dengan titik akhirnya"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/icurve/isclosed/
 ---
 ## ICurve.IsClosed property
 
-Mendapat nilai yang menunjukkan apakah suatu kurva tertutup. Kurva ditutup jika titik awalnya sama dengan titik akhirnya.
+Mendapatkan nilai yang menunjukkan apakah sebuah kurva tertutup. Sebuah kurva tertutup jika titik mulai sama dengan titik akhirnya.
 
 ```csharp
 public bool IsClosed { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../icurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

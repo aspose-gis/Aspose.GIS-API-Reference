@@ -1,28 +1,28 @@
 ---
-title: SimpleLabeling.FeatureBasedConfiguration
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling Properti. Callback yang digunakan untuk mengonfigurasi pelabelan ini sebelum menangani fitur.
+title: "SimpleLabeling.FeatureBasedConfiguration"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLabeling. Callback yang digunakan untuk mengonfigurasi pelabelan ini sebelum menangani sebuah fitur"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/featurebasedconfiguration/
 ---
 ## SimpleLabeling.FeatureBasedConfiguration property
 
-Callback yang digunakan untuk mengonfigurasi pelabelan ini sebelum menangani fitur.
+Callback yang digunakan untuk mengonfigurasi pelabelan ini sebelum menangani sebuah fitur.
 
 ```csharp
 public Action<Feature, SimpleLabeling> FeatureBasedConfiguration { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Callback ini dipanggil sebelum melabeli setiap fitur. Itu menerima fitur yang akan diberi label dan tiruan dari pelabelan ini. Dengan mengubah properti klon, dimungkinkan untuk memperbarui perilaku pelabelan berdasarkan atribut fitur.
+Callback ini dipanggil sebelum memberi label pada setiap fitur. Ia menerima sebuah fitur yang akan diberi label dan klon dari pelabelan ini. Dengan mengubah properti klon, dimungkinkan untuk memperbarui perilaku pelabelan berdasarkan atribut fitur.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

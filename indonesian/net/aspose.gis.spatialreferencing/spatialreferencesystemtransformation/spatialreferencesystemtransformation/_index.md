@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystemTransformation konstruktor. Membuat instance baru.
+title: "SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SpatialReferenceSystemTransformation. Membuat instance baru."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/spatialreferencesystemtransformation/
@@ -15,10 +15,10 @@ public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs,
     SpatialReferenceSystem targetSrs)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| sourceSrs | SpatialReferenceSystem | Sumber[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
-| targetSrs | SpatialReferenceSystem | Target[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
+| sourceSrs | SpatialReferenceSystem | Sumber [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
+| targetSrs | SpatialReferenceSystem | Target [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
 
 ### Pengecualian
 
@@ -27,11 +27,11 @@ public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs,
 | NotSupportedException | Transformasi antara sistem referensi spasial yang diberikan tidak didukung. |
 | [TransformationException](../../transformationexception/) | Transformasi gagal dibuat karena parameter yang salah di dalam SRS. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

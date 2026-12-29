@@ -1,77 +1,77 @@
 ---
-title: LinearRing.LinearRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LinearRing konstruktor. Menginisialisasi instance baru dariLinearRing kelas.
+title: "LinearRing.LinearRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor LinearRing. Menginisialisasi instance baru dari kelas LinearRing"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/linearring/linearring/
 ---
 ## LinearRing() {#constructor}
 
-Menginisialisasi instance baru dari[`LinearRing`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LinearRing`](../).
 
 ```csharp
 public LinearRing()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearRing](../)
-* ruang nama [Aspose.Gis.Geometries](../../linearring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(ILineString) {#constructor_1}
 
-Menginisialisasi instance baru dari[`LinearRing`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LinearRing`](../).
 
 ```csharp
 public LinearRing(ILineString other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ILineString | Baris lain untuk menyalin data dari. |
+| lain | ILineString | Garis lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILineString](../../ilinestring/)
 * class [LinearRing](../)
-* ruang nama [Aspose.Gis.Geometries](../../linearring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Menginisialisasi instance baru dari[`LinearRing`](../) kelas.
+Menginisialisasi instance baru dari kelas [`LinearRing`](../).
 
 ```csharp
 public LinearRing(IEnumerable<IPoint> collection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Pengumpulan poin. |
+| koleksi | IEnumerable`1 | Koleksi titik. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [LinearRing](../)
-* ruang nama [Aspose.Gis.Geometries](../../linearring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection metode. Mencari atribut dan mengembalikan indeks berbasis nolnya.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttributeCollection method. Mencari atribut dan mengembalikan indeks berbasis nolnya"
 type: docs
 weight: 70
 url: /id/net/aspose.gis/featureattributecollection/indexof/
@@ -14,11 +14,11 @@ Mencari atribut dan mengembalikan indeks berbasis nolnya.
 public int IndexOf(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
+| nama | String | Nama atribut. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Indeks berbasis nol dari atribut dalam koleksi, jika ditemukan; jika tidak, –1.
 
@@ -26,12 +26,12 @@ Indeks berbasis nol dari atribut dalam koleksi, jika ditemukan; jika tidak, –1
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

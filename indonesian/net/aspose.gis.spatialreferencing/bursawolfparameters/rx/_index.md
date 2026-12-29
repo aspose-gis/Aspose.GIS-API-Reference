@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Rx
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BursaWolfParameters Properti. Rx dalam hitungan detik.
+title: "BursaWolfParameters.Rx"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti BursaWolfParameters. Rx dalam detik"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/bursawolfparameters/rx/
 ---
 ## BursaWolfParameters.Rx property
 
-Rx dalam hitungan detik.
+Rx dalam detik.
 
 ```csharp
 public double Rx { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

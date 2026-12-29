@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
+title: "VectorLayer.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Menentukan apakah objek yang ditentukan sama dengan objek saat ini"
 type: docs
 weight: 130
 url: /id/net/aspose.gis/vectorlayer/equals/
@@ -14,18 +14,18 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan objek saat ini. |
+| obj | Objek | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

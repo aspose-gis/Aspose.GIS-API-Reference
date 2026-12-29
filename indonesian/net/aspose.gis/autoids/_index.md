@@ -1,7 +1,7 @@
 ---
-title: Enum AutoIds
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.AutoIds enum. Buat id secara otomatis.
+title: "Enum AutoIds"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.AutoIds. Menghasilkan id secara otomatis"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/autoids/
@@ -16,15 +16,15 @@ public enum AutoIds
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| None | `0` | Sembunyikan Id Otomatis. |
-| Number | `1` | Kenaikan Nomor Id. |
-| Guid | `2` | Menghasilkan Id Panduan. |
+| None | `0` | Sembunyikan Auto Ids. |
+| Number | `1` | Tingkatkan Id Nomor. |
+| Guid | `2` | Hasilkan Id Guid. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

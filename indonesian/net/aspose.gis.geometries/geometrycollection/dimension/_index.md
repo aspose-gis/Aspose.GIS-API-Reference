@@ -1,24 +1,24 @@
 ---
-title: GeometryCollection.Dimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection Properti. Mendapat dimensi topologi iniGeometry . Jika koleksi KosongPoint dikembalikan.
+title: "GeometryCollection.Dimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection properti. Mendapatkan dimensi topologis dari Geometry ini. Jika koleksi kosong, Point dikembalikan."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/geometrycollection/dimension/
 ---
 ## GeometryCollection.Dimension property
 
-Mendapat dimensi topologi ini[`Geometry`](../../geometry/) . Jika koleksi Kosong,Point dikembalikan.
+Mendapatkan dimensi topologis dari [`Geometry`](../../geometry/). Jika koleksi kosong, Point dikembalikan.
 
 ```csharp
 public override GeometryDimension Dimension { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

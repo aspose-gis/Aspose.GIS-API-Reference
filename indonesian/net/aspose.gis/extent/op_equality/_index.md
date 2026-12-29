@@ -1,32 +1,32 @@
 ---
-title: Extent.op_Equality
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent metode. Mengimplementasikan  operator.
+title: "Extent.op_Equality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Extent. Mengimplementasikan operator  "
 type: docs
 weight: 230
 url: /id/net/aspose.gis/extent/op_equality/
 ---
 ## Extent Equality operator
 
-Mengimplementasikan '==' operator.
+Mengimplementasikan operator '=='.
 
 ```csharp
 public static bool operator ==(Extent left, Extent right)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| left | Extent | Argumen pertama. |
-| right | Extent | Argumen kedua. |
+| kiri | Extent | Argumen pertama. |
+| kanan | Extent | Argumen kedua. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai yang menunjukkan apakah argumen sama.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

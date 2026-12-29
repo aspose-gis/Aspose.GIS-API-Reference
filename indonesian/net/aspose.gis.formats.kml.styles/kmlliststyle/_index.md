@@ -1,14 +1,14 @@
 ---
-title: Class KmlListStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlListStyle kelas. Menentukan bagaimana Fitur ditampilkan dalam tampilan daftar.
+title: "Kelas KmlListStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.Kml.Styles.KmlListStyle. Menentukan bagaimana sebuah Feature ditampilkan dalam tampilan daftar"
 type: docs
-weight: 550
+weight: 2190
 url: /id/net/aspose.gis.formats.kml.styles/kmlliststyle/
 ---
 ## KmlListStyle class
 
-Menentukan bagaimana Fitur ditampilkan dalam tampilan daftar.
+Menentukan bagaimana sebuah Feature ditampilkan dalam tampilan daftar.
 
 ```csharp
 public class KmlListStyle
@@ -16,22 +16,22 @@ public class KmlListStyle
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [KmlListStyle](kmlliststyle/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/) { get; set; } | Menentukan warna latar belakang elemen grafis. Nilai default adalahWhite . |
-| [ItemIcons](../../aspose.gis.formats.kml.styles/kmlliststyle/itemicons/) { get; set; } | Ikon yang digunakan dalam tampilan Daftar yang mencerminkan status Pengambilan Folder atau Tautan. Nilai defaultnya adalah`null` berarti ikonnya tidak ada. |
-| [ItemType](../../aspose.gis.formats.kml.styles/kmlliststyle/itemtype/) { get; set; } | Menentukan bagaimana kml:Folder dan isinya akan ditampilkan sebagai item dalam tampilan daftar. Nilai defaultnya adalahCheck . |
-| [MaxSnippetLines](../../aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/) { get; set; } | Menentukan jumlah maksimum baris untuk ditampilkan dalam tampilan daftar. Nilai default adalah '2'. |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/) { get; set; } | Menentukan warna latar belakang elemen grafis. Nilai default adalah Putih. |
+| [ItemIcons](../../aspose.gis.formats.kml.styles/kmlliststyle/itemicons/) { get; set; } | Ikon yang digunakan dalam tampilan Daftar yang mencerminkan status pengambilan Folder atau Link. Nilai default adalah `null` yang berarti tidak ada ikon. |
+| [ItemType](../../aspose.gis.formats.kml.styles/kmlliststyle/itemtype/) { get; set; } | Menentukan bagaimana kml:Folder dan isinya akan ditampilkan sebagai item dalam tampilan daftar. Nilai default adalah Check. |
+| [MaxSnippetLines](../../aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/) { get; set; } | Menentukan jumlah maksimum baris yang ditampilkan dalam tampilan daftar. Nilai default adalah '2'. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

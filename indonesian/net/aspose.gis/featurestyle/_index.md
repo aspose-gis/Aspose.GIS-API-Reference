@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.FeatureStyle kelas. Kelas root abstrak dari hierarki gaya fitur.
+title: "Kelas FeatureStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.FeatureStyle. Kelas akar abstrak dari hierarki gaya fitur"
 type: docs
-weight: 160
+weight: 1650
 url: /id/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-Kelas root abstrak dari hierarki gaya fitur.
+Kelas akar abstrak dari hierarki gaya fitur.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -16,14 +16,14 @@ public abstract class FeatureStyle : IFeatureStyle
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Mendapat instance dari gaya null. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Mendapatkan sebuah instance dari gaya null. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

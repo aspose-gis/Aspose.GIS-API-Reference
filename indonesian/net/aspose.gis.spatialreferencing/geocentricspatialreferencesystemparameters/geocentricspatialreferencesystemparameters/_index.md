@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.GeocentricSpatialReferenceSystemParameters
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystemParameters konstruktor. Konstruktor default.
+title: "GeocentricSpatialReferenceSystemParameters.GeocentricSpatialReferenceSystemParameters"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GeocentricSpatialReferenceSystemParameters. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/geocentricspatialreferencesystemparameters/
@@ -14,10 +14,10 @@ Konstruktor default.
 public GeocentricSpatialReferenceSystemParameters()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

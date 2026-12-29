@@ -1,57 +1,57 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedLabeling metode. Menambahkan yang baruLabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RuleBasedLabeling. Menambahkan LabelingRule baru"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-Menambahkan yang baru[`LabelingRule`](../../labelingrule/) .
+Menambahkan [`LabelingRule`](../../labelingrule/) baru.
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| filter | Func`2 | Menentukan kapan pelabelan harus diterapkan pada fitur. |
-| labeling | Labeling | Pelabelan untuk diterapkan ke fitur kapan*filter* mengembalikan benar. |
+| filter | Func`2 | Menentukan kapan pelabelan harus diterapkan pada sebuah fitur. |
+| labeling | Labeling | Pelabelan yang diterapkan pada sebuah fitur ketika *filter* mengembalikan true. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(LabelingRule) {#add}
 
-Menambahkan aturan.
+Menambahkan sebuah aturan.
 
 ```csharp
 public void Add(LabelingRule rule)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| rule | LabelingRule | Aturan untuk ditambahkan. |
+| aturan | LabelingRule | Aturan untuk ditambahkan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
+| ArgumentNullException | Argumen adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

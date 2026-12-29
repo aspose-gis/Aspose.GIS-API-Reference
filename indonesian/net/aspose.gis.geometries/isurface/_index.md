@@ -1,14 +1,14 @@
 ---
-title: Interface ISurface
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.ISurface antarmuka. AISurface adalah objek geometri dua dimensi.
+title: "Antarmuka ISurface"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.ISurface. Sebuah ISurface adalah objek geometris dua dimensi"
 type: docs
-weight: 1110
+weight: 2890
 url: /id/net/aspose.gis.geometries/isurface/
 ---
 ## ISurface interface
 
-A`ISurface` adalah objek geometri dua dimensi.
+`ISurface` adalah objek geometris dua dimensi.
 
 ```csharp
 public interface ISurface : IGeometry
@@ -16,17 +16,17 @@ public interface ISurface : IGeometry
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/isurface/getpointonsurface/)() | Menemukan titik yang dijamin berada di permukaan ini. |
-| [ToEditable](../../aspose.gis.geometries/isurface/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
-| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry)() | Mendapat versi non-kurva perkiraan atau ekuivalen dari geometri ini menggunakan default`toleransi` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry_1)(double) | Mendapatkan perkiraan atau versi non-kurva yang setara dari geometri ini menggunakan yang ditentukan`toleransi` . |
+| [GetPointOnSurface](../../aspose.gis.geometries/isurface/getpointonsurface/)() | Menemukan titik yang dijamin berada pada permukaan ini. |
+| [ToEditable](../../aspose.gis.geometries/isurface/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
+| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry)() | Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` default. |
+| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry_1)(double) | Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` yang ditentukan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../igeometry/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

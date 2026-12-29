@@ -1,27 +1,27 @@
 ---
-title: LineGeneratorOptions.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineGeneratorOptions metode. Menggandakan objek satu sama lain.
+title: "LineGeneratorOptions.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "metode LineGeneratorOptions. Menyalin objek satu ke yang lain"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geotools/linegeneratoroptions/clone/
 ---
 ## LineGeneratorOptions.Clone method
 
-Menggandakan objek satu sama lain.
+Klon objek satu sama lain.
 
 ```csharp
 public LineGeneratorOptions Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Mengkloning objek satu sama lain[`LineGeneratorOptions`](../).
+Menyalin objek satu ke yang lain [`LineGeneratorOptions`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: WebTile.AsPath
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WebTile metode. Menyajikan konten petak sebagai Url atau Jalur ke file.
+title: "WebTile.AsPath"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode WebTile. Menyajikan konten ubin sebagai URL atau Path ke sebuah file"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-Menyajikan konten petak sebagai Url atau Jalur ke file.
+Menyajikan konten ubin sebagai Url atau Jalur ke sebuah file.
 
 ```csharp
 public abstract string AsPath()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Url atau Path ke file
+URL atau Path ke sebuah file
 
-### Lihat juga
+### Lihat Juga
 
 * class [WebTile](../)
-* ruang nama [Aspose.Gis.Raster.Web](../../webtile/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

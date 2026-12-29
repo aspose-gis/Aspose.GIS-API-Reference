@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan warna dan transparansi yang diberikan pada garis.
+title: "SimpleMarker.StrokeColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan warna dan transparansi yang diberikan pada garis"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/strokecolor/
@@ -14,10 +14,10 @@ Menentukan warna dan transparansi yang diberikan pada garis.
 public Color StrokeColor { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Datum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicSpatialReferenceSystemParameters Properti. Tanggal SRS geografis. Default adalahWgs84 .
+title: "GeographicSpatialReferenceSystemParameters.Datum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeographicSpatialReferenceSystemParameters. Datum dari SRS geografis. Defaultnya Wgs84"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/
 ---
 ## GeographicSpatialReferenceSystemParameters.Datum property
 
-Tanggal SRS geografis. Default adalah[`Wgs84`](../../geographicdatum/wgs84/) .
+Datum dari SRS geografis. Defaultnya [`Wgs84`](../../geographicdatum/wgs84/).
 
 ```csharp
 public GeographicDatum Datum { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

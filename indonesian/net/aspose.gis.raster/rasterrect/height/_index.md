@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Height
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterRect Properti. Mendapat tinggi jumlah baris.
+title: "RasterRect.Height"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterRect. Mendapatkan jumlah baris tinggi."
 type: docs
 weight: 20
 url: /id/net/aspose.gis.raster/rasterrect/height/
 ---
 ## RasterRect.Height property
 
-Mendapat tinggi (jumlah baris).
+Mendapatkan tinggi (jumlah baris).
 
 ```csharp
 public int Height { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterRect](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterrect/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

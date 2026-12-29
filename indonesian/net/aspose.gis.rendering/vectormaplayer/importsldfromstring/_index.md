@@ -1,41 +1,41 @@
 ---
-title: VectorMapLayer.ImportSldFromString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorMapLayer metode. Mengimpor gaya dari string Descriptor Lapisan Bergaya yang ditentukan.
+title: "VectorMapLayer.ImportSldFromString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorMapLayer. Mengimpor gaya dari string Styled Layer Descriptor yang ditentukan"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.rendering/vectormaplayer/importsldfromstring/
 ---
 ## VectorMapLayer.ImportSldFromString method
 
-Mengimpor gaya dari string Descriptor Lapisan Bergaya yang ditentukan.
+Mengimpor gaya dari string Styled Layer Descriptor yang ditentukan.
 
 ```csharp
 public void ImportSldFromString(string sld, SldImportOptions options = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| sld | String | Deskriptor Layer Bergaya. |
-| options | SldImportOptions | Opsi impor. |
+| sld | String | Styled Layer Descriptor. |
+| opsi | SldImportOptions | Opsi impor. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| XmlException | Terjadi kesalahan saat menguraikan XML. |
-| FormatException | Tidak ada gaya SLD yang ditemukan di XML. |
+| ArgumentNullException | Argumen adalah `null`. |
+| XmlException | Terjadi kesalahan saat mengurai XML. |
+| FormatException | Tidak ada gaya SLD yang ditemukan dalam XML. |
 
-### Perkataan
+## Catatan
 
-Metode ini menimpa nilai dari[`Symbolizer`](../symbolizer/) properti.
+Metode ini menimpa nilai properti [`Symbolizer`](../symbolizer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* ruang nama [Aspose.Gis.Rendering](../../vectormaplayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

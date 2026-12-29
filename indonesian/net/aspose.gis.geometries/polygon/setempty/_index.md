@@ -1,23 +1,23 @@
 ---
-title: Polygon.SetEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Membuat iniGeometry kosong.
+title: "Polygon.SetEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon metode. Membuat Geometri ini kosong"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.geometries/polygon/setempty/
 ---
 ## Polygon.SetEmpty method
 
-Membuat ini[`Geometry`](../../geometry/) kosong.
+Membuat [`Geometry`](../../geometry/) ini kosong.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: LineString.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "LineString.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LineString. Mengembalikan enumerator yang mengiterasi koleksi"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.geometries/linestring/getenumerator/
 ---
 ## LineString.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public IEnumerator<IPoint> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

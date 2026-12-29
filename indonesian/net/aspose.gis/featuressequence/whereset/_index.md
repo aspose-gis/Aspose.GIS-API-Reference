@@ -1,37 +1,37 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memilih fitur dengan set atribut.
+title: "FeaturesSequence.WhereSet"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Memilih fitur dengan atribut yang diatur"
 type: docs
-weight: 140
+weight: 150
 url: /id/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Memilih fitur dengan set atribut.
+Memilih fitur dengan atribut yang disetel.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| attributeName | String | Atribut yang akan difilter menurut. |
+| attributeName | String | Atribut untuk difilter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur dengan nilai atribut yang ditetapkan.
+Fitur dengan nilai atribut yang diatur.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada atribut dengan nama seperti itu dalam urutan fitur ini. |
+| ArgumentException | Tidak ada atribut dengan nama tersebut dalam urutan fitur ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

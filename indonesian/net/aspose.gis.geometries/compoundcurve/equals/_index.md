@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.Equals
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve metode. Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
+title: "CompoundCurve.Equals"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CompoundCurve. Menentukan apakah objek yang ditentukan sama dengan objek saat ini"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.geometries/compoundcurve/equals/
@@ -14,19 +14,19 @@ Menentukan apakah objek yang ditentukan sama dengan objek saat ini.
 public override bool Equals(object obj)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| obj | Object | Objek yang akan dibandingkan dengan objek saat ini. |
+| obj | Objek | Objek untuk dibandingkan dengan objek saat ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek yang ditentukan sama dengan objek saat ini; jika tidak, salah.
+true jika objek yang ditentukan sama dengan objek saat ini; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,19 +38,19 @@ Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama.
 public bool Equals(ICompoundCurve other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | ICompoundCurve | Objek untuk dibandingkan dengan objek ini. |
+| lain | ICompoundCurve | Sebuah objek untuk dibandingkan dengan objek ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-benar jika objek saat ini sama dengan*other* parameter; jika tidak, salah.
+true jika objek saat ini sama dengan parameter *other*; jika tidak, false.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

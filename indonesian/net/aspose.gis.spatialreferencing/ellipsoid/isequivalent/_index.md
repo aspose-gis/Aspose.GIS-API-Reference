@@ -1,56 +1,56 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Ellipsoid metode. Menentukan apakah dua ellipsoid setara. Jika ellipsoid A setara dengan ellipsoid B maka keduanya memiliki sumbu semi mayor dan perataan terbalik yang sama.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Ellipsoid. Menentukan apakah dua ellipsoid setara. Jika ellipsoid A setara dengan ellipsoid B maka mereka memiliki sumbu semi mayor yang sama dan inverse flattening"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-Menentukan apakah dua ellipsoid setara. Jika ellipsoid A setara dengan ellipsoid B, maka keduanya memiliki sumbu semi mayor dan perataan terbalik yang sama.
+Menentukan apakah dua ellipsoid setara. Jika ellipsoid A setara dengan ellipsoid B, maka keduanya memiliki sumbu semi mayor dan flattening invers yang sama.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| ellipsoid1 | Ellipsoid | Elipsoid pertama. |
-| ellipsoid2 | Ellipsoid | Elipsoid kedua. |
+| ellipsoid1 | Ellipsoid | Ellipsoid pertama. |
+| ellipsoid2 | Ellipsoid | Ellipsoid kedua. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah dua ellipsoid setara.
+nilai bool, yang menunjukkan apakah dua ellipsoid setara.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-Menentukan apakah dua ellipsoid setara. Jika ellipsoid A setara dengan ellipsoid B, maka keduanya memiliki sumbu semi mayor dan perataan terbalik yang sama.
+Menentukan apakah dua ellipsoid setara. Jika ellipsoid A setara dengan ellipsoid B, maka keduanya memiliki sumbu semi mayor dan flattening invers yang sama.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | Ellipsoid | ellipsoid lainnya. |
+| lain | Ellipsoid | Ellipsoid lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah dua ellipsoid setara.
+nilai bool, yang menunjukkan apakah dua ellipsoid setara.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

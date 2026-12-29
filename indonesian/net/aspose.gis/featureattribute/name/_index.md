@@ -1,20 +1,20 @@
 ---
-title: FeatureAttribute.Name
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute Properti. Mendapat nama atribut.
+title: "FeatureAttribute.Name"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute properti. Mendapatkan nama atribut"
 type: docs
 weight: 80
 url: /id/net/aspose.gis/featureattribute/name/
 ---
 ## FeatureAttribute.Name property
 
-Mendapat nama atribut.
+Mendapatkan nama atribut.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
 Nama atribut.
 
@@ -22,13 +22,13 @@ Nama atribut.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 | InvalidOperationException | Atribut terkunci. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

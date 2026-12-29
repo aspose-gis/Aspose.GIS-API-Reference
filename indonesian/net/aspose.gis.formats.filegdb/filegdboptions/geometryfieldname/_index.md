@@ -1,9 +1,9 @@
 ---
-title: FileGdbOptions.GeometryFieldName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbOptions Properti. Nama bidang geometri.
+title: "FileGdbOptions.GeometryFieldName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbOptions. Nama bidang geometri"
 type: docs
-weight: 40
+weight: 50
 url: /id/net/aspose.gis.formats.filegdb/filegdboptions/geometryfieldname/
 ---
 ## FileGdbOptions.GeometryFieldName property
@@ -18,16 +18,16 @@ public string GeometryFieldName { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Nilai bukan nama kolom yang valid. Nama bidang yang valid harus:  Tidak menjadi`null` dan tidak kosongMulailah dengan huruf Latin atau garis bawahHanya berisi huruf Latin, angka, atau garis bawah |
+| ArgumentException | Nilai bukan nama bidang yang valid. Nama bidang yang valid harus: Tidak `null` dan tidak kosong, Dimulai dengan huruf Latin atau garis bawah, Hanya berisi huruf Latin, angka, atau garis bawah |
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan. Mendefinisikan nama bidang geometri (kolom). Default ke "SHAPE". Jika ada atribut di[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) memiliki nama yang sama dengan nilai properti ini, maka atribut ini diganti namanya.
+Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan serta penyuntingan. Menentukan nama bidang geometri (kolom). Nilai default adalah "SHAPE". Jika ada atribut di [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) yang memiliki nama sama dengan nilai properti ini, maka atribut tersebut akan diubah namanya.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbOptions](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SldImportOptions.SldImportOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SldImportOptions konstruktor. Konstruktor default.
+title: "SldImportOptions.SldImportOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SldImportOptions. Konstruktor default."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
@@ -14,10 +14,10 @@ Konstruktor default.
 public SldImportOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SldImportOptions](../)
-* ruang nama [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

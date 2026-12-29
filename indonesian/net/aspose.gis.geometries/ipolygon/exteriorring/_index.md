@@ -1,28 +1,32 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPolygon Properti. Mendapat ring luar.
+title: "IPolygon.ExteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IPolygon. Mendapatkan cincin eksterior"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/ipolygon/exteriorring/
 ---
 ## IPolygon.ExteriorRing property
 
-Mendapat ring luar.
+Mendapatkan cincin luar.
 
 ```csharp
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Nilai properti
+### Nilai Kembali
 
-Cincin bagian luar.
+Cincin luar.
 
-### Lihat juga
+### Property Value
+
+Cincin luar.
+
+### Lihat Juga
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

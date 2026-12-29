@@ -1,7 +1,7 @@
 ---
-title: KmlLabelStyle.KmlLabelStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlLabelStyle konstruktor. Konstruktor default.
+title: "KmlLabelStyle.KmlLabelStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor KmlLabelStyle. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmllabelstyle/kmllabelstyle/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlLabelStyle()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlLabelStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

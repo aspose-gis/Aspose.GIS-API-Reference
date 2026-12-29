@@ -1,35 +1,35 @@
 ---
-title: GeometryCollection.AddRange
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection metode. Menambahkan geometri tertentu ke koleksi.
+title: "GeometryCollection.AddRange"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeometryCollection metode. Menambahkan geometri yang ditentukan ke dalam koleksi."
 type: docs
 weight: 120
 url: /id/net/aspose.gis.geometries/geometrycollection/addrange/
 ---
 ## GeometryCollection.AddRange method
 
-Menambahkan geometri tertentu ke koleksi.
+Menambahkan geometri-geometri yang ditentukan ke dalam koleksi.
 
 ```csharp
 public void AddRange(IEnumerable<IGeometry> geometries)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometries | IEnumerable`1 | Geometri yang akan ditambahkan. |
+| geometri | IEnumerable`1 | Geometri yang akan ditambahkan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
-| ArgumentException | Koleksi tidak menerima geometri jenis ini. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
+| ArgumentException | Koleksi tidak menerima geometri dengan tipe ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

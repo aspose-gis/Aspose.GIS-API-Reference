@@ -1,23 +1,23 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiSurface konstruktor. Menginisialisasi instance baru dariMultiSurface kelas.
+title: "MultiSurface.MultiSurface"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor MultiSurface. Menginisialisasi instance baru dari kelas MultiSurface"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-Menginisialisasi instance baru dari[`MultiSurface`](../) kelas.
+Menginisialisasi instance baru dari kelas [`MultiSurface`](../).
 
 ```csharp
 public MultiSurface()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MultiSurface](../)
-* ruang nama [Aspose.Gis.Geometries](../../multisurface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

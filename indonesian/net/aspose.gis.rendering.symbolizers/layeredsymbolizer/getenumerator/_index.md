@@ -1,28 +1,28 @@
 ---
-title: LayeredSymbolizer.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LayeredSymbolizer metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "LayeredSymbolizer.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LayeredSymbolizer. Mengembalikan enumerator yang mengiterasi koleksi"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/
 ---
 ## LayeredSymbolizer.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public IEnumerator<VectorSymbolizer> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

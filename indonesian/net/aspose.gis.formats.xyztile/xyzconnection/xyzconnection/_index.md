@@ -1,27 +1,27 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzConnection konstruktor. Buat instance baru dariXyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor XyzConnection. Buat sebuah instance baru dari XyzConnection"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-Buat instance baru dari[`XyzConnection`](../) .
+Buat sebuah instance baru dari [`XyzConnection`](../).
 
 ```csharp
 public XyzConnection(string urlTemplate)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | urlTemplate | String | Templat URL server ubin. Templat ini berisi placeholder {z}, {x}, dan {y}. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [XyzConnection](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPoints
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DriverOptions Properti. Menentukan apakah menghapus titik dekat di setiap geometri. Default kefalse .
+title: "DriverOptions.DeleteNearPoints"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DriverOptions. Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai defaultnya false"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/driveroptions/deletenearpoints/
 ---
 ## DriverOptions.DeleteNearPoints property
 
-Menentukan apakah menghapus titik dekat di setiap geometri. Default ke`false` .
+Menentukan apakah menghapus titik-titik dekat dalam setiap geometri. Nilai default `false`.
 
 ```csharp
 public bool DeleteNearPoints { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuka - tidak memengaruhi pembuatan.
+Ini adalah opsi pembukaan - tidak memengaruhi pembuatan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [DriverOptions](../)
-* ruang nama [Aspose.Gis](../../driveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

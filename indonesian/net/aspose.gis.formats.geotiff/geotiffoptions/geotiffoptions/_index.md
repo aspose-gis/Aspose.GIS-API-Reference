@@ -1,7 +1,7 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoTiffOptions konstruktor. Buat instance baru.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoTiffOptions konstruktor. Buat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public GeoTiffOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoTiffOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

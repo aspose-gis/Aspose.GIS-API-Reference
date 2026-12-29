@@ -1,27 +1,27 @@
 ---
-title: EsriJsonDriver.CanCreateDatasets
-second_title: Aspose.GIS untuk Referensi .NET API
-description: EsriJsonDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat kumpulan data.
+title: "EsriJsonDriver.CanCreateDatasets"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti EsriJsonDriver. Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat dataset"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.esrijson/esrijsondriver/cancreatedatasets/
 ---
 ## EsriJsonDriver.CanCreateDatasets property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat kumpulan data.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat kumpulan data; jika tidak,`false` .
+`true`, jika driver ini dapat membuat dataset; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [EsriJsonDriver](../)
-* ruang nama [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

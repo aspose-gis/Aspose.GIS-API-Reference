@@ -1,27 +1,27 @@
 ---
-title: RasterLayer.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Mengembalikan string yang mewakili objek saat ini.
+title: "RasterLayer.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "RasterLayer metode. Mengembalikan string yang mewakili objek saat ini"
 type: docs
 weight: 200
 url: /id/net/aspose.gis.raster/rasterlayer/tostring/
 ---
 ## RasterLayer.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

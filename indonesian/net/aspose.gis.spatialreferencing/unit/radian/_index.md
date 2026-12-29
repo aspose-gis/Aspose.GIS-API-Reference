@@ -1,7 +1,7 @@
 ---
-title: Unit.Radian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Unit Properti. Dapatkan Unit yang mewakili radian.
+title: "Unit.Radian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Unit. Dapatkan Unit yang mewakili radian"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.spatialreferencing/unit/radian/
@@ -14,10 +14,10 @@ Dapatkan Unit yang mewakili radian.
 public static Unit Radian { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../unit/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

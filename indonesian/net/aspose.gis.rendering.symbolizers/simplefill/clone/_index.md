@@ -1,27 +1,27 @@
 ---
-title: SimpleFill.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill metode. Menggandakan instance ini.
+title: "SimpleFill.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SimpleFill. Mengkloning instance ini"
 type: docs
 weight: 130
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/clone/
 ---
 ## SimpleFill.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public SimpleFill Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Klon dari instance ini.
+Sebuah klon dari instance ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

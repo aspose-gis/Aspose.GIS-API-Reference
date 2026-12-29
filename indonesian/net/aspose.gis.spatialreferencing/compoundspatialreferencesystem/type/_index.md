@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.Type
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundSpatialReferenceSystem Properti. Jenis SRS Senyawa ini. DapatGeographicif SRS Majemuk ini adalah kombinasi dari SRS geografis dan vertikal atauProjected if Compound SRS ini adalah kombinasi dari SRS proyeksi dan vertikal.
+title: "CompoundSpatialReferenceSystem.Type"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CompoundSpatialReferenceSystem properti. Tipe dari Compound SRS ini. Bisa menjadi Geographic jika Compound SRS ini merupakan kombinasi dari SRS geografis dan vertikal atau Projected jika Compound SRS ini merupakan kombinasi dari SRS terproyeksi dan vertikal"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/type/
 ---
 ## CompoundSpatialReferenceSystem.Type property
 
-Jenis SRS Senyawa ini. DapatGeographicif SRS Majemuk ini adalah kombinasi dari SRS geografis dan vertikal, atauProjected if Compound SRS ini adalah kombinasi dari SRS proyeksi dan vertikal.
+Tipe dari Compound SRS ini. Bisa berupa Geographic jika Compound SRS ini merupakan kombinasi geographic dan vertical SRS, atau Projected jika Compound SRS ini merupakan kombinasi projected dan vertical SRS.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [CompoundSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

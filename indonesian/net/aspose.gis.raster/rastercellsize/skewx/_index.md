@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.SkewX
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterCellSize Properti. Mendapat atau menyetel komponen x dari tinggi piksel miring x.
+title: "RasterCellSize.SkewX"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterCellSize. Mendapatkan atau mengatur komponen x dari tinggi piksel xskew"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.raster/rastercellsize/skewx/
 ---
 ## RasterCellSize.SkewX property
 
-Mendapat atau menyetel komponen x dari tinggi piksel (miring x).
+Mendapatkan atau mengatur komponen x dari tinggi piksel (kemiringan-x).
 
 ```csharp
 public double SkewX { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterCellSize](../)
-* ruang nama [Aspose.Gis.Raster](../../rastercellsize/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

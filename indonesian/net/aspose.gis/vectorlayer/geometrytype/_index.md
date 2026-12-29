@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer Properti. Mendapatkan tipe geometri untuk layer.
+title: "VectorLayer.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VectorLayer. Mendapatkan tipe geometri untuk lapisan"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Mendapatkan tipe geometri untuk layer.
+Mendapatkan tipe geometri untuk lapisan.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | dilemparkan jika lapisan dibuka tulis-saja. |
+| InvalidOperationException | dilemparkan jika lapisan dibuka hanya-tulis. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

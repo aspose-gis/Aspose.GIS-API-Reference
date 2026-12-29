@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.VerticalOffset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PointLabelPlacement Properti. Menentukan offset vertikal dari lokasi titik ke titik jangkar label.
+title: "PointLabelPlacement.VerticalOffset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PointLabelPlacement. Menentukan offset vertikal dari lokasi titik ke titik jangkar label."
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/
@@ -14,11 +14,11 @@ Menentukan offset vertikal dari lokasi titik ke titik jangkar label.
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

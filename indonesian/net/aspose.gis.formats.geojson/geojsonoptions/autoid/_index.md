@@ -1,24 +1,24 @@
 ---
-title: GeoJsonOptions.AutoId
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Otomatis buat id
+title: "GeoJsonOptions.AutoId"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions properti. Menghasilkan id secara otomatis"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/autoid/
 ---
 ## GeoJsonOptions.AutoId property
 
-Otomatis buat id
+Buat id secara otomatis
 
 ```csharp
 public AutoIds AutoId { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

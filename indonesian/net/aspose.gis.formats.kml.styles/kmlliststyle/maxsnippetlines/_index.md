@@ -1,23 +1,23 @@
 ---
-title: KmlListStyle.MaxSnippetLines
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlListStyle Properti. Menentukan jumlah maksimum baris untuk ditampilkan dalam tampilan daftar. Nilai default adalah 2.
+title: "KmlListStyle.MaxSnippetLines"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti KmlListStyle. Menentukan jumlah maksimum baris yang ditampilkan dalam tampilan daftar. Nilai default adalah 2"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/
 ---
 ## KmlListStyle.MaxSnippetLines property
 
-Menentukan jumlah maksimum baris untuk ditampilkan dalam tampilan daftar. Nilai default adalah '2'.
+Menentukan jumlah maksimum baris yang ditampilkan dalam tampilan daftar. Nilai default adalah '2'.
 
 ```csharp
 public int MaxSnippetLines { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlListStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

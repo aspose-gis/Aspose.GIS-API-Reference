@@ -1,151 +1,151 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileDriver metode. Membuka kumpulan data.
+title: "FileDriver.OpenDataset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FileDriver. Membuka dataset"
 type: docs
 weight: 80
 url: /id/net/aspose.gis/filedriver/opendataset/
 ---
 ## OpenDataset(string) {#opendataset_2}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public Dataset OpenDataset(string path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
+| jalur | String | Jalur ke dataset. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../dataset/).
+Sebuah instance dari [`Dataset`](../../dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(AbstractPath) {#opendataset}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public Dataset OpenDataset(AbstractPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
+| jalur | AbstractPath | Jalur ke dataset. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../dataset/).
+Sebuah instance dari [`Dataset`](../../dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(string, DriverOptions) {#opendataset_3}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public Dataset OpenDataset(string path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke dataset. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../dataset/).
+Sebuah instance dari [`Dataset`](../../dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(AbstractPath, DriverOptions) {#opendataset_1}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../../dataset/).
+Sebuah instance dari [`Dataset`](../../dataset/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka kumpulan data (lihat[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver tidak dapat membuka dataset (lihat [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

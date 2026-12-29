@@ -1,23 +1,23 @@
 ---
-title: Axis.IsOtherAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Axis Properti. Mendeteksi apakah arah sumbu ini adalah Lainnya.
+title: "Axis.IsOtherAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Axis. Mendeteksi apakah arah sumbu ini adalah Lainnya"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/axis/isotheraxis/
 ---
 ## Axis.IsOtherAxis property
 
-Mendeteksi apakah arah sumbu ini adalah Lainnya.
+Mendeteksi apakah arah sumbu ini Lain.
 
 ```csharp
 public bool IsOtherAxis { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../axis/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

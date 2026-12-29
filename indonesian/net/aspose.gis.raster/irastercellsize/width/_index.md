@@ -1,7 +1,7 @@
 ---
-title: IRasterCellSize.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterCellSize Properti. Mendapatkan lebar sel atau piksel selalu positif.
+title: "IRasterCellSize.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IRasterCellSize. Mendapatkan lebar sel atau piksel, selalu positif"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.raster/irastercellsize/width/
@@ -14,10 +14,10 @@ Mendapatkan lebar sel atau piksel, selalu positif.
 public double Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterCellSize](../)
-* ruang nama [Aspose.Gis.Raster](../../irastercellsize/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

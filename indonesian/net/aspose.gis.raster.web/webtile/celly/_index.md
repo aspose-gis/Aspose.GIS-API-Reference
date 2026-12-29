@@ -1,23 +1,23 @@
 ---
-title: WebTile.CellY
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WebTile Properti. YRow dari ubin.
+title: "WebTile.CellY"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti WebTile. Baris Y dari sebuah ubin"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.raster.web/webtile/celly/
 ---
 ## WebTile.CellY property
 
-Y-Row dari ubin.
+Baris Y dari sebuah ubin.
 
 ```csharp
 public abstract int CellY { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [WebTile](../)
-* ruang nama [Aspose.Gis.Raster.Web](../../webtile/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

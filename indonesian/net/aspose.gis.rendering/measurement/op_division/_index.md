@@ -1,7 +1,7 @@
 ---
-title: Measurement.op_Division
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Measurement metode. Membagi pengukuran dengan faktor.
+title: "Measurement.op_Division"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Measurement. Bagi pengukuran dengan faktor"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.rendering/measurement/op_division/
@@ -14,19 +14,19 @@ Membagi pengukuran dengan faktor.
 public static Measurement operator /(Measurement measurement, double factor)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| measurement | Measurement | Pengukuran untuk memperbanyak. |
+| measurement | Pengukuran | Pengukuran untuk dikalikan. |
 | factor | Double | Faktor untuk dibagi. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Pengukuran dengan[`Value`](../value/) dibagi dengan faktor.
+Sebuah pengukuran dengan [`Value`](../value/) dibagi oleh faktor.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../)
-* ruang nama [Aspose.Gis.Rendering](../../measurement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

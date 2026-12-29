@@ -1,7 +1,7 @@
 ---
-title: Axis.Axis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Axis konstruktor. Membuat instance baru.
+title: "Axis.Axis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor Axis. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/axis/axis/
@@ -14,16 +14,16 @@ Membuat instance baru.
 public Axis(string name, AxisDirection direction)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama sumbu. |
-| direction | AxisDirection | Arah sumbu. |
+| nama | String | Nama sumbu. |
+| arah | AxisDirection | Arah sumbu. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../axis/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

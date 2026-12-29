@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasZ
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve Properti. Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
+title: "CompoundCurve.HasZ"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CompoundCurve. Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat Z."
 type: docs
 weight: 70
 url: /id/net/aspose.gis.geometries/compoundcurve/hasz/
 ---
 ## CompoundCurve.HasZ property
 
-Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
+Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini memiliki koordinat Z; jika tidak,`false` .
+`true` jika instance ini memiliki koordinat Z; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

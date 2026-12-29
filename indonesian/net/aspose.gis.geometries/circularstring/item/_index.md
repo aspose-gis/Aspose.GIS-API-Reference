@@ -1,41 +1,41 @@
 ---
-title: CircularString.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString Properti. Mendapat atau menyetelIPoint pada indeks yang ditentukan.
+title: "CircularString.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CircularString. Mendapatkan atau mengatur IPoint pada indeks yang ditentukan"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.geometries/circularstring/item/
 ---
 ## CircularString indexer
 
-Mendapat atau menyetel[`IPoint`](../../ipoint/) pada indeks yang ditentukan.
+Mendapatkan atau mengatur [`IPoint`](../../ipoint/) pada indeks yang ditentukan.
 
 ```csharp
 public IPoint this[int index] { get; set; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks. |
+| indeks | Indeks. |
 
-### Nilai properti
+### Property Value
 
-Itu[`IPoint`](../../ipoint/) .
+[`IPoint`](../../ipoint/) tersebut.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
-| ArgumentNullException | Nilainya adalah`null`. |
+| ArgumentNullException | Nilainya adalah `null`. |
 | ArgumentException | Titik kosong. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

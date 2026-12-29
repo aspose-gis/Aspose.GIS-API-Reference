@@ -1,36 +1,36 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Menghapus lapisan vektor dengan nama tertentu.
+title: "Dataset.RemoveLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Menghapus lapisan vektor dengan nama yang ditentukan"
 type: docs
-weight: 130
+weight: 150
 url: /id/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-Menghapus lapisan vektor dengan nama tertentu.
+Menghapus lapisan vektor dengan nama yang ditentukan.
 
 ```csharp
 public virtual void RemoveLayer(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama lapisan |
+| nama | String | Nama lapisan |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada lapisan dengan nama tertentu yang ditemukan. |
+| ArgumentException | Tidak ada lapisan dengan nama yang ditentukan ditemukan. |
 | NotSupportedException | Penghapusan lapisan tidak didukung. |
 | IOException | Terjadi kesalahan I/O. |
 | [GisException](../../gisexception/) | Kesalahan saat menghapus lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: FeaturesSequence.SplitTo
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Pisahkan fitur berdasarkan jenis geometri.
+title: "FeaturesSequence.SplitTo"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Membagi fitur berdasarkan tipe geometri"
 type: docs
 weight: 60
 url: /id/net/aspose.gis/featuressequence/splitto/
 ---
 ## FeaturesSequence.SplitTo method
 
-Pisahkan fitur berdasarkan jenis geometri.
+Membagi fitur berdasarkan tipe geometri.
 
 ```csharp
 public VectorLayer[] SplitTo()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan dengan jenis geometri yang sama.
+Lapisan dengan tipe geometri yang sama.
 
 ### Pengecualian
 
@@ -24,11 +24,11 @@ Lapisan dengan jenis geometri yang sama.
 | --- | --- |
 | [GisException](../../gisexception/) | Kesalahan membaca atau menulis fitur ke/dari file. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,50 +1,50 @@
 ---
-title: Geometry.CoveredBy
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menentukan apakah geometri ini tercakup oleh geometri tertentu.
+title: "Geometry.CoveredBy"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menentukan apakah geometri ini ditutupi oleh geometri yang ditentukan"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.geometries/geometry/coveredby/
 ---
 ## Geometry.CoveredBy method
 
-Menentukan apakah geometri ini tercakup oleh geometri tertentu.
+Menentukan apakah geometri ini ditutupi oleh geometri yang ditentukan.
 
 ```csharp
 public bool CoveredBy(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true`jika geometri ini "ditutupi secara spasial oleh" geometri lain.`false` sebaliknya.
+`true` jika geometri ini \"spatially covered by\" geometri lain. `false` sebaliknya.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometry tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometry ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji apakah satu geometri tercakup oleh yang lain dalam hal matriks persimpangan DE-9IM. Metode ini setara dengan:
+Metode ini menguji apakah satu geometri ditutupi oleh geometri lain dalam hal matriks perpotongan DE-9IM. Metode ini setara dengan:
 
 ```csharp
 other.Covers(this);
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * method [SpatiallyContains](../../igeometry/spatiallycontains/)
 * method [Covers](../../igeometry/covers/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: CompoundCurve.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve metode. Menggandakan instance ini.
+title: "CompoundCurve.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CompoundCurve. Mengkloning instance ini."
 type: docs
 weight: 130
 url: /id/net/aspose.gis.geometries/compoundcurve/clone/
 ---
 ## CompoundCurve.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

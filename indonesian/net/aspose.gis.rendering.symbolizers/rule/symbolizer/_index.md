@@ -1,24 +1,24 @@
 ---
-title: Rule.Symbolizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Rule Properti. Symbolizer untuk diterapkan pada fitur.
+title: "Rule.Symbolizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Rule. Symbolizer yang diterapkan ke fitur"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/rule/symbolizer/
 ---
 ## Rule.Symbolizer property
 
-Symbolizer untuk diterapkan pada fitur.
+Simbolizer yang diterapkan pada fitur.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

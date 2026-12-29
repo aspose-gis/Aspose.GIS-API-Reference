@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectionMethodName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters Properti. Nama metode proyeksi. Tidak ada default dan Anda HARUS menyetel parameter ini ke tidaknull nilai karena SRS yang diproyeksikan tanpa nama proyeksi tidak berguna.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectionMethodName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ProjectedSpatialReferenceSystemParameters. Nama metode proyeksi. Tidak ada nilai default dan Anda HARUS mengatur parameter ini ke nilai tidak null karena SRS terproyeksi tanpa nama proyeksi tidak berguna."
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodName property
 
-Nama metode proyeksi. Tidak ada default dan Anda HARUS menyetel parameter ini ke tidak`null` nilai, karena SRS yang diproyeksikan tanpa nama proyeksi tidak berguna.
+Nama metode proyeksi. Tidak ada nilai default dan Anda HARUS mengatur parameter ini ke nilai bukan `null`, karena SRS terproyeksi tanpa nama proyeksi tidak berguna.
 
 ```csharp
 public string ProjectionMethodName { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

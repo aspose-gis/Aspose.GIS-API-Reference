@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystemTransformation Properti. Sumber sistem referensi spasial.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystemTransformation. Sistem referensi spasial sumber"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
 ---
 ## SpatialReferenceSystemTransformation.Source property
 
-Sumber sistem referensi spasial.
+Sistem referensi spasial sumber.
 
 ```csharp
 public SpatialReferenceSystem Source { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

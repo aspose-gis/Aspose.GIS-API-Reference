@@ -1,9 +1,9 @@
 ---
-title: Class RasterBand
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.RasterBand kelas. Berisi data tentang Band raster.
+title: "Kelas RasterBand"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Raster.RasterBand. Berisi data tentang Band raster"
 type: docs
-weight: 1360
+weight: 3800
 url: /id/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
@@ -16,26 +16,26 @@ public class RasterBand : IRasterBand
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Buat instance dari`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Buat sebuah instance dari `RasterBand`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Mendapat jenis nilai yang disimpan di setiap sel. |
+| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Mendapatkan tipe nilai yang disimpan di setiap sel. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Mengembalikan string yang mewakili objek saat ini. |
+| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Mengembalikan string yang merepresentasikan objek saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterBand](../irasterband/)
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

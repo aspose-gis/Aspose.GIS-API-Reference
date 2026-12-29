@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.HasPrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem Properti. Pengembalianfalse  karena SRS Vertikal tidak memiliki meridian prima.
+title: "VerticalSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VerticalSpatialReferenceSystem. Mengembalikan false karena Vertical SRS tidak memiliki meridian utama"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/hasprimemeridian/
 ---
 ## VerticalSpatialReferenceSystem.HasPrimeMeridian property
 
-Pengembalian`false` , karena SRS Vertikal tidak memiliki meridian prima.
+Mengembalikan `false`, karena Vertical SRS tidak memiliki meridian utama.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,38 +1,38 @@
 ---
-title: LocalSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LocalSpatialReferenceSystem metode. DapatkanAxis yang menjelaskan dimensi.
+title: "LocalSpatialReferenceSystem.GetAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LocalSpatialReferenceSystem. Mendapatkan Axis yang menggambarkan dimensi"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.spatialreferencing/localspatialreferencesystem/getaxis/
 ---
 ## LocalSpatialReferenceSystem.GetAxis method
 
-Dapatkan[`Axis`](../../axis/) yang menjelaskan dimensi.
+Dapatkan [`Axis`](../../axis/) yang menggambarkan dimensi.
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| dimension | Int32 | Jumlah dimensi. |
+| dimensi | Int32 | Jumlah dimensi. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sumbu yang menggambarkan dimensi.
+Axis yang menggambarkan dimensi.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* kurang dari 0 atau lebih besar atau sama dengan[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensi* kurang dari 0 atau lebih besar atau sama dengan [`DimensionsCount`](../dimensionscount/) |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../../axis/)
 * class [LocalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

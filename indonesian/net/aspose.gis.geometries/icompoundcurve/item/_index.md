@@ -1,32 +1,32 @@
 ---
-title: ICompoundCurve.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICompoundCurve Properti. MendapatkanICurve pada indeks yang ditentukan.
+title: "ICompoundCurve.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ICompoundCurve. Mendapatkan ICurve pada indeks yang ditentukan"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/icompoundcurve/item/
 ---
 ## ICompoundCurve indexer
 
-Mendapatkan[`ICurve`](../../icurve/) pada indeks yang ditentukan.
+Mendapatkan [`ICurve`](../../icurve/) pada indeks yang ditentukan.
 
 ```csharp
 public ICurve this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks. |
+| indeks | Indeks. |
 
-### Nilai properti
+### Property Value
 
-Itu[`ICurve`](../../icurve/) .
+[`ICurve`](../../icurve/).
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../../icurve/)
 * interface [ICompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../icompoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

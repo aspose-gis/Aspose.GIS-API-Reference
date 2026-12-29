@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Jpeg
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Jpeg namespace menyediakan kelas untuk bekerja dengan format JPEG.
+title: "Aspose.Gis.Rendering.Formats.Jpeg"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.Formats.Jpeg menyediakan kelas untuk bekerja dengan format JPEG."
 type: docs
-weight: 310
+weight: 690
 url: /id/net/aspose.gis.rendering.formats.jpeg/
 ---
 `Aspose.Gis.Formats.Jpeg` namespace menyediakan kelas untuk bekerja dengan format JPEG.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [JpegRenderer](./jpegrenderer/) | A[`Renderer`](../aspose.gis.rendering/renderer/) yang merender[`Map`](../aspose.gis.rendering/map/) ke dalam file JPEG. |
+| [JpegRenderer](./jpegrenderer/) | Sebuah [`Renderer`](../aspose.gis.rendering/renderer/) yang merender [`Map`](../aspose.gis.rendering/map/) menjadi file JPEG. |
 
 

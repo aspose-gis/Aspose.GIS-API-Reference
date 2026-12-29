@@ -1,35 +1,35 @@
 ---
-title: IRasterValues.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterValues Properti. Mendapat nilai band sebagai adouble ketik.
+title: "IRasterValues.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IRasterValues. Mengambil nilai band sebagai tipe double"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-Mendapat nilai band sebagai a`double` ketik.
+Mendapatkan nilai pita sebagai tipe `double`.
 
 ```csharp
 public double this[int bandIndex] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
 | bandIndex | Indeks band. Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Nilai yang dikonversi.
 
-### Perkataan
+## Catatan
 
-Jika tipe pita adalahRawBits pertimbangkan untuk digunakan[`AsRawBits`](../asrawbits/) metode untuk menghindari pengecualian.
+Jika tipe band adalah RawBits, pertimbangkan untuk menggunakan metode [`AsRawBits`](../asrawbits/) untuk menghindari pengecualian.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../)
-* ruang nama [Aspose.Gis.Raster](../../irastervalues/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

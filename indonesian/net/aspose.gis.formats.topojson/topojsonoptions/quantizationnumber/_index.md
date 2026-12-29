@@ -1,14 +1,14 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TopoJsonOptions Properti. Menentukan nomor kuantisasi yang akan digunakan untuk mengkuantisasi koordinat dan arc deltaencode dalam output TopoJSON.
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti TopoJsonOptions. Menentukan nomor kuantisasi yang digunakan untuk mengkuantisasi koordinat dan melakukan delta‑encode pada busur dalam TopoJSON output"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-Menentukan nomor kuantisasi yang akan digunakan untuk mengkuantisasi koordinat dan arc delta-encode dalam output TopoJSON.
+Menentukan angka kuantisasi yang digunakan untuk mengkuantisasi koordinat dan melakukan delta-encoding pada busur dalam TopoJSON keluaran.
 
 ```csharp
 public int? QuantizationNumber { get; set; }
@@ -20,14 +20,14 @@ public int? QuantizationNumber { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Argumen kurang dari dua. |
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi menulis - tidak memengaruhi pembacaan. Opsi ini saling eksklusif dengan[`Transform`](../transform/) - hanya satu dari dua opsi ini yang tidak bisa`null` . Jika tidak`null` - Koordinat TopoJSON keluaran dikuantisasi dan busur dikodekan delta dengan nomor kuantisasi yang ditentukan. Angka kuantisasi menentukan jumlah maksimum nilai yang dapat diekspresikan per dimensi dalam koordinat terkuantisasi yang dihasilkan; biasanya kekuatan sepuluh dipilih. Default ke`null` .
+Ini adalah opsi penulisan - tidak memengaruhi pembacaan. Opsi ini bersifat saling eksklusif dengan [`Transform`](../transform/) - hanya satu dari dua opsi ini yang dapat tidak `null`. Jika opsi ini tidak `null` - koordinat TopoJSON output akan dikuantisasi dan busur akan delta‑encoded dengan nomor kuantisasi yang ditentukan. Nomor kuantisasi menentukan jumlah maksimum nilai yang dapat diekspresikan per dimensi dalam koordinat yang dikuantisasi; biasanya dipilih pangkat sepuluh. Nilai default adalah `null`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [TopoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

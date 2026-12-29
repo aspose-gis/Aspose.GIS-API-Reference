@@ -1,7 +1,7 @@
 ---
-title: RasterDriver.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterDriver metode. Membuka lapisan untuk dibaca.
+title: "RasterDriver.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "RasterDriver metode. Membuka lapisan untuk dibaca"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/rasterdriver/openlayer/
@@ -14,32 +14,32 @@ Membuka lapisan untuk dibaca.
 public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | RasterDriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | RasterDriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Sebuah instance dari [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan raster (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan raster (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* ruang nama [Aspose.Gis](../../rasterdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,28 +51,28 @@ Membuka lapisan untuk dibaca.
 public RasterLayer OpenLayer(string path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
+| jalur | String | Jalur ke file. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Sebuah instance dari [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentNullException | Jalur adalah `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan raster (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan raster (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriver](../)
-* ruang nama [Aspose.Gis](../../rasterdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -84,29 +84,29 @@ Membuka lapisan untuk dibaca.
 public RasterLayer OpenLayer(AbstractPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
+| jalur | AbstractPath | Jalur ke file. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Sebuah instance dari [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentNullException | Jalur adalah `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan raster (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan raster (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriver](../)
-* ruang nama [Aspose.Gis](../../rasterdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -118,30 +118,30 @@ Membuka lapisan untuk dibaca.
 public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | RasterDriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | RasterDriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Sebuah instance dari [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan raster (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan raster (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* ruang nama [Aspose.Gis](../../rasterdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

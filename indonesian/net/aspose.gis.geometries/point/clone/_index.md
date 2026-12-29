@@ -1,28 +1,28 @@
 ---
-title: Point.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point metode. Menggandakan instance ini.
+title: "Point.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Point. Mengkloning instance ini"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.geometries/point/clone/
 ---
 ## Point.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

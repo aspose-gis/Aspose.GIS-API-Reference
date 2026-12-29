@@ -1,23 +1,23 @@
 ---
-title: Metered.ResetMeteredKey
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Metered metode. Menghapus lisensi penyiapan sebelumnya
+title: "Metered.ResetMeteredKey"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metered metode. Menghapus lisensi yang sebelumnya disiapkan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/metered/resetmeteredkey/
 ---
 ## Metered.ResetMeteredKey method
 
-Menghapus lisensi penyiapan sebelumnya
+Menghapus lisensi yang sebelumnya disiapkan
 
 ```csharp
 public static void ResetMeteredKey()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Metered](../)
-* ruang nama [Aspose.Gis](../../metered/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

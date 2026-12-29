@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.GeometryAsCollection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. kontrol terjemahan geometri ya  bungkus geometri dengan tipe GeometryCollection
+title: "GeoJsonOptions.GeometryAsCollection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions properti. mengontrol terjemahan geometri ya membungkus geometri dengan tipe GeometryCollection"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/geometryascollection/
 ---
 ## GeoJsonOptions.GeometryAsCollection property
 
-kontrol terjemahan geometri: ya - bungkus geometri dengan tipe GeometryCollection
+mengontrol terjemahan geometri: ya - bungkus geometri dengan tipe GeometryCollection
 
 ```csharp
 public bool GeometryAsCollection { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

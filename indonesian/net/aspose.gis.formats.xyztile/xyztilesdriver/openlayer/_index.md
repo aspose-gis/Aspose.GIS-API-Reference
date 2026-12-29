@@ -1,7 +1,7 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzTilesDriver metode. Membuka set ubin.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode XyzTilesDriver. Membuka set ubin"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
@@ -14,26 +14,26 @@ Membuka set ubin.
 public XyzTiles OpenLayer(XyzConnection connection)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| connection | XyzConnection | Sambungan untuk format XyzTiles. |
+| koneksi | XyzConnection | Koneksi untuk format XyzTiles. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`XyzTiles`](../../xyztiles/).
+Sebuah instance dari [`XyzTiles`](../../xyztiles/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Sambungannya adalah`null`. |
+| ArgumentNullException | Koneksi adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: IGeometry.SpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry Properti. Mendapat Sistem Referensi Spasial dari instance ini. Properti ini dapat berupanull  jika SpatialReferenceSystem tidak diketahui.
+title: "IGeometry.SpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IGeometry. Mendapatkan SpatialReferenceSystem dari instance ini. Properti ini dapat bernilai null jika SpatialReferenceSystem tidak diketahui"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.geometries/igeometry/spatialreferencesystem/
 ---
 ## IGeometry.SpatialReferenceSystem property
 
-Mendapat Sistem Referensi Spasial dari instance ini. Properti ini dapat berupa`null` , jika SpatialReferenceSystem tidak diketahui.
+Mendapatkan SpatialReferenceSystem dari instance ini. Properti ini dapat bernilai `null`, jika SpatialReferenceSystem tidak diketahui.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

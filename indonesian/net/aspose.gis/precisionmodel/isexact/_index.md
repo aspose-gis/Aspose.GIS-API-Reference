@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsExact
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrecisionModel Properti. Mendapat nilai yang menunjukkan apakah model presisi ini tepat.
+title: "PrecisionModel.IsExact"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PrecisionModel. Mendapatkan nilai yang menunjukkan apakah model presisi ini tepat"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/precisionmodel/isexact/
 ---
 ## PrecisionModel.IsExact property
 
-Mendapat nilai yang menunjukkan apakah model presisi ini tepat.
+Mendapatkan nilai yang menunjukkan apakah model presisi ini eksak.
 
 ```csharp
 public bool IsExact { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika model presisi ini tepat;`false` jika tidak.
+`true` jika model presisi ini tepat; `false` jika tidak.
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../)
-* ruang nama [Aspose.Gis](../../precisionmodel/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: EsriAsciiOptions.EsriAsciiOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: EsriAsciiOptions konstruktor. Buat instance baru.
+title: "EsriAsciiOptions.EsriAsciiOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor EsriAsciiOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.esriascii/esriasciioptions/esriasciioptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public EsriAsciiOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EsriAsciiOptions](../)
-* ruang nama [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
+* assembly [Aspose.GIS](../../../)
 
 

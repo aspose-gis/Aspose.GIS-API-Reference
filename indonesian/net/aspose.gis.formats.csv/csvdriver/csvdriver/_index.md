@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.CsvDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvDriver konstruktor. Konstruktor default.
+title: "CsvDriver.CsvDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CsvDriver konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.csv/csvdriver/csvdriver/
@@ -14,10 +14,10 @@ Konstruktor default.
 public CsvDriver()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvDriver](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

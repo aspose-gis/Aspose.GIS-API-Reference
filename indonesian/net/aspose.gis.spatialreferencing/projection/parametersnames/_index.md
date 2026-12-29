@@ -1,23 +1,23 @@
 ---
-title: Projection.ParametersNames
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Projection Properti. Mendapat kumpulan nama parameter yang dapat dihitung yang diberikan untuk proyeksi ini
+title: "Projection.ParametersNames"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Projection. Mendapatkan koleksi enumerable dari nama-nama parameter yang diberikan ke proyeksi ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/projection/parametersnames/
 ---
 ## Projection.ParametersNames property
 
-Mendapat kumpulan nama parameter yang dapat dihitung yang diberikan untuk proyeksi ini
+Mendapatkan koleksi enumerable dari nama-nama parameter yang diberikan ke proyeksi ini
 
 ```csharp
 public IList<string> ParametersNames { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Projection](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

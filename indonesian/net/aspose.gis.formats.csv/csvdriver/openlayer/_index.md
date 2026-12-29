@@ -1,90 +1,90 @@
 ---
-title: CsvDriver.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvDriver metode. Membuka lapisan untuk dibaca.
+title: "CsvDriver.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CsvDriver. Membuka lapisan untuk membaca"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.formats.csv/csvdriver/openlayer/
 ---
 ## OpenLayer(string, CsvOptions) {#openlayer_5}
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public VectorLayer OpenLayer(string path, CsvOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | CsvOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | CsvOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [CsvDriver](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, CsvOptions) {#openlayer_2}
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, CsvOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | CsvOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | CsvOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

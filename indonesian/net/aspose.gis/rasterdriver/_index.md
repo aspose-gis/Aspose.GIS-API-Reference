@@ -1,9 +1,9 @@
 ---
-title: Class RasterDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.RasterDriver kelas. Driver untuk format berbasis raster tertentu.
+title: "Kelas RasterDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.RasterDriver. Driver untuk format berbasis raster tertentu"
 type: docs
-weight: 1460
+weight: 3900
 url: /id/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
@@ -16,23 +16,23 @@ public abstract class RasterDriver : Driver
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Mendapat nilai yang menunjukkan apakah driver ini dapat membuka lapisan raster. |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka lapisan raster. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer)(AbstractPath) | Membuka lapisan untuk dibaca. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_2)(string) | Membuka lapisan untuk dibaca. |
 | abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | Membuka lapisan untuk dibaca. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | Membuka lapisan untuk dibaca. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Driver](../driver/)
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetLength
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menghitung panjang geometri ini.
+title: "IGeometry.GetLength"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menghitung panjang geometri ini"
 type: docs
 weight: 250
 url: /id/net/aspose.gis.geometries/igeometry/getlength/
@@ -14,14 +14,14 @@ Menghitung panjang geometri ini.
 public double GetLength()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Panjang geometri ini. Perimeter jika ini a[`Polygon`](../../polygon/) . Jumlah panjang elemen geometri ini jika geometri ini adalah a[`GeometryCollection`](../../geometrycollection/) .
+Panjang geometry ini. Keliling jika ini adalah [`Polygon`](../../polygon/). Jumlah panjang elemen-elemen geometry ini jika geometry ini adalah [`GeometryCollection`](../../geometrycollection/).
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: KmlListStyle.KmlListStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlListStyle konstruktor. Konstruktor default.
+title: "KmlListStyle.KmlListStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor KmlListStyle. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmlliststyle/kmlliststyle/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlListStyle()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlListStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

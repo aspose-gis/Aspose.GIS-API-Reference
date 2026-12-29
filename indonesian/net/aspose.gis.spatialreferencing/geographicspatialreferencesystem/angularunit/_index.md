@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicSpatialReferenceSystem Properti. Satuan digunakan untuk dimensi sudut dalam SRS. ini
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeographicSpatialReferenceSystem properti. Unit yang digunakan untuk dimensi sudut dalam SRS ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-Satuan, digunakan untuk dimensi sudut, dalam SRS. ini
+Unit, yang digunakan untuk dimensi sudut, dalam SRS ini.
 
 ```csharp
 public abstract Unit AngularUnit { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

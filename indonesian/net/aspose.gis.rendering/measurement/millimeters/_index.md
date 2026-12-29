@@ -1,31 +1,31 @@
 ---
-title: Measurement.Millimeters
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Measurement metode. Mengembalikan instance baru dariPengukuran yang mewakili panjang dalam milimeter.
+title: "Measurement.Millimeters"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Measurement. Mengembalikan instance baru dari Measurement yang mewakili panjang dalam milimeter"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-Mengembalikan instance baru dari`Pengukuran` yang mewakili panjang dalam milimeter.
+Mengembalikan instance baru dari `Measurement` yang mewakili panjang dalam milimeter.
 
 ```csharp
 public static Measurement Millimeters(double value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| value | Double | Jumlah milimeter. |
+| nilai | Double | Jumlah milimeter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh baru dari`Pengukuran` kelas.
+Instance baru dari kelas `Measurement`.
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../)
-* ruang nama [Aspose.Gis.Rendering](../../measurement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

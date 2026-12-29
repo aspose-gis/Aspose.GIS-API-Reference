@@ -1,7 +1,7 @@
 ---
-title: TransformationException.TransformationException
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TransformationException konstruktor. Buat instance baru.
+title: "TransformationException.TransformationException"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor TransformationException. Buat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
@@ -14,11 +14,11 @@ Buat instance baru.
 public TransformationException()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [TransformationException](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ Buat instance baru.
 public TransformationException(string message)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| message | String | Pesan eror. |
+| message | String | Pesan error. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [TransformationException](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,15 +50,15 @@ Buat instance baru.
 public TransformationException(string message, Exception inner)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| message | String | Pesan eror. |
-| inner | Exception | Pengecualian batin |
+| message | String | Pesan error. |
+| inner | Pengecualian | Pengecualian dalam |
 
-### Lihat juga
+### Lihat Juga
 
 * class [TransformationException](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

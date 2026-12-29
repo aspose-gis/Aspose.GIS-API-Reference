@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan jumlah dimensi dalam SRS ini.
+title: "SpatialReferenceSystem.DimensionsCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan jumlah dimensi dalam SRS ini."
 type: docs
 weight: 90
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/dimensionscount/
@@ -14,10 +14,10 @@ Mengembalikan jumlah dimensi dalam SRS ini.
 public abstract int DimensionsCount { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

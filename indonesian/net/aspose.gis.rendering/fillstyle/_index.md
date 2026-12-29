@@ -1,9 +1,9 @@
 ---
-title: Enum FillStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.FillStyle enum. Menentukan pola pengisian.
+title: "Enum FillStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.FillStyle. Menentukan pola pengisian"
 type: docs
-weight: 1550
+weight: 4000
 url: /id/net/aspose.gis.rendering/fillstyle/
 ---
 ## FillStyle enumeration
@@ -16,20 +16,20 @@ public enum FillStyle
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Solid | `0` | Isi padat. |
-| None | `1` | Jangan isi. |
+| Solid | `0` | Pengisian padat. |
+| None | `1` | Jangan mengisi. |
 | HorizontalHatch | `2` | Pola garis horizontal. |
 | VerticalHatch | `3` | Pola garis vertikal. |
-| CrossHatch | `4` | Pola garis horizontal dan vertikal yang bersilangan. |
+| CrossHatch | `4` | Pola garis horizontal dan vertikal yang saling bersilangan. |
 | ForwardDiagonalHatch | `5` | Pola garis diagonal dari kiri atas ke kanan bawah. |
 | BackwardDiagonalHatch | `6` | Pola garis diagonal dari kanan atas ke kiri bawah. |
-| DiagonalCrossHatch | `7` | Pola garis silang diagonal. |
+| DiagonalCrossHatch | `7` | Pola garis diagonal bersilangan. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

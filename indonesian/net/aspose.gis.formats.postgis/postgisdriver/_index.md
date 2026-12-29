@@ -1,14 +1,14 @@
 ---
-title: Class PostGisDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.PostGis.PostGisDriver kelas. Driver untuk database PostGIS.
+title: "Kelas PostGisDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.PostGis.PostGisDriver. Sebuah driver untuk basis data PostGIS"
 type: docs
-weight: 640
+weight: 2290
 url: /id/net/aspose.gis.formats.postgis/postgisdriver/
 ---
 ## PostGisDriver class
 
-Driver untuk database PostGIS.
+Driver untuk basis data PostGIS.
 
 ```csharp
 public class PostGisDriver : DatabaseDriver
@@ -16,14 +16,16 @@ public class PostGisDriver : DatabaseDriver
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [OpenDataset](../../aspose.gis.formats.postgis/postgisdriver/opendataset/)(IDbConnection) | Membuka kumpulan data. |
+| [FromDefinition](../../aspose.gis.formats.postgis/postgisdriver/fromdefinition/)(string) | Memungkinkan memulai proses konfigurasi sumber data [`IFromDefinitionDataSource`](../../aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) untuk penggunaan selanjutnya. |
+| [FromQuery](../../aspose.gis.formats.postgis/postgisdriver/fromquery/)(string) | Mengonfigurasi sumber data untuk kueri basis data khusus. |
+| override [OpenDataset](../../aspose.gis.formats.postgis/postgisdriver/opendataset/)(IDbConnection) | Membuka dataset. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* ruang nama [Aspose.Gis.Formats.PostGis](../../aspose.gis.formats.postgis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../aspose.gis.formats.postgis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.FillColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill Properti. Menentukan warna dan transparansi untuk pengisian.
+title: "SimpleFill.FillColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleFill. Menentukan warna dan transparansi untuk pengisian"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/fillcolor/
@@ -14,10 +14,10 @@ Menentukan warna dan transparansi untuk pengisian.
 public Color FillColor { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum CapStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.CapStyle enum. Menentukan bagaimana garis dirender di ujungnya.
+title: "Enum CapStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.CapStyle. Menentukan bagaimana garis dirender pada ujungnya."
 type: docs
-weight: 1490
+weight: 3940
 url: /id/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-Menentukan bagaimana garis dirender di ujungnya.
+Menentukan bagaimana garis dirender pada ujungnya.
 
 ```csharp
 public enum CapStyle
@@ -16,15 +16,15 @@ public enum CapStyle
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| Butt | `0` | Tepi persegi yang tajam. |
-| Round | `1` | Tepi membulat. |
-| Square | `2` | Tepi persegi agak memanjang. |
+| Butt | `0` | Tepi persegi tajam. |
+| Round | `1` | Tepi melengkung. |
+| Square | `2` | Tepi persegi sedikit memanjang. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

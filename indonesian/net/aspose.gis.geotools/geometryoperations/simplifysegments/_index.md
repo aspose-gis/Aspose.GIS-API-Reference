@@ -1,34 +1,34 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryOperations metode. Hapus poin yang berada di segmen yang sama.
+title: "GeometryOperations.SimplifySegments"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "metode GeometryOperations. Menghapus titik yang berada pada segmen yang sama"
 type: docs
-weight: 50
+weight: 90
 url: /id/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
 
-Hapus poin yang berada di segmen yang sama.
+Hapus titik yang berada pada segmen yang sama.
 
 ```csharp
 public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri untuk menghapus poin ekstra |
-| options | SimplifySegmentsOptions | Opsi untuk menghapus poin ekstra |
+| geometri | IGeometry | Geometri untuk menghapus titik ekstra |
+| opsi | SimplifySegmentsOptions | Opsi untuk menghapus titik ekstra |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri setelah menghapus poin ekstra
+Geometri setelah menghapus titik ekstra
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* ruang nama [Aspose.Gis.GeoTools](../../geometryoperations/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

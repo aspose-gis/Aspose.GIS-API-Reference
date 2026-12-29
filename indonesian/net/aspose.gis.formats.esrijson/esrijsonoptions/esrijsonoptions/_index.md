@@ -1,7 +1,7 @@
 ---
-title: EsriJsonOptions.EsriJsonOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: EsriJsonOptions konstruktor. Buat instance baru.
+title: "EsriJsonOptions.EsriJsonOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor EsriJsonOptions. Buat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.esrijson/esrijsonoptions/esrijsonoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public EsriJsonOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [EsriJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

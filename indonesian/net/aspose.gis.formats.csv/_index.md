@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Formats.Csv
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Csv namespace menyediakan kelas untuk bekerja dengan format CSV.
+title: "Aspose.Gis.Formats.Csv"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.Formats.Csv menyediakan kelas untuk bekerja dengan format CSV"
 type: docs
-weight: 20
+weight: 190
 url: /id/net/aspose.gis.formats.csv/
 ---
 `Aspose.Gis.Formats.Csv` namespace menyediakan kelas untuk bekerja dengan format CSV.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
 | [CsvDriver](./csvdriver/) | Driver untuk format CSV. |
 | [CsvOptions](./csvoptions/) | Opsi khusus driver untuk format CSV. |

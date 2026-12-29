@@ -1,9 +1,9 @@
 ---
-title: Enum VerticalAnchor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Menentukan sisi yang akan disejajarkan secara vertikal.
+title: "Enum VerticalAnchor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.Symbolizers.VerticalAnchor. Menentukan sisi yang akan disejajarkan secara vertikal"
 type: docs
-weight: 1980
+weight: 4430
 url: /id/net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 ## VerticalAnchor enumeration
@@ -16,15 +16,15 @@ public enum VerticalAnchor
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Center | `0` | Menentukan bahwa pusat akan disejajarkan. |
 | Top | `1` | Menentukan bahwa sisi atas akan disejajarkan. |
 | Bottom | `2` | Menentukan bahwa sisi bawah akan disejajarkan |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

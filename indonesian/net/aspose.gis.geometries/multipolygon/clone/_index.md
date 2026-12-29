@@ -1,28 +1,28 @@
 ---
-title: MultiPolygon.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiPolygon metode. Menggandakan instance ini.
+title: "MultiPolygon.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MultiPolygon. Mengkloning instance ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/multipolygon/clone/
 ---
 ## MultiPolygon.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * class [MultiPolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../multipolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

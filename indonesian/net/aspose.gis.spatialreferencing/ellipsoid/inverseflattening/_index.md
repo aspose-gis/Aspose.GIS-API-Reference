@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.InverseFlattening
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Ellipsoid Properti. Pembalikan perataan ellipsoid. 0 jika ini adalah sebuah bola.
+title: "Ellipsoid.InverseFlattening"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Ellipsoid. Inverse flattening ellipsoid. 0 jika ini adalah bola"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/ellipsoid/inverseflattening/
 ---
 ## Ellipsoid.InverseFlattening property
 
-Pembalikan perataan ellipsoid. 0 jika ini adalah sebuah bola.
+Flattening invers ellipsoid. 0 jika ini adalah bola.
 
 ```csharp
 public double InverseFlattening { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

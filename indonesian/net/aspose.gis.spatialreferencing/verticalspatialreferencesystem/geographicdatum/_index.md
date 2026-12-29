@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem Properti. MelemparInvalidOperationException  karena SRS Vertikal tidak memiliki datum geografis.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VerticalSpatialReferenceSystem. Melempar InvalidOperationException karena Vertical SRS tidak memiliki datum geografis"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-MelemparInvalidOperationException , karena SRS Vertikal tidak memiliki datum geografis.
+Melempar InvalidOperationException, karena Vertical SRS tidak memiliki datum geografis.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

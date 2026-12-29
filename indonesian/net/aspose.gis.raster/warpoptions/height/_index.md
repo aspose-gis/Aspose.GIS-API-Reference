@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.Height
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WarpOptions Properti. Menentukan tinggi keluaran raster dalam piksel dan kolom. Jika nilainya disetel ke 0 tingginya dihitung secara otomatis. Nilai defaultnya adalah 0.
+title: "WarpOptions.Height"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti WarpOptions. Menentukan tinggi raster output dalam piksel dan kolom. Jika nilai disetel ke 0, tinggi akan dihitung secara otomatis. Nilai default adalah 0."
 type: docs
 weight: 50
 url: /id/net/aspose.gis.raster/warpoptions/height/
 ---
 ## WarpOptions.Height property
 
-Menentukan tinggi keluaran raster dalam piksel dan kolom. Jika nilainya disetel ke 0, tingginya dihitung secara otomatis. Nilai defaultnya adalah "0".
+Menentukan tinggi raster output dalam piksel dan kolom. Jika nilai diatur ke 0, tinggi akan dihitung secara otomatis. Nilai default adalah "0".
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika tinggi diatur ke 0, nilai akan diambil dari tinggi asli atau dihitung dari[`CellHeight`](../cellheight/) . Perhatikan itu`Height` tidak dapat digunakan dengan[`CellHeight`](../cellheight/) .
+Jika tinggi disetel ke 0, nilai akan diambil dari tinggi asli atau dihitung dari [`CellHeight`](../cellheight/). Perhatikan bahwa `Height` tidak dapat digunakan bersama [`CellHeight`](../cellheight/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [WarpOptions](../)
-* ruang nama [Aspose.Gis.Raster](../../warpoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

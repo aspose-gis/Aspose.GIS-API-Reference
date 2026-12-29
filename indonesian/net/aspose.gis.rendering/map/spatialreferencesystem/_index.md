@@ -1,7 +1,7 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map Properti. SpatialReferenceSystem dari peta.
+title: "Map.SpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Map. SpatialReferenceSystem dari peta"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.rendering/map/spatialreferencesystem/
@@ -18,14 +18,14 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Nilai tidakProjected atauGeographic . |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Nilai bukan Projected atau Geographic. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystem.Etrs89
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. ETRS 89 EPSG4258 sistem referensi spasial.
+title: "SpatialReferenceSystem.Etrs89"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Sistem referensi spasial ETRS 89 EPSG4258."
 type: docs
 weight: 250
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/etrs89/
 ---
 ## SpatialReferenceSystem.Etrs89 property
 
-ETRS 89 (EPSG:4258) sistem referensi spasial.
+Sistem referensi spasial ETRS 89 (EPSG:4258).
 
 ```csharp
 public static GeographicSpatialReferenceSystem Etrs89 { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

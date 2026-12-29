@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.StrokeDashPattern
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan larik jarak yang menentukan panjang garis putusputus dan spasi dalam garis putusputus.
+title: "SimpleMarker.StrokeDashPattern"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan array jarak yang menentukan panjang dash dan spasi bergantian dalam garis putus-putus"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashpattern/
 ---
 ## SimpleMarker.StrokeDashPattern property
 
-Menentukan larik jarak yang menentukan panjang garis putus-putus dan spasi dalam garis putus-putus.
+Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus.
 
 ```csharp
 public IEnumerable<Measurement> StrokeDashPattern { get; set; }
@@ -18,14 +18,14 @@ public IEnumerable<Measurement> StrokeDashPattern { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | Setiap nilai dalam array kurang atau sama dengan nol. |
-| ArgumentNullException | Argumen adalah`null` . |
+| ArgumentOutOfRangeException | Setiap nilai dalam array kurang dari atau sama dengan nol. |
+| ArgumentNullException | Argumen adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

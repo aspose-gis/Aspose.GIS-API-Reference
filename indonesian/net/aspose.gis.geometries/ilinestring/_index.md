@@ -1,14 +1,14 @@
 ---
-title: Interface ILineString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.ILineString antarmuka. Kurva multisimpul dengan interpolasi linier antar titik.
+title: "Antarmuka ILineString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.ILineString. Sebuah kurva multivertex dengan interpolasi linear antar titik."
 type: docs
-weight: 1020
+weight: 2800
 url: /id/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
 
-Kurva multi-simpul dengan interpolasi linier antar titik.
+Sebuah kurva multi-vertex dengan interpolasi linier antar titik.
 
 ```csharp
 public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IPoint>
@@ -16,15 +16,15 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

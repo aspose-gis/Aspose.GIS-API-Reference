@@ -1,32 +1,32 @@
 ---
-title: MapInfoInterchangeDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapInfoInterchangeDriver metode. Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+title: "MapInfoInterchangeDriver.SupportsSpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MapInfoInterchangeDriver. Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/supportsspatialreferencesystem/
 ---
 ## MapInfoInterchangeDriver.SupportsSpatialReferenceSystem method
 
-Menentukan, apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+Menentukan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Nilai Boolean, menunjukkan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
+Nilai Boolean, yang menunjukkan apakah sistem referensi spasial yang ditentukan didukung oleh driver.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnM
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions Properti. Mendapat atau menetapkan nama kolom yang berisi nilai koordinat M. Defaultnya adalahnull .
+title: "CsvOptions.ColumnM"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CsvOptions properti. Mengambil atau mengatur nama kolom yang berisi nilai koordinat M. Default adalah null"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.csv/csvoptions/columnm/
 ---
 ## CsvOptions.ColumnM property
 
-Mendapat atau menetapkan nama kolom yang berisi nilai koordinat M. Defaultnya adalah`null` .
+Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat M. Defaultnya adalah `null`.
 
 ```csharp
 public string ColumnM { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika nilai kolom adalah`null` atau`empty string` itu akan dikeluarkan dari geometri.
+Jika nilai kolom adalah `null` atau `empty string` maka akan dikecualikan dari geometri.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

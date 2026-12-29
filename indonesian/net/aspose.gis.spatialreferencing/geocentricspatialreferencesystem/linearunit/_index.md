@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.LinearUnit
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystem Properti. Satuan digunakan dalam SRS ini.
+title: "GeocentricSpatialReferenceSystem.LinearUnit"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeocentricSpatialReferenceSystem properti. Unit yang digunakan dalam SRS ini"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/
 ---
 ## GeocentricSpatialReferenceSystem.LinearUnit property
 
-Satuan, digunakan dalam SRS ini.
+Unit, yang digunakan dalam SRS ini.
 
 ```csharp
 public Unit LinearUnit { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

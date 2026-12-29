@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapInfoInterchangeOptions konstruktor. Buat instance baru.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor MapInfoInterchangeOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public MapInfoInterchangeOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapInfoInterchangeOptions](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

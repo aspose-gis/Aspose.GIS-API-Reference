@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection metode. Menambahkan atribut ke koleksi.
+title: "FeatureAttributeCollection.Add"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeatureAttributeCollection. Menambahkan atribut ke koleksi"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/featureattributecollection/add/
@@ -14,23 +14,23 @@ Menambahkan atribut ke koleksi.
 public void Add(FeatureAttribute attribute)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Atribut untuk ditambahkan. |
+| atribut | FeatureAttribute | Atribut yang akan ditambahkan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Atributnya adalah`null`. |
+| ArgumentNullException | Atributnya adalah `null`. |
 | InvalidOperationException | Koleksi terkunci. |
-| ArgumentException | Atribut dengan nama yang sama sudah ada di koleksi. |
+| ArgumentException | Atribut dengan nama yang sama sudah ada di dalam koleksi. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

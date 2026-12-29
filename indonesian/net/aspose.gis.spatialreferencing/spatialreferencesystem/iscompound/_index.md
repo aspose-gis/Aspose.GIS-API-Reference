@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsCompound
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan apakah SRS ini majemuk gabungan dari dua SRS. Kombinasi SRS berikut dalam SRS majemuk dianggap valid SRS Geografis  SRS Vertikal dalam hal ini jenis SRS majemuk akan menjadiGeographic . SRS Proyeksi  SRS Vertikal dalam hal ini jenis SRS majemuk adalahProjected . Jika kombinasi SRS berbeda jenis SRS majemuk akan menjadiUnknown .
+title: "SpatialReferenceSystem.IsCompound"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan apakah SRS ini majemuk berupa gabungan dua SRS. Kombinasi SRS berikut dalam SRS majemuk dianggap valid: Geographic SRS + Vertical SRS, dalam kasus ini tipe SRS majemuk akan menjadi Geographic. Projected SRS + Vertical SRS, dalam kasus ini tipe SRS majemuk akan menjadi Projected. Jika kombinasi SRS berbeda, tipe SRS majemuk akan menjadi Unknown."
 type: docs
 weight: 130
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/
 ---
 ## SpatialReferenceSystem.IsCompound property
 
-Mengembalikan apakah SRS ini majemuk (gabungan dari dua SRS). Kombinasi SRS berikut dalam SRS majemuk dianggap valid: SRS Geografis + SRS Vertikal, dalam hal ini jenis SRS majemuk akan menjadiGeographic . SRS Proyeksi + SRS Vertikal, dalam hal ini jenis SRS majemuk adalahProjected . Jika kombinasi SRS berbeda, jenis SRS majemuk akan menjadiUnknown .
+Mengembalikan apakah SRS ini bersifat komposit (gabungan dua SRS). Kombinasi SRS berikut dalam SRS komposit dianggap valid: Geographic SRS + Vertical SRS, dalam kasus ini tipe SRS komposit akan menjadi Geographic. Projected SRS + Vertical SRS, dalam kasus ini tipe SRS komposit akan menjadi Projected. Jika kombinasi SRS berbeda, tipe SRS komposit akan menjadi Unknown.
 
 ```csharp
 public virtual bool IsCompound { get; }
 ```
 
-### Perkataan
+## Catatan
 
-Di WKT ini adalah COMPD_CS.
+Dalam WKT ini adalah COMPD_CS.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

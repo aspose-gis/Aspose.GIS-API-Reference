@@ -1,69 +1,69 @@
 ---
-title: SimpleLabeling.SimpleLabeling
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling konstruktor. Menginisialisasi instance baru dariSimpleLabeling kelas.
+title: "SimpleLabeling.SimpleLabeling"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SimpleLabeling. Menginisialisasi instance baru dari kelas SimpleLabeling"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-Menginisialisasi instance baru dari[`SimpleLabeling`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(string) {#constructor_2}
 
-Menginisialisasi instance baru dari[`SimpleLabeling`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| labelAttribute | String | Nama atribut untuk digunakan sebagai sumber label. |
+| labelAttribute | String | Nama atribut yang digunakan sebagai sumber label. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-Menginisialisasi instance baru dari[`SimpleLabeling`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SimpleLabeling | Yang lain[`SimpleLabeling`](../) untuk menyalin data dari. |
+| other | SimpleLabeling | [`SimpleLabeling`](../) lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

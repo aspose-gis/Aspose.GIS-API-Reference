@@ -1,7 +1,7 @@
 ---
-title: NumericFormat.Flat
-second_title: Aspose.GIS untuk Referensi .NET API
-description: NumericFormat metode. Mengonversi angka menjadi teks titik tetap tanpa notasi ilmiah.
+title: "NumericFormat.Flat"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode NumericFormat. Mengonversi angka menjadi teks titik tetap tanpa notasi ilmiah"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/numericformat/flat/
@@ -14,13 +14,13 @@ Mengonversi angka menjadi teks titik tetap tanpa notasi ilmiah.
 public static NumericFormat Flat(int significantDigits)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | significantDigits | Int32 | Jumlah digit signifikan. Presisi maksimum yang tersedia adalah "308" |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Penentu Presisi Pembulatan.
+Spesifikator Presisi Pembulatan.
 
 ### Pengecualian
 
@@ -28,14 +28,14 @@ Penentu Presisi Pembulatan.
 | --- | --- |
 | ArgumentOutOfRangeException | Jumlah digit signifikan kurang dari 0 atau lebih dari 308. |
 
-### Perkataan
+## Catatan
 
-Kode internal menghasilkan string angka untuk WKT melalui: coordinat.ToString("0.##..", CultureInfo.InvariantCulture) decision.
+Secara internal kode menghasilkan string angka untuk WKT melalui: coordinate.ToString("0.##..", CultureInfo.InvariantCulture) keputusan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [NumericFormat](../)
-* ruang nama [Aspose.Gis](../../numericformat/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

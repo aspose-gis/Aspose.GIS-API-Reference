@@ -1,23 +1,23 @@
 ---
-title: RasterRect.X
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterRect Properti. Mendapat kolom awal koordinat x.
+title: "RasterRect.X"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterRect. Mendapatkan koordinat x kolom awal."
 type: docs
 weight: 40
 url: /id/net/aspose.gis.raster/rasterrect/x/
 ---
 ## RasterRect.X property
 
-Mendapat kolom awal (koordinat x).
+Mendapatkan kolom awal (koordinat x).
 
 ```csharp
 public int X { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterRect](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterrect/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

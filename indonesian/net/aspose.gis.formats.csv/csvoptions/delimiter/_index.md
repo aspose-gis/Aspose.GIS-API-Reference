@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.Delimiter
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions Properti. Mendapat atau menetapkan karakter yang digunakan sebagai pembatas untuk memisahkan nilai. Standarnya adalah .
+title: "CsvOptions.Delimiter"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CsvOptions properti. Mengambil atau mengatur karakter yang digunakan sebagai pemisah untuk memisahkan nilai. Default adalah"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.formats.csv/csvoptions/delimiter/
 ---
 ## CsvOptions.Delimiter property
 
-Mendapat atau menetapkan karakter yang digunakan sebagai pembatas untuk memisahkan nilai. Standarnya adalah ','.
+Mendapatkan atau mengatur karakter yang digunakan sebagai pemisah untuk memisahkan nilai. Defaultnya adalah ','.
 
 ```csharp
 public char Delimiter { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapInfoTabOptions.MapInfoTabOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapInfoTabOptions konstruktor. Buat instance baru.
+title: "MapInfoTabOptions.MapInfoTabOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor MapInfoTabOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public MapInfoTabOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapInfoTabOptions](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

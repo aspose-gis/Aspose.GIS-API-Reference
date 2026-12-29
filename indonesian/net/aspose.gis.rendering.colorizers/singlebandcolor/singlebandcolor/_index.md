@@ -1,23 +1,23 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SingleBandColor konstruktor. Konstruktor default.
+title: "SingleBandColor.SingleBandColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SingleBandColor. Menginisialisasi sebuah instance baru dari kelas SingleBandColor"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-Konstruktor default.
+Menginisialisasi sebuah instance baru dari kelas [`SingleBandColor`](../).
 
 ```csharp
 public SingleBandColor()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SingleBandColor](../)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

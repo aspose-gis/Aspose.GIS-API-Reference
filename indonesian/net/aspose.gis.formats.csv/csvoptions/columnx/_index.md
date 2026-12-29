@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnX
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions Properti. Mendapatkan atau menetapkan nama kolom yang berisi nilai koordinat X. Defaultnya adalahnull .
+title: "CsvOptions.ColumnX"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CsvOptions. Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat X. Defaultnya null"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.csv/csvoptions/columnx/
 ---
 ## CsvOptions.ColumnX property
 
-Mendapatkan atau menetapkan nama kolom yang berisi nilai koordinat X. Defaultnya adalah`null` .
+Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat X. Defaultnya adalah `null`.
 
 ```csharp
 public string ColumnX { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika nilai kolom adalah`null` atau`empty string` geometri Titik tidak akan dibuat.
+Jika nilai kolom adalah `null` atau `empty string`, geometri Point tidak akan dibuat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

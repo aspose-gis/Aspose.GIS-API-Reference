@@ -1,7 +1,7 @@
 ---
-title: Feature.CopyValues
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Feature metode. Menyalin nilai atribut dari fitur lain.
+title: "Feature.CopyValues"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Feature. Menyalin nilai atribut dari fitur lain"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/feature/copyvalues/
@@ -14,28 +14,28 @@ Menyalin nilai atribut dari fitur lain.
 public void CopyValues(Feature inputFeature)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| inputFeature | Feature | Fitur untuk menyalin nilai dari. |
+| inputFeature | Feature | Fitur yang akan disalin nilainya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 | ArgumentException | Atribut dengan nama ini tidak ada di lapisan ini. |
 | InvalidOperationException | Atribut tidak terkunci. |
-| InvalidOperationException | Nilai masukan adalah nol dan atribut dalam fitur ini tidak boleh nol. |
-| [GisException](../../gisexception/) | Atribut memiliki nama yang sama tetapi tipe data berbeda dalam fitur. |
+| InvalidOperationException | Nilai input null dan atribut dalam fitur ini tidak boleh null. |
+| [GisException](../../gisexception/) | Sebuah atribut memiliki nama yang sama tetapi tipe data berbeda di fitur-fitur. |
 
-### Perkataan
+## Catatan
 
 Metode ini hanya menyalin atribut dengan nama yang cocok.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../)
-* ruang nama [Aspose.Gis](../../feature/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

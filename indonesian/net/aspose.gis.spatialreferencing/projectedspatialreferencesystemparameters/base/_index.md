@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Base
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters Properti. SRS geografis dasar SRS tempat proyeksi diterapkan. Anda HARUS menyetel properti ini agar tidaknull nilai untuk membuat SRS yang valid properti ini tidak memiliki default.
+title: "ProjectedSpatialReferenceSystemParameters.Base"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ProjectedSpatialReferenceSystemParameters. SRS geografis dasar yang menjadi target proyeksi. Anda HARUS mengatur properti ini ke nilai tidak null untuk membuat SRS yang valid; properti ini tidak memiliki nilai default."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Base property
 
-SRS geografis dasar (SRS tempat proyeksi diterapkan). Anda HARUS menyetel properti ini agar tidak`null` nilai untuk membuat SRS yang valid, properti ini tidak memiliki default.
+SRS geografis dasar (SRS tempat proyeksi diterapkan). Anda HARUS mengatur properti ini ke nilai bukan `null` untuk membuat SRS yang valid, properti ini tidak memiliki nilai default.
 
 ```csharp
 public GeographicSpatialReferenceSystem Base { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

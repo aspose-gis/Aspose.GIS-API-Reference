@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem Properti. Datum yang digunakan dalam SRS ini.
+title: "VerticalSpatialReferenceSystem.VerticalDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VerticalSpatialReferenceSystem. Datum yang digunakan dalam SRS ini"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticaldatum/
@@ -14,11 +14,11 @@ Datum yang digunakan dalam SRS ini.
 public VerticalDatum VerticalDatum { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [VerticalDatum](../../verticaldatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

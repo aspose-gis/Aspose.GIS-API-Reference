@@ -1,28 +1,28 @@
 ---
-title: CurvePolygon.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon Properti. Mendapatkan jenis geometri.
+title: "CurvePolygon.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CurvePolygon property. Mendapatkan tipe geometri"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/curvepolygon/geometrytype/
 ---
 ## CurvePolygon.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

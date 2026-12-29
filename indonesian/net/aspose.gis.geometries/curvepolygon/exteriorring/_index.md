@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.ExteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon Properti. Mendapat ring luar.
+title: "CurvePolygon.ExteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CurvePolygon property. Mendapatkan cincin luar"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/curvepolygon/exteriorring/
 ---
 ## CurvePolygon.ExteriorRing property
 
-Mendapat ring luar.
+Mendapatkan cincin luar.
 
 ```csharp
 public ICurve ExteriorRing { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Cincin bagian luar.
+Nilai cincin luar.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

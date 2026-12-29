@@ -1,14 +1,14 @@
 ---
-title: Class SpatialReferenceSystemTransformation
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation kelas. Transformasi sistem referensi spasial mengubah geometri dari sistem referensi spasial sumber menjadi sistem referensi spasial target.
+title: "Kelas SpatialReferenceSystemTransformation"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation. Transformasi sistem referensi spasial mengubah geometri dari sistem referensi spasial sumber ke sistem referensi spasial target."
 type: docs
-weight: 2260
+weight: 4710
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation class
 
-Transformasi sistem referensi spasial mengubah geometri dari sistem referensi spasial sumber menjadi sistem referensi spasial target.
+Transformasi sistem referensi spasial mentransformasi geometri dari sistem referensi spasial sumber ke sistem referensi spasial target.
 
 ```csharp
 public class SpatialReferenceSystemTransformation
@@ -16,26 +16,26 @@ public class SpatialReferenceSystemTransformation
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Membuat instance baru. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Sumber sistem referensi spasial. |
+| [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Sistem referensi spasial sumber. |
 | [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Sistem referensi spasial target. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Mengubah geometri dari sistem referensi spasial sumber menjadi sistem referensi spasial target. |
+| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Mengubah geometri dari sistem referensi spasial sumber ke sistem referensi spasial target. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

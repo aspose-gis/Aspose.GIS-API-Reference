@@ -1,7 +1,7 @@
 ---
-title: XyzTilesDriver.XyzTilesDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzTilesDriver konstruktor. Konstruktor default.
+title: "XyzTilesDriver.XyzTilesDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor XyzTilesDriver. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/
@@ -14,10 +14,10 @@ Konstruktor default.
 public XyzTilesDriver()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [XyzTilesDriver](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

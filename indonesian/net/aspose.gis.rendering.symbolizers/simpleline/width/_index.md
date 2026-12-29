@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLine Properti. Menentukan lebar garis.
+title: "SimpleLine.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLine. Menentukan lebar garis"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.rendering.symbolizers/simpleline/width/
@@ -14,11 +14,11 @@ Menentukan lebar garis.
 public Measurement Width { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,32 +1,32 @@
 ---
-title: LabelingRule.CreateElseRule
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LabelingRule metode. Membuat aturan baru yang menerapkan pelabelan ke fitur setiap kali tidak cocok dengan aturan filter apa pun.
+title: "LabelingRule.CreateElseRule"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LabelingRule. Membuat aturan baru yang menerapkan pelabelan pada fitur setiap kali tidak cocok dengan aturan filter apa pun"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.labelings/labelingrule/createelserule/
 ---
 ## LabelingRule.CreateElseRule method
 
-Membuat aturan baru yang menerapkan pelabelan ke fitur setiap kali tidak cocok dengan aturan filter apa pun.
+Membuat aturan baru yang menerapkan pelabelan pada fitur setiap kali tidak cocok dengan aturan filter apa pun.
 
 ```csharp
 public static LabelingRule CreateElseRule(Labeling labeling)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| labeling | Labeling | Pelabelan untuk diterapkan. |
+| labeling | Labeling | Labeling yang akan diterapkan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Objek LabelingRule baru.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.Type
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem Properti. KembaliVertical .
+title: "VerticalSpatialReferenceSystem.Type"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VerticalSpatialReferenceSystem. Mengembalikan Vertical"
 type: docs
 weight: 70
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/type/
 ---
 ## VerticalSpatialReferenceSystem.Type property
 
-KembaliVertical .
+Mengembalikan Vertical.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

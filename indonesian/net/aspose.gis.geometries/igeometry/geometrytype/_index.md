@@ -1,28 +1,28 @@
 ---
-title: IGeometry.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry Properti. Mendapatkan jenis geometri.
+title: "IGeometry.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "IGeometry properti. Mengambil tipe geometri"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/igeometry/geometrytype/
 ---
 ## IGeometry.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

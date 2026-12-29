@@ -1,32 +1,32 @@
 ---
-title: ICurvePolygon.GetInteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICurvePolygon metode. Mendapat cincin interior dengan indeksnya.
+title: "ICurvePolygon.GetInteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode ICurvePolygon. Mengambil cincin interior berdasarkan indeksnya"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
 ---
 ## ICurvePolygon.GetInteriorRing method
 
-Mendapat cincin interior dengan indeksnya.
+Mendapatkan cincin dalam berdasarkan indeksnya.
 
 ```csharp
 public ICurve GetInteriorRing(int index)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks. |
+| indeks | Int32 | Indeks. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Cincin bagian dalam.
+Nilai cincin interior
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../icurvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

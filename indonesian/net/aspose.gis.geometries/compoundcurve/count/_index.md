@@ -1,23 +1,23 @@
 ---
-title: CompoundCurve.Count
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundCurve Properti. Mendapat jumlah kurva diICompoundCurve .
+title: "CompoundCurve.Count"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CompoundCurve properti. Mengambil jumlah kurva dalam ICompoundCurve"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/compoundcurve/count/
 ---
 ## CompoundCurve.Count property
 
-Mendapat jumlah kurva di[`ICompoundCurve`](../../icompoundcurve/) .
+Mengambil jumlah kurva dalam [`ICompoundCurve`](../../icompoundcurve/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../compoundcurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

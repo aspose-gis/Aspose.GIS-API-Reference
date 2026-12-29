@@ -1,24 +1,24 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PointGeneratorOptions Properti. Menempatkan mode di sel yang dihasilkan.
+title: "PointGeneratorOptions.Place"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PointGeneratorOptions. Mode penempatan dalam sel yang dihasilkan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geotools/pointgeneratoroptions/place/
 ---
 ## PointGeneratorOptions.Place property
 
-Menempatkan mode di sel yang dihasilkan.
+Mode penempatan dalam sel yang dihasilkan.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

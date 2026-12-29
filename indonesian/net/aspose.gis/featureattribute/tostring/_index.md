@@ -1,27 +1,27 @@
 ---
-title: FeatureAttribute.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute metode. Mengembalikan string yang mewakili objek saat ini.
+title: "FeatureAttribute.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute metode. Mengembalikan string yang mewakili objek saat ini"
 type: docs
-weight: 120
+weight: 130
 url: /id/net/aspose.gis/featureattribute/tostring/
 ---
 ## FeatureAttribute.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

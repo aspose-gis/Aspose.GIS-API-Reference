@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterRect Properti. Mendapat lebar jumlah kolom.
+title: "RasterRect.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterRect. Mendapatkan jumlah kolom lebar."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-Mendapat lebar (jumlah kolom).
+Mendapatkan lebar (jumlah kolom).
 
 ```csharp
 public int Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterRect](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterrect/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

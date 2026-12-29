@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.AsGeocentric
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeocentricSpatialReferenceSystem Properti. Kembalikan ini.
+title: "GeocentricSpatialReferenceSystem.AsGeocentric"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeocentricSpatialReferenceSystem properti. Mengembalikan ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asgeocentric/
@@ -14,10 +14,10 @@ Kembalikan ini.
 public override GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeocentricSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

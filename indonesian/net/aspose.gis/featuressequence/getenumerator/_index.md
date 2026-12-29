@@ -1,22 +1,22 @@
 ---
-title: FeaturesSequence.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "FeaturesSequence.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Mengembalikan enumerator yang mengiterasi koleksi"
 type: docs
 weight: 30
 url: /id/net/aspose.gis/featuressequence/getenumerator/
 ---
 ## FeaturesSequence.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public abstract IEnumerator<Feature> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
 ### Pengecualian
 
@@ -24,11 +24,11 @@ Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
 | --- | --- |
 | InvalidOperationException | dilemparkan jika operasi tidak didukung oleh lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Feature](../../feature/)
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

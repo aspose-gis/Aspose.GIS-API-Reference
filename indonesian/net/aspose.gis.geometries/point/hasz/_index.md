@@ -1,27 +1,27 @@
 ---
-title: Point.HasZ
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point Properti. Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
+title: "Point.HasZ"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Point. Mengambil nilai yang menunjukkan apakah instance ini memiliki koordinat Z"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/point/hasz/
 ---
 ## Point.HasZ property
 
-Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
+Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat Z.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini memiliki koordinat Z; jika tidak,`false` .
+`true` jika instance ini memiliki koordinat Z; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

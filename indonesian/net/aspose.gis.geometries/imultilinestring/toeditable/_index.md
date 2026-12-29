@@ -1,28 +1,28 @@
 ---
-title: IMultiLineString.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IMultiLineString metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "IMultiLineString.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IMultiLineString. Mendapatkan salinan yang dapat diedit dari geometry ini"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/imultilinestring/toeditable/
 ---
 ## IMultiLineString.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public MultiLineString ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [MultiLineString](../../multilinestring/)
 * interface [IMultiLineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../imultilinestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

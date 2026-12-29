@@ -1,31 +1,31 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LinearRing metode. Menentukan apakah cincin memiliki putaran searah jarum jam.
+title: "LinearRing.IsClockwise"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LinearRing. Menentukan apakah cincin memiliki arah searah jarum jam"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Menentukan apakah cincin memiliki putaran searah jarum jam.
+Menentukan apakah cincin memiliki arah berputar searah jarum jam.
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika searah jarum jam; jika tidak`false`.
+`true` jika searah jarum jam; jika tidak `false`.
 
-### Perkataan
+## Catatan
 
-Jika cincin linier tidak valid (misalnya berpotongan sendiri), maka hasil fungsi tidak terdefinisi.
+Jika linear ring tidak valid (misalnya ia berpotongan dengan dirinya sendiri), maka hasil fungsi tidak terdefinisi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [LinearRing](../)
-* ruang nama [Aspose.Gis.Geometries](../../linearring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

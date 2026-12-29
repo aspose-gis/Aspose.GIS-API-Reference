@@ -1,9 +1,9 @@
 ---
-title: Class PrecisionModel
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.PrecisionModel kelas. PrecisionModel menentukan sejumlah digit signifikan dalam sebuah koordinat.
+title: "Kelas PrecisionModel"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.PrecisionModel. PrecisionModel menentukan sejumlah digit signifikan dalam sebuah koordinat"
 type: docs
-weight: 1310
+weight: 3700
 url: /id/net/aspose.gis/precisionmodel/
 ---
 ## PrecisionModel class
@@ -16,34 +16,34 @@ public abstract class PrecisionModel : IEquatable<PrecisionModel>
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Exact](../../aspose.gis/precisionmodel/exact/) { get; } | Mengembalikan model presisi tepat. Menurut model presisi tepat, semua digit dalam nilai ganda adalah signifikan. |
-| [IsExact](../../aspose.gis/precisionmodel/isexact/) { get; } | Mendapat nilai yang menunjukkan apakah model presisi ini tepat. |
-| [IsRounding](../../aspose.gis/precisionmodel/isrounding/) { get; } | Mendapat nilai yang menunjukkan apakah model presisi ini membulat. |
-| abstract [SignificantDigits](../../aspose.gis/precisionmodel/significantdigits/) { get; } | Mendapat sejumlah digit signifikan dalam model presisi jika dibulatkan. |
+| static [Exact](../../aspose.gis/precisionmodel/exact/) { get; } | Mengembalikan model presisi eksak. Menurut model presisi eksak, semua digit dalam nilai double adalah signifikan. |
+| [IsExact](../../aspose.gis/precisionmodel/isexact/) { get; } | Mendapatkan nilai yang menunjukkan apakah model presisi ini eksak. |
+| [IsRounding](../../aspose.gis/precisionmodel/isrounding/) { get; } | Mendapatkan nilai yang menunjukkan apakah model presisi ini melakukan pembulatan. |
+| abstract [SignificantDigits](../../aspose.gis/precisionmodel/significantdigits/) { get; } | Mendapatkan jumlah digit signifikan dalam model presisi jika model tersebut melakukan pembulatan. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | Mengembalikan model presisi pembulatan. Menurut model presisi pembulatan hanya sejumlah digit yang signifikan. |
+| static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | Mengembalikan model presisi pembulatan. Menurut model presisi pembulatan, hanya sejumlah terbatas digit yang signifikan. |
 | override [Equals](../../aspose.gis/precisionmodel/equals/#equals_1)(object) | Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama. |
 | [Equals](../../aspose.gis/precisionmodel/equals/#equals)(PrecisionModel) | Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama. |
 | override [GetHashCode](../../aspose.gis/precisionmodel/gethashcode/)() | Berfungsi sebagai fungsi hash default. |
-| [operator ==](../../aspose.gis/precisionmodel/op_equality/) | Menerapkan operator ==. |
-| [operator !=](../../aspose.gis/precisionmodel/op_inequality/) | Menerapkan operator !=. |
+| [operator ==](../../aspose.gis/precisionmodel/op_equality/) | Mengimplementasikan operator ==. |
+| [operator !=](../../aspose.gis/precisionmodel/op_inequality/) | Mengimplementasikan operator !=. |
 
-### Perkataan
+## Catatan
 
-Ada dua jenis PrecisionModel:  Akurat`PrecisionModel` (semua digit signifikan); Bulat`PrecisionModel` (beberapa angka signifikan). A`PrecisionModel` dapat diatur ke[`VectorLayer`](../vectorlayer/) melalui[`DriverOptions`](../driveroptions/) untuk membulatkan koordinat saat menulis atau membaca geometri.
+Ada dua tipe PrecisionModel: Eksak `PrecisionModel` (semua digit signifikan); Dibulatkan `PrecisionModel` (sejumlah digit signifikan). Sebuah `PrecisionModel` dapat diatur ke [`VectorLayer`](../vectorlayer/) melalui [`DriverOptions`](../driveroptions/) untuk membulatkan koordinat saat menulis atau membaca geometri.
 
-### Lihat juga
+### Lihat Juga
 
 * property [XYPrecisionModel](../driveroptions/xyprecisionmodel/)
 * property [ZPrecisionModel](../driveroptions/zprecisionmodel/)
 * property [MPrecisionModel](../driveroptions/mprecisionmodel/)
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

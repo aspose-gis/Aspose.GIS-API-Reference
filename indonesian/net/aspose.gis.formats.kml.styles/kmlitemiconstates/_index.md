@@ -1,14 +1,14 @@
 ---
-title: Enum KmlItemIconStates
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates enum. Menentukan status kmlNetworkLink atau kmlFolder saat ini.
+title: "Enum KmlItemIconStates"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates. Menentukan status saat ini dari kmlNetworkLink atau kmlFolder"
 type: docs
-weight: 510
+weight: 2150
 url: /id/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 ---
 ## KmlItemIconStates enumeration
 
-Menentukan status kml:NetworkLink atau kml:Folder saat ini.
+Menentukan status terkini dari kml:NetworkLink atau kml:Folder.
 
 ```csharp
 public enum KmlItemIconStates
@@ -16,19 +16,19 @@ public enum KmlItemIconStates
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| None | `0` | Tidak terdefinisi (tidak ada). |
-| Open | `1` | Folder terbuka. |
+| None | `0` | Tidak terdefinisi (none). |
+| Open | `1` | Buka folder. |
 | Closed | `2` | Folder tertutup. |
-| Error | `3` | Kesalahan saat mengambil. |
-| Fetching0 | `4` | Ambil status 0. |
+| Error | `3` | Kesalahan dalam pengambilan. |
+| Fetching0 | `4` | Status pengambilan 0. |
 | Fetching1 | `5` | Ambil status 1. |
 | Fetching2 | `6` | Ambil status 2. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

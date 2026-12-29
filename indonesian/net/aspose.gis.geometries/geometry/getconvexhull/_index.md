@@ -1,28 +1,28 @@
 ---
-title: Geometry.GetConvexHull
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menghitung convex hull dari geometri ini.
+title: "Geometry.GetConvexHull"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menghitung convex hull dari geometri ini"
 type: docs
 weight: 230
 url: /id/net/aspose.gis.geometries/geometry/getconvexhull/
 ---
 ## Geometry.GetConvexHull method
 
-Menghitung convex hull dari geometri ini.
+Menghitung convex hull geometri ini.
 
 ```csharp
 public IGeometry GetConvexHull()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang merepresentasikan lambung cembung dari geometri ini. Jika geometri ini tidak memiliki titik maka hasilnya adalah[`Null`](../null/) . Jika geometri ini hanya memiliki satu titik maka hasilnya adalah titik ini. Jika geometri ini hanya memiliki dua titik maka hasilnya adalah[`ILineString`](../../ilinestring/) dengan titik-titik. Jika geometri ini memiliki tiga titik atau lebih maka hasilnya adalah[`ILinearRing`](../../ilinearring/) yang mewakili lambung cembung di sekitar semua titik geometri.
+Geometri yang mewakili convex hull dari geometri ini. Jika geometri ini tidak memiliki titik maka hasilnya adalah [`Null`](../null/). Jika geometri ini hanya memiliki satu titik maka hasilnya adalah titik tersebut. Jika geometri ini hanya memiliki dua titik maka hasilnya adalah [`ILineString`](../../ilinestring/) dengan titik-titik tersebut. Jika geometri ini memiliki tiga titik atau lebih maka hasilnya adalah [`ILinearRing`](../../ilinearring/) yang mewakili convex hull di sekitar semua titik geometri.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

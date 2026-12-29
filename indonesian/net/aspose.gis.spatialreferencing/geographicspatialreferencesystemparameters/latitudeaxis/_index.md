@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LatitudeAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicSpatialReferenceSystemParameters Properti. Sumbu yang menggambarkan garis lintang. Defaultnya adalah sumbu dengan arah utara.
+title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeographicSpatialReferenceSystemParameters. Sumbu yang menggambarkan lintang. Defaultnya sumbu dengan arah utara"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LatitudeAxis property
 
-Sumbu yang menggambarkan garis lintang. Defaultnya adalah sumbu dengan arah utara.
+Sumbu yang menggambarkan lintang. Defaultnya adalah sumbu dengan arah utara.
 
 ```csharp
 public Axis LatitudeAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis LatitudeAxis { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Dilempar dari setter jika arah sumbu tidakNorth atauSouth . |
+| ArgumentException | Dilempar dari setter jika arah sumbu bukan Utara atau Selatan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

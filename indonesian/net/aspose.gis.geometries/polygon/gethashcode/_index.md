@@ -1,7 +1,7 @@
 ---
-title: Polygon.GetHashCode
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Berfungsi sebagai fungsi hash default.
+title: "Polygon.GetHashCode"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Polygon. Berfungsi sebagai fungsi hash default"
 type: docs
 weight: 120
 url: /id/net/aspose.gis.geometries/polygon/gethashcode/
@@ -14,14 +14,14 @@ Berfungsi sebagai fungsi hash default.
 public override int GetHashCode()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Kode hash untuk objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

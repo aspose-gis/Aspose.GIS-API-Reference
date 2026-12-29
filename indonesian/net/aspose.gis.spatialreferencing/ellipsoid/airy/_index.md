@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Airy
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Ellipsoid Properti. Ellipsoid lapang.
+title: "Ellipsoid.Airy"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Ellipsoid. Ellipsoid Airy"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/ellipsoid/airy/
 ---
 ## Ellipsoid.Airy property
 
-Ellipsoid lapang.
+Ellipsoid Airy.
 
 ```csharp
 public static Ellipsoid Airy { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Ellipsoid](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

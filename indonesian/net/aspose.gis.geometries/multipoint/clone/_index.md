@@ -1,28 +1,28 @@
 ---
-title: MultiPoint.Clone
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiPoint metode. Menggandakan instance ini.
+title: "MultiPoint.Clone"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MultiPoint. Mengkloning instance ini"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/multipoint/clone/
 ---
 ## MultiPoint.Clone method
 
-Menggandakan instance ini.
+Mengkloning instance ini.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Klon dari instance ini
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../../geometry/)
 * class [MultiPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../multipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

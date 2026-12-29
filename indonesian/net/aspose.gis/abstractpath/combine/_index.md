@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Combine
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Gabungkan iniAbstractPath dengan komponen jalur yang ditentukan.
+title: "AbstractPath.Combine"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Menggabungkan AbstractPath ini dengan komponen jalur yang ditentukan"
 type: docs
 weight: 50
 url: /id/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-Gabungkan ini[`AbstractPath`](../) dengan komponen jalur yang ditentukan.
+Menggabungkan [`AbstractPath`](../) ini dengan komponen jalur yang ditentukan.
 
 ```csharp
 public virtual AbstractPath Combine(string location)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| location | String | Komponen jalur untuk ditambahkan ke ini[`AbstractPath`](../). |
+| location | String | Komponen jalur untuk ditambahkan ke [`AbstractPath`](../) ini. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Baru[`AbstractPath`](../) menunjuk ke a[`Location`](../location/) yang merupakan kombinasi dari lokasi ini[`AbstractPath`](../)and argumennya.
+Sebuah [`AbstractPath`](../) baru yang menunjuk ke sebuah [`Location`](../location/) yang merupakan kombinasi lokasi dari [`AbstractPath`](../) ini dan argumen.
 
-### Perkataan
+## Catatan
 
-Biasanya metode ini tidak boleh diganti oleh pewaris. Implementasi default menggabungkan ini[`Location`](../location/) dengan argumen dan memanggil[`WithLocation`](../withlocation/) Metode dengan string gabungan sebagai argumen. Hasil kombinasi ditentukan dengan cara berikut:  Jika argumen dimulai dengan[`Separator`](../separator/), hasil kombinasi sama dengan argumen; Jika tidak, jika[`Location`](../location/) berakhir dengan[`Separator`](../separator/) , hasil kombinasinya sama dengan` +`; Jika tidak, hasilnya sama dengan` + +`
+Biasanya metode ini tidak boleh dioverride oleh subclass. Implementasi default menggabungkan [`Location`](../location/) ini dengan argumen dan memanggil metode [`WithLocation`](../withlocation/) dengan string yang digabungkan sebagai argumen. Hasil kombinasi didefinisikan sebagai berikut: Jika argumen dimulai dengan [`Separator`](../separator/), hasil kombinasi sama dengan argumen; Jika tidak, jika [`Location`](../location/) diakhiri dengan [`Separator`](../separator/), hasil kombinasi sama dengan ` + `; Jika tidak, hasilnya sama dengan ` + + `
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

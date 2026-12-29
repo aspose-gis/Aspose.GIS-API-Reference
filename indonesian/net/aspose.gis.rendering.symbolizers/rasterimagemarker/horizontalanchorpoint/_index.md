@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.HorizontalAnchorPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterImageMarker Properti. menentukan sisi mana dari bentuk penanda yang akan disejajarkan secara horizontal dengan lokasi titik.
+title: "RasterImageMarker.HorizontalAnchorPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterImageMarker. menentukan sisi mana dari bentuk penanda yang akan disejajarkan secara horizontal dengan lokasi titik."
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/
@@ -14,11 +14,11 @@ menentukan sisi mana dari bentuk penanda yang akan disejajarkan secara horizonta
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [RasterImageMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

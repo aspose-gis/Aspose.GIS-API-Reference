@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnZ
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions Properti. Mendapatkan atau menetapkan nama kolom yang berisi nilai koordinat Z. Defaultnya adalahnull .
+title: "CsvOptions.ColumnZ"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CsvOptions. Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat Z. Defaultnya null"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.formats.csv/csvoptions/columnz/
 ---
 ## CsvOptions.ColumnZ property
 
-Mendapatkan atau menetapkan nama kolom yang berisi nilai koordinat Z. Defaultnya adalah`null` .
+Mendapatkan atau mengatur nama kolom yang berisi nilai koordinat Z. Defaultnya adalah `null`.
 
 ```csharp
 public string ColumnZ { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Jika nilai kolom adalah`null` atau`empty string` itu akan dikeluarkan dari geometri.
+Jika nilai kolom adalah `null` atau `empty string` maka akan dikecualikan dari geometri.
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

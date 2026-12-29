@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Y
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterRect Properti. Mendapat baris awal koordinat y.
+title: "RasterRect.Y"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterRect. Mendapatkan koordinat y baris awal."
 type: docs
 weight: 50
 url: /id/net/aspose.gis.raster/rasterrect/y/
 ---
 ## RasterRect.Y property
 
-Mendapat baris awal (koordinat y).
+Mendapatkan baris awal (koordinat y).
 
 ```csharp
 public int Y { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterRect](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterrect/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

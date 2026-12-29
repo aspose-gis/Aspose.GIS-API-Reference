@@ -1,63 +1,63 @@
 ---
-title: IGeometry.AsBinary
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menerjemahkan geometri ini ke representasi Biner Terkenalnya.
+title: "IGeometry.AsBinary"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Mentranslasikan geometri ini ke representasi WellKnown Binary-nya"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.geometries/igeometry/asbinary/
 ---
 ## AsBinary() {#asbinary}
 
-Menerjemahkan geometri ini ke representasi Biner Terkenalnya.
+Menerjemahkan geometri ini ke representasi Well-Known Binary-nya.
 
 ```csharp
 public byte[] AsBinary()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Representasi Biner Terkenal dari geometri ini.
+Representasi Well-Known Binary dari geometry ini.
 
-### Perkataan
+## Catatan
 
-Keluaran dari metode ini adalahIso varian WKB.
+Output dari metode ini berada dalam varian Iso WKB.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsBinary(WkbVariant) {#asbinary_1}
 
-Menerjemahkan geometri ini ke representasi Biner Terkenalnya.
+Menerjemahkan geometri ini ke representasi Well-Known Binary-nya.
 
 ```csharp
 public byte[] AsBinary(WkbVariant variant)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| variant | WkbVariant | Varian Biner Terkenal untuk digunakan. |
+| varian | WkbVariant | Varian Well-Known Binary yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Representasi Biner Terkenal dari geometri ini.
+Representasi Well-Known Binary dari geometry ini.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotSupportedException | Geometri tidak dapat direpresentasikan dalam varian WKB yang diminta. Saat ini terjadi ketika [`HasCurveGeometry`](../hascurvegeometry/) geometri adalah`true` dan varian WKB adalah SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* tidak valid[`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | Geometry tidak dapat direpresentasikan dalam varian WKB yang diminta. Saat ini hal ini terjadi ketika [`HasCurveGeometry`](../hascurvegeometry/) dari geometry bernilai `true` dan varian WKB adalah SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *varian* tidak valid untuk [`WkbVariant`](../../wkbvariant/). |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [WkbVariant](../../wkbvariant/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Mendapat atau menetapkan string yang digunakan untuk memisahkan komponen atribut bersarang. Standarnya adalah _.
+title: "GeoJsonOptions.NestedPropertiesSeparator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeoJsonOptions. Mendapatkan atau mengatur string yang digunakan untuk memisahkan komponen atribut bersarang. Default adalah _"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/nestedpropertiesseparator/
 ---
 ## GeoJsonOptions.NestedPropertiesSeparator property
 
-Mendapat atau menetapkan string yang digunakan untuk memisahkan komponen atribut bersarang. Standarnya adalah "_".
+Mendapatkan atau mengatur string yang digunakan untuk memisahkan komponen atribut bersarang. Nilai default adalah "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
 Ini adalah opsi membaca - tidak memengaruhi penulisan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

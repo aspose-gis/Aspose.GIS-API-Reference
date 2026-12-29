@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling Properti. Gaya untuk diterapkan ke teks.
+title: "SimpleLabeling.FontStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLabeling. Gaya yang diterapkan pada teks"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
 ---
 ## SimpleLabeling.FontStyle property
 
-Gaya untuk diterapkan ke teks.
+Gaya yang diterapkan pada teks.
 
 ```csharp
 public FontStyle FontStyle { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

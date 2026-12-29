@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicSpatialReferenceSystemParameters Properti. Urutan sumbu. Default keLongitudeLatitude .
+title: "GeographicSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeographicSpatialReferenceSystemParameters. Urutan sumbu. Defaultnya LongitudeLatitude"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/
 ---
 ## GeographicSpatialReferenceSystemParameters.AxisesOrder property
 
-Urutan sumbu. Default keLongitudeLatitude .
+Urutan sumbu. Defaultnya adalah LongitudeLatitude.
 
 ```csharp
 public GeographicAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public GeographicAxisesOrder AxisesOrder { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Dilemparkan ke dalam setter saat argumen bukan anggota enum yang valid. |
+| ArgumentException | Dilempar di setter ketika argumen bukan anggota enum yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeographicAxisesOrder](../../geographicaxisesorder/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

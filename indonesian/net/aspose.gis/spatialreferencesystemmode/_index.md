@@ -1,14 +1,14 @@
 ---
-title: Enum SpatialReferenceSystemMode
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.SpatialReferenceSystemMode enum. Menentukan mode penulisan Sistem Referensi Spasial SRS di database jika itu adalah SRS yang tidak diketahui.
+title: "Enum SpatialReferenceSystemMode"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.SpatialReferenceSystemMode enum. Menentukan mode penulisan Sistem Referensi Spasial (SRS) dalam basis data jika itu adalah SRS yang tidak dikenal"
 type: docs
-weight: 2020
+weight: 4470
 url: /id/net/aspose.gis/spatialreferencesystemmode/
 ---
 ## SpatialReferenceSystemMode enumeration
 
-Menentukan mode penulisan Sistem Referensi Spasial (SRS) di database jika itu adalah SRS yang tidak diketahui.
+Menentukan mode penulisan Spatial Reference System (SRS) dalam basis data jika SRS tidak dikenal.
 
 ```csharp
 public enum SpatialReferenceSystemMode
@@ -16,15 +16,15 @@ public enum SpatialReferenceSystemMode
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
-| ThrowException | `0` | Lemparkan pengecualian jika itu adalah SRS yang tidak dikenal untuk database. |
-| WriteInSystemTable | `1` | Tulis info SRS di tabel sistem jika itu adalah SRS yang tidak dikenal untuk database. |
-| SetupToZero | `2` | Siapkan SRID geometri ke 'nol' jika itu adalah SRS yang tidak diketahui untuk database. |
+| ThrowException | `0` | Lemparkan pengecualian jika SRS tidak dikenal untuk basis data. |
+| WriteInSystemTable | `1` | Tuliskan informasi SRS di tabel sistem jika SRS tidak dikenal untuk basis data. |
+| SetupToZero | `2` | Atur SRID dari sebuah geometri menjadi 'zero' jika SRS tidak dikenal untuk basis data. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

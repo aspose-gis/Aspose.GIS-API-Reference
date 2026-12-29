@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLine konstruktor. Membuat instance baru.
+title: "SimpleLine.SimpleLine"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor SimpleLine. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
@@ -14,36 +14,36 @@ Membuat instance baru.
 public SimpleLine()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Menginisialisasi instance baru dari[`SimpleLine`](../) kelas.
+Menginisialisasi instance baru dari kelas [`SimpleLine`](../).
 
 ```csharp
 public SimpleLine(SimpleLine other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SimpleLine | Yang lain[`SimpleLine`](../) untuk menyalin data dari. |
+| other | SimpleLine | Yang lain [`SimpleLine`](../) untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

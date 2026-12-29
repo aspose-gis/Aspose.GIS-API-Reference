@@ -1,35 +1,35 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon metode. Menambahkan cincin interior.
+title: "Polygon.AddInteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon metode. Menambahkan cincin interior"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.geometries/polygon/addinteriorring/
 ---
 ## Polygon.AddInteriorRing method
 
-Menambahkan cincin interior.
+Menambahkan cincin dalam.
 
 ```csharp
 public void AddInteriorRing(ILinearRing ring)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| ring | ILinearRing | Cincin untuk ditambahkan. |
+| cincin | ILinearRing | Cincin yang akan ditambahkan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak `null` dan tidak sama satu sama lain. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,78 +1,78 @@
 ---
-title: Polygon.Polygon
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Polygon konstruktor. Menginisialisasi instance baru dariPolygon kelas.
+title: "Polygon.Polygon"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Polygon konstruktor. Menginisialisasi sebuah instance baru dari kelas Polygon"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-Menginisialisasi instance baru dari[`Polygon`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`Polygon`](../).
 
 ```csharp
 public Polygon()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Polygon`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`Polygon`](../).
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| exteriorRing | ILinearRing | Cincin bagian luar. |
+| exteriorRing | ILinearRing | Cincin luar. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Polygon`](../) kelas.
+Menginisialisasi sebuah instance baru dari kelas [`Polygon`](../).
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| exteriorRing | ILinearRing | Cincin bagian luar. |
+| exteriorRing | ILinearRing | Cincin luar. |
 | interiorRings | IEnumerable`1 | Cincin interior. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../polygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

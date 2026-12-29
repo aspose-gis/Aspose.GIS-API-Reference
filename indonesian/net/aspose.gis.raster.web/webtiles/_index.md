@@ -1,14 +1,14 @@
 ---
-title: Class WebTiles
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.Web.WebTiles kelas. Menyediakan akses ke petak web.
+title: "Kelas WebTiles"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Raster.Web.WebTiles. Menyediakan akses ke ubin web"
 type: docs
-weight: 1450
+weight: 3890
 url: /id/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-Menyediakan akses ke petak web.
+Menyediakan akses ke ubin web.
 
 ```csharp
 public abstract class WebTiles : IDisposable
@@ -16,13 +16,13 @@ public abstract class WebTiles : IDisposable
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, merilis, atau mengatur ulang sumber daya yang tidak dikelola. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Melakukan tugas yang ditentukan aplikasi terkait dengan membebaskan, melepaskan, atau mengatur ulang sumber daya yang tidak dikelola. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

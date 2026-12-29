@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Lock
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection metode. Mengunci koleksi atribut ini untuk mencegah modifikasi lebih lanjut.
+title: "FeatureAttributeCollection.Lock"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeatureAttributeCollection. Mengunci koleksi atribut ini untuk mencegah modifikasi lebih lanjut"
 type: docs
 weight: 80
 url: /id/net/aspose.gis/featureattributecollection/lock/
@@ -14,10 +14,10 @@ Mengunci koleksi atribut ini untuk mencegah modifikasi lebih lanjut.
 public void Lock()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

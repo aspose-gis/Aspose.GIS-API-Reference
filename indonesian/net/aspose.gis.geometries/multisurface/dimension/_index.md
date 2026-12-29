@@ -1,24 +1,24 @@
 ---
-title: MultiSurface.Dimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiSurface Properti. Mendapat dimensi topologi iniGeometry .
+title: "MultiSurface.Dimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MultiSurface. Mendapatkan dimensi topologis dari Geometry ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/multisurface/dimension/
 ---
 ## MultiSurface.Dimension property
 
-Mendapat dimensi topologi ini[`Geometry`](../../geometry/) .
+Mendapatkan dimensi topologis dari [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiSurface](../)
-* ruang nama [Aspose.Gis.Geometries](../../multisurface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

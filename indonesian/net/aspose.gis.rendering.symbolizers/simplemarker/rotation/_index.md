@@ -1,23 +1,23 @@
 ---
-title: SimpleMarker.Rotation
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan rotasi simbol tentang titik pusatnya dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam nilai negatif menunjukkan rotasi berlawanan arah jarum jam.
+title: "SimpleMarker.Rotation"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan rotasi simbol sekitar titik pusatnya dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam, nilai negatif menunjukkan rotasi berlawanan arah jarum jam"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/rotation/
 ---
 ## SimpleMarker.Rotation property
 
-Menentukan rotasi simbol tentang titik pusatnya, dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam, nilai negatif menunjukkan rotasi berlawanan arah jarum jam.
+Menentukan rotasi simbol sekitar titik pusatnya, dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam, nilai negatif menunjukkan rotasi berlawanan arah jarum jam.
 
 ```csharp
 public double Rotation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

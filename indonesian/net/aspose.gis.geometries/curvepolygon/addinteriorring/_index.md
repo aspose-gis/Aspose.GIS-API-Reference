@@ -1,35 +1,35 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CurvePolygon metode. Menambahkan cincin interior.
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CurvePolygon. Menambahkan cincin interior"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.geometries/curvepolygon/addinteriorring/
 ---
 ## CurvePolygon.AddInteriorRing method
 
-Menambahkan cincin interior.
+Menambahkan cincin dalam.
 
 ```csharp
 public void AddInteriorRing(ICurve ring)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| ring | ICurve | Cincin untuk ditambahkan. |
+| cincin | ICurve | Cincin yang akan ditambahkan. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak `null` dan tidak sama satu sama lain. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../curvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

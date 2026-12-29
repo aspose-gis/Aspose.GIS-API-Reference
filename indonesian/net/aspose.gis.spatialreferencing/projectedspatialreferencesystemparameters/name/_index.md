@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters Properti. Nama SRS yang diproyeksikan. Standarnya adalah Tanpa Nama.
+title: "ProjectedSpatialReferenceSystemParameters.Name"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ProjectedSpatialReferenceSystemParameters. Nama SRS terproyeksi. Default adalah Unnamed."
 type: docs
 weight: 50
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Name property
 
-Nama SRS yang diproyeksikan. Standarnya adalah "Tanpa Nama".
+Nama SRS terproyeksi. Default adalah "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

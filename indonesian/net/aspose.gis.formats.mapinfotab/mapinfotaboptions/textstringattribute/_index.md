@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabOptions.TextStringAttribute
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapInfoTabOptions Properti. Menentukan nama atribut yang mewakili teks objek grafis Teks.
+title: "MapInfoTabOptions.TextStringAttribute"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MapInfoTabOptions. Menentukan nama atribut yang mewakili teks dari objek grafis Text"
 type: docs
-weight: 30
+weight: 40
 url: /id/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/textstringattribute/
 ---
 ## MapInfoTabOptions.TextStringAttribute property
 
-Menentukan nama atribut yang mewakili teks objek grafis 'Teks'.
+Menentukan nama atribut yang mewakili teks dari objek grafis 'Text'.
 
 ```csharp
 public string TextStringAttribute { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Format Tab MapInfo menentukan objek grafis bertipe 'Teks'. Objek grafis 'Teks' mewakili label pada peta. Kami mengekspor objek grafis 'Teks' sebagai a[`Feature`](../../../aspose.gis/feature/) dengan[`Polygon`](../../../aspose.gis.geometries/polygon/) geometri yang membatasi label. Teks label diekspor sebagai[`FeatureAttribute`](../../../aspose.gis/featureattribute/) . Properti ini menentukan nama atribut yang digunakan untuk mengekspor teks label. Nilai defaultnya adalah`"string teks"` .
+Format MapInfo Tab menentukan objek grafis tipe 'Text'. Objek grafis 'Text' mewakili label pada peta. Kami mengekspor objek grafis 'Text' sebagai [`Feature`](../../../aspose.gis/feature/) dengan geometri [`Polygon`](../../../aspose.gis.geometries/polygon/) yang membatasi label. Teks label diekspor sebagai [`FeatureAttribute`](../../../aspose.gis/featureattribute/). Properti ini menentukan nama atribut yang digunakan untuk mengekspor teks label. Nilai default adalah \"textstring\".
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapInfoTabOptions](../)
-* ruang nama [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

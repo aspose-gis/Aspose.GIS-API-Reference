@@ -1,7 +1,7 @@
 ---
-title: XyzTiles.GetTile
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzTiles metode. Memuat ubin yang ditentukan.
+title: "XyzTiles.GetTile"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode XyzTiles. Memuat ubin yang ditentukan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.xyztile/xyztiles/gettile/
@@ -14,21 +14,21 @@ Memuat ubin yang ditentukan.
 public WebTile GetTile(int zoom, int x, int y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| zoom | Int32 | Tingkat zoom untuk memuat ubin. Tingkat pembesaran tertinggi adalah 0. Sebagian besar penyedia petak memiliki sekitar 22 tingkat pembesaran maksimum. |
-| x | Int32 | X-kolom ubin. |
-| y | Int32 | Sebuah y-baris ubin. |
+| zoom | Int32 | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Kebanyakan penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
+| x | Int32 | Sebuah kolom-x dari ubin. |
+| y | Int32 | Sebuah baris-y dari ubin. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Ubin web.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WebTile](../../../aspose.gis.raster.web/webtile/)
 * class [XyzTiles](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

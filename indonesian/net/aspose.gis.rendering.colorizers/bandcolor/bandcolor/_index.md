@@ -1,23 +1,23 @@
 ---
-title: BandColor.BandColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BandColor konstruktor. Konstruktor default.
+title: "BandColor.BandColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor BandColor. Menginisialisasi sebuah instance baru dari kelas BandColor"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.colorizers/bandcolor/bandcolor/
 ---
 ## BandColor constructor
 
-Konstruktor default.
+Menginisialisasi sebuah instance baru dari kelas [`BandColor`](../).
 
 ```csharp
 public BandColor()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BandColor](../)
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

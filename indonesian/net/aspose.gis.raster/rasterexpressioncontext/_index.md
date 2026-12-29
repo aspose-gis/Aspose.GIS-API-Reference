@@ -1,14 +1,14 @@
 ---
-title: Struct RasterExpressionContext
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster.RasterExpressionContext struct. Kelas ini menjelaskan konteks nilai ketika membaca raster sebuah band.
+title: "Struktur RasterExpressionContext"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Struktur Aspose.Gis.Raster.RasterExpressionContext. Kelas ini menggambarkan konteks nilai saat membaca pita raster"
 type: docs
-weight: 1380
+weight: 3820
 url: /id/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
 
-Kelas ini menjelaskan konteks nilai ketika membaca raster sebuah band.
+Kelas ini menjelaskan konteks nilai saat membaca band raster.
 
 ```csharp
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
@@ -16,29 +16,29 @@ public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Buat instance dari`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Buat sebuah instance dari `RasterExpressionContext` |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Mendapat atau menetapkan nilai kolom (koordinat x). Penomoran dimulai dari 0. |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Mendapat atau menetapkan nilai baris (koordinat y). Penomoran dimulai dari 0. |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Mendapatkan atau mengatur nilai kolom (koordinat x). Penomoran dimulai dari 0. |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Mendapatkan atau mengatur nilai baris (koordinat y). Penomoran dimulai dari 0. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Menunjukkan apakah instance ini dan objek tertentu sama. |
+| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Menunjukkan apakah instance ini dan objek yang ditentukan sama. |
 | [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Menunjukkan apakah objek saat ini sama dengan objek lain dari tipe yang sama. |
 | override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Mengembalikan kode hash untuk instance ini. |
-| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Mengembalikan nama jenis yang sepenuhnya memenuhi syarat dari instance ini. |
+| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Mengembalikan nama tipe yang sepenuhnya memenuhi syarat untuk instance ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

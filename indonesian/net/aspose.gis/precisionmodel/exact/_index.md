@@ -1,23 +1,23 @@
 ---
-title: PrecisionModel.Exact
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PrecisionModel Properti. Mengembalikan model presisi tepat. Menurut model presisi tepat semua digit dalam nilai ganda adalah signifikan.
+title: "PrecisionModel.Exact"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PrecisionModel. Mengembalikan model presisi yang tepat. Menurut model presisi yang tepat semua digit dalam nilai double bersifat signifikan"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/precisionmodel/exact/
 ---
 ## PrecisionModel.Exact property
 
-Mengembalikan model presisi tepat. Menurut model presisi tepat, semua digit dalam nilai ganda adalah signifikan.
+Mengembalikan model presisi eksak. Menurut model presisi eksak, semua digit dalam nilai double adalah signifikan.
 
 ```csharp
 public static PrecisionModel Exact { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrecisionModel](../)
-* ruang nama [Aspose.Gis](../../precisionmodel/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

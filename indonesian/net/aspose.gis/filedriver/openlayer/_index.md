@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileDriver metode. Membuka lapisan untuk dibaca.
+title: "FileDriver.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FileDriver. Membuka lapisan untuk membaca."
 type: docs
 weight: 90
 url: /id/net/aspose.gis/filedriver/openlayer/
@@ -14,29 +14,29 @@ Membuka lapisan untuk dibaca.
 public VectorLayer OpenLayer(string path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
+| jalur | String | Jalur ke file. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../vectorlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan vektor (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan vektor (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,30 +48,30 @@ Membuka lapisan untuk dibaca.
 public VectorLayer OpenLayer(AbstractPath path)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
+| jalur | AbstractPath | Jalur ke file. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../vectorlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan vektor (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan vektor (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,32 +83,32 @@ Membuka lapisan untuk dibaca.
 public VectorLayer OpenLayer(string path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../vectorlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan vektor (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan vektor (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,32 +120,32 @@ Membuka lapisan untuk dibaca.
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../vectorlayer/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
-| NotSupportedException | Pengemudi tidak dapat membuka lapisan vektor (lihat[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Driver tidak dapat membuka lapisan vektor (lihat [`CanOpenLayers`](../canopenlayers/)). |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

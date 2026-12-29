@@ -1,14 +1,14 @@
 ---
-title: Map.Height
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Map Properti. Ketinggian visual peta.
+title: "Map.Height"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Map. Tinggi visual peta"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.rendering/map/height/
 ---
 ## Map.Height property
 
-Ketinggian visual peta.
+Tinggi visual peta.
 
 ```csharp
 public Measurement Height { get; set; }
@@ -18,14 +18,14 @@ public Measurement Height { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) dari nilai adalahMapUnits atauMetersOnEarth . |
-| ArgumentOutOfRangeException | Nilai negatif atau nol. |
+| ArgumentException | [`Unit`](../../measurement/unit/) nilai adalah MapUnits atau MetersOnEarth. |
+| ArgumentOutOfRangeException | Nilai bernilai negatif atau nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* ruang nama [Aspose.Gis.Rendering](../../map/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: JoinOptions konstruktor. Buat instance baru.
+title: "JoinOptions.JoinOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor JoinOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
 ---
 ## JoinOptions constructor
 
-Buat instance baru.
+Buat sebuah instance baru.
 
 ```csharp
 public JoinOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [JoinOptions](../)
-* ruang nama [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

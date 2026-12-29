@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.CloseLinearRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DriverOptions Properti. Menentukan apakah menutup yang tidak tertutupLinearRing dalam setiap geometri. Default kefalse .
+title: "DriverOptions.CloseLinearRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DriverOptions. Menentukan apakah menutup LinearRing yang tidak tertutup dalam setiap geometri. Defaultnya false."
 type: docs
 weight: 10
 url: /id/net/aspose.gis/driveroptions/closelinearring/
 ---
 ## DriverOptions.CloseLinearRing property
 
-Menentukan apakah menutup yang tidak tertutupLinearRing dalam setiap geometri. Default ke`false` .
+Menentukan apakah menutup LinearRing yang tidak tertutup dalam setiap geometri. Nilai default `false`.
 
 ```csharp
 public bool CloseLinearRing { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuka - tidak memengaruhi pembuatan.
+Ini adalah opsi pembukaan - tidak memengaruhi pembuatan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [DriverOptions](../)
-* ruang nama [Aspose.Gis](../../driveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: Geometry.RoundZ
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Membulatkan koordinat Z ke sejumlah digit pecahan yang ditentukan.
+title: "Geometry.RoundZ"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Membulatkan koordinat Z ke jumlah digit pecahan yang ditentukan"
 type: docs
 weight: 340
 url: /id/net/aspose.gis.geometries/geometry/roundz/
 ---
 ## Geometry.RoundZ method
 
-Membulatkan koordinat Z ke sejumlah digit pecahan yang ditentukan.
+Membulatkan koordinat Z ke jumlah digit pecahan yang ditentukan.
 
 ```csharp
 public void RoundZ(int digits)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| digits | Int32 | Jumlah digit pecahan. |
+| digit | Int32 | Jumlah digit pecahan. |
 
 ### Pengecualian
 
@@ -24,10 +24,10 @@ public void RoundZ(int digits)
 | --- | --- |
 | ArgumentOutOfRangeException | *digits* kurang dari 0 atau lebih besar dari 15. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

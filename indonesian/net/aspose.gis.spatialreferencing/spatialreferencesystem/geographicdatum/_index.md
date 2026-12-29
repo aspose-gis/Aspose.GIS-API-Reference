@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan datum geografis dari SRS ini.
+title: "SpatialReferenceSystem.GeographicDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan datum geografis dari SRS ini"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/
@@ -18,13 +18,13 @@ public abstract GeographicDatum GeographicDatum { get; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | SRS ini tidak memiliki data geografis.[`HasGeographicDatum`](../hasgeographicdatum/) |
+| InvalidOperationException | SRS ini tidak memiliki datum geografis. [`HasGeographicDatum`](../hasgeographicdatum/) |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

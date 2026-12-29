@@ -1,34 +1,34 @@
 ---
-title: XyzTiles.GetTiles
-second_title: Aspose.GIS untuk Referensi .NET API
-description: XyzTiles metode. Memuat ubin dengan kotak pembatas spasial dan tingkat zoom.
+title: "XyzTiles.GetTiles"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode XyzTiles. Memuat ubin berdasarkan kotak pembatas spasial dan tingkat zoom"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.xyztile/xyztiles/gettiles/
 ---
 ## XyzTiles.GetTiles method
 
-Memuat ubin dengan kotak pembatas spasial dan tingkat zoom.
+Memuat ubin berdasarkan kotak pembatas spasial dan tingkat zoom.
 
 ```csharp
 public IEnumerable<WebTile> GetTiles(int zoom, Extent extent)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| zoom | Int32 | Tingkat zoom untuk memuat ubin. Tingkat pembesaran tertinggi adalah 0. Sebagian besar penyedia petak memiliki sekitar 22 tingkat pembesaran maksimum. |
-| extent | Extent | Kotak pembatas untuk memuat ubin. Referensi spasial Wgs84 akan digunakan jika terlewatkan. |
+| zoom | Int32 | Tingkat zoom untuk memuat ubin. Tingkat zoom tertinggi adalah 0. Kebanyakan penyedia ubin memiliki sekitar 22 tingkat zoom maksimum. |
+| extent | Extent | Kotak pembatas untuk memuat ubin. Referensi spasial Wgs84 akan digunakan jika tidak disertakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Ubin web.
 
-### Lihat juga
+### Lihat Juga
 
 * class [WebTile](../../../aspose.gis.raster.web/webtile/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [XyzTiles](../)
-* ruang nama [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

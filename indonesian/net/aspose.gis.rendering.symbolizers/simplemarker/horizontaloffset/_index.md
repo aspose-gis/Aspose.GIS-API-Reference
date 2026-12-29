@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.HorizontalOffset
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan offset horizontal dari lokasi titik ke titik jangkar bentuk.
+title: "SimpleMarker.HorizontalOffset"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan offset horizontal dari lokasi titik ke titik jangkar bentuk"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/horizontaloffset/
@@ -14,11 +14,11 @@ Menentukan offset horizontal dari lokasi titik ke titik jangkar bentuk.
 public Measurement HorizontalOffset { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

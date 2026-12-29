@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.IPolygon antarmuka. AICurvePolygon yang batasbatasnya ditentukan oleh cincin linier.
+title: "Antarmuka IPolygon"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.IPolygon. Sebuah IPolygon yang batas-batasnya didefinisikan oleh cincin linear."
 type: docs
-weight: 1100
+weight: 2880
 url: /id/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/) yang batas-batasnya ditentukan oleh cincin linier.
+`IPolygon` yang batas-batasnya didefinisikan oleh cincin linear.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -16,21 +16,21 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Mendapat ring luar. |
+| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Mendapatkan cincin luar. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Mendapat cincin interior dengan indeksnya. |
-| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Mendapatkan cincin dalam berdasarkan indeksnya. |
+| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

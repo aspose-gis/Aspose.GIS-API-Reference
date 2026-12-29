@@ -1,27 +1,27 @@
 ---
-title: Surface.ToEditable
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Surface metode. Mendapatkan salinan geometri ini yang dapat diedit.
+title: "Surface.ToEditable"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Surface. Mendapatkan salinan yang dapat diedit dari geometry ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/surface/toeditable/
 ---
 ## Surface.ToEditable method
 
-Mendapatkan salinan geometri ini yang dapat diedit.
+Mendapatkan salinan yang dapat diedit dari geometri ini.
 
 ```csharp
 public Surface ToEditable()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Salinan geometri ini yang dapat diedit.
+Salinan yang dapat diedit dari geometry ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Surface](../)
-* ruang nama [Aspose.Gis.Geometries](../../surface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

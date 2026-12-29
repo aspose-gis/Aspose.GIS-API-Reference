@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.GeoTools.MapBuilder
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.GeoTools namespace berisi kelas yang mewakili alat geo.
+title: "Aspose.Gis.GeoTools.MapBuilder"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.GeoTools berisi kelas yang mewakili alat geo."
 type: docs
-weight: 240
+weight: 520
 url: /id/net/aspose.gis.geotools.mapbuilder/
 ---
 `Aspose.Gis.GeoTools` namespace berisi kelas yang mewakili alat geo.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | Pilihan dari menghasilkan geometri pada permukaan atau area. |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | Opsi untuk menghasilkan geometri pada permukaan atau area. |
 | [MapLayersGenerator](./maplayersgenerator/) | Generator lapisan peta |
 
 

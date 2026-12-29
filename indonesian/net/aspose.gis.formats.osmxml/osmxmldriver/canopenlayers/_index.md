@@ -1,27 +1,27 @@
 ---
-title: OsmXmlDriver.CanOpenLayers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: OsmXmlDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuka lapisan vektor.
+title: "OsmXmlDriver.CanOpenLayers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti OsmXmlDriver. Mengambil nilai yang menunjukkan apakah driver ini dapat membuka lapisan vektor"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.osmxml/osmxmldriver/canopenlayers/
 ---
 ## OsmXmlDriver.CanOpenLayers property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuka lapisan vektor.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka lapisan vektor.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuka lapisan vektor; jika tidak,`false` .
+`true`, jika driver ini dapat membuka lapisan vektor; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [OsmXmlDriver](../)
-* ruang nama [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

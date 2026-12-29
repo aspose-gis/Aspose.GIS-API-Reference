@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.ZTolerance
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbOptions Properti. Toleransi gertakan Z.
+title: "FileGdbOptions.ZTolerance"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbOptions. Toleransi snapping Z"
 type: docs
-weight: 80
+weight: 110
 url: /id/net/aspose.gis.formats.filegdb/filegdboptions/ztolerance/
 ---
 ## FileGdbOptions.ZTolerance property
 
-Toleransi gertakan Z.
+Toleransi snapping Z.
 
 ```csharp
 public double? ZTolerance { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan. Parameter ini mengontrol toleransi gertakan yang digunakan untuk fitur ArcGIS lanjutan. Ini tidak memengaruhi perilaku Aspose.GIS, tetapi dapat digunakan oleh ArcGIS. Unit parameter adalah satuan dari sistem referensi spasial. Jika diatur ke`null` , default digunakan. Jika sistem referensi spasial tidak diketahui atau memiliki kurang dari tiga dimensi, standarnya adalah 0,001. Jika sistem referensi spasial memiliki tiga dimensi defaultnya adalah 0,001 meter dikonversi ke satuan dimensi ketiga.
+Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan serta penyuntingan. Parameter ini mengontrol toleransi snapping yang digunakan untuk fitur ArcGIS lanjutan. Tidak memengaruhi perilaku Aspose.GIS, tetapi dapat digunakan oleh ArcGIS. Satuan parameter adalah satuan sistem referensi spasial. Jika diatur ke `null`, nilai default akan digunakan. Jika sistem referensi spasial tidak diketahui atau memiliki kurang dari tiga dimensi, nilai default adalah 0.001. Jika sistem referensi spasial memiliki tiga dimensi, nilai default adalah 0.001 meter yang dikonversi ke satuan dimensi ketiga.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbOptions](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

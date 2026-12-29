@@ -1,27 +1,27 @@
 ---
-title: RasterBand.ToString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterBand metode. Mengembalikan string yang mewakili objek saat ini.
+title: "RasterBand.ToString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterBand. Mengembalikan string yang mewakili objek saat ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.raster/rasterband/tostring/
 ---
 ## RasterBand.ToString method
 
-Mengembalikan string yang mewakili objek saat ini.
+Mengembalikan string yang merepresentasikan objek saat ini.
 
 ```csharp
 public override string ToString()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah string yang mewakili objek saat ini.
+Sebuah string yang merepresentasikan objek saat ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterBand](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterband/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

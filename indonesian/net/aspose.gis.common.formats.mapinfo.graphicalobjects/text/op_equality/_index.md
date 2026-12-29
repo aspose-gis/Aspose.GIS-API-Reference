@@ -1,0 +1,21 @@
+---
+title: "Text.op_Equality"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Text."
+type: docs
+weight: 80
+url: /id/net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/op_equality/
+---
+## Text Equality operator
+
+```csharp
+public static bool operator ==(Text left, Text right)
+```
+
+### Lihat Juga
+
+* class [Text](../)
+* namespace [Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects](../../text/)
+* assembly [Aspose.GIS](../../../)
+
+

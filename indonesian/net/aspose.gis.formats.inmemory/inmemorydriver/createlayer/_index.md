@@ -1,29 +1,29 @@
 ---
-title: InMemoryDriver.CreateLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: InMemoryDriver metode. Membuat layer dan membukanya untuk menambahkan fitur baru.
+title: "InMemoryDriver.CreateLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode InMemoryDriver. Membuat sebuah lapisan dan membukanya untuk menambahkan fitur baru"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
 ---
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Pengecualian
 
@@ -31,35 +31,87 @@ Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 | --- | --- |
 | InvalidOperationException | Lapisan sudah ada. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* ruang nama [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(FeaturesSequence) {#createlayer_5}
+
+Membuat lapisan dari urutan fitur dan membukanya untuk menambahkan fitur baru.
+
+```csharp
+public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
+```
+
+| Parameter | Tipe | Deskripsi |
+| --- | --- | --- |
+| featuresSequence | FeaturesSequence | Urutan fitur. |
+
+### Nilai Kembali
+
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Lihat Juga
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [FeaturesSequence](../../../aspose.gis/featuressequence/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(SpatialReferenceSystem) {#createlayer_6}
+
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
+
+```csharp
+public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Parameter | Tipe | Deskripsi |
+| --- | --- | --- |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial. |
+
+### Nilai Kembali
+
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Lihat Juga
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer() {#createlayer}
 
-Membuat layer dan membukanya untuk menambahkan fitur baru.
+Membuat lapisan dan membukanya untuk menambahkan fitur baru.
 
 ```csharp
 public VectorLayer CreateLayer()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [InMemoryDriver](../)
-* ruang nama [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

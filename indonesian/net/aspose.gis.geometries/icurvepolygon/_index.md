@@ -1,14 +1,14 @@
 ---
-title: Interface ICurvePolygon
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.ICurvePolygon antarmuka. Permukaan datar ditentukan oleh 1 batas luar dan 0 atau lebih batas dalam.
+title: "Antarmuka ICurvePolygon"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.ICurvePolygon. Sebuah permukaan planar yang didefinisikan oleh 1 batas luar dan 0 atau lebih batas dalam."
 type: docs
-weight: 990
+weight: 2770
 url: /id/net/aspose.gis.geometries/icurvepolygon/
 ---
 ## ICurvePolygon interface
 
-Permukaan datar, ditentukan oleh 1 batas luar dan 0 atau lebih batas dalam.
+Permukaan planar, didefinisikan oleh 1 batas luar dan 0 atau lebih batas dalam.
 
 ```csharp
 public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
@@ -16,21 +16,21 @@ public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/icurvepolygon/exteriorring/) { get; } | Mendapat ring luar. |
-| [InteriorRingsCount](../../aspose.gis.geometries/icurvepolygon/interiorringscount/) { get; } | Mendapat jumlah cincin interior. |
+| [ExteriorRing](../../aspose.gis.geometries/icurvepolygon/exteriorring/) { get; } | Mendapatkan cincin luar. |
+| [InteriorRingsCount](../../aspose.gis.geometries/icurvepolygon/interiorringscount/) { get; } | Mendapatkan jumlah cincin dalam. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/icurvepolygon/getinteriorring/)(int) | Mendapat cincin interior dengan indeksnya. |
+| [GetInteriorRing](../../aspose.gis.geometries/icurvepolygon/getinteriorring/)(int) | Mendapatkan cincin dalam berdasarkan indeksnya. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [ISurface](../isurface/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

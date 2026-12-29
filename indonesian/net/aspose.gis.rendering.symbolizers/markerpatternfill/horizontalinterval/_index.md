@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.HorizontalInterval
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerPatternFill Properti. Menentukan interval horizontal antara penanda.
+title: "MarkerPatternFill.HorizontalInterval"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MarkerPatternFill. Menentukan interval horizontal antara penanda"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterval/
@@ -14,11 +14,11 @@ Menentukan interval horizontal antara penanda.
 public Measurement HorizontalInterval { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,165 +1,165 @@
 ---
-title: Dataset.CreateLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Membuat layer vektor baru dan membukanya untuk ditambahkan.
+title: "Dataset.CreateLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Membuat lapisan vektor baru dan membukanya untuk penambahan"
 type: docs
 weight: 70
 url: /id/net/aspose.gis/dataset/createlayer/
 ---
 ## CreateLayer() {#createlayer}
 
-Membuat layer vektor baru dan membukanya untuk ditambahkan.
+Membuat lapisan vektor baru dan membukanya untuk menambahkan.
 
 ```csharp
 public virtual VectorLayer CreateLayer()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`VectorLayer`](../../vectorlayer/) dibuka untuk menulis.
+Sebuah [`VectorLayer`](../../vectorlayer/) yang dibuka untuk penulisan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(SpatialReferenceSystem) {#createlayer_2}
 
-Membuat layer vektor baru dan membukanya untuk ditambahkan.
+Membuat lapisan vektor baru dan membukanya untuk menambahkan.
 
 ```csharp
 public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari layer baru. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari lapisan baru. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`VectorLayer`](../../vectorlayer/) dibuka untuk menulis.
+Sebuah [`VectorLayer`](../../vectorlayer/) yang dibuka untuk penulisan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(DriverOptions, SpatialReferenceSystem) {#createlayer_1}
 
-Membuat layer vektor baru dan membukanya untuk ditambahkan.
+Membuat lapisan vektor baru dan membukanya untuk menambahkan.
 
 ```csharp
 public virtual VectorLayer CreateLayer(DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| options | DriverOptions | Buka opsi. |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari layer baru. |
+| opsi | DriverOptions | Opsi buka. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari lapisan baru. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`VectorLayer`](../../vectorlayer/) dibuka untuk menulis.
+Sebuah [`VectorLayer`](../../vectorlayer/) yang dibuka untuk penulisan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotSupportedException | Pembuatan lapisan tidak didukung untuk kumpulan data ini. |
+| NotSupportedException | Pembuatan lapisan tidak didukung untuk dataset ini. |
 | IOException | Terjadi kesalahan I/O. |
 | [GisException](../../gisexception/) | Kesalahan saat membuat lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-Membuat layer vektor baru dengan nama tertentu dan membukanya untuk ditambahkan.
+Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk menambahkan.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama lapisan. |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari layer baru. |
+| nama | String | Nama lapisan. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari lapisan baru. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`VectorLayer`](../../vectorlayer/) dibuka untuk menulis.
+Sebuah [`VectorLayer`](../../vectorlayer/) yang dibuka untuk penulisan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotSupportedException | Pembuatan lapisan tidak didukung untuk kumpulan data ini. |
+| NotSupportedException | Pembuatan lapisan tidak didukung untuk dataset ini. |
 | IOException | Terjadi kesalahan I/O. |
 | [GisException](../../gisexception/) | Kesalahan saat membuat lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Membuat layer vektor baru dengan nama tertentu dan membukanya untuk ditambahkan.
+Membuat lapisan vektor baru dengan nama yang ditentukan dan membukanya untuk menambahkan.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama lapisan. |
-| options | DriverOptions | Buka opsi. |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari layer baru. |
+| nama | String | Nama lapisan. |
+| opsi | DriverOptions | Opsi buka. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem referensi spasial dari lapisan baru. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`VectorLayer`](../../vectorlayer/) dibuka untuk menulis.
+Sebuah [`VectorLayer`](../../vectorlayer/) yang dibuka untuk penulisan.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| NotSupportedException | Pembuatan lapisan tidak didukung untuk kumpulan data ini. |
+| NotSupportedException | Pembuatan lapisan tidak didukung untuk dataset ini. |
 | IOException | Terjadi kesalahan I/O. |
 | [GisException](../../gisexception/) | Kesalahan saat membuat lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Membuka iniJalur Abstraksebagai file.
+title: "AbstractPath.Open"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Membuka AbstractPath ini sebagai file"
 type: docs
 weight: 120
 url: /id/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-Membuka ini`Jalur Abstrak`sebagai file.
+Membuka `AbstractPath` ini sebagai berkas.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| access | FileAccess | Menentukan subset operasi yang dapat dilakukan pada aStream. |
+| akses | FileAccess | Menentukan subset operasi yang dapat dilakukan pada Stream. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-AStream dibuka dengan yang ditentukanFileAccess .
+Sebuah Stream yang dibuka dengan FileAccess yang ditentukan.
 
-### Perkataan
+## Catatan
 
-Jika*access* memiliki benderaWrite set, dan file tidak ada, pewaris harus membuatnya. An`Jalur Abstrak` dapat dibuka berkali-kali oleh`Aspose.GIS` . Ini diperlukan untuk membaca file secara mandiri dengan banyak aliran. Anda seharusnya tidak menyimpan hasilnya melainkan mengembalikan yang baruStream setiap kali metode ini dipanggil.
+Jika *access* memiliki flag Write yang diatur, dan file tidak ada, pewaris harus membuatnya. Sebuah `AbstractPath` dapat dibuka berkali‑kali oleh `Aspose.GIS`. Hal ini diperlukan untuk membaca file secara independen dengan beberapa stream. Anda tidak boleh menyimpan hasil dalam cache, melainkan mengembalikan Stream baru setiap kali metode ini dipanggil.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

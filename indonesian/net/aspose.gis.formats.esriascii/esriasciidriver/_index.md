@@ -1,9 +1,9 @@
 ---
-title: Class EsriAsciiDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver kelas. Driver untuk Esri ASCII Grid.
+title: "Kelas EsriAsciiDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver. Driver untuk Esri ASCII Grid"
 type: docs
-weight: 210
+weight: 1800
 url: /id/net/aspose.gis.formats.esriascii/esriasciidriver/
 ---
 ## EsriAsciiDriver class
@@ -16,25 +16,25 @@ public class EsriAsciiDriver : RasterDriver
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Mendapat nilai yang menunjukkan apakah driver ini dapat membuka lapisan raster. |
+| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuka lapisan raster. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(AbstractPath) | Membuka lapisan untuk dibaca. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | Membuka lapisan untuk dibaca. |
-| [OpenLayer](../../aspose.gis.formats.esriascii/esriasciidriver/openlayer/#openlayer_1)(AbstractPath, EsriAsciiOptions) | Membuka lapisan untuk dibaca. |
+| [OpenLayer](../../aspose.gis.formats.esriascii/esriasciidriver/openlayer/#openlayer_1)(AbstractPath, EsriAsciiOptions) | Membuka lapisan untuk membaca. |
 | override [OpenLayer](../../aspose.gis.formats.esriascii/esriasciidriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | Membuka lapisan untuk dibaca. |
-| [OpenLayer](../../aspose.gis.formats.esriascii/esriasciidriver/openlayer/#openlayer_4)(string, EsriAsciiOptions) | Membuka lapisan untuk dibaca. |
+| [OpenLayer](../../aspose.gis.formats.esriascii/esriasciidriver/openlayer/#openlayer_4)(string, EsriAsciiOptions) | Membuka lapisan untuk membaca. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | Membuka lapisan untuk dibaca. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* ruang nama [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CsvOptions.CsvOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CsvOptions konstruktor. Buat instance baru.
+title: "CsvOptions.CsvOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor CsvOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.csv/csvoptions/csvoptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public CsvOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CsvOptions](../)
-* ruang nama [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

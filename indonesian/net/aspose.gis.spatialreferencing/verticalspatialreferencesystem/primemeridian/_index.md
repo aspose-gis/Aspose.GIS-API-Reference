@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem Properti. MelemparInvalidOperationException  karena SRS Vertikal tidak memiliki meridian prima.
+title: "VerticalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti VerticalSpatialReferenceSystem. Melempar InvalidOperationException karena Vertical SRS tidak memiliki meridian utama"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/primemeridian/
 ---
 ## VerticalSpatialReferenceSystem.PrimeMeridian property
 
-MelemparInvalidOperationException , karena SRS Vertikal tidak memiliki meridian prima.
+Melempar InvalidOperationException, karena Vertical SRS tidak memiliki meridian utama.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

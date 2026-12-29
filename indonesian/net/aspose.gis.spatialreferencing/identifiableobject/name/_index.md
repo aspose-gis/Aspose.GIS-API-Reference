@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Name
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IdentifiableObject Properti. Nama objek ini.
+title: "IdentifiableObject.Name"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IdentifiableObject. Nama objek ini"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/identifiableobject/name/
@@ -14,10 +14,10 @@ Nama objek ini.
 public string Name { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [IdentifiableObject](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

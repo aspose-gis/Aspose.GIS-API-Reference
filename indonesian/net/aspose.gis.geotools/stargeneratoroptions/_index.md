@@ -1,14 +1,14 @@
 ---
-title: Class StarGeneratorOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.GeoTools.StarGeneratorOptions kelas. Opsi khusus generator untukProducePolygons .
+title: "Kelas StarGeneratorOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.GeoTools.StarGeneratorOptions. Opsi khusus generator untuk ProducePolygons"
 type: docs
-weight: 870
+weight: 2630
 url: /id/net/aspose.gis.geotools/stargeneratoroptions/
 ---
 ## StarGeneratorOptions class
 
-Opsi khusus generator untuk[`ProducePolygons`](../geogenerator/producepolygons/) .
+Opsi khusus generator untuk [`ProducePolygons`](../geogenerator/producepolygons/).
 
 ```csharp
 public class StarGeneratorOptions
@@ -16,30 +16,30 @@ public class StarGeneratorOptions
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [StarGeneratorOptions](stargeneratoroptions/)() | Konstruktor default. |
+| [StarGeneratorOptions](stargeneratoroptions/)() | Buat sebuah instance dengan bidang inisialisasi secara default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | Jumlah poligon yang akan dibuat. |
-| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | Titik luar maksimum dari sisi yang dihasilkan. |
-| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | Titik luar minimum dari sisi yang dihasilkan. |
-| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | Menempatkan mode di sel yang dihasilkan. |
-| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | Angka yang digunakan untuk menghitung nilai seed untuk urutan angka acak semu. |
+| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | Titik sudut luar maksimum dari sisi yang dihasilkan. |
+| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | Titik sudut luar minimum dari sisi yang dihasilkan. |
+| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | Mode penempatan dalam sel yang dihasilkan. |
+| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | Sebuah angka yang digunakan untuk menghitung nilai seed untuk urutan angka pseudo-acak. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/stargeneratoroptions/clone/)() | Menggandakan objek satu sama lain. |
-| override [ToString](../../aspose.gis.geotools/stargeneratoroptions/tostring/)() | Mengembalikan string yang mewakili objek saat ini. |
+| [Clone](../../aspose.gis.geotools/stargeneratoroptions/clone/)() | Klon objek satu sama lain. |
+| override [ToString](../../aspose.gis.geotools/stargeneratoroptions/tostring/)() | Mengembalikan string yang merepresentasikan objek saat ini. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

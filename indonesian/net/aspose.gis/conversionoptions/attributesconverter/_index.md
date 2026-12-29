@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ConversionOptions Properti. Pengonversi khusus untuk atribut. Itu memungkinkan kita untuk mengganti nama atau mengecualikan atribut tujuan. Jika tidaknull dipanggil untuk setiap atribut dari layer sumber dan diharapkan untuk mengubahnya jika perlu.
+title: "ConversionOptions.AttributesConverter"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ConversionOptions. Konverter khusus untuk atribut. Ini memungkinkan kita untuk mengganti nama atau mengecualikan atribut tujuan. Jika tidak null, konverter ini dipanggil untuk setiap atribut pada lapisan sumber dan diharapkan mengubahnya bila diperlukan."
 type: docs
 weight: 20
 url: /id/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-Pengonversi khusus untuk atribut. Itu memungkinkan kita untuk mengganti nama atau mengecualikan atribut tujuan. Jika tidak`null` dipanggil untuk setiap atribut dari layer sumber dan diharapkan untuk mengubahnya jika perlu.
+Konverter khusus untuk atribut. Ini memungkinkan kita untuk mengganti nama atau mengecualikan atribut tujuan. Jika tidak `null`, ia dipanggil untuk setiap atribut pada lapisan sumber dan diharapkan mengubahnya bila diperlukan.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Tipe data atribut juga bisa diubah.
+Tipe data atribut juga dapat diubah.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* ruang nama [Aspose.Gis](../../conversionoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Extent.GrowX
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent metode. Menumbuhkan sejauh ini sepanjang sumbu X sehingga menyertakan nilai yang ditentukan.
+title: "Extent.GrowX"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Extent. Memperluas extent ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan"
 type: docs
 weight: 170
 url: /id/net/aspose.gis/extent/growx/
 ---
 ## Extent.GrowX method
 
-Menumbuhkan sejauh ini sepanjang sumbu X sehingga menyertakan nilai yang ditentukan.
+Memperluas ekstensi ini sepanjang sumbu X sehingga mencakup nilai yang ditentukan.
 
 ```csharp
 public void GrowX(double value)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| value | Double | Nilai untuk disertakan. |
+| nilai | Double | Nilai yang akan dimasukkan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

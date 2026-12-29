@@ -1,40 +1,40 @@
 ---
-title: Aspose.Gis.Raster
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Raster namespace menyediakan kelas untuk bekerja dengan format raster.
+title: "Aspose.Gis.Raster"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.Raster menyediakan kelas untuk bekerja dengan format raster"
 type: docs
-weight: 250
+weight: 630
 url: /id/net/aspose.gis.raster/
 ---
 `Aspose.Gis.Raster` namespace menyediakan kelas untuk bekerja dengan format raster.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
 | [RasterBand](./rasterband/) | Berisi data tentang Band raster. |
 | [RasterCellSize](./rastercellsize/) | Menjelaskan ukuran, skala, dan rotasi sel raster pada peta. |
-| [RasterLayer](./rasterlayer/) | Merupakan lapisan raster. |
-| [RasterReadExpression](./rasterreadexpression/) | Merupakan delegasi, yang membaca ekspresi. |
+| [RasterLayer](./rasterlayer/) | Mewakili lapisan raster. |
+| [RasterReadExpression](./rasterreadexpression/) | Mewakili delegasi, yang membaca ekspresi. |
 | [RasterRect](./rasterrect/) | Blok sel raster. |
 | [RasterStatistics](./rasterstatistics/) | Statistik untuk setiap lapisan raster. |
-| [WarpOptions](./warpoptions/) | Opsi untuk warping raster. |
-## Struktur
+| [WarpOptions](./warpoptions/) | Opsi untuk warp raster. |
+## Structures
 
-| Struktur | Keterangan |
+| Struktur | Deskripsi |
 | --- | --- |
-| [RasterExpressionContext](./rasterexpressioncontext/) | Kelas ini menjelaskan konteks nilai ketika membaca raster sebuah band. |
+| [RasterExpressionContext](./rasterexpressioncontext/) | Kelas ini menjelaskan konteks nilai saat membaca band raster. |
 ## Antarmuka
 
-| Antarmuka | Keterangan |
+| Antarmuka | Deskripsi |
 | --- | --- |
 | [IRasterBand](./irasterband/) | Berisi metadata tentang band raster. |
 | [IRasterCellSize](./irastercellsize/) | Menjelaskan ukuran, skala, dan rotasi sel raster pada peta. |
-| [IRasterValues](./irastervalues/) | Menyediakan akses ke nilai band raster. |
-## Pencacahan
+| [IRasterValues](./irastervalues/) | Menyediakan akses ke nilai-nilai band raster. |
+## Enumerasi
 
-| Pencacahan | Keterangan |
+| Enumerasi | Deskripsi |
 | --- | --- |
-| [BandTypes](./bandtypes/) | Jenis pita raster. |
+| [BandTypes](./bandtypes/) | Jenis-jenis band raster. |
 
 

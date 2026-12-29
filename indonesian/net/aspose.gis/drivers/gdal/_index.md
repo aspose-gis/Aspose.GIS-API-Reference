@@ -1,9 +1,9 @@
 ---
-title: Drivers.GDAL
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Drivers Properti. Driver untuk format GDAL.
+title: "Drivers.GDAL"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Drivers. Sebuah driver untuk format GDAL"
 type: docs
-weight: 50
+weight: 60
 url: /id/net/aspose.gis/drivers/gdal/
 ---
 ## Drivers.GDAL property
@@ -14,11 +14,11 @@ Driver untuk format GDAL.
 public static GdalDriver GDAL { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GdalDriver](../../../aspose.gis.formats.gdal/gdaldriver/)
 * class [Drivers](../)
-* ruang nama [Aspose.Gis](../../drivers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: MultiSurface.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiSurface Properti. Mendapatkan jenis geometri.
+title: "MultiSurface.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MultiSurface. Mendapatkan tipe dari geometri"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/multisurface/geometrytype/
 ---
 ## MultiSurface.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiSurface](../)
-* ruang nama [Aspose.Gis.Geometries](../../multisurface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

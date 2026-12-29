@@ -1,7 +1,7 @@
 ---
-title: GeographicSpatialReferenceSystem.AsGeographic
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicSpatialReferenceSystem Properti. Mengembalikan ini.
+title: "GeographicSpatialReferenceSystem.AsGeographic"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeographicSpatialReferenceSystem properti. Mengembalikan ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/
@@ -14,10 +14,10 @@ Mengembalikan ini.
 public GeographicSpatialReferenceSystem AsGeographic { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

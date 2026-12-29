@@ -1,14 +1,14 @@
 ---
-title: Class FileGdbCoordinatePrecisionGrid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid kelas. Kisi presisi koordinat di dalam lapisan FileGDB.
+title: "Kelas FileGdbCoordinatePrecisionGrid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "kelas Aspose.Gis.Formats.FileGdb.FileGdbCoordinatePrecisionGrid. Sebuah grid presisi koordinat di dalam lapisan FileGDB."
 type: docs
-weight: 250
+weight: 1840
 url: /id/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/
 ---
 ## FileGdbCoordinatePrecisionGrid class
 
-Kisi presisi koordinat di dalam lapisan FileGDB.
+Grid presisi koordinat di dalam lapisan FileGDB.
 
 ```csharp
 public sealed class FileGdbCoordinatePrecisionGrid
@@ -16,31 +16,31 @@ public sealed class FileGdbCoordinatePrecisionGrid
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [FileGdbCoordinatePrecisionGrid](filegdbcoordinateprecisiongrid/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | Mendapat atau menetapkan asal koordinat M. Jika disetel ke`null` defaultnya adalah digunakan. |
-| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | Mendapat atau mengatur skala koordinat M. Jika disetel ke`null` defaultnya adalah digunakan. |
-| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | Mendapat atau menetapkan asal koordinat X. Jika disetel ke`null` defaultnya adalah digunakan. |
-| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | Mendapat atau mengatur skala koordinat X dan Y. Jika disetel ke`null` defaultnya adalah digunakan. |
-| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Mendapat atau menetapkan asal koordinat Y. Jika disetel ke`null` defaultnya adalah digunakan. |
-| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Mendapat atau menetapkan asal koordinat Z. Jika disetel ke`null` defaultnya adalah digunakan. |
-| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Mendapat atau mengatur skala koordinat Z. Jika disetel ke`null` defaultnya adalah digunakan. |
+| [MOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/) { get; set; } | Mendapatkan atau mengatur asal koordinat M. Jika disetel ke `null` nilai default akan digunakan. |
+| [MScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/) { get; set; } | Mendapatkan atau mengatur skala koordinat M. Jika disetel ke `null` nilai default akan digunakan. |
+| [XOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/) { get; set; } | Mendapatkan atau mengatur asal koordinat X. Jika disetel ke `null` nilai default akan digunakan. |
+| [XYScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/) { get; set; } | Mendapatkan atau mengatur skala koordinat X dan Y. Jika disetel ke `null` nilai default akan digunakan. |
+| [YOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/) { get; set; } | Mendapatkan atau mengatur asal koordinat Y. Jika disetel ke `null` nilai default akan digunakan. |
+| [ZOrigin](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/) { get; set; } | Mendapatkan atau mengatur asal koordinat Z. Jika disetel ke `null` nilai default akan digunakan. |
+| [ZScale](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/) { get; set; } | Mendapatkan atau mengatur skala koordinat Z. Jika disetel ke `null` nilai default akan digunakan. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Membuat baru`FileGdbCoordinatePrecisionGrid` sehingga semua nilai dalam persegi panjang dapat direpresentasikan. |
+| static [CreateFromRectangle](../../aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/)(IPoint, IPoint) | Membuat `FileGdbCoordinatePrecisionGrid` baru sehingga semua nilai dalam sebuah persegi panjang dapat direpresentasikan. |
 
-### Perkataan
+## Catatan
 
-Kisi presisi koordinat menentukan domain yang valid dan resolusi koordinat di lapisan FileGDB. Asal menentukan Jalur untuk mengkoordinasikan kisi presisi dalam ruang. Skala menentukan resolusi (skala yang lebih besar, nilai yang lebih tepat ditulis). Kisi presisi menentukan rentang nilai yang valid untuk koordinat: Setiap koordinat di[`VectorLayer`](../../aspose.gis/vectorlayer/)harus berada dalam rentang ini. Koordinat yang berada di luar rentang dapat menyebabkan kesalahan pembacaan di kemudian hari dan akan diproses dengan salah oleh ArcGIS. Jika Anda tidak menentukan properti apa pun (simpan`null` ) nilai default akan digunakan. Nilai default tergantung pada[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) dari[`VectorLayer`](../../aspose.gis/vectorlayer/) . Untuk geografis[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) defaultnya adalah: Untuk diproyeksikan[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) defaultnya adalah: dimana`Toleransi XY` ,`ZToleransi` Dan`Toleransi` adalah nilai dari[`FileGdbOptions`](../filegdboptions/) .
+Grid presisi koordinat mendefinisikan domain dan resolusi yang valid dari koordinat dalam lapisan FileGDB. Asal mendefinisikan Path ke grid presisi koordinat dalam ruang. Skala mendefinisikan resolusi (semakin besar skala, semakin tepat nilai yang ditulis). Grid presisi menentukan rentang nilai yang valid untuk koordinat:
 
 ```csharp
 XMin = XOrigin
@@ -53,6 +53,8 @@ ZMax = ZOrigin + 9e+15 / ZScale
 MMax = MOrigin + 9e+15 / MScale
 ```
 
+Setiap koordinat dalam [`VectorLayer`](../../aspose.gis/vectorlayer/) harus berada dalam rentang ini. Koordinat yang berada di luar rentang dapat menyebabkan kesalahan pembacaan nanti dan akan diproses secara salah oleh ArcGIS. Jika Anda tidak menentukan properti apa pun (biarkan `null`) nilai default akan digunakan. Nilai default bergantung pada [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) dari [`VectorLayer`](../../aspose.gis/vectorlayer/). Untuk [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) geografis, defaultnya adalah:
+
 ```csharp
 XOrigin = -400
 YOrigin = -400
@@ -62,6 +64,8 @@ XYScale = 1e9
 ZScale  = 1 / ZTolerance * 10
 MScale  = 1 / MTolerance * 10
 ```
+
+Untuk [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) proyeksi, defaultnya adalah:
 
 ```csharp
 XOrigin = -2147483647
@@ -73,9 +77,11 @@ ZScale  = 1 / ZTolerance  * 10
 MScale  = 1 / MTolerance  * 10
 ```
 
-### Lihat juga
+di mana `XYTolerance`, `ZTolerance`, dan `MTolerance` adalah nilai dari [`FileGdbOptions`](../filegdboptions/).
 
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
-* perakitan [Aspose.GIS](../../)
+### Lihat Juga
+
+* namespace [Aspose.Gis.Formats.FileGdb](../../aspose.gis.formats.filegdb/)
+* assembly [Aspose.GIS](../../)
 
 

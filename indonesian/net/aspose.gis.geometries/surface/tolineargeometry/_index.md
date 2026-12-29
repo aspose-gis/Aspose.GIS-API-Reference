@@ -1,66 +1,66 @@
 ---
-title: Surface.ToLinearGeometry
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Surface metode. Mendapat versi nonkurva perkiraan atau ekuivalen dari geometri ini menggunakan defaulttoleransi .
+title: "Surface.ToLinearGeometry"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Surface. Mendapatkan versi nonkurva yang mendekati atau setara dari geometri ini menggunakan toleransi default"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/surface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-Mendapat versi non-kurva perkiraan atau ekuivalen dari geometri ini menggunakan default`toleransi` .
+Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` default.
 
 ```csharp
 public IPolygon ToLinearGeometry()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`IPolygon`](../../ipolygon/) yang mendekati atau setara dengan ini`Permukaan`. Ini setara dengan[`ToLinearGeometry`](../../isurface/tolineargeometry/) dengan default`toleransi` . Bawaan`toleransi` nilai s bergantung pada[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dari geometri ini:  Untuk Toleransi SRS yang diproyeksikan adalah 0,001 meter (dalam satuan SRS) Untuk Toleransi SRS geografis adalah`1e-5` derajat (dalam satuan SRS) Untuk Toleransi SRS tidak diketahui`1e-5` Untuk detail lebih lanjut tentang transformasi apa yang diterapkan, lihat[`ToLinearGeometry`](../../isurface/tolineargeometry/) spesifikasi.
+Sebuah [`IPolygon`](../../ipolygon/) yang mendekati atau setara dengan `ISurface` ini. Ini adalah setara dengan [`ToLinearGeometry`](../../isurface/tolineargeometry/) dengan `tolerance` default. Nilai default `tolerance` bergantung pada [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dari geometri ini:  Untuk SRS terproyeksi Toleransi adalah 0.001 meter (dalam satuan SRS)  Untuk SRS geografis Toleransi adalah `1e-5` derajat (dalam satuan SRS)  Untuk SRS tidak dikenal Toleransi adalah `1e-5` Untuk detail lebih lanjut tentang transformasi yang diterapkan, lihat spesifikasi [`ToLinearGeometry`](../../isurface/tolineargeometry/).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | Geometri ini tidak valid sedemikian rupa, sehingga operasi tidak dapat diselesaikan. |
+| InvalidOperationException | Geometri ini tidak valid dengan cara sehingga operasi tidak dapat diselesaikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPolygon](../../ipolygon/)
 * class [Surface](../)
-* ruang nama [Aspose.Gis.Geometries](../../surface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-Mendapatkan perkiraan atau versi non-kurva yang setara dari geometri ini menggunakan yang ditentukan`toleransi` .
+Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` yang ditentukan.
 
 ```csharp
 public IPolygon ToLinearGeometry(double tolerance)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| tolerance | Double | Itu`toleransi`menggunakan. Hasilnya dijamin kurang dari`toleransi` jauh dari geometri lengkung , kecuali jumlah titik yang diperlukan untuk linierisasi geometri melebihi maksimum per kuadran, saat ini sama dengan 10.000 titik. |
+| toleransi | Double | `tolerance` yang akan digunakan. Hasil dijamin kurang dari `tolerance` dari geometri melengkung, kecuali jumlah titik yang diperlukan untuk melinierkan geometri melebihi maksimum per-kuadran, saat ini sebesar 10000 titik. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-A[`IPolygon`](../../ipolygon/) yang mendekati atau setara dengan ini`Permukaan` :  Jika objek ini[`IPolygon`](../../ipolygon/) sendiri hasilnya setara dengan objek ini Jika objek ini tidak[`IPolygon`](../../ipolygon/) itu dilinearisasi dan[`IPolygon`](../../ipolygon/) dibuat
+Sebuah [`IPolygon`](../../ipolygon/) yang mendekati atau setara dengan `ISurface` ini:  Jika objek ini sendiri adalah [`IPolygon`](../../ipolygon/), hasilnya setara dengan objek ini. Jika objek ini bukan [`IPolygon`](../../ipolygon/), objek ini dilinierkan dan [`IPolygon`](../../ipolygon/) dibuat.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | `toleransi` kurang dari atau sama dengan`0` . |
-| InvalidOperationException | Geometri ini tidak valid sedemikian rupa, sehingga operasi tidak dapat diselesaikan. |
+| ArgumentOutOfRangeException | `tolerance` kurang dari atau sama dengan `0`. |
+| InvalidOperationException | Geometri ini tidak valid dengan cara sehingga operasi tidak dapat diselesaikan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPolygon](../../ipolygon/)
 * class [Surface](../)
-* ruang nama [Aspose.Gis.Geometries](../../surface/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Curve.StartPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Curve Properti. Mengembalikan salinan titik awal kurva.
+title: "Curve.StartPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Curve. Mengembalikan salinan titik mulai dari kurva."
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geometries/curve/startpoint/
@@ -20,11 +20,11 @@ public abstract IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* ruang nama [Aspose.Gis.Geometries](../../curve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class MapLayersGenerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator kelas. Generator lapisan peta
+title: "Kelas MapLayersGenerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator class. Generator lapisan peta"
 type: docs
-weight: 820
+weight: 2580
 url: /id/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ---
 ## MapLayersGenerator class
@@ -16,19 +16,20 @@ public class MapLayersGenerator
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [MapLayersGenerator](maplayersgenerator/)() | Konstruktor default. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Menghasilkan peta. |
+| static [GetListOfLayers](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/)(MapGeneratorOptions) | Dapatkan daftar lapisan: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Buat peta. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

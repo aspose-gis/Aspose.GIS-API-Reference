@@ -1,56 +1,56 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BursaWolfParameters konstruktor. Membuat instance baru dariBursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor BursaWolfParameters. Membuat instance baru dari BursaWolfParameters"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-Membuat instance baru dari[`BursaWolfParameters`](../) .
+Membuat instance baru dari [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | dx | Double | Dx dalam meter. |
 | dy | Double | Dy dalam meter. |
 | dz | Double | Dz dalam meter. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-Membuat instance baru dari[`BursaWolfParameters`](../) .
+Membuat instance baru dari [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
     double scale = 0m)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | dx | Double | Dx dalam meter. |
 | dy | Double | Dy dalam meter. |
 | dz | Double | Dz dalam meter. |
-| rx | Double | Rx dalam hitungan detik. |
-| ry | Double | Ry dalam hitungan detik. |
-| rz | Double | Rz dalam hitungan detik. |
-| scale | Double | Skala dalam bagian per juta. |
+| rx | Double | Rx dalam detik. |
+| ry | Double | Ry dalam detik. |
+| rz | Double | Rz dalam detik. |
+| skala | Double | Skala dalam bagian per juta. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

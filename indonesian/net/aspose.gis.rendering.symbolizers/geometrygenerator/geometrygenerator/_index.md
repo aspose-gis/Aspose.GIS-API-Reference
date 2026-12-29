@@ -1,7 +1,7 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryGenerator konstruktor. Konstruktor default.
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GeometryGenerator. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
@@ -14,10 +14,10 @@ Konstruktor default.
 public GeometryGenerator()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryGenerator](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

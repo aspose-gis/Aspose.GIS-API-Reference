@@ -1,80 +1,82 @@
 ---
-title: Geometry.Intersects
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menentukan apakah geometri ini memotong batas tertentu.
+title: "Geometry.Intersects"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menentukan apakah geometry ini beririsan dengan extent yang ditentukan"
 type: docs
 weight: 280
 url: /id/net/aspose.gis.geometries/geometry/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Menentukan apakah geometri ini memotong batas tertentu.
+Menentukan apakah geometri ini berpotongan dengan rentang yang ditentukan.
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| extent | Extent | Luasnya. |
+| extent | Extent | Extent tersebut. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini berpotongan dengan luasnya;`false` sebaliknya.
+`true` jika geometri ini berpotongan dengan extent; `false` sebaliknya.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
+| ArgumentNullException | Argumen adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Menentukan apakah geometri ini dan geometri tertentu berpotongan.
+Menentukan apakah geometri ini dan geometri yang ditentukan berpotongan.
 
 ```csharp
 public bool Intersects(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini "berpotongan spasial" dengan geometri lain.`false` sebaliknya.
+`true` jika geometri ini \"spatially intersects\" geometri lain. `false` sebaliknya.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometry tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometry ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini setara dengan: Ini adalah negasi dari[`Disjoint`](../../igeometry/disjoint/) . Melihat[`Disjoint`](../../igeometry/disjoint/) untuk lebih jelasnya.
+Metode ini setara dengan:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
-### Lihat juga
+Ini adalah negasi dari [`Disjoint`](../../igeometry/disjoint/). Lihat [`Disjoint`](../../igeometry/disjoint/) untuk detail lebih lanjut.
+
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

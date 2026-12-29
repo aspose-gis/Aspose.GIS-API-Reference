@@ -1,27 +1,27 @@
 ---
-title: GdalOptions.GdalOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GdalOptions konstruktor. Buat instance baru.
+title: "GdalOptions.GdalOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor GdalOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.gdal/gdaloptions/gdaloptions/
 ---
 ## GdalOptions constructor
 
-Buat instance baru.
+Buat sebuah instance baru.
 
 ```csharp
 public GdalOptions(string tempDirectory = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | tempDirectory | String | Jalur ke file sementara. Folder sementara pengguna secara Default. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GdalOptions](../)
-* ruang nama [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

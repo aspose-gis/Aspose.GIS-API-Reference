@@ -1,22 +1,22 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryCollection metode. Menghapus geometri tertentu dari koleksi.
+title: "GeometryCollection.RemoveAt"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeometryCollection. Menghapus geometri yang ditentukan dari koleksi"
 type: docs
 weight: 180
 url: /id/net/aspose.gis.geometries/geometrycollection/removeat/
 ---
 ## GeometryCollection.RemoveAt method
 
-Menghapus geometri tertentu dari koleksi.
+Menghapus geometri yang ditentukan dari koleksi.
 
 ```csharp
 public void RemoveAt(int index)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks geometri yang akan dihapus. |
+| indeks | Int32 | Indeks geometri yang akan dihapus. |
 
 ### Pengecualian
 
@@ -24,10 +24,10 @@ public void RemoveAt(int index)
 | --- | --- |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

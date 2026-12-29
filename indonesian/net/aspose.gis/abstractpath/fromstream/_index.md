@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.FromStream
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Membuat sebuahAbstractPath dariStream .
+title: "AbstractPath.FromStream"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Membuat sebuah AbstractPath dari sebuah Stream"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-Membuat sebuah[`AbstractPath`](../) dariStream .
+Membuat sebuah [`AbstractPath`](../) dari sebuah Stream.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| stream | Stream | Aliran untuk membuat[`AbstractPath`](../) dari.`Aspose.GIS` tidak membuang aliran. |
+| stream | Stream | Sebuah stream untuk membuat sebuah [`AbstractPath`](../). `Aspose.GIS` tidak membuang stream. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`AbstractPath`](../) dengan yang ditentukanStream sebagai isinya.
+Sebuah instance dari [`AbstractPath`](../) dengan Stream yang ditentukan sebagai isinya.
 
-### Perkataan
+## Catatan
 
-Metode ini berguna untuk meneruskan aliran data dalam format file tunggal (seperti GeoJSON atau KML) ke metode yang mengharapkan[`AbstractPath`](../) .
+Metode ini berguna untuk mengirimkan sebuah stream data dalam format satu-berkas (seperti GeoJSON atau KML) ke metode yang mengharapkan sebuah [`AbstractPath`](../).
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

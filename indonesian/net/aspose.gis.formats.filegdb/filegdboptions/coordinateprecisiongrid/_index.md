@@ -1,28 +1,28 @@
 ---
-title: FileGdbOptions.CoordinatePrecisionGrid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileGdbOptions Properti. Kisi presisi koordinat untuk digunakan di layer baru.
+title: "FileGdbOptions.CoordinatePrecisionGrid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileGdbOptions. Grid presisi koordinat untuk digunakan pada lapisan baru"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.filegdb/filegdboptions/coordinateprecisiongrid/
 ---
 ## FileGdbOptions.CoordinatePrecisionGrid property
 
-Kisi presisi koordinat untuk digunakan di layer baru.
+Grid presisi koordinat untuk digunakan dalam lapisan baru.
 
 ```csharp
 public FileGdbCoordinatePrecisionGrid CoordinatePrecisionGrid { get; set; }
 ```
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan. Kisi presisi koordinat menentukan domain yang valid dan resolusi koordinat di FileGDB. Saat properti ini disetel ke`null` nilai default digunakan. Lihat[`FileGdbCoordinatePrecisionGrid`](../../filegdbcoordinateprecisiongrid/) dokumentasi untuk detail lebih lanjut tentang grid presisi koordinat .
+Ini adalah opsi pembuatan dan tidak memengaruhi pembacaan serta penyuntingan. Grid presisi koordinat mendefinisikan domain dan resolusi koordinat yang valid dalam FileGDB. Ketika properti ini diatur ke `null` nilai default akan digunakan. Lihat dokumentasi [`FileGdbCoordinatePrecisionGrid`](../../filegdbcoordinateprecisiongrid/) untuk detail lebih lanjut tentang grid presisi koordinat.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileGdbCoordinatePrecisionGrid](../../filegdbcoordinateprecisiongrid/)
 * class [FileGdbOptions](../)
-* ruang nama [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,58 +1,58 @@
 ---
-title: FeatureAttribute.FeatureAttribute
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttribute konstruktor. Menginisialisasi instance baru dariFeatureAttribute kelas.
+title: "FeatureAttribute.FeatureAttribute"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "FeatureAttribute constructor. Menginisialisasi instance baru dari kelas FeatureAttribute"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-Menginisialisasi instance baru dari[`FeatureAttribute`](../) kelas.
+Menginisialisasi instance baru dari kelas [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
-| dataType | AttributeDataType | Tipe data atribut. |
+| nama | String | Nama atribut. |
+| dataType | AttributeDataType | Tipe data dari atribut. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-Menginisialisasi instance baru dari[`FeatureAttribute`](../) kelas.
+Menginisialisasi instance baru dari kelas [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
-| dataType | AttributeDataType | Tipe data atribut. |
-| canBeNull | Boolean | `true` jika instance ini bisa null; jika tidak,`false`. |
+| nama | String | Nama atribut. |
+| dataType | AttributeDataType | Tipe data dari atribut. |
+| canBeNull | Boolean | `true` jika instance ini dapat bernilai null; sebaliknya, `false`. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Nama atributnya adalah`null`. |
+| ArgumentNullException | Nama atribut adalah `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* ruang nama [Aspose.Gis](../../featureattribute/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

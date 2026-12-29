@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.EqualsNoData
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IRasterValues metode. Memeriksa apakah nilai mewakili latar belakang atau tidak ada data di pita yang ditentukan.
+title: "IRasterValues.EqualsNoData"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IRasterValues. Memeriksa apakah nilai mewakili latar belakang atau tidak ada data pada band yang ditentukan"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.raster/irastervalues/equalsnodata/
 ---
 ## IRasterValues.EqualsNoData method
 
-Memeriksa apakah nilai mewakili latar belakang atau 'tidak ada data' di pita yang ditentukan.
+Memeriksa apakah nilai mewakili latar belakang atau 'no data' pada pita yang ditentukan.
 
 ```csharp
 public bool EqualsNoData(int bandIndex = 0)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | bandIndex | Int32 | Indeks band. Penomoran dimulai dari 0. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Kembalikan 'benar' jika mewakili latar belakang atau 'tidak ada data'.
+Kembalikan 'true' jika mewakili latar belakang atau 'no data'.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IRasterValues](../)
-* ruang nama [Aspose.Gis.Raster](../../irastervalues/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

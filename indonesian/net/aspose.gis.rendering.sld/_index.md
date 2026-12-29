@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Sld namespace menyediakan kelas untuk mengonfigurasi SLD import.
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Namespace Aspose.Gis.Rendering.Sld menyediakan kelas untuk mengkonfigurasi impor SLD"
 type: docs
-weight: 350
+weight: 730
 url: /id/net/aspose.gis.rendering.sld/
 ---
-`Aspose.Gis.Rendering.Sld` namespace menyediakan kelas untuk mengonfigurasi SLD import.
+`Aspose.Gis.Rendering.Sld` namespace menyediakan kelas untuk mengkonfigurasi impor SLD.
 
 ## Kelas
 
-| Kelas | Keterangan |
+| Kelas | Deskripsi |
 | --- | --- |
-| [SldImportOptions](./sldimportoptions/) | Opsi untuk mengimpor file Styled Layer Descriptor (Sld). |
+| [SldImportOptions](./sldimportoptions/) | Opsi untuk impor file Styled Layer Descriptor (Sld). |
 
 

@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.YTranslate
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TopoJsonTransform Properti. Terjemahkan untuk diterapkan ke koordinat Y.
+title: "TopoJsonTransform.YTranslate"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti TopoJsonTransform. Translasi yang diterapkan pada koordinat Y"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.topojson/topojsontransform/ytranslate/
 ---
 ## TopoJsonTransform.YTranslate property
 
-Terjemahkan untuk diterapkan ke koordinat Y.
+Translasi yang diterapkan pada koordinat Y.
 
 ```csharp
 public double YTranslate { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [TopoJsonTransform](../)
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

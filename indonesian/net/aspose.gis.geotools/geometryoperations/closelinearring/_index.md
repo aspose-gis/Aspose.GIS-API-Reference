@@ -1,9 +1,9 @@
 ---
-title: GeometryOperations.CloseLinearRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryOperations metode. Menutup segmen geometris dalam cincin jika diperlukan.
+title: "GeometryOperations.CloseLinearRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeometryOperations. Menutup segmen geometris dalam cincin jika diperlukan"
 type: docs
-weight: 10
+weight: 20
 url: /id/net/aspose.gis.geotools/geometryoperations/closelinearring/
 ---
 ## GeometryOperations.CloseLinearRing method
@@ -14,19 +14,19 @@ Menutup segmen geometris dalam cincin jika diperlukan.
 public static IGeometry CloseLinearRing(IGeometry geometry)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri untuk penutupan. |
+| geometri | IGeometry | Geometri untuk penutupan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Geometri setelah penutupan.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* ruang nama [Aspose.Gis.GeoTools](../../geometryoperations/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

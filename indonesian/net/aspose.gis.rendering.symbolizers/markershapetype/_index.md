@@ -1,14 +1,14 @@
 ---
-title: Enum MarkerShapeType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType enum. Jenis bentuk penanda.
+title: "Enum MarkerShapeType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Enum Aspose.Gis.Rendering.Symbolizers.MarkerShapeType. Tipe bentuk penanda"
 type: docs
-weight: 1870
+weight: 4320
 url: /id/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-Jenis bentuk penanda.
+Tipe bentuk penanda.
 
 ```csharp
 public enum MarkerShapeType
@@ -16,18 +16,18 @@ public enum MarkerShapeType
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | Circle | `0` | Bentuk lingkaran. |
 | Triangle | `1` | Bentuk segitiga. |
-| Square | `2` | Bentuk kotak. |
+| Square | `2` | Bentuk persegi. |
 | Star | `3` | Bentuk bintang. |
-| Cross | `4` | Bentuk silang. |
+| Cross | `4` | Bentuk salib. |
 | X | `5` | Bentuk huruf 'X'. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

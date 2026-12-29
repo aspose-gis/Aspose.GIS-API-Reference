@@ -1,25 +1,25 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: Aspose.GIS untuk Referensi .NET API
-description: TopoJsonTransform konstruktor. Buat instance baru dariTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor TopoJsonTransform. Buat instance baru dari TopoJsonTransform"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-Buat instance baru dari[`TopoJsonTransform`](../) .
+Buat instance baru dari [`TopoJsonTransform`](../).
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| xTranslate | Double | Terjemahkan untuk diterapkan ke koordinat X. |
-| yTranslate | Double | Terjemahkan untuk diterapkan ke koordinat Y. |
-| xScale | Double | Skala untuk diterapkan ke koordinat X. |
-| yScale | Double | Skala untuk diterapkan ke koordinat Y. |
+| xTranslate | Double | Translasi yang diterapkan pada koordinat X. |
+| yTranslate | Double | Translasi yang diterapkan pada koordinat Y. |
+| xScale | Double | Skala yang diterapkan pada koordinat X. |
+| yScale | Double | Skala yang diterapkan pada koordinat Y. |
 
 ### Pengecualian
 
@@ -27,10 +27,10 @@ public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, do
 | --- | --- |
 | ArgumentException | Salah satu skala sama dengan 0. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [TopoJsonTransform](../)
-* ruang nama [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

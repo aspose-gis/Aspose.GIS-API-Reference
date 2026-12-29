@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem Properti. Mengembalikan meridian utama dari SRS ini.
+title: "SpatialReferenceSystem.PrimeMeridian"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SpatialReferenceSystem. Mengembalikan meridian utama dari SRS ini."
 type: docs
 weight: 160
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
@@ -18,13 +18,13 @@ public abstract PrimeMeridian PrimeMeridian { get; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| InvalidOperationException | SRS ini tidak memiliki meridian utama.[`HasPrimeMeridian`](../hasprimemeridian/) |
+| InvalidOperationException | SRS ini tidak memiliki meridian utama. [`HasPrimeMeridian`](../hasprimemeridian/) |
 
-### Lihat juga
+### Lihat Juga
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: WebTile.GetExtent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WebTile metode. Menyajikan tingkat spasial dari lapisan ini.
+title: "WebTile.GetExtent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode WebTile. Menyajikan ekstensi spasial lapisan ini"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.raster.web/webtile/getextent/
 ---
 ## WebTile.GetExtent method
 
-Menyajikan tingkat spasial dari lapisan ini.
+Menyajikan batas spasial lapisan ini.
 
 ```csharp
 public abstract Extent GetExtent()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Luas spasial dari lapisan ini.
+Ekstensi spasial lapisan ini.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WebTile](../)
-* ruang nama [Aspose.Gis.Raster.Web](../../webtile/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

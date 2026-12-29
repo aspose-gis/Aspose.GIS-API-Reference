@@ -1,7 +1,7 @@
 ---
-title: MapLayer.Dispose
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapLayer metode. Membuang sumber daya.
+title: "MapLayer.Dispose"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode MapLayer. Membebaskan sumber daya"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.rendering/maplayer/dispose/
@@ -14,10 +14,10 @@ Membuang sumber daya.
 public abstract void Dispose()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [MapLayer](../)
-* ruang nama [Aspose.Gis.Rendering](../../maplayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

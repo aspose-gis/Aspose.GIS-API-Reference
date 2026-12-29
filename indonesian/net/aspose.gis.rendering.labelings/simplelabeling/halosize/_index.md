@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLabeling Properti. Ukuran halo goresan di sekitar teks.
+title: "SimpleLabeling.HaloSize"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLabeling. Ukuran garis halo di sekitar teks"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-Ukuran halo (goresan) di sekitar teks.
+Ukuran halo (stroke) di sekitar teks.
 
 ```csharp
 public Measurement HaloSize { get; set; }
@@ -20,11 +20,11 @@ public Measurement HaloSize { get; set; }
 | --- | --- |
 | ArgumentException | Nilai negatif. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

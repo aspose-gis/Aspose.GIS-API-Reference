@@ -1,23 +1,23 @@
 ---
-title: Extent.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent Properti. Lebar luasnya.
+title: "Extent.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Extent. Lebar dari extent."
 type: docs
 weight: 60
 url: /id/net/aspose.gis/extent/width/
 ---
 ## Extent.Width property
 
-Lebar luasnya.
+Lebar ekstensi.
 
 ```csharp
 public double Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.LayeredSymbolizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LayeredSymbolizer konstruktor. Membuat instance baru.
+title: "LayeredSymbolizer.LayeredSymbolizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor LayeredSymbolizer. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/layeredsymbolizer/
@@ -14,11 +14,11 @@ Membuat instance baru.
 public LayeredSymbolizer()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LayeredSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ Membuat instance baru.
 public LayeredSymbolizer(RenderingOrder renderingOrder)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| renderingOrder | RenderingOrder | Menentukan urutan rendering. ByFeatures - fitur render dengan semua simbol, lalu lanjutkan ke fitur berikutnya.ByLayers - merender semua fitur dengan simbol, kemudian dilanjutkan menggambar fitur ke simbol berikutnya. |
+| renderingOrder | RenderingOrder | Menentukan urutan rendering. ByFeatures - merender fitur dengan semua simbolizer, kemudian melanjutkan ke fitur berikutnya. ByLayers - merender semua fitur dengan sebuah simbolizer, kemudian melanjutkan dengan menggambar fitur ke simbolizer berikutnya. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

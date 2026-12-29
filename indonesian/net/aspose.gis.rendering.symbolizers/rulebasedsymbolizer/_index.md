@@ -1,14 +1,14 @@
 ---
-title: Class RuleBasedSymbolizer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer kelas. Menerapkan simbol untuk menampilkan geometri menurut aturan yang ditentukan pengguna.
+title: "Kelas RuleBasedSymbolizer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer. Menerapkan symbolizer ke geometri fitur sesuai dengan aturan yang ditentukan pengguna."
 type: docs
-weight: 1930
+weight: 4380
 url: /id/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ---
 ## RuleBasedSymbolizer class
 
-Menerapkan simbol untuk menampilkan geometri menurut aturan yang ditentukan pengguna.
+Menerapkan simbolizer ke geometri fitur sesuai dengan aturan yang ditentukan pengguna.
 
 ```csharp
 public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
@@ -16,31 +16,31 @@ public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [RuleBasedSymbolizer](rulebasedsymbolizer/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [Count](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/) { get; } | Mendapatkan jumlah aturan. |
-| [Item](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/) { get; } | Mendapat aturan pada indeks yang ditentukan. |
+| [Item](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/) { get; } | Mendapatkan aturan pada indeks yang ditentukan. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add)(Rule) | Menambahkan aturan. |
-| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Menambahkan yang baru[`Rule`](../rule/) . |
-| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | Menambahkan simbol yang akan diterapkan pada fitur yang tidak cocok dengan aturan pemfilteran. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | Mengembalikan enumerator yang mengulang melalui aturan. |
+| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add)(Rule) | Menambahkan sebuah aturan. |
+| [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Menambahkan [`Rule`](../rule/) baru. |
+| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | Menambahkan symbolizer yang akan diterapkan pada fitur yang tidak cocok dengan aturan penyaringan apa pun. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | Mengembalikan enumerator yang mengiterasi melalui aturan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
 * class [Rule](../rule/)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

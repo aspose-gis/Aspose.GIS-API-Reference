@@ -1,14 +1,14 @@
 ---
-title: Interface ICurve
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.ICurve antarmuka. AICurve adalah urutan poin.
+title: "Antarmuka ICurve"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.ICurve. Sebuah antarmuka untuk tipe ICurve adalah urutan titik."
 type: docs
-weight: 980
+weight: 2760
 url: /id/net/aspose.gis.geometries/icurve/
 ---
 ## ICurve interface
 
-A`ICurve` adalah urutan poin.
+Sebuah antarmuka untuk tipe ICurve `ICurve` adalah urutan titik.
 
 ```csharp
 public interface ICurve : IGeometry
@@ -16,24 +16,24 @@ public interface ICurve : IGeometry
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [EndPoint](../../aspose.gis.geometries/icurve/endpoint/) { get; } | Mengembalikan salinan titik akhir kurva. |
-| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Mendapat nilai yang menunjukkan apakah suatu kurva tertutup. Kurva ditutup jika titik awalnya sama dengan titik akhirnya. |
+| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Mendapatkan nilai yang menunjukkan apakah sebuah kurva tertutup. Sebuah kurva tertutup jika titik mulai sama dengan titik akhirnya. |
 | [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Mengembalikan salinan titik awal kurva. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Mendapat versi non-kurva perkiraan atau ekuivalen dari geometri ini menggunakan default`toleransi` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Mendapatkan perkiraan atau versi non-kurva yang setara dari geometri ini menggunakan yang ditentukan`toleransi` . |
+| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` default. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Mendapatkan versi perkiraan atau ekuivalen non-kurva dari geometri ini menggunakan `tolerance` yang ditentukan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../igeometry/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

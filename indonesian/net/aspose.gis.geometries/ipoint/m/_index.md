@@ -1,23 +1,23 @@
 ---
-title: IPoint.M
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IPoint Properti. Mendapatkan mcoordinate.
+title: "IPoint.M"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IPoint. Mendapatkan mcoordinate"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/ipoint/m/
 ---
 ## IPoint.M property
 
-Mendapatkan m-coordinate.
+Mendapatkan koordinat m.
 
 ```csharp
 public double M { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../)
-* ruang nama [Aspose.Gis.Geometries](../../ipoint/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

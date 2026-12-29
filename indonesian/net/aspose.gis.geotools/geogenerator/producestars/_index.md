@@ -1,44 +1,44 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoGenerator metode. Membuat susunan bintang semuanya dalam batas tertentu.
+title: "GeoGenerator.ProduceStars"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeoGenerator. Membuat sebuah array bintang, semuanya berada dalam rentang yang diberikan"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Membuat susunan bintang, semuanya dalam batas tertentu.
+Membuat array bintang, semuanya berada dalam jangkauan yang ditentukan.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| rect | Extent | Area tertentu (lihat[`Cakupan`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Opsi pembuatan poligon (lihat[`StarGeneratorOptions`](../../stargeneratoroptions/)) |
+| rect | Extent | Area yang ditentukan (lihat [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Opsi pembuatan poligon (lihat [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Susunan bintang (lihat pencacahan[`Poligon`](../../../aspose.gis.geometries/ipolygon/))
+Array bintang (lihat enumerasi [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentOutOfRangeException | Jumlah bintang harus lebih banyak daripada satu. |
-| NullReferenceException | Luas harus memiliki nilai (bukan NULL) |
+| ArgumentOutOfRangeException | Jumlah bintang harus lebih besar dari satu. |
+| NullReferenceException | Extent harus memiliki nilai (tidak boleh NULL) |
 | ArgumentException | Panjang minimum dan maksimum harus tidak sama dan lebih besar dari 3 |
 | ArgumentException | Panjang maksimum harus lebih besar dari minimum |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* ruang nama [Aspose.Gis.GeoTools](../../geogenerator/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

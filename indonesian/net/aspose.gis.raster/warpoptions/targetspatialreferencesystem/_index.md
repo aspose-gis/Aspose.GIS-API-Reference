@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.TargetSpatialReferenceSystem
-second_title: Aspose.GIS untuk Referensi .NET API
-description: WarpOptions Properti. Menentukan referensi spasial target. Jika disetel kenull  default atau referensi spasial sumber digunakan.
+title: "WarpOptions.TargetSpatialReferenceSystem"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti WarpOptions. Menentukan referensi spasial target. Jika disetel ke null, referensi default atau sumber akan digunakan."
 type: docs
 weight: 70
 url: /id/net/aspose.gis.raster/warpoptions/targetspatialreferencesystem/
 ---
 ## WarpOptions.TargetSpatialReferenceSystem property
 
-Menentukan referensi spasial target. Jika disetel ke`null` , default atau referensi spasial sumber digunakan.
+Menentukan referensi spasial target. Jika disetel ke `null`, referensi spasial default atau sumber akan digunakan.
 
 ```csharp
 public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* ruang nama [Aspose.Gis.Raster](../../warpoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

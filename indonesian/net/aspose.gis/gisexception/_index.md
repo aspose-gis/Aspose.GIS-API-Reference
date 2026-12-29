@@ -1,14 +1,14 @@
 ---
-title: Class GisException
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.GisException kelas. Pengecualian yang dilontarkan saat terjadi kesalahan selama pemrosesan data GIS.
+title: "Class GisException"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.GisException. Pengecualian yang dilemparkan ketika terjadi kesalahan selama pemrosesan data GIS"
 type: docs
-weight: 1240
+weight: 3020
 url: /id/net/aspose.gis/gisexception/
 ---
 ## GisException class
 
-Pengecualian yang dilontarkan saat terjadi kesalahan selama pemrosesan data GIS.
+Pengecualian yang dilemparkan ketika terjadi kesalahan selama pemrosesan data GIS.
 
 ```csharp
 public class GisException : Exception
@@ -16,15 +16,15 @@ public class GisException : Exception
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | Menginisialisasi instance baru dari`GisException` kelas. |
-| [GisException](gisexception/#constructor_1)(string) | Menginisialisasi instance baru dari`GisException` kelas. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | Menginisialisasi instance baru dari`GisException` kelas. |
+| [GisException](gisexception/#constructor)() | Menginisialisasi sebuah instance baru dari kelas `GisException`. |
+| [GisException](gisexception/#constructor_1)(string) | Menginisialisasi sebuah instance baru dari kelas `GisException`. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | Menginisialisasi sebuah instance baru dari kelas `GisException`. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

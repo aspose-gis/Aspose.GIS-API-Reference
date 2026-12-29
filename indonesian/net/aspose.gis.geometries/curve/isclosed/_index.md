@@ -1,23 +1,23 @@
 ---
-title: Curve.IsClosed
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Curve Properti. Mendapat nilai yang menunjukkan apakah kurva tertutup. Kurva ditutup jika titik awalnya sama dengan titik akhirnya.
+title: "Curve.IsClosed"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Curve. Mengembalikan nilai yang menunjukkan apakah sebuah kurva tertutup. Sebuah kurva tertutup jika titik mulai sama dengan titik akhirnya."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/curve/isclosed/
 ---
 ## Curve.IsClosed property
 
-Mendapat nilai yang menunjukkan apakah kurva tertutup. Kurva ditutup jika titik awalnya sama dengan titik akhirnya.
+Mendapatkan nilai yang menunjukkan apakah sebuah kurva tertutup. Sebuah kurva tertutup jika titik mulai sama dengan titik akhirnya.
 
 ```csharp
 public bool IsClosed { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Curve](../)
-* ruang nama [Aspose.Gis.Geometries](../../curve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

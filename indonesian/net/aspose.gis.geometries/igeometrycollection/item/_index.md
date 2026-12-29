@@ -1,26 +1,26 @@
 ---
-title: IGeometryCollection.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometryCollection Properti. Mendapat aIGeometry pada indeks yang ditentukan.
+title: "IGeometryCollection.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti IGeometryCollection. Mengembalikan IGeometry pada indeks yang ditentukan."
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/igeometrycollection/item/
 ---
 ## IGeometryCollection indexer
 
-Mendapat a[`IGeometry`](../../igeometry/) pada indeks yang ditentukan.
+Mendapatkan sebuah [`IGeometry`](../../igeometry/) pada indeks yang ditentukan.
 
 ```csharp
 public IGeometry this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks. |
+| indeks | Indeks. |
 
-### Nilai properti
+### Property Value
 
-Itu[`IGeometry`](../../igeometry/) .
+Objek [`IGeometry`](../../igeometry/).
 
 ### Pengecualian
 
@@ -28,11 +28,11 @@ Itu[`IGeometry`](../../igeometry/) .
 | --- | --- |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * interface [IGeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

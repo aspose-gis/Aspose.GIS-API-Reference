@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeatureAttributeCollection metode. Menghapus atribut dari koleksi.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeatureAttributeCollection. Menghapus atribut dari koleksi"
 type: docs
 weight: 90
 url: /id/net/aspose.gis/featureattributecollection/remove/
@@ -14,22 +14,22 @@ Menghapus atribut dari koleksi.
 public void Remove(string name)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama atribut. |
+| nama | String | Nama atribut. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 | InvalidOperationException | Koleksi terkunci. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,9 +41,9 @@ Menghapus atribut dari koleksi.
 public void Remove(int index)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| index | Int32 | Indeks atribut. |
+| indeks | Int32 | Indeks atribut. |
 
 ### Pengecualian
 
@@ -52,10 +52,10 @@ public void Remove(int index)
 | InvalidOperationException | Koleksi terkunci. |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeatureAttributeCollection](../)
-* ruang nama [Aspose.Gis](../../featureattributecollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

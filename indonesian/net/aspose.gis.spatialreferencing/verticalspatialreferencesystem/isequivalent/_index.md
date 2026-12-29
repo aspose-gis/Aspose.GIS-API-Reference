@@ -1,32 +1,32 @@
 ---
-title: VerticalSpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalSpatialReferenceSystem metode. Mendeteksi apakah SRS ini setara dengan SRS lainnya. .
+title: "VerticalSpatialReferenceSystem.IsEquivalent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VerticalSpatialReferenceSystem. Mendeteksi apakah SRS ini setara dengan SRS lain."
 type: docs
 weight: 120
 url: /id/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/isequivalent/
 ---
 ## VerticalSpatialReferenceSystem.IsEquivalent method
 
-Mendeteksi apakah SRS ini setara dengan SRS lainnya. .
+Mendeteksi apakah SRS ini setara dengan SRS lain.
 
 ```csharp
 public override bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | RS lainnya. |
+| lain | SpatialReferenceSystem | SRS lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah SRS ini setara dengan SRS lainnya.
+nilai bool, yang menunjukkan apakah SRS ini setara dengan SRS lain.
 
-### Lihat juga
+### Lihat Juga
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [VerticalSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

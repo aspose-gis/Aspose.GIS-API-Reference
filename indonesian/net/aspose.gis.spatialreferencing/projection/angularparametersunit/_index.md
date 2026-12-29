@@ -1,24 +1,24 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Projection Properti. Satuan yang digunakan untuk parameter sudut.
+title: "Projection.AngularParametersUnit"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Projection. Unit yang digunakan untuk parameter angular"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
 ---
 ## Projection.AngularParametersUnit property
 
-Satuan yang digunakan untuk parameter sudut.
+Unit yang digunakan untuk parameter sudut.
 
 ```csharp
 public Unit AngularParametersUnit { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,48 +1,50 @@
 ---
-title: IGeometry.Disjoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menentukan apakah geometri ini terpisah dari geometri tertentu.
+title: "IGeometry.Disjoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menentukan apakah geometri ini tidak berpotongan dengan geometri yang ditentukan"
 type: docs
 weight: 180
 url: /id/net/aspose.gis.geometries/igeometry/disjoint/
 ---
 ## IGeometry.Disjoint method
 
-Menentukan apakah geometri ini terpisah dari geometri tertentu.
+Menentukan apakah geometri ini tidak berpotongan dengan geometri yang ditentukan.
 
 ```csharp
 public bool Disjoint(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini "terpisah secara spasial" dari geometri lain.`false` sebaliknya.
+`true` jika geometri ini "spatially disjoint" dari geometri lain. `false` sebaliknya.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari geometri tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji apakah geometri terlepas dalam matriks persimpangan DE-9IM. Pada dasarnya, ini menguji bahwa dua geometri tidak memiliki titik persekutuan. Metode ini setara dengan: Lihat Spesifikasi Fitur Sederhana OpenGIS untuk detail lebih lanjut tentang DE-9IM.
+Metode ini menguji apakah geometri-geometri terpisah dalam hal matriks irisan DE-9IM. Pada dasarnya, metode ini menguji bahwa dua geometri tidak memiliki titik yang sama. Metode ini setara dengan:
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
-### Lihat juga
+Lihat OpenGIS Simple Features Specification untuk detail lebih lanjut tentang DE-9IM.
+
+### Lihat Juga
 
 * method [Intersects](../intersects/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

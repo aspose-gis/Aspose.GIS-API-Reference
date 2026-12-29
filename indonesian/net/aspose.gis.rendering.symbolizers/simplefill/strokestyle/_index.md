@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeStyle
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleFill Properti. Menentukan bagaimana garis simbol harus digambar.
+title: "SimpleFill.StrokeStyle"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "SimpleFill properti. Menentukan bagaimana garis simbol harus digambar"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/
@@ -14,11 +14,11 @@ Menentukan bagaimana garis simbol harus digambar.
 public StrokeStyle StrokeStyle { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleFill](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class JpegRenderer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer kelas. ARenderer yang merenderMap ke dalam file JPEG.
+title: "Kelas JpegRenderer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer. Renderer yang merender Peta menjadi file JPEG"
 type: docs
-weight: 1570
+weight: 4020
 url: /id/net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 ---
 ## JpegRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) yang merender[`Map`](../../aspose.gis.rendering/map/) ke dalam file JPEG.
+Sebuah [`Renderer`](../../aspose.gis.rendering/renderer/) yang merender [`Map`](../../aspose.gis.rendering/map/) menjadi file JPEG.
 
 ```csharp
 public class JpegRenderer : Renderer
@@ -16,15 +16,15 @@ public class JpegRenderer : Renderer
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Membuat peta. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Membuat peta. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Merender peta. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Merender peta. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* ruang nama [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
+* assembly [Aspose.GIS](../../)
 
 

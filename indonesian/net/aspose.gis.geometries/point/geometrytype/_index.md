@@ -1,28 +1,28 @@
 ---
-title: Point.GeometryType
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point Properti. Mendapatkan jenis geometri.
+title: "Point.GeometryType"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Point. Mendapatkan tipe geometry"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/point/geometrytype/
 ---
 ## Point.GeometryType property
 
-Mendapatkan jenis geometri.
+Mendapatkan tipe geometri.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-Jenis geometri.
+Tipe geometry.
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryType](../../geometrytype/)
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: RasterImageMarker.Rotation
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterImageMarker Properti. Menentukan rotasi simbol tentang titik pusatnya dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam nilai negatif menunjukkan rotasi berlawanan arah jarum jam.
+title: "RasterImageMarker.Rotation"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterImageMarker. Menentukan rotasi simbol sekitar titik pusatnya dalam satuan derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam, nilai negatif menunjukkan rotasi berlawanan arah jarum jam."
 type: docs
 weight: 70
 url: /id/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/
 ---
 ## RasterImageMarker.Rotation property
 
-Menentukan rotasi simbol tentang titik pusatnya, dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam, nilai negatif menunjukkan rotasi berlawanan arah jarum jam.
+Menentukan rotasi simbol sekitar titik pusatnya, dalam derajat desimal. Nilai positif menunjukkan rotasi searah jarum jam, nilai negatif menunjukkan rotasi berlawanan arah jarum jam.
 
 ```csharp
 public double Rotation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterImageMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

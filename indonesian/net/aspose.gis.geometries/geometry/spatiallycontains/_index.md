@@ -1,50 +1,50 @@
 ---
-title: Geometry.SpatiallyContains
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Menentukan apakah geometri ini secara spasial berisi geometri tertentu.
+title: "Geometry.SpatiallyContains"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Menentukan apakah geometri ini secara spasial berisi geometri yang ditentukan."
 type: docs
 weight: 360
 url: /id/net/aspose.gis.geometries/geometry/spatiallycontains/
 ---
 ## Geometry.SpatiallyContains method
 
-Menentukan apakah geometri ini secara spasial berisi geometri tertentu.
+Menentukan apakah geometri ini secara spasial berisi geometri yang ditentukan.
 
 ```csharp
 public bool SpatiallyContains(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true`jika geometri ini "mengandung secara spasial" geometri lain.`false` sebaliknya.
+`true` jika geometri ini "spatially contains" geometri lain. `false` sebaliknya.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometry tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometry ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji apakah satu geometri mengandung yang lain dalam hal matriks persimpangan DE-9IM. Metode ini setara dengan:
+Metode ini menguji apakah satu geometri berisi geometri lain dalam hal matriks irisan DE-9IM. Metode ini setara dengan:
 
 ```csharp
 other.Within(this);
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * method [Within](../../igeometry/within/)
 * method [Covers](../../igeometry/covers/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

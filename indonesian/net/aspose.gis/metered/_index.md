@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Metered kelas. Menyediakan metode untuk menyetel kunci terukur.
+title: "Kelas Metered"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Metered. Menyediakan metode untuk mengatur kunci bermeter"
 type: docs
-weight: 1280
+weight: 3420
 url: /id/net/aspose.gis/metered/
 ---
 ## Metered class
 
-Menyediakan metode untuk menyetel kunci terukur.
+Menyediakan metode untuk mengatur kunci bermeter.
 
 ```csharp
 public class Metered
@@ -16,16 +16,16 @@ public class Metered
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Mendapat kredit konsumsi |
-| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Mendapat ukuran file konsumsi |
-| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Menghapus lisensi penyiapan sebelumnya |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Menetapkan kunci publik dan pribadi terukur |
+| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Mendapatkan kredit konsumsi |
+| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Mendapatkan ukuran file konsumsi |
+| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Menghapus lisensi yang sebelumnya disiapkan |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Mengatur kunci publik dan privat bermeter |
 
-### Contoh
+## Contoh
 
-Dalam contoh ini, upaya akan dilakukan untuk menyetel kunci publik dan pribadi terukur
+Dalam contoh ini, akan dilakukan percobaan untuk mengatur kunci publik dan privat bermeter
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
-### Lihat juga
+file jar komponen:
 
-* ruang nama [Aspose.Gis](../../aspose.gis/)
-* perakitan [Aspose.GIS](../../)
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
+### Lihat Juga
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

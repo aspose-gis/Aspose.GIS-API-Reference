@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.IsFile
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AbstractPath metode. Mendapat nilai yang menunjukkan apakah jalur ini mengarah ke file yang sudah ada yang dapat dibuka untuk dibaca.
+title: "AbstractPath.IsFile"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode AbstractPath. Mengembalikan nilai yang menunjukkan apakah jalur ini menunjuk ke file yang ada dan dapat dibuka untuk dibaca"
 type: docs
 weight: 100
 url: /id/net/aspose.gis/abstractpath/isfile/
 ---
 ## AbstractPath.IsFile method
 
-Mendapat nilai yang menunjukkan apakah jalur ini mengarah ke file yang sudah ada yang dapat dibuka untuk dibaca.
+Mendapatkan nilai yang menunjukkan apakah jalur ini menunjuk ke file yang ada dan dapat dibuka untuk membaca.
 
 ```csharp
 public abstract bool IsFile()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika lokasi menunjuk ke sebuah file;`false` jika tidak.
+`true` jika lokasi mengarah ke file; `false` jika tidak.
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../)
-* ruang nama [Aspose.Gis](../../abstractpath/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

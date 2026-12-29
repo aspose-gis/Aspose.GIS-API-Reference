@@ -1,33 +1,33 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MapLayersGenerator metode. Menghasilkan peta.
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MapLayersGenerator metode. Hasilkan peta"
 type: docs
-weight: 20
+weight: 30
 url: /id/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
 
-Menghasilkan peta.
+Buat peta.
 
 ```csharp
 public static Map ProduceMap(MapGeneratorOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| options | MapGeneratorOptions | Opsi generator peta. |
+| opsi | MapGeneratorOptions | Opsi generator peta. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Peta yang telah selesai.
+Peta yang selesai.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* ruang nama [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

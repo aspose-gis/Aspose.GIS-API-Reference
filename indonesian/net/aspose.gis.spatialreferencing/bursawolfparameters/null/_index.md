@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Null
-second_title: Aspose.GIS untuk Referensi .NET API
-description: BursaWolfParameters Properti. Nilai khusus menunjukkan bahwa parameter tidak diketahui.
+title: "BursaWolfParameters.Null"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "BursaWolfParameters properti. Nilai khusus yang menunjukkan bahwa parameter tidak diketahui"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.spatialreferencing/bursawolfparameters/null/
@@ -14,10 +14,10 @@ Nilai khusus, menunjukkan bahwa parameter tidak diketahui.
 public static BursaWolfParameters Null { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

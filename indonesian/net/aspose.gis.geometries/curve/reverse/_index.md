@@ -1,23 +1,23 @@
 ---
-title: Curve.Reverse
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Curve metode. Membalikkan kurva ini.
+title: "Curve.Reverse"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Curve. Membalikkan kurva ini."
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/curve/reverse/
 ---
 ## Curve.Reverse method
 
-Membalikkan kurva ini.
+Membalik kurva ini.
 
 ```csharp
 public abstract void Reverse()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Curve](../)
-* ruang nama [Aspose.Gis.Geometries](../../curve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

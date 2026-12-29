@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SpatialReferenceSystem metode. Buat sistem referensi spasial berdasarkan kode EPSG yang ditentukan.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode SpatialReferenceSystem. Membuat sistem referensi spasial berdasarkan kode EPSG yang ditentukan"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
@@ -14,11 +14,11 @@ Buat sistem referensi spasial berdasarkan kode EPSG yang ditentukan.
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
 | epsg | Int32 | Kode EPSG dari sistem referensi spasial. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Sistem referensi spasial baru dengan kode EPSG yang ditentukan.
 
@@ -27,13 +27,13 @@ Sistem referensi spasial baru dengan kode EPSG yang ditentukan.
 | pengecualian | kondisi |
 | --- | --- |
 | ArgumentOutOfRangeException | Argumen tidak positif. |
-| NotSupportedException | Kode EPSG yang ditentukan tidak diketahui. |
+| NotSupportedException | Kode EPSG yang ditentukan tidak dikenal. |
 
-### Lihat juga
+### Lihat Juga
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

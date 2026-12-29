@@ -1,25 +1,25 @@
 ---
-title: VectorLayer.Open
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VectorLayer metode. Buka layer untuk dibaca.
+title: "VectorLayer.Open"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode VectorLayer. Buka lapisan untuk membaca"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/vectorlayer/open/
 ---
 ## Open(string, FileDriver) {#open_2}
 
-Buka layer untuk dibaca.
+Buka lapisan untuk membaca.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | String | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Lapisan hanya-baca.
 
@@ -27,34 +27,34 @@ Lapisan hanya-baca.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-Buka layer untuk dibaca.
+Buka lapisan untuk membaca.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | AbstractPath | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Lapisan hanya-baca.
 
@@ -62,36 +62,36 @@ Lapisan hanya-baca.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_3}
 
-Buka layer untuk dibaca.
+Buka lapisan untuk membaca.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Lapisan hanya-baca.
 
@@ -99,36 +99,36 @@ Lapisan hanya-baca.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-Buka layer untuk dibaca.
+Buka lapisan untuk membaca.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Lapisan hanya-baca.
 
@@ -136,18 +136,18 @@ Lapisan hanya-baca.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
 | [GisException](../../gisexception/) | Kesalahan membaca fitur dari file. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* ruang nama [Aspose.Gis](../../vectorlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

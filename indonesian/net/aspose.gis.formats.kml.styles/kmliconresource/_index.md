@@ -1,9 +1,9 @@
 ---
-title: Class KmlIconResource
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource kelas. Menentukan lokasi sumber daya ikon
+title: "Kelas KmlIconResource"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.Kml.Styles.KmlIconResource. Menentukan lokasi sumber daya ikon"
 type: docs
-weight: 480
+weight: 2120
 url: /id/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
@@ -16,19 +16,19 @@ public class KmlIconResource
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
 | [KmlIconResource](kmliconresource/)() | Konstruktor default. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Menentukan lokasi sumber daya sebagai URL. Nilai defaultnya adalah`null` berarti href tidak ada. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Menentukan lokasi sumber daya sebagai URL. Nilai default adalah `null` yang berarti href tidak ada. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

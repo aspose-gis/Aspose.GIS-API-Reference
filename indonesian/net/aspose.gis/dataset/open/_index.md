@@ -1,186 +1,186 @@
 ---
-title: Dataset.Open
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Dataset metode. Membuka kumpulan data.
+title: "Dataset.Open"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Dataset. Membuka dataset"
 type: docs
 weight: 20
 url: /id/net/aspose.gis/dataset/open/
 ---
 ## Open(string, FileDriver) {#open_3}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public static Dataset Open(string path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | String | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public static Dataset Open(AbstractPath path, FileDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_4}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public static Dataset Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | String | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | String | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke kumpulan data. |
-| driver | FileDriver | Sopir untuk digunakan. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke dataset. |
+| driver | FileDriver | Driver yang akan digunakan. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(IDbConnection, DatabaseDriver) {#open_2}
 
-Membuka kumpulan data.
+Membuka dataset.
 
 ```csharp
 public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| connection | IDbConnection | Membuka koneksi ke database. |
-| driver | DatabaseDriver | Sopir untuk digunakan. |
+| koneksi | IDbConnection | Koneksi terbuka ke basis data. |
+| driver | DatabaseDriver | Driver yang akan digunakan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`Dataset`](../).
+Sebuah instance dari [`Dataset`](../).
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Objek opsi memiliki tipe yang salah untuk driver ini. |
-| ArgumentNullException | Jalannya adalah`null`. |
-| [GisException](../../gisexception/) | Kesalahan membaca set data. |
+| ArgumentException | Objek Options memiliki tipe yang tidak tepat untuk driver ini. |
+| ArgumentNullException | Jalur adalah `null`. |
+| [GisException](../../gisexception/) | Kesalahan saat membaca dataset. |
 | IOException | Terjadi kesalahan I/O. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* ruang nama [Aspose.Gis](../../dataset/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

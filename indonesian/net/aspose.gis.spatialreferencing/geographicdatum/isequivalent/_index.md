@@ -1,56 +1,56 @@
 ---
-title: GeographicDatum.IsEquivalent
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicDatum metode. Menentukan apakah dua datum ekuivalen. Koordinat yang sama dari datum ekuivalen cocok dengan tempat yang sama di Bumi. Beberapa parameter datum ekuivalen bisa berbeda misalnyaName .
+title: "GeographicDatum.IsEquivalent"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode GeographicDatum. Menentukan apakah dua datum setara. Koordinat yang sama dari datum yang setara menunjukkan tempat yang sama di Bumi. Beberapa parameter dari datum yang setara dapat berbeda, misalnya Name"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.spatialreferencing/geographicdatum/isequivalent/
 ---
 ## IsEquivalent(GeographicDatum, GeographicDatum)
 
-Menentukan apakah dua datum ekuivalen. Koordinat yang sama dari datum ekuivalen cocok dengan tempat yang sama di Bumi. Beberapa parameter datum ekuivalen bisa berbeda, misalnya[`Name`](../../identifiableobject/name/) .
+Menentukan apakah dua datum setara. Koordinat yang sama dari datum yang setara menunjukkan tempat yang sama di Bumi. Beberapa parameter dari datum yang setara dapat berbeda, misalnya [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| datum1 | GeographicDatum | Tanggal pertama. |
-| datum2 | GeographicDatum | Tanggal kedua. |
+| datum1 | GeographicDatum | Datum pertama. |
+| datum2 | GeographicDatum | Datum kedua. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah dua datum setara.
+nilai bool, yang menunjukkan apakah dua datum setara.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(GeographicDatum)
 
-Menentukan apakah dua datum ekuivalen. Koordinat yang sama dari datum ekuivalen cocok dengan tempat yang sama di Bumi. Beberapa parameter datum ekuivalen bisa berbeda, misalnya[`Name`](../../identifiableobject/name/) .
+Menentukan apakah dua datum setara. Koordinat yang sama dari datum yang setara menunjukkan tempat yang sama di Bumi. Beberapa parameter dari datum yang setara dapat berbeda, misalnya [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public bool IsEquivalent(GeographicDatum other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | GeographicDatum | Datum lainnya. |
+| lain | GeographicDatum | Datum lain. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-nilai bool, menunjukkan apakah dua datum setara.
+nilai bool, yang menunjukkan apakah dua datum setara.
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeographicDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

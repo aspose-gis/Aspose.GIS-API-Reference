@@ -1,24 +1,24 @@
 ---
-title: SimpleLine.DashPattern
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLine Properti. Menentukan larik jarak yang menentukan panjang garis putusputus dan spasi dalam garis putusputus.
+title: "SimpleLine.DashPattern"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLine. Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.rendering.symbolizers/simpleline/dashpattern/
 ---
 ## SimpleLine.DashPattern property
 
-Menentukan larik jarak yang menentukan panjang garis putus-putus dan spasi dalam garis putus-putus.
+Menentukan array jarak yang menentukan panjang dash dan spasi bergantian pada garis putus-putus.
 
 ```csharp
 public IEnumerable<Measurement> DashPattern { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

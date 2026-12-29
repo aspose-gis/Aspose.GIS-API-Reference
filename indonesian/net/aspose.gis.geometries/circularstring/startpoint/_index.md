@@ -1,7 +1,7 @@
 ---
-title: CircularString.StartPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString Properti. Mengembalikan salinan titik awal kurva.
+title: "CircularString.StartPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti CircularString. Mengembalikan salinan titik awal dari kurva"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.geometries/circularstring/startpoint/
@@ -20,11 +20,11 @@ public override IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

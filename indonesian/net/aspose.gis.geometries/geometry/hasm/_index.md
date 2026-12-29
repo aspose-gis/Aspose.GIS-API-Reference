@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasM
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry Properti. Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat M.
+title: "Geometry.HasM"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Geometry. Mengembalikan nilai yang menunjukkan apakah instance ini memiliki koordinat M"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.geometries/geometry/hasm/
 ---
 ## Geometry.HasM property
 
-Mendapat nilai yang menunjukkan apakah instance ini memiliki koordinat M.
+Mendapatkan nilai yang menunjukkan apakah instance ini memiliki koordinat M.
 
 ```csharp
 public virtual bool HasM { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` jika instance ini memiliki koordinat M; jika tidak,`false` .
+`true` jika instance ini memiliki koordinat M; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

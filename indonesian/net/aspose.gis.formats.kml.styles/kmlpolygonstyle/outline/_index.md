@@ -1,23 +1,23 @@
 ---
-title: KmlPolygonStyle.Outline
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlPolygonStyle Properti. Menentukan apakah akan menguraikan poligon. Nilai default adalahtrue.
+title: "KmlPolygonStyle.Outline"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlPolygonStyle properti. Menentukan apakah poligon memiliki garis tepi. Nilai default adalah true"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/
 ---
 ## KmlPolygonStyle.Outline property
 
-Menentukan apakah akan menguraikan poligon. Nilai default adalah`true`.
+Menentukan apakah menggambar garis tepi poligon. Nilai default adalah `true`.
 
 ```csharp
 public bool Outline { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlPolygonStyle](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

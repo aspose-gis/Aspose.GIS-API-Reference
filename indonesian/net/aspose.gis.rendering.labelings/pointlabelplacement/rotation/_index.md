@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.Rotation
-second_title: Aspose.GIS untuk Referensi .NET API
-description: PointLabelPlacement Properti. Menentukan rotasi label dalam derajat.
+title: "PointLabelPlacement.Rotation"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti PointLabelPlacement. Menentukan rotasi label dalam derajat."
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering.labelings/pointlabelplacement/rotation/
@@ -14,10 +14,10 @@ Menentukan rotasi label dalam derajat.
 public double Rotation { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [PointLabelPlacement](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

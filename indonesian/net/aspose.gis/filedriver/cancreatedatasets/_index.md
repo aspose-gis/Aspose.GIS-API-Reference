@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanCreateDatasets
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FileDriver Properti. Mendapat nilai yang menunjukkan apakah driver ini dapat membuat kumpulan data.
+title: "FileDriver.CanCreateDatasets"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti FileDriver. Mengembalikan nilai yang menunjukkan apakah driver ini dapat membuat dataset"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/filedriver/cancreatedatasets/
 ---
 ## FileDriver.CanCreateDatasets property
 
-Mendapat nilai yang menunjukkan apakah driver ini dapat membuat kumpulan data.
+Mendapatkan nilai yang menunjukkan apakah driver ini dapat membuat dataset.
 
 ```csharp
 public abstract bool CanCreateDatasets { get; }
 ```
 
-### Nilai properti
+### Property Value
 
-`true` , jika driver ini dapat membuat kumpulan data; jika tidak,`false` .
+`true`, jika driver ini dapat membuat dataset; jika tidak, `false`.
 
-### Lihat juga
+### Lihat Juga
 
 * class [FileDriver](../)
-* ruang nama [Aspose.Gis](../../filedriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

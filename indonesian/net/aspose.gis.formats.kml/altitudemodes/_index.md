@@ -1,9 +1,9 @@
 ---
-title: Enum AltitudeModes
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.Kml.AltitudeModes enum. Mode ketinggian untuk geometri KML.
+title: "Enum AltitudeModes"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Aspose.Gis.Formats.Kml.AltitudeModes enum. Mode ketinggian untuk geometri KML"
 type: docs
-weight: 390
+weight: 2030
 url: /id/net/aspose.gis.formats.kml/altitudemodes/
 ---
 ## AltitudeModes enumeration
@@ -16,16 +16,16 @@ public enum AltitudeModes
 
 ### Nilai
 
-| Nama | Nilai | Keterangan |
+| Nama | Nilai | Deskripsi |
 | --- | --- | --- |
 | None | `0` | Tanpa mode ketinggian. |
-| RelativeToGround | `1` | Menafsirkan ketinggian sebagai nilai dalam meter di atas tanah. |
-| ClampToGround | `2` | Untuk kamera, pengaturan ini juga menempatkan kamera secara relatifToGround, karena menempatkan kamera tepat pada ketinggian medan berarti mata akan memotong medan (dan pandangan akan diblokir). |
-| Absolute | `3` | Menafsirkan ketinggian sebagai nilai dalam meter di atas permukaan laut. |
+| RelativeToGround | `1` | Menginterpretasikan ketinggian sebagai nilai dalam meter di atas tanah. |
+| ClampToGround | `2` | Untuk sebuah kamera, pengaturan ini juga menempatkan kamera relativeToGround, karena menempatkan kamera tepat pada ketinggian terrain berarti mata akan menembus terrain (dan tampilan akan terhalang). |
+| Absolute | `3` | Menginterpretasikan ketinggian sebagai nilai dalam meter di atas permukaan laut. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
+* assembly [Aspose.GIS](../../)
 
 

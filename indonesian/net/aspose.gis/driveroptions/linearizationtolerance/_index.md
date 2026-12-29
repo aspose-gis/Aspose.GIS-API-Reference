@@ -1,31 +1,31 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Aspose.GIS untuk Referensi .NET API
-description: DriverOptions Properti. Toleransi yang digunakan untuk linierisasi geometri kurva.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti DriverOptions. Toleransi yang digunakan untuk melinierkan geometri kurva."
 type: docs
 weight: 50
 url: /id/net/aspose.gis/driveroptions/linearizationtolerance/
 ---
 ## DriverOptions.LinearizationTolerance property
 
-Toleransi yang digunakan untuk linierisasi geometri kurva.
+Toleransi yang digunakan untuk melinierkan geometri kurva.
 
 ```csharp
 public double LinearizationTolerance { get; set; }
 ```
 
-### Nilai properti
+### Property Value
 
-Toleransi untuk diteruskan[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) sebelum menambahkan geometri.
+Toleransi yang diberikan ke [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) sebelum menambahkan geometri.
 
-### Perkataan
+## Catatan
 
-Ini adalah opsi pembuatan - ini tidak memengaruhi pembukaan. Jika driver tidak mendukung geometri non-linear, driver akan dilinierkan secara otomatis. Properti ini menentukan argumen ke[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) metode yang digunakan untuk linierisasi.
+Ini adalah opsi pembuatan - tidak memengaruhi pembukaan. Jika driver tidak mendukung geometri non-linear, mereka secara otomatis dilineariskan. Properti ini menentukan argumen untuk metode [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) yang digunakan untuk linearisasi.
 
-### Lihat juga
+### Lihat Juga
 
 * class [DriverOptions](../)
-* ruang nama [Aspose.Gis](../../driveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

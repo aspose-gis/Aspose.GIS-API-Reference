@@ -1,7 +1,7 @@
 ---
-title: ICurve.StartPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICurve Properti. Mengembalikan salinan titik awal kurva.
+title: "ICurve.StartPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ICurve. Mengembalikan salinan titik awal kurva"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/icurve/startpoint/
@@ -20,11 +20,11 @@ public IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../icurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

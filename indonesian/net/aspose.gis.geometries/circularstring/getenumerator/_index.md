@@ -1,28 +1,28 @@
 ---
-title: CircularString.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CircularString metode. Mengembalikan pencacah yang mengulang melalui koleksi.
+title: "CircularString.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode CircularString. Mengembalikan enumerator yang mengiterasi koleksi"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.geometries/circularstring/getenumerator/
 ---
 ## CircularString.GetEnumerator method
 
-Mengembalikan pencacah yang mengulang melalui koleksi.
+Mengembalikan enumerator yang mengiterasi koleksi.
 
 ```csharp
 public IEnumerator<IPoint> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk melakukan iterasi melalui koleksi.
+Enumerator yang dapat digunakan untuk mengiterasi koleksi.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* ruang nama [Aspose.Gis.Geometries](../../circularstring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

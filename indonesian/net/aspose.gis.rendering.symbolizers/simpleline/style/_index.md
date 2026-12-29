@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Style
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleLine Properti. Menentukan bagaimana garis simbol harus digambar.
+title: "SimpleLine.Style"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleLine. Menentukan bagaimana garis simbol harus digambar"
 type: docs
 weight: 90
 url: /id/net/aspose.gis.rendering.symbolizers/simpleline/style/
@@ -14,11 +14,11 @@ Menentukan bagaimana garis simbol harus digambar.
 public StrokeStyle Style { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

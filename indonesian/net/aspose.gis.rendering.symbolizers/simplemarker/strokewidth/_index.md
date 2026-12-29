@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeWidth
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SimpleMarker Properti. Menentukan lebar garis.
+title: "SimpleMarker.StrokeWidth"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti SimpleMarker. Menentukan lebar garis"
 type: docs
 weight: 140
 url: /id/net/aspose.gis.rendering.symbolizers/simplemarker/strokewidth/
@@ -20,11 +20,11 @@ public Measurement StrokeWidth { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Nilai kurang dari nol. |
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

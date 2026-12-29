@@ -1,61 +1,61 @@
 ---
-title: RasterLayer.Crop
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer metode. Pangkas lapisan raster menggunakan formulir bentuk dan topeng pita.
+title: "RasterLayer.Crop"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RasterLayer. Memotong lapisan raster menggunakan bentuk dan masker pita"
 type: docs
 weight: 110
 url: /id/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-Pangkas lapisan raster menggunakan formulir bentuk (dan topeng pita).
+Memotong lapisan raster menggunakan bentuk (dan masker pita).
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri mewakili bentuk bentuk. |
-| masks | Double[] | Masker untuk lapisan tanaman |
+| geometri | IGeometry | Geometri mewakili bentuk. |
+| masker | Double[] | Masker untuk lapisan potongan |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan raster yang dipotong. Jika tidak ada persimpangan ditemukan kembali`null`.
+Lapisan raster yang dipotong. Jika tidak ada perpotongan yang ditemukan, mengembalikan `null`.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen tidak boleh nol. Nama parameter: geometri. |
-| NotSupportedException | Argumen tidak boleh berbeda dari poligon atau permukaan. Nama parameter: geometri. |
-| InvalidOperationException | Lapisan asli tidak boleh berupa CropRasterLayer lain. |
+| ArgumentNullException | Argumen tidak boleh null. Nama parameter: geometry. |
+| NotSupportedException | Argumen tidak boleh berbeda dari poligon atau permukaan. Nama parameter: geometry. |
+| InvalidOperationException | Lapisan asli tidak boleh menjadi CropRasterLayer lain. |
 | [GisException](../../../aspose.gis/gisexception/) | Kesalahan saat memotong lapisan. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Crop(double[]) {#crop_1}
 
-Pangkas lapisan raster menggunakan band mask).
+Memotong lapisan raster menggunakan masker pita).
 
 ```csharp
 public RasterLayer Crop(double[] masks)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| masks | Double[] | Masker untuk lapisan tanaman |
+| masker | Double[] | Masker untuk lapisan potongan |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Lapisan raster yang dipotong. Jika tidak ada persimpangan ditemukan kembali`null`.
+Lapisan raster yang dipotong. Jika tidak ada perpotongan yang ditemukan, mengembalikan `null`.
 
 ### Pengecualian
 
@@ -63,10 +63,10 @@ Lapisan raster yang dipotong. Jika tidak ada persimpangan ditemukan kembali`null
 | --- | --- |
 | InvalidOperationException |  |
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

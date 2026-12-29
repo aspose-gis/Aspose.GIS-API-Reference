@@ -1,14 +1,14 @@
 ---
-title: Interface IPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Geometries.IPoint antarmuka. Satu lokasi dalam ruang koordinat.
+title: "Antarmuka IPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Antarmuka Aspose.Gis.Geometries.IPoint. Sebuah lokasi tunggal dalam ruang koordinat"
 type: docs
-weight: 1090
+weight: 2870
 url: /id/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-Satu lokasi dalam ruang koordinat.
+Sebuah lokasi tunggal dalam ruang koordinat.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry
@@ -16,23 +16,23 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Mendapatkan m-coordinate. |
+| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Mendapatkan koordinat m. |
 | [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Mendapatkan koordinat x. |
 | [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Mendapatkan koordinat y. |
-| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Mendapatkan koordinat-z. |
+| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Mendapatkan koordinat z. |
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Mendapatkan salinan geometri ini yang dapat diedit. |
+| [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Mendapatkan salinan yang dapat diedit dari geometri ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../igeometry/)
-* ruang nama [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

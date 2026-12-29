@@ -1,7 +1,7 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: SqlServerOptions konstruktor. Buat instance baru.
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "SqlServerOptions konstruktor. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public SqlServerOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SqlServerOptions](../)
-* ruang nama [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

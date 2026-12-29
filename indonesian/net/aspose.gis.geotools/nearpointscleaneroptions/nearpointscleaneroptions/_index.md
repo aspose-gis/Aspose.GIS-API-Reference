@@ -1,43 +1,43 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: NearPointsCleanerOptions konstruktor. Buat instance dengan kolom init secara default.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor NearPointsCleanerOptions. Membuat sebuah instance dengan bidang inisialisasi secara default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-Buat instance dengan kolom init secara default.
+Buat sebuah instance dengan bidang inisialisasi secara default.
 
 ```csharp
 public NearPointsCleanerOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [NearPointsCleanerOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-Buat salinan instance[`NearPointsCleanerOptions`](../) .
+Buat salinan instance [`NearPointsCleanerOptions`](../).
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | Objek sumber. |
+| sumber | NearPointsCleanerOptions | Objek sumber. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [NearPointsCleanerOptions](../)
-* ruang nama [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

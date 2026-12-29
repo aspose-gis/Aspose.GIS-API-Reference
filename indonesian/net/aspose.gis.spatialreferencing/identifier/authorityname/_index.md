@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityName
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Identifier Properti. Nama otoritas yang memberikanAuthorityUniqueIdentifier .
+title: "Identifier.AuthorityName"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Identifier. Nama otoritas yang memberikan AuthorityUniqueIdentifier"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.spatialreferencing/identifier/authorityname/
 ---
 ## Identifier.AuthorityName property
 
-Nama otoritas, yang memberikan[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) .
+Nama otoritas yang memberikan [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/).
 
 ```csharp
 public string AuthorityName { get; }
 ```
 
-### Contoh
+## Contoh
 
 EPSG
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../identifier/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

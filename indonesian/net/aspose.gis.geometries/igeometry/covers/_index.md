@@ -1,49 +1,49 @@
 ---
-title: IGeometry.Covers
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometry metode. Menentukan apakah geometri ini mencakup geometri tertentu.
+title: "IGeometry.Covers"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometry. Menentukan apakah geometri ini meliputi geometri yang ditentukan"
 type: docs
 weight: 150
 url: /id/net/aspose.gis.geometries/igeometry/covers/
 ---
 ## IGeometry.Covers method
 
-Menentukan apakah geometri ini mencakup geometri tertentu.
+Menentukan apakah geometri ini menutupi geometri yang ditentukan.
 
 ```csharp
 public bool Covers(IGeometry other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IGeometry | Sebuah geometri. |
+| lain | IGeometry | Sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-`true` jika geometri ini "mencakup spasial" geometri lain.`false` sebaliknya.
+`true` jika geometri ini "spatially covers" geometri lain. `false` sebaliknya.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah`null`. |
-| ArgumentException | Salah satu geometri tidak valid sehingga operasi tidak dapat diselesaikan. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) geometri tidak setara. Anda dapat menggunakan[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
+| ArgumentNullException | Argumen adalah `null`. |
+| ArgumentException | Salah satu geometry tidak valid sehingga operasi tidak dapat diselesaikan. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dari geometri tidak setara. Anda dapat menggunakan [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) untuk mengonversi geometri ke sistem referensi spasial yang sama. |
 
-### Perkataan
+## Catatan
 
-Metode ini menguji apakah satu geometri mencakup geometri lainnya dalam bentuk matriks persimpangan DE-9IM. Satu geometri mencakup geometri lainnya, jika geometri berisi setiap titik dari geometri lain. Metode ini mirip dengan[`SpatiallyContains`](../spatiallycontains/) , tetapi kembali`true` lebih sering, karena tidak membedakan antara titik interior dan batas. Jadi, jika geometri A terletak pada batas geometri B,[`SpatiallyContains`](../spatiallycontains/) pengembalian`false` , saat metode ini kembali`true`. Metode ini setara dengan:
+Metode ini menguji apakah satu geometri meliputi geometri lain dalam hal matriks interseksi DE-9IM. Satu geometri meliputi geometri lain, jika geometri tersebut berisi setiap titik dari geometri lain. Metode ini mirip dengan [`SpatiallyContains`](../spatiallycontains/), tetapi mengembalikan `true` lebih sering, karena tidak membedakan antara titik interior dan batas. Jadi, jika geometri A berada pada batas geometri B, [`SpatiallyContains`](../spatiallycontains/) mengembalikan `false`, sementara metode ini mengembalikan `true`. Metode ini setara dengan:
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

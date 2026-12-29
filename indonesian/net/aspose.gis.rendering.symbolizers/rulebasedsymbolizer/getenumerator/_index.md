@@ -1,28 +1,28 @@
 ---
-title: RuleBasedSymbolizer.GetEnumerator
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedSymbolizer metode. Mengembalikan enumerator yang mengulang melalui aturan.
+title: "RuleBasedSymbolizer.GetEnumerator"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode RuleBasedSymbolizer. Mengembalikan enumerator yang mengiterasi melalui aturan"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/
 ---
 ## RuleBasedSymbolizer.GetEnumerator method
 
-Mengembalikan enumerator yang mengulang melalui aturan.
+Mengembalikan enumerator yang mengiterasi melalui aturan.
 
 ```csharp
 public IEnumerator<Rule> GetEnumerator()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Enumerator yang dapat digunakan untuk mengulangi aturan.
+Enumerator yang dapat digunakan untuk mengiterasi aturan-aturan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

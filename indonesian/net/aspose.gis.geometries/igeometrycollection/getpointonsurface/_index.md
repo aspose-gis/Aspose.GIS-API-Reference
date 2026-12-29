@@ -1,28 +1,28 @@
 ---
-title: IGeometryCollection.GetPointOnSurface
-second_title: Aspose.GIS untuk Referensi .NET API
-description: IGeometryCollection metode. Menemukan titik yang dijamin berada di salah satu permukaan dalam koleksi ini.
+title: "IGeometryCollection.GetPointOnSurface"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode IGeometryCollection. Menemukan titik yang dijamin berada pada salah satu permukaan dalam koleksi ini."
 type: docs
 weight: 30
 url: /id/net/aspose.gis.geometries/igeometrycollection/getpointonsurface/
 ---
 ## IGeometryCollection.GetPointOnSurface method
 
-Menemukan titik yang dijamin berada di salah satu permukaan dalam koleksi ini.
+Menemukan titik yang dijamin berada pada salah satu permukaan dalam koleksi ini.
 
 ```csharp
 public IPoint GetPointOnSurface()
 ```
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Sebuah titik di salah satu permukaan. Titik kosong jika kumpulan ini tidak berisi permukaan atau semua permukaan kosong.
+Sebuah titik pada salah satu permukaan. Titik kosong jika koleksi ini tidak berisi permukaan atau semua permukaan kosong.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * interface [IGeometryCollection](../)
-* ruang nama [Aspose.Gis.Geometries](../../igeometrycollection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

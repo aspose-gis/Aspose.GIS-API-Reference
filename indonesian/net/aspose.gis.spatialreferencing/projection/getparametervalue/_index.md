@@ -1,25 +1,25 @@
 ---
-title: Projection.GetParameterValue
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Projection metode. Mendapat parameter dengan nama tertentu dari proyeksi ini.
+title: "Projection.GetParameterValue"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Projection. Mendapatkan parameter dengan nama yang ditentukan dari proyeksi ini"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.spatialreferencing/projection/getparametervalue/
 ---
 ## Projection.GetParameterValue method
 
-Mendapat parameter dengan nama tertentu dari proyeksi ini.
+Mendapatkan parameter dengan nama yang ditentukan dari proyeksi ini.
 
 ```csharp
 public double GetParameterValue(string name, ParameterType type = ParameterType.Other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama parameter. |
-| type | ParameterType | Jenis parameter. Mendefinisikan faktor unit yang akan dihapus penerapannya: jika jenisnya adalahLinear Kemudian[`LinearParametersUnit`](../linearparametersunit/) akan diterapkan kembali dan hasilnya akan dalam meter. jika jenisnya adalahAngular Kemudian[`AngularParametersUnit`](../angularparametersunit/) akan diterapkan kembali dan hasilnya akan dalam radians. jika jenisnya adalahOthernilai parameter akan dikembalikan 'apa adanya'. |
+| nama | String | Nama parameter. |
+| type | ParameterType | Jenis parameter. Menentukan faktor unit yang akan diterapkan: jika tipe adalah Linear maka [`LinearParametersUnit`](../linearparametersunit/) akan diterapkan dan hasilnya dalam meter. jika tipe adalah Angular maka [`AngularParametersUnit`](../angularparametersunit/) akan diterapkan dan hasilnya dalam radian. jika tipe adalah Other nilai parameter akan dikembalikan 'as is'. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Parameter dengan nama yang ditentukan.
 
@@ -27,14 +27,14 @@ Parameter dengan nama yang ditentukan.
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah nol. |
+| ArgumentNullException | Argumen bernilai null. |
 | InvalidOperationException | Tidak ada parameter dengan nama ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projection/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Projection
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystem Properti. Proyeksi yang diterapkanBase untuk mendapatkan SRS. ini
+title: "ProjectedSpatialReferenceSystem.Projection"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "ProjectedSpatialReferenceSystem property. Proyeksi yang diterapkan pada Base untuk mendapatkan SRS ini."
 type: docs
 weight: 90
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-Proyeksi, yang diterapkan[`Base`](../base/) untuk mendapatkan SRS. ini
+Proyeksi yang diterapkan pada [`Base`](../base/) untuk mendapatkan SRS ini.
 
 ```csharp
 public abstract Projection Projection { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Projection](../../projection/)
 * class [ProjectedSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

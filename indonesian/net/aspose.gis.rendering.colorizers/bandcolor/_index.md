@@ -1,14 +1,14 @@
 ---
-title: Class BandColor
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Rendering.Colorizers.BandColor kelas. Mengaitkan nilai pita dan komponen warna untuk indeks pita yang ditentukan. Ada nilai pita antara min dan maks yang akan diinterpolasi secara linear.
+title: "Kelas BandColor"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Rendering.Colorizers.BandColor. Mengasosiasikan nilai pita dan komponen warna untuk indeks pita yang ditentukan. Nilai pita antara minimum dan maksimum akan diinterpolasi secara linier"
 type: docs
-weight: 1500
+weight: 3950
 url: /id/net/aspose.gis.rendering.colorizers/bandcolor/
 ---
 ## BandColor class
 
-Mengaitkan nilai pita dan komponen warna untuk indeks pita yang ditentukan. Ada nilai pita antara min dan maks yang akan diinterpolasi secara linear.
+Mengaitkan nilai pita dan komponen warna untuk indeks pita yang ditentukan. Nilai pita antara minimum dan maksimum akan diinterpolasi secara linear.
 
 ```csharp
 public class BandColor
@@ -16,21 +16,21 @@ public class BandColor
 
 ## Konstruktor
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BandColor](bandcolor/)() | Konstruktor default. |
+| [BandColor](bandcolor/)() | Menginisialisasi sebuah instance baru dari kelas `BandColor`. |
 
 ## Properti
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | Menentukan indeks band. Penomoran dimulai dari 0. |
-| [Max](../../aspose.gis.rendering.colorizers/bandcolor/max/) { get; set; } | Menentukan nilai maks. |
-| [Min](../../aspose.gis.rendering.colorizers/bandcolor/min/) { get; set; } | Menentukan nilai min. |
+| [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | Menentukan indeks pita. Penomoran dimulai dari 0. |
+| [Max](../../aspose.gis.rendering.colorizers/bandcolor/max/) { get; set; } | Menentukan nilai maksimum. |
+| [Min](../../aspose.gis.rendering.colorizers/bandcolor/min/) { get; set; } | Menentukan nilai minimum. |
 
-### Lihat juga
+### Lihat Juga
 
-* ruang nama [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

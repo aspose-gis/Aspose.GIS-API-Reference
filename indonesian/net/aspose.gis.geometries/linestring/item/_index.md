@@ -1,41 +1,41 @@
 ---
-title: LineString.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString Properti. Mendapat atau menyetelIPoint pada indeks yang ditentukan.
+title: "LineString.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti LineString. Mendapatkan atau mengatur IPoint pada indeks yang ditentukan"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.geometries/linestring/item/
 ---
 ## LineString indexer
 
-Mendapat atau menyetel[`IPoint`](../../ipoint/) pada indeks yang ditentukan.
+Mendapatkan atau mengatur [`IPoint`](../../ipoint/) pada indeks yang ditentukan.
 
 ```csharp
 public IPoint this[int index] { get; set; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks. |
+| indeks | Indeks. |
 
-### Nilai properti
+### Property Value
 
-Itu[`IPoint`](../../ipoint/) .
+[`IPoint`](../../ipoint/) tersebut.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
 | ArgumentOutOfRangeException | Indeks berada di luar jangkauan. |
-| ArgumentNullException | Nilainya adalah`null`. |
+| ArgumentNullException | Nilainya adalah `null`. |
 | ArgumentException | Titik kosong. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) geometri ini dan[`SpatialReferenceSystem`](../spatialreferencesystem/) argumen keduanya tidak`null` dan tidak sama satu sama lain. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dari geometri ini dan [`SpatialReferenceSystem`](../spatialreferencesystem/) dari argumen keduanya tidak `null` dan tidak sama satu sama lain.` |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

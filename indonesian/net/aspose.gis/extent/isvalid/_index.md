@@ -1,27 +1,27 @@
 ---
-title: Extent.IsValid
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Extent Properti. Menentukan apakah iniExtent valid.
+title: "Extent.IsValid"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Extent. Menentukan apakah Extent ini valid"
 type: docs
 weight: 40
 url: /id/net/aspose.gis/extent/isvalid/
 ---
 ## Extent.IsValid property
 
-Menentukan apakah ini[`Extent`](../) valid.
+Menentukan apakah [`Extent`](../) ini valid.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Perkataan
+## Catatan
 
-Batas yang valid tidak memiliki nilai negatif[`Width`](../width/) Dan[`Height`](../height/) . Juga, semua nilainya tidak`NaN` dan terbatas.
+Extent yang valid memiliki [`Width`](../width/) dan [`Height`](../height/) yang tidak negatif. Juga, semua nilainya bukan `NaN` dan bersifat hingga.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Extent](../)
-* ruang nama [Aspose.Gis](../../extent/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

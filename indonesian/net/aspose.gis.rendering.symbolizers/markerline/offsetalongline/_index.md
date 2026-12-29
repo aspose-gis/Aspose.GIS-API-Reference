@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.OffsetAlongLine
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MarkerLine Properti. Menentukan offset sepanjang garis untuk penanda pertama.
+title: "MarkerLine.OffsetAlongLine"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti MarkerLine. Menentukan offset sepanjang garis untuk penanda pertama"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
@@ -14,11 +14,11 @@ Menentukan offset sepanjang garis untuk penanda pertama.
 public Measurement OffsetAlongLine { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

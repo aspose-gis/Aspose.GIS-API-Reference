@@ -1,24 +1,24 @@
 ---
-title: Labeling.Null
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Labeling Properti. Mendapat contoh dariNullLabeling .
+title: "Labeling.Null"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Labeling. Mendapatkan instance dari NullLabeling."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-Mendapat contoh dari[`NullLabeling`](../../nulllabeling/) .
+Mendapatkan instance dari [`NullLabeling`](../../nulllabeling/).
 
 ```csharp
 public static NullLabeling Null { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* ruang nama [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

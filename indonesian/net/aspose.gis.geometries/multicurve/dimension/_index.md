@@ -1,24 +1,24 @@
 ---
-title: MultiCurve.Dimension
-second_title: Aspose.GIS untuk Referensi .NET API
-description: MultiCurve Properti. Mendapat dimensi topologi iniGeometry .
+title: "MultiCurve.Dimension"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "MultiCurve properti. Mendapatkan dimensi topologis dari Geometry ini"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.geometries/multicurve/dimension/
 ---
 ## MultiCurve.Dimension property
 
-Mendapat dimensi topologi ini[`Geometry`](../../geometry/) .
+Mendapatkan dimensi topologis dari [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiCurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../multicurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

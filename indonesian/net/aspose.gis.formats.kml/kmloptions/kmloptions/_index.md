@@ -1,7 +1,7 @@
 ---
-title: KmlOptions.KmlOptions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlOptions konstruktor. Buat instance baru.
+title: "KmlOptions.KmlOptions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor KmlOptions. Membuat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml/kmloptions/kmloptions/
@@ -14,10 +14,10 @@ Buat instance baru.
 public KmlOptions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlOptions](../)
-* ruang nama [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

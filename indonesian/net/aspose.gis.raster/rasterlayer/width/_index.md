@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.Width
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer Properti. Mendapatkan lebar raster dalam piksel. Juga dikenal sebagai jumlah kolom.
+title: "RasterLayer.Width"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RasterLayer. Mendapatkan lebar raster dalam piksel. Juga dikenal sebagai jumlah kolom"
 type: docs
 weight: 100
 url: /id/net/aspose.gis.raster/rasterlayer/width/
@@ -14,10 +14,10 @@ Mendapatkan lebar raster dalam piksel. Juga dikenal sebagai jumlah kolom.
 public abstract int Width { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicDatum.ToWgs84Parameters
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeographicDatum Properti. BursaWolfParamters yang dapat digunakan untuk mengubah koordinat pada datum ini menjadi koordinat pada datum WGS84.
+title: "GeographicDatum.ToWgs84Parameters"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti GeographicDatum. BursaWolfParamters yang dapat digunakan untuk mengubah koordinat dalam datum ini menjadi koordinat dalam datum WGS84"
 type: docs
 weight: 80
 url: /id/net/aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/
 ---
 ## GeographicDatum.ToWgs84Parameters property
 
-BursaWolfParamters yang dapat digunakan untuk mengubah koordinat pada datum ini menjadi koordinat pada datum WGS84.
+BursaWolfParamters yang dapat digunakan untuk mengubah koordinat dalam datum ini menjadi koordinat dalam datum WGS84.
 
 ```csharp
 public BursaWolfParameters ToWgs84Parameters { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [GeographicDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

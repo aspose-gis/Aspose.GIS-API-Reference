@@ -1,116 +1,116 @@
 ---
-title: Point.Point
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Point konstruktor. Menginisialisasi instance baru dariPoint kelas.
+title: "Point.Point"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor Point. Menginisialisasi instance baru dari kelas Point"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-Menginisialisasi instance baru dari[`Point`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Point`](../).
 
 ```csharp
 public Point()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double) {#constructor_2}
 
-Menginisialisasi instance baru dari[`Point`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Point`](../).
 
 ```csharp
 public Point(double x, double y)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| x | Double | Nilai koordinat X. |
-| y | Double | Nilai koordinat Y. |
+| x | Double | Nilai untuk koordinat X. |
+| y | Double | Nilai untuk koordinat Y. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double) {#constructor_3}
 
-Menginisialisasi instance baru dari[`Point`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| x | Double | Nilai koordinat X. |
-| y | Double | Nilai koordinat Y. |
-| z | Double | Nilai koordinat Z. |
+| x | Double | Nilai untuk koordinat X. |
+| y | Double | Nilai untuk koordinat Y. |
+| z | Double | Nilai untuk koordinat Z. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double, double) {#constructor_4}
 
-Menginisialisasi instance baru dari[`Point`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z, double m)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| x | Double | Nilai koordinat X. |
-| y | Double | Nilai koordinat Y. |
-| z | Double | Nilai koordinat Z. |
+| x | Double | Nilai untuk koordinat X. |
+| y | Double | Nilai untuk koordinat Y. |
+| z | Double | Nilai untuk koordinat Z. |
 | m | Double | Nilai untuk koordinat M. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(IPoint) {#constructor_1}
 
-Menginisialisasi instance baru dari[`Point`](../) kelas.
+Menginisialisasi instance baru dari kelas [`Point`](../).
 
 ```csharp
 public Point(IPoint other)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| other | IPoint | Yang lain[`IPoint`](../../ipoint/) untuk menyalin data dari. |
+| other | IPoint | Objek [`IPoint`](../../ipoint/) lain untuk menyalin data darinya. |
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumennya adalah`null`. |
+| ArgumentNullException | Argumen tersebut bernilai `null`. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* ruang nama [Aspose.Gis.Geometries](../../point/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

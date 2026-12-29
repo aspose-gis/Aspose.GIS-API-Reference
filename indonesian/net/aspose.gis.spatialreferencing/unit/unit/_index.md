@@ -1,7 +1,7 @@
 ---
-title: Unit.Unit
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Unit konstruktor. Buat instance baru.
+title: "Unit.Unit"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor Unit. Buat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/unit/unit/
@@ -14,17 +14,17 @@ Buat instance baru.
 public Unit(string name, double factor, Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | Nama unit. |
-| factor | Double | Faktorkan ke meter, jika ini adalah satuan panjang, atau ke radian, jika ini adalah satuan sudut. |
-| identifier | Identifier | Pengenal unit. |
+| nama | String | Nama unit. |
+| factor | Double | Faktor ke meter, jika ini unit panjang, atau ke radian, jika ini unit sudut. |
+| pengidentifikasi | Pengidentifikasi | Pengidentifikasi unit. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../unit/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

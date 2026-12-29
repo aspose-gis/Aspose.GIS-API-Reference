@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.ArrayAsString
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeoJsonOptions Properti. Apakah akan mengekspos array string integer atau real JSon sebagai string.
+title: "GeoJsonOptions.ArrayAsString"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "GeoJsonOptions properti. Apakah mengekspor array JSon berisi string, integer, atau real sebagai string"
 type: docs
 weight: 20
 url: /id/net/aspose.gis.formats.geojson/geojsonoptions/arrayasstring/
 ---
 ## GeoJsonOptions.ArrayAsString property
 
-Apakah akan mengekspos array string, integer, atau real JSon sebagai string.
+Apakah akan mengekspos array JSon berisi string, integer, atau real sebagai string.
 
 ```csharp
 public bool ArrayAsString { get; set; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [GeoJsonOptions](../)
-* ruang nama [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

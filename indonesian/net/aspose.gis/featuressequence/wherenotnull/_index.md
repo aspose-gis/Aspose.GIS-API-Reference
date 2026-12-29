@@ -1,9 +1,9 @@
 ---
-title: FeaturesSequence.WhereNotNull
-second_title: Aspose.GIS untuk Referensi .NET API
-description: FeaturesSequence metode. Memilih fitur dengan atribut tidak sama dengan null.
+title: "FeaturesSequence.WhereNotNull"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode FeaturesSequence. Memilih fitur dengan atribut tidak sama dengan null"
 type: docs
-weight: 120
+weight: 130
 url: /id/net/aspose.gis/featuressequence/wherenotnull/
 ---
 ## FeaturesSequence.WhereNotNull method
@@ -14,24 +14,24 @@ Memilih fitur dengan atribut tidak sama dengan null.
 public virtual FeaturesSequence WhereNotNull(string attributeName)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| attributeName | String | Atribut yang akan difilter menurut. |
+| attributeName | String | Atribut untuk difilter. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Fitur dengan nilai atribut tidak sama dengan nol.
+Fitur dengan nilai atribut tidak sama dengan null.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Tidak ada atribut dengan nama seperti itu dalam urutan fitur ini. |
+| ArgumentException | Tidak ada atribut dengan nama tersebut dalam urutan fitur ini. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [FeaturesSequence](../)
-* ruang nama [Aspose.Gis](../../featuressequence/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

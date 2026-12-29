@@ -1,7 +1,7 @@
 ---
-title: ICurve.EndPoint
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICurve Properti. Mengembalikan salinan titik akhir kurva.
+title: "ICurve.EndPoint"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ICurve. Mengembalikan salinan titik akhir kurva"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/icurve/endpoint/
@@ -20,11 +20,11 @@ public IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | Geometri kosong. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* ruang nama [Aspose.Gis.Geometries](../../icurve/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

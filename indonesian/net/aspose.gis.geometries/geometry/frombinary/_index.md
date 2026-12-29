@@ -1,79 +1,79 @@
 ---
-title: Geometry.FromBinary
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Geometry metode. Membuat geometri dari representasi Biner Terkenalnya.
+title: "Geometry.FromBinary"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode Geometry. Membuat sebuah geometry dari representasi WellKnown Binary-nya"
 type: docs
-weight: 460
+weight: 470
 url: /id/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Membuat geometri dari representasi Biner Terkenalnya.
+Membuat geometri dari representasi Well-Known Binary-nya.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| wkb | Byte[] | Representasi Biner Terkenal dari geometri. |
+| wkb | Byte[] | Representasi Well-Known Binary dari sebuah geometry. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang diwakili oleh argumen.
+Sebuah geometri yang direpresentasikan oleh argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah nol. |
-| NotSupportedException | Argumen mewakili geometri dari tipe yang tidak didukung. |
+| ArgumentNullException | Argumen bernilai null. |
+| NotSupportedException | Argumen mewakili geometri dengan tipe yang tidak didukung. |
 | FormatException | Argumen bukan Well-Known Binary yang valid. |
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Membuat geometri dari representasi Biner Terkenalnya.
+Membuat geometri dari representasi Well-Known Binary-nya.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| wkb | Byte[] | Representasi Biner Terkenal dari geometri. |
-| spatialReferenceSystem | SpatialReferenceSystem | Sistem Referensi Spasial untuk ditugaskan ke geometri. |
+| wkb | Byte[] | Representasi Well-Known Binary dari sebuah geometry. |
+| spatialReferenceSystem | SpatialReferenceSystem | Sistem Referensi Spasial yang akan diberikan ke geometri. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri yang diwakili oleh argumen.
+Sebuah geometri yang direpresentasikan oleh argumen.
 
 ### Pengecualian
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentNullException | Argumen adalah nol. |
-| NotSupportedException | Argumen mewakili geometri dari tipe yang tidak didukung. |
+| ArgumentNullException | Argumen bernilai null. |
+| NotSupportedException | Argumen mewakili geometri dengan tipe yang tidak didukung. |
 | FormatException | Argumen bukan Well-Known Binary yang valid. |
 
-### Perkataan
+## Catatan
 
-Jika ada byte ekstra setelah geometri aFormatException pengecualian dilemparkan.
+Jika ada byte tambahan setelah geometry, pengecualian FormatException akan dilempar.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* ruang nama [Aspose.Gis.Geometries](../../geometry/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

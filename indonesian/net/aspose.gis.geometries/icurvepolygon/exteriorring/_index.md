@@ -1,28 +1,32 @@
 ---
-title: ICurvePolygon.ExteriorRing
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ICurvePolygon Properti. Mendapat ring luar.
+title: "ICurvePolygon.ExteriorRing"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ICurvePolygon. Mengambil cincin luar"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.geometries/icurvepolygon/exteriorring/
 ---
 ## ICurvePolygon.ExteriorRing property
 
-Mendapat ring luar.
+Mendapatkan cincin luar.
 
 ```csharp
 public ICurve ExteriorRing { get; }
 ```
 
-### Nilai properti
+### Nilai Kembali
 
-Cincin bagian luar.
+Cincin luar.
 
-### Lihat juga
+### Property Value
+
+Cincin luar.
+
+### Lihat Juga
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* ruang nama [Aspose.Gis.Geometries](../../icurvepolygon/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

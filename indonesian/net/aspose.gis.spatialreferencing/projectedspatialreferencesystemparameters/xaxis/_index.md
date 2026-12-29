@@ -1,7 +1,7 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: Aspose.GIS untuk Referensi .NET API
-description: ProjectedSpatialReferenceSystemParameters Properti. Sumbu yang menggambarkan dimensi X horizontal. Default ke sumbu dengan arah timur.
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti ProjectedSpatialReferenceSystemParameters. Sumbu yang menggambarkan dimensi horizontal X. Default ke sumbu dengan arah timur."
 type: docs
 weight: 80
 url: /id/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
@@ -18,13 +18,13 @@ public Axis XAxis { get; set; }
 
 | pengecualian | kondisi |
 | --- | --- |
-| ArgumentException | Dilempar dari setter jika arah sumbu tidakEast atauWest . |
+| ArgumentException | Dilempar dari setter jika arah sumbu bukan Timur atau Barat. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

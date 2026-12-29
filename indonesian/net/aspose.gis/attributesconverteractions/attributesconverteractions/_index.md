@@ -1,7 +1,7 @@
 ---
-title: AttributesConverterActions.AttributesConverterActions
-second_title: Aspose.GIS untuk Referensi .NET API
-description: AttributesConverterActions konstruktor. Konstruktor default.
+title: "AttributesConverterActions.AttributesConverterActions"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor AttributesConverterActions. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis/attributesconverteractions/attributesconverteractions/
@@ -14,10 +14,10 @@ Konstruktor default.
 public AttributesConverterActions()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [AttributesConverterActions](../)
-* ruang nama [Aspose.Gis](../../attributesconverteractions/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

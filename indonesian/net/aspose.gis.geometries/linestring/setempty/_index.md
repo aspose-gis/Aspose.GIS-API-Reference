@@ -1,23 +1,23 @@
 ---
-title: LineString.SetEmpty
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LineString metode. Membuat iniGeometry kosong.
+title: "LineString.SetEmpty"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode LineString. Membuat Geometry ini kosong"
 type: docs
 weight: 170
 url: /id/net/aspose.gis.geometries/linestring/setempty/
 ---
 ## LineString.SetEmpty method
 
-Membuat ini[`Geometry`](../../geometry/) kosong.
+Membuat [`Geometry`](../../geometry/) ini kosong.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [LineString](../)
-* ruang nama [Aspose.Gis.Geometries](../../linestring/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

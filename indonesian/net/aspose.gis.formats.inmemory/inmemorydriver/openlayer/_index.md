@@ -1,35 +1,35 @@
 ---
-title: InMemoryDriver.OpenLayer
-second_title: Aspose.GIS untuk Referensi .NET API
-description: InMemoryDriver metode. Membuka lapisan untuk dibaca.
+title: "InMemoryDriver.OpenLayer"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Metode InMemoryDriver. Membuka sebuah lapisan untuk dibaca"
 type: docs
 weight: 50
 url: /id/net/aspose.gis.formats.inmemory/inmemorydriver/openlayer/
 ---
 ## InMemoryDriver.OpenLayer method
 
-Membuka lapisan untuk dibaca.
+Membuka lapisan untuk membaca.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| path | AbstractPath | Jalur ke file. |
-| options | DriverOptions | Opsi khusus pengemudi. |
+| jalur | AbstractPath | Jalur ke file. |
+| opsi | DriverOptions | Opsi khusus driver. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Contoh dari[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Sebuah instance dari [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Lihat juga
+### Lihat Juga
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [InMemoryDriver](../)
-* ruang nama [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: CompoundSpatialReferenceSystem Properti. SRS majemuk memiliki datum geografis jika salah satu SRS yang mendasarinya memiliki datum geografis.
+title: "CompoundSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "CompoundSpatialReferenceSystem properti. SRS gabungan memiliki datum geografis jika salah satu SRS dasar memiliki datum geografis"
 type: docs
 weight: 60
 url: /id/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasgeographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.HasGeographicDatum property
 
-SRS majemuk memiliki datum geografis jika salah satu SRS yang mendasarinya memiliki datum geografis.
+Compound SRS memiliki datum geografis jika salah satu SRS dasar memiliki datum geografis.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [CompoundSpatialReferenceSystem](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

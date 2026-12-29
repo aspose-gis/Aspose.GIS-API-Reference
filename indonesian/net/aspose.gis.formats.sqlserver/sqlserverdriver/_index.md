@@ -1,14 +1,14 @@
 ---
-title: Class SqlServerDriver
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Aspose.Gis.Formats.SqlServer.SqlServerDriver kelas. Driver untuk database SQL Server.
+title: "Kelas SqlServerDriver"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Kelas Aspose.Gis.Formats.SqlServer.SqlServerDriver. Sebuah driver untuk basis data SQL Server."
 type: docs
-weight: 680
+weight: 2330
 url: /id/net/aspose.gis.formats.sqlserver/sqlserverdriver/
 ---
 ## SqlServerDriver class
 
-Driver untuk database SQL Server.
+Driver untuk basis data SQL Server.
 
 ```csharp
 public class SqlServerDriver : DatabaseDriver
@@ -16,14 +16,14 @@ public class SqlServerDriver : DatabaseDriver
 
 ## Metode
 
-| Nama | Keterangan |
+| Nama | Deskripsi |
 | --- | --- |
-| override [OpenDataset](../../aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/)(IDbConnection) | Membuka kumpulan data. |
+| override [OpenDataset](../../aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/)(IDbConnection) | Membuka dataset. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* ruang nama [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
-* perakitan [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
+* assembly [Aspose.GIS](../../)
 
 

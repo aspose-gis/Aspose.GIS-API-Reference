@@ -1,7 +1,7 @@
 ---
-title: VerticalDatum.VerticalDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: VerticalDatum konstruktor. Buat instance baru.
+title: "VerticalDatum.VerticalDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor VerticalDatum. Buat instance baru"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/verticaldatum/verticaldatum/
@@ -14,17 +14,17 @@ Buat instance baru.
 public VerticalDatum(string name, int datumType, Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | nama datum. |
-| datumType | Int32 | bilangan bulat, mewakili jenis datum. |
-| identifier | Identifier | pengenal datum. |
+| nama | String | nama datum. |
+| datumType | Int32 | bilangan bulat, yang mewakili tipe datum. |
+| pengidentifikasi | Pengidentifikasi | pengidentifikasi datum. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../../identifier/)
 * class [VerticalDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

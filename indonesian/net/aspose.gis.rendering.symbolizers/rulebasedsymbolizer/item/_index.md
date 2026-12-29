@@ -1,32 +1,32 @@
 ---
-title: RuleBasedSymbolizer.Item
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RuleBasedSymbolizer Properti. Mendapat aturan pada indeks yang ditentukan.
+title: "RuleBasedSymbolizer.Item"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti RuleBasedSymbolizer. Mendapatkan aturan pada indeks yang ditentukan"
 type: docs
 weight: 30
 url: /id/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/
 ---
 ## RuleBasedSymbolizer indexer
 
-Mendapat aturan pada indeks yang ditentukan.
+Mendapatkan aturan pada indeks yang ditentukan.
 
 ```csharp
 public Rule this[int index] { get; }
 ```
 
-| Parameter | Keterangan |
+| Parameter | Deskripsi |
 | --- | --- |
-| index | Indeks berbasis nol dari aturan yang akan didapatkan. |
+| indeks | Indeks berbasis nol dari aturan yang akan diambil. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
 Aturan pada indeks yang ditentukan.
 
-### Lihat juga
+### Lihat Juga
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* ruang nama [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

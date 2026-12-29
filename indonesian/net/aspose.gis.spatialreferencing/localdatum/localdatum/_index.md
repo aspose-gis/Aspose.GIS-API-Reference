@@ -1,7 +1,7 @@
 ---
-title: LocalDatum.LocalDatum
-second_title: Aspose.GIS untuk Referensi .NET API
-description: LocalDatum konstruktor. Buat instance baru.
+title: "LocalDatum.LocalDatum"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Konstruktor LocalDatum. Membuat instance baru."
 type: docs
 weight: 10
 url: /id/net/aspose.gis.spatialreferencing/localdatum/localdatum/
@@ -14,17 +14,17 @@ Buat instance baru.
 public LocalDatum(string name, int datumType, Identifier identifier = null)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| name | String | nama datum. |
-| datumType | Int32 | bilangan bulat, mewakili jenis datum. |
-| identifier | Identifier | pengenal datum. |
+| nama | String | nama datum. |
+| datumType | Int32 | bilangan bulat, yang mewakili tipe datum. |
+| pengidentifikasi | Pengidentifikasi | pengidentifikasi datum. |
 
-### Lihat juga
+### Lihat Juga
 
 * class [Identifier](../../identifier/)
 * class [LocalDatum](../)
-* ruang nama [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

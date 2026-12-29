@@ -1,27 +1,27 @@
 ---
-title: RasterLayer.BandCount
-second_title: Aspose.GIS untuk Referensi .NET API
-description: RasterLayer Properti. Mendapat jumlah band di lapisan raster.
+title: "RasterLayer.BandCount"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "RasterLayer properti. Mendapatkan jumlah band dalam layer raster"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.raster/rasterlayer/bandcount/
 ---
 ## RasterLayer.BandCount property
 
-Mendapat jumlah band di lapisan raster.
+Mendapatkan jumlah pita dalam lapisan raster.
 
 ```csharp
 public abstract int BandCount { get; }
 ```
 
-### Perkataan
+## Catatan
 
-Raster pita tunggal selalu mengembalikan nilai '1'.
+Raster satu-band selalu mengembalikan nilai '1'.
 
-### Lihat juga
+### Lihat Juga
 
 * class [RasterLayer](../)
-* ruang nama [Aspose.Gis.Raster](../../rasterlayer/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

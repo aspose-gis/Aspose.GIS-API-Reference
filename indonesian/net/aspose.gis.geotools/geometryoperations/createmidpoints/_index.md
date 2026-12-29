@@ -1,32 +1,32 @@
 ---
-title: GeometryOperations.CreateMidpoints
-second_title: Aspose.GIS untuk Referensi .NET API
-description: GeometryOperations metode. Buat titik tengah dengan menambahkan titik baru di tengah ke setiap segmen.
+title: "GeometryOperations.CreateMidpoints"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "metode GeometryOperations. Membuat titik tengah dengan menambahkan titik baru di tengah setiap segmen"
 type: docs
-weight: 20
+weight: 30
 url: /id/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-Buat titik tengah dengan menambahkan titik baru di tengah ke setiap segmen.
+Buat titik tengah dengan menambahkan titik baru di tengah setiap segmen.
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
 ```
 
-| Parameter | Jenis | Keterangan |
+| Parameter | Tipe | Deskripsi |
 | --- | --- | --- |
-| geometry | IGeometry | Geometri untuk diproses. |
+| geometri | IGeometry | Geometri untuk pemrosesan. |
 
-### Nilai Pengembalian
+### Nilai Kembali
 
-Geometri setelah diproses.
+Geometri setelah pemrosesan.
 
-### Lihat juga
+### Lihat Juga
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* ruang nama [Aspose.Gis.GeoTools](../../geometryoperations/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: KmlCoordinate.KmlCoordinate
-second_title: Aspose.GIS untuk Referensi .NET API
-description: KmlCoordinate konstruktor. Konstruktor default.
+title: "KmlCoordinate.KmlCoordinate"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "KmlCoordinate konstruktor. Konstruktor default"
 type: docs
 weight: 10
 url: /id/net/aspose.gis.formats.kml.styles/kmlcoordinate/kmlcoordinate/
@@ -14,10 +14,10 @@ Konstruktor default.
 public KmlCoordinate()
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [KmlCoordinate](../)
-* ruang nama [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

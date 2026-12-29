@@ -1,24 +1,24 @@
 ---
-title: Renderers.Svg
-second_title: Aspose.GIS untuk Referensi .NET API
-description: Renderers Properti. Perender yang merender ke dalam format SVG.
+title: "Renderers.Svg"
+second_title: "Referensi API Aspose.GIS untuk .NET"
+description: "Properti Renderers. Renderer yang merender ke format SVG"
 type: docs
 weight: 40
 url: /id/net/aspose.gis.rendering/renderers/svg/
 ---
 ## Renderers.Svg property
 
-Perender yang merender ke dalam format SVG.
+Renderer yang menghasilkan ke format SVG.
 
 ```csharp
 public static SvgRenderer Svg { get; }
 ```
 
-### Lihat juga
+### Lihat Juga
 
 * class [SvgRenderer](../../../aspose.gis.rendering.formats.svg/svgrenderer/)
 * class [Renderers](../)
-* ruang nama [Aspose.Gis.Rendering](../../renderers/)
-* perakitan [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 
