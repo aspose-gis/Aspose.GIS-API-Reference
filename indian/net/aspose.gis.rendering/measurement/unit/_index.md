@@ -1,24 +1,24 @@
 ---
-title: Measurement.Unit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement संपत्त. मप क एक इकई
+title: "Measurement.Unit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement प्रॉपर्टी। एक माप की इकाई"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.rendering/measurement/unit/
 ---
 ## Measurement.Unit property
 
-माप की एक इकाई।
+एक माप इकाई।
 
 ```csharp
 public Unit Unit { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

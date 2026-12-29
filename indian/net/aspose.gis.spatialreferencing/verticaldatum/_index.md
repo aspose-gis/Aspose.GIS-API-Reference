@@ -1,14 +1,14 @@
 ---
-title: Class VerticalDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.VerticalDatum कक्ष. ऊर्ध्वधर मप के लए उपयग क जने वल वध क इंगत करत है
+title: "क्लास VerticalDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.VerticalDatum क्लास। ऊर्ध्वाधर मापों के लिए उपयोग की गई विधि को दर्शाता है।"
 type: docs
-weight: 2300
+weight: 4750
 url: /hi/net/aspose.gis.spatialreferencing/verticaldatum/
 ---
 ## VerticalDatum class
 
-ऊर्ध्वाधर माप के लिए उपयोग की जाने वाली विधि को इंगित करता है।
+ऊर्ध्वाधर मापों के लिए उपयोग की गई विधि को दर्शाता है।
 
 ```csharp
 public class VerticalDatum : IdentifiableObject
@@ -18,27 +18,27 @@ public class VerticalDatum : IdentifiableObject
 
 | नाम | विवरण |
 | --- | --- |
-| [VerticalDatum](verticaldatum/)(string, int, Identifier) | नया उदाहरण बनाएं। |
+| [VerticalDatum](verticaldatum/)(string, int, Identifier) | नई इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | एक पूर्णांक संख्या, जो इस्तेमाल की गई विधि को दर्शाती है। |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि यह वस्तु पहचानकर्ता ईपीएसजी पहचानकर्ता है - इसका कोड लौटाएं। अन्यथा - वापसी -1. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचान योग्य वस्तु का पहचानकर्ता। |
+| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | एक पूर्णांक संख्या, जो उपयोग की गई विधि को दर्शाती है। |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचाने योग्य वस्तु का पहचानकर्ता। |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | इस वस्तु का नाम। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [IdentifiableObject](../identifiableobject/)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

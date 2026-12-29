@@ -1,23 +1,23 @@
 ---
-title: KmlItemIcon.Href
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlItemIcon संपत्त. URL के रूप में संसधन स्थन नर्दष्ट करत है डफ़ल्ट मन हैnull मतलब href कई नहं है.
+title: "KmlItemIcon.Href"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlItemIcon property. संसाधन स्थान को URL के रूप में निर्दिष्ट करता है। डिफ़ॉल्ट मान null का अर्थ है कि href नहीं है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.kml.styles/kmlitemicon/href/
 ---
 ## KmlItemIcon.Href property
 
-URL के रूप में संसाधन स्थान निर्दिष्ट करता है। डिफ़ॉल्ट मान है`null` मतलब href कोई नहीं है.
+संसाधन स्थान को URL के रूप में निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` का अर्थ है कि href नहीं है।
 
 ```csharp
 public string Href { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlItemIcon](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Delete
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. इस पथ द्वर इंगत फ़इल क हटत है
+title: "AbstractPath.Delete"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। इस पाथ द्वारा संकेतित फ़ाइल को हटाता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis/abstractpath/delete/
 ---
 ## AbstractPath.Delete method
 
-इस पथ द्वारा इंगित फ़ाइल को हटाता है।
+इस पाथ द्वारा इंगित फ़ाइल को हटाता है।
 
 ```csharp
 public abstract void Delete()
@@ -16,18 +16,18 @@ public abstract void Delete()
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | तर्क फ़ाइल के बजाय निर्देशिका को इंगित करता है। |
+| InvalidOperationException | दिए गए तर्क फ़ाइल के बजाय एक निर्देशिका की ओर संकेत करता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि फ़ाइल मौजूद नहीं है तो कोई अपवाद नहीं है।
+यदि फ़ाइल मौजूद नहीं है तो कोई अपवाद नहीं फेंका जाता।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

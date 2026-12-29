@@ -1,31 +1,31 @@
 ---
-title: Interface IMultiCurve
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.IMultiCurve इंटरफेस. एMultiCurve एक आयम हैGeometryCollection जसके तत्व हैंCurve s.
+title: "इंटरफ़ेस IMultiCurve"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.IMultiCurve इंटरफ़ेस। एक MultiCurve एक-आयामी GeometryCollection है जिसके तत्व Curves होते हैं।"
 type: docs
-weight: 1040
+weight: 2820
 url: /hi/net/aspose.gis.geometries/imulticurve/
 ---
 ## IMultiCurve interface
 
-ए[`MultiCurve`](../multicurve/) एक आयामी है[`GeometryCollection`](../geometrycollection/) जिसके तत्व हैं[`Curve`](../curve/) s.
+एक [`MultiCurve`](../multicurve/) एक-आयामी [`GeometryCollection`](../geometrycollection/) है जिसके तत्व [`Curve`](../curve/) हैं।
 
 ```csharp
 public interface IMultiCurve : IGeometryCollection
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | डिफ़ॉल्ट का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | निर्दिष्ट का उपयोग करके इस ज्यामिति का अनुमानित या समकक्ष गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | डिफ़ॉल्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है। |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | निर्दिष्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

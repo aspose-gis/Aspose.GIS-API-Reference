@@ -1,27 +1,27 @@
 ---
-title: LabelPlacement.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LabelPlacement तरक. इस उदहरण क क्लन करत है
+title: "LabelPlacement.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LabelPlacement मेथड। इस इंस्टेंस की क्लोन बनाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.labelings/labelplacement/clone/
 ---
 ## LabelPlacement.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public abstract LabelPlacement Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का एक क्लोन।
+इस इंस्टेंस की क्लोन।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LabelPlacement](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

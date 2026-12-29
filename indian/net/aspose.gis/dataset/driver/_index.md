@@ -1,24 +1,24 @@
 ---
-title: Dataset.Driver
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Dataset संपत्त. ह जत हैDriver जसने इस डेटसेट क तत्कल बनय
+title: "Dataset.Driver"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Dataset प्रॉपर्टी। वह Driver प्राप्त करता है जिसने इस डेटासेट को बनाया।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-हो जाता है`Driver` जिसने इस डेटासेट को तत्काल बनाया।
+`Driver` प्राप्त करता है जिसने इस डेटासेट को बनाया।
 
 ```csharp
 public abstract Driver Driver { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* नाम स्थान [Aspose.Gis](../../dataset/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

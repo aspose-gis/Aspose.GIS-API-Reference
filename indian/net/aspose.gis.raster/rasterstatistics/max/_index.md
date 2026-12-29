@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Max
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterStatistics संपत्त. गने हुए सेल य पक्सेल मनं क अधकतम मन.
+title: "RasterStatistics.Max"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterStatistics प्रॉपर्टी। गिने गए सेल या पिक्सेल मानों का अधिकतम मान"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.raster/rasterstatistics/max/
 ---
 ## RasterStatistics.Max property
 
-गिने हुए सेल या पिक्सेल मानों का अधिकतम मान.
+गिने गए कोशिकाओं या पिक्सेल मानों का अधिकतम मान।
 
 ```csharp
 public double? Max { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterStatistics](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterstatistics/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

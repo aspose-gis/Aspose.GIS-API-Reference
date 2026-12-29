@@ -1,49 +1,49 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleMarker नर्मत. क एक नय उदहरण प्ररंभ करत हैSimpleMarker वर्ग.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleMarker कंस्ट्रक्टर। SimpleMarker क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleMarker`](../) वर्ग.
+[`SimpleMarker`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SimpleMarker()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleMarker`](../) वर्ग.
+[`SimpleMarker`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | SimpleMarker | अन्य[`SimpleMarker`](../) से डेटा कॉपी करने के लिए। |
+| other | SimpleMarker | डेटा कॉपी करने के लिए अन्य [`SimpleMarker`](../) । |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

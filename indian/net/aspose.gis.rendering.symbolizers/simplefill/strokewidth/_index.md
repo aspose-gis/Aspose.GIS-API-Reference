@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeWidth
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleFill संपत्त. रेख क चड़ई नर्दष्ट करत है
+title: "SimpleFill.StrokeWidth"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleFill प्रॉपर्टी। लाइन की चौड़ाई निर्दिष्ट करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.rendering.symbolizers/simplefill/strokewidth/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.symbolizers/simplefill/strokewidth/
 public Measurement StrokeWidth { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

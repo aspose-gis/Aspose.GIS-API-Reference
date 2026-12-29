@@ -1,14 +1,14 @@
 ---
-title: Class Ellipsoid
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.Ellipsoid कक्ष. दर्घवृत्तभ एक दर्घवृत्तभ क प्रतनधत्व करत है ज पृथ्व के सन्नकट है
+title: "क्लास Ellipsoid"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.Ellipsoid क्लास। Ellipsoid पृथ्वी का अनुमान लगाने वाला एक अण्डाकार दर्शाता है।"
 type: docs
-weight: 2070
+weight: 4520
 url: /hi/net/aspose.gis.spatialreferencing/ellipsoid/
 ---
 ## Ellipsoid class
 
-दीर्घवृत्ताभ एक दीर्घवृत्ताभ का प्रतिनिधित्व करता है, जो पृथ्वी के सन्निकट है।
+एलिप्सॉइड एक एलिप्सॉइड को दर्शाता है, जो पृथ्वी का अनुमान लगाता है।
 
 ```csharp
 public class Ellipsoid : IdentifiableObject
@@ -18,37 +18,37 @@ public class Ellipsoid : IdentifiableObject
 
 | नाम | विवरण |
 | --- | --- |
-| [Ellipsoid](ellipsoid/)(string, double, double, Identifier) | नया दीर्घवृत्त बनाता है। |
+| [Ellipsoid](ellipsoid/)(string, double, double, Identifier) | नया Ellipsoid बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| static [Airy](../../aspose.gis.spatialreferencing/ellipsoid/airy/) { get; } | हवादार दीर्घवृत्त। |
-| static [Grs80](../../aspose.gis.spatialreferencing/ellipsoid/grs80/) { get; } | जीआरएस 1980 दीर्घवृत्त। |
-| static [Wgs72](../../aspose.gis.spatialreferencing/ellipsoid/wgs72/) { get; } | WGS 72 दीर्घवृत्त। |
-| static [Wgs84](../../aspose.gis.spatialreferencing/ellipsoid/wgs84/) { get; } | WGS 84 दीर्घवृत्त। |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि यह वस्तु पहचानकर्ता ईपीएसजी पहचानकर्ता है - इसका कोड लौटाएं। अन्यथा - वापसी -1. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचान योग्य वस्तु का पहचानकर्ता। |
-| [InverseFlattening](../../aspose.gis.spatialreferencing/ellipsoid/inverseflattening/) { get; } | दीर्घवृत्ताभ का उलटा चपटा होना। 0 यदि यह एक गोला है। |
-| [IsSphere](../../aspose.gis.spatialreferencing/ellipsoid/issphere/) { get; } | यह पता लगाता है कि क्या यह दीर्घवृत्त एक गोला है। |
-| [IsValid](../../aspose.gis.spatialreferencing/ellipsoid/isvalid/) { get; } | यह पता लगाता है कि दीर्घवृत्ताभ वैध है या नहीं: इसकी अर्ध प्रमुख धुरी 0 से अधिक है और उलटा चपटा धनात्मक या 0 के बराबर है। |
+| static [Airy](../../aspose.gis.spatialreferencing/ellipsoid/airy/) { get; } | Airy अण्डाकार। |
+| static [Grs80](../../aspose.gis.spatialreferencing/ellipsoid/grs80/) { get; } | GRS 1980 अण्डाकार। |
+| static [Wgs72](../../aspose.gis.spatialreferencing/ellipsoid/wgs72/) { get; } | WGS 72 अण्डाकार। |
+| static [Wgs84](../../aspose.gis.spatialreferencing/ellipsoid/wgs84/) { get; } | WGS 84 अण्डाकार। |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचाने योग्य वस्तु का पहचानकर्ता। |
+| [InverseFlattening](../../aspose.gis.spatialreferencing/ellipsoid/inverseflattening/) { get; } | अण्डाकार का उलटा सपाटीकरण। यदि यह एक गोला है तो 0। |
+| [IsSphere](../../aspose.gis.spatialreferencing/ellipsoid/issphere/) { get; } | जाँचता है कि यह अण्डाकार एक गोला है या नहीं। |
+| [IsValid](../../aspose.gis.spatialreferencing/ellipsoid/isvalid/) { get; } | जाँचता है कि अण्डाकार मान्य है या नहीं: इसकी अर्ध-प्रमुख अक्ष 0 से अधिक है और उलटा सपाटीकरण सकारात्मक या 0 के बराबर है। |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | इस वस्तु का नाम। |
-| [SemiMajorAxis](../../aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/) { get; } | दीर्घवृत्ताभ का अर्ध प्रमुख अक्ष। |
-| [SemiMinorAxis](../../aspose.gis.spatialreferencing/ellipsoid/semiminoraxis/) { get; } | दीर्घवृत्ताभ का अर्ध लघु अक्ष। अर्ध प्रमुख अक्ष के बराबर अगर यह एक गोला है। |
+| [SemiMajorAxis](../../aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/) { get; } | अण्डाकार की अर्ध-प्रमुख अक्ष। |
+| [SemiMinorAxis](../../aspose.gis.spatialreferencing/ellipsoid/semiminoraxis/) { get; } | अण्डाकार की अर्ध-लघु अक्ष। यदि यह एक गोला है तो यह अर्ध-प्रमुख अक्ष के बराबर होती है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [IsEquivalent](../../aspose.gis.spatialreferencing/ellipsoid/isequivalent/)(Ellipsoid) | निर्धारित करता है कि क्या दो दीर्घवृत्त समतुल्य हैं। |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
-| static [IsEquivalent](../../aspose.gis.spatialreferencing/ellipsoid/isequivalent/)(Ellipsoid, Ellipsoid) | निर्धारित करता है कि क्या दो दीर्घवृत्त समतुल्य हैं। |
+| [IsEquivalent](../../aspose.gis.spatialreferencing/ellipsoid/isequivalent/)(Ellipsoid) | निर्धारित करता है कि दो अण्डाकार समान हैं या नहीं। यदि अण्डाकार A अण्डाकार B के बराबर है, तो उनके अर्ध-प्रमुख अक्ष और उलटा सपाटीकरण समान होते हैं। |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
+| static [IsEquivalent](../../aspose.gis.spatialreferencing/ellipsoid/isequivalent/)(Ellipsoid, Ellipsoid) | निर्धारित करता है कि दो अण्डाकार समान हैं या नहीं। यदि अण्डाकार A अण्डाकार B के बराबर है, तो उनके अर्ध-प्रमुख अक्ष और उलटा सपाटीकरण समान होते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [IdentifiableObject](../identifiableobject/)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

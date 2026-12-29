@@ -1,30 +1,30 @@
 ---
-title: LocalDatum.LocalDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LocalDatum नर्मत. नय उदहरण बनएं
+title: "LocalDatum.LocalDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LocalDatum कन्स्ट्रक्टर। नया इंस्टेंस बनाएं।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/localdatum/localdatum/
 ---
 ## LocalDatum constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public LocalDatum(string name, int datumType, Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | डेटम का नाम। |
-| datumType | Int32 | पूर्णांक संख्या, डेटम के प्रकार का प्रतिनिधित्व करती है। |
-| identifier | Identifier | डेटम की पहचान। |
+| नाम | String | डेटम का नाम। |
+| datumType | Int32 | पूर्णांक संख्या, जो डेटम के प्रकार को दर्शाती है। |
+| पहचानकर्ता | पहचानकर्ता | डेटम का पहचानकर्ता। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../../identifier/)
 * class [LocalDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

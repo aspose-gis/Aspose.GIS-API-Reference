@@ -1,23 +1,23 @@
 ---
-title: Measurement.Zero
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement संपत्त. शून्य लंबई क मप
+title: "Measurement.Zero"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement प्रॉपर्टी। शून्य लंबाई का माप"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering/measurement/zero/
 ---
 ## Measurement.Zero property
 
-शून्य लंबाई का माप।
+शून्य लंबाई का मापन।
 
 ```csharp
 public static Measurement Zero { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

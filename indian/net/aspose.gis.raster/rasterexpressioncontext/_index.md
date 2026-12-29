@@ -1,14 +1,14 @@
 ---
-title: Struct RasterExpressionContext
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.RasterExpressionContext struct. यह वर्ग मूल्य संदर्भ क वर्णन करत है जब यह एक बैंड क रस्टर करत है
+title: "स्ट्रक्ट RasterExpressionContext"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.RasterExpressionContext स्ट्रक्ट। यह क्लास रास्टर की एक बैंड पढ़ते समय मान संदर्भ का वर्णन करता है।"
 type: docs
-weight: 1380
+weight: 3820
 url: /hi/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
 
-यह वर्ग मूल्य संदर्भ का वर्णन करता है जब यह एक बैंड को रास्टर करता है।
+यह क्लास रास्टर बैंड पढ़ते समय वैल्यू कॉन्टेक्स्ट का वर्णन करती है।
 
 ```csharp
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
@@ -18,27 +18,27 @@ public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 
 | नाम | विवरण |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | का उदाहरण बनाएं`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | `RasterExpressionContext` का एक उदाहरण बनाएं |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | स्तंभ मान (x-निर्देशांक) प्राप्त या सेट करता है। नंबरिंग 0 से शुरू होती है। |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | पंक्ति मान (y-निर्देशांक) प्राप्त या सेट करता है। नंबरिंग 0 से शुरू होती है। |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | कॉलम मान (x-निर्देशांक) प्राप्त करता है या सेट करता है। क्रमांकन 0 से शुरू होता है। |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | पंक्ति मान (y-निर्देशांक) प्राप्त करता है या सेट करता है। क्रमांकन 0 से शुरू होता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | इंगित करता है कि क्या यह उदाहरण और निर्दिष्ट वस्तु बराबर हैं। |
-| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है। |
-| override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | इस उदाहरण के लिए गड़बड़ गुप्त भाषा लौटाता है। |
-| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | इस उदाहरण का पूरी तरह से योग्य प्रकार का नाम लौटाता है। |
+| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | यह दर्शाता है कि यह उदाहरण और निर्दिष्ट वस्तु समान हैं या नहीं। |
+| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं। |
+| override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | इस उदाहरण के लिए हैश कोड लौटाता है। |
+| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | इस उदाहरण का पूर्ण योग्य प्रकार नाम लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

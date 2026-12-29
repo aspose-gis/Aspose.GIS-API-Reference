@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.GeometryAsCollection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonOptions संपत्त. ज्यमत क अनुवद नयंत्रत करें हँ  ज्यमत संग्रह प्रकर के सथ ज्यमत लपेटें
+title: "GeoJsonOptions.GeometryAsCollection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonOptions प्रॉपर्टी। ज्योमेट्रीज़ के अनुवाद को नियंत्रित करता है हाँ ज्योमेट्रीज़ को GeometryCollection प्रकार के साथ रैप करें"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.formats.geojson/geojsonoptions/geometryascollection/
 ---
 ## GeoJsonOptions.GeometryAsCollection property
 
-ज्यामिति का अनुवाद नियंत्रित करें: हाँ - ज्यामिति संग्रह प्रकार के साथ ज्यामिति लपेटें
+ज्योमेट्रीज़ के अनुवाद को नियंत्रित करें: हाँ - ज्योमेट्रीज़ को GeometryCollection प्रकार से घेरें
 
 ```csharp
 public bool GeometryAsCollection { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

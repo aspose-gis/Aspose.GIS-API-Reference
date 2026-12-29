@@ -1,28 +1,28 @@
 ---
-title: LayeredSymbolizer.Add
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LayeredSymbolizer तरक. नर्दष्ट प्रतक जड़त है
+title: "LayeredSymbolizer.Add"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LayeredSymbolizer मेथड। निर्दिष्ट सिंबलाइज़र को जोड़ता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
 ---
 ## LayeredSymbolizer.Add method
 
-निर्दिष्ट प्रतीक जोड़ता है।
+निर्दिष्ट सिम्बोलाइज़र को जोड़ता है।
 
 ```csharp
 public void Add(VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | जोड़ने के लिए प्रतीक। |
+| सिंबोलाइज़र | VectorSymbolizer | जोड़ने के लिए सिंबलाइज़र। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

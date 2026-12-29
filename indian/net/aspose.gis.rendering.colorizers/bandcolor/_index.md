@@ -1,14 +1,14 @@
 ---
-title: Class BandColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Colorizers.BandColor कक्ष. नर्दष्ट बैंड इंडेक्स के लए एससएट्स बैंड मन और एक रंग घटक न्यूनतम और अधकतम के बच बैंड मन रैखक रूप से प्रक्षेपत कए जएंगे
+title: "क्लास BandColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Colorizers.BandColor क्लास। निर्दिष्ट बैंड इंडेक्स के लिए बैंड मानों और एक रंग घटक को जोड़ता है। न्यूनतम और अधिकतम के बीच के बैंड मानों को रैखिक रूप से इंटरपोलेट किया जाएगा।"
 type: docs
-weight: 1500
+weight: 3950
 url: /hi/net/aspose.gis.rendering.colorizers/bandcolor/
 ---
 ## BandColor class
 
-निर्दिष्ट बैंड इंडेक्स के लिए एसोसिएट्स बैंड मान और एक रंग घटक। न्यूनतम और अधिकतम के बीच बैंड मान रैखिक रूप से प्रक्षेपित किए जाएंगे।
+निर्दिष्ट बैंड इंडेक्स के लिए बैंड मान और एक रंग घटक को जोड़ता है। न्यूनतम और अधिकतम के बीच के बैंड मान रैखिक रूप से इंटरपोलेट किए जाएंगे।
 
 ```csharp
 public class BandColor
@@ -18,19 +18,19 @@ public class BandColor
 
 | नाम | विवरण |
 | --- | --- |
-| [BandColor](bandcolor/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [BandColor](bandcolor/)() | `BandColor` क्लास का एक नया उदाहरण आरंभ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | बैंड के सूचकांक को निर्दिष्ट करता है। नंबरिंग 0 से शुरू होती है। |
+| [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | बैंड का इंडेक्स निर्दिष्ट करता है। क्रमांकन 0 से शुरू होता है। |
 | [Max](../../aspose.gis.rendering.colorizers/bandcolor/max/) { get; set; } | अधिकतम मान निर्दिष्ट करता है। |
 | [Min](../../aspose.gis.rendering.colorizers/bandcolor/min/) { get; set; } | न्यूनतम मान निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

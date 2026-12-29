@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Svg
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Svg नेमस्पेस एसवज प्ररूप के सथ कम करने के लए कक्षएं प्रदन करत है.
+title: "Aspose.Gis.Rendering.Formats.Svg"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Svg नेमस्पेस SVG फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।"
 type: docs
-weight: 330
+weight: 710
 url: /hi/net/aspose.gis.rendering.formats.svg/
 ---
-`Aspose.Gis.Formats.Svg` नेमस्पेस एसवीजी प्रारूप के साथ काम करने के लिए कक्षाएं प्रदान करता है.
+`Aspose.Gis.Formats.Svg` नेमस्पेस SVG फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [SvgRenderer](./svgrenderer/) | ए[`Renderer`](../aspose.gis.rendering/renderer/) जो प्रस्तुत करता है[`Map`](../aspose.gis.rendering/map/) एसवीजी फ़ाइल में. |
+| [SvgRenderer](./svgrenderer/) | एक [`Renderer`](../aspose.gis.rendering/renderer/) जो [`Map`](../aspose.gis.rendering/map/) को SVG फ़ाइल में रेंडर करता है। |
 
 

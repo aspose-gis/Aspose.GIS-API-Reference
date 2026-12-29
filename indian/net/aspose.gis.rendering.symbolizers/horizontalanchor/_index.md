@@ -1,14 +1,14 @@
 ---
-title: Enum HorizontalAnchor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor एनुम. क्षैतज रूप से संरेखत करने के लए पक्ष नर्दष्ट करत है
+title: "एनम HorizontalAnchor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor एनम। क्षैतिज रूप से संरेखित किए जाने वाले पक्ष को निर्दिष्ट करता है"
 type: docs
-weight: 1820
+weight: 4270
 url: /hi/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
 
-क्षैतिज रूप से संरेखित करने के लिए पक्ष निर्दिष्ट करता है।
+क्षैतिज रूप से संरेखित होने वाले पक्ष को निर्दिष्ट करता है।
 
 ```csharp
 public enum HorizontalAnchor
@@ -16,15 +16,15 @@ public enum HorizontalAnchor
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Center | `0` | निर्दिष्ट करता है कि केंद्रों को संरेखित किया जाएगा। |
-| Left | `1` | निर्दिष्ट करता है कि बाईं ओर संरेखित किया जाएगा। |
-| Right | `2` | निर्दिष्ट करता है कि दाईं ओर संरेखित किया जाएगा। |
+| Center | `0` | निर्दिष्ट करता है कि केंद्र संरेखित होंगे। |
+| Left | `1` | निर्दिष्ट करता है कि बाएँ पक्ष संरेखित होंगे। |
+| Right | `2` | निर्दिष्ट करता है कि दाएँ पक्ष संरेखित होंगे। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

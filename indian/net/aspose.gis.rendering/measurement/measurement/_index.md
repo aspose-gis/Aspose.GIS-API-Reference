@@ -1,29 +1,29 @@
 ---
-title: Measurement.Measurement
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement नर्मत. नय उदहरण बनत है
+title: "Measurement.Measurement"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement कंस्ट्रक्टर। नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering/measurement/measurement/
 ---
 ## Measurement constructor
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public Measurement(double value, Unit unit)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | एक संख्या जो माप की लंबाई को इंगित करती है। |
-| unit | Unit | माप की एक इकाई। |
+| मान | Double | एक संख्या जो मापन की लंबाई को दर्शाती है। |
+| इकाई | इकाई | एक माप इकाई। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

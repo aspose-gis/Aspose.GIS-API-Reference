@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon संपत्त. आंतरक रंगं क संख्य प्रप्त करत है
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon प्रॉपर्टी। आंतरिक रिंग्स की संख्या प्राप्त करता है"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.geometries/curvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-आंतरिक रिंगों की संख्या।
+आंतरिक रिंग्स की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

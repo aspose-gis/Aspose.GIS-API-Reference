@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiPoint संपत्त. ज्यमत क प्रकर प्रप्त करत है
+title: "MultiPoint.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiPoint प्रॉपर्टी। ज्यामिति का प्रकार प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geometries/multipoint/geometrytype/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/multipoint/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPoint](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multipoint/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

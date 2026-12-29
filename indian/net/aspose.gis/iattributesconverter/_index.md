@@ -1,28 +1,28 @@
 ---
-title: Interface IAttributesConverter
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.IAttributesConverter इंटरफेस. परत वशेषतओं के लए एक कस्टम कनवर्टर.
+title: "इंटरफ़ेस IAttributesConverter"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.IAttributesConverter इंटरफ़ेस। लेयर एट्रिब्यूट्स के लिए एक कस्टम कन्वर्टर"
 type: docs
-weight: 1250
+weight: 3030
 url: /hi/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-परत विशेषताओं के लिए एक कस्टम कनवर्टर.
+लेयर गुणों के लिए एक कस्टम कनवर्टर।
 
 ```csharp
 public interface IAttributesConverter
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | समायोजित करता है[`FeatureAttribute`](../featureattribute/) लक्ष्य परत के लिए आवश्यक के रूप में. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | टार्गेट लेयर के लिए आवश्यकतानुसार एक [`FeatureAttribute`](../featureattribute/) को समायोजित करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

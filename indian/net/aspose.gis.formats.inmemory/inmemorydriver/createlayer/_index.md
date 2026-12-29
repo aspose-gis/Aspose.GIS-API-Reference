@@ -1,65 +1,117 @@
 ---
-title: InMemoryDriver.CreateLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: InMemoryDriver तरक. एक परत बनत है और नई सुवधओं क जड़ने के लए इसे खलत है
+title: "InMemoryDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "InMemoryDriver विधि। एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए उसे खोलता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
 ---
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 | spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | परत पहले से मौजूद है। |
+| InvalidOperationException | लेयर पहले से मौजूद है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(FeaturesSequence) {#createlayer_5}
+
+फ़ीचर अनुक्रम से एक लेयर बनाता है और नई फ़ीचर जोड़ने के लिए इसे खोलता है।
+
+```csharp
+public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| featuresSequence | FeaturesSequence | विशेषताएँ अनुक्रम। |
+
+### रिटर्न वैल्यू
+
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
+
+### साथ ही देखें
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [FeaturesSequence](../../../aspose.gis/featuressequence/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(SpatialReferenceSystem) {#createlayer_6}
+
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
+
+```csharp
+public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| spatialReferenceSystem | SpatialReferenceSystem | स्थानिक संदर्भ प्रणाली। |
+
+### रिटर्न वैल्यू
+
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
+
+### साथ ही देखें
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer() {#createlayer}
 
-एक परत बनाता है और नई सुविधाओं को जोड़ने के लिए इसे खोलता है।
+एक लेयर बनाता है और नई विशेषताएँ जोड़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer CreateLayer()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) का एक उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [InMemoryDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

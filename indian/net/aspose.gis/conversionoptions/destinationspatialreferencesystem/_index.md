@@ -1,24 +1,24 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ConversionOptions संपत्त. गंतव्य परत क असइन करने के लए स्थनक संदर्भ प्रणल.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ConversionOptions प्रॉपर्टी। गंतव्य लेयर को असाइन करने के लिए स्पैशियल रेफ़रेंस सिस्टम।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 ---
 ## ConversionOptions.DestinationSpatialReferenceSystem property
 
-गंतव्य परत को असाइन करने के लिए स्थानिक संदर्भ प्रणाली.
+डेस्टिनेशन लेयर को असाइन करने के लिए स्पैशियल रेफरेंस सिस्टम।
 
 ```csharp
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* नाम स्थान [Aspose.Gis](../../conversionoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

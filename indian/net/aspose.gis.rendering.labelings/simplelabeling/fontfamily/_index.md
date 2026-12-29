@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. टेक्स्ट प्रस्तुत करने के लए उपयग करने के लए फ़न्ट परवर डफ़ल्ट सस्टम नर्भर मूल्य है
+title: "SimpleLabeling.FontFamily"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। टेक्स्ट रेंडर करने के लिए उपयोग करने वाला फ़ॉन्ट फ़ैमिली। डिफ़ॉल्ट सिस्टम-निर्भर मान है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-टेक्स्ट प्रस्तुत करने के लिए उपयोग करने के लिए फ़ॉन्ट परिवार। डिफ़ॉल्ट सिस्टम निर्भर मूल्य है।
+पाठ को रेंडर करने के लिए उपयोग किया जाने वाला फ़ॉन्ट फ़ैमिली। डिफ़ॉल्ट सिस्टम-निर्भर मान है।
 
 ```csharp
 public string FontFamily { get; set; }
@@ -16,14 +16,14 @@ public string FontFamily { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.Name
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. वशेषत क नम प्रप्त करत है
+title: "FeatureAttribute.Name"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। एट्रिब्यूट का नाम प्राप्त करता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/featureattribute/name/
@@ -14,21 +14,21 @@ url: /hi/net/aspose.gis/featureattribute/name/
 public string Name { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
 विशेषता का नाम।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| InvalidOperationException | विशेषता लॉक है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

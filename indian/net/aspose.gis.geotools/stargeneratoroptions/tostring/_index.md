@@ -1,27 +1,27 @@
 ---
-title: StarGeneratorOptions.ToString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: StarGeneratorOptions तरक. एक स्ट्रंग रटर्न ज मजूद वस्तु क प्रतनधत्व करत है
+title: "StarGeneratorOptions.ToString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "StarGeneratorOptions मेथड। एक स्ट्रिंग लौटाता है जो वर्तमान ऑब्जेक्ट को दर्शाती है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.geotools/stargeneratoroptions/tostring/
 ---
 ## StarGeneratorOptions.ToString method
 
-एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है।
+वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है।
 
 ```csharp
 public override string ToString()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 एक स्ट्रिंग जो वर्तमान वस्तु का प्रतिनिधित्व करती है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [StarGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

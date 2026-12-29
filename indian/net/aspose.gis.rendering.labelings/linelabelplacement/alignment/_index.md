@@ -1,24 +1,24 @@
 ---
-title: LineLabelPlacement.Alignment
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineLabelPlacement संपत्त. नर्दष्ट करत है क कैसे लेबल रैखक पथ के सथ संरेखत है डफ़ल्ट हैParallel .
+title: "LineLabelPlacement.Alignment"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineLabelPlacement प्रॉपर्टी। यह निर्दिष्ट करता है कि लेबल रैखिक पथ के साथ कैसे संरेखित है। डिफ़ॉल्ट रूप से Parallel है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.labelings/linelabelplacement/alignment/
 ---
 ## LineLabelPlacement.Alignment property
 
-निर्दिष्ट करता है कि कैसे लेबल रैखिक पथ के साथ संरेखित है। डिफ़ॉल्ट हैParallel .
+निर्दिष्ट करता है कि लेबल रैखिक पथ के साथ कैसे संरेखित है। डिफ़ॉल्ट रूप से Parallel है।
 
 ```csharp
 public LineLabelAlignment Alignment { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [LineLabelAlignment](../../linelabelalignment/)
 * class [LineLabelPlacement](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

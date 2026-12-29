@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.TargetExtent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WarpOptions संपत्त. रेखपुंज परत क तनबन क सम नर्दष्ट करत है. यद पर सेट हैnull  रेखपुंज से सभ कशकओं क शमल करने के लए सम क गणन युद्ध के दरन क जत है
+title: "WarpOptions.TargetExtent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WarpOptions प्रॉपर्टी। वॉर्प करने के लिए रास्टर लेयर की सीमाओं को निर्दिष्ट करता है। यदि null पर सेट किया जाता है तो वॉर्पिंग के दौरान विस्तार की गणना की जाती है ताकि रास्टर के सभी सेल शामिल हों।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.raster/warpoptions/targetextent/
 ---
 ## WarpOptions.TargetExtent property
 
-रेखापुंज परत की ताना-बाना की सीमा निर्दिष्ट करता है. यदि पर सेट है`null` , रेखापुंज से सभी कोशिकाओं को शामिल करने के लिए सीमा की गणना युद्ध के दौरान की जाती है।
+रास्टर लेयर को वॉर्प करने की सीमाएँ निर्दिष्ट करता है। यदि `null` सेट किया जाता है, तो वॉर्पिंग के दौरान विस्तार की गणना की जाती है ताकि रास्टर की सभी कोशिकाएँ शामिल हों।
 
 ```csharp
 public Extent TargetExtent { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WarpOptions](../)
-* नाम स्थान [Aspose.Gis.Raster](../../warpoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

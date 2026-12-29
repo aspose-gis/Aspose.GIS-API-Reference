@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.HorizontalOffset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleFill संपत्त. एक बंदु स्थन से प्रदन क गई आकृत के लए क्षैतज ऑफ़सेट नर्दष्ट करत है
+title: "SimpleFill.HorizontalOffset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleFill प्रॉपर्टी। बिंदु स्थान से रेंडर किए गए आकार तक क्षैतिज ऑफसेट निर्दिष्ट करता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/
 ---
 ## SimpleFill.HorizontalOffset property
 
-एक बिंदु स्थान से प्रदान की गई आकृति के लिए क्षैतिज ऑफ़सेट निर्दिष्ट करता है।
+बिंदु स्थान से रेंडर किए गए आकार तक क्षैतिज ऑफ़सेट निर्दिष्ट करता है।
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

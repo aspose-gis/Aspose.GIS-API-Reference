@@ -1,14 +1,14 @@
 ---
-title: Class RasterBand
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.RasterBand कक्ष. में रस्टर बैंड के बरे में डेट है
+title: "क्लास RasterBand"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.RasterBand क्लास। एक रास्टर बैंड के बारे में डेटा शामिल करता है।"
 type: docs
-weight: 1360
+weight: 3800
 url: /hi/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
 
-में रास्टर बैंड के बारे में डेटा है।
+रास्टर बैंड के बारे में डेटा शामिल है।
 
 ```csharp
 public class RasterBand : IRasterBand
@@ -18,24 +18,24 @@ public class RasterBand : IRasterBand
 
 | नाम | विवरण |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | का उदाहरण बनाएं`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | `RasterBand` का एक इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | प्रत्येक सेल में संग्रहीत मानों का प्रकार प्राप्त करता है। |
+| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | प्रत्येक सेल में संग्रहीत वैल्यूज़ का टाइप प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IRasterBand](../irasterband/)
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: WebTile.CellY
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WebTile संपत्त. टइल क वईपंक्त
+title: "WebTile.CellY"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WebTile प्रॉपर्टी। टाइल की YRow"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.raster.web/webtile/celly/
 ---
 ## WebTile.CellY property
 
-टाइल की वाई-पंक्ति।
+टाइल की Y-पंक्ति।
 
 ```csharp
 public abstract int CellY { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WebTile](../)
-* नाम स्थान [Aspose.Gis.Raster.Web](../../webtile/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

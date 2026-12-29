@@ -1,14 +1,14 @@
 ---
-title: Enum AutoIds
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.AutoIds एनुम. ऑट जनरेट आईड.
+title: "एन्यूम AutoIds"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.AutoIds एन्यूम। IDs को स्वचालित रूप से उत्पन्न करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/autoids/
 ---
 ## AutoIds enumeration
 
-ऑटो जनरेट आईडी.
+आईडीज़ को स्वचालित रूप से उत्पन्न करें।
 
 ```csharp
 public enum AutoIds
@@ -16,15 +16,15 @@ public enum AutoIds
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| None | `0` | ऑटो आईडी छुपाएं। |
-| Number | `1` | वृद्धि संख्या आईडी। |
-| Guid | `2` | गाइड आईडी उत्पन्न करें। |
+| None | `0` | ऑटो IDs को छुपाएँ। |
+| Number | `1` | संख्या IDs को बढ़ाएँ। |
+| Guid | `2` | Guid Ids उत्पन्न करें। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

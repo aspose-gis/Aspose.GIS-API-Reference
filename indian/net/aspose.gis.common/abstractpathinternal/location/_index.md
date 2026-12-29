@@ -1,0 +1,21 @@
+---
+title: "AbstractPathInternal.Location"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPathInternal गुण।"
+type: docs
+weight: 10
+url: /hi/net/aspose.gis.common/abstractpathinternal/location/
+---
+## AbstractPathInternal.Location property
+
+```csharp
+public abstract string Location { get; }
+```
+
+### साथ ही देखें
+
+* class [AbstractPathInternal](../)
+* namespace [Aspose.Gis.Common](../../abstractpathinternal/)
+* assembly [Aspose.GIS](../../../)
+
+

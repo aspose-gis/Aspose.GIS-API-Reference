@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.SemiMinorAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Ellipsoid संपत्त. दर्घवृत्तभ क अर्ध लघु अक्ष अर्ध प्रमुख अक्ष के बरबर अगर यह एक गल है
+title: "Ellipsoid.SemiMinorAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Ellipsoid प्रॉपर्टी। ellipsoid का semi minor axis। यदि यह गोला है तो यह semi major axis के बराबर होता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.spatialreferencing/ellipsoid/semiminoraxis/
 ---
 ## Ellipsoid.SemiMinorAxis property
 
-दीर्घवृत्ताभ का अर्ध लघु अक्ष। अर्ध प्रमुख अक्ष के बराबर अगर यह एक गोला है।
+अण्डाकार की अर्ध-लघु अक्ष। यदि यह एक गोला है तो यह अर्ध-प्रमुख अक्ष के बराबर होती है।
 
 ```csharp
 public double SemiMinorAxis { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Ellipsoid](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

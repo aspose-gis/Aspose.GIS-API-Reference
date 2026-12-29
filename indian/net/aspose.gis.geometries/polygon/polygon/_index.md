@@ -1,78 +1,78 @@
 ---
-title: Polygon.Polygon
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Polygon नर्मत. क एक नय उदहरण प्ररंभ करत हैPolygon वर्ग.
+title: "Polygon.Polygon"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Polygon constructor. Polygon वर्ग का एक नया उदाहरण आरंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`Polygon`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`Polygon`](../) वर्ग का।
 
 ```csharp
 public Polygon()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`Polygon`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`Polygon`](../) वर्ग का।
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | exteriorRing | ILinearRing | बाहरी रिंग। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`Polygon`](../) वर्ग.
+एक नया उदाहरण आरंभ करता है [`Polygon`](../) वर्ग का।
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | exteriorRing | ILinearRing | बाहरी रिंग। |
-| interiorRings | IEnumerable`1 | आंतरिक बजता है। |
+| interiorRings | IEnumerable`1 | आंतरिक रिंग्स। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

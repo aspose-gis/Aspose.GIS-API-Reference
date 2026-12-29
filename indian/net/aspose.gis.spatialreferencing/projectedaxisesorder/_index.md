@@ -1,14 +1,14 @@
 ---
-title: Enum ProjectedAxisesOrder
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder एनुम. भगलक SRS. में अक्षं के क्रम क प्रतनधत्व करत है
+title: "एनम ProjectedAxisesOrder"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder एनम। जियोग्राफिक SRS में अक्षों के क्रम को दर्शाता है।"
 type: docs
-weight: 2210
+weight: 4660
 url: /hi/net/aspose.gis.spatialreferencing/projectedaxisesorder/
 ---
 ## ProjectedAxisesOrder enumeration
 
-भौगोलिक SRS. में अक्षों के क्रम का प्रतिनिधित्व करता है
+Geographic SRS में अक्षों के क्रम को दर्शाता है।
 
 ```csharp
 public enum ProjectedAxisesOrder
@@ -16,15 +16,15 @@ public enum ProjectedAxisesOrder
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Invalid | `-1` | अनुमानित SRS अमान्य है और अक्ष क्रम निर्धारित नहीं किया जा सकता. |
-| XY | `0` | ऑर्डर (X, Y) है। (एक्स क्षैतिज (पूर्व, पश्चिम) है, वाई लंबवत (उत्तर, दक्षिण) है)। |
-| YX | `1` | आदेश (वाई, एक्स) है। (एक्स क्षैतिज धुरी (पूर्व, पश्चिम) है, वाई लंबवत धुरी (उत्तर, दक्षिण) है)। |
+| Invalid | `-1` | प्रोजेक्टेड SRS अमान्य है और अक्षों का क्रम निर्धारित नहीं किया जा सकता। |
+| XY | `0` | क्रम (X, Y) है। (X क्षैतिज (पूर्व, पश्चिम) है, Y ऊर्ध्वाधर (उत्तर, दक्षिण) है)। |
+| YX | `1` | क्रम (Y, X) है। (X क्षैतिज अक्ष (पूर्व, पश्चिम) है, Y ऊर्ध्वाधर अक्ष (उत्तर, दक्षिण) है)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

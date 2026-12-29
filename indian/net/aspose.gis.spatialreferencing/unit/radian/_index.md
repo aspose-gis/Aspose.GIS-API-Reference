@@ -1,23 +1,23 @@
 ---
-title: Unit.Radian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit संपत्त. यूनट प्रप्त करें ज रेडयंस क प्रतनधत्व करत है
+title: "Unit.Radian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit प्रॉपर्टी। वह Unit प्राप्त करें जो रेडियन का प्रतिनिधित्व करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.spatialreferencing/unit/radian/
 ---
 ## Unit.Radian property
 
-यूनिट प्राप्त करें जो रेडियंस का प्रतिनिधित्व करता है।
+रेडियन दर्शाने वाला Unit प्राप्त करें।
 
 ```csharp
 public static Unit Radian { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

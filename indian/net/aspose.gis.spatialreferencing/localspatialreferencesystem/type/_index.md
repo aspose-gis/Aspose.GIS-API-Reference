@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.Type
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LocalSpatialReferenceSystem संपत्त. वपसLocal .
+title: "LocalSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LocalSpatialReferenceSystem प्रॉपर्टी। स्थानीय लौटाता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/localspatialreferencesystem/type/
 ---
 ## LocalSpatialReferenceSystem.Type property
 
-वापसीLocal .
+Local लौटाएँ।
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [LocalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

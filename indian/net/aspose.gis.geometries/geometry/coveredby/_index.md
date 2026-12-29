@@ -1,50 +1,50 @@
 ---
-title: Geometry.CoveredBy
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. नर्धरत करत है क क्य यह ज्यमत नर्दष्ट ज्यमत द्वर कवर क गई है
+title: "Geometry.CoveredBy"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry विधि। निर्धारित करता है कि क्या यह ज्यामिति किसी निर्दिष्ट ज्यामिति द्वारा कवर की गई है"
 type: docs
 weight: 150
 url: /hi/net/aspose.gis.geometries/geometry/coveredby/
 ---
 ## Geometry.CoveredBy method
 
-निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति द्वारा कवर की गई है।
+निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति द्वारा कवर की गई है या नहीं।
 
 ```csharp
 public bool CoveredBy(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | एक ज्यामिति। |
+| अन्य | IGeometry | एक ज्योमेट्री। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true`यदि यह ज्यामिति किसी अन्य ज्यामिति द्वारा "स्थानिक रूप से आच्छादित" है।`false` अन्यथा.
+`true` यदि यह ज्यामिति "स्थानिक रूप से कवर" है किसी अन्य ज्यामिति द्वारा। `false` अन्यथा.
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | एक ज्यामिति इस तरह से अमान्य है कि संचालन समाप्त नहीं किया जा सकता है। |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | ज्योमेट्री में से एक अवैध है इस प्रकार कि ऑपरेशन समाप्त नहीं हो सकता। |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) के ज्योमेट्री समान नहीं हैं। आप ज्योमेट्री को समान स्पैटियल रेफ़रेंस सिस्टम में बदलने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि परीक्षण करती है कि DE-9IM चौराहे मैट्रिक्स के संदर्भ में एक ज्यामिति दूसरे द्वारा कवर की गई है या नहीं। यह विधि इसके बराबर है:
+यह विधि परीक्षण करती है कि क्या एक ज्यामिति DE-9IM प्रतिच्छेद मैट्रिक्स के संदर्भ में दूसरी द्वारा कवर की गई है। यह विधि के बराबर है:
 
 ```csharp
 other.Covers(this);
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * method [SpatiallyContains](../../igeometry/spatiallycontains/)
 * method [Covers](../../igeometry/covers/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

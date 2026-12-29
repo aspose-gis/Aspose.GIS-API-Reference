@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnX
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CsvOptions संपत्त. कलम क नम प्रप्त य सेट करत है जसमें एक्स समन्वय मन हत है डफ़ल्ट हैnull .
+title: "CsvOptions.ColumnX"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CsvOptions प्रॉपर्टी। कॉलम का वह नाम प्राप्त करता है या सेट करता है जिसमें X निर्देशांक मान होता है। डिफ़ॉल्ट null है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.csv/csvoptions/columnx/
 ---
 ## CsvOptions.ColumnX property
 
-कॉलम का नाम प्राप्त या सेट करता है जिसमें एक्स समन्वय मान होता है। डिफ़ॉल्ट है`null` .
+कॉलम का वह नाम प्राप्त करता है या सेट करता है जिसमें X निर्देशांक मान होता है। डिफ़ॉल्ट `null` है।
 
 ```csharp
 public string ColumnX { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि स्तंभ मान है`null` या`empty string` बिंदु ज्यामिति नहीं बनाई जाएगी.
+यदि कॉलम मान `null` या `empty string` है तो एक Point ज्योमेट्री नहीं बनाई जाएगी।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CsvOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

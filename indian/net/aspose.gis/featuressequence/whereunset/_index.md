@@ -1,31 +1,31 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence तरक. उन वशेषतओं क चयन करत है जहँ नर्दष्ट वशेषत सेट नहं है
+title: "FeaturesSequence.WhereUnset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence मेथड। उन विशेषताओं का चयन करता है जहाँ निर्दिष्ट गुण सेट नहीं है"
 type: docs
-weight: 170
+weight: 180
 url: /hi/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-उन विशेषताओं का चयन करता है जहाँ निर्दिष्ट विशेषता सेट नहीं है।
+जहाँ निर्दिष्ट एट्रिब्यूट सेट नहीं है, ऐसे फ़ीचर का चयन करता है।
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| attributeName | String | द्वारा फ़िल्टर करने की विशेषता। |
+| attributeName | String | फ़िल्टर करने के लिए एट्रिब्यूट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-अनसेट विशेषता मान वाली विशेषताएँ।
+अनसेट गुण मान वाली विशेषताएँ।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

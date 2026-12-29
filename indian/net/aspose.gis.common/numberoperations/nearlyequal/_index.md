@@ -1,0 +1,21 @@
+---
+title: "NumberOperations.NearlyEqual"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NumberOperations विधि।"
+type: docs
+weight: 40
+url: /hi/net/aspose.gis.common/numberoperations/nearlyequal/
+---
+## NumberOperations.NearlyEqual method
+
+```csharp
+public static bool NearlyEqual(this double a, double b, double epsilon = 1E-13m)
+```
+
+### साथ ही देखें
+
+* class [NumberOperations](../)
+* namespace [Aspose.Gis.Common](../../numberoperations/)
+* assembly [Aspose.GIS](../../../)
+
+

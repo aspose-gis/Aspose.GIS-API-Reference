@@ -1,24 +1,24 @@
 ---
-title: Drivers.XyzTiles
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Drivers संपत्त. टइल वले वेब मैप जैसे OpenStreetMaps Google Maps आद के लए एक ड्रइवर
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Drivers प्रॉपर्टी। OpenStreetMaps, Google Maps आदि जैसे टाइल्ड वेब मैप के लिए एक ड्राइवर"
 type: docs
-weight: 190
+weight: 260
 url: /hi/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-टाइल वाले वेब मैप जैसे OpenStreetMaps, Google Maps, आदि के लिए एक ड्राइवर
+OpenStreetMaps, Google Maps आदि जैसे टाइल्ड वेब मैप के लिए एक ड्राइवर।
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* नाम स्थान [Aspose.Gis](../../drivers/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

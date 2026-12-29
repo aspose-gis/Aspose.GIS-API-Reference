@@ -1,23 +1,23 @@
 ---
-title: Extent.XMin
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent संपत्त. एक्स समन्वय क न्यूनतम मूल्य
+title: "Extent.XMin"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent प्रॉपर्टी। X निर्देशांक का न्यूनतम मान"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/extent/xmin/
 ---
 ## Extent.XMin property
 
-एक्स समन्वय का न्यूनतम मूल्य।
+X निर्देशांक का न्यूनतम मान।
 
 ```csharp
 public double XMin { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

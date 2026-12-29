@@ -1,27 +1,27 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: XyzConnection नर्मत. क एक नय उदहरण बनएँXyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "XyzConnection कंस्ट्रक्टर। XyzConnection का नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-का एक नया उदाहरण बनाएँ[`XyzConnection`](../) .
+[`XyzConnection`](../) का नया इंस्टेंस बनाएं।
 
 ```csharp
 public XyzConnection(string urlTemplate)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| urlTemplate | String | टाइल सर्वर यूआरएल टेम्पलेट। इस साँचे में {z}, {x} और {y} प्लेसहोल्डर हैं। |
+| urlTemplate | String | Tile सर्वर URL टेम्प्लेट। इस टेम्प्लेट में {z}, {x} और {y} प्लेसहोल्डर होते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [XyzConnection](../)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

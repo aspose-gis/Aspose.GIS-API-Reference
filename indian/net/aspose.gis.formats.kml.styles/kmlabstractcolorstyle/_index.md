@@ -1,14 +1,14 @@
 ---
-title: Class KmlAbstractColorStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle कक्ष. इससे प्रप्त शैल प्रकरं के रंग और रंग मड क नर्दष्ट करने के लए तत्व प्रदन करत है
+title: "क्लास KmlAbstractColorStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle क्लास। उन शैली प्रकारों के रंग और रंग मोड को निर्दिष्ट करने के तत्व प्रदान करता है जो इससे व्युत्पन्न होते हैं"
 type: docs
-weight: 420
+weight: 2060
 url: /hi/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle class
 
-इससे प्राप्त शैली प्रकारों के रंग और रंग मोड को निर्दिष्ट करने के लिए तत्व प्रदान करता है।
+उससे व्युत्पन्न स्टाइल प्रकारों के रंग और रंग मोड निर्दिष्ट करने के लिए तत्व प्रदान करता है।
 
 ```csharp
 public class KmlAbstractColorStyle
@@ -24,12 +24,12 @@ public class KmlAbstractColorStyle
 
 | नाम | विवरण |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मानWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफिक तत्व के रंग मोड को निर्दिष्ट करता है। डिफ़ॉल्ट मान: सामान्य। |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफ़िक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है। |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफ़िक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.DriverOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SavingOptions संपत्त. आउटपुट लेयर के लए ड्रइवरवशष्ट वकल्प
+title: "SavingOptions.DriverOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SavingOptions प्रॉपर्टी। आउटपुट लेयर के लिए ड्राइवर-विशिष्ट विकल्प।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/savingoptions/driveroptions/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis/savingoptions/driveroptions/
 public DriverOptions DriverOptions { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [DriverOptions](../../driveroptions/)
 * class [SavingOptions](../)
-* नाम स्थान [Aspose.Gis](../../savingoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

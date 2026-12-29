@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsExact
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PrecisionModel संपत्त. एक मन प्रप्त करत है ज इंगत करत है क यह सटक मडल सटक है य नहं
+title: "PrecisionModel.IsExact"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PrecisionModel प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि यह प्रिसीजन मॉडल सटीक है या नहीं"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/precisionmodel/isexact/
 ---
 ## PrecisionModel.IsExact property
 
-एक मान प्राप्त करता है जो इंगित करता है कि यह सटीक मॉडल सटीक है या नहीं।
+एक मान प्राप्त करता है जो दर्शाता है कि यह प्रिसीजन मॉडल सटीक है या नहीं।
 
 ```csharp
 public bool IsExact { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर यह सटीक मॉडल सटीक है;`false` अन्यथा।
+`true` यदि यह प्रिसीजन मॉडल सटीक है; अन्यथा `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrecisionModel](../)
-* नाम स्थान [Aspose.Gis](../../precisionmodel/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

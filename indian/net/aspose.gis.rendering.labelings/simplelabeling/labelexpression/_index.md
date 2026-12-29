@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.LabelExpression
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. लेबल टेक्स्ट क अनुकूलत और प्ररूपत करने क एक तरक प्रदन करत है यद सेट है ओवररइड करत हैLabelAttribute . कई भLabelAttribute यLabelExpression रेंडरंग से पहले सेट हन चहए InvalidOperationException अन्यथ फेंक दय जत है
+title: "SimpleLabeling.LabelExpression"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। लेबल टेक्स्ट को कस्टमाइज़ और फॉर्मेट करने का तरीका प्रदान करती है। यदि सेट किया गया है तो LabelAttribute को ओवरराइड करता है। रेंडरिंग से पहले LabelAttribute या LabelExpression में से कोई एक सेट होना चाहिए; अन्यथा InvalidOperationException फेंका जाता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-लेबल टेक्स्ट को अनुकूलित और प्रारूपित करने का एक तरीका प्रदान करता है। यदि सेट है, ओवरराइड करता है[`LabelAttribute`](../labelattribute/) . कोई भी[`LabelAttribute`](../labelattribute/) या`LabelExpression` रेंडरिंग से पहले सेट होना चाहिए; InvalidOperationException अन्यथा फेंक दिया जाता है।
+लेबल टेक्स्ट को कस्टमाइज़ और फॉर्मेट करने का तरीका प्रदान करता है। यदि सेट किया गया है, तो [`LabelAttribute`](../labelattribute/) को ओवरराइड करता है। रेंडरिंग से पहले या तो [`LabelAttribute`](../labelattribute/) या `LabelExpression` सेट होना चाहिए; अन्यथा InvalidOperationException फेंका जाता है।
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

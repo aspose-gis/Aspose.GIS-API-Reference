@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ConversionOptions संपत्त. वशेषतओं के लए एक कस्टम कन्वर्टर यह हमें गंतव्य वशेषतओं क नम बदलने य बहर करने क अनुमत देत है यद नहंnull इसे स्रत परत क प्रत्येक वशेषत के लए बुलय जत है और यद आवश्यक ह त इसे बदलने क अपेक्ष क जत है
+title: "ConversionOptions.AttributesConverter"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ConversionOptions प्रॉपर्टी। एट्रिब्यूट्स के लिए एक कस्टम कनवर्टर। यह हमें गंतव्य एट्रिब्यूट्स का नाम बदलने या उन्हें बाहर करने की अनुमति देता है। यदि null नहीं है तो इसे स्रोत लेयर के प्रत्येक एट्रिब्यूट के लिए बुलाया जाता है और आवश्यक होने पर इसे बदलने की अपेक्षा की जाती है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-विशेषताओं के लिए एक कस्टम कन्वर्टर। यह हमें गंतव्य विशेषताओं का नाम बदलने या बाहर करने की अनुमति देता है। यदि नहीं`null` इसे स्रोत परत की प्रत्येक विशेषता के लिए बुलाया जाता है और यदि आवश्यक हो तो इसे बदलने की अपेक्षा की जाती है।
+एट्रिब्यूट्स के लिए एक कस्टम कन्वर्टर। यह हमें लक्ष्य एट्रिब्यूट्स को पुनःनामित या बाहर करने की अनुमति देता है। यदि `null` नहीं है, तो इसे स्रोत लेयर के प्रत्येक एट्रिब्यूट के लिए कॉल किया जाता है और आवश्यक होने पर इसे बदलने की अपेक्षा की जाती है।
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-विशेषता डेटा प्रकार को भी बदला जा सकता है।
+एट्रिब्यूट डेटा प्रकार को भी बदला जा सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* नाम स्थान [Aspose.Gis](../../conversionoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

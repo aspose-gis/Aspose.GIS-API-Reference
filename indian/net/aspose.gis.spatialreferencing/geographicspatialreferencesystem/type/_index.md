@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystem.Type
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicSpatialReferenceSystem संपत्त. रटर्नGeographic .
+title: "GeographicSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicSpatialReferenceSystem प्रॉपर्टी। Geographic लौटाता है"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/type/
 ---
 ## GeographicSpatialReferenceSystem.Type property
 
-रिटर्नGeographic .
+Geographic को लौटाता है।
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeographicSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

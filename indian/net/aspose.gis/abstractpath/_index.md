@@ -1,14 +1,14 @@
 ---
-title: Class AbstractPath
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.AbstractPath कक्ष. एकसरपथ उन वर्गं के लए एक आधर वर्ग है ज एक फ़इल सस्टम के समन वतवरण में एक अद्वतय स्थन नर्दष्ट करते हैं जैसे स्थनय फ़इल सस्टम एक दूरस्थ फ़इल संग्रहण य ज़प संग्रह दूसरं के बच
+title: "क्लास AbstractPath"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.AbstractPath क्लास। एक AbstractPath वह बेस क्लास है जो उन क्लासों के लिए है जो स्थानीय फ़ाइल सिस्टम, रिमोट फ़ाइल स्टोरेज या ZIP आर्काइव जैसी फ़ाइल सिस्टम के समान वातावरण में एक अद्वितीय स्थान निर्दिष्ट करती हैं।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/abstractpath/
 ---
 ## AbstractPath class
 
-एक`सारपथ` उन वर्गों के लिए एक आधार वर्ग है जो एक फ़ाइल सिस्टम के समान वातावरण में एक अद्वितीय स्थान निर्दिष्ट करते हैं, जैसे स्थानीय फ़ाइल सिस्टम, एक दूरस्थ फ़ाइल संग्रहण या ज़िप संग्रह, दूसरों के बीच।
+`AbstractPath` एक बेस क्लास है उन क्लासेस के लिए जो फ़ाइल सिस्टम के समान वातावरण में एक अद्वितीय स्थान निर्दिष्ट करती हैं, जैसे स्थानीय फ़ाइल सिस्टम, रिमोट फ़ाइल स्टोरेज या ज़िप आर्काइव, आदि।
 
 ```csharp
 public abstract class AbstractPath
@@ -18,32 +18,32 @@ public abstract class AbstractPath
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [Location](../../aspose.gis/abstractpath/location/) { get; } | इसके स्थान का एक स्ट्रिंग प्रतिनिधित्व प्राप्त करता है`सारपथ` . |
-| abstract [Separator](../../aspose.gis/abstractpath/separator/) { get; } | के निर्देशिका स्तरों को अलग करने के लिए उपयोग किया जाने वाला विभाजक वर्ण प्राप्त करता है[`Location`](./location/) डोरी। |
+| abstract [Location](../../aspose.gis/abstractpath/location/) { get; } | `AbstractPath` के स्थान का स्ट्रिंग प्रतिनिधित्व प्राप्त करता है। |
+| abstract [Separator](../../aspose.gis/abstractpath/separator/) { get; } | डायरेक्टरी स्तरों को अलग करने के लिए उपयोग किया गया विभाजक अक्षर प्राप्त करता है, जो [`Location`](./location/) स्ट्रिंग का है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [FromLocalPath](../../aspose.gis/abstractpath/fromlocalpath/)(string) | एक बनाता है`AbstractPath` जो स्थानीय फाइल सिस्टम पर एक स्थान का प्रतिनिधित्व करता है। |
-| static [FromStream](../../aspose.gis/abstractpath/fromstream/)(Stream) | एक बनाता है`AbstractPath` एक सेStream . |
-| virtual [Combine](../../aspose.gis/abstractpath/combine/)(string) | इसे जोड़ता है`AbstractPath` निर्दिष्ट पथ घटकों के साथ. |
-| abstract [Delete](../../aspose.gis/abstractpath/delete/)() | इस पथ द्वारा इंगित फ़ाइल को हटाता है। |
-| [GetExtension](../../aspose.gis/abstractpath/getextension/)() | इसका विस्तार लौटाता है`AbstractPath` . |
-| [GetFileName](../../aspose.gis/abstractpath/getfilename/)() | इसका फ़ाइल नाम और एक्सटेंशन लौटाता है`AbstractPath` . |
-| [GetFileNameWithoutExtension](../../aspose.gis/abstractpath/getfilenamewithoutextension/)() | इसका फ़ाइल नाम लौटाता है`AbstractPath` एक्सटेंशन के बिना. |
-| abstract [IsFile](../../aspose.gis/abstractpath/isfile/)() | यह इंगित करने वाला मान प्राप्त करता है कि क्या यह पथ किसी ऐसी मौजूदा फ़ाइल की ओर इशारा करता है जिसे पढ़ने के लिए खोला जा सकता है। |
-| abstract [ListDirectory](../../aspose.gis/abstractpath/listdirectory/)() | इसके अंदर स्थित पथ लौटाता है`सारपथ` , अगर यह एक निर्देशिका है. |
-| abstract [Open](../../aspose.gis/abstractpath/open/)(FileAccess) | इसे खोलता है`सारपथ`फ़ाइल के रूप में. |
-| virtual [WithExtension](../../aspose.gis/abstractpath/withextension/)(string) | एक नया लौटाता है`AbstractPath` फ़ाइल एक्सटेंशन के साथ निर्दिष्ट मान में बदल गया। |
+| static [FromLocalPath](../../aspose.gis/abstractpath/fromlocalpath/)(string) | स्थानीय फ़ाइल सिस्टम पर एक स्थान का प्रतिनिधित्व करने वाला `AbstractPath` बनाता है। |
+| static [FromStream](../../aspose.gis/abstractpath/fromstream/)(Stream) | `Stream` से `AbstractPath` बनाता है। |
+| virtual [Combine](../../aspose.gis/abstractpath/combine/)(string) | इस `AbstractPath` को निर्दिष्ट पाथ घटकों के साथ संयोजित करता है। |
+| abstract [Delete](../../aspose.gis/abstractpath/delete/)() | इस पाथ द्वारा इंगित फ़ाइल को हटाता है। |
+| [GetExtension](../../aspose.gis/abstractpath/getextension/)() | इस `AbstractPath` का एक्सटेंशन लौटाता है। |
+| [GetFileName](../../aspose.gis/abstractpath/getfilename/)() | इस `AbstractPath` का फ़ाइल नाम और एक्सटेंशन लौटाता है। |
+| [GetFileNameWithoutExtension](../../aspose.gis/abstractpath/getfilenamewithoutextension/)() | इस `AbstractPath` का फ़ाइल नाम (बिना एक्सटेंशन के) लौटाता है। |
+| abstract [IsFile](../../aspose.gis/abstractpath/isfile/)() | एक मान प्राप्त करता है जो दर्शाता है कि यह पथ किसी मौजूदा फ़ाइल की ओर इशारा करता है जिसे पढ़ने के लिए खोला जा सकता है। |
+| abstract [ListDirectory](../../aspose.gis/abstractpath/listdirectory/)() | यदि यह एक निर्देशिका है, तो इस `AbstractPath` के भीतर स्थित पथों को लौटाता है। |
+| abstract [Open](../../aspose.gis/abstractpath/open/)(FileAccess) | इस `AbstractPath` को फ़ाइल के रूप में खोलता है। |
+| virtual [WithExtension](../../aspose.gis/abstractpath/withextension/)(string) | फ़ाइल एक्सटेंशन को निर्दिष्ट मान में बदलकर नया `AbstractPath` लौटाता है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-एक`सारपथ` एक स्थानीय फ़ाइल सिस्टम पर एक स्थान निर्दिष्ट कर सकता है, एक दूरस्थ फ़ाइल सिस्टम पर एक स्थान या एज़्योर ब्लॉब स्टोरेज जैसे बाहरी संग्रहण, और इसी तरह। स्थान किसी मौजूदा या नहीं मौजूदा फ़ाइल-जैसी वस्तुओं, निर्देशिका-जैसी वस्तुओं को इंगित कर सकता है, या पर्यावरण के लिए उचित कोई अन्य अर्थ हो सकता है। एक उदाहरण के रूप में, एक`सारपथ` इनहेरिटर जो स्थानीय फ़ाइल सिस्टम पर किसी स्थान का प्रतिनिधित्व करता है, मौजूदा फ़ाइल, निर्देशिका, या फ़ाइल सिस्टम में किसी ऐसे स्थान को इंगित कर सकता है जो अभी तक नहीं बनाया गया है। एक नया फाइल सिस्टम जैसा स्टोरेज उपलब्ध कराने के लिए`Aspose.GIS` किसी को इस class को इनहेरिट करना चाहिए और इसके अमूर्त तरीकों को लागू करना चाहिए।
+`AbstractPath` स्थानीय फ़ाइल सिस्टम, रिमोट फ़ाइल सिस्टम या Azure Blob स्टोरेज जैसी बाहरी स्टोरेज पर एक स्थान निर्दिष्ट कर सकता है, आदि। यह स्थान मौजूदा या गैर-मौजूद फ़ाइल-समतुल्य वस्तुओं, डायरेक्टरी-समतुल्य वस्तुओं की ओर संकेत कर सकता है, या उस पर्यावरण के अनुसार कोई अन्य अर्थ रख सकता है जिसमें यह स्थित है। उदाहरण के तौर पर, स्थानीय फ़ाइल सिस्टम पर एक स्थान का प्रतिनिधित्व करने वाला `AbstractPath` का उत्तराधिकारी मौजूदा फ़ाइल, डायरेक्टरी, या अभी तक न बनाई गई फ़ाइल सिस्टम की जगह की ओर संकेत कर सकता है। `Aspose.GIS` के लिए नया फ़ाइल‑सिस्टम‑समान स्टोरेज उपलब्ध कराने हेतु, इस क्लास को विरासत में लेना और इसके एब्स्ट्रैक्ट मेथड्स को लागू करना चाहिए।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.ExteriorRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICurvePolygon संपत्त. बहर रंग प्रप्त करत है
+title: "ICurvePolygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICurvePolygon प्रॉपर्टी. बाहरी रिंग प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/icurvepolygon/exteriorring/
@@ -14,15 +14,19 @@ url: /hi/net/aspose.gis.geometries/icurvepolygon/exteriorring/
 public ICurve ExteriorRing { get; }
 ```
 
-### संपत्ति मूल्य
+### रिटर्न वैल्यू
 
 बाहरी रिंग।
 
-### यह सभी देखें
+### Property Value
+
+बाहरी रिंग।
+
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icurvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

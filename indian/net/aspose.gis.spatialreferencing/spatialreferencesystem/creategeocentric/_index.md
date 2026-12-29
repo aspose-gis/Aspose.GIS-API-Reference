@@ -1,36 +1,36 @@
 ---
-title: SpatialReferenceSystem.CreateGeocentric
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. कस्टम पैरमटर से जयसेंट्रक एसआरएस बनएं.
+title: "SpatialReferenceSystem.CreateGeocentric"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। कस्टम पैरामीटर से जियोसेंट्रिक SRS बनाएं।"
 type: docs
 weight: 350
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentric/
 ---
 ## SpatialReferenceSystem.CreateGeocentric method
 
-कस्टम पैरामीटर से जियोसेंट्रिक एसआरएस बनाएं.
+कस्टम पैरामीटरों से जियोसेंट्रिक SRS बनाएं।
 
 ```csharp
 public static GeocentricSpatialReferenceSystem CreateGeocentric(
     GeocentricSpatialReferenceSystemParameters parameters, Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| parameters | GeocentricSpatialReferenceSystemParameters | बनाने के लिए पैरामीटर। |
-| identifier | Identifier | पहचानकर्ता, जो एसआरएस से जुड़ा होगा। एक पहचानकर्ता संलग्न करने से अन्य SRS पैरामीटर संशोधित नहीं होंगे. पहचानकर्ता और SRS पैरामीटर की निरंतरता सुनिश्चित करना आप पर निर्भर है. |
+| पैरामीटर | GeocentricSpatialReferenceSystemParameters | बनाने के लिए पैरामीटर। |
+| पहचानकर्ता | पहचानकर्ता | पहचानकर्ता, जिसे SRS से जोड़ा जाएगा। पहचानकर्ता को जोड़ने से अन्य SRS पैरामीटर नहीं बदलेंगे। यह आपके ऊपर है कि पहचानकर्ता और SRS पैरामीटर की संगतता सुनिश्चित करें। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-न्यू जियोसेंट्रिक एसआरएस।
+नया जियोसेंट्रिक SRS।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [GeocentricSpatialReferenceSystemParameters](../../geocentricspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

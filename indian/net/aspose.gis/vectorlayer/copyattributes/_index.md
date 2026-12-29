@@ -1,63 +1,63 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. अन्य क वशेषतओं क कप करत हैVectorLayer इसके लए.
+title: "VectorLayer.CopyAttributes"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। अन्य VectorLayer के एट्रिब्यूट्स को इस पर कॉपी करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-अन्य की विशेषताओं को कॉपी करता है[`VectorLayer`](../) इसके लिए.
+अन्य [`VectorLayer`](../) के एट्रिब्यूट्स को इस पर कॉपी करता है।
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | विशेषता अनुक्रम से एट्रिब्यूट कॉपी करने के लिए। |
+| featuresSequence | FeaturesSequence | एट्रिब्यूट्स कॉपी करने के लिए फीचर्स सीक्वेंस। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | इनपुट परत है`null`. |
+| ArgumentNullException | इनपुट लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-अन्य की विशेषताओं को कॉपी करता है[`VectorLayer`](../) इसके लिए.
+अन्य [`VectorLayer`](../) के एट्रिब्यूट्स को इस पर कॉपी करता है।
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | विशेषता अनुक्रम से एट्रिब्यूट कॉपी करने के लिए। |
-| converter | IAttributesConverter | रिवाज का एक उदाहरण[`IAttributesConverter`](../../iattributesconverter/) जो गुणों को एक-एक करके संसाधित करेगा। |
+| featuresSequence | FeaturesSequence | एट्रिब्यूट्स कॉपी करने के लिए फीचर्स सीक्वेंस। |
+| converter | IAttributesConverter | एक कस्टम [`IAttributesConverter`](../../iattributesconverter/) का इंस्टेंस जो एट्रिब्यूट्स को एक-एक करके प्रोसेस करेगा। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | इनपुट परत है`null`. |
+| ArgumentNullException | इनपुट लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

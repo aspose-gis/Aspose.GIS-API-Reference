@@ -1,32 +1,32 @@
 ---
-title: GeometryOperations.CreateMidpoints
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryOperations तरक. प्रत्येक खंड के मध्य में एक नय बंदु जड़कर मध्यबंदु बनएं
+title: "GeometryOperations.CreateMidpoints"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryOperations मेथड। प्रत्येक सेगमेंट के मध्य में एक नया बिंदु जोड़कर मध्य बिंदु बनाएं"
 type: docs
-weight: 20
+weight: 30
 url: /hi/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-प्रत्येक खंड के मध्य में एक नया बिंदु जोड़कर मध्यबिंदु बनाएं।
+प्रत्येक खंड के मध्य में एक नया बिंदु जोड़कर मध्य बिंदु बनाएं।
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| geometry | IGeometry | प्रसंस्करण के लिए ज्यामिति। |
+| ज्यामिति | IGeometry | प्रोसेसिंग के लिए ज्यामिति। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-प्रसंस्करण के बाद ज्यामिति।
+प्रोसेसिंग के बाद की ज्यामिति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../geometryoperations/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

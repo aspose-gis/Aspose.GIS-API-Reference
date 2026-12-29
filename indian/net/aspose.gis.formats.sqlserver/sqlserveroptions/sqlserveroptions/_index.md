@@ -1,23 +1,23 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SqlServerOptions नर्मत. नय उदहरण बनएं
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SqlServerOptions constructor. नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
 ---
 ## SqlServerOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public SqlServerOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SqlServerOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

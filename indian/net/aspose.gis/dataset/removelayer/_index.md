@@ -1,36 +1,36 @@
 ---
-title: Dataset.RemoveLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Dataset तरक. नर्दष्ट नम के सथ वेक्टर परत क हटत है
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Dataset मेथड। निर्दिष्ट नाम वाले वेक्टर लेयर को हटाता है।"
 type: docs
-weight: 130
+weight: 150
 url: /hi/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-निर्दिष्ट नाम के साथ वेक्टर परत को हटाता है।
+निर्दिष्ट नाम वाले वेक्टर लेयर को हटाता है।
 
 ```csharp
 public virtual void RemoveLayer(string name)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | परत का नाम |
+| नाम | String | लेयर का नाम |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | निर्दिष्ट नाम वाली कोई परत नहीं मिली। |
-| NotSupportedException | परत हटाना समर्थित नहीं है। |
+| ArgumentException | निर्दिष्ट नाम वाला कोई लेयर नहीं मिला। |
+| NotSupportedException | लेयर हटाना समर्थित नहीं है। |
 | IOException | एक I/O त्रुटि हुई। |
-| [GisException](../../gisexception/) | परत हटाते समय गड़बड़ी हुई. |
+| [GisException](../../gisexception/) | लेयर हटाते समय त्रुटि। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../)
-* नाम स्थान [Aspose.Gis](../../dataset/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

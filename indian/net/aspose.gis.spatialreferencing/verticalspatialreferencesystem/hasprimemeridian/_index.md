@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.HasPrimeMeridian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VerticalSpatialReferenceSystem संपत्त. रटर्नfalse  चूँक लंबवत SRS में प्रधन मध्यह्न रेख नहं है.
+title: "VerticalSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VerticalSpatialReferenceSystem प्रॉपर्टी। false लौटाता है क्योंकि Vertical SRS में प्राइम मेरिडियन नहीं है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/hasprimemeridian/
 ---
 ## VerticalSpatialReferenceSystem.HasPrimeMeridian property
 
-रिटर्न`false` , चूँकि लंबवत SRS में प्रधान मध्याह्न रेखा नहीं है.
+`false` लौटाता है, क्योंकि ऊर्ध्वाधर SRS में प्राइम मेरिडियन नहीं है।
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VerticalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

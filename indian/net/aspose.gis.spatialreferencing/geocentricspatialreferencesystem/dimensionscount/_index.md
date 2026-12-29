@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.DimensionsCount
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystem संपत्त. रटर्न 3 क्यंक भूकेंद्रत एसआरएस हमेश तन आयम हत है
+title: "GeocentricSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystem प्रॉपर्टी। 3 लौटाता है क्योंकि जियोसेंट्रिक SRS हमेशा तीन आयामी होता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/dimensionscount/
 ---
 ## GeocentricSpatialReferenceSystem.DimensionsCount property
 
-रिटर्न 3, क्योंकि भूकेंद्रित एसआरएस हमेशा तीन आयामी होता है।
+3 लौटाएँ, क्योंकि geocentric SRS हमेशा तीन आयामी होता है।
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeocentricSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

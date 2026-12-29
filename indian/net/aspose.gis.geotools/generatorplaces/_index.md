@@ -1,14 +1,14 @@
 ---
-title: Enum GeneratorPlaces
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.GeneratorPlaces एनुम. द्वर उपयग कए जने वले वस्तु स्थनं क वर्णन करत हैGeoGenerator .
+title: "एनम GeneratorPlaces"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.GeneratorPlaces एनम। GeoGenerator द्वारा उपयोग किए जाने वाले ऑब्जेक्ट स्थानों का वर्णन करता है"
 type: docs
-weight: 770
+weight: 2450
 url: /hi/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-द्वारा उपयोग किए जाने वाले वस्तु स्थानों का वर्णन करता है[`GeoGenerator`](../geogenerator/) .
+[`GeoGenerator`](../geogenerator/) द्वारा उपयोग किए जाने वाले ऑब्जेक्ट स्थानों का वर्णन करता है।
 
 ```csharp
 public enum GeneratorPlaces
@@ -16,14 +16,14 @@ public enum GeneratorPlaces
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Random | `0` | यादृच्छिक रूप से स्थान। |
+| Random | `0` | रैंडम द्वारा स्थान। |
 | Regular | `1` | केंद्रों में स्थान |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Extent.GrowY
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent तरक. इस सम क Y अक्ष के सथ बढ़त है तक इसमें नर्दष्ट मन शमल ह
+title: "Extent.GrowY"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent विधि। Y अक्ष के साथ इस विस्तार को बढ़ाता है ताकि यह निर्दिष्ट मान को शामिल करे।"
 type: docs
 weight: 180
 url: /hi/net/aspose.gis/extent/growy/
 ---
 ## Extent.GrowY method
 
-इस सीमा को Y अक्ष के साथ बढ़ाता है ताकि इसमें निर्दिष्ट मान शामिल हो।
+Y अक्ष के साथ इस विस्तार को बढ़ाता है ताकि यह निर्दिष्ट मान को सम्मिलित करे।
 
 ```csharp
 public void GrowY(double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | मूल्य शामिल करने के लिए। |
+| मान | Double | शामिल करने के लिए मान। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IMultiSurface.ToEditable
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IMultiSurface तरक. इस ज्यमत क एक संपदन यग्य प्रत प्रप्त करत है
+title: "IMultiSurface.ToEditable"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IMultiSurface मेथड। इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/imultisurface/toeditable/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/imultisurface/toeditable/
 public MultiSurface ToEditable()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiSurface](../../multisurface/)
 * interface [IMultiSurface](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../imultisurface/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

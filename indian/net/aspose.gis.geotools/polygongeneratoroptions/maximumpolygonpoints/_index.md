@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.MaximumPolygonPoints
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PolygonGeneratorOptions संपत्त. उत्पन्न बहुभुज क अधकतम लंबई
+title: "PolygonGeneratorOptions.MaximumPolygonPoints"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PolygonGeneratorOptions प्रॉपर्टी। उत्पन्न बहुभुज की अधिकतम लंबाई"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/
 ---
 ## PolygonGeneratorOptions.MaximumPolygonPoints property
 
-उत्पन्न बहुभुज की अधिकतम लंबाई।
+जनरेट किए गए बहुभुज की अधिकतम लंबाई।
 
 ```csharp
 public int MaximumPolygonPoints { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PolygonGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

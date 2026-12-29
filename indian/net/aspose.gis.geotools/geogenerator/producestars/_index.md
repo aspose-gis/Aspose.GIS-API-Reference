@@ -1,44 +1,44 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoGenerator तरक. सतरं क एक सरण बनत है सभ एक नश्चत सम के भतर
+title: "GeoGenerator.ProduceStars"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoGenerator मेथड। दिए गए एक्सटेंट के भीतर सभी सितारों की एक एरे बनाता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-सितारों की एक सरणी बनाता है, सभी एक निश्चित सीमा के भीतर।
+एक निर्दिष्ट सीमा के भीतर सभी सितारों की एक एरे बनाता है।
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| rect | Extent | निर्दिष्ट क्षेत्र (देखें[`क्षेत्र`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | बहुभुज निर्माण विकल्प (देखें[`स्टारजेनरेटर विकल्प`](../../stargeneratoroptions/)) |
+| rect | Extent | निर्दिष्ट क्षेत्र (देखें [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | बहुभुज निर्माण विकल्प (देखें [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सितारों की सरणी (गणना देखें[`Iबहुभुज`](../../../aspose.gis.geometries/ipolygon/))
+सितारों की एरे (देखें [`IPolygon`](../../../aspose.gis.geometries/ipolygon/) की सूची)
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | तारों की संख्या एक से अधिक होनी चाहिए। |
-| NullReferenceException | सीमा का एक मान होना चाहिए (NULL नहीं होना चाहिए) |
-| ArgumentException | न्यूनतम और अधिकतम लंबाई असमान और 3 से अधिक होनी चाहिए |
-| ArgumentException | अधिकतम लंबाई न्यूनतम से अधिक होनी चाहिए |
+| ArgumentOutOfRangeException | सितारों की संख्या एक से अधिक होनी चाहिए। |
+| NullReferenceException | Extent का मान होना चाहिए (NULL नहीं होना चाहिए) |
+| ArgumentException | न्यूनतम और अधिकतम लंबाइयों का असमान होना और 3 से अधिक होना आवश्यक है |
+| ArgumentException | अधिकतम लंबाई न्यूनतम से बड़ी होनी चाहिए |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../geogenerator/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

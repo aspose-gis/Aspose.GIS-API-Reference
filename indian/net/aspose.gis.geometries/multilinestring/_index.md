@@ -1,14 +1,14 @@
 ---
-title: Class MultiLineString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.MultiLineString कक्ष. एMultiLineString एक आयम हैGeometryCollection जसके तत्व हैंLineString s.
+title: "क्लास MultiLineString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.MultiLineString क्लास। एक MultiLineString एक-आयामी GeometryCollection है, जिसके तत्व LineStrings होते हैं।"
 type: docs
-weight: 1150
+weight: 2930
 url: /hi/net/aspose.gis.geometries/multilinestring/
 ---
 ## MultiLineString class
 
-ए`MultiLineString` एक आयामी है[`GeometryCollection`](../geometrycollection/) जिसके तत्व हैं[`LineString`](../linestring/) s.
+एक `MultiLineString` एक-आयामी [`GeometryCollection`](../geometrycollection/) है, जिसके तत्व [`LineString`](../linestring/) होते हैं।
 
 ```csharp
 public class MultiLineString : MultiCurve, IMultiLineString
@@ -18,87 +18,88 @@ public class MultiLineString : MultiCurve, IMultiLineString
 
 | नाम | विवरण |
 | --- | --- |
-| [MultiLineString](multilinestring/)() | का एक नया उदाहरण प्रारंभ करता है`MultiLineString` वर्ग. |
+| [MultiLineString](multilinestring/)() | `MultiLineString` क्लास का एक नया उदाहरण प्रारंभ करता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [CoordinateDimension](../../aspose.gis.geometries/geometry/coordinatedimension/) { get; } | इसके लिए निर्देशांक आयामों की संख्या प्राप्त करता है[`Geometry`](../geometry/) . |
-| [Count](../../aspose.gis.geometries/geometrycollection/count/) { get; } | इस संग्रह में ज्यामिति की संख्या प्राप्त करता है। |
-| [Dimension](../../aspose.gis.geometries/multicurve/dimension/) { get; } | इसका सामयिक आयाम प्राप्त करता है[`Geometry`](../geometry/) . |
+| [CoordinateDimension](../../aspose.gis.geometries/geometry/coordinatedimension/) { get; } | इस [`Geometry`](../geometry/) के लिए समन्वय आयामों की संख्या प्राप्त करता है। |
+| [Count](../../aspose.gis.geometries/geometrycollection/count/) { get; } | इस संग्रह में ज्यामितियों की संख्या प्राप्त करता है। |
+| [Dimension](../../aspose.gis.geometries/multicurve/dimension/) { get; } | इस [`Geometry`](../geometry/) का टोपोलॉजिकल आयाम प्राप्त करता है। |
 | override [GeometryType](../../aspose.gis.geometries/multilinestring/geometrytype/) { get; } | ज्यामिति का प्रकार प्राप्त करता है। |
-| override [HasCurveGeometry](../../aspose.gis.geometries/geometrycollection/hascurvegeometry/) { get; } | एक मान प्राप्त करता है जो इंगित करता है कि यह ज्यामिति वक्र है या इसमें वक्र (रैखिक नहीं) ज्यामिति है। |
-| override [HasM](../../aspose.gis.geometries/geometrycollection/hasm/) { get; set; } | एक मान प्राप्त करता है जो इंगित करता है कि इस उदाहरण में एम समन्वय है या नहीं। |
-| override [HasZ](../../aspose.gis.geometries/geometrycollection/hasz/) { get; set; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या इस उदाहरण में Z निर्देशांक है। |
-| virtual [IsClosed](../../aspose.gis.geometries/multicurve/isclosed/) { get; } | निर्धारित करता है कि क्या यह वक्र बंद है। |
-| override [IsEmpty](../../aspose.gis.geometries/geometrycollection/isempty/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि यह उदाहरण खाली है या नहीं। |
-| [IsSimple](../../aspose.gis.geometries/geometry/issimple/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि क्या यह उदाहरण SFA के दृष्टिकोण से सरल है। |
-| [IsValid](../../aspose.gis.geometries/geometry/isvalid/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि यह उदाहरण मान्य है या नहीं। |
-| [Item](../../aspose.gis.geometries/geometrycollection/item/) { get; } | हो जाता है[`IGeometry`](../igeometry/) निर्दिष्ट सूचकांक पर। |
-| override [SpatialReferenceSystem](../../aspose.gis.geometries/geometrycollection/spatialreferencesystem/) { get; set; } | इस उदाहरण का SpatialReferenceSystem प्राप्त करता है। यह गुण हो सकता है`null` , SpatialReferenceSystem अज्ञात है। नया SpatialReferenceSystem असाइन करने से कोई समन्वय परिवर्तन नहीं होगा, केवल संदर्भ बदल जाएगा। |
+| override [HasCurveGeometry](../../aspose.gis.geometries/geometrycollection/hascurvegeometry/) { get; } | एक मान प्राप्त करता है जो यह दर्शाता है कि यह ज्यामिति वक्र (रेखीय नहीं) ज्यामिति है या उसमें शामिल है। |
+| override [HasM](../../aspose.gis.geometries/geometrycollection/hasm/) { get; set; } | एक मान प्राप्त करता है जो यह दर्शाता है कि इस उदाहरण में M निर्देशांक है या नहीं। |
+| override [HasZ](../../aspose.gis.geometries/geometrycollection/hasz/) { get; set; } | एक मान प्राप्त करता है जो यह दर्शाता है कि इस उदाहरण में Z निर्देशांक है या नहीं। |
+| virtual [IsClosed](../../aspose.gis.geometries/multicurve/isclosed/) { get; } | निर्धारित करता है कि यह वक्र बंद है या नहीं। |
+| override [IsEmpty](../../aspose.gis.geometries/geometrycollection/isempty/) { get; } | एक मान प्राप्त करता है जो यह दर्शाता है कि यह उदाहरण खाली है या नहीं। |
+| [IsSimple](../../aspose.gis.geometries/geometry/issimple/) { get; } | एक मान प्राप्त करता है जो यह दर्शाता है कि यह उदाहरण SFA के दृष्टिकोण से सरल है या नहीं। |
+| [IsValid](../../aspose.gis.geometries/geometry/isvalid/) { get; } | एक मान प्राप्त करता है जो यह दर्शाता है कि यह उदाहरण वैध है या नहीं। |
+| [Item](../../aspose.gis.geometries/geometrycollection/item/) { get; } | निर्दिष्ट अनुक्रमांक पर एक [`IGeometry`](../igeometry/) प्राप्त करता है। |
+| override [SpatialReferenceSystem](../../aspose.gis.geometries/geometrycollection/spatialreferencesystem/) { get; set; } | इस उदाहरण का SpatialReferenceSystem प्राप्त करता है। यह गुण `null` हो सकता है, यदि SpatialReferenceSystem अज्ञात है। नया SpatialReferenceSystem असाइन करने से कोई निर्देशांक रूपांतरण नहीं होगा, केवल संदर्भ बदल जाएगा। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [Add](../../aspose.gis.geometries/geometrycollection/add/)(IGeometry) | निर्दिष्ट ज्यामिति को संग्रह में जोड़ता है। |
-| [AddRange](../../aspose.gis.geometries/geometrycollection/addrange/)(IEnumerable&lt;IGeometry&gt;) | निर्दिष्ट ज्यामिति को संग्रह में जोड़ता है। |
-| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)() | इस ज्यामिति को इसके प्रसिद्ध बाइनरी प्रतिनिधित्व में अनुवादित करता है। |
-| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)(WkbVariant) | इस ज्यामिति को इसके प्रसिद्ध बाइनरी प्रतिनिधित्व में अनुवादित करता है। |
-| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(Measurement, Measurement, Renderer, VectorSymbolizer) | इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करें। |
-| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) | इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करें। |
-| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(string, Measurement, Measurement, Renderer, VectorSymbolizer) | इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करें। |
-| [AsText](../../aspose.gis.geometries/geometry/astext/)() | इस ज्योमेट्री को इसके जाने-माने टेक्स्ट रिप्रेजेंटेशन में ट्रांसलेट करता है। |
-| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant) | इस ज्योमेट्री को इसके जाने-माने टेक्स्ट रिप्रेजेंटेशन में ट्रांसलेट करता है। |
-| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant, NumericFormat) | इस ज्योमेट्री को इसके जाने-माने टेक्स्ट रिप्रेजेंटेशन में ट्रांसलेट करता है। |
-| override [Clone](../../aspose.gis.geometries/multilinestring/clone/)() | इस उदाहरण को क्लोन करता है। |
-| [CoveredBy](../../aspose.gis.geometries/geometry/coveredby/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति द्वारा कवर की गई है। |
+| [AddRange](../../aspose.gis.geometries/geometrycollection/addrange/)(IEnumerable&lt;IGeometry&gt;) | निर्दिष्ट ज्यामितियों को संग्रह में जोड़ता है। |
+| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)() | इस ज्यामिति को उसके Well-Known Binary प्रतिनिधित्व में परिवर्तित करता है। |
+| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)(WkbVariant) | इस ज्यामिति को उसके Well-Known Binary प्रतिनिधित्व में परिवर्तित करता है। |
+| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(Measurement, Measurement, Renderer, VectorSymbolizer) | इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करता है। |
+| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) | इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करता है। |
+| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(string, Measurement, Measurement, Renderer, VectorSymbolizer) | इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करता है। |
+| [AsText](../../aspose.gis.geometries/geometry/astext/)() | इस ज्यामिति को उसके Well-Known Text प्रतिनिधित्व में परिवर्तित करता है। |
+| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant) | इस ज्यामिति को उसके Well-Known Text प्रतिनिधित्व में परिवर्तित करता है। |
+| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant, NumericFormat) | इस ज्यामिति को उसके Well-Known Text प्रतिनिधित्व में परिवर्तित करता है। |
+| override [Clone](../../aspose.gis.geometries/multilinestring/clone/)() | इस उदाहरण की प्रतिलिपि बनाता है। |
+| [CoveredBy](../../aspose.gis.geometries/geometry/coveredby/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति द्वारा कवर की गई है या नहीं। |
 | [Covers](../../aspose.gis.geometries/geometry/covers/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति को कवर करती है या नहीं। |
-| [Crosses](../../aspose.gis.geometries/geometry/crosses/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति और एक निर्दिष्ट ज्यामिति क्रॉस. |
-| [Difference](../../aspose.gis.geometries/geometry/difference/)(IGeometry) | निर्दिष्ट ज्यामिति को इस ज्यामिति से घटाता है। |
-| [Disjoint](../../aspose.gis.geometries/geometry/disjoint/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति से अलग है। |
-| [Equals](../../aspose.gis.geometries/geometrycollection/equals/)(IGeometryCollection) | इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है। |
+| [Crosses](../../aspose.gis.geometries/geometry/crosses/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति और निर्दिष्ट ज्यामिति क्रॉस करती हैं या नहीं। |
+| [Difference](../../aspose.gis.geometries/geometry/difference/)(IGeometry) | इस ज्यामिति से निर्दिष्ट ज्यामिति को घटाता है। |
+| [Disjoint](../../aspose.gis.geometries/geometry/disjoint/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति से अलग है या नहीं। |
+| [Equals](../../aspose.gis.geometries/geometrycollection/equals/)(IGeometryCollection) | संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं। |
 | override [Equals](../../aspose.gis.geometries/geometrycollection/equals/)(object) | निर्धारित करता है कि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है या नहीं। |
-| [GetArea](../../aspose.gis.geometries/geometry/getarea/)() | इस ज्यामिति के क्षेत्रफल की गणना करता है। |
-| [GetBuffer](../../aspose.gis.geometries/geometry/getbuffer/)(double, int) | इस ज्यामिति के आसपास एक बफर क्षेत्र की गणना करता है। |
-| [GetCentroid](../../aspose.gis.geometries/geometry/getcentroid/)() | इस ज्यामिति के केन्द्रक की गणना करता है। |
-| [GetConvexHull](../../aspose.gis.geometries/geometry/getconvexhull/)() | इस ज्यामिति के उत्तल पतवार की गणना करता है। |
-| [GetDistanceTo](../../aspose.gis.geometries/geometry/getdistanceto/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच न्यूनतम दूरी की गणना करता है। |
-| [GetEnumerator](../../aspose.gis.geometries/geometrycollection/getenumerator/)() | एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
-| [GetExtent](../../aspose.gis.geometries/geometry/getextent/)() | गणना करता है और इस ज्यामिति की सीमा सीमा देता है। |
+| [GetArea](../../aspose.gis.geometries/geometry/getarea/)() | इस ज्यामिति का क्षेत्रफल गणना करता है। |
+| [GetBuffer](../../aspose.gis.geometries/geometry/getbuffer/)(double, int) | इस ज्यामिति के चारों ओर एक बफ़र क्षेत्र गणना करता है। |
+| [GetCentroid](../../aspose.gis.geometries/geometry/getcentroid/)() | इस ज्यामिति का केंद्रबिंदु गणना करता है। |
+| [GetConvexHull](../../aspose.gis.geometries/geometry/getconvexhull/)() | इस ज्यामिति का कॉन्वेक्स हुल गणना करता है। |
+| [GetDistanceTo](../../aspose.gis.geometries/geometry/getdistanceto/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच न्यूनतम दूरी गणना करता है। |
+| [GetEnumerator](../../aspose.gis.geometries/geometrycollection/getenumerator/)() | एक इटरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
+| [GetExtent](../../aspose.gis.geometries/geometry/getextent/)() | इस ज्यामिति का बाउंडिंग विस्तार गणना करता है और लौटाता है। |
 | override [GetHashCode](../../aspose.gis.geometries/geometrycollection/gethashcode/)() | डिफ़ॉल्ट हैश फ़ंक्शन के रूप में कार्य करता है। |
-| [GetLength](../../aspose.gis.geometries/geometry/getlength/)() | इस ज्यामिति की लंबाई की गणना करता है। |
-| [GetPointOnSurface](../../aspose.gis.geometries/geometrycollection/getpointonsurface/)() | एक बिंदु ढूँढता है जो इस संग्रह में किसी एक सतह पर होने की गारंटी है। |
-| [Intersection](../../aspose.gis.geometries/geometry/intersection/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच एक इंटरसेक्शन बनाता है. |
-| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(Extent) | निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट सीमा को काटती है। |
-| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति और एक निर्दिष्ट ज्यामिति प्रतिच्छेद करती है। |
-| [Overlaps](../../aspose.gis.geometries/geometry/overlaps/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति के साथ ओवरलैप होती है। |
-| [Relate](../../aspose.gis.geometries/geometry/relate/)(IGeometry, string) | निर्धारित करता है कि क्या इस ज्यामिति का DE-9IM प्रतिच्छेदन मैट्रिक्स और निर्दिष्ट ज्यामिति प्रदान किए गए पैटर्न से मेल खाता है। |
+| [GetLength](../../aspose.gis.geometries/geometry/getlength/)() | इस ज्यामिति की लंबाई गणना करता है। |
+| [GetPointOnSurface](../../aspose.gis.geometries/geometrycollection/getpointonsurface/)() | एक बिंदु खोजता है जो इस संग्रह की सतहों में से किसी एक पर होने की गारंटी देता है। |
+| [Intersection](../../aspose.gis.geometries/geometry/intersection/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच प्रतिच्छेदन बनाता है। |
+| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(Extent) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट सीमा को प्रतिच्छेद करती है या नहीं। |
+| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति और निर्दिष्ट ज्यामिति प्रतिच्छेद करते हैं या नहीं। |
+| [Overlaps](../../aspose.gis.geometries/geometry/overlaps/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति के साथ ओवरलैप करती है या नहीं। |
+| [Relate](../../aspose.gis.geometries/geometry/relate/)(IGeometry, string) | निर्धारित करता है कि इस ज्यामिति और निर्दिष्ट ज्यामिति का DE-9IM प्रतिच्छेदन मैट्रिक्स प्रदान किए गए पैटर्न से मेल खाता है या नहीं। |
 | [RemoveAt](../../aspose.gis.geometries/geometrycollection/removeat/)(int) | निर्दिष्ट ज्यामिति को संग्रह से हटाता है। |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/geometrycollection/replacepolygonsbylines/)() | बहुभुज को इस ज्यामिति की रेखाओं के रूप में प्रदर्शित करता है। (2 methods) |
-| [RoundM](../../aspose.gis.geometries/geometry/roundm/)(int) | राउंड एम भिन्नात्मक अंकों की एक निर्दिष्ट संख्या के लिए समन्वय करता है। |
-| [RoundXY](../../aspose.gis.geometries/geometry/roundxy/)(int) | राउंड X और Y भिन्नात्मक अंकों की एक निर्दिष्ट संख्या के लिए समन्वय करता है। |
-| [RoundZ](../../aspose.gis.geometries/geometry/roundz/)(int) | राउंड Z आंशिक अंकों की एक निर्दिष्ट संख्या के लिए समन्वय करता है। |
-| override [SetEmpty](../../aspose.gis.geometries/geometrycollection/setempty/)() | इसे बनाता है[`Geometry`](../geometry/) खाली. |
-| [SpatiallyContains](../../aspose.gis.geometries/geometry/spatiallycontains/)(IGeometry) | निर्धारित करता है कि क्या इस ज्यामिति में स्थानिक रूप से निर्दिष्ट ज्यामिति है। |
-| [SpatiallyEquals](../../aspose.gis.geometries/geometry/spatiallyequals/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति स्थानिक रूप से निर्दिष्ट ज्यामिति के बराबर है। |
-| [SymDifference](../../aspose.gis.geometries/geometry/symdifference/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच एक सममित अंतर बनाता है। |
-| [ToEditable](../../aspose.gis.geometries/multilinestring/toeditable/#toeditable_3)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। (4 methods) |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/geometrycollection/replacepolygonsbylines/)() | इस ज्यामिति की रेखाओं के रूप में प्रदर्शित बहुभुज प्राप्त करता है। (2 विधियाँ) |
+| [RoundM](../../aspose.gis.geometries/geometry/roundm/)(int) | M निर्देशांक को निर्दिष्ट दशमलव अंकों की संख्या तक गोल करता है। |
+| [RoundXY](../../aspose.gis.geometries/geometry/roundxy/)(int) | X और Y निर्देशांक को निर्दिष्ट दशमलव अंकों की संख्या तक गोल करता है। |
+| [RoundZ](../../aspose.gis.geometries/geometry/roundz/)(int) | Z निर्देशांक को निर्दिष्ट दशमलव अंकों की संख्या तक गोल करता है। |
+| override [SetEmpty](../../aspose.gis.geometries/geometrycollection/setempty/)() | इस [`Geometry`](../geometry/) को खाली बनाता है। |
+| [SpatiallyContains](../../aspose.gis.geometries/geometry/spatiallycontains/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति स्थानिक रूप से निर्दिष्ट ज्यामिति को समाहित करती है या नहीं। |
+| [SpatiallyEquals](../../aspose.gis.geometries/geometry/spatiallyequals/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति स्थानिक रूप से निर्दिष्ट ज्यामिति के बराबर है या नहीं। |
+| [SymDifference](../../aspose.gis.geometries/geometry/symdifference/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच सममित अंतर बनाता है। |
+| [ToEditable](../../aspose.gis.geometries/multilinestring/toeditable/#toeditable_3)() | इस ज्यामिति की संपादन योग्य प्रति प्राप्त करता है। (4 विधियाँ) |
 | [ToEditable&lt;T&gt;](../../aspose.gis.geometries/geometry/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
-| [ToLinearGeometry](../../aspose.gis.geometries/multicurve/tolineargeometry/)() | डिफ़ॉल्ट का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` . (3 methods) |
-| [ToLinearGeometry](../../aspose.gis.geometries/multicurve/tolineargeometry/)(double) | निर्दिष्ट का उपयोग करके इस ज्यामिति का अनुमानित या समकक्ष गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` . (3 methods) |
-| override [ToString](../../aspose.gis.geometries/geometry/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
-| [Touches](../../aspose.gis.geometries/geometry/touches/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति और निर्दिष्ट ज्यामिति स्पर्श करते हैं. |
-| [Union](../../aspose.gis.geometries/geometry/union/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति को जोड़ता है। |
+| [ToLinearGeometry](../../aspose.gis.geometries/multicurve/tolineargeometry/)() | डिफ़ॉल्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है। (3 विधियाँ) |
+| [ToLinearGeometry](../../aspose.gis.geometries/multicurve/tolineargeometry/)(double) | निर्दिष्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है। (3 विधियाँ) |
+| override [ToString](../../aspose.gis.geometries/geometry/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
+| [ToSvg](../../aspose.gis.geometries/geometry/tosvg/)(Extent) | इस ज्यामिति को Svg प्रतिनिधित्व में अनुवादित करता है। |
+| [Touches](../../aspose.gis.geometries/geometry/touches/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति और निर्दिष्ट ज्यामिति स्पर्श करते हैं या नहीं। |
+| [Union](../../aspose.gis.geometries/geometry/union/)(IGeometry) | इस ज्यामिति और निर्दिष्ट ज्यामिति को मिलाता है। |
 | [Within](../../aspose.gis.geometries/geometry/within/)(Extent) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट सीमा के भीतर है या नहीं। |
-| [Within](../../aspose.gis.geometries/geometry/within/)(IGeometry) | निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति के भीतर है। |
+| [Within](../../aspose.gis.geometries/geometry/within/)(IGeometry) | निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति के भीतर है या नहीं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiCurve](../multicurve/)
 * interface [IMultiLineString](../imultilinestring/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

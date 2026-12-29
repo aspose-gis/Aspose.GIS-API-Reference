@@ -1,23 +1,23 @@
 ---
-title: VectorMapLayer.Dispose
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorMapLayer तरक. संसधनं क नपटन करत है
+title: "VectorMapLayer.Dispose"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorMapLayer मेथड। संसाधनों को डिस्पोज़ करता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering/vectormaplayer/dispose/
 ---
 ## VectorMapLayer.Dispose method
 
-संसाधनों का निपटान करता है।
+संसाधनों को मुक्त करता है।
 
 ```csharp
 public override void Dispose()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../vectormaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

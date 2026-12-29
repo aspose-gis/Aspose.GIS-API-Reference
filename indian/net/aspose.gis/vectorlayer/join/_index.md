@@ -1,39 +1,39 @@
 ---
-title: VectorLayer.Join
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. एक परत क वर्तमन परत से जड़त है
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। वर्तमान लेयर में एक लेयर को जोड़ता है"
 type: docs
-weight: 140
+weight: 150
 url: /hi/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-एक परत को वर्तमान परत से जोड़ता है।
+एक लेयर को वर्तमान लेयर से जोड़ता है।
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | शामिल होने के लिए एक परत। |
-| options | JoinOptions | मापदंडों में शामिल हों। |
+| लेयर | VectorLayer | जोड़ने के लिए एक लेयर। |
+| विकल्प | JoinOptions | जोड़ने के पैरामीटर। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-दो परतों में शामिल होने के परिणामस्वरूप एक नई परत।
+दो लेयर को जोड़ने के परिणामस्वरूप एक नया लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क शून्य है। |
+| ArgumentNullException | तर्क null है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

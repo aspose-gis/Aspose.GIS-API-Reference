@@ -1,14 +1,14 @@
 ---
-title: Class RasterRect
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.RasterRect कक्ष. रेखपुंज कशकओं क ब्लक
+title: "क्लास RasterRect"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.RasterRect क्लास। रास्टर कोशिकाओं का ब्लॉक।"
 type: docs
-weight: 1410
+weight: 3850
 url: /hi/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
 
-रेखापुंज कोशिकाओं का ब्लॉक।
+रास्टर सेल्स का ब्लॉक।
 
 ```csharp
 public class RasterRect
@@ -18,26 +18,26 @@ public class RasterRect
 
 | नाम | विवरण |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | का उदाहरण बनाएं`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | `RasterRect` का एक उदाहरण बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | ऊंचाई प्राप्त करता है (पंक्ति संख्या)। |
-| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | चौड़ाई प्राप्त करता है (कॉलम गिनती)। |
-| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | स्टार्ट कॉलम (एक्स-समन्वय) प्राप्त करता है। |
-| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | प्रारंभ पंक्ति (y-निर्देशांक) प्राप्त करता है। |
+| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | ऊँचाई (पंक्तियों की संख्या) प्राप्त करता है। |
+| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | चौड़ाई (कॉलम की संख्या) प्राप्त करता है। |
+| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | प्रारंभिक कॉलम (x-निर्देशांक) प्राप्त करता है। |
+| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | प्रारंभिक पंक्ति (y-निर्देशांक) प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

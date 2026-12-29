@@ -1,24 +1,24 @@
 ---
-title: SimpleLine.CapStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLine संपत्त. नर्दष्ट करत है क उनके सरं पर रेखएँ कैसे प्रस्तुत क जत हैं
+title: "SimpleLine.CapStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLine प्रॉपर्टी। यह निर्दिष्ट करता है कि रेखाएँ अपने अंतों पर कैसे रेंडर की जाती हैं"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/capstyle/
 ---
 ## SimpleLine.CapStyle property
 
-निर्दिष्ट करता है कि उनके सिरों पर रेखाएँ कैसे प्रस्तुत की जाती हैं।
+निर्देशित करता है कि रेखाओं के अंत में कैसे रेंडर किया जाता है।
 
 ```csharp
 public CapStyle CapStyle { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [CapStyle](../../../aspose.gis.rendering/capstyle/)
 * class [SimpleLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

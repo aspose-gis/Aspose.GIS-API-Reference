@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.YScale
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonTransform संपत्त. Y नर्देशंक पर लगू हने वल पैमन.
+title: "TopoJsonTransform.YScale"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonTransform प्रॉपर्टी। Y निर्देशांक पर लागू करने के लिए स्केल करें"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.topojson/topojsontransform/yscale/
 ---
 ## TopoJsonTransform.YScale property
 
-Y निर्देशांक पर लागू होने वाला पैमाना.
+Y निर्देशांक पर लागू करने के लिए स्केल।
 
 ```csharp
 public double YScale { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonTransform](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

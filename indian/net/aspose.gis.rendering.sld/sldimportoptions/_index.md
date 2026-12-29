@@ -1,14 +1,14 @@
 ---
-title: Class SldImportOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Sld.SldImportOptions कक्ष. स्टइल लेयर डस्क्रप्टर फ़इल एसएलड के आयत के लए वकल्प
+title: "क्लास SldImportOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Sld.SldImportOptions क्लास। Styled Layer Descriptor फ़ाइल Sld के आयात के विकल्प"
 type: docs
-weight: 1790
+weight: 4240
 url: /hi/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
 
-स्टाइल लेयर डिस्क्रिप्टर फ़ाइल (एसएलडी) के आयात के लिए विकल्प।
+Styled Layer Descriptor फ़ाइल (Sld) के आयात के विकल्प।
 
 ```csharp
 public class SldImportOptions
@@ -24,11 +24,11 @@ public class SldImportOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | निर्धारित करता है कि Aspose.GIS को इंटरनेट से स्रोत लोड करने की अनुमति है या नहीं। यदि पर सेट है`false` निरपेक्ष URI वाले स्कीमा जो 'फ़ाइल: //' से शुरू नहीं होते हैं, लोड नहीं होंगे। डिफ़ॉल्ट है`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | निर्धारित करता है कि Aspose.GIS को इंटरनेट से स्रोत लोड करने की अनुमति है या नहीं। यदि इसे `false` सेट किया जाता है, तो 'file://' से शुरू न होने वाले पूर्ण URI वाले स्कीमा लोड नहीं होंगे। डिफ़ॉल्ट `false` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

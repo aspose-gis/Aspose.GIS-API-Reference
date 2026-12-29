@@ -1,34 +1,34 @@
 ---
-title: RuleBasedSymbolizer.AddElseRule
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedSymbolizer तरक. एक प्रतक चह्न जड़त है ज उन सुवधओं पर लगू हग ज कस भ फ़ल्टरंग नयम से मेल नहं खत हैं
+title: "RuleBasedSymbolizer.AddElseRule"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedSymbolizer मेथड। एक सिंबलाइज़र जोड़ता है जो उन फीचर्स पर लागू होगा जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/
 ---
 ## RuleBasedSymbolizer.AddElseRule method
 
-एक प्रतीक चिह्न जोड़ता है जो उन सुविधाओं पर लागू होगा जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाती हैं।
+एक सिम्बोलाइज़र जोड़ता है जो उन फीचर्स पर लागू होगा जो किसी भी फ़िल्टरिंग नियम से मेल नहीं खाते।
 
 ```csharp
 public void AddElseRule(VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | एक प्रतीक। |
+| सिंबोलाइज़र | VectorSymbolizer | एक सिंबलाइज़र। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

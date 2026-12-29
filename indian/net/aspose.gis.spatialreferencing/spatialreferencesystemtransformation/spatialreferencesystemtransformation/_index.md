@@ -1,37 +1,37 @@
 ---
-title: SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystemTransformation नर्मत. नय उदहरण बनत है
+title: "SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystemTransformation कन्स्ट्रक्टर। नया इंस्टेंस बनाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation constructor
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs, 
     SpatialReferenceSystem targetSrs)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| sourceSrs | SpatialReferenceSystem | स्रोत[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
-| targetSrs | SpatialReferenceSystem | लक्ष्य[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
+| sourceSrs | SpatialReferenceSystem | स्रोत [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
+| targetSrs | SpatialReferenceSystem | लक्ष्य [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotSupportedException | दी गई स्थानिक संदर्भ प्रणालियों के बीच रूपांतरण समर्थित नहीं है. |
-| [TransformationException](../../transformationexception/) | एसआरएस के अंदर गलत मापदंडों के कारण रूपांतरण विफल हो गया है। |
+| NotSupportedException | दिए गए स्पैशियल रेफरेंस सिस्टम के बीच ट्रांसफ़ॉर्मेशन समर्थित नहीं है। |
+| [TransformationException](../../transformationexception/) | SRS के भीतर गलत पैरामीटरों के कारण ट्रांसफ़ॉर्मेशन बनाना विफल रहा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

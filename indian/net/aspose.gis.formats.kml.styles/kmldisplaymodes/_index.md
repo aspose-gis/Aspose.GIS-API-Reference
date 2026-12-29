@@ -1,14 +1,14 @@
 ---
-title: Enum KmlDisplayModes
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes एनुम. नयंत्रत करत है क तत्व प्रदर्शत य छुप हुआ है य नहं
+title: "Enum KmlDisplayModes"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum। नियंत्रित करता है कि तत्व प्रदर्शित है या छिपा हुआ"
 type: docs
-weight: 460
+weight: 2100
 url: /hi/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
 
-नियंत्रित करता है कि तत्व प्रदर्शित या छुपा हुआ है या नहीं।
+नियंत्रित करता है कि तत्व प्रदर्शित हो या छिपा हो।
 
 ```csharp
 public enum KmlDisplayModes
@@ -16,14 +16,14 @@ public enum KmlDisplayModes
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Show | `0` | तत्व को दिखाने के लिए निर्दिष्ट करता है (किमीएल विनिर्देश में 'डिफ़ॉल्ट' के रूप में जाना जाता है)। |
-| Hide | `1` | तत्व को छिपाने के लिए निर्दिष्ट करता है। |
+| Show | `0` | निर्दिष्ट करता है कि तत्व को दिखाया जाए (kml विनिर्देशन में इसे 'default' कहा जाता है)। |
+| Hide | `1` | निर्दिष्ट करता है कि तत्व को छिपाया जाए। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

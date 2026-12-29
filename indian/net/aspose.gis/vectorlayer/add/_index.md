@@ -1,65 +1,65 @@
 ---
-title: VectorLayer.Add
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. द्वर समर्थत हने पर परत में एक नई सुवध जड़त हैVectorLayer एसDriver .
+title: "VectorLayer.Add"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। यदि VectorLayers ड्राइवर द्वारा समर्थित हो तो नई फ़ीचर को परत में जोड़ता है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-द्वारा समर्थित होने पर परत में एक नई सुविधा जोड़ता है[`VectorLayer`](../) एस[`Driver`](../driver/) .
+यदि [`VectorLayer`](../) के [`Driver`](../driver/) द्वारा समर्थित हो तो नई फ़ीचर को परत में जोड़ता है।
 
 ```csharp
-public void Add(Feature feature)
+public virtual void Add(Feature feature)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| feature | Feature | जोड़ने की सुविधा। |
+| feature | Feature | जोड़ने के लिए फ़ीचर। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | अगर परत केवल पढ़ने के लिए है तो फेंक दिया जाता है। |
+| InvalidOperationException | यदि परत केवल-पढ़ने योग्य है तो यह फेंका जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-निर्दिष्ट शैली के साथ परत में एक नई सुविधा जोड़ता है, यदि द्वारा समर्थित है[`VectorLayer`](../) एस[`Driver`](../driver/) .
+यदि [`VectorLayer`](../) के [`Driver`](../driver/) द्वारा समर्थित हो तो निर्दिष्ट शैली के साथ नई फ़ीचर को परत में जोड़ता है।
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| feature | Feature | जोड़ने की सुविधा। |
-| style | IFeatureStyle | फीचर स्टाइल। उपयोग`null` लापता शैली को इंगित करने के लिए। |
+| feature | Feature | जोड़ने के लिए फ़ीचर। |
+| style | IFeatureStyle | फ़ीचर शैली। अनुपलब्ध शैली दर्शाने के लिए `null` का उपयोग करें। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | अगर परत शैलियों का समर्थन नहीं करती है या परत केवल पढ़ने के लिए है तो फेंक दिया जाता है। |
-| InvalidOperationException | यदि संपादन योग्य परतें शैलियों का समर्थन नहीं करती हैं तो फेंक दिया जाता है। |
-| ArgumentException | यदि शैली ड्राइवर प्रकार से मेल नहीं खाती है तो फेंक दिया जाता है। |
+| InvalidOperationException | यदि परत शैलियों का समर्थन नहीं करती या परत केवल-पढ़ने योग्य है तो यह फेंका जाता है। |
+| InvalidOperationException | यदि संपादन योग्य परत शैलियों का समर्थन नहीं करती तो यह फेंका जाता है। |
+| ArgumentException | यदि शैली ड्राइवर प्रकार से मेल नहीं खाती तो यह फेंका जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../feature/)
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

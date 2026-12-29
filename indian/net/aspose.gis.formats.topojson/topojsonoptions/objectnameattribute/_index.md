@@ -1,27 +1,27 @@
 ---
-title: TopoJsonOptions.ObjectNameAttribute
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonOptions संपत्त. वशेषत क नम ज उस वस्तु के नम क दर्शत है जसमें एक वशेषत है
+title: "TopoJsonOptions.ObjectNameAttribute"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonOptions प्रॉपर्टी। वह एट्रिब्यूट का नाम जो उस ऑब्जेक्ट का नाम दर्शाता है जिसमें फीचर शामिल है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.topojson/topojsonoptions/objectnameattribute/
 ---
 ## TopoJsonOptions.ObjectNameAttribute property
 
-विशेषता का नाम, जो उस वस्तु के नाम को दर्शाता है जिसमें एक विशेषता है।
+ऐट्रिब्यूट का नाम, जो उस ऑब्जेक्ट का नाम दर्शाता है जिसमें फीचर होता है।
 
 ```csharp
 public string ObjectNameAttribute { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-TopoJSON में नामित वस्तुओं की संख्या हो सकती है। ऐसी हर वस्तु में कई विशेषताएं हो सकती हैं। नामांकित वस्तुओं पर अधिक विवरण के लिए TopoJSON विनिर्देश देखें। TopoJSON को पढ़ते समय, यह गुण निर्दिष्ट करता है, किस विशेषता को उस वस्तु के नाम को प्रतिबिंबित करना चाहिए जिसमें एक विशेषता है। TopoJSON लिखते समय, यह गुण निर्दिष्ट करता है, समूह सुविधाओं के लिए किस विशेषता का उपयोग किया जाना चाहिए वस्तुओं में। डिफ़ॉल्ट "topojson_object_name" है।
+TopoJSON किसी भी संख्या में नामित ऑब्जेक्ट्स रख सकता है। प्रत्येक ऐसे ऑब्जेक्ट में कई फीचर हो सकते हैं। नामित ऑब्जेक्ट्स के बारे में अधिक विवरण के लिए TopoJSON विनिर्देश देखें। TopoJSON पढ़ते समय, यह प्रॉपर्टी निर्दिष्ट करती है कि कौन सा एट्रिब्यूट उस ऑब्जेक्ट का नाम दर्शाए जिसमें फीचर शामिल है। TopoJSON लिखते समय, यह प्रॉपर्टी निर्दिष्ट करती है कि कौन सा एट्रिब्यूट फीचर को ऑब्जेक्ट्स में समूहित करने के लिए उपयोग किया जाना चाहिए। डिफ़ॉल्ट है "topojson_object_name"।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

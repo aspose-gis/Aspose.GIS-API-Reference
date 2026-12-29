@@ -1,23 +1,23 @@
 ---
-title: NullColorizer.Instance
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: NullColorizer संपत्त. क उदहरण मलत हैNullColorizer .
+title: "NullColorizer.Instance"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NullColorizer प्रॉपर्टी। NullColorizer का एक इंस्टेंस प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-का उदाहरण मिलता है`NullColorizer` .
+`NullColorizer` का एक उदाहरण प्राप्त करता है।
 
 ```csharp
 public static NullColorizer Instance { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NullColorizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

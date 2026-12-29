@@ -1,32 +1,32 @@
 ---
-title: Rule.CreateElseRule
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Rule तरक. नय नयम बनत है ज कस भ फ़ल्टर नयम से मेल नहं खने पर एक प्रतक चन्ह लगू करत है
+title: "Rule.CreateElseRule"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Rule मेथड। नया नियम बनाता है जो फीचर पर सिम्बोलाइज़र लागू करता है जब भी वह किसी भी फ़िल्टर नियम से मेल नहीं खाता"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-नया नियम बनाता है जो किसी भी फ़िल्टर नियम से मेल नहीं खाने पर एक प्रतीक चिन्ह लागू करता है।
+एक नया नियम बनाता है जो सिम्बोलाइज़र को फीचर पर तब लागू करता है जब वह किसी भी फ़िल्टर नियम से मेल नहीं खाता।
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | लागू करने के लिए प्रतीक। |
+| सिंबोलाइज़र | VectorSymbolizer | लागू करने के लिए सिम्बोलाइज़र। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-नया नियम वस्तु।
+नया Rule ऑब्जेक्ट।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

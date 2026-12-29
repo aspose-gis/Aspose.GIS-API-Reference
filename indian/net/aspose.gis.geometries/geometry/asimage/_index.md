@@ -1,125 +1,125 @@
 ---
-title: Geometry.AsImage
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. इस ज्यमत क छव प्रतनधत्व में नर्यत करें
+title: "Geometry.AsImage"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry method. इस ज्यामिति को एक छवि प्रतिनिधित्व में निर्यात करें"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.geometries/geometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करें।
+इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करता है।
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
     Renderer renderer, VectorSymbolizer symbolizer = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | outputPath | AbstractPath | आउटपुट छवि का पथ। |
-| width | Measurement | मानचित्र की चौड़ाई। |
-| height | Measurement | मानचित्र की ऊँचाई। |
-| renderer | Renderer | उपयोग करने के लिए रेंडरर। |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाता है। |
+| width | माप | नक्शे की चौड़ाई। |
+| height | माप | नक्शे की ऊँचाई। |
+| renderer | रेंडरर | उपयोग करने के लिए रेंडरर। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | कोई तर्क`null`. |
+| ArgumentNullException | कोई भी तर्क `null`। |
 | IOException | एक I/O त्रुटि हुई। |
-| [GisException](../../../aspose.gis/gisexception/) | GIS डेटा को संसाधित या पढ़ने के दौरान त्रुटि। |
-| ArgumentException | चौड़ाई या ऊंचाई की इकाई है!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | चौड़ाई या ऊंचाई ऋणात्मक या शून्य है। |
+| [GisException](../../../aspose.gis/gisexception/) | GIS डेटा को प्रोसेस या पढ़ते समय एक त्रुटि हुई। |
+| ArgumentException | चौड़ाई या ऊँचाई की इकाई !:Unit.MapUnits है। |
+| ArgumentOutOfRangeException | चौड़ाई या ऊँचाई नकारात्मक या शून्य है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करें।
+इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करता है।
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
     VectorSymbolizer symbolizer = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | outputPath | String | आउटपुट छवि का पथ। |
-| width | Measurement | मानचित्र की चौड़ाई। |
-| height | Measurement | मानचित्र की ऊँचाई। |
-| renderer | Renderer | उपयोग करने के लिए रेंडरर। |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाता है। |
+| width | माप | नक्शे की चौड़ाई। |
+| height | माप | नक्शे की ऊँचाई। |
+| renderer | रेंडरर | उपयोग करने के लिए रेंडरर। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | कोई तर्क`null`. |
+| ArgumentNullException | कोई भी तर्क `null`। |
 | IOException | एक I/O त्रुटि हुई। |
-| [GisException](../../../aspose.gis/gisexception/) | GIS डेटा को संसाधित या पढ़ने के दौरान त्रुटि। |
-| ArgumentException | चौड़ाई या ऊंचाई की इकाई है!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | चौड़ाई या ऊंचाई ऋणात्मक या शून्य है। |
+| [GisException](../../../aspose.gis/gisexception/) | GIS डेटा को प्रोसेस या पढ़ते समय एक त्रुटि हुई। |
+| ArgumentException | चौड़ाई या ऊँचाई की इकाई !:Unit.MapUnits है। |
+| ArgumentOutOfRangeException | चौड़ाई या ऊँचाई नकारात्मक या शून्य है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करें।
+इस ज्यामिति को छवि प्रतिनिधित्व में निर्यात करता है।
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
     VectorSymbolizer symbolizer = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| width | Measurement | मानचित्र की चौड़ाई। |
-| height | Measurement | मानचित्र की ऊँचाई। |
-| renderer | Renderer | उपयोग करने के लिए रेंडरर। |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाता है। |
+| width | माप | नक्शे की चौड़ाई। |
+| height | माप | नक्शे की ऊँचाई। |
+| renderer | रेंडरर | उपयोग करने के लिए रेंडरर। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-धारा के रूप में छवि
+छवि को स्ट्रीम के रूप में
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | कोई तर्क`null`. |
+| ArgumentNullException | कोई भी तर्क `null`। |
 | IOException | एक I/O त्रुटि हुई। |
-| [GisException](../../../aspose.gis/gisexception/) | GIS डेटा को संसाधित या पढ़ने के दौरान त्रुटि। |
-| ArgumentException | चौड़ाई या ऊंचाई की इकाई है!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | चौड़ाई या ऊंचाई ऋणात्मक या शून्य है। |
+| [GisException](../../../aspose.gis/gisexception/) | GIS डेटा को प्रोसेस या पढ़ते समय एक त्रुटि हुई। |
+| ArgumentException | चौड़ाई या ऊँचाई की इकाई !:Unit.MapUnits है। |
+| ArgumentOutOfRangeException | चौड़ाई या ऊँचाई नकारात्मक या शून्य है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

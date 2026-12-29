@@ -1,28 +1,28 @@
 ---
-title: Extent.ToPolygon
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent तरक. इस सम क एक आयतकर बहुभुज में परवर्तत करत है ज इसक प्रतनधत्व करत है
+title: "Extent.ToPolygon"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent विधि। इस विस्तार को एक आयताकार बहुभुज में परिवर्तित करता है जो इसे दर्शाता है।"
 type: docs
 weight: 210
 url: /hi/net/aspose.gis/extent/topolygon/
 ---
 ## Extent.ToPolygon method
 
-इस सीमा को एक आयताकार बहुभुज में परिवर्तित करता है जो इसका प्रतिनिधित्व करता है।
+इस विस्तार को एक आयताकार बहुभुज में परिवर्तित करता है जो इसे दर्शाता है।
 
 ```csharp
 public Polygon ToPolygon()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक आयताकार[`Polygon`](../../../aspose.gis.geometries/polygon/)जो इस हद को दर्शाता है। अमान्य सीमा के लिए एक खाली बहुभुज दिया जाता है।
+एक आयताकार [`Polygon`](../../../aspose.gis.geometries/polygon/) जो इस विस्तार को दर्शाता है। अमान्य विस्तारों के लिए एक खाली बहुभुज लौटाया जाता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

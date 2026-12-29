@@ -1,23 +1,23 @@
 ---
-title: GpxOptions.ZAttribute
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GpxOptions संपत्त. नर्धरत करत है क कस GPX वशेषत क वेपइंट रूट पइंट और ट्रैक पइंट के Z नर्देशंक के रूप में नर्यत कय जएग. यदnull कई वशेषत Z नर्देशंक के रूप में नर्यत नहं क जएग 
+title: "GpxOptions.ZAttribute"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GpxOptions प्रॉपर्टी। निर्धारित करता है कि कौन सा GPX एट्रिब्यूट वेपॉइंट्स, रूट पॉइंट्स और ट्रैक पॉइंट्स के Z निर्देशांक के रूप में निर्यात किया जाएगा। यदि null है तो कोई एट्रिब्यूट Z निर्देशांक के रूप में निर्यात नहीं होगा। डिफ़ॉल्ट रूप से ele। संभावित मान सभी GPX XML एट्रिब्यूट के नाम हैं जिन्हें डबल के रूप में दर्शाया जा सकता है, जैसे speed, magvar, geoidheight आदि।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.formats.gpx/gpxoptions/zattribute/
 ---
 ## GpxOptions.ZAttribute property
 
-निर्धारित करता है कि किस GPX विशेषता को वेपॉइंट, रूट पॉइंट और ट्रैक पॉइंट के 'Z' निर्देशांक के रूप में निर्यात किया जाएगा. यदि`null` कोई विशेषता 'Z' निर्देशांक के रूप में निर्यात नहीं की जाएगी। )
+निर्धारित करता है कि कौन सा GPX एट्रिब्यूट वेपॉइंट्स, रूट पॉइंट्स और ट्रैक पॉइंट्स के 'Z' निर्देशांक के रूप में निर्यात किया जाएगा। यदि `null` है - कोई एट्रिब्यूट 'Z' निर्देशांक के रूप में निर्यात नहीं होगा। डिफ़ॉल्ट \"ele\" है। संभावित मान सभी GPX XML एट्रिब्यूट्स के नाम हैं जिन्हें डबल के रूप में प्रस्तुत किया जा सकता है (उदाहरण के लिए \"speed\", \"magvar\", \"geoidheight\" आदि)।
 
 ```csharp
 public string ZAttribute { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GpxOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

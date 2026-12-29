@@ -1,24 +1,24 @@
 ---
-title: KmlOptions.AltitudeMode
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlOptions संपत्त. आपक KML ज्यमत के लए उपयग करने के लए AltitudeModes नर्दष्ट करने क अनुमत देत है
+title: "KmlOptions.AltitudeMode"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlOptions प्रॉपर्टी। आपको KML ज्योमेट्रीज़ के लिए उपयोग किए जाने वाले AltitudeModes निर्दिष्ट करने की अनुमति देती है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.kml/kmloptions/altitudemode/
 ---
 ## KmlOptions.AltitudeMode property
 
-आपको KML ज्यामिति के लिए उपयोग करने के लिए AltitudeModes निर्दिष्ट करने की अनुमति देता है
+आपको KML ज्यामितियों के लिए उपयोग किए जाने वाले AltitudeModes निर्दिष्ट करने की अनुमति देता है
 
 ```csharp
 public AltitudeModes AltitudeMode { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [AltitudeModes](../../altitudemodes/)
 * class [KmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

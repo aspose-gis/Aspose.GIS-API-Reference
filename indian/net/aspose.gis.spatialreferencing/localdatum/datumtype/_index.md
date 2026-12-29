@@ -1,23 +1,23 @@
 ---
-title: LocalDatum.DatumType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LocalDatum संपत्त. एक पूर्णंक संख्य मप वध क संकेत दे रह है जसक उपयग कय गय थ
+title: "LocalDatum.DatumType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LocalDatum प्रॉपर्टी। एक पूर्णांक संख्या जो उपयोग किए गए मापन विधि को दर्शाती है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/localdatum/datumtype/
 ---
 ## LocalDatum.DatumType property
 
-एक पूर्णांक संख्या, माप विधि का संकेत दे रही है जिसका उपयोग किया गया था।
+एक पूर्णांक संख्या, जो उपयोग की गई माप विधि को दर्शाती है।
 
 ```csharp
 public int DatumType { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LocalDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

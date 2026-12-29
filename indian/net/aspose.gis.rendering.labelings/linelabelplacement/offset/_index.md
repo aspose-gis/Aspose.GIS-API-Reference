@@ -1,24 +1,24 @@
 ---
-title: LineLabelPlacement.Offset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineLabelPlacement संपत्त. रैखक पथ से ऑफ़सेट. धनत्मक मन रेख के बईं ओर ऑफ़सेट हते हैं ऋणत्मक दईं ओर डफ़ल्ट 0. है
+title: "LineLabelPlacement.Offset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineLabelPlacement प्रॉपर्टी। रैखिक पथ से ऑफ़सेट। सकारात्मक मान लाइन के बाएँ ओर ऑफ़सेट करते हैं, नकारात्मक मान दाएँ ओर। डिफ़ॉल्ट 0 है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.labelings/linelabelplacement/offset/
 ---
 ## LineLabelPlacement.Offset property
 
-रैखिक पथ से ऑफ़सेट. धनात्मक मान रेखा के बाईं ओर ऑफ़सेट होते हैं, ऋणात्मक दाईं ओर। डिफ़ॉल्ट 0. है
+रैखिक पथ से ऑफ़सेट। सकारात्मक मान पथ के बाएँ ओर ऑफ़सेट करते हैं, नकारात्मक दाएँ ओर। डिफ़ॉल्ट 0 है।
 
 ```csharp
 public Measurement Offset { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [LineLabelPlacement](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

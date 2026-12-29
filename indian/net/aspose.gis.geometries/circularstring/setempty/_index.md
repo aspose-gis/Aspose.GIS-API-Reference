@@ -1,23 +1,23 @@
 ---
-title: CircularString.SetEmpty
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString तरक. इसे बनत हैGeometry खल.
+title: "CircularString.SetEmpty"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString मेथड। इस जियोमेट्री को खाली बनाता है"
 type: docs
 weight: 180
 url: /hi/net/aspose.gis.geometries/circularstring/setempty/
 ---
 ## CircularString.SetEmpty method
 
-इसे बनाता है[`Geometry`](../../geometry/) खाली.
+यह [`Geometry`](../../geometry/) को खाली बनाता है।
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

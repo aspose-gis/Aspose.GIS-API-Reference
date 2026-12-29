@@ -1,56 +1,56 @@
 ---
-title: GeographicDatum.IsEquivalent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicDatum तरक. नर्धरत करत है क क्य द डेट समतुल्य हैं समतुल्य डेटम के समन नर्देशंक पृथ्व पर समन स्थन से मेल खते हैं समतुल्य डेटम के कुछ पैरमटर भन्न ह सकते हैं उदहरण के लएName .
+title: "GeographicDatum.IsEquivalent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicDatum मेथड। निर्धारित करता है कि दो डेटम समान हैं या नहीं। समान डेटम के समान निर्देशांक पृथ्वी पर एक ही स्थान से मेल खाते हैं। समान डेटम के कुछ पैरामीटर अलग हो सकते हैं, उदाहरण के लिए Name"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/geographicdatum/isequivalent/
 ---
 ## IsEquivalent(GeographicDatum, GeographicDatum)
 
-निर्धारित करता है कि क्या दो डेटा समतुल्य हैं। समतुल्य डेटाम के समान निर्देशांक पृथ्वी पर समान स्थान से मेल खाते हैं। समतुल्य डेटाम के कुछ पैरामीटर भिन्न हो सकते हैं, उदाहरण के लिए[`Name`](../../identifiableobject/name/) .
+निर्धारित करता है कि दो डेटम समान हैं या नहीं। समान डेटम के समान निर्देशांक पृथ्वी पर एक ही स्थान से मेल खाते हैं। समान डेटम के कुछ पैरामीटर अलग हो सकते हैं, उदाहरण के लिए [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | datum1 | GeographicDatum | पहला डेटम। |
 | datum2 | GeographicDatum | दूसरा डेटम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूल मान, यह दर्शाता है कि क्या दो डेटा समतुल्य हैं।
+bool मान, जो यह दर्शाता है कि दो डेटम समान हैं या नहीं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(GeographicDatum)
 
-निर्धारित करता है कि क्या दो डेटा समतुल्य हैं। समतुल्य डेटाम के समान निर्देशांक पृथ्वी पर समान स्थान से मेल खाते हैं। समतुल्य डेटाम के कुछ पैरामीटर भिन्न हो सकते हैं, उदाहरण के लिए[`Name`](../../identifiableobject/name/) .
+निर्धारित करता है कि दो डेटम समान हैं या नहीं। समान डेटम के समान निर्देशांक पृथ्वी पर एक ही स्थान से मेल खाते हैं। समान डेटम के कुछ पैरामीटर अलग हो सकते हैं, उदाहरण के लिए [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public bool IsEquivalent(GeographicDatum other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | GeographicDatum | अन्य डेटा। |
+| अन्य | GeographicDatum | अन्य डेटम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-बूल मान, यह दर्शाता है कि क्या दो डेटा समतुल्य हैं।
+bool मान, जो यह दर्शाता है कि दो डेटम समान हैं या नहीं।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

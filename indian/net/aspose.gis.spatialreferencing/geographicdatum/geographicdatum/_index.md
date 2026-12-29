@@ -1,40 +1,40 @@
 ---
-title: GeographicDatum.GeographicDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicDatum नर्मत. नय उदहरण बनत है
+title: "GeographicDatum.GeographicDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicDatum कंस्ट्रक्टर। नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/geographicdatum/geographicdatum/
 ---
 ## GeographicDatum constructor
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public GeographicDatum(string name, Ellipsoid ellipsoid, 
     BursaWolfParameters toWgs84Parameters = null, Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | इस डेटम का नाम। |
-| ellipsoid | Ellipsoid | इस डेटाम का दीर्घवृत्ताभ। शून्य नहीं हो सकता। |
-| toWgs84Parameters | BursaWolfParameters | पैरामीटर्स, जो बर्सा वुल्फ फॉर्मूला को दिए जा सकते हैं, इस डेटम में निर्देशांक को WGS84 डेटम में निर्देशांक में बदलने के लिए। शून्य, ToWgs84 पर सेट किया जाएगा[`IsNull`](../../bursawolfparameters/isnull/) पैरामीटर. |
-| identifier | Identifier | इस डेटाम की पहचानकर्ता। |
+| नाम | String | इस डेटम का नाम। |
+| एलिप्सॉइड | Ellipsoid | इस डेटम का एलिप्सॉइड। null नहीं हो सकता। |
+| toWgs84Parameters | BursaWolfParameters | बुर्सा वुल्फ फ़ॉर्मूले को दिए जा सकने वाले पैरामीटर, जो इस डेटम में निर्देशांक को WGS84 डेटम में बदलने के लिए हैं। यदि यह डेटम WGS84 के करीब है और कोई रूपांतरण आवश्यक नहीं है, तो सभी मान 0 सेट किए हुए बुर्सा वुल्फ पैरामीटर पास करें। यदि null है, तो ToWgs84 को [`IsNull`](../../bursawolfparameters/isnull/) पैरामीटर पर सेट किया जाएगा। |
+| पहचानकर्ता | पहचानकर्ता | इस डेटम का पहचानकर्ता। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | ellipsoid शून्य है। |
+| ArgumentNullException | एलिप्सॉइड null है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Ellipsoid](../../ellipsoid/)
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [Identifier](../../identifier/)
 * class [GeographicDatum](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

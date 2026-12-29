@@ -1,0 +1,21 @@
+---
+title: "ContainmentTreeNode.Depth"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ContainmentTreeNode प्रॉपर्टी."
+type: docs
+weight: 30
+url: /hi/net/aspose.gis.topology/containmenttreenode/depth/
+---
+## ContainmentTreeNode.Depth property
+
+```csharp
+public int Depth { get; }
+```
+
+### साथ ही देखें
+
+* class [ContainmentTreeNode](../)
+* namespace [Aspose.Gis.Topology](../../containmenttreenode/)
+* assembly [Aspose.GIS](../../../)
+
+

@@ -1,34 +1,34 @@
 ---
-title: FeaturesSequence.SplitTo
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence तरक. सुवधओं क ज्यमत प्रकर से वभजत करें
+title: "FeaturesSequence.SplitTo"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence मेथड। फीचर्स को ज्यामिति प्रकार के आधार पर विभाजित करें"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis/featuressequence/splitto/
 ---
 ## FeaturesSequence.SplitTo method
 
-सुविधाओं को ज्यामिति प्रकार से विभाजित करें।
+फ़ीचर को ज्यामिति प्रकार के अनुसार विभाजित करता है।
 
 ```csharp
 public VectorLayer[] SplitTo()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-समान प्रकार की ज्यामिति वाली परतें।
+एक ही प्रकार की ज्यामिति वाले लेयर्स।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| [GisException](../../gisexception/) | फ़ाइल में/से सुविधा को पढ़ने या लिखने में त्रुटि। |
+| [GisException](../../gisexception/) | फ़ाइल से/फ़ाइल में फीचर पढ़ने या लिखने में त्रुटि। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

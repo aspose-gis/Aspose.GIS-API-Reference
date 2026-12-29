@@ -1,14 +1,14 @@
 ---
-title: Class PointGeneratorOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.PointGeneratorOptions कक्ष. सतह य क्षेत्र पर उत्पदन बंदुओं से वकल्प
+title: "क्लास PointGeneratorOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.PointGeneratorOptions क्लास। सतह या क्षेत्र पर बिंदु उत्पन्न करने के विकल्प"
 type: docs
-weight: 840
+weight: 2600
 url: /hi/net/aspose.gis.geotools/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions class
 
-सतह या क्षेत्र पर उत्पादन बिंदुओं से विकल्प।
+सतह या क्षेत्र पर बिंदु उत्पन्न करने के विकल्प.
 
 ```csharp
 public class PointGeneratorOptions
@@ -18,26 +18,26 @@ public class PointGeneratorOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [PointGeneratorOptions](pointgeneratoroptions/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [PointGeneratorOptions](pointgeneratoroptions/)() | डिफ़ॉल्ट विकल्पों का उपयोग करके एक इंस्टेंस बनाएं. |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/pointgeneratoroptions/count/) { get; set; } | बनाने के लिए अंकों की संख्या। |
-| [Place](../../aspose.gis.geotools/pointgeneratoroptions/place/) { get; set; } | जनरेट किए गए सेल में प्लेसिंग मोड. |
-| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | छद्म-यादृच्छिक संख्याओं के अनुक्रम के लिए बीज मान की गणना करने के लिए उपयोग की जाने वाली संख्या। |
+| [Count](../../aspose.gis.geotools/pointgeneratoroptions/count/) { get; set; } | बनाने के लिए बिंदुओं की संख्या। |
+| [Place](../../aspose.gis.geotools/pointgeneratoroptions/place/) { get; set; } | जनरेट किए गए सेल्स में प्लेसिंग मोड। |
+| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | छद्म-रैंडम संख्याओं की श्रृंखला के लिए सीड वैल्यू की गणना करने में उपयोग किया जाने वाला संख्या। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/pointgeneratoroptions/clone/)() | एक दूसरे के लिए क्लोन वस्तु। |
-| override [ToString](../../aspose.gis.geotools/pointgeneratoroptions/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| [Clone](../../aspose.gis.geotools/pointgeneratoroptions/clone/)() | ऑब्जेक्ट को एक दूसरे में क्लोन करें. |
+| override [ToString](../../aspose.gis.geotools/pointgeneratoroptions/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

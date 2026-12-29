@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.PrimeMeridian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VerticalSpatialReferenceSystem संपत्त. फेंकत हैInvalidOperationException  चूँक लंबवत SRS में प्रधन मध्यह्न रेख नहं है.
+title: "VerticalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VerticalSpatialReferenceSystem प्रॉपर्टी। InvalidOperationException फेंकता है क्योंकि Vertical SRS में प्राइम मेरिडियन नहीं है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/primemeridian/
 ---
 ## VerticalSpatialReferenceSystem.PrimeMeridian property
 
-फेंकता हैInvalidOperationException , चूँकि लंबवत SRS में प्रधान मध्याह्न रेखा नहीं है.
+InvalidOperationException फेंकता है, क्योंकि ऊर्ध्वाधर SRS में प्राइम मेरिडियन नहीं है।
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [VerticalSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection नर्मत. क एक नय उदहरण प्ररंभ करत हैGeometryCollection वर्ग.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection कंस्ट्रक्टर। GeometryCollection क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`GeometryCollection`](../) वर्ग.
+[`GeometryCollection`](../) क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public GeometryCollection()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CurvePolygon.SetEmpty
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon तरक. इसे बनत हैGeometry खल.
+title: "CurvePolygon.SetEmpty"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon मेथड। इस ज्योमेट्री को खाली बनाता है"
 type: docs
 weight: 160
 url: /hi/net/aspose.gis.geometries/curvepolygon/setempty/
 ---
 ## CurvePolygon.SetEmpty method
 
-इसे बनाता है[`Geometry`](../../geometry/) खाली.
+यह [`Geometry`](../../geometry/) को खाली बनाता है।
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

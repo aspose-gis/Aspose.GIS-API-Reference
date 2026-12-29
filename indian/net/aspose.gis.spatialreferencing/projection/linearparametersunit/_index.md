@@ -1,24 +1,24 @@
 ---
-title: Projection.LinearParametersUnit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Projection संपत्त. इकई जसक उपयग रैखक मपदंडं के लए कय जत है
+title: "Projection.LinearParametersUnit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Projection प्रॉपर्टी। रैखिक पैरामीटरों के लिए उपयोग की जाने वाली इकाई"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/projection/linearparametersunit/
 ---
 ## Projection.LinearParametersUnit property
 
-इकाई जिसका उपयोग रैखिक मापदंडों के लिए किया जाता है।
+रेखीय पैरामीटरों के लिए उपयोग की जाने वाली इकाई।
 
 ```csharp
 public Unit LinearParametersUnit { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum WktVariant
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.WktVariant एनुम. प्रसद्ध टेक्स्ट क संस्करण
+title: "Enum WktVariant"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.WktVariant enum। WellKnown Text का संस्करण"
 type: docs
-weight: 1230
+weight: 3010
 url: /hi/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-प्रसिद्ध टेक्स्ट का संस्करण
+Well-Known Text का वेरिएंट
 
 ```csharp
 public enum WktVariant
@@ -16,15 +16,15 @@ public enum WktVariant
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | जाना-पहचाना टेक्स्ट सिंपल फ़ीचर ऐक्सेस स्पेसिफिकेशन के साथ कंप्लेंट, वर्ज़न 1.1. |
-| Iso | `1` | प्रसिद्ध पाठ आईएसओ मानक "एसक्यूएल मल्टीमीडिया और एप्लिकेशन पैकेज - भाग 3: स्थानिक" और सरल फीचर एक्सेस विनिर्देश, संस्करण 1.2. के अनुरूप है |
-| ExtendedPostGis | `2` | स्थानिक संदर्भ प्रणाली पहचानकर्ता (EPSG कोड) को निर्यात करने वाले PostGIS द्वारा डिज़ाइन किया गया विस्तारित प्रसिद्ध पाठ संस्करण। |
+| SimpleFeatureAccessOutdated | `0` | Simple Feature Access विनिर्देशन, संस्करण 1.1 के अनुरूप Well-Known Text। |
+| Iso | `1` | ISO मानक "SQL Multimedia and application packages - Part 3: Spatial" और Simple Feature Access विनिर्�्देशन, संस्करण 1.2 के अनुरूप Well-Known Text। |
+| ExtendedPostGis | `2` | PostGIS द्वारा डिज़ाइन किया गया विस्तारित Well-Known Text संस्करण जो Spatial Reference System पहचानकर्ता (EPSG कोड) निर्यात करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class GisException
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GisException कक्ष. वह अपवद ज GIS डेट प्रसेसंग के दरन त्रुट हने पर उत्पन्न हत है
+title: "Class GisException"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GisException class. वह अपवाद जो GIS डेटा प्रसंस्करण के दौरान त्रुटि होने पर फेंका जाता है"
 type: docs
-weight: 1240
+weight: 3020
 url: /hi/net/aspose.gis/gisexception/
 ---
 ## GisException class
 
-वह अपवाद जो GIS डेटा प्रोसेसिंग के दौरान त्रुटि होने पर उत्पन्न होता है।
+GIS डेटा प्रोसेसिंग के दौरान त्रुटि होने पर फेंका जाने वाला अपवाद।
 
 ```csharp
 public class GisException : Exception
@@ -18,13 +18,13 @@ public class GisException : Exception
 
 | नाम | विवरण |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | का एक नया उदाहरण प्रारंभ करता है`GisException` वर्ग. |
-| [GisException](gisexception/#constructor_1)(string) | का एक नया उदाहरण प्रारंभ करता है`GisException` वर्ग. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | का एक नया उदाहरण प्रारंभ करता है`GisException` वर्ग. |
+| [GisException](gisexception/#constructor)() | `GisException` वर्ग का नया उदाहरण आरंभ करता है। |
+| [GisException](gisexception/#constructor_1)(string) | `GisException` वर्ग का नया उदाहरण आरंभ करता है। |
+| [GisException](gisexception/#constructor_2)(string, Exception) | `GisException` वर्ग का नया उदाहरण आरंभ करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

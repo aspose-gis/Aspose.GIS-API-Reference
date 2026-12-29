@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.PolygonGeneratorOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PolygonGeneratorOptions नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "PolygonGeneratorOptions.PolygonGeneratorOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PolygonGeneratorOptions कन्स्ट्रक्टर। डिफ़ॉल्ट रूप से प्रारंभिक फ़ील्ड्स के साथ एक इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geotools/polygongeneratoroptions/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions constructor
 
-डिफ़ॉल्ट कंस्ट्रक्टर।
+डिफ़ॉल्ट रूप से इनिट फ़ील्ड्स के साथ एक इंस्टेंस बनाएं।
 
 ```csharp
 public PolygonGeneratorOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PolygonGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

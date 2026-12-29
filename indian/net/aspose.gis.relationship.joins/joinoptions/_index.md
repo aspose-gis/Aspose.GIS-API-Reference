@@ -1,14 +1,14 @@
 ---
-title: Class JoinOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Relationship.Joins.JoinOptions कक्ष. जड़ने वल परतं के लए वकल्प.
+title: "क्लास JoinOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Relationship.Joins.JoinOptions क्लास। लेयर्स को जोड़ने के विकल्प"
 type: docs
-weight: 1480
+weight: 3930
 url: /hi/net/aspose.gis.relationship.joins/joinoptions/
 ---
 ## JoinOptions class
 
-जोड़ने वाली परतों के लिए विकल्प.
+लेयर्स को जोड़ने के विकल्प।
 
 ```csharp
 public class JoinOptions
@@ -18,21 +18,21 @@ public class JoinOptions
 
 | नाम | विवरण |
 | --- | --- |
-| [JoinOptions](joinoptions/)() | एक नया उदाहरण बनाएं। |
+| [JoinOptions](joinoptions/)() | एक नया इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | सुविधाओं से मूल्यों की तुलना करने में उपयोग किए जाने वाले तर्क को निर्दिष्ट करके क्वेरी में दो परतों की विशेषताओं को संबंधित करने के तरीके को परिभाषित करता है। |
-| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | सम्मिलित परत का एक विशेषता नाम निर्दिष्ट करता है जिसका मूल्य उपयोग किया जाएगा[`ConditionComparer`](./conditioncomparer/). |
-| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | शामिल होने के लिए विशेषता नामों की एक सूची निर्दिष्ट करता है। यदि यह है`null`या खाली, जुड़ी हुई परत की सभी विशेषताएं जुड़ जाएंगी. |
-| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | शामिल विशेषता के नामों के लिए एक उपसर्ग स्ट्रिंग निर्दिष्ट करता है। डिफ़ॉल्ट "शामिल_" है। |
-| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | मुख्य परत का एक विशेषता नाम निर्दिष्ट करता है जिसमें मान का उपयोग किया जाएगा[`ConditionComparer`](./conditioncomparer/). |
+| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | क्वेरी में दो लेयर्स की विशेषताओं के संबंध को परिभाषित करता है, विशेषताओं के मानों की तुलना में उपयोग की जाने वाली तर्क को निर्दिष्ट करके। |
+| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | जुड़ी हुई लेयर के एक एट्रिब्यूट नाम को निर्दिष्ट करता है जिसका मान [`ConditionComparer`](./conditioncomparer/) में उपयोग किया जाएगा। |
+| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | जुड़ने वाले एट्रिब्यूट नामों की सूची निर्दिष्ट करता है। यदि यह `null` या खाली है, तो जुड़ी हुई लेयर के सभी एट्रिब्यूट जुड़ जाएंगे। |
+| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | जुड़े हुए एट्रिब्यूट नामों के लिए प्रीफ़िक्स स्ट्रिंग निर्दिष्ट करता है। डिफ़ॉल्ट "joined_" है। |
+| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | मुख्य लेयर के एक एट्रिब्यूट नाम को निर्दिष्ट करता है जिसका मान [`ConditionComparer`](./conditioncomparer/) में उपयोग किया जाएगा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
+* assembly [Aspose.GIS](../../)
 
 

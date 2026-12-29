@@ -1,28 +1,28 @@
 ---
-title: Surface.GetPointOnSurface
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Surface तरक. उस बंदु क ढूँढत है जसके इस सतह पर हने क गरंट है.
+title: "Surface.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Surface मेथड। इस सतह पर होने की गारंटी वाला एक बिंदु खोजता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/surface/getpointonsurface/
 ---
 ## Surface.GetPointOnSurface method
 
-उस बिंदु को ढूँढता है जिसके इस सतह पर होने की गारंटी है.
+एक बिंदु खोजता है जो इस सतह पर होने की गारंटी देता है।
 
 ```csharp
 public abstract IPoint GetPointOnSurface()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस सतह पर एक बिंदु। एक खाली बिंदु अगर इस सतह का कोई इंटीरियर नहीं है।
+इस सतह पर एक बिंदु। यदि इस सतह में कोई आंतरिक भाग नहीं है तो यह एक खाली बिंदु होगा।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [Surface](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../surface/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

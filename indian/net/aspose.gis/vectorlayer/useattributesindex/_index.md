@@ -1,73 +1,73 @@
 ---
-title: VectorLayer.UseAttributesIndex
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. फ़ल्टर वधयं में वशेषत मन द्वर फ़ल्टरंग क गत देने के लए वशेषत अनुक्रमणक क लड करत हैWhereGreater. यद इंडेक्स मजूद नहं है त इसे पहले बनत है उपयगforceRebuild इंडेक्स रक्रएशन क मजबूर करने के लए
+title: "VectorLayer.UseAttributesIndex"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। एट्रिब्यूट वैल्यू द्वारा फ़िल्टर मेथड्स जैसे WhereGreater में फ़िल्टरिंग को तेज़ करने के लिए एट्रिब्यूट इंडेक्स लोड करता है। यदि इंडेक्स मौजूद नहीं है तो पहले इसे बनाता है। इंडेक्स को पुनः बनाने के लिए forceRebuild का उपयोग करें।"
 type: docs
-weight: 180
+weight: 200
 url: /hi/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-फ़िल्टर विधियों में विशेषता मान द्वारा फ़िल्टरिंग को गति देने के लिए विशेषता अनुक्रमणिका को लोड करता है[`WhereGreater`](../../featuressequence/wheregreater/). यदि इंडेक्स मौजूद नहीं है तो इसे पहले बनाता है। उपयोग*forceRebuild* इंडेक्स रिक्रिएशन को मजबूर करने के लिए।
+फ़िल्टर मेथड्स जैसे [`WhereGreater`](../../featuressequence/wheregreater/) में एट्रिब्यूट मान द्वारा फ़िल्टरिंग को तेज़ करने के लिए एट्रिब्यूट इंडेक्स लोड करता है। यदि इंडेक्स मौजूद नहीं है तो पहले इसे बनाता है। इंडेक्स को पुनः बनाने के लिए *forceRebuild* का उपयोग करें।
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | indexPath | String | इंडेक्स फ़ाइल का पथ। |
-| attributeName | String | इंडेक्स बनाने के लिए विशेषता का नाम। |
-| forceRebuild | Boolean | क्या अनुक्रमणिका को फिर से बनाना है भले ही वह पहले से मौजूद हो. |
+| attributeName | String | इंडेक्स बनाने के लिए एट्रिब्यूट का नाम। |
+| forceRebuild | बूलियन | क्या इंडेक्स को पुनः बनाना है, भले ही वह पहले से मौजूद हो। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | ऐसे नाम वाली विशेषता परत में मौजूद नहीं है। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | परत में इस नाम का एट्रिब्यूट मौजूद नहीं है। |
 | IOException | एक I/O त्रुटि हुई। |
-| InvalidOperationException | इस परत के लिए पहले से ही लोड की गई निर्दिष्ट विशेषता के लिए अनुक्रमणिका। |
-| [GisException](../../gisexception/) | फ़ाइल मौजूद है और यह Aspose.GIS द्वारा बनाई गई एक विशेषता अनुक्रमणिका फ़ाइल नहीं है। |
+| InvalidOperationException | निर्दिष्ट एट्रिब्यूट के लिए इंडेक्स पहले ही इस परत के लिए लोड हो चुका है। |
+| [GisException](../../gisexception/) | फ़ाइल मौजूद है और यह Aspose.GIS द्वारा बनाई गई एट्रिब्यूट इंडेक्स फ़ाइल नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-फ़िल्टर विधियों में विशेषता मान द्वारा फ़िल्टरिंग को गति देने के लिए विशेषता अनुक्रमणिका को लोड करता है[`WhereGreater`](../../featuressequence/wheregreater/). यदि इंडेक्स मौजूद नहीं है तो इसे पहले बनाता है। उपयोग*forceRebuild* इंडेक्स रिक्रिएशन को मजबूर करने के लिए।
+फ़िल्टर मेथड्स जैसे [`WhereGreater`](../../featuressequence/wheregreater/) में एट्रिब्यूट मान द्वारा फ़िल्टरिंग को तेज़ करने के लिए एट्रिब्यूट इंडेक्स लोड करता है। यदि इंडेक्स मौजूद नहीं है तो पहले इसे बनाता है। इंडेक्स को पुनः बनाने के लिए *forceRebuild* का उपयोग करें।
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
     bool forceRebuild = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | indexPath | AbstractPath | इंडेक्स फ़ाइल का पथ। |
-| attributeName | String | इंडेक्स बनाने के लिए विशेषता का नाम। |
-| forceRebuild | Boolean | क्या अनुक्रमणिका को फिर से बनाना है भले ही वह पहले से मौजूद हो. |
+| attributeName | String | इंडेक्स बनाने के लिए एट्रिब्यूट का नाम। |
+| forceRebuild | बूलियन | क्या इंडेक्स को पुनः बनाना है, भले ही वह पहले से मौजूद हो। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | ऐसे नाम वाली विशेषता परत में मौजूद नहीं है। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | परत में इस नाम का एट्रिब्यूट मौजूद नहीं है। |
 | IOException | एक I/O त्रुटि हुई। |
-| InvalidOperationException | इस परत के लिए पहले से ही लोड की गई निर्दिष्ट विशेषता के लिए अनुक्रमणिका। |
-| [GisException](../../gisexception/) | फ़ाइल मौजूद है और यह Aspose.GIS द्वारा बनाई गई एक विशेषता अनुक्रमणिका फ़ाइल नहीं है। |
+| InvalidOperationException | निर्दिष्ट एट्रिब्यूट के लिए इंडेक्स पहले ही इस परत के लिए लोड हो चुका है। |
+| [GisException](../../gisexception/) | फ़ाइल मौजूद है और यह Aspose.GIS द्वारा बनाई गई एट्रिब्यूट इंडेक्स फ़ाइल नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../../abstractpath/)
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

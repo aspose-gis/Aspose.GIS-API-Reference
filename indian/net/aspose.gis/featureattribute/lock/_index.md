@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Lock
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute तरक. इस वशेषत क लक करत है
+title: "FeatureAttribute.Lock"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute मेथड। इस एट्रिब्यूट को लॉक करता है"
 type: docs
-weight: 110
+weight: 120
 url: /hi/net/aspose.gis/featureattribute/lock/
 ---
 ## FeatureAttribute.Lock method
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis/featureattribute/lock/
 public void Lock()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

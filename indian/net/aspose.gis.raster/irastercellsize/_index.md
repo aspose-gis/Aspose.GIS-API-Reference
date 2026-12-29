@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterCellSize
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.IRasterCellSize इंटरफेस. मनचत्र पर रेखपुंज सेल के आकर पैमने और घुमव क वर्णन करत है
+title: "इंटरफ़ेस IRasterCellSize"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.IRasterCellSize इंटरफ़ेस। मानचित्र पर रास्टर सेल के आकार स्केल और घूर्णन का विवरण देता है।"
 type: docs
-weight: 1340
+weight: 3780
 url: /hi/net/aspose.gis.raster/irastercellsize/
 ---
 ## IRasterCellSize interface
 
-मानचित्र पर रेखापुंज सेल के आकार, पैमाने और घुमाव का वर्णन करता है।
+मानचित्र पर रास्टर सेल के आकार, स्केल और घूर्णन का वर्णन करता है।
 
 ```csharp
 public interface IRasterCellSize
@@ -18,16 +18,16 @@ public interface IRasterCellSize
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | सेल या पिक्सेल ऊंचाई प्राप्त करता है, हमेशा सकारात्मक। |
-| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | सेल या पिक्सेल चौड़ाई (एक्स-स्केल) का एक्स-घटक प्राप्त करता है। |
-| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | सेल या पिक्सेल ऊंचाई (वाई-स्केल) का वाई-घटक प्राप्त करता है, आमतौर पर नकारात्मक। |
-| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | सेल या पिक्सेल ऊंचाई (एक्स-तिरछा) का एक्स-घटक प्राप्त करता है। |
-| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | सेल का y-घटक या पिक्सेल चौड़ाई (y-तिरछा) प्राप्त करता है। |
-| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | सेल या पिक्सेल चौड़ाई प्राप्त करता है, हमेशा सकारात्मक। |
+| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | सेल या पिक्सेल की ऊँचाई प्राप्त करता है, हमेशा सकारात्मक। |
+| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | सेल या पिक्सेल की चौड़ाई (x-स्केल) का x-घटक प्राप्त करता है। |
+| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | सेल या पिक्सेल की ऊँचाई (y-स्केल) का y-घटक प्राप्त करता है, सामान्यतः नकारात्मक। |
+| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | सेल या पिक्सेल की ऊँचाई (x-skew) का x-घटक प्राप्त करता है। |
+| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | सेल या पिक्सेल की चौड़ाई (y-skew) का y-घटक प्राप्त करता है। |
+| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | सेल या पिक्सेल की चौड़ाई प्राप्त करता है, हमेशा सकारात्मक। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

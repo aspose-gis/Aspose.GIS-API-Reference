@@ -1,30 +1,30 @@
 ---
-title: RasterLayer.GetValuesOnExpression
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterLayer तरक. एक एक्सप्रेशन में बैंड वैल्यू क पढ़त है और प्रसेस करत है
+title: "RasterLayer.GetValuesOnExpression"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterLayer method. अभिव्यक्ति में बैंड मानों को पढ़ता और प्रोसेस करता है"
 type: docs
 weight: 190
 url: /hi/net/aspose.gis.raster/rasterlayer/getvaluesonexpression/
 ---
 ## RasterLayer.GetValuesOnExpression method
 
-एक एक्सप्रेशन में बैंड वैल्यू को पढ़ता है और प्रोसेस करता है।
+एक अभिव्यक्ति में बैंड मानों को पढ़ता और प्रोसेस करता है।
 
 ```csharp
 public void GetValuesOnExpression(RasterRect rect, RasterReadExpression expression)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| rect | RasterRect | रैस्टर सेल का ब्लॉक जहां मान पढ़े जाते हैं। |
-| expression | RasterReadExpression | बैंड वैल्यू को संसाधित करने का एक तरीका प्रदान करता है। |
+| आयत | RasterRect | रास्टर कोशिकाओं का ब्लॉक जहाँ मान पढ़े जाते हैं। |
+| अभिव्यक्ति | RasterReadExpression | बैंड मान को प्रोसेस करने का तरीका प्रदान करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterRect](../../rasterrect/)
 * delegate [RasterReadExpression](../../rasterreadexpression/)
 * class [RasterLayer](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

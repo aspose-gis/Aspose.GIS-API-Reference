@@ -1,31 +1,31 @@
 ---
-title: Interface IMultiSurface
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.IMultiSurface इंटरफेस. एIMultiPolygon एक आयम हैIGeometryCollection जसके तत्व हैंISurface s.
+title: "इंटरफ़ेस IMultiSurface"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.IMultiSurface इंटरफ़ेस। एक IMultiPolygon एक-आयामी IGeometryCollection है, जिसके तत्व ISurfaces होते हैं।"
 type: docs
-weight: 1080
+weight: 2860
 url: /hi/net/aspose.gis.geometries/imultisurface/
 ---
 ## IMultiSurface interface
 
-ए[`IMultiPolygon`](../imultipolygon/) एक आयामी है[`IGeometryCollection`](../igeometrycollection/) जिसके तत्व हैं[`ISurface`](../isurface/) s.
+एक [`IMultiPolygon`](../imultipolygon/) एक-आयामी [`IGeometryCollection`](../igeometrycollection/) है, जिसके तत्व [`ISurface`](../isurface/) होते हैं।
 
 ```csharp
 public interface IMultiSurface : IGeometryCollection
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | डिफ़ॉल्ट का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | निर्दिष्ट का उपयोग करके इस ज्यामिति का अनुमानित या समकक्ष गैर-वक्र संस्करण प्राप्त करता है`सहनशीलता` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | डिफ़ॉल्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है। |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | निर्दिष्ट `tolerance` का उपयोग करके इस ज्यामिति का अनुमानित या समतुल्य गैर-वक्र संस्करण प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

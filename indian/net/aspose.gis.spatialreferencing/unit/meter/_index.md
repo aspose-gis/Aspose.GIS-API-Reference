@@ -1,23 +1,23 @@
 ---
-title: Unit.Meter
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit संपत्त. मटर क प्रतनधत्व करने वल इकई प्रप्त करें
+title: "Unit.Meter"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit प्रॉपर्टी। वह Unit प्राप्त करें जो मीटर का प्रतिनिधित्व करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/unit/meter/
 ---
 ## Unit.Meter property
 
-मीटर का प्रतिनिधित्व करने वाली इकाई प्राप्त करें।
+मीटर दर्शाने वाला Unit प्राप्त करें।
 
 ```csharp
 public static Unit Meter { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

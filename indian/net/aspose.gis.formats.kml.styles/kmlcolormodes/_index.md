@@ -1,9 +1,9 @@
 ---
-title: Enum KmlColorModes
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlColorModes एनुम. ग्रफक तत्व के लए रंग मड नर्दष्ट करत है
+title: "Enum KmlColorModes"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlColorModes enum। ग्राफिक तत्व के लिए रंग मोड निर्दिष्ट करता है"
 type: docs
-weight: 440
+weight: 2080
 url: /hi/net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 ## KmlColorModes enumeration
@@ -16,14 +16,14 @@ public enum KmlColorModes
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
 | Normal | `0` | एकल रंग मान निर्दिष्ट करता है। |
-| Random | `1` | एक यादृच्छिक रंग मान का उपयोग करने के लिए निर्दिष्ट करता है। |
+| Random | `1` | रैंडम रंग मान उपयोग करने को निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

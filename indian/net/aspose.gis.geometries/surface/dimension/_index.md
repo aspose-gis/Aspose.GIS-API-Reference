@@ -1,24 +1,24 @@
 ---
-title: Surface.Dimension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Surface संपत्त. इसक समयक आयम प्रप्त करत हैGeometry .
+title: "Surface.Dimension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Surface प्रॉपर्टी। इस Geometry की टोपोलॉजिकल डाइमेंशन प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/surface/dimension/
 ---
 ## Surface.Dimension property
 
-इसका सामयिक आयाम प्राप्त करता है[`Geometry`](../../geometry/) .
+इस [`Geometry`](../../geometry/) की टोपोलॉजिकल डाइमेंशन प्राप्त करता है।
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Surface](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../surface/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

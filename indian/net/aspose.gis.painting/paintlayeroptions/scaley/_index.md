@@ -1,0 +1,21 @@
+---
+title: "PaintLayerOptions.ScaleY"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PaintLayerOptions प्रॉपर्टी."
+type: docs
+weight: 50
+url: /hi/net/aspose.gis.painting/paintlayeroptions/scaley/
+---
+## PaintLayerOptions.ScaleY property
+
+```csharp
+public double ScaleY { get; }
+```
+
+### साथ ही देखें
+
+* class [PaintLayerOptions](../)
+* namespace [Aspose.Gis.Painting](../../paintlayeroptions/)
+* assembly [Aspose.GIS](../../../)
+
+

@@ -1,7 +1,7 @@
 ---
-title: KmlIconResource.KmlIconResource
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlIconResource नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "KmlIconResource.KmlIconResource"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlIconResource कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.kml.styles/kmliconresource/kmliconresource/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.formats.kml.styles/kmliconresource/kmliconresource/
 public KmlIconResource()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlIconResource](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

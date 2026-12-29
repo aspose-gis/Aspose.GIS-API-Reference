@@ -1,32 +1,32 @@
 ---
-title: LineString.op_Inequality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineString तरक. ऑपरेटर क लगू करत है.
+title: "LineString.op_Inequality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineString मेथड। ऑपरेटर को लागू करता है"
 type: docs
 weight: 200
 url: /hi/net/aspose.gis.geometries/linestring/op_inequality/
 ---
 ## LineString Inequality operator
 
-ऑपरेटर को लागू करता है!=.
+ऑपरेटर != को लागू करता है।
 
 ```csharp
 public static bool operator !=(LineString a, LineString b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | LineString | ए उदाहरण। |
-| b | LineString | बी उदाहरण। |
+| a | LineString | A इंस्टेंस। |
+| b | LineString | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

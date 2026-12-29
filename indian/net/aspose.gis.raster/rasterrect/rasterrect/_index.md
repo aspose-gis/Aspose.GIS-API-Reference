@@ -1,30 +1,30 @@
 ---
-title: RasterRect.RasterRect
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterRect नर्मत. क उदहरण बनएंRasterRect .
+title: "RasterRect.RasterRect"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterRect कंस्ट्रक्टर। RasterRect का एक इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster/rasterrect/rasterrect/
 ---
 ## RasterRect constructor
 
-का उदाहरण बनाएं[`RasterRect`](../) .
+[`RasterRect`](../) का एक इंस्टेंस बनाएं।
 
 ```csharp
 public RasterRect(int x, int y, int width, int height)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| x | Int32 | ऊपरी-बाएँ कोने का x-निर्देशांक (प्रारंभ स्तंभ)। नंबरिंग 0 से शुरू होती है। |
-| y | Int32 | ऊपरी-बाएँ कोने का y-निर्देशांक (प्रारंभिक पंक्ति)। नंबरिंग 0 से शुरू होती है। |
-| width | Int32 | चौड़ाई के लिए मान (स्तंभ संख्या)। |
-| height | Int32 | ऊंचाई के लिए मान (पंक्ति संख्या)। |
+| x | Int32 | ऊपरी-बाएँ कोने (प्रारंभिक कॉलम) का x‑कोऑर्डिनेट। क्रमांक 0 से शुरू होता है। |
+| y | Int32 | ऊपरी-बाएँ कोने (प्रारंभिक पंक्ति) का y‑कोऑर्डिनेट। क्रमांक 0 से शुरू होता है। |
+| width | Int32 | चौड़ाई (कॉलम गिनती) का मान। |
+| height | Int32 | ऊँचाई (पंक्ति गिनती) का मान। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterRect](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterrect/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

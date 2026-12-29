@@ -1,7 +1,7 @@
 ---
-title: SldImportOptions.SldImportOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SldImportOptions नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "SldImportOptions.SldImportOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SldImportOptions कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
 public SldImportOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SldImportOptions](../)
-* नाम स्थान [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: PolygonGeneratorOptions.Place
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PolygonGeneratorOptions संपत्त. जनरेट कए गए सेल में प्लेसंग मड.
+title: "PolygonGeneratorOptions.Place"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PolygonGeneratorOptions प्रॉपर्टी। उत्पन्न कोशिकाओं में स्थापन मोड"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.geotools/polygongeneratoroptions/place/
 ---
 ## PolygonGeneratorOptions.Place property
 
-जनरेट किए गए सेल में प्लेसिंग मोड.
+जनरेट किए गए सेल्स में प्लेसिंग मोड।
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PolygonGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

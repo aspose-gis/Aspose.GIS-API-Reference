@@ -1,55 +1,55 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterExpressionContext तरक. इंगत करत है क क्य वर्तमन वस्तु उस प्रकर क दूसर वस्तु के बरबर है
+title: "RasterExpressionContext.Equals"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterExpressionContext मेथड। यह दर्शाता है कि वर्तमान ऑब्जेक्ट समान प्रकार के किसी अन्य ऑब्जेक्ट के बराबर है या नहीं"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.raster/rasterexpressioncontext/equals/
 ---
 ## Equals(RasterExpressionContext) {#equals}
 
-इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है।
+संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं।
 
 ```csharp
 public bool Equals(RasterExpressionContext other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | RasterExpressionContext | इस वस्तु के साथ तुलना करने के लिए एक वस्तु। |
+| अन्य | RasterExpressionContext | इस वस्तु की तुलना के लिए एक वस्तु। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सच है अगर वर्तमान वस्तु के बराबर है*other* पैरामीटर; अन्यथा झूठा।
+यदि वर्तमान वस्तु *other* पैरामीटर के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [RasterExpressionContext](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(object) {#equals_1}
 
-इंगित करता है कि क्या यह उदाहरण और निर्दिष्ट वस्तु बराबर हैं।
+यह दर्शाता है कि यह उदाहरण और निर्दिष्ट वस्तु समान हैं या नहीं।
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| obj | Object | वर्तमान उदाहरण के साथ तुलना की जाने वाली वस्तु। |
+| obj | Object | वर्तमान इंस्टेंस के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सच अगर*obj* और यह उदाहरण एक ही प्रकार का है और समान मान का प्रतिनिधित्व करता है; अन्यथा झूठा।
+यदि *obj* और यह इंस्टेंस एक ही प्रकार के हैं और समान मान का प्रतिनिधित्व करते हैं तो true; अन्यथा false.
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [RasterExpressionContext](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

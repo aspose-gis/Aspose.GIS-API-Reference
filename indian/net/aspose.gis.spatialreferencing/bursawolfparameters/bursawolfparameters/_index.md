@@ -1,56 +1,56 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: BursaWolfParameters नर्मत. क नय उदहरण बनत हैBursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BursaWolfParameters कंस्ट्रक्टर। नया इंस्टेंस BursaWolfParameters बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-का नया उदाहरण बनाता है[`BursaWolfParameters`](../) .
+नया इंस्टेंस [`BursaWolfParameters`](../) बनाता है।
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| dx | Double | डीएक्स मीटर में |
-| dy | Double | मीटर में डाई। |
+| dx | Double | Dx मीटर में। |
+| dy | Double | Dy मीटर में। |
 | dz | Double | Dz मीटर में। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-का नया उदाहरण बनाता है[`BursaWolfParameters`](../) .
+नया इंस्टेंस [`BursaWolfParameters`](../) बनाता है।
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
     double scale = 0m)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| dx | Double | डीएक्स मीटर में |
-| dy | Double | मीटर में डाई। |
+| dx | Double | Dx मीटर में। |
+| dy | Double | Dy मीटर में। |
 | dz | Double | Dz मीटर में। |
-| rx | Double | सेकंड में आरएक्स। |
-| ry | Double | सेकंड में रय। |
-| rz | Double | सेकंड में आर.जे. |
-| scale | Double | प्रति मिलियन भागों में स्केल करें। |
+| rx | Double | Rx सेकंड में। |
+| ry | Double | Ry सेकंड में। |
+| rz | Double | Rz सेकंड में। |
+| scale | Double | स्केल प्रति मिलियन भाग में। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BursaWolfParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

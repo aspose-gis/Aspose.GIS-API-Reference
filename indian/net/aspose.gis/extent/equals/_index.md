@@ -1,32 +1,32 @@
 ---
-title: Extent.Equals
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent तरक. इंगत करत है क क्य वर्तमन वस्तु उस प्रकर क दूसर वस्तु के बरबर है
+title: "Extent.Equals"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent मेथड। दर्शाता है कि वर्तमान ऑब्जेक्ट समान प्रकार के किसी अन्य ऑब्जेक्ट के बराबर है या नहीं।"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis/extent/equals/
 ---
 ## Equals(Extent) {#equals}
 
-इंगित करता है कि क्या वर्तमान वस्तु उसी प्रकार की दूसरी वस्तु के बराबर है।
+संकेत करता है कि वर्तमान वस्तु समान प्रकार की किसी अन्य वस्तु के बराबर है या नहीं।
 
 ```csharp
 public bool Equals(Extent other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | Extent | इस वस्तु के साथ तुलना करने के लिए एक वस्तु। |
+| अन्य | एक्स्टेंट | इस वस्तु की तुलना के लिए एक वस्तु। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि वर्तमान वस्तु के बराबर है*other* पैरामीटर; अन्यथा,`false`.
+`true` यदि वर्तमान ऑब्जेक्ट *other* पैरामीटर के बराबर है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ public bool Equals(Extent other)
 public override bool Equals(object obj)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| obj | Object | वर्तमान वस्तु के साथ तुलना की जाने वाली वस्तु। |
+| obj | Object | वर्तमान ऑब्जेक्ट के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है; अन्यथा,`false`.
+`true` यदि निर्दिष्ट ऑब्जेक्ट वर्तमान ऑब्जेक्ट के बराबर है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

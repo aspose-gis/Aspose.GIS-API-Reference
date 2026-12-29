@@ -1,49 +1,49 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLine नर्मत. नय उदहरण बनत है
+title: "SimpleLine.SimpleLine"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLine कन्स्ट्रक्टर। एक नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
 ---
 ## SimpleLine() {#constructor}
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public SimpleLine()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleLine`](../) वर्ग.
+[`SimpleLine`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SimpleLine(SimpleLine other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | SimpleLine | अन्य[`SimpleLine`](../) से डेटा कॉपी करने के लिए। |
+| other | SimpleLine | डेटा कॉपी करने के लिए अन्य [`SimpleLine`](../) |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

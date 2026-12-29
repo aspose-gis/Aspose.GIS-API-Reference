@@ -1,24 +1,24 @@
 ---
-title: Point.Dimension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Point संपत्त. इसक समयक आयम प्रप्त करत हैGeometry .
+title: "Point.Dimension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Point प्रॉपर्टी। इस Geometry का टोपोलॉजिकल आयाम प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/point/dimension/
 ---
 ## Point.Dimension property
 
-इसका सामयिक आयाम प्राप्त करता है[`Geometry`](../../geometry/) .
+इस [`Geometry`](../../geometry/) की टोपोलॉजिकल डाइमेंशन प्राप्त करता है।
 
 ```csharp
 public override GeometryDimension Dimension { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Point](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../point/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICurvePolygon संपत्त. आंतरक रंगं क संख्य प्रप्त करत है
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICurvePolygon प्रॉपर्टी. आंतरिक रिंग्स की संख्या प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-आंतरिक रिंगों की संख्या।
+आंतरिक रिंग्स की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icurvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

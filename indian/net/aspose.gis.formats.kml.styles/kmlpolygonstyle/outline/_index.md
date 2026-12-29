@@ -1,23 +1,23 @@
 ---
-title: KmlPolygonStyle.Outline
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlPolygonStyle संपत्त. नर्दष्ट करत है क बहुभुज क रेखंकत करन है य नहं डफ़ल्ट मन हैtrue.
+title: "KmlPolygonStyle.Outline"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlPolygonStyle प्रॉपर्टी। बहुभुज को आउटलाइन करने के लिए निर्दिष्ट करता है। डिफ़ॉल्ट मान true है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/
 ---
 ## KmlPolygonStyle.Outline property
 
-निर्दिष्ट करता है कि बहुभुज को रेखांकित करना है या नहीं। डिफ़ॉल्ट मान है`true`.
+Polygon की रूपरेखा बनानी है या नहीं, इसे निर्दिष्ट करता है। डिफ़ॉल्ट मान `true` है।
 
 ```csharp
 public bool Outline { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlPolygonStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

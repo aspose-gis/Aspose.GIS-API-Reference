@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection संपत्त. ज्यमत क प्रकर प्रप्त करत है
+title: "GeometryCollection.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection प्रॉपर्टी। इस ज्यामिति का प्रकार प्राप्त करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/geometrycollection/geometrytype/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/geometrycollection/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

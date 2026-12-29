@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.ZAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters संपत्त. भूकेंद्रत SRS क अक्ष ज Z आयम क वर्णन करत है अक्ष ज उत्तर य दक्षण ध्रुव क ओर इशर करत है अक्ष के सथ डफ़ल्टNorth दश.
+title: "GeocentricSpatialReferenceSystemParameters.ZAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeocentricSpatialReferenceSystemParameters प्रॉपर्टी। जियोसेंट्रिक SRS की वह धुरी जो Z आयाम धुरी को वर्णित करती है और उत्तर या दक्षिण ध्रुव की ओर संकेत करती है। डिफ़ॉल्ट रूप से उत्तर दिशा वाली धुरी होती है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/zaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.ZAxis property
 
-भूकेंद्रित SRS का अक्ष जो 'Z' आयाम का वर्णन करता है (अक्ष जो उत्तर या दक्षिण ध्रुव की ओर इशारा करता है)। अक्ष के साथ डिफ़ॉल्टNorth दिशा.
+जियोसेंट्रिक SRS का वह अक्ष जो 'Z' आयाम को दर्शाता है (अक्ष जो उत्तर या दक्षिण ध्रुव की ओर संकेत करता है)। डिफ़ॉल्ट रूप से उत्तर दिशा वाला अक्ष।
 
 ```csharp
 public Axis ZAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis ZAxis { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | अक्ष दिशा नहीं हैNorth याSouth . |
+| ArgumentException | धुरी की दिशा उत्तर या दक्षिण नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: RasterExpressionContext.CellY
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterExpressionContext संपत्त. पंक्त मन yनर्देशंक प्रप्त य सेट करत है नंबरंग 0 से शुरू हत है
+title: "RasterExpressionContext.CellY"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterExpressionContext प्रॉपर्टी। रो मान yकोऑर्डिनेट को प्राप्त या सेट करता है। क्रमांकन 0 से शुरू होता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.raster/rasterexpressioncontext/celly/
 ---
 ## RasterExpressionContext.CellY property
 
-पंक्ति मान (y-निर्देशांक) प्राप्त या सेट करता है। नंबरिंग 0 से शुरू होती है।
+पंक्ति मान (y-निर्देशांक) प्राप्त करता है या सेट करता है। क्रमांकन 0 से शुरू होता है।
 
 ```csharp
 public int CellY { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [RasterExpressionContext](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

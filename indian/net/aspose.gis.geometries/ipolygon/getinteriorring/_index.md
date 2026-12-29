@@ -1,32 +1,32 @@
 ---
-title: IPolygon.GetInteriorRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IPolygon तरक. इसक अनुक्रमणक द्वर आंतरक रंग प्रप्त करत है
+title: "IPolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IPolygon विधि. इंडेक्स द्वारा आंतरिक रिंग प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/ipolygon/getinteriorring/
 ---
 ## IPolygon.GetInteriorRing method
 
-इसकी अनुक्रमणिका द्वारा आंतरिक रिंग प्राप्त करता है।
+इंडेक्स द्वारा आंतरिक रिंग प्राप्त करता है।
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | अनुक्रमणिका। |
+| index | Int32 | इंडेक्स। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 आंतरिक रिंग।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../ipolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

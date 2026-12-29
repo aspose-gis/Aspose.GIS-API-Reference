@@ -1,7 +1,7 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileGdbCoordinatePrecisionGrid नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileGdbCoordinatePrecisionGrid कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbcoordinateprecisiongrid/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbco
 public FileGdbCoordinatePrecisionGrid()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* नाम स्थान [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

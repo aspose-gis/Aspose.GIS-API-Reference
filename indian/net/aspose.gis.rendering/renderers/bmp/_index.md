@@ -1,24 +1,24 @@
 ---
-title: Renderers.Bmp
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Renderers संपत्त. एक रेंडरर ज बएमप प्ररूप में प्रस्तुत करत है
+title: "Renderers.Bmp"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Renderers प्रॉपर्टी। एक रेंडरर जो BMP फ़ॉर्मेट में रेंडर करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering/renderers/bmp/
 ---
 ## Renderers.Bmp property
 
-एक रेंडरर जो बीएमपी प्रारूप में प्रस्तुत करता है।
+एक रेंडरर जो BMP फ़ॉर्मेट में रेंडर करता है।
 
 ```csharp
 public static BmpRenderer Bmp { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [BmpRenderer](../../../aspose.gis.rendering.formats.bmp/bmprenderer/)
 * class [Renderers](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../renderers/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

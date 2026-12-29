@@ -1,23 +1,23 @@
 ---
-title: SpatialReferenceSystem.HasGeographicDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem संपत्त. नर्धरत करत है क इस SRS में भगलक डेट है य नहं यह प्रत्येक भगलक अनुमनत और भूकेंद्रत SRS के लए सह है
+title: "SpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem प्रॉपर्टी। निर्धारित करता है कि क्या इस SRS में भूगोलिक डेटम है। यह प्रत्येक भूगोलिक प्रोजेक्टेड और जियोसेंट्रिक SRS के लिए सत्य है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/hasgeographicdatum/
 ---
 ## SpatialReferenceSystem.HasGeographicDatum property
 
-निर्धारित करता है कि इस SRS में भौगोलिक डेटा है या नहीं। यह प्रत्येक भौगोलिक, अनुमानित और भूकेंद्रित SRS के लिए सही है।
+निर्धारित करता है कि इस SRS में भौगोलिक डेटम है या नहीं। यह प्रत्येक भौगोलिक, प्रोजेक्टेड और जियोसेंट्रिक SRS के लिए सत्य है।
 
 ```csharp
 public abstract bool HasGeographicDatum { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Axis.IsEastWestAxis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Axis संपत्त. पत लगत है क धुर क दश पूर्व य पश्चम है य नहं
+title: "Axis.IsEastWestAxis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Axis प्रॉपर्टी। यह पता लगाता है कि अक्ष की दिशा East है या West।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/axis/iseastwestaxis/
 ---
 ## Axis.IsEastWestAxis property
 
-पता लगाता है कि धुरी की दिशा पूर्व या पश्चिम है या नहीं।
+पता लगाता है कि अक्ष की दिशा पूर्व है या पश्चिम।
 
 ```csharp
 public bool IsEastWestAxis { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../axis/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

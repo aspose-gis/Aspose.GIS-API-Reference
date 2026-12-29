@@ -1,97 +1,97 @@
 ---
-title: IGeometry.AsText
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry तरक. इस ज्यमेट्र क इसके जनेमने टेक्स्ट रप्रेजेंटेशन में ट्रंसलेट करत है
+title: "IGeometry.AsText"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry method. इस ज्यामिति को उसके WellKnown Text प्रतिनिधित्व में अनुवादित करता है"
 type: docs
 weight: 120
 url: /hi/net/aspose.gis.geometries/igeometry/astext/
 ---
 ## AsText() {#astext}
 
-इस ज्योमेट्री को इसके जाने-माने टेक्स्ट रिप्रेजेंटेशन में ट्रांसलेट करता है।
+इस ज्यामिति को उसके Well-Known Text प्रतिनिधित्व में परिवर्तित करता है।
 
 ```csharp
 public string AsText()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति का प्रसिद्ध पाठ प्रतिनिधित्व।
+इस ज्यामिति का Well-Known Text प्रतिनिधित्व।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-इस विधि का आउटपुट में हैIso डब्ल्यूकेटी संस्करण।
+इस विधि का आउटपुट Iso WKT वैरिएंट में है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-इस ज्योमेट्री को इसके जाने-माने टेक्स्ट रिप्रेजेंटेशन में ट्रांसलेट करता है।
+इस ज्यामिति को उसके Well-Known Text प्रतिनिधित्व में परिवर्तित करता है।
 
 ```csharp
 public string AsText(WktVariant variant)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| variant | WktVariant | उपयोग करने के लिए प्रसिद्ध पाठ संस्करण। |
+| वेरिएंट | WktVariant | उपयोग करने के लिए Well-Known Text वैरिएंट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति का प्रसिद्ध पाठ प्रतिनिधित्व।
+इस ज्यामिति का Well-Known Text प्रतिनिधित्व।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotSupportedException | ज्यामिति अनुरोधित WKT संस्करण द्वारा समर्थित नहीं है। निम्नलिखित ज्यामिति केवल इसके द्वारा समर्थित हैंIsoWKT संस्करण: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) अन्य सभी ज्यामिति किसी भी WKT संस्करण द्वारा समर्थित हैं। |
-| ArgumentOutOfRangeException | *variant* क्या यह मान्य नहीं है[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | अनुरोधित WKT वैरिएंट द्वारा यह ज्यामिति समर्थित नहीं है। निम्नलिखित ज्यामितियों को केवल Iso WKT वैरिएंट द्वारा समर्थित किया जाता है: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) सभी अन्य ज्यामितियों को किसी भी WKT वैरिएंट द्वारा समर्थित किया जाता है। |
+| ArgumentOutOfRangeException | *variant* एक मान्य [`WktVariant`](../../wktvariant/) नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [WktVariant](../../wktvariant/)
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-इस ज्योमेट्री को इसके जाने-माने टेक्स्ट रिप्रेजेंटेशन में ट्रांसलेट करता है।
+इस ज्यामिति को उसके Well-Known Text प्रतिनिधित्व में परिवर्तित करता है।
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| variant | WktVariant | उपयोग करने के लिए प्रसिद्ध पाठ संस्करण। |
-| format | NumericFormat | स्ट्रिंग में रूपांतरण के लिए समन्वय प्रारूप। देखें[`NumericFormat`](../../../aspose.gis/numericformat/) उसे पाने के लिए। |
+| वेरिएंट | WktVariant | उपयोग करने के लिए Well-Known Text वैरिएंट। |
+| format | NumericFormat | स्ट्रिंग में रूपांतरण के लिए निर्देशांक स्वरूप। इसे प्राप्त करने के लिए देखें [`NumericFormat`](../../../aspose.gis/numericformat/)। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति का प्रसिद्ध पाठ प्रतिनिधित्व।
+इस ज्यामिति का Well-Known Text प्रतिनिधित्व।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| NotSupportedException | अनुरोधित WKT संस्करण में ज्यामिति का प्रतिनिधित्व नहीं किया जा सकता है। वर्तमान में ऐसा तब होता है जब [`HasCurveGeometry`](../hascurvegeometry/) ज्यामिति का है`true` और WKT संस्करण is हैSimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* क्या यह मान्य नहीं है[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Geometry को अनुरोधित WKT वैरिएंट में प्रतिनिधित्व नहीं किया जा सकता। वर्तमान में यह तब होता है जब ज्यामिति का [`HasCurveGeometry`](../hascurvegeometry/) `true` हो और WKT वैरिएंट SimpleFeatureAccessOutdated हो। |
+| ArgumentOutOfRangeException | *variant* एक मान्य [`WktVariant`](../../wktvariant/) नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

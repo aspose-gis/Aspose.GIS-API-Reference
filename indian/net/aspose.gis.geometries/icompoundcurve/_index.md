@@ -1,14 +1,14 @@
 ---
-title: Interface ICompoundCurve
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Geometries.ICompoundCurve इंटरफेस. एक वक्र ज सन्नहत वक्रं के अनुक्रम क प्रतनधत्व करत है जैसे क आसन्न वक्र अपने अंत बंदुओं पर जुड़ जते हैं
+title: "इंटरफ़ेस ICompoundCurve"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Geometries.ICompoundCurve इंटरफ़ेस। एक कर्व जो क्रमिक निरंतर कर्वों की श्रृंखला का प्रतिनिधित्व करता है जिससे सन्निहित कर्व उनके अंत बिंदुओं पर जुड़े होते हैं।"
 type: docs
-weight: 970
+weight: 2750
 url: /hi/net/aspose.gis.geometries/icompoundcurve/
 ---
 ## ICompoundCurve interface
 
-एक वक्र जो सन्निहित वक्रों के अनुक्रम का प्रतिनिधित्व करता है जैसे कि आसन्न वक्र अपने अंत बिंदुओं पर जुड़ जाते हैं।
+एक कर्व जो क्रमागत कर्वों की श्रृंखला का प्रतिनिधित्व करता है, जहाँ सटे हुए कर्व अपने अंत बिंदुओं पर जुड़े होते हैं।
 
 ```csharp
 public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompoundCurve>
@@ -18,19 +18,19 @@ public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompo
 
 | नाम | विवरण |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | में वक्रों की संख्या प्राप्त करता है`ICompoundCurve` . |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | हो जाता है[`ICurve`](../icurve/) निर्दिष्ट सूचकांक पर। |
+| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | `ICompoundCurve` में कर्वों की संख्या प्राप्त करता है। |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | निर्दिष्ट इंडेक्स पर स्थित [`ICurve`](../icurve/) प्राप्त करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../icurve/)
-* नाम स्थान [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. एक बनत हैAbstractPath ज स्थनय फइल सस्टम पर एक स्थन क प्रतनधत्व करत है
+title: "AbstractPath.FromLocalPath"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। एक AbstractPath बनाता है जो स्थानीय फ़ाइल सिस्टम पर एक स्थान का प्रतिनिधित्व करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-एक बनाता है[`AbstractPath`](../) जो स्थानीय फाइल सिस्टम पर एक स्थान का प्रतिनिधित्व करता है।
+एक [`AbstractPath`](../) बनाता है जो स्थानीय फ़ाइल सिस्टम पर एक स्थान का प्रतिनिधित्व करता है।
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | स्थानीय फाइल सिस्टम पर एक पथ, जैसे`"सी:\\file.shp"` या`"डी:\\निर्देशिका\\"`. |
+| पाथ | String | स्थानीय फ़ाइल सिस्टम पर एक पथ, जैसे `"C:\\file.shp"` या `"D:\\directory\\"`। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक[`AbstractPath`](../) द्वारा परिभाषित स्थान का प्रतिनिधित्व करता है*path* .
+एक [`AbstractPath`](../) जो *path* द्वारा परिभाषित स्थान का प्रतिनिधित्व करता है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

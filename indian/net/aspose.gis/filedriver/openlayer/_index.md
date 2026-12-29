@@ -1,151 +1,151 @@
 ---
-title: FileDriver.OpenLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FileDriver तरक. परत क पढ़ने के लए खलत है.
+title: "FileDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FileDriver मेथड। लेयर को पढ़ने के लिए खोलता है।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/filedriver/openlayer/
 ---
 ## OpenLayer(string) {#openlayer_2}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(string path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
+| पाथ | String | फ़ाइल का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | चालक सदिश परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर वेक्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | चालक सदिश परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर वेक्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, DriverOptions) {#openlayer_3}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public VectorLayer OpenLayer(string path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | String | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | String | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | चालक सदिश परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर वेक्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-परत को पढ़ने के लिए खोलता है.
+लेयर को पढ़ने के लिए खोलता है।
 
 ```csharp
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| path | AbstractPath | फ़ाइल का पथ। |
-| options | DriverOptions | चालक-विशिष्ट विकल्प। |
+| पाथ | AbstractPath | फ़ाइल का पाथ। |
+| विकल्प | DriverOptions | ड्राइवर-विशिष्ट विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | विकल्प ऑब्जेक्ट में इस ड्राइवर के लिए गलत प्रकार है। |
-| ArgumentNullException | पथ है`null`. |
-| [GisException](../../gisexception/) | फ़ाइल से सुविधा पढ़ने में त्रुटि। |
+| ArgumentException | Options ऑब्जेक्ट का इस ड्राइवर के लिए प्रकार गलत है। |
+| ArgumentNullException | पाथ `null` है। |
+| [GisException](../../gisexception/) | फ़ाइल से फीचर पढ़ने में त्रुटि। |
 | IOException | एक I/O त्रुटि हुई। |
-| NotSupportedException | चालक सदिश परतें नहीं खोल सकता (देखें[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | ड्राइवर वेक्टर लेयर्स नहीं खोल सकता (देखें [`CanOpenLayers`](../canopenlayers/)). |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* नाम स्थान [Aspose.Gis](../../filedriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

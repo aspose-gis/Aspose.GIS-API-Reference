@@ -1,36 +1,36 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonTransform नर्मत. क नय उदहरण बनएंTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonTransform कंस्ट्रक्टर। TopoJsonTransform का नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-का नया उदाहरण बनाएं[`TopoJsonTransform`](../) .
+[`TopoJsonTransform`](../) का नया इंस्टेंस बनाएं।
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| xTranslate | Double | X निर्देशांक पर लागू करने के लिए अनुवाद करें। |
-| yTranslate | Double | Y निर्देशांक पर लागू करने के लिए अनुवाद करें। |
-| xScale | Double | एक्स समन्वय पर लागू करने के लिए स्केल। |
-| yScale | Double | निर्देशांक पर लागू करने के लिए पैमाना। |
+| xTranslate | Double | X निर्देशांक पर लागू करने के लिए अनुवाद। |
+| yTranslate | Double | Y निर्देशांक पर लागू करने के लिए अनुवाद। |
+| xScale | Double | X निर्देशांक पर लागू करने के लिए स्केल। |
+| yScale | Double | Y निर्देशांक पर लागू करने के लिए स्केल। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | तराजू में से एक 0 के बराबर है। |
+| ArgumentException | स्केलों में से एक 0 के बराबर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonTransform](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

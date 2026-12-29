@@ -1,7 +1,7 @@
 ---
-title: ICurve.ToEditable
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICurve तरक. इस ज्यमत क एक संपदन यग्य प्रत प्रप्त करत है
+title: "ICurve.ToEditable"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICurve मेथड. इस ज्यामिति की एक संपादन योग्य प्रति प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/icurve/toeditable/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/icurve/toeditable/
 public Curve ToEditable()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Curve](../../curve/)
 * interface [ICurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

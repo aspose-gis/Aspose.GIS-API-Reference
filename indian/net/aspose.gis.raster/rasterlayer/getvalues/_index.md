@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetValues
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterLayer तरक. नर्दष्ट सेल में मन पढ़त है
+title: "RasterLayer.GetValues"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterLayer मेथड। निर्दिष्ट कोशिका में मान पढ़ता है"
 type: docs
 weight: 170
 url: /hi/net/aspose.gis.raster/rasterlayer/getvalues/
@@ -14,20 +14,20 @@ url: /hi/net/aspose.gis.raster/rasterlayer/getvalues/
 public IRasterValues GetValues(int cellX, int cellY)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| cellX | Int32 | स्तंभ (x-निर्देशांक) के लिए मान। नंबरिंग 0 से शुरू होती है। |
-| cellY | Int32 | पंक्ति के लिए मान (y-निर्देशांक)। नंबरिंग 0 से शुरू होती है। |
+| cellX | Int32 | कॉलम (x-निर्देशांक) के लिए मान। क्रमांक 0 से शुरू होता है। |
+| cellY | Int32 | पंक्ति (y-निर्देशांक) के लिए मान। क्रमांक 0 से शुरू होता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-रेखापुंज मान।
+रास्टर मान।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterLayer](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

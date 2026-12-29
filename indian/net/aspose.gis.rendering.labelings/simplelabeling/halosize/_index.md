@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. पठ के चरं ओर प्रभमंडल स्ट्रक क आकर
+title: "SimpleLabeling.HaloSize"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। टेक्स्ट के चारों ओर हैलो स्ट्रोक का आकार"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-पाठ के चारों ओर प्रभामंडल (स्ट्रोक) का आकार।
+पाठ के चारों ओर हॉलो (स्ट्रोक) का आकार।
 
 ```csharp
 public Measurement HaloSize { get; set; }
@@ -16,15 +16,15 @@ public Measurement HaloSize { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | मान ऋणात्मक है। |
+| ArgumentException | मान नकारात्मक है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

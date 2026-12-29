@@ -1,34 +1,34 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AddProjectionParameter
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters तरक. इस SRS में प्रजेक्शन पैरमटर जड़त है यद ऐसे नम वल पैरमटर पहले से जड़ गय थ  इसे अपडेट करें.
+title: "ProjectedSpatialReferenceSystemParameters.AddProjectionParameter"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters मेथड। इस SRS में प्रोजेक्शन पैरामीटर जोड़ता है। यदि समान नाम का पैरामीटर पहले ही जोड़ा गया है तो उसे अपडेट करें।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/addprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AddProjectionParameter method
 
-इस SRS में प्रोजेक्शन पैरामीटर जोड़ता है। यदि ऐसे नाम वाला पैरामीटर पहले से जोड़ा गया था - इसे अपडेट करें.
+इस SRS में प्रोजेक्शन पैरामीटर जोड़ता है। यदि ऐसे नाम का पैरामीटर पहले ही जोड़ा गया है - तो उसे अपडेट करें।
 
 ```csharp
 public void AddProjectionParameter(string parameterName, double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| parameterName | String | प्रक्षेपण पैरामीटर का नाम। |
-| value | Double | पैरामीटर का मान। मूल्य की इकाई होनी चाहिए[`LinearUnit`](../linearunit/) या[`AngularUnit`](../../geographicspatialreferencesystem/angularunit/) का[`Base`](../base/) . |
+| parameterName | String | प्रोजेक्शन पैरामीटर का नाम। |
+| value | Double | पैरामीटर का मान। मान की इकाई [`LinearUnit`](../linearunit/) या [`AngularUnit`](../../geographicspatialreferencesystem/angularunit/) में होनी चाहिए, जो [`Base`](../base/) की हो। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | *parameterName* शून्य है। |
+| ArgumentNullException | *parameterName* null है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

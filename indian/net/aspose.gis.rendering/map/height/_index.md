@@ -1,14 +1,14 @@
 ---
-title: Map.Height
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map संपत्त. मनचत्र क दृश्य ऊंचई
+title: "Map.Height"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map प्रॉपर्टी। मानचित्र की दृश्य ऊँचाई।"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering/map/height/
 ---
 ## Map.Height property
 
-मानचित्र की दृश्य ऊंचाई।
+मानचित्र की दृश्य ऊँचाई।
 
 ```csharp
 public Measurement Height { get; set; }
@@ -16,16 +16,16 @@ public Measurement Height { get; set; }
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) मूल्य का हैMapUnits याMetersOnEarth . |
-| ArgumentOutOfRangeException | मान ऋणात्मक या शून्य है। |
+| ArgumentException | [`Unit`](../../measurement/unit/) का मान MapUnits या MetersOnEarth है। |
+| ArgumentOutOfRangeException | मान नकारात्मक या शून्य है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

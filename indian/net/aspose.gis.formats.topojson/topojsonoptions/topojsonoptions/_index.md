@@ -1,23 +1,23 @@
 ---
-title: TopoJsonOptions.TopoJsonOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonOptions नर्मत. नय उदहरण बनएं
+title: "TopoJsonOptions.TopoJsonOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonOptions कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.topojson/topojsonoptions/topojsonoptions/
 ---
 ## TopoJsonOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public TopoJsonOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

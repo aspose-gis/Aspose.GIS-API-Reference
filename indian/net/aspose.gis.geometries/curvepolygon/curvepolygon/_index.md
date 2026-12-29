@@ -1,78 +1,78 @@
 ---
-title: CurvePolygon.CurvePolygon
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon नर्मत. क एक नय उदहरण प्ररंभ करत हैCurvePolygon वर्ग.
+title: "CurvePolygon.CurvePolygon"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon कंस्ट्रक्टर। CurvePolygon क्लास का नया उदाहरण प्रारंभ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/curvepolygon/curvepolygon/
 ---
 ## CurvePolygon() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`CurvePolygon`](../) वर्ग.
+`[`CurvePolygon`](../)` क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public CurvePolygon()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`CurvePolygon`](../) वर्ग.
+`[`CurvePolygon`](../)` क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | exteriorRing | ICurve | बाहरी रिंग। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve, IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`CurvePolygon`](../) वर्ग.
+`[`CurvePolygon`](../)` क्लास का नया उदाहरण प्रारंभ करता है।
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | exteriorRing | ICurve | बाहरी रिंग। |
-| interiorRings | IEnumerable`1 | आंतरिक बजता है। |
+| interiorRings | IEnumerable`1 | आंतरिक रिंग्स। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

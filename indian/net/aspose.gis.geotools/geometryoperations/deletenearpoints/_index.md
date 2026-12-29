@@ -1,34 +1,34 @@
 ---
-title: GeometryOperations.DeleteNearPoints
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryOperations तरक. उन बंदुओं क हटएं ज एक दूसरे के बहुत करब हैं
+title: "GeometryOperations.DeleteNearPoints"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryOperations मेथड। बिंदुओं को हटाएं जो एक दूसरे के बहुत करीब हों"
 type: docs
-weight: 30
+weight: 40
 url: /hi/net/aspose.gis.geotools/geometryoperations/deletenearpoints/
 ---
 ## GeometryOperations.DeleteNearPoints method
 
-उन बिंदुओं को हटाएं जो एक दूसरे के बहुत करीब हैं।
+ऐसे बिंदुओं को हटाएं जो एक-दूसरे के बहुत करीब हों।
 
 ```csharp
 public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOptions options)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| geometry | IGeometry | निकटतम बिंदुओं को हटाने के लिए ज्यामिति। |
-| options | NearPointsCleanerOptions | निकटतम बिंदुओं को हटाने के विकल्प। |
+| ज्यामिति | IGeometry | निकटतम बिंदुओं को हटाने के लिए ज्यामिति। |
+| विकल्प | NearPointsCleanerOptions | निकटतम बिंदुओं को हटाने के विकल्प। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-निकटतम बिंदु को हटाने के बाद ज्यामिति।
+निकटतम बिंदु हटाने के बाद की ज्यामिति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [NearPointsCleanerOptions](../../nearpointscleaneroptions/)
 * class [GeometryOperations](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../geometryoperations/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

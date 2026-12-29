@@ -1,14 +1,14 @@
 ---
-title: Class SpatialReferenceSystemTransformation
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation कक्ष. स्थनक संदर्भ प्रणल परवर्तन ज्यमत क स्रत स्थनक संदर्भ प्रणल से स्थनक संदर्भ प्रणल क लक्षत करने के लए रूपंतरत करत है
+title: "क्लास SpatialReferenceSystemTransformation"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation क्लास। स्थानिक संदर्भ प्रणाली परिवर्तन स्रोत स्थानिक संदर्भ प्रणाली से लक्ष्य स्थानिक संदर्भ प्रणाली तक ज्यामितियों को परिवर्तित करता है।"
 type: docs
-weight: 2260
+weight: 4710
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation class
 
-स्थानिक संदर्भ प्रणाली परिवर्तन ज्यामिति को स्रोत स्थानिक संदर्भ प्रणाली से स्थानिक संदर्भ प्रणाली को लक्षित करने के लिए रूपांतरित करता है।
+स्पेशियल रेफ़रेंस सिस्टम ट्रांसफ़ॉर्मेशन ज्योमेट्री को स्रोत स्पेशियल रेफ़रेंस सिस्टम से लक्ष्य स्पेशियल रेफ़रेंस सिस्टम में रूपांतरित करता है।
 
 ```csharp
 public class SpatialReferenceSystemTransformation
@@ -18,24 +18,24 @@ public class SpatialReferenceSystemTransformation
 
 | नाम | विवरण |
 | --- | --- |
-| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | नया उदाहरण बनाता है। |
+| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
 | [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | स्रोत स्थानिक संदर्भ प्रणाली। |
-| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | लक्षित स्थानिक संदर्भ प्रणाली। |
+| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | लक्ष्य स्थानिक संदर्भ प्रणाली। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | स्थानिक संदर्भ प्रणाली को लक्षित करने के लिए स्रोत स्थानिक संदर्भ प्रणाली से ज्यामिति को रूपांतरित करता है। |
+| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | भौमिति को स्रोत स्थानिक संदर्भ प्रणाली से लक्ष्य स्थानिक संदर्भ प्रणाली में परिवर्तित करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters कंस्ट्रक्टर। नया इंस्टेंस बनाता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters constructor
 
-डिफ़ॉल्ट कंस्ट्रक्टर।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public ProjectedSpatialReferenceSystemParameters()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

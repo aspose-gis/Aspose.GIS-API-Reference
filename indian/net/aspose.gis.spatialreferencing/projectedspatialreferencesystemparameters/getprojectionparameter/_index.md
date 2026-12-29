@@ -1,38 +1,38 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters तरक. नर्दष्ट नम के सथ प्रजेक्शन पैरमटर प्रप्त करत है
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystemParameters मेथड। निर्दिष्ट नाम के साथ प्रोजेक्शन पैरामीटर प्राप्त करता है"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-निर्दिष्ट नाम के साथ प्रोजेक्शन पैरामीटर प्राप्त करता है।
+निर्दिष्ट नाम वाले प्रोजेक्शन पैरामीटर को प्राप्त करता है।
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | parameterName | String | पैरामीटर का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 प्रोजेक्शन पैरामीटर मान।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | पैरामीटर नाम शून्य है। |
+| ArgumentNullException | पैरामीटर नाम नल है। |
 | InvalidOperationException | ऐसे नाम वाला पैरामीटर सेट नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

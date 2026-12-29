@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Height
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterRect संपत्त. ऊंचई प्रप्त करत है पंक्त संख्य
+title: "RasterRect.Height"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterRect प्रॉपर्टी। ऊँचाई पंक्ति गिनती प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.raster/rasterrect/height/
 ---
 ## RasterRect.Height property
 
-ऊंचाई प्राप्त करता है (पंक्ति संख्या)।
+ऊँचाई (पंक्तियों की संख्या) प्राप्त करता है।
 
 ```csharp
 public int Height { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterRect](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterrect/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.WritePolygonsAsLines
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: DriverOptions संपत्त. यह नर्धरत करत है क बहुभुज य बहुबहुभुज क लनेस्ट्रंग में बदलने क अनुमत है य नहं करने के लए चूकfalse .
+title: "DriverOptions.WritePolygonsAsLines"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "DriverOptions प्रॉपर्टी। निर्धारित करता है कि बहुभुज या मल्टीपॉलीगॉन को लाइनस्ट्रिंग में परिवर्तित करना अनुमति है या नहीं। डिफ़ॉल्ट रूप से false।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis/driveroptions/writepolygonsaslines/
 ---
 ## DriverOptions.WritePolygonsAsLines property
 
-यह निर्धारित करता है कि बहुभुज या बहुबहुभुज को लिनेस्ट्रिंग में बदलने की अनुमति है या नहीं। करने के लिए चूक`false` .
+निर्धारित करता है कि बहुभुज या मल्टीबहुभुज को लाइन्स्ट्रिंग में परिवर्तित करना अनुमति है या नहीं। डिफ़ॉल्ट `false` है।
 
 ```csharp
 public bool WritePolygonsAsLines { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह एक निर्माण विकल्प है - यह खुलने को प्रभावित नहीं करता है।
+यह एक निर्माण विकल्प है - यह खोलने को प्रभावित नहीं करता।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [DriverOptions](../)
-* नाम स्थान [Aspose.Gis](../../driveroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

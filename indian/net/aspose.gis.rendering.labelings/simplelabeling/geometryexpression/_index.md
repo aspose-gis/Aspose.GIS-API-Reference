@@ -1,25 +1,25 @@
 ---
-title: SimpleLabeling.GeometryExpression
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. लेबलंग के लए संशधत एक के सथ सुवध ज्यमत क प्रतस्थपत करने क एक तरक प्रदन करत है यह कलबैक पहले के बद लगू हत हैFeatureBasedConfiguration . डफ़ल्ट हैnull फ़चर ज्यमेट्र क उपयग यथहै करें.
+title: "SimpleLabeling.GeometryExpression"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। फीचर ज्योमेट्री को लेबलिंग के लिए संशोधित एक ज्योमेट्री से बदलने का तरीका प्रदान करती है। यह कॉलबैक FeatureBasedConfiguration के बाद पहली बार बुलाया जाता है। डिफ़ॉल्ट null है, फीचर ज्योमेट्री को जैसा है वैसा उपयोग करें।"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/geometryexpression/
 ---
 ## SimpleLabeling.GeometryExpression property
 
-लेबलिंग के लिए संशोधित एक के साथ सुविधा ज्यामिति को प्रतिस्थापित करने का एक तरीका प्रदान करता है। यह कॉलबैक पहले के बाद लागू होता है[`FeatureBasedConfiguration`](../featurebasedconfiguration/) . डिफ़ॉल्ट है`null` (फ़ीचर ज्योमेट्री का उपयोग यथा-है) करें.
+फीचर ज्योमेट्री को लेबलिंग के लिए संशोधित एक ज्योमेट्री से बदलने का तरीका प्रदान करता है। यह कॉलबैक [`FeatureBasedConfiguration`](../featurebasedconfiguration/) के बाद पहली बार बुलाया जाता है। डिफ़ॉल्ट `null` है (फीचर ज्योमेट्री को जैसा है वैसा उपयोग करें)।
 
 ```csharp
 public Func<Feature, IGeometry> GeometryExpression { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

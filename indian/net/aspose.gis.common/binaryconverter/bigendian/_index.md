@@ -1,0 +1,21 @@
+---
+title: "BinaryConverter.BigEndian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BinaryConverter गुण।"
+type: docs
+weight: 10
+url: /hi/net/aspose.gis.common/binaryconverter/bigendian/
+---
+## BinaryConverter.BigEndian property
+
+```csharp
+public static BinaryConverter BigEndian { get; }
+```
+
+### साथ ही देखें
+
+* class [BinaryConverter](../)
+* namespace [Aspose.Gis.Common](../../binaryconverter/)
+* assembly [Aspose.GIS](../../../)
+
+

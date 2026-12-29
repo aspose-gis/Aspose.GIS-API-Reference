@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsRounding
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PrecisionModel संपत्त. एक मन प्रप्त करत है ज इंगत करत है क यह सटक मडल गलकर है य नहं
+title: "PrecisionModel.IsRounding"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PrecisionModel प्रॉपर्टी। यह मान प्राप्त करती है जो दर्शाता है कि यह प्रिसीजन मॉडल राउंडिंग कर रहा है या नहीं।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/precisionmodel/isrounding/
 ---
 ## PrecisionModel.IsRounding property
 
-एक मान प्राप्त करता है जो इंगित करता है कि यह सटीक मॉडल गोलाकार है या नहीं।
+एक मान प्राप्त करता है जो दर्शाता है कि यह प्रिसीजन मॉडल राउंडिंग है या नहीं।
 
 ```csharp
 public bool IsRounding { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` यदि यह सटीक मॉडल गोल है;`false` अन्यथा।
+`true` यदि यह प्रिसीजन मॉडल राउंडिंग कर रहा है; `false` अन्यथा।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrecisionModel](../)
-* नाम स्थान [Aspose.Gis](../../precisionmodel/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

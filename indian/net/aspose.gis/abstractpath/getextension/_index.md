@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetExtension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AbstractPath तरक. इसक वस्तर लटत हैAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AbstractPath मेथड। इस AbstractPath का एक्सटेंशन लौटाता है।"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-इसका विस्तार लौटाता है[`AbstractPath`](../) .
+इस [`AbstractPath`](../) का एक्सटेंशन लौटाता है।
 
 ```csharp
 public string GetExtension()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इसका विस्तार[`AbstractPath`](../) (अवधि "।" सहित) or एक खाली स्ट्रिंग यदि[`AbstractPath`](../) कोई विस्तार नहीं है.
+इस [`AbstractPath`](../) का एक्सटेंशन (जिसमें अवधि "." शामिल है) या एक खाली स्ट्रिंग यदि [`AbstractPath`](../) का कोई एक्सटेंशन नहीं है।
 
-### उदाहरण
+## उदाहरण
 
-एक के लिए`सारपथ` साथ[`Location`](../location/) के बराबर`"/निर्देशिका/file.txt"` this संपत्ति वापस आती है`"।TXT"` .
+जब `AbstractPath` के साथ [`Location`](../location/) `"/directory/file.txt"` के बराबर हो, तो यह प्रॉपर्टी `".txt"` लौटाती है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AbstractPath](../)
-* नाम स्थान [Aspose.Gis](../../abstractpath/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

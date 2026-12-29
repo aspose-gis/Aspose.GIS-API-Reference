@@ -1,38 +1,38 @@
 ---
-title: IGeometry.GetDistanceTo
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry तरक. इस ज्यमत और नर्दष्ट ज्यमत के बच न्यूनतम दूर क गणन करत है
+title: "IGeometry.GetDistanceTo"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry विधि। इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच न्यूनतम दूरी की गणना करता है"
 type: docs
 weight: 230
 url: /hi/net/aspose.gis.geometries/igeometry/getdistanceto/
 ---
 ## IGeometry.GetDistanceTo method
 
-इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच न्यूनतम दूरी की गणना करता है।
+इस ज्यामिति और निर्दिष्ट ज्यामिति के बीच न्यूनतम दूरी गणना करता है।
 
 ```csharp
 public double GetDistanceTo(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | दूरी खोजने के लिए एक ज्यामिति। |
+| अन्य | IGeometry | जिस ज्योमेट्री की दूरी खोजनी है, वह। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-यदि दोनों ज्यामिति नहीं हैं[`IsEmpty`](../isempty/) - ज्यामिति के निकटतम बिंदुओं के बीच की दूरी। यदि कम से कम एक ज्यामिति खाली है -1 लौटाया जाता है।
+यदि दोनों ज्योमेट्री [`IsEmpty`](../isempty/) नहीं हैं - तो ज्योमेट्री के निकटतम बिंदुओं के बीच दूरी। यदि कम से कम एक ज्योमेट्री खाली है तो -1 लौटाया जाता है।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) ज्यामितियों के समान नहीं हैं। आप समान स्थानिक संदर्भ प्रणाली में ज्यामितियों को परिवर्तित करने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

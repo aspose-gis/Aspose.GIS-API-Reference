@@ -1,23 +1,23 @@
 ---
-title: MultiPolygon.MultiPolygon
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiPolygon नर्मत. क एक नय उदहरण प्ररंभ करत हैMultiPolygon वर्ग.
+title: "MultiPolygon.MultiPolygon"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiPolygon कंस्ट्रक्टर. MultiPolygon क्लास का नया उदाहरण प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/multipolygon/multipolygon/
 ---
 ## MultiPolygon constructor
 
-का एक नया उदाहरण प्रारंभ करता है[`MultiPolygon`](../) वर्ग.
+नए उदाहरण को प्रारंभ करता है [`MultiPolygon`](../) क्लास का.
 
 ```csharp
 public MultiPolygon()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiPolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multipolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

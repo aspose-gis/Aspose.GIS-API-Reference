@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.AsProjected
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundSpatialReferenceSystem संपत्त. इस एसआरएस क अनुमनत प्रतनधत्व लटएं यद यह यगक SRS वस्तव में अनुमनत SRS क प्रतनधत्व करत है त परणम हग तन आयम अनुमनत SRS X Y ऊंचई आयमं के सथ अन्यथ एक अपवद दय जएग.
+title: "CompoundSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundSpatialReferenceSystem प्रॉपर्टी। इस SRS का प्रोजेक्टेड प्रतिनिधित्व लौटाएँ। यदि यह कंपाउंड SRS वास्तव में एक प्रोजेक्टेड SRS का प्रतिनिधित्व करता है, तो परिणाम एक त्रि-आयामी प्रोजेक्टेड SRS होगा जिसमें X Y ऊँचाई आयाम होंगे। अन्यथा एक अपवाद फेंका जाएगा।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asprojected/
 ---
 ## CompoundSpatialReferenceSystem.AsProjected property
 
-इस एसआरएस का अनुमानित प्रतिनिधित्व लौटाएं। यदि यह यौगिक SRS वास्तव में अनुमानित SRS का प्रतिनिधित्व करता है, तो परिणाम होगा तीन आयामी अनुमानित SRS (X, Y, ऊंचाई आयामों के साथ)। अन्यथा एक अपवाद दिया जाएगा.
+इस SRS का प्रोजेक्टेड प्रतिनिधित्व लौटाएँ। यदि यह कॉम्पाउंड SRS वास्तव में एक प्रोजेक्टेड SRS का प्रतिनिधित्व करता है, तो परिणाम त्रि-आयामी प्रोजेक्टेड SRS होगा (X, Y, ऊँचाई आयामों के साथ)। अन्यथा एक अपवाद फेंका जाएगा।
 
 ```csharp
 public override ProjectedSpatialReferenceSystem AsProjected { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

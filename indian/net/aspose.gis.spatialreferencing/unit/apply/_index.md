@@ -1,31 +1,31 @@
 ---
-title: Unit.Apply
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Unit तरक. इस उदहरण द्वर वर्णत तर्क क इकई में परवर्तत करत है
+title: "Unit.Apply"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Unit मेथड। इस इंस्टेंस द्वारा वर्णित यूनिट में तर्क को परिवर्तित करता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-इस उदाहरण द्वारा वर्णित तर्क को इकाई में परिवर्तित करता है।
+इस उदाहरण द्वारा वर्णित इकाई में तर्क को परिवर्तित करता है।
 
 ```csharp
 public double Apply(double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | कन्वर्ट करने के लिए मूल्य। रेडियन या मीटर में होना चाहिए। |
+| मान | Double | परिवर्तित करने के लिए मान। यह रेडियन या मीटर में होना चाहिए। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-मूल्य, इस इकाई में परिवर्तित।
+मान, इस यूनिट में परिवर्तित किया गया।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../unit/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

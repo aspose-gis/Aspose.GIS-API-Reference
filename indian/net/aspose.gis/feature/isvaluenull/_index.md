@@ -1,39 +1,39 @@
 ---
-title: Feature.IsValueNull
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. नर्धरत करत है क नर्दष्ट वशेषत क स्पष्ट रूप से सेट कय गय है य नहंव्यर्थ मन.
+title: "Feature.IsValueNull"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। निर्धारित करता है कि निर्दिष्ट विशेषता को स्पष्ट रूप से null मान पर सेट किया गया है या नहीं।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/feature/isvaluenull/
 ---
 ## Feature.IsValueNull method
 
-निर्धारित करता है कि निर्दिष्ट विशेषता को स्पष्ट रूप से सेट किया गया है या नहीं`व्यर्थ` मान.
+निर्धारित करता है कि निर्दिष्ट गुण को स्पष्ट रूप से `null` मान पर सेट किया गया है या नहीं।
 
 ```csharp
 public bool IsValueNull(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | attributeName | String | विशेषता का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि विशेषता मान है`व्यर्थ` ; अन्यथा,`false` .
+`true` यदि विशेषता का मान `null` है; अन्यथा `false`।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| ArgumentNullException | विशेषता का नाम है`व्यर्थ`. |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

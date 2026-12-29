@@ -1,7 +1,7 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryGenerator नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryGenerator कन्स्ट्रक्टर। डिफ़ॉल्ट कन्स्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerato
 public GeometryGenerator()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryGenerator](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

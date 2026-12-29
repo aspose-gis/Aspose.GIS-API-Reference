@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: JoinOptions नर्मत. एक नय उदहरण बनएं
+title: "JoinOptions.JoinOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "JoinOptions कंस्ट्रक्टर. नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
 ---
 ## JoinOptions constructor
 
-एक नया उदाहरण बनाएं।
+एक नया इंस्टेंस बनाएं।
 
 ```csharp
 public JoinOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [JoinOptions](../)
-* नाम स्थान [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,39 +1,39 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: XyzTilesDriver तरक. टइल्स सेट क खलत है
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "XyzTilesDriver मेथड। टाइल सेट खोलता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
 ---
 ## XyzTilesDriver.OpenLayer method
 
-टाइल्स सेट को खोलता है।
+टाइल सेट को खोलता है।
 
 ```csharp
 public XyzTiles OpenLayer(XyzConnection connection)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| connection | XyzConnection | XyzTiles प्रारूप के लिए एक कनेक्शन। |
+| कनेक्शन | XyzConnection | XyzTiles फ़ॉर्मेट के लिए एक कनेक्शन। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का एक उदाहरण[`XyzTiles`](../../xyztiles/).
+[`XyzTiles`](../../xyztiles/) का एक इंस्टेंस।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | कनेक्शन है`null`. |
+| ArgumentNullException | कनेक्शन `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

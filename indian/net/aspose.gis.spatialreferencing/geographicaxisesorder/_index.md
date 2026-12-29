@@ -1,14 +1,14 @@
 ---
-title: Enum GeographicAxisesOrder
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.GeographicAxisesOrder एनुम. भगलक SRS. में अक्षं के क्रम क प्रतनधत्व करत है
+title: "Enum GeographicAxisesOrder"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.GeographicAxisesOrder enum। भौगोलिक SRS में अक्षों के क्रम को दर्शाता है।"
 type: docs
-weight: 2110
+weight: 4560
 url: /hi/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
 
-भौगोलिक SRS. में अक्षों के क्रम का प्रतिनिधित्व करता है
+Geographic SRS में अक्षों के क्रम को दर्शाता है।
 
 ```csharp
 public enum GeographicAxisesOrder
@@ -16,15 +16,15 @@ public enum GeographicAxisesOrder
 
 ### मान
 
-| नाम | कीमत | विवरण |
+| नाम | मान | विवरण |
 | --- | --- | --- |
-| Invalid | `-1` | भौगोलिक SRS अमान्य है और अक्षों का क्रम निर्धारित नहीं किया जा सकता. |
-| LongitudeLatitude | `0` | क्रम है (देशांतर, अक्षांश). |
-| LatitudeLongitude | `1` | क्रम है (अक्षांश, देशांतर). |
+| Invalid | `-1` | भौगोलिक SRS अमान्य है और अक्षों का क्रम निर्धारित नहीं किया जा सकता। |
+| LongitudeLatitude | `0` | क्रम है (देशांतर, अक्षांश)। |
+| LatitudeLongitude | `1` | क्रम है (अक्षांश, देशांतर)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

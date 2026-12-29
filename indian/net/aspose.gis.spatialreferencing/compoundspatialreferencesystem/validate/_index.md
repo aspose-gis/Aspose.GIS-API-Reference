@@ -1,31 +1,31 @@
 ---
-title: CompoundSpatialReferenceSystem.Validate
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundSpatialReferenceSystem तरक. नर्धरत करें क क्य यह SRS मन्य है देखनValidate वैधत ववरण के लए.
+title: "CompoundSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundSpatialReferenceSystem मेथड। निर्धारित करें कि यह SRS वैध है या नहीं। वैधता विवरण के लिए Validate देखें।"
 type: docs
 weight: 160
 url: /hi/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/validate/
 ---
 ## CompoundSpatialReferenceSystem.Validate method
 
-निर्धारित करें कि क्या यह SRS मान्य है। देखना[`Validate`](../../spatialreferencesystem/validate/) वैधता विवरण के लिए.
+निर्धारित करें कि यह SRS वैध है या नहीं। वैधता विवरण के लिए [`Validate`](../../spatialreferencesystem/validate/) देखें।
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| errorMessage | String& | अमान्यता का विवरण (यदि परिणाम है`false`) |
+| errorMessage | String& | अमान्यता का विवरण (यदि परिणाम `false` है) |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-यदि यह SRS मान्य है -`true` , अन्यथा -`false`.
+यदि यह SRS वैध है - `true`, अन्यथा - `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

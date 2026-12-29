@@ -1,24 +1,24 @@
 ---
-title: PointLabelPlacement.HorizontalOffset
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PointLabelPlacement संपत्त. क्षैतज ऑफ़सेट क एक बंदु स्थन से लेबल एंकर बंदु तक नर्दष्ट करत है
+title: "PointLabelPlacement.HorizontalOffset"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PointLabelPlacement प्रॉपर्टी। बिंदु स्थान से लेबल के एंकर पॉइंट तक का क्षैतिज ऑफ़सेट निर्दिष्ट करता है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/
 ---
 ## PointLabelPlacement.HorizontalOffset property
 
-क्षैतिज ऑफ़सेट को एक बिंदु स्थान से लेबल एंकर बिंदु तक निर्दिष्ट करता है।
+बिंदु स्थान से लेबल के एंकर पॉइंट तक क्षैतिज ऑफ़सेट निर्दिष्ट करता है।
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

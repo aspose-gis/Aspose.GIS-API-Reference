@@ -1,7 +1,7 @@
 ---
-title: WarpOptions.WarpOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WarpOptions नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "WarpOptions.WarpOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WarpOptions कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster/warpoptions/warpoptions/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.raster/warpoptions/warpoptions/
 public WarpOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WarpOptions](../)
-* नाम स्थान [Aspose.Gis.Raster](../../warpoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

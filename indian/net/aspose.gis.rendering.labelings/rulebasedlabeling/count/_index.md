@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedLabeling संपत्त. नयमं क संख्य प्रप्त करत है
+title: "RuleBasedLabeling.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedLabeling प्रॉपर्टी। प्राप्त करता है नियमों की संख्या"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
 public int Count { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 नियमों की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RuleBasedLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

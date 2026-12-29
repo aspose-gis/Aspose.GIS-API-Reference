@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. वशेषत क डेट प्रकर प्रप्त करत है
+title: "FeatureAttribute.DataType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। विशेषता का डेटा प्रकार प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/featureattribute/datatype/
@@ -14,21 +14,21 @@ url: /hi/net/aspose.gis/featureattribute/datatype/
 public AttributeDataType DataType { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
 विशेषता का डेटा प्रकार।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक है। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

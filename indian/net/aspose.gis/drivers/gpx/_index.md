@@ -1,24 +1,24 @@
 ---
-title: Drivers.Gpx
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Drivers संपत्त. GPX प्ररूप के लए एक ड्रइवर
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Drivers प्रॉपर्टी। GPX फ़ॉर्मेट के लिए एक ड्राइवर।"
 type: docs
-weight: 90
+weight: 110
 url: /hi/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
 
-GPX प्रारूप के लिए एक ड्राइवर।
+GPX फ़ॉर्मेट के लिए एक ड्राइवर।
 
 ```csharp
 public static GpxDriver Gpx { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* नाम स्थान [Aspose.Gis](../../drivers/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

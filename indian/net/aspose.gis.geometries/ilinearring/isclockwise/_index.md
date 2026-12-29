@@ -1,27 +1,27 @@
 ---
-title: ILinearRing.IsClockwise
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ILinearRing तरक. नर्धरत करत है क क्य रंग में दक्षणवर्त वइंडंग है
+title: "ILinearRing.IsClockwise"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ILinearRing मेथड। निर्धारित करता है कि रिंग का घड़ी की दिशा में मोड़ है या नहीं।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/ilinearring/isclockwise/
 ---
 ## ILinearRing.IsClockwise method
 
-निर्धारित करता है कि क्या रिंग में दक्षिणावर्त वाइंडिंग है
+निर्धारित करता है कि रिंग में घड़ी की दिशा में लपेट है या नहीं
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` अगर दक्षिणावर्त; अन्यथा`false`.
+`true` यदि घड़ी की दिशा में है; अन्यथा `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ILinearRing](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../ilinearring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

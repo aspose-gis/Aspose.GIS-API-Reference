@@ -1,24 +1,24 @@
 ---
-title: GeoJsonOptions.AutoId
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonOptions संपत्त. आईड स्वत जनरेट करें
+title: "GeoJsonOptions.AutoId"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonOptions प्रॉपर्टी। आईडीज़ को स्वचालित रूप से उत्पन्न करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.geojson/geojsonoptions/autoid/
 ---
 ## GeoJsonOptions.AutoId property
 
-आईडी स्वतः जनरेट करें
+आईडीज़ को स्वचालित रूप से उत्पन्न करें
 
 ```csharp
 public AutoIds AutoId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [GeoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

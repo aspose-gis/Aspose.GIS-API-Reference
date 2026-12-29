@@ -1,14 +1,14 @@
 ---
-title: Feature.GetValueOrDefault
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. कस वशेषत क मन प्रप्त करत है यDefaultValue यद मन सेट नहं है यव्यर्थ .
+title: "Feature.GetValueOrDefault"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। एट्रीब्यूट का मान प्राप्त करता है या यदि मान अनसेट या null है तो DefaultValue देता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/feature/getvalueordefault/
 ---
 ## GetValueOrDefault&lt;T&gt;(string) {#getvalueordefault_1}
 
-किसी विशेषता का मान प्राप्त करता है, या[`DefaultValue`](../../featureattribute/defaultvalue/) यदि मान सेट नहीं है या`व्यर्थ` .
+एट्रीब्यूट का मान प्राप्त करता है, या यदि मान अनसेट या `null` है तो [`DefaultValue`](../../featureattribute/defaultvalue/) देता है।
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName)
@@ -16,75 +16,75 @@ public T GetValueOrDefault<T>(string attributeName)
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| T | मूल्य के लिए वांछित प्रकार। |
+| T | मान के लिए इच्छित प्रकार। |
 | attributeName | विशेषता का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विशेषता का मूल्य।
+एट्रीब्यूट का मान।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस विशेषता के लिए इस विशेषता का मान निर्धारित नहीं है। |
-| InvalidCastException | अनुरोधित प्रकार लागू नहीं होता हैIConvertible. |
-| InvalidCastException | गुण का मान है`null`, लेकिन अनुरोधित प्रकार एक मान प्रकार है। |
-| FormatException | रूपांतरण विफल हुआ क्योंकि मान गलत प्रारूप में है। |
-| OverflowException | अतिप्रवाह के कारण रूपांतरण विफल रहा। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस फ़ीचर के लिए इस एट्रिब्यूट का मान सेट नहीं है। |
+| InvalidCastException | अनुरोधित प्रकार IConvertible को लागू नहीं करता है। |
+| InvalidCastException | एट्रिब्यूट का मान `null` है, लेकिन अनुरोधित प्रकार एक वैल्यू टाइप है। |
+| FormatException | रूपांतरण विफल रहा क्योंकि मान गलत प्रारूप में है। |
+| OverflowException | ओवरफ़्लो के कारण रूपांतरण विफल रहा। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि मूल्य को सामान्य प्रकार के पैरामीटर में अनुरोधित प्रकार में स्वचालित रूप से परिवर्तित करती है।
+यह मेथड मान को स्वचालित रूप से जेनेरिक टाइप पैरामीटर में अनुरोधित प्रकार में बदलता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault(string, object) {#getvalueordefault}
 
-किसी विशेषता का मान प्राप्त करता है, या[`DefaultValue`](../../featureattribute/defaultvalue/) यदि मान सेट नहीं है या`व्यर्थ` .
+एट्रीब्यूट का मान प्राप्त करता है, या यदि मान अनसेट या `null` है तो [`DefaultValue`](../../featureattribute/defaultvalue/) देता है।
 
 ```csharp
 public object GetValueOrDefault(string attributeName, object defaultValue = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | attributeName | String | विशेषता का नाम। |
-| defaultValue | Object | यदि विशेषता मान अनुपलब्ध है, तो लौटाया जाने वाला मान. डिफ़ॉल्ट मान है`null` . |
+| defaultValue | Object | यदि एट्रीब्यूट मान अनुपलब्ध है तो लौटाने के लिए मान। डिफ़ॉल्ट मान `null` है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विशेषता का मूल्य।
+एट्रीब्यूट का मान।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस विशेषता के लिए इस विशेषता का मान निर्धारित नहीं है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस फ़ीचर के लिए इस एट्रिब्यूट का मान सेट नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault&lt;T&gt;(string, object) {#getvalueordefault_2}
 
-किसी विशेषता का मान प्राप्त करता है, या[`DefaultValue`](../../featureattribute/defaultvalue/) यदि मान सेट नहीं है या`व्यर्थ` .
+एट्रीब्यूट का मान प्राप्त करता है, या यदि मान अनसेट या `null` है तो [`DefaultValue`](../../featureattribute/defaultvalue/) देता है।
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName, object defaultValue)
@@ -92,35 +92,35 @@ public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| T | मूल्य के लिए वांछित प्रकार। |
+| T | मान के लिए इच्छित प्रकार। |
 | attributeName | विशेषता का नाम। |
-| defaultValue | यदि विशेषता मान अनुपलब्ध है, तो लौटाया जाने वाला मान. |
+| defaultValue | यदि एट्रीब्यूट मान अनुपलब्ध है तो लौटाने के लिए मान। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विशेषता का मूल्य।
+एट्रीब्यूट का मान।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस विशेषता के लिए इस विशेषता का मान निर्धारित नहीं है। |
-| InvalidCastException | अनुरोधित प्रकार लागू नहीं होता हैIConvertible. |
-| InvalidCastException | गुण का मान है`null`, लेकिन अनुरोधित प्रकार एक मान प्रकार है। |
-| FormatException | रूपांतरण विफल हुआ क्योंकि मान गलत प्रारूप में है। |
-| OverflowException | अतिप्रवाह के कारण रूपांतरण विफल रहा। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस फ़ीचर के लिए इस एट्रिब्यूट का मान सेट नहीं है। |
+| InvalidCastException | अनुरोधित प्रकार IConvertible को लागू नहीं करता है। |
+| InvalidCastException | एट्रिब्यूट का मान `null` है, लेकिन अनुरोधित प्रकार एक वैल्यू टाइप है। |
+| FormatException | रूपांतरण विफल रहा क्योंकि मान गलत प्रारूप में है। |
+| OverflowException | ओवरफ़्लो के कारण रूपांतरण विफल रहा। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि मूल्य को सामान्य प्रकार के पैरामीटर में अनुरोधित प्रकार में स्वचालित रूप से परिवर्तित करती है।
+यह मेथड मान को स्वचालित रूप से जेनेरिक टाइप पैरामीटर में अनुरोधित प्रकार में बदलता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

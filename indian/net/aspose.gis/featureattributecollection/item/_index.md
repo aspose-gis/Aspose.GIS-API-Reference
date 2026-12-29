@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttributeCollection संपत्त. ह जत है य सेट करत हैFeatureAttribute नर्दष्ट सूचकंक पर
+title: "FeatureAttributeCollection.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttributeCollection प्रॉपर्टी। निर्दिष्ट सूचकांक पर FeatureAttribute को प्राप्त या सेट करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-हो जाता है या सेट करता है[`FeatureAttribute`](../../featureattribute/) निर्दिष्ट सूचकांक पर।
+निर्दिष्ट अनुक्रमांक पर [`FeatureAttribute`](../../featureattribute/) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
@@ -16,31 +16,31 @@ public FeatureAttribute this[int index] { get; set; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | प्राप्त करने या सेट करने के लिए विशेषता का शून्य-आधारित सूचकांक। |
+| index | प्राप्त करने या सेट करने के लिए विशेषता का शून्य-आधारित अनुक्रमांक। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-निर्दिष्ट सूचकांक पर विशेषता।
+निर्दिष्ट अनुक्रमांक पर विशेषता।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
-| InvalidOperationException | लॉक किए गए संग्रह को संशोधित करने का प्रयास करें। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
+| InvalidOperationException | एक लॉक की गई संग्रह को संशोधित करने का प्रयास। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-हो जाता है या सेट करता है[`FeatureAttribute`](../../featureattribute/) निर्दिष्ट नाम के साथ.
+निर्दिष्ट नाम के साथ [`FeatureAttribute`](../../featureattribute/) को प्राप्त करता है या सेट करता है।
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
@@ -48,23 +48,23 @@ public FeatureAttribute this[string name] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| name | गुण का नाम। |
+| नाम | विशेषताओं का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-निर्दिष्ट नाम वाली विशेषता, या`null` अगर यह नहीं मिला।
+निर्दिष्ट नाम वाली विशेषता, या यदि नहीं मिली तो `null`।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
+| ArgumentNullException | विशेषता का नाम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* नाम स्थान [Aspose.Gis](../../featureattributecollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

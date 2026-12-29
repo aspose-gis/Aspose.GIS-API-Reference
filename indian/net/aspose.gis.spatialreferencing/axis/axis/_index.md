@@ -1,29 +1,29 @@
 ---
-title: Axis.Axis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Axis नर्मत. नय उदहरण बनत है
+title: "Axis.Axis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Axis कन्स्ट्रक्टर। नया इंस्टेंस बनाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/axis/axis/
 ---
 ## Axis constructor
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public Axis(string name, AxisDirection direction)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | अक्ष का नाम। |
-| direction | AxisDirection | अक्ष की दिशा। |
+| नाम | String | अक्ष का नाम। |
+| दिशा | AxisDirection | अक्ष की दिशा। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../axis/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,37 +1,37 @@
 ---
-title: RasterMapLayer.RasterMapLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterMapLayer नर्मत. नय उदहरण बनत है
+title: "RasterMapLayer.RasterMapLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterMapLayer कंस्ट्रक्टर। नया इंस्टेंस बनाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering/rastermaplayer/rastermaplayer/
 ---
 ## RasterMapLayer constructor
 
-नया उदाहरण बनाता है।
+नया इंस्टेंस बनाता है।
 
 ```csharp
 public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | RasterLayer | रेखापुंज परत। |
-| colorizer | RasterColorizer | परत को रेंडर करने के लिए उपयोग किया जाने वाला सिंबलाइज़र। अगर`null`, डिफ़ॉल्ट कलराइज़र का उपयोग किया जाएगा। |
-| keepOpen | Boolean | `true` के बाद परत को खुला छोड़ने के लिए[`VectorMapLayer`](../../vectormaplayer/) वस्तु का निपटान किया जाता है; अन्यथा,`false` . |
+| लेयर | RasterLayer | रास्टर लेयर। |
+| colorizer | RasterColorizer | लेयर को रेंडर करने के लिए उपयोग करने वाला Symbolizer। यदि `null` है, तो डिफ़ॉल्ट colorizer उपयोग किया जाएगा। |
+| keepOpen | Boolean | `true` लेयर को खुला रखने के लिए जब [`VectorMapLayer`](../../vectormaplayer/) ऑब्जेक्ट डिस्पोज़ हो जाए; अन्यथा, `false`। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../rastermaplayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.Text
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlBalloonStyle संपत्त. गुब्बरे में प्रदर्शत पठ नर्दष्ट करत है डफ़ल्ट मन हैnull .
+title: "KmlBalloonStyle.Text"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlBalloonStyle प्रॉपर्टी। बैलून में प्रदर्शित टेक्स्ट को निर्दिष्ट करता है। डिफ़ॉल्ट मान null है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.kml.styles/kmlballoonstyle/text/
 ---
 ## KmlBalloonStyle.Text property
 
-गुब्बारे में प्रदर्शित पाठ निर्दिष्ट करता है। डिफ़ॉल्ट मान है`null` .
+बैलून में प्रदर्शित होने वाला टेक्स्ट निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` है।
 
 ```csharp
 public string Text { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlBalloonStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

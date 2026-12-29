@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling संपत्त. पठ क रंग नर्धरत करत है
+title: "SimpleLabeling.FontColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling प्रॉपर्टी। टेक्स्ट का रंग निर्धारित करती है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/fontcolor/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/fontcolor/
 public Color FontColor { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

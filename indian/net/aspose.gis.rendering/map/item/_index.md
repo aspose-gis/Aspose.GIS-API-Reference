@@ -1,14 +1,14 @@
 ---
-title: Map.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map संपत्त. नर्दष्ट सूचकंक पर परत प्रप्त करत है
+title: "Map.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map प्रॉपर्टी। निर्दिष्ट इंडेक्स पर लेयर प्राप्त करता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.rendering/map/item/
 ---
 ## Map indexer
 
-निर्दिष्ट सूचकांक पर परत प्राप्त करता है।
+निर्दिष्ट इंडेक्स पर लेयर प्राप्त करता है।
 
 ```csharp
 public MapLayer this[int index] { get; }
@@ -16,23 +16,23 @@ public MapLayer this[int index] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | प्राप्त करने के लिए परत का सूचकांक। |
+| index | प्राप्त करने के लिए लेयर का इंडेक्स। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-निर्दिष्ट सूचकांक पर परत।
+निर्दिष्ट इंडेक्स पर लेयर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

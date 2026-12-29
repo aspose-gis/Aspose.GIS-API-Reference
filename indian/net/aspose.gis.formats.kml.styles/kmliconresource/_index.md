@@ -1,14 +1,14 @@
 ---
-title: Class KmlIconResource
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource कक्ष. एक आइकन संसधन स्थन नर्दष्ट करत है
+title: "क्लास KmlIconResource"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconResource क्लास। एक आइकन रिसोर्स लोकेशन को निर्दिष्ट करता है"
 type: docs
-weight: 480
+weight: 2120
 url: /hi/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
 
-एक आइकन संसाधन स्थान निर्दिष्ट करता है
+एक आइकन रिसोर्स लोकेशन निर्दिष्ट करता है।
 
 ```csharp
 public class KmlIconResource
@@ -24,11 +24,11 @@ public class KmlIconResource
 
 | नाम | विवरण |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | URL के रूप में संसाधन स्थान निर्दिष्ट करता है. डिफ़ॉल्ट मान है`null` मतलब href कोई नहीं है. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | रिसोर्स लोकेशन को URL के रूप में निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` का अर्थ है href नहीं है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

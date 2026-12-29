@@ -1,7 +1,7 @@
 ---
-title: LineString.ToEditable
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: LineString तरक. इस ज्यमत क एक संपदन यग्य प्रत प्रप्त करत है
+title: "LineString.ToEditable"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "LineString मेथड। इस ज्यामिति की संपादन योग्य प्रति प्राप्त करता है"
 type: docs
 weight: 180
 url: /hi/net/aspose.gis.geometries/linestring/toeditable/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.geometries/linestring/toeditable/
 public LineString ToEditable()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LineString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../linestring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

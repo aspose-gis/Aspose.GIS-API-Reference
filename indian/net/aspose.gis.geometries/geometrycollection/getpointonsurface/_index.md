@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.GetPointOnSurface
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection तरक. एक बंदु ढूँढत है ज इस संग्रह में कस एक सतह पर हने क गरंट है
+title: "GeometryCollection.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection मेथड। इस संग्रह की सतहों में से किसी एक पर स्थित होने की गारंटी वाला बिंदु खोजता है।"
 type: docs
 weight: 170
 url: /hi/net/aspose.gis.geometries/geometrycollection/getpointonsurface/
 ---
 ## GeometryCollection.GetPointOnSurface method
 
-एक बिंदु ढूँढता है जो इस संग्रह में किसी एक सतह पर होने की गारंटी है।
+एक बिंदु खोजता है जो इस संग्रह की सतहों में से किसी एक पर होने की गारंटी देता है।
 
 ```csharp
 public IPoint GetPointOnSurface()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सतहों में से एक पर एक बिंदु। एक खाली बिंदु अगर इस संग्रह में सतहें नहीं हैं या सभी सतहें खाली हैं.
+सतहों में से एक पर बिंदु। यदि इस संग्रह में कोई सतह नहीं है या सभी सतहें खाली हैं तो एक खाली बिंदु।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: CircularString.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString तरक. इस उदहरण क क्लन करत है
+title: "CircularString.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString मेथड। इस इंस्टेंस को क्लोन करता है"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis.geometries/circularstring/clone/
 ---
 ## CircularString.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का क्लोन
+इस इंस्टेंस की क्लोन
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../../geometry/)
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

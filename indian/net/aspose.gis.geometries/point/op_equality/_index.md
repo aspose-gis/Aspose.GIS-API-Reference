@@ -1,32 +1,32 @@
 ---
-title: Point.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Point तरक. ऑपरेटर लगू करत है .
+title: "Point.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Point मेथड. ऑपरेटर को लागू करता है"
 type: docs
 weight: 160
 url: /hi/net/aspose.gis.geometries/point/op_equality/
 ---
 ## Point Equality operator
 
-ऑपरेटर लागू करता है ==.
+ऑपरेटर == को लागू करता है।
 
 ```csharp
 public static bool operator ==(Point a, Point b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | Point | ए उदाहरण। |
-| b | Point | बी उदाहरण। |
+| a | Point | A इंस्टेंस। |
+| b | Point | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Point](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../point/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

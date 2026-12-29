@@ -1,23 +1,23 @@
 ---
-title: Curve.IsClosed
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Curve संपत्त. एक वक्र बंद है य नहं यह इंगत करने वल मन प्रप्त करत है एक वक्र बंद ह जत है यद इसक प्ररंभ बंदु इसके अंत बंदु के बरबर है
+title: "Curve.IsClosed"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Curve प्रॉपर्टी। एक मान प्राप्त करता है जो दर्शाता है कि वक्र बंद है या नहीं। वक्र तब बंद होता है जब उसका प्रारंभ बिंदु अंत बिंदु के बराबर हो।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geometries/curve/isclosed/
 ---
 ## Curve.IsClosed property
 
-एक वक्र बंद है या नहीं यह इंगित करने वाला मान प्राप्त करता है। एक वक्र बंद हो जाता है यदि इसका प्रारंभ बिंदु इसके अंत बिंदु के बराबर है।
+वक्र बंद है या नहीं यह दर्शाने वाला मान प्राप्त करता है। वक्र तब बंद होता है जब उसका प्रारंभ बिंदु अंत बिंदु के बराबर हो।
 
 ```csharp
 public bool IsClosed { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Curve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

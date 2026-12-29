@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.VerticalAnchorPoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterImageMarker संपत्त. नर्दष्ट करत है क मर्कर आकर क कन स पक्ष बंदु स्थन के सथ लंबवत रूप से संरेखत हग
+title: "RasterImageMarker.VerticalAnchorPoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterImageMarker प्रॉपर्टी। यह निर्दिष्ट करता है कि मार्कर आकार का कौन सा पक्ष बिंदु स्थान के साथ लंबवत रूप से संरेखित होगा।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/
@@ -14,11 +14,11 @@ url: /hi/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpo
 public VerticalAnchor VerticalAnchorPoint { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Extent.YMax
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent संपत्त. वई समन्वय क अधकतम मूल्य
+title: "Extent.YMax"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent प्रॉपर्टी। Y निर्देशांक का अधिकतम मान।"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis/extent/ymax/
 ---
 ## Extent.YMax property
 
-वाई समन्वय का अधिकतम मूल्य।
+Y निर्देशांक का अधिकतम मान।
 
 ```csharp
 public double YMax { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.GeoTools.MapBuilder
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools नेमस्पेस में वे वर्ग शमल हैं ज भू उपकरणं क प्रतनधत्व करते हैं
+title: "Aspose.Gis.GeoTools.MapBuilder"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools नेमस्पेस में क्लासेस होते हैं जो जियो टूल्स को दर्शाते हैं।"
 type: docs
-weight: 240
+weight: 520
 url: /hi/net/aspose.gis.geotools.mapbuilder/
 ---
-`Aspose.Gis.GeoTools` नेमस्पेस में वे वर्ग शामिल हैं जो भू उपकरणों का प्रतिनिधित्व करते हैं।
+`Aspose.Gis.GeoTools` नेमस्पेस जियो टूल्स को दर्शाने वाली क्लासेस शामिल करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | सतह या क्षेत्र पर उपज ज्यामिति से विकल्प। |
-| [MapLayersGenerator](./maplayersgenerator/) | मानचित्र परतें जनरेटर |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | सतह या क्षेत्र पर ज्यामितियों को उत्पन्न करने के विकल्प। |
+| [MapLayersGenerator](./maplayersgenerator/) | मानचित्र लेयर जेनरेटर |
 
 

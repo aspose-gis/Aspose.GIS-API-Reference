@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystem.AsGeographic
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicSpatialReferenceSystem संपत्त. इसे लटत है.
+title: "GeographicSpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicSpatialReferenceSystem प्रॉपर्टी। इसे लौटाता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/
 ---
 ## GeographicSpatialReferenceSystem.AsGeographic property
 
-इसे लौटाता है.
+इसको लौटाता है।
 
 ```csharp
 public GeographicSpatialReferenceSystem AsGeographic { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

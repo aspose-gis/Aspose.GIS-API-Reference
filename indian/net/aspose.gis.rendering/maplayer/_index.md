@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.MapLayer कक्ष. एमैपलेयर अंदर क परतं के लए एक आधर वर्ग हैMap.
+title: "क्लास MapLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.MapLayer क्लास। एक MapLayer मानचित्र के अंदर लेयर्स के लिए बेस क्लास है।"
 type: docs
-weight: 1730
+weight: 4180
 url: /hi/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-ए`मैपलेयर` अंदर की परतों के लिए एक आधार वर्ग है[`Map`](../map/).
+`MapLayer` एक बेस क्लास है लेयर्स के लिए जो [`Map`](../map/) के अंदर हैं।
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -18,17 +18,17 @@ public abstract class MapLayer : IDisposable
 
 | नाम | विवरण |
 | --- | --- |
-| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | परत की अपारदर्शिता. |
+| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | लेयर की अपारदर्शिता। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | संसाधनों का निपटान करता है। |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | संसाधनों को मुक्त करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Formats.InMemory
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.InMemoryLayerनेमस्पेस InMemoryLayer. के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Formats.InMemory"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.InMemoryLayer नेमस्पेस InMemoryLayer के साथ काम करने के लिए क्लासेस प्रदान करता है"
 type: docs
-weight: 110
+weight: 330
 url: /hi/net/aspose.gis.formats.inmemory/
 ---
-`Aspose.Gis.Formats.InMemoryLayer`नेमस्पेस InMemoryLayer. के साथ काम करने के लिए कक्षाएं प्रदान करता है
+`Aspose.Gis.Formats.InMemoryLayer` नामस्थान InMemoryLayer के साथ काम करने के लिए क्लासेज़ प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
 | [InMemoryDriver](./inmemorydriver/) | मेमोरी में डेटा के साथ काम करने के लिए एक ड्राइवर। |
 

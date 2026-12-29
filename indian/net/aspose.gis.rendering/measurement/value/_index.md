@@ -1,23 +1,23 @@
 ---
-title: Measurement.Value
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement संपत्त. एक संख्य ज मप क लंबई क इंगत करत है
+title: "Measurement.Value"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement प्रॉपर्टी। एक संख्या जो माप की लंबाई दर्शाती है"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.rendering/measurement/value/
 ---
 ## Measurement.Value property
 
-एक संख्या जो माप की लंबाई को इंगित करती है।
+एक संख्या जो मापन की लंबाई को दर्शाती है।
 
 ```csharp
 public double Value { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

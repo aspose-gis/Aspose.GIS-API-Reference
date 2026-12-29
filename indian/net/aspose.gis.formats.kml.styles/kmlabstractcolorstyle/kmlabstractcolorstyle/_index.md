@@ -1,7 +1,7 @@
 ---
-title: KmlAbstractColorStyle.KmlAbstractColorStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlAbstractColorStyle नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "KmlAbstractColorStyle.KmlAbstractColorStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlAbstractColorStyle कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/kmlabstractcolorstyle/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/kmlabstractcolo
 public KmlAbstractColorStyle()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlAbstractColorStyle](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

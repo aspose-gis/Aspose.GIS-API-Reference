@@ -1,24 +1,24 @@
 ---
-title: MultiCurve.Dimension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiCurve संपत्त. इसक समयक आयम प्रप्त करत हैGeometry .
+title: "MultiCurve.Dimension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiCurve प्रॉपर्टी। इस ज्यामिति का टोपोलॉजिकल आयाम प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/multicurve/dimension/
 ---
 ## MultiCurve.Dimension property
 
-इसका सामयिक आयाम प्राप्त करता है[`Geometry`](../../geometry/) .
+इस [`Geometry`](../../geometry/) की टोपोलॉजिकल डाइमेंशन प्राप्त करता है।
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multicurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

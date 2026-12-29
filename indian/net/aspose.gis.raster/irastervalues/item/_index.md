@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IRasterValues संपत्त. के रूप में बैंड मन प्रप्त करत हैdouble टइप.
+title: "IRasterValues.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IRasterValues प्रॉपर्टी। बैंड मान को डबल प्रकार में प्राप्त करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-के रूप में बैंड मान प्राप्त करता है`double` टाइप.
+`double` प्रकार के रूप में बैंड मान प्राप्त करता है।
 
 ```csharp
 public double this[int bandIndex] { get; }
@@ -16,20 +16,20 @@ public double this[int bandIndex] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| bandIndex | बैंड का सूचकांक। नंबरिंग 0 से शुरू होती है। |
+| bandIndex | बैंड का सूचकांक। क्रमांकन 0 से शुरू होता है। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 परिवर्तित मान।
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि बैंड प्रकार हैRawBits उपयोग करने पर विचार करें[`AsRawBits`](../asrawbits/) विधि अपवादों से बचने के लिए.
+यदि बैंड प्रकार RawBits है, तो अपवादों से बचने के लिए [`AsRawBits`](../asrawbits/) मेथड का उपयोग करने पर विचार करें।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IRasterValues](../)
-* नाम स्थान [Aspose.Gis.Raster](../../irastervalues/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

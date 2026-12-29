@@ -1,60 +1,60 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MarkerCluster नर्मत. क एक नय उदहरण प्ररंभ करत हैMarkerCluster वर्ग.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MarkerCluster कंस्ट्रक्टर। MarkerCluster क्लास का नया इंस्टेंस प्रारंभ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`MarkerCluster`](../) वर्ग.
+[`MarkerCluster`](../) क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public MarkerCluster(Measurement distance)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| distance | Measurement | उस दूरी को निर्दिष्ट करता है जो निकटतम बिंदु एकत्र करता है। |
+| distance | माप | निकटतम बिंदुओं को एकत्र करने वाली दूरी को निर्दिष्ट करता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | तर्क शून्य से कम या उसके बराबर है। |
+| ArgumentOutOfRangeException | आर्ग्यूमेंट शून्य से कम या बराबर है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`MarkerCluster`](../) वर्ग.
+[`MarkerCluster`](../) क्लास का नया इंस्टेंस प्रारंभ करता है।
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | MarkerCluster | अन्य[`MarkerCluster`](../) से डेटा कॉपी करने के लिए। |
+| other | MarkerCluster | डेटा कॉपी करने के लिए अन्य [`MarkerCluster`](../)। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MarkerCluster](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: Geometry.RoundM
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. रउंड एम भन्नत्मक अंकं क एक नर्दष्ट संख्य के लए समन्वय करत है
+title: "Geometry.RoundM"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry मेथड। M निर्देशांक को निर्दिष्ट संख्या के दशमलव अंकों तक गोल करता है।"
 type: docs
 weight: 320
 url: /hi/net/aspose.gis.geometries/geometry/roundm/
 ---
 ## Geometry.RoundM method
 
-राउंड एम भिन्नात्मक अंकों की एक निर्दिष्ट संख्या के लिए समन्वय करता है।
+M निर्देशांक को निर्दिष्ट दशमलव अंकों की संख्या तक गोल करता है।
 
 ```csharp
 public void RoundM(int digits)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| digits | Int32 | भिन्नात्मक अंकों की संख्या। |
+| अंकों | Int32 | भिन्न अंकों की संख्या। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | *digits* 0 से कम या 15. से अधिक है |
+| ArgumentOutOfRangeException | *digits* 0 से कम या 15 से अधिक है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

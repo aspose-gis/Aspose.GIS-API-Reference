@@ -1,24 +1,24 @@
 ---
-title: MarkerLine.Marker
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MarkerLine संपत्त. लइन के सथ मर्कर प्रतक चन्ह नर्दष्ट करत है
+title: "MarkerLine.Marker"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MarkerLine प्रॉपर्टी। रेखा के साथ मार्कर सिंबलाइज़र को निर्दिष्ट करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering.symbolizers/markerline/marker/
 ---
 ## MarkerLine.Marker property
 
-लाइन के साथ मार्कर प्रतीक चिन्ह निर्दिष्ट करता है।
+लाइन के साथ मार्कर सिम्बोलाइज़र को निर्दिष्ट करता है।
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerLine](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

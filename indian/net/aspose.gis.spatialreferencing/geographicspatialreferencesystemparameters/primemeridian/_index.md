@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicSpatialReferenceSystemParameters संपत्त. इस SRS क प्रधन यम्यत्तर डफ़ल्ट हैGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicSpatialReferenceSystemParameters प्रॉपर्टी। इस SRS का Prime meridian। डिफ़ॉल्ट Greenwich है।"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-इस SRS की प्रधान याम्योत्तर। डिफ़ॉल्ट है[`Greenwich`](../../primemeridian/greenwich/) .
+इस SRS का प्राइम मेरिडियन। डिफ़ॉल्ट [`Greenwich`](../../primemeridian/greenwich/) है।
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CurvePolygon तरक. एक आंतरक रंग जड़त है
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CurvePolygon मेथड। एक आंतरिक रिंग जोड़ता है"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -14,22 +14,22 @@ url: /hi/net/aspose.gis.geometries/curvepolygon/addinteriorring/
 public void AddInteriorRing(ICurve ring)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| ring | ICurve | जोड़ने के लिए अंगूठी। |
+| रिंग | ICurve | जोड़ने के लिए रिंग। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) इस ज्यामिति की और[`SpatialReferenceSystem`](../spatialreferencesystem/) तर्क के दोनों not हैं`null` और एक दूसरे के बराबर नहीं हैं. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) इस ज्यामिति का और [`SpatialReferenceSystem`](../spatialreferencesystem/) तर्क का दोनों `null` नहीं हैं और एक दूसरे के बराबर नहीं हैं।` |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curvepolygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

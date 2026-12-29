@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.HasGeographicDatum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ProjectedSpatialReferenceSystem संपत्त. सह रटर्न देत है क्यंक अनुमनत SRS में हमेश प्रइम मेरडयन हत है
+title: "ProjectedSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedSpatialReferenceSystem प्रॉपर्टी। यह true लौटाता है क्योंकि प्रोजेक्टेड SRS हमेशा प्रमुख मध्याह्न रेखा रखते हैं।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/
 ---
 ## ProjectedSpatialReferenceSystem.HasGeographicDatum property
 
-सही रिटर्न देता है, क्योंकि अनुमानित SRS में हमेशा प्राइम मेरिडियन होता है।
+सही लौटाता है, क्योंकि प्रोजेक्टेड SRS हमेशा प्राइम मेरिडियन रखता है।
 
 ```csharp
 public bool HasGeographicDatum { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [ProjectedSpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

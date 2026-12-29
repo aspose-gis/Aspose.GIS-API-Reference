@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedSymbolizer संपत्त. नयमं क संख्य प्रप्त करत है
+title: "RuleBasedSymbolizer.Count"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedSymbolizer प्रॉपर्टी। नियमों की संख्या प्राप्त करता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
 public int Count { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 नियमों की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RuleBasedSymbolizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

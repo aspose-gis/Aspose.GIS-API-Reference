@@ -1,32 +1,32 @@
 ---
-title: PrecisionModel.op_Equality
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PrecisionModel तरक. ऑपरेटर लगू करत है .
+title: "PrecisionModel.op_Equality"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PrecisionModel मेथड। ऑपरेटर को लागू करता है"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis/precisionmodel/op_equality/
 ---
 ## PrecisionModel Equality operator
 
-ऑपरेटर लागू करता है ==.
+ऑपरेटर == को लागू करता है।
 
 ```csharp
 public static bool operator ==(PrecisionModel a, PrecisionModel b)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| a | PrecisionModel | ए उदाहरण। |
-| b | PrecisionModel | बी उदाहरण। |
+| a | PrecisionModel | A इंस्टेंस। |
+| b | PrecisionModel | B इंस्टेंस। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 ऑपरेटर का परिणाम।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PrecisionModel](../)
-* नाम स्थान [Aspose.Gis](../../precisionmodel/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

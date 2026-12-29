@@ -1,69 +1,69 @@
 ---
-title: SimpleLabeling.SimpleLabeling
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleLabeling नर्मत. क एक नय उदहरण प्ररंभ करत हैSimpleLabeling वर्ग.
+title: "SimpleLabeling.SimpleLabeling"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleLabeling कंस्ट्रक्टर। SimpleLabeling क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleLabeling`](../) वर्ग.
+[`SimpleLabeling`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SimpleLabeling()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(string) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleLabeling`](../) वर्ग.
+[`SimpleLabeling`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| labelAttribute | String | लेबल के स्रोत के रूप में उपयोग करने के लिए विशेषता नाम। |
+| labelAttribute | String | लेबल्स के स्रोत के रूप में उपयोग करने के लिए एट्रिब्यूट नाम। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`SimpleLabeling`](../) वर्ग.
+[`SimpleLabeling`](../) क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | SimpleLabeling | अन्य[`SimpleLabeling`](../) से डेटा कॉपी करने के लिए। |
+| other | SimpleLabeling | डेटा कॉपी करने के लिए अन्य [`SimpleLabeling`](../)। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleLabeling](../)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

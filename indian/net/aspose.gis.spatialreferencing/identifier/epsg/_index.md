@@ -1,31 +1,31 @@
 ---
-title: Identifier.Epsg
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Identifier तरक. नय पहचनकर्त बनत है ज कड के सथ ईपएसज पहचनकर्त क प्रतनधत्व करत हैepsgCode .
+title: "Identifier.Epsg"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Identifier मेथड। नया Identifier बनाता है जो epsgCode कोड के साथ EPSG पहचानकर्ता को दर्शाता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.spatialreferencing/identifier/epsg/
 ---
 ## Identifier.Epsg method
 
-नया पहचानकर्ता बनाता है जो कोड के साथ ईपीएसजी पहचानकर्ता का प्रतिनिधित्व करता है*epsgCode* .
+एक नया Identifier बनाता है जो कोड *epsgCode* के साथ EPSG पहचानकर्ता को दर्शाता है।
 
 ```csharp
 public static Identifier Epsg(int epsgCode)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| epsgCode | Int32 | ईपीएसजी कोड। |
+| epsgCode | Int32 | Epsg कोड। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-नया पहचानकर्ता[`AuthorityName`](../authorityname/) "ईपीएसजी" और[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode* . अगर*epsgCode* 0 से कम है - वापसी`null` ;
+नया पहचानकर्ता जिसमें [`AuthorityName`](../authorityname/) "EPSG" और [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode* है। यदि *epsgCode* 0 से कम है - `null` लौटाएँ;
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../identifier/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,51 @@
 ---
-title: Feature.GetValue
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. एक वशेषत क मन प्रप्त करत है
+title: "Feature.GetValue"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। एक विशेषता का मान प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis/feature/getvalue/
 ---
+## GetValue(string) {#getvalue}
+
+किसी गुण का मान प्राप्त करता है।
+
+```csharp
+public object GetValue(string attributeName)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| attributeName | String | विशेषता का नाम। |
+
+### रिटर्न वैल्यू
+
+एट्रीब्यूट का मान।
+
+### अपवाद
+
+| अपवाद | शर्त |
+| --- | --- |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस फ़ीचर के लिए इस एट्रिब्यूट का मान सेट नहीं है। |
+
+## टिप्पणियाँ
+
+यदि लेयर अपने फीचर्स को लेयर के लिए परिभाषित सभी विशेषताओं के मान रखने की आवश्यकता नहीं रखती है, तो जब कोई अनुपलब्ध मान अनुरोधित किया जाता है तो यह मेथड InvalidOperationException के साथ विफल हो सकता है। ऐसे लेयर्स के साथ काम करते समय, [`GetValueOrDefault`](../getvalueordefault/) का उपयोग करने पर विचार करें।
+
+### साथ ही देखें
+
+* class [Feature](../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
 ## GetValue&lt;T&gt;(string) {#getvalue_1}
 
-एक विशेषता का मान प्राप्त करता है।
+किसी गुण का मान प्राप्त करता है।
 
 ```csharp
 public T GetValue<T>(string attributeName)
@@ -16,71 +53,34 @@ public T GetValue<T>(string attributeName)
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| T | मूल्य के लिए वांछित प्रकार। |
+| T | मान के लिए इच्छित प्रकार। |
 | attributeName | विशेषता का नाम। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-विशेषता का मूल्य।
-
-### अपवाद
-
-| अपवाद | स्थिति |
-| --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस विशेषता के लिए इस विशेषता का मान निर्धारित नहीं है। |
-| InvalidCastException | अनुरोधित प्रकार लागू नहीं होता हैIConvertible. |
-| InvalidCastException | गुण का मान है`null`, लेकिन अनुरोधित प्रकार एक मान प्रकार है। |
-| FormatException | रूपांतरण विफल हुआ क्योंकि मान गलत प्रारूप में है। |
-| OverflowException | अतिप्रवाह के कारण रूपांतरण विफल रहा। |
-
-### टिप्पणियों
-
-यह विधि मूल्य को सामान्य प्रकार के पैरामीटर में अनुरोधित प्रकार में स्वचालित रूप से परिवर्तित करती है।  यदि परत के लिए परिभाषित सभी विशेषताओं के लिए मान रखने के लिए परत को इसकी विशेषताओं की आवश्यकता नहीं है, यह विधि विफल हो सकती हैInvalidOperationException जब एक लापता मूल्य का अनुरोध किया जाता है। ऐसी परतों के साथ काम करते समय, उपयोग करने पर विचार करें[`GetValueOrDefault`](../getvalueordefault/) .
-
-### यह सभी देखें
-
-* class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
-
----
-
-## GetValue(string) {#getvalue}
-
-एक विशेषता का मान प्राप्त करता है।
-
-```csharp
-public object GetValue(string attributeName)
-```
-
-| पैरामीटर | प्रकार | विवरण |
-| --- | --- | --- |
-| attributeName | String | विशेषता का नाम। |
-
-### प्रतिलाभ की मात्रा
-
-विशेषता का मूल्य।
+एट्रीब्यूट का मान।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस विशेषता के लिए इस विशेषता का मान निर्धारित नहीं है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस फ़ीचर के लिए इस एट्रिब्यूट का मान सेट नहीं है। |
+| InvalidCastException | अनुरोधित प्रकार IConvertible को लागू नहीं करता है। |
+| InvalidCastException | एट्रिब्यूट का मान `null` है, लेकिन अनुरोधित प्रकार एक वैल्यू टाइप है। |
+| FormatException | रूपांतरण विफल रहा क्योंकि मान गलत प्रारूप में है। |
+| OverflowException | ओवरफ़्लो के कारण रूपांतरण विफल रहा। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यदि परत के लिए परिभाषित सभी विशेषताओं के लिए मान रखने के लिए परत को इसकी विशेषताओं की आवश्यकता नहीं है, यह विधि विफल हो सकती हैInvalidOperationException जब एक लापता मूल्य का अनुरोध किया जाता है। ऐसी परतों के साथ काम करते समय, उपयोग करने पर विचार करें[`GetValueOrDefault`](../getvalueordefault/) .
+यह मेथड मान को स्वचालित रूप से जेनेरिक टाइप पैरामीटर में अनुरोधित प्रकार में परिवर्तित करता है। यदि लेयर अपने फीचर्स को लेयर के लिए परिभाषित सभी विशेषताओं के मान रखने की आवश्यकता नहीं रखती है, तो जब कोई अनुपलब्ध मान अनुरोधित किया जाता है तो यह मेथड InvalidOperationException के साथ विफल हो सकता है। ऐसे लेयर्स के साथ काम करते समय, [`GetValueOrDefault`](../getvalueordefault/) का उपयोग करने पर विचार करें।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

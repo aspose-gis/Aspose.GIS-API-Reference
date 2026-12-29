@@ -1,0 +1,21 @@
+---
+title: "ProjectedCrsEntry.AxisesOrientation"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ProjectedCrsEntry प्रॉपर्टी।"
+type: docs
+weight: 30
+url: /hi/net/aspose.gis.epsg/projectedcrsentry/axisesorientation/
+---
+## ProjectedCrsEntry.AxisesOrientation property
+
+```csharp
+public string AxisesOrientation { get; }
+```
+
+### साथ ही देखें
+
+* class [ProjectedCrsEntry](../)
+* namespace [Aspose.Gis.Epsg](../../projectedcrsentry/)
+* assembly [Aspose.GIS](../../../)
+
+

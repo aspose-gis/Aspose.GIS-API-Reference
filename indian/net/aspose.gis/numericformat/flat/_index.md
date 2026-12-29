@@ -1,41 +1,41 @@
 ---
-title: NumericFormat.Flat
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: NumericFormat तरक. बन कस वैज्ञनक अंकन के कस संख्य क नश्चतबंदु वले टेक्स्ट में बदलत है.
+title: "NumericFormat.Flat"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NumericFormat मेथड। संख्या को वैज्ञानिक नोटेशन के बिना फिक्स्डपॉइंट टेक्स्ट में बदलता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-बिना किसी वैज्ञानिक अंकन के किसी संख्या को निश्चित-बिंदु वाले टेक्स्ट में बदलता है.
+एक संख्या को वैज्ञानिक संकेतन के बिना स्थिर-बिंदु पाठ में परिवर्तित करता है।
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| significantDigits | Int32 | महत्वपूर्ण अंकों की संख्या। अधिकतम उपलब्ध परिशुद्धता "308" है |
+| significantDigits | Int32 | महत्वपूर्ण अंकों की संख्या। अधिकतम उपलब्ध प्रिसीजन "308" है |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-गोलाई परिशुद्धता विनिर्देशक।
+राउंडिंग प्रिसीजन स्पेसिफायर।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
 | ArgumentOutOfRangeException | महत्वपूर्ण अंकों की संख्या 0 से कम या 308 से अधिक है। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-आंतरिक रूप से कोड WKT के लिए संख्या स्ट्रिंग्स उत्पन्न कर रहा है:
+आंतरिक रूप से कोड WKT के लिए संख्या स्ट्रिंग्स उत्पन्न कर रहा है इस प्रकार: coordinate.ToString("0.##..", CultureInfo.InvariantCulture) निर्णय।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NumericFormat](../)
-* नाम स्थान [Aspose.Gis](../../numericformat/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

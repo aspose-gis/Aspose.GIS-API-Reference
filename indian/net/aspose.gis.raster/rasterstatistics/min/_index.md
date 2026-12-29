@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Min
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterStatistics संपत्त. गने गए सेल य पक्सेल मनं क न्यूनतम मन.
+title: "RasterStatistics.Min"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterStatistics प्रॉपर्टी। गिने गए सेल्स या पिक्सेल मानों का न्यूनतम मान।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.raster/rasterstatistics/min/
 ---
 ## RasterStatistics.Min property
 
-गिने गए सेल या पिक्सेल मानों का न्यूनतम मान.
+गिने गए कोशिकाओं या पिक्सेल मानों का न्यूनतम मान।
 
 ```csharp
 public double? Min { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterStatistics](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterstatistics/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

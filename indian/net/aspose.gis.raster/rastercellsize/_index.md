@@ -1,14 +1,14 @@
 ---
-title: Class RasterCellSize
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Raster.RasterCellSize कक्ष. मनचत्र पर रेखपुंज सेल के आकर पैमने और घुमव क वर्णन करत है
+title: "क्लास RasterCellSize"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Raster.RasterCellSize क्लास। मानचित्र पर रास्टर सेल के आकार स्केल और घूर्णन का वर्णन करता है"
 type: docs
-weight: 1370
+weight: 3810
 url: /hi/net/aspose.gis.raster/rastercellsize/
 ---
 ## RasterCellSize class
 
-मानचित्र पर रेखापुंज सेल के आकार, पैमाने और घुमाव का वर्णन करता है।
+मानचित्र पर रास्टर सेल के आकार, स्केल और घूर्णन का वर्णन करता है।
 
 ```csharp
 public class RasterCellSize : IRasterCellSize
@@ -18,29 +18,29 @@ public class RasterCellSize : IRasterCellSize
 
 | नाम | विवरण |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [RasterCellSize](rastercellsize/)() | `RasterCellSize` का एक उदाहरण बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | पिक्सेल ऊंचाई की गणना करें। |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | पिक्सेल चौड़ाई (एक्स-स्केल) के एक्स-घटक को प्राप्त या सेट करता है। |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | पिक्सेल ऊंचाई (वाई-स्केल) के वाई-घटक को प्राप्त या सेट करता है, आमतौर पर नकारात्मक। |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | पिक्सेल ऊंचाई (एक्स-तिरछा) के एक्स-घटक को प्राप्त या सेट करता है। |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | पिक्सेल चौड़ाई (y-तिरछा) के y-घटक को प्राप्त या सेट करता है। |
-| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | पिक्सेल चौड़ाई की गणना करें। |
+| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | पिक्सेल की ऊँचाई की गणना करें। |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | पिक्सेल चौड़ाई (x-स्केल) का x-घटक प्राप्त करता है या सेट करता है। |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | पिक्सेल ऊँचाई (y-स्केल), आमतौर पर नकारात्मक, का y-घटक प्राप्त करता है या सेट करता है। |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | पिक्सेल ऊँचाई (x-skew) का x-घटक प्राप्त करता है या सेट करता है। |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | पिक्सेल चौड़ाई (y-skew) का y-घटक प्राप्त करता है या सेट करता है। |
+| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | पिक्सेल की चौड़ाई की गणना करें। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IRasterCellSize](../irastercellsize/)
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

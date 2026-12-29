@@ -1,24 +1,24 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Projection संपत्त. इकई जसक उपयग कणय मपदंडं के लए कय जत है
+title: "Projection.AngularParametersUnit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Projection प्रॉपर्टी। कोणीय पैरामीटरों के लिए उपयोग की जाने वाली इकाई"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
 ---
 ## Projection.AngularParametersUnit property
 
-इकाई जिसका उपयोग कोणीय मापदंडों के लिए किया जाता है।
+कोणीय पैरामीटरों के लिए उपयोग की जाने वाली इकाई।
 
 ```csharp
 public Unit AngularParametersUnit { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../projection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

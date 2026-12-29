@@ -1,14 +1,14 @@
 ---
-title: Class Renderers
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Renderers कक्ष. सभ समर्थत प्ररूपं के लए रेंडरर्स
+title: "क्लास Renderers"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Renderers क्लास। सभी समर्थित फ़ॉर्मेट्स के लिए रेंडरर।"
 type: docs
-weight: 1780
+weight: 4230
 url: /hi/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
 
-सभी समर्थित प्रारूपों के लिए रेंडरर्स।
+सभी समर्थित फ़ॉर्मेट्स के लिए रेंडरर्स।
 
 ```csharp
 public static class Renderers
@@ -18,14 +18,14 @@ public static class Renderers
 
 | नाम | विवरण |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | एक रेंडरर जो बीएमपी प्रारूप में प्रस्तुत करता है। |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | एक रेंडरर जो JPEG फॉर्मेट में रेंडर करता है। |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | एक रेंडरर जो पीएनजी प्रारूप में प्रस्तुत करता है। |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | एक रेंडरर जो एसवीजी प्रारूप में प्रस्तुत करता है। |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | एक रेंडरर जो BMP फ़ॉर्मेट में रेंडर करता है। |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | एक रेंडरर जो JPEG फ़ॉर्मेट में रेंडर करता है। |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | एक रेंडरर जो PNG फ़ॉर्मेट में रेंडर करता है। |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | एक रेंडरर जो SVG फ़ॉर्मेट में रेंडर करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

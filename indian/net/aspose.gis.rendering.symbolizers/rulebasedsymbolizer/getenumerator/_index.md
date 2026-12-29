@@ -1,28 +1,28 @@
 ---
-title: RuleBasedSymbolizer.GetEnumerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RuleBasedSymbolizer तरक. एक एन्यूमरेटर लटत है ज नयमं के मध्यम से पुनरवृत करत है
+title: "RuleBasedSymbolizer.GetEnumerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RuleBasedSymbolizer मेथड। नियमों के माध्यम से इटररेट करने वाला एनेमरेटर लौटाता है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/
 ---
 ## RuleBasedSymbolizer.GetEnumerator method
 
-एक एन्यूमरेटर लौटाता है जो नियमों के माध्यम से पुनरावृति करता है।
+एक इटरेटर लौटाता है जो नियमों के माध्यम से क्रमिक रूप से चलता है।
 
 ```csharp
 public IEnumerator<Rule> GetEnumerator()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक प्रगणक जिसका उपयोग नियमों के माध्यम से पुनरावृति करने के लिए किया जा सकता है।
+एक इटरेटर जिसे नियमों के माध्यम से इटरिट करने के लिए उपयोग किया जा सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

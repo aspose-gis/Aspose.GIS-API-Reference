@@ -1,23 +1,23 @@
 ---
-title: KmlOptions.KmlOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlOptions नर्मत. नय उदहरण बनएं
+title: "KmlOptions.KmlOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlOptions कन्स्ट्रक्टर। नया उदाहरण बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.kml/kmloptions/kmloptions/
 ---
 ## KmlOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public KmlOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

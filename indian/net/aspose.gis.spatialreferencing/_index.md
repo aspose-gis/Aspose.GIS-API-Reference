@@ -1,49 +1,49 @@
 ---
-title: Aspose.Gis.SpatialReferencing
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing नेमस्पेस स्थनक संदर्भं समन्वय संदर्भ प्रणलयं के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.SpatialReferencing"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing नेमस्पेस स्पेशियल रेफ़रेंसेज़ कोऑर्डिनेट रेफ़रेंस सिस्टम्स के साथ काम करने के लिए क्लासेस प्रदान करता है।"
 type: docs
-weight: 370
+weight: 750
 url: /hi/net/aspose.gis.spatialreferencing/
 ---
-`Aspose.Gis.SpatialReferencing` नेमस्पेस स्थानिक संदर्भों (समन्वय संदर्भ प्रणालियों) के साथ काम करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.SpatialReferencing` नेमस्पेस स्पैशियल रेफ़रेंसेज़ (कोऑर्डिनेट रेफ़रेंस सिस्टम) के साथ काम करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [Axis](./axis/) | एक अक्ष SRS. के एक आयाम का वर्णन करता है |
-| [BursaWolfParameters](./bursawolfparameters/) | क्लास जिसमें बर्सा-वुल्फ फॉर्मूला के पैरामीटर शामिल हैं जो किसी अन्य डेटाम में बदलने के लिए हैं। |
-| [CompoundSpatialReferenceSystem](./compoundspatialreferencesystem/) | यौगिक एसआरएस दो अंतर्निहित एसआरएस को जोड़ता है, जिनमें से कोई भी मिश्रित नहीं हो सकता है। |
-| [Ellipsoid](./ellipsoid/) | दीर्घवृत्ताभ एक दीर्घवृत्ताभ का प्रतिनिधित्व करता है, जो पृथ्वी के सन्निकट है। |
-| [GeocentricSpatialReferenceSystem](./geocentricspatialreferencesystem/) | भूकेंद्रित SRS 3 आयामी कार्तीय SRS है जिसका उद्गम पृथ्वी के केंद्र में है। |
-| [GeocentricSpatialReferenceSystemParameters](./geocentricspatialreferencesystemparameters/) | भूकेंद्रित एसआरएस बनाने के लिए पैरामीटर्स. पैरामीटर्स में उचित डिफ़ॉल्ट हैं, इसलिए आपको उनमें से कुछ को ही असाइन करना होगा। यदि आप असाइन करते हैं`null` किसी भी पैरामीटर के लिए, एक डिफ़ॉल्ट मान का उपयोग किया जाएगा. |
-| [GeographicDatum](./geographicdatum/) | भौगोलिक आधार पृथ्वी पर विशेष स्थान के देशांतर और अक्षांश से संबंधित है। |
-| [GeographicSpatialReferenceSystem](./geographicspatialreferencesystem/) | एक भौगोलिक SRS एक SRS है जो देशांतर और अक्षांश पर आधारित है। एक भौगोलिक SRS दो आयामी या तीन आयामी हो सकता है। यदि भौगोलिक SRS तीन आयामी है, तो यह वास्तव में दो आयामी SRS और ऊर्ध्वाधर SRS का एक मिश्रित SRS है। |
-| [GeographicSpatialReferenceSystemParameters](./geographicspatialreferencesystemparameters/) | पैरामीटर भौगोलिक SRS बनाने के लिए। पैरामीटर उचित डिफ़ॉल्ट हैं, इसलिए आपको उनमें से केवल कुछ को असाइन करना होगा। यदि आप असाइन करते हैं`null` किसी भी पैरामीटर के लिए, एक डिफ़ॉल्ट मान का उपयोग किया जाएगा. |
-| [IdentifiableObject](./identifiableobject/) | उस वस्तु का प्रतिनिधित्व करता है जिसमें EPSG कोड और नाम हो सकता है। |
-| [Identifier](./identifier/) | एक पहचानकर्ता का प्रतिनिधित्व करता है - किसी वस्तु के बाहरी विवरण का संदर्भ। यदि आप WKT से SRS बनाते हैं,[`Identifier`](../aspose.gis.spatialreferencing/identifier/) "प्राधिकरण" कीवर्ड से मेल खाता है. |
-| [LocalDatum](./localdatum/) | स्थानीय स्थानिक संदर्भ प्रणाली में माप के लिए प्रयुक्त विधि को इंगित करता है। |
-| [LocalSpatialReferenceSystem](./localspatialreferencesystem/) | स्थानीय SRS किसी वस्तु से संबंधित निर्देशांक करता है, पृथ्वी से नहीं। |
-| [PrimeMeridian](./primemeridian/) | प्राइम मेरिडियन एक मेरिडियन का प्रतिनिधित्व करता है जिस पर देशांतर को 0. के रूप में परिभाषित किया गया है |
-| [ProjectedSpatialReferenceSystem](./projectedspatialreferencesystem/) | अनुमानित एसआरएस भौगोलिक एसआरएस के लिए एक प्रक्षेपण का परिणाम है। एक अनुमानित एसआरएस दो आयामी या तीन आयामी हो सकता है। यदि अनुमानित एसआरएस तीन आयामी है, तो यह वास्तव में दो आयामी अनुमानित एसआरएस और एक आयामी ऊर्ध्वाधर का एक मिश्रित एसआरएस है SRS. |
-| [ProjectedSpatialReferenceSystemParameters](./projectedspatialreferencesystemparameters/) | अनुमानित एसआरएस बनाने के लिए पैरामीटर। कुछ पैरामीटर में डिफॉल्ट हैं। कुछ पैरामीटर में उचित डिफॉल्ट हैं, इसलिए आपको केवल उन्हें असाइन करने की आवश्यकता नहीं है।`null` उन मापदंडों के लिए, एक डिफ़ॉल्ट मान का उपयोग किया जाएगा। [`ProjectionMethodName`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/) और[`Base`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/) डिफ़ॉल्ट नहीं है - आपको कुछ गैर असाइन करना होगा`null` इस गुण के लिए मूल्य। |
-| [Projection](./projection/) | मापदंडों के साथ एक प्रक्षेपण विधि का प्रतिनिधित्व करता है, जो (देशांतर, अक्षांश) को (x, y) में बदल देता है। |
-| [SpatialReferenceSystem](./spatialreferencesystem/) | स्थानिक संदर्भ प्रणाली मानचित्र पृथ्वी पर स्थानों के लिए समन्वय करता है। एसआरएस के विभिन्न प्रकार हैं, देखें[`Type`](../aspose.gis.spatialreferencing/spatialreferencesystem/type/) . क्या अधिक है, यदि एसआरएस का प्रकार हैGeographic या Projected SRS यौगिक या एकल हो सकता है, देखें[`IsCompound`](../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/) . |
-| [SpatialReferenceSystemTransformation](./spatialreferencesystemtransformation/) | स्थानिक संदर्भ प्रणाली परिवर्तन ज्यामिति को स्रोत स्थानिक संदर्भ प्रणाली से स्थानिक संदर्भ प्रणाली को लक्षित करने के लिए रूपांतरित करता है। |
-| [TransformationException](./transformationexception/) | रूपांतरण अपवाद फेंक दिया जाता है जब समन्वय के परिवर्तन के दौरान या परिवर्तन निर्माण के दौरान त्रुटि होती है। |
-| [Unit](./unit/) | माप इकाई का प्रतिनिधित्व करें। |
-| [VerticalDatum](./verticaldatum/) | ऊर्ध्वाधर माप के लिए उपयोग की जाने वाली विधि को इंगित करता है। |
-| [VerticalSpatialReferenceSystem](./verticalspatialreferencesystem/) | वर्टिकल एसआरएस एक आयामी एसआरएस है जो ऊंचाई निर्देशांक का वर्णन करता है। |
-## गणना
+| [Axis](./axis/) | एक अक्ष SRS का एक आयाम वर्णित करता है। |
+| [BursaWolfParameters](./bursawolfparameters/) | एक क्लास जो बर्सा-वोल्फ सूत्र के पैरामीटर रखती है ताकि किसी अन्य डेटम में रूपांतरित किया जा सके। |
+| [CompoundSpatialReferenceSystem](./compoundspatialreferencesystem/) | कम्पाउंड SRS दो अंतर्निहित SRS को जोड़ता है, जिनमें से कोई भी कम्पाउंड नहीं हो सकता। |
+| [Ellipsoid](./ellipsoid/) | एलिप्सॉइड एक एलिप्सॉइड को दर्शाता है, जो पृथ्वी का अनुमान लगाता है। |
+| [GeocentricSpatialReferenceSystem](./geocentricspatialreferencesystem/) | जियोसेंट्रिक SRS एक 3-आयामी कार्टेशियन SRS है जिसका मूल पृथ्वी के केंद्र पर है। |
+| [GeocentricSpatialReferenceSystemParameters](./geocentricspatialreferencesystemparameters/) | जियोसेंट्रिक SRS बनाने के पैरामीटर। पैरामीटर के उचित डिफ़ॉल्ट मान होते हैं, इसलिए आपको केवल कुछ को ही असाइन करना होगा। यदि आप किसी पैरामीटर को `null` असाइन करते हैं, तो एक डिफ़ॉल्ट मान उपयोग किया जाएगा। |
+| [GeographicDatum](./geographicdatum/) | भौगोलिक डेटम लंबाई और अक्षांश को पृथ्वी पर किसी विशेष स्थान से जोड़ता है। |
+| [GeographicSpatialReferenceSystem](./geographicspatialreferencesystem/) | एक भौगोलिक SRS वह SRS है जो लंबाई और अक्षांश पर आधारित है। एक भौगोलिक SRS दो-आयामी या तीन-आयामी हो सकता है। यदि भौगोलिक SRS तीन-आयामी है, तो यह वास्तव में दो-आयामी SRS और वर्टिकल SRS का एक कम्पाउंड SRS होता है। |
+| [GeographicSpatialReferenceSystemParameters](./geographicspatialreferencesystemparameters/) | भौगोलिक SRS बनाने के पैरामीटर। पैरामीटर के उचित डिफ़ॉल्ट मान होते हैं, इसलिए आपको केवल कुछ को ही असाइन करना होगा। यदि आप किसी पैरामीटर को `null` असाइन करते हैं, तो एक डिफ़ॉल्ट मान उपयोग किया जाएगा। |
+| [IdentifiableObject](./identifiableobject/) | एक ऑब्जेक्ट को दर्शाता है जिसमें EPSG कोड और नाम हो सकता है। |
+| [Identifier](./identifier/) | एक पहचानकर्ता को दर्शाता है - ऑब्जेक्ट के बाहरी विवरण का संदर्भ। यदि आप WKT से एक SRS बनाते हैं, तो [`Identifier`](../aspose.gis.spatialreferencing/identifier/) "AUTHORITY" कीवर्ड के अनुरूप होता है। |
+| [LocalDatum](./localdatum/) | स्थानीय स्पेशियल रेफ़रेंस सिस्टम में माप के लिए उपयोग की गई विधि को दर्शाता है। |
+| [LocalSpatialReferenceSystem](./localspatialreferencesystem/) | स्थानीय SRS कुछ ऑब्जेक्ट से संबंधित निर्देशांक होते हैं, पृथ्वी नहीं। |
+| [PrimeMeridian](./primemeridian/) | प्राइम मेरिडियन एक मेरिडियन को दर्शाता है जहाँ लंबाई को 0 पर परिभाषित किया जाता है। |
+| [ProjectedSpatialReferenceSystem](./projectedspatialreferencesystem/) | प्रोजेक्टेड SRS एक प्रोजेक्शन को भौगोलिक SRS पर लागू करने का परिणाम है। एक प्रोजेक्टेड SRS दो-आयामी या तीन-आयामी हो सकता है। यदि प्रोजेक्टेड SRS तीन-आयामी है, तो यह वास्तव में दो-आयामी प्रोजेक्टेड SRS और एक-आयामी वर्टिकल SRS का एक कम्पाउंड SRS होता है। |
+| [ProjectedSpatialReferenceSystemParameters](./projectedspatialreferencesystemparameters/) | प्रोजेक्टेड SRS बनाने के पैरामीटर। कुछ पैरामीटर के डिफ़ॉल्ट होते हैं। कुछ पैरामीटर के उचित डिफ़ॉल्ट होते हैं, इसलिए आपको केवल उन्हें असाइन करने की आवश्यकता नहीं है। यदि आप उन पैरामीटर को `null` असाइन करते हैं, तो एक डिफ़ॉल्ट मान उपयोग किया जाएगा। [`ProjectionMethodName`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/) और [`Base`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/) के कोई डिफ़ॉल्ट नहीं हैं - आपको इन प्रॉपर्टीज़ को कोई गैर-`null` मान असाइन करना होगा। |
+| [Projection](./projection/) | एक प्रोजेक्शन विधि को पैरामीटरों के साथ दर्शाता है, जो (लंबाई, अक्षांश) को (x, y) में रूपांतरित करती है। |
+| [SpatialReferenceSystem](./spatialreferencesystem/) | स्पेशियल रेफ़रेंस सिस्टम निर्देशांक को पृथ्वी पर स्थानों से मैप करता है। SRS के विभिन्न प्रकार हैं, देखें [`Type`](../aspose.gis.spatialreferencing/spatialreferencesystem/type/)। इसके अलावा, यदि SRS का प्रकार भौगोलिक या प्रोजेक्टेड है, तो SRS कम्पाउंड या सिंगल हो सकता है, देखें [`IsCompound`](../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/)। |
+| [SpatialReferenceSystemTransformation](./spatialreferencesystemtransformation/) | स्पेशियल रेफ़रेंस सिस्टम ट्रांसफ़ॉर्मेशन ज्योमेट्री को स्रोत स्पेशियल रेफ़रेंस सिस्टम से लक्ष्य स्पेशियल रेफ़रेंस सिस्टम में रूपांतरित करता है। |
+| [TransformationException](./transformationexception/) | जब निर्देशांक के परिवर्तन के दौरान या परिवर्तन निर्माण के दौरान त्रुटि होती है, तो Transformation exception फेंका जाता है। |
+| [Unit](./unit/) | माप इकाई को दर्शाता है। |
+| [VerticalDatum](./verticaldatum/) | ऊर्ध्वाधर मापों के लिए उपयोग की गई विधि को दर्शाता है। |
+| [VerticalSpatialReferenceSystem](./verticalspatialreferencesystem/) | Vertical SRS एक आयामी SRS है जो ऊँचाई निर्देशांक का वर्णन करता है। |
+## एन्यूमरेशन
 
-| गणना | विवरण |
+| एन्यूमरेशन | विवरण |
 | --- | --- |
-| [AxisDirection](./axisdirection/) | अक्ष दिशा उस दिशा को परिभाषित करती है जिस पर अक्ष इंगित कर रहा है। |
-| [GeocentricAxisesOrder](./geocentricaxisesorder/) | भूकेंद्रीय SRS में अक्षों के क्रम का प्रतिनिधित्व करता है. |
-| [GeographicAxisesOrder](./geographicaxisesorder/) | भौगोलिक SRS. में अक्षों के क्रम का प्रतिनिधित्व करता है |
-| [ParameterType](./parametertype/) | में पैरामीटर का प्रकार निर्धारित करता है[`Projection`](../aspose.gis.spatialreferencing/projection/) . |
-| [ProjectedAxisesOrder](./projectedaxisesorder/) | भौगोलिक SRS. में अक्षों के क्रम का प्रतिनिधित्व करता है |
-| [SpatialReferenceSystemType](./spatialreferencesystemtype/) | स्थानिक संदर्भ प्रणाली के प्रकार का प्रतिनिधित्व करता है। |
+| [AxisDirection](./axisdirection/) | अक्ष दिशा उस दिशा को परिभाषित करती है जिसमें अक्ष इंगित किया गया है। |
+| [GeocentricAxisesOrder](./geocentricaxisesorder/) | Geocentric SRS में अक्षों के क्रम को दर्शाता है। |
+| [GeographicAxisesOrder](./geographicaxisesorder/) | Geographic SRS में अक्षों के क्रम को दर्शाता है। |
+| [ParameterType](./parametertype/) | [`Projection`](../aspose.gis.spatialreferencing/projection/) में पैरामीटर के प्रकार को निर्धारित करता है। |
+| [ProjectedAxisesOrder](./projectedaxisesorder/) | Geographic SRS में अक्षों के क्रम को दर्शाता है। |
+| [SpatialReferenceSystemType](./spatialreferencesystemtype/) | स्पेशियल रेफ़रेंस सिस्टम के प्रकार को दर्शाता है। |
 
 

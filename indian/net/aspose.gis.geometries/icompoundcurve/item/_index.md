@@ -1,14 +1,14 @@
 ---
-title: ICompoundCurve.Item
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: ICompoundCurve संपत्त. ह जत हैICurve नर्दष्ट सूचकंक पर
+title: "ICompoundCurve.Item"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "ICompoundCurve प्रॉपर्टी। निर्दिष्ट इंडेक्स पर ICurve प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.geometries/icompoundcurve/item/
 ---
 ## ICompoundCurve indexer
 
-हो जाता है[`ICurve`](../../icurve/) निर्दिष्ट सूचकांक पर।
+निर्दिष्ट इंडेक्स पर [`ICurve`](../../icurve/) प्राप्त करता है।
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -16,17 +16,17 @@ public ICurve this[int index] { get; }
 
 | पैरामीटर | विवरण |
 | --- | --- |
-| index | अनुक्रमणिका। |
+| index | इंडेक्स। |
 
-### संपत्ति मूल्य
+### Property Value
 
-द[`ICurve`](../../icurve/) .
+यह [`ICurve`](../../icurve/)।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICurve](../../icurve/)
 * interface [ICompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../icompoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Equals
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: VectorLayer तरक. नर्धरत करत है क नर्दष्ट वस्तु वर्तमन वस्तु के बरबर है य नहं
+title: "VectorLayer.Equals"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "VectorLayer मेथड। निर्धारित करता है कि निर्दिष्ट ऑब्जेक्ट वर्तमान ऑब्जेक्ट के बराबर है या नहीं"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis/vectorlayer/equals/
@@ -14,18 +14,18 @@ url: /hi/net/aspose.gis/vectorlayer/equals/
 public override bool Equals(object obj)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| obj | Object | वर्तमान वस्तु के साथ तुलना की जाने वाली वस्तु। |
+| obj | Object | वर्तमान ऑब्जेक्ट के साथ तुलना करने के लिए ऑब्जेक्ट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-सत्य यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है; अन्यथा झूठा।
+यदि निर्दिष्ट वस्तु वर्तमान वस्तु के बराबर है तो true; अन्यथा false।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../)
-* नाम स्थान [Aspose.Gis](../../vectorlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

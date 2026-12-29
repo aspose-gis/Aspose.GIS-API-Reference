@@ -1,70 +1,70 @@
 ---
-title: Extent.Intersects
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Extent तरक. नर्धरत करत है क क्य यह सम तर्क के सथ प्रतच्छेद करत है
+title: "Extent.Intersects"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Extent मेथड। निर्धारित करता है कि यह एक्स्टेंट तर्क के साथ प्रतिच्छेद करता है या नहीं"
 type: docs
 weight: 190
 url: /hi/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-निर्धारित करता है कि क्या यह सीमा तर्क के साथ प्रतिच्छेद करती है।
+निर्धारित करता है कि यह विस्तार तर्क के साथ प्रतिच्छेद करता है या नहीं।
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| extent | Extent | एक और हद। |
+| एक्स्टेंट | एक्स्टेंट | एक अन्य एक्स्टेंट। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-मूल्य, यह दर्शाता है कि क्या यह सीमा तर्क के साथ प्रतिच्छेद करती है।
+मान, जो दर्शाता है कि यह एक्स्टेंट तर्क के साथ प्रतिच्छेद करता है या नहीं।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) इस हद तक और तर्क दोनों नहीं हैं`null` और एक दूसरे के बराबर नहीं। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) इस एक्स्टेंट और तर्क दोनों `null` नहीं हैं और एक दूसरे के बराबर नहीं हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-निर्धारित करता है कि क्या यह सीमा तर्क के साथ प्रतिच्छेद करती है।
+निर्धारित करता है कि यह विस्तार तर्क के साथ प्रतिच्छेद करता है या नहीं।
 
 ```csharp
 public bool Intersects(IGeometry geometry)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| geometry | IGeometry | चौराहे के लिए परीक्षण करने के लिए एक ज्यामिति |
+| ज्यामिति | IGeometry | एक ज्यामिति जो प्रतिच्छेद के लिए परीक्षण करती है |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-मूल्य, यह दर्शाता है कि क्या यह सीमा तर्क के साथ प्रतिच्छेद करती है।
+मान, जो दर्शाता है कि यह एक्स्टेंट तर्क के साथ प्रतिच्छेद करता है या नहीं।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) इस हद तक और तर्क दोनों नहीं हैं`null` और एक दूसरे के बराबर नहीं। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) इस एक्स्टेंट और तर्क दोनों `null` नहीं हैं और एक दूसरे के बराबर नहीं हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* नाम स्थान [Aspose.Gis](../../extent/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

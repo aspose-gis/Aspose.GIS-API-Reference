@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.ScaleY
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterCellSize संपत्त. पक्सेल ऊंचई वईस्केल के वईघटक क प्रप्त य सेट करत है आमतर पर नकरत्मक
+title: "RasterCellSize.ScaleY"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterCellSize प्रॉपर्टी। पिक्सेल ऊँचाई yscale (आमतौर पर नकारात्मक) के ycomponent को प्राप्त करता है या सेट करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.raster/rastercellsize/scaley/
 ---
 ## RasterCellSize.ScaleY property
 
-पिक्सेल ऊंचाई (वाई-स्केल) के वाई-घटक को प्राप्त या सेट करता है, आमतौर पर नकारात्मक।
+पिक्सेल ऊँचाई (y-स्केल), आमतौर पर नकारात्मक, का y-घटक प्राप्त करता है या सेट करता है।
 
 ```csharp
 public double ScaleY { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterCellSize](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rastercellsize/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

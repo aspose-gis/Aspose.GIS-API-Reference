@@ -1,14 +1,14 @@
 ---
-title: Class Unit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.Unit कक्ष. मप इकई क प्रतनधत्व करें
+title: "क्लास Unit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.Unit class. मापन इकाई का प्रतिनिधित्व करता है।"
 type: docs
-weight: 2290
+weight: 4740
 url: /hi/net/aspose.gis.spatialreferencing/unit/
 ---
 ## Unit class
 
-माप इकाई का प्रतिनिधित्व करें।
+माप इकाई को दर्शाता है।
 
 ```csharp
 public class Unit : IdentifiableObject
@@ -18,32 +18,32 @@ public class Unit : IdentifiableObject
 
 | नाम | विवरण |
 | --- | --- |
-| [Unit](unit/)(string, double, Identifier) | नया उदाहरण बनाएं। |
+| [Unit](unit/)(string, double, Identifier) | नई इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | यूनिट प्राप्त करें जो डिग्री का प्रतिनिधित्व करता है। |
-| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | मीटर का प्रतिनिधित्व करने वाली इकाई प्राप्त करें। |
-| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | यूनिट प्राप्त करें जो रेडियंस का प्रतिनिधित्व करता है। |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि यह वस्तु पहचानकर्ता ईपीएसजी पहचानकर्ता है - इसका कोड लौटाएं। अन्यथा - वापसी -1. |
-| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | मीटर का कारक, अगर यह लंबाई की इकाई है, रेडियन का कारक, अगर यह कोण की इकाई है. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचान योग्य वस्तु का पहचानकर्ता। |
+| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | डिग्री दर्शाने वाला Unit प्राप्त करें। |
+| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | मीटर दर्शाने वाला Unit प्राप्त करें। |
+| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | रेडियन दर्शाने वाला Unit प्राप्त करें। |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | मीटर में कारक, यदि यह लंबाई इकाई है, रेडियन में कारक, यदि यह कोण इकाई है। |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचाने योग्य वस्तु का पहचानकर्ता। |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | इस वस्तु का नाम। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | इस उदाहरण द्वारा वर्णित तर्क को इकाई में परिवर्तित करता है। |
+| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | इस उदाहरण द्वारा वर्णित इकाई में तर्क को परिवर्तित करता है। |
 | [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | इस उदाहरण द्वारा वर्णित इकाई से तर्क को रेडियन या मीटर में परिवर्तित करता है। |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [IdentifiableObject](../identifiableobject/)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

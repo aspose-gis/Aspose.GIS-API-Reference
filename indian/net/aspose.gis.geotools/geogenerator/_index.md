@@ -1,31 +1,31 @@
 ---
-title: Class GeoGenerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.GeoTools.GeoGenerator कक्ष. दए गए वमनं पर यदृच्छक बंदुओं रेखओं और बहुभुजं क जनरेटर
+title: "क्लास GeoGenerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.GeoTools.GeoGenerator क्लास। दिए गए प्लेनों पर रैंडम बिंदु, रेखाएँ और बहुभुज उत्पन्न करने वाला जनरेटर"
 type: docs
-weight: 780
+weight: 2480
 url: /hi/net/aspose.gis.geotools/geogenerator/
 ---
 ## GeoGenerator class
 
-दिए गए विमानों पर यादृच्छिक बिंदुओं, रेखाओं और बहुभुजों का जनरेटर।
+दिए गए तल पर यादृच्छिक बिंदु, रेखाएँ और बहुभुज उत्पन्न करने वाला जनरेटर.
 
 ```csharp
 public static class GeoGenerator
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | एक दी गई यादृच्छिक वस्तुओं की संख्या के साथ एक नया IlineString एन्युमरेटर बनाता है, सभी एक निश्चित सीमा के भीतर। |
-| static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | निर्दिष्ट क्षेत्र से संबंधित बिंदुओं की एक सरणी बनाता है। |
-| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | एक निश्चित संख्या में रैंडम आइटम्स के साथ एक नया आईपोलीगॉन एन्युमरेटर बनाता है, सभी एक निश्चित सीमा के भीतर। |
-| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | सितारों की एक सरणी बनाता है, सभी एक निश्चित सीमा के भीतर। |
+| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | दिए गए संख्या में रैंडम आइटम्स के साथ एक नया ILineString एन्यूमरेटर बनाता है, सभी एक निर्दिष्ट सीमा के भीतर होते हैं। |
+| static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | निर्दिष्ट क्षेत्र से संबंधित बिंदुओं की एक एरे बनाता है। |
+| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | दिए गए संख्या में रैंडम आइटम्स के साथ एक नया IPolygon एन्यूमरेटर बनाता है, सभी एक निर्दिष्ट सीमा के भीतर होते हैं। |
+| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | एक निर्दिष्ट सीमा के भीतर सभी सितारों की एक एरे बनाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

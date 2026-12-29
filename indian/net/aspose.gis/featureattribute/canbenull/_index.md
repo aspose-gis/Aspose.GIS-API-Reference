@@ -1,33 +1,33 @@
 ---
-title: FeatureAttribute.CanBeNull
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeatureAttribute संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यह उदहरण शून्य ह सकत है
+title: "FeatureAttribute.CanBeNull"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeatureAttribute प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि यह इंस्टेंस null हो सकता है या नहीं"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/featureattribute/canbenull/
 ---
 ## FeatureAttribute.CanBeNull property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यह उदाहरण शून्य हो सकता है।
+यह दर्शाने वाला मान प्राप्त करता है कि यह उदाहरण null हो सकता है या नहीं।
 
 ```csharp
 public bool CanBeNull { get; set; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर यह उदाहरण शून्य हो सकता है; अन्यथा,`false` .
+`true` यदि यह इंस्टेंस null हो सकता है; अन्यथा, `false`.
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक है। |
+| InvalidOperationException | विशेषता लॉक की गई है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../)
-* नाम स्थान [Aspose.Gis](../../featureattribute/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

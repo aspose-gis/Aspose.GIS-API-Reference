@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Sld नेमस्पेस एसएलड आयत क कन्फ़गर करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Sld नेमस्पेस SLD आयात को कॉन्फ़िगर करने के लिए क्लासेज़ प्रदान करता है"
 type: docs
-weight: 350
+weight: 730
 url: /hi/net/aspose.gis.rendering.sld/
 ---
-`Aspose.Gis.Rendering.Sld` नेमस्पेस एसएलडी आयात को कॉन्फ़िगर करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Rendering.Sld` नेमस्पेस SLD इम्पोर्ट को कॉन्फ़िगर करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [SldImportOptions](./sldimportoptions/) | स्टाइल लेयर डिस्क्रिप्टर फ़ाइल (एसएलडी) के आयात के लिए विकल्प। |
+| [SldImportOptions](./sldimportoptions/) | Styled Layer Descriptor फ़ाइल (Sld) के आयात के विकल्प। |
 
 

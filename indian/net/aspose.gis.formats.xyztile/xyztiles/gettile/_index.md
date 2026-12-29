@@ -1,34 +1,34 @@
 ---
-title: XyzTiles.GetTile
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: XyzTiles तरक. नर्दष्ट टइल लड करत है
+title: "XyzTiles.GetTile"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "XyzTiles मेथड। निर्दिष्ट टाइल लोड करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.xyztile/xyztiles/gettile/
 ---
 ## XyzTiles.GetTile method
 
-निर्दिष्ट टाइल लोड करता है।
+निर्दिष्ट टाइल को लोड करता है।
 
 ```csharp
 public WebTile GetTile(int zoom, int x, int y)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| zoom | Int32 | टाइल लोड करने के लिए ज़ूम स्तर। उच्चतम ज़ूम स्तर 0 है। अधिकांश टाइल प्रदाताओं के पास लगभग 22 अधिकतम ज़ूम स्तर होते हैं। |
-| x | Int32 | एक टाइल का एक्स-कॉलम। |
-| y | Int32 | टाइल की वाई-पंक्ति। |
+| ज़ूम | Int32 | टाइल लोड करने के लिए ज़ूम लेवल। सबसे उच्च ज़ूम लेवल 0 है। अधिकांश टाइल प्रदाताओं के पास लगभग 22 अधिकतम ज़ूम लेवल होते हैं। |
+| x | Int32 | टाइल का x-कॉलम। |
+| y | Int32 | टाइल की y-रो। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
 वेब टाइल।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [WebTile](../../../aspose.gis.raster.web/webtile/)
 * class [XyzTiles](../)
-* नाम स्थान [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,0 +1,21 @@
+---
+title: "GdbPointShape.Y"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GdbPointShape प्रॉपर्टी।"
+type: docs
+weight: 60
+url: /hi/net/aspose.gis.common.formats.gdbtable/gdbpointshape/y/
+---
+## GdbPointShape.Y property
+
+```csharp
+public double Y { get; set; }
+```
+
+### साथ ही देखें
+
+* class [GdbPointShape](../)
+* namespace [Aspose.Gis.Common.Formats.GdbTable](../../gdbpointshape/)
+* assembly [Aspose.GIS](../../../)
+
+

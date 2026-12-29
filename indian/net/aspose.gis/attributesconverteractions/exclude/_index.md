@@ -1,23 +1,23 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: AttributesConverterActions संपत्त. सेटtrue गंतव्य परत से वशेषत क बहर करने के लए प्ररंभक मन हैfalse .
+title: "AttributesConverterActions.Exclude"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "AttributesConverterActions प्रॉपर्टी। लक्ष्य लेयर से एट्रिब्यूट को बाहर करने के लिए true सेट करती है। प्रारंभिक मान false है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-सेट`true` गंतव्य परत से विशेषता को बाहर करने के लिए। प्रारंभिक मान है`false` .
+`true` सेट करता है ताकि एट्रिब्यूट को गंतव्य लेयर से बाहर रखा जा सके। प्रारंभिक मान `false` है।
 
 ```csharp
 public bool Exclude { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [AttributesConverterActions](../)
-* नाम स्थान [Aspose.Gis](../../attributesconverteractions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

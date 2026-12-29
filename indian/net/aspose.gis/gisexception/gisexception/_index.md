@@ -1,64 +1,64 @@
 ---
-title: GisException.GisException
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GisException नर्मत. क एक नय उदहरण प्ररंभ करत हैGisException वर्ग.
+title: "GisException.GisException"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GisException कंस्ट्रक्टर। GisException क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`GisException`](../) वर्ग.
+`[`GisException`](../)` क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GisException()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GisException](../)
-* नाम स्थान [Aspose.Gis](../../gisexception/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`GisException`](../) वर्ग.
+`[`GisException`](../)` क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GisException(string message)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| message | String | संदेश जो त्रुटि का वर्णन करता है। |
+| message | String | त्रुटि का वर्णन करने वाला संदेश। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GisException](../)
-* नाम स्थान [Aspose.Gis](../../gisexception/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`GisException`](../) वर्ग.
+`[`GisException`](../)` क्लास का नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public GisException(string message, Exception inner)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| message | String | संदेश जो त्रुटि का वर्णन करता है। |
-| inner | Exception | अपवाद जो वर्तमान अपवाद का कारण है। |
+| message | String | त्रुटि का वर्णन करने वाला संदेश। |
+| inner | अपवाद | वह अपवाद जो वर्तमान अपवाद का कारण है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GisException](../)
-* नाम स्थान [Aspose.Gis](../../gisexception/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

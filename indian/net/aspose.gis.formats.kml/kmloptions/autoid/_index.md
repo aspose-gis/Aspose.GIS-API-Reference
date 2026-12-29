@@ -1,24 +1,24 @@
 ---
-title: KmlOptions.AutoId
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlOptions संपत्त. आईड स्वत जनरेट करें
+title: "KmlOptions.AutoId"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlOptions प्रॉपर्टी। आईडी स्वचालित रूप से उत्पन्न करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.kml/kmloptions/autoid/
 ---
 ## KmlOptions.AutoId property
 
-आईडी स्वतः जनरेट करें
+आईडीज़ को स्वचालित रूप से उत्पन्न करें
 
 ```csharp
 public AutoIds AutoId { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [KmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

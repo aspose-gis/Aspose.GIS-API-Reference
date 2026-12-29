@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinAttributeName
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: JoinOptions संपत्त. सम्मलत परत क एक वशेषत नम नर्दष्ट करत है जसक मूल्य उपयग कय जएगConditionComparer.
+title: "JoinOptions.JoinAttributeName"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "JoinOptions प्रॉपर्टी. जुड़ी हुई लेयर का वह एट्रिब्यूट नाम निर्दिष्ट करता है जिसका मान ConditionComparer में उपयोग किया जाएगा"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.relationship.joins/joinoptions/joinattributename/
 ---
 ## JoinOptions.JoinAttributeName property
 
-सम्मिलित परत का एक विशेषता नाम निर्दिष्ट करता है जिसका मूल्य उपयोग किया जाएगा[`ConditionComparer`](../conditioncomparer/).
+जुड़ी हुई लेयर का वह एट्रिब्यूट नाम निर्दिष्ट करता है जिसका मान [`ConditionComparer`](../conditioncomparer/) में उपयोग किया जाएगा।
 
 ```csharp
 public string JoinAttributeName { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [JoinOptions](../)
-* नाम स्थान [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

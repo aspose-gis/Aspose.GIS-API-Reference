@@ -1,24 +1,24 @@
 ---
-title: IGeometry.SpatialReferenceSystem
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: IGeometry संपत्त. इस उदहरण क SpatialReferenceSystem प्रप्त करत है यह गुण ह सकत हैnull  यद SpatialReferenceSystem अज्ञत है.
+title: "IGeometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "IGeometry प्रॉपर्टी. इस इंस्टेंस का SpatialReferenceSystem प्राप्त करता है। यदि SpatialReferenceSystem अज्ञात है तो यह प्रॉपर्टी null हो सकती है"
 type: docs
 weight: 90
 url: /hi/net/aspose.gis.geometries/igeometry/spatialreferencesystem/
 ---
 ## IGeometry.SpatialReferenceSystem property
 
-इस उदाहरण का SpatialReferenceSystem प्राप्त करता है। यह गुण हो सकता है`null` , यदि SpatialReferenceSystem अज्ञात है.
+इस इंस्टेंस का SpatialReferenceSystem प्राप्त करता है। यदि SpatialReferenceSystem अज्ञात है तो यह प्रॉपर्टी `null` हो सकती है।
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * interface [IGeometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../igeometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

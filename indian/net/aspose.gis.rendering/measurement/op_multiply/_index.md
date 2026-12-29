@@ -1,32 +1,32 @@
 ---
-title: Measurement.op_Multiply
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement तरक. मप क करक से गुण करत है
+title: "Measurement.op_Multiply"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement मेथड। माप को फैक्टर से गुणा करता है"
 type: docs
 weight: 140
 url: /hi/net/aspose.gis.rendering/measurement/op_multiply/
 ---
 ## Measurement Multiply operator
 
-माप को कारक से गुणा करता है।
+माप को कारक से गुणा करें।
 
 ```csharp
 public static Measurement operator *(Measurement measurement, double factor)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| measurement | Measurement | गुणा करने के लिए मापन। |
-| factor | Double | विभाजित करने के लिए कारक। |
+| measurement | माप | गुणा करने के लिए Measurement |
+| factor | Double | विभाजन के लिए Factor |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-के साथ एक माप[`Value`](../value/) कारक से गुणा।
+फ़ैक्टर से गुणा किए गए [`Value`](../value/) के साथ एक measurement।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

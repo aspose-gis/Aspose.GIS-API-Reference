@@ -1,28 +1,28 @@
 ---
-title: RasterLayer.Bounds
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterLayer संपत्त. रेखपुंज सम प्रप्त करत है
+title: "RasterLayer.Bounds"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterLayer प्रॉपर्टी। रास्टर की सीमाएँ प्राप्त करता है"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.raster/rasterlayer/bounds/
 ---
 ## RasterLayer.Bounds property
 
-रेखापुंज सीमा प्राप्त करता है।
+रास्टर की सीमाएँ प्राप्त करता है।
 
 ```csharp
 public RasterRect Bounds { get; }
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-रेखापुंज सीमा।
+रास्टर की सीमाएँ।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterlayer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Polygon संपत्त. आंतरक रंगं क संख्य प्रप्त करत है
+title: "Polygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Polygon प्रॉपर्टी। आंतरिक रिंग्स की संख्या प्राप्त करता है"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.geometries/polygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.geometries/polygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-आंतरिक रिंगों की संख्या।
+आंतरिक रिंग्स की संख्या।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

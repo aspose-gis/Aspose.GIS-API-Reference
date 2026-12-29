@@ -1,34 +1,34 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: FeaturesSequence तरक. इस परत क स्थनक सम प्रप्त करत है
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "FeaturesSequence मेथड। इस लेयर का स्पैशियल एक्सटेंट प्राप्त करता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-इस परत की स्थानिक सीमा प्राप्त करता है।
+इस लेयर का स्पैशियल एक्सटेंट प्राप्त करता है।
 
 ```csharp
 public virtual Extent GetExtent()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस परत की एक स्थानिक सीमा।
+इस लेयर का स्पैशियल एक्सटेंट।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | यदि परत केवल लिखने के लिए खोली जाती है तो फेंक दिया जाता है। |
+| InvalidOperationException | यदि लेयर केवल-लिखने के लिए खोला गया हो तो यह फेंका जाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* नाम स्थान [Aspose.Gis](../../featuressequence/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

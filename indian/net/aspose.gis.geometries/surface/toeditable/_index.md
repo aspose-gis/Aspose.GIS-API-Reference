@@ -1,7 +1,7 @@
 ---
-title: Surface.ToEditable
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Surface तरक. इस ज्यमत क एक संपदन यग्य प्रत प्रप्त करत है
+title: "Surface.ToEditable"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Surface मेथड। इस geometry की एक संपादन योग्य प्रति प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geometries/surface/toeditable/
@@ -14,14 +14,14 @@ url: /hi/net/aspose.gis.geometries/surface/toeditable/
 public Surface ToEditable()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस ज्यामिति की एक संपादन योग्य प्रति।
+इस geometry की एक संपादन योग्य प्रति।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Surface](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../surface/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

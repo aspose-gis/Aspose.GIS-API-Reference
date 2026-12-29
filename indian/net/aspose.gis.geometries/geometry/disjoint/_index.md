@@ -1,49 +1,51 @@
 ---
-title: Geometry.Disjoint
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. नर्धरत करत है क क्य यह ज्यमत नर्दष्ट ज्यमत से अलग है
+title: "Geometry.Disjoint"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry मेथड। निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति से अलग है।"
 type: docs
 weight: 190
 url: /hi/net/aspose.gis.geometries/geometry/disjoint/
 ---
 ## Geometry.Disjoint method
 
-निर्धारित करता है कि क्या यह ज्यामिति निर्दिष्ट ज्यामिति से अलग है।
+निर्धारित करता है कि यह ज्यामिति निर्दिष्ट ज्यामिति से अलग है या नहीं।
 
 ```csharp
 public bool Disjoint(IGeometry other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | IGeometry | एक ज्यामिति। |
+| अन्य | IGeometry | एक ज्योमेट्री। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-`true` यदि यह ज्यामिति किसी अन्य ज्यामिति से "स्थानिक रूप से अलग" है।`false` अन्यथा.
+`true` यदि यह ज्यामिति किसी अन्य ज्यामिति से "spatially disjoint" है। `false` अन्यथा।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
-| ArgumentException | एक ज्यामिति इस तरह से अमान्य है कि संचालन समाप्त नहीं किया जा सकता है। |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) of ज्यामिति समतुल्य नहीं हैं। आप उपयोग कर सकते हैं[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) ज्यामिति को समान स्थानिक संदर्भ प्रणाली में बदलने के लिए। |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| ArgumentException | ज्योमेट्री में से एक अवैध है इस प्रकार कि ऑपरेशन समाप्त नहीं हो सकता। |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) के ज्योमेट्री समान नहीं हैं। आप ज्योमेट्री को समान स्पैटियल रेफ़रेंस सिस्टम में बदलने के लिए [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) का उपयोग कर सकते हैं। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि परीक्षण करती है कि क्या ज्यामितीय DE-9IM इंटरसेक्शन मैट्रिक्स के संदर्भ में असंयुक्त हैं। मूल रूप से, यह परीक्षण करता है कि दो ज्यामितीयों में कोई सामान्य बिंदु नहीं है। यह विधि इसके बराबर है: DE-9IM. के बारे में अधिक जानकारी के लिए OpenGIS सरल सुविधाएँ विशिष्टता देखें
+यह मेथड परीक्षण करता है कि क्या ज्यामितियाँ DE-9IM प्रतिच्छेदन मैट्रिक्स के संदर्भ में अलग हैं। मूल रूप से, यह जांचता है कि दो ज्यामितियों में कोई सामान्य बिंदु नहीं है। यह मेथड समान है:
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
-### यह सभी देखें
+DE-9IM के बारे में अधिक विवरण के लिए OpenGIS Simple Features Specification देखें।
+
+### साथ ही देखें
 
 * method [Intersects](../../igeometry/intersects/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

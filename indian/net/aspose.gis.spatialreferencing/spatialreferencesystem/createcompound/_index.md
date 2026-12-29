@@ -1,44 +1,44 @@
 ---
-title: SpatialReferenceSystem.CreateCompound
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SpatialReferenceSystem तरक. कंपउंड SRS. बनएं
+title: "SpatialReferenceSystem.CreateCompound"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SpatialReferenceSystem मेथड। संयुक्त SRS बनाएं"
 type: docs
 weight: 340
 url: /hi/net/aspose.gis.spatialreferencing/spatialreferencesystem/createcompound/
 ---
 ## SpatialReferenceSystem.CreateCompound method
 
-कंपाउंड SRS. बनाएं
+संयुक्त SRS बनाएं।
 
 ```csharp
 public static CompoundSpatialReferenceSystem CreateCompound(string name, 
     SpatialReferenceSystem head, SpatialReferenceSystem tail, Identifier identifier = null)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| name | String | नए एसआरएस का नाम। |
-| head | SpatialReferenceSystem | नए एसआरएस के प्रमुख एसआरएस। |
-| tail | SpatialReferenceSystem | नए SRS का टेल SRS। |
-| identifier | Identifier | पहचानकर्ता, जो एसआरएस से जुड़ा होगा। एक पहचानकर्ता संलग्न करने से अन्य SRS पैरामीटर संशोधित नहीं होंगे. पहचानकर्ता और SRS पैरामीटर की निरंतरता सुनिश्चित करना आप पर निर्भर है. |
+| नाम | String | नए SRS का नाम। |
+| हेड | SpatialReferenceSystem | नए SRS का हेड SRS। |
+| टेल | SpatialReferenceSystem | नए SRS का टेल SRS। |
+| पहचानकर्ता | पहचानकर्ता | पहचानकर्ता, जिसे SRS से जोड़ा जाएगा। पहचानकर्ता को जोड़ने से अन्य SRS पैरामीटर नहीं बदलेंगे। यह आपके ऊपर है कि पहचानकर्ता और SRS पैरामीटर की संगतता सुनिश्चित करें। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-न्यू कंपाउंड एसआरएस।
+नया संयुक्त Compound SRS।
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | सिवाय कोई तर्क*identifier* है`null` . |
-| InvalidOperationException | *head* या*tail* कंपाउंड एसआरएस खुद हैं। |
+| ArgumentNullException | *identifier* को छोड़कर कोई भी तर्क `null` है। |
+| InvalidOperationException | *head* या *tail* स्वयं सम्मिलित SRS हैं। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

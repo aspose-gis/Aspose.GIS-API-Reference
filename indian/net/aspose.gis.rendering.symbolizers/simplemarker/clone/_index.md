@@ -1,27 +1,27 @@
 ---
-title: SimpleMarker.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: SimpleMarker तरक. इस उदहरण क क्लन करत है
+title: "SimpleMarker.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "SimpleMarker मेथड। इस इंस्टेंस को क्लोन करता है"
 type: docs
 weight: 170
 url: /hi/net/aspose.gis.rendering.symbolizers/simplemarker/clone/
 ---
 ## SimpleMarker.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public SimpleMarker Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का एक क्लोन।
+इस इंस्टेंस की क्लोन।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SimpleMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: TopoJsonOptions.Transform
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: TopoJsonOptions संपत्त. आउटपुट TopoJSON. में नर्देशंक और डेल्टएनकड आर्क्स क मपने के लए उपयग करने के लए ट्रंसफर्म ऑब्जेक्ट नर्दष्ट करत है
+title: "TopoJsonOptions.Transform"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "TopoJsonOptions प्रॉपर्टी। आउटपुट TopoJSON में निर्देशांक को क्वांटाइज़ करने और आर्क्स को डेल्टा-एन्कोड करने के लिए उपयोग किए जाने वाले ट्रांसफ़ॉर्म ऑब्जेक्ट को निर्दिष्ट करती है।"
 type: docs
 weight: 60
 url: /hi/net/aspose.gis.formats.topojson/topojsonoptions/transform/
 ---
 ## TopoJsonOptions.Transform property
 
-आउटपुट TopoJSON. में निर्देशांक और डेल्टा-एनकोड आर्क्स को मापने के लिए उपयोग करने के लिए ट्रांसफॉर्म ऑब्जेक्ट निर्दिष्ट करता है।
+आउटपुट TopoJSON में निर्देशांक को क्वांटाइज़ करने और आर्क्स को डेल्टा-एन्कोड करने के लिए उपयोग किए जाने वाले ट्रांसफ़ॉर्म ऑब्जेक्ट को निर्दिष्ट करता है।
 
 ```csharp
 public TopoJsonTransform Transform { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह लेखन विकल्प है - यह पढ़ने को प्रभावित नहीं करता है। यह विकल्प पारस्परिक रूप से विशिष्ट है[`QuantizationNumber`](../quantizationnumber/) - इन दो विकल्पों में से केवल एक ही नहीं हो सकता`null` . यदि यह नहीं है`null` - आउटपुट TopoJSON निर्देशांक परिमाणित हैं और चाप निर्दिष्ट ट्रांसफ़ॉर्म ऑब्जेक्ट के साथ डेल्टा-एन्कोडेड हैं। ट्रांसफ़ॉर्म ऑब्जेक्ट पर अधिक विवरण के लिए TopoJSON विनिर्देश देखें। डिफ़ॉल्ट`null` .
+यह लिखने का विकल्प है - यह पढ़ने को प्रभावित नहीं करता। यह विकल्प [`QuantizationNumber`](../quantizationnumber/) के साथ परस्पर अनन्य है - इन दो विकल्पों में से केवल एक `null` नहीं हो सकता। यदि यह `null` नहीं है - आउटपुट TopoJSON निर्देशांक क्वांटाइज़ किए जाते हैं और आर्क्स निर्दिष्ट ट्रांसफ़ॉर्म ऑब्जेक्ट के साथ डेल्टा-एन्कोड होते हैं। ट्रांसफ़ॉर्म ऑब्जेक्ट के बारे में अधिक विवरण के लिए TopoJSON विनिर्देश देखें। डिफ़ॉल्ट `null` है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [TopoJsonTransform](../../topojsontransform/)
 * class [TopoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

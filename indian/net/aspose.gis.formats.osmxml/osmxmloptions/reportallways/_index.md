@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.ReportAllWays
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: OsmXmlOptions संपत्त. सुवधओं के रूप में सभ तरकं क रपर्ट करें भले ह उनके पस कई महत्वपूर्ण टैग न ह य कई नड न ह
+title: "OsmXmlOptions.ReportAllWays"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "OsmXmlOptions प्रॉपर्टी। सभी वेज़ को फीचर के रूप में रिपोर्ट करें, भले ही उनके पास कोई महत्वपूर्ण टैग न हो या कोई नोड न हो"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.osmxml/osmxmloptions/reportallways/
 ---
 ## OsmXmlOptions.ReportAllWays property
 
-सुविधाओं के रूप में सभी तरीकों की रिपोर्ट करें, भले ही उनके पास कोई महत्वपूर्ण टैग न हो या कोई नोड न हो।
+सभी वेज़ को फीचर के रूप में रिपोर्ट करें, भले ही उनके पास कोई महत्वपूर्ण टैग न हों या कोई नोड न हों।
 
 ```csharp
 public bool ReportAllWays { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [OsmXmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

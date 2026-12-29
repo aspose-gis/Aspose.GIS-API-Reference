@@ -1,27 +1,27 @@
 ---
-title: Geometry.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Geometry तरक. इस उदहरण क क्लन करत है
+title: "Geometry.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Geometry मेथड। इस इंस्टेंस की क्लोन बनाता है"
 type: docs
 weight: 140
 url: /hi/net/aspose.gis.geometries/geometry/clone/
 ---
 ## Geometry.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public abstract Geometry Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का क्लोन
+इस इंस्टेंस की क्लोन
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Geometry](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometry/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

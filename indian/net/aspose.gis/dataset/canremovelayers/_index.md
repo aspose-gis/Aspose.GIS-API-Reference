@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Dataset संपत्त. यह इंगत करने वल मन प्रप्त करत है क क्य यह डेटसेट सदश परतं क हट सकत है.
+title: "Dataset.CanRemoveLayers"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Dataset प्रॉपर्टी। यह मान प्राप्त करता है जो दर्शाता है कि क्या यह डेटासेट वेक्टर लेयर्स को हटा सकता है।"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis/dataset/canremovelayers/
 ---
 ## Dataset.CanRemoveLayers property
 
-यह इंगित करने वाला मान प्राप्त करता है कि क्या यह डेटासेट सदिश परतों को हटा सकता है.
+एक मान प्राप्त करता है जो दर्शाता है कि यह डेटासेट वेक्टर लेयर हटा सकता है या नहीं।
 
 ```csharp
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` , यदि यह डेटासेट सदिश परतों को हटा सकता है; अन्यथा,`false` .
+`true`, यदि यह डेटासेट वेक्टर लेयर्स को हटा सकता है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../)
-* नाम स्थान [Aspose.Gis](../../dataset/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

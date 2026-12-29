@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.IsEmpty
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CompoundCurve संपत्त. यह इंगत करने वल मन प्रप्त करत है क यह उदहरण खल है य नहं
+title: "CompoundCurve.IsEmpty"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CompoundCurve प्रॉपर्टी। प्राप्त करता है एक मान जो दर्शाता है कि यह इंस्टेंस खाली है या नहीं"
 type: docs
 weight: 80
 url: /hi/net/aspose.gis.geometries/compoundcurve/isempty/
 ---
 ## CompoundCurve.IsEmpty property
 
-यह इंगित करने वाला मान प्राप्त करता है कि यह उदाहरण खाली है या नहीं।
+एक मान प्राप्त करता है जो यह दर्शाता है कि यह उदाहरण खाली है या नहीं।
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर यह उदाहरण खाली है; अन्यथा,`false` .
+`true` यदि यह इंस्टेंस खाली है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CompoundCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../compoundcurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

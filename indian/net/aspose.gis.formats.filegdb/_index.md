@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.FileGdb
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.FileGdbनेमस्पेस ईएसआरआई फ़इल जयडेटबेस प्ररूप के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Formats.FileGdb"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.FileGdb नेमस्पेस ESRI फ़ाइल जियोडेटाबेस फ़ॉर्मेट के साथ काम करने के लिए क्लासेस प्रदान करता है।"
 type: docs
-weight: 50
+weight: 250
 url: /hi/net/aspose.gis.formats.filegdb/
 ---
-`Aspose.Gis.Formats.FileGdb`नेमस्पेस ईएसआरआई फ़ाइल जियोडेटाबेस प्रारूप के साथ काम करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Formats.FileGdb` नामस्थान ESRI फ़ाइल जियोडेटाबेस फ़ॉर्मेट के साथ काम करने के लिए क्लासेज़ प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | एक FileGDB परत के अंदर सटीक समन्वय ग्रिड। |
-| [FileGdbDriver](./filegdbdriver/) | ESRI फ़ाइल जियोडेटाबेस प्रारूप के लिए एक ड्राइवर। |
-| [FileGdbOptions](./filegdboptions/) | फाइलजीडीबी प्रारूप के लिए ड्राइवर-विशिष्ट विकल्प। |
+| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | FileGDB लेयर के भीतर एक समन्वय सटीकता ग्रिड। |
+| [FileGdbDriver](./filegdbdriver/) | ESRI फ़ाइल जियोडेटाबेस फ़ॉर्मेट के लिए ड्राइवर। |
+| [FileGdbOptions](./filegdboptions/) | FileGDB फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। |
 
 

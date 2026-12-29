@@ -1,0 +1,45 @@
+---
+title: "क्लास InfiniteCacheTKeyTValue"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Common.Collections.InfiniteCache2TKeyTValue क्लास।"
+type: docs
+weight: 150
+url: /hi/net/aspose.gis.common.collections/infinitecache-2/
+---
+## InfiniteCache&lt;TKey,TValue&gt; class
+
+```csharp
+public class InfiniteCache<TKey, TValue> : ICache<TKey, TValue>
+```
+
+## कंस्ट्रक्टर्स
+
+| नाम | विवरण |
+| --- | --- |
+| [InfiniteCache](infinitecache/#constructor)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [InfiniteCache](infinitecache/#constructor_1)(int) |  |
+
+## गुण
+
+| नाम | विवरण |
+| --- | --- |
+| [Count](../../aspose.gis.common.collections/infinitecache-2/count/) { get; } |  |
+
+## विधियाँ
+
+| नाम | विवरण |
+| --- | --- |
+| [Add](../../aspose.gis.common.collections/infinitecache-2/add/)(TKey, TValue) |  |
+| [Clear](../../aspose.gis.common.collections/infinitecache-2/clear/)() |  |
+| [ContainsKey](../../aspose.gis.common.collections/infinitecache-2/containskey/)(TKey) |  |
+| [Get](../../aspose.gis.common.collections/infinitecache-2/get/)(TKey) |  |
+| [GetEnumerator](../../aspose.gis.common.collections/infinitecache-2/getenumerator/)() |  |
+| [TryGetValue](../../aspose.gis.common.collections/infinitecache-2/trygetvalue/)(TKey, out TValue) |  |
+
+### साथ ही देखें
+
+* interface [ICache&lt;TKey,TValue&gt;](../icache-2/)
+* namespace [Aspose.Gis.Common.Collections](../../aspose.gis.common.collections/)
+* assembly [Aspose.GIS](../../)
+
+

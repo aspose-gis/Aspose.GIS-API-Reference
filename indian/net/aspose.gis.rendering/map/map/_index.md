@@ -1,36 +1,52 @@
 ---
-title: Map.Map
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map नर्मत. क नय उदहरण बनत हैनक्श वर्ग.
+title: "Map.Map"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map कंस्ट्रक्टर। Map क्लास का नया इंस्टेंस बनाता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering/map/map/
 ---
-## Map constructor
+## Map(Measurement, Measurement) {#constructor_1}
 
-का नया उदाहरण बनाता है`नक्शा` वर्ग.
+`Map` क्लास का नया इंस्टेंस बनाता है।
 
 ```csharp
 public Map(Measurement width, Measurement height)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| width | Measurement | मानचित्र की चौड़ाई। |
-| height | Measurement | मानचित्र की ऊँचाई। |
+| width | माप | नक्शे की चौड़ाई। |
+| height | माप | नक्शे की ऊँचाई। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentException | चौड़ाई या ऊंचाई की इकाई हैMapUnits . |
-| ArgumentOutOfRangeException | चौड़ाई या ऊंचाई ऋणात्मक या शून्य है। |
+| ArgumentException | चौड़ाई या ऊँचाई की इकाई MapUnits है। |
+| ArgumentOutOfRangeException | चौड़ाई या ऊँचाई नकारात्मक या शून्य है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Map() {#constructor}
+
+`Map` क्लास का नया इंस्टेंस बनाता है।
+
+```csharp
+public Map()
+```
+
+### साथ ही देखें
+
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

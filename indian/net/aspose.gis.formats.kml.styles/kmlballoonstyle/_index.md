@@ -1,14 +1,14 @@
 ---
-title: Class KmlBalloonStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle कक्ष. नर्दष्ट करत है क ववरण गुब्बर कैसे बनय जत है
+title: "क्लास KmlBalloonStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle क्लास। वर्णन बैलून कैसे बनाया जाता है, इसे निर्दिष्ट करता है"
 type: docs
-weight: 430
+weight: 2070
 url: /hi/net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ---
 ## KmlBalloonStyle class
 
-निर्दिष्ट करता है कि विवरण गुब्बारा कैसे बनाया जाता है।
+विवरण बैलून कैसे बनाया जाता है, यह निर्दिष्ट करता है।
 
 ```csharp
 public class KmlBalloonStyle
@@ -24,14 +24,14 @@ public class KmlBalloonStyle
 
 | नाम | विवरण |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | ग्राफिक तत्व की पृष्ठभूमि का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान हैWhite . |
-| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | नियंत्रित करता है कि क्या गुब्बारा प्रदर्शित या छिपा हुआ है। डिफ़ॉल्ट मान हैShow |
-| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | गुब्बारे में प्रदर्शित पाठ निर्दिष्ट करता है। डिफ़ॉल्ट मान है`null` . |
-| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | पाठ के अग्रभूमि रंग को निर्दिष्ट करता है। डिफ़ॉल्ट मान हैBlack . |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | ग्राफ़िक तत्व का बैकग्राउंड रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है। |
+| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | बैलून को प्रदर्शित या छिपाया जाए, इसे नियंत्रित करता है। डिफ़ॉल्ट मान Show है। |
+| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | बैलून में प्रदर्शित होने वाला टेक्स्ट निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` है। |
+| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | टेक्स्ट का फ़ोरग्राउंड रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान Black है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

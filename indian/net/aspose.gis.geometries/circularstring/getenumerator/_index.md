@@ -1,28 +1,28 @@
 ---
-title: CircularString.GetEnumerator
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString तरक. एक एन्यूमरेटर लटत है ज संग्रह के मध्यम से पुनरवृत करत है
+title: "CircularString.GetEnumerator"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString मेथड। एक एनेमरेटर लौटाता है जो कलेक्शन के माध्यम से इटरेट करता है"
 type: docs
 weight: 150
 url: /hi/net/aspose.gis.geometries/circularstring/getenumerator/
 ---
 ## CircularString.GetEnumerator method
 
-एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है।
+एक इटरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है।
 
 ```csharp
 public IEnumerator<IPoint> GetEnumerator()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-एक प्रगणक जिसका उपयोग संग्रह के माध्यम से पुनरावृति करने के लिए किया जा सकता है।
+एक एनेमरेटर जो संग्रह के माध्यम से इटररेट करने के लिए उपयोग किया जा सकता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

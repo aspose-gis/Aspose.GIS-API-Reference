@@ -1,27 +1,27 @@
 ---
-title: MultiCurve.IsClosed
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MultiCurve संपत्त. नर्धरत करत है क क्य यह वक्र बंद है
+title: "MultiCurve.IsClosed"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MultiCurve प्रॉपर्टी। निर्धारित करता है कि यह कर्व बंद है या नहीं"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geometries/multicurve/isclosed/
 ---
 ## MultiCurve.IsClosed property
 
-निर्धारित करता है कि क्या यह वक्र बंद है।
+निर्धारित करता है कि यह वक्र बंद है या नहीं।
 
 ```csharp
 public virtual bool IsClosed { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`true` अगर यह उदाहरण बंद है; अन्यथा,`false` .
+`true` यदि यह इंस्टेंस बंद है; अन्यथा, `false`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MultiCurve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../multicurve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

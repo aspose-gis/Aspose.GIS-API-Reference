@@ -1,14 +1,14 @@
 ---
-title: Class KmlIconStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconStyle कक्ष. नर्दष्ट करत है क kmlPlacemarks और kmlPhotoOverlay with a kmlPoint ज्यमत के लए आइकन कैसे अर्थ ब्रउज़र क सूच और भगलक दृश्यं में बनए जते हैं.
+title: "क्लास KmlIconStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconStyle क्लास। यह निर्दिष्ट करता है कि kmlPlacemarks और kmlPhotoOverlay के आइकॉन, जिनका kmlPoint ज्यामिति है, पृथ्वी ब्राउज़र सूची और भौगोलिक दृश्यों में कैसे खींचे जाते हैं"
 type: docs
-weight: 490
+weight: 2130
 url: /hi/net/aspose.gis.formats.kml.styles/kmliconstyle/
 ---
 ## KmlIconStyle class
 
-निर्दिष्ट करता है कि kml:Placemarks और kml:PhotoOverlay with a kml:Point ज्यामिति के लिए आइकन कैसे अर्थ ब्राउज़र की सूची और भौगोलिक दृश्यों में बनाए जाते हैं.
+निर्दिष्ट करता है कि kml:Placemarks और kml:PhotoOverlay के साथ kml:Point ज्यामिति के आइकन पृथ्वी ब्राउज़र की सूची और भौगोलिक दृश्यों में कैसे खींचे जाते हैं।
 
 ```csharp
 public class KmlIconStyle : KmlAbstractColorStyle
@@ -24,17 +24,17 @@ public class KmlIconStyle : KmlAbstractColorStyle
 
 | नाम | विवरण |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफिक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मानWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफिक तत्व के रंग मोड को निर्दिष्ट करता है। डिफ़ॉल्ट मान: सामान्य। |
-| [Heading](../../aspose.gis.formats.kml.styles/kmliconstyle/heading/) { get; set; } | दिशा (उत्तर, दक्षिण, पूर्व, पश्चिम), दशमलव डिग्री में। मान 0 (उत्तर) से लेकर 360 डिग्री तक हैं। डिफ़ॉल्ट मान '0' है। |
-| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | आइकन पर संदर्भ बिंदु की स्थिति निर्दिष्ट करता है जो स्थान-चिह्न में निर्दिष्ट बिंदु से जुड़ा हुआ है। डिफ़ॉल्ट मान है`null` मतलब हॉटस्पॉट छूट गया है. |
-| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | संसाधन स्थान निर्दिष्ट करता है। डिफ़ॉल्ट मान है`null` इसका मतलब है कि आइकन छूट गया है। |
-| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | स्केल कारक निर्दिष्ट करता है जिसे ग्राफिक तत्व पर लागू किया जाएगा। डिफ़ॉल्ट मान '1' है। |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | ग्राफ़िक तत्व का रंग निर्दिष्ट करता है। डिफ़ॉल्ट मान White है। |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | ग्राफ़िक तत्व का रंग मोड निर्दिष्ट करता है। डिफ़ॉल्ट मान: normal। |
+| [Heading](../../aspose.gis.formats.kml.styles/kmliconstyle/heading/) { get; set; } | दिशा (North, South, East, West), दशमलव डिग्री में। मान 0 (North) से 360 डिग्री तक होते हैं। डिफ़ॉल्ट मान '0' है। |
+| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Placemark में निर्दिष्ट बिंदु से जुड़ी आइकॉन पर रेफ़रेंस पॉइंट की स्थिति निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` का अर्थ है कि HotSpot अनुपस्थित है। |
+| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | संसाधन स्थान निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` का अर्थ है कि आइकॉन अनुपस्थित है। |
+| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | ग्राफ़िक तत्व पर लागू किए जाने वाले स्केल फ़ैक्टर को निर्दिष्ट करता है। डिफ़ॉल्ट मान '1' है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

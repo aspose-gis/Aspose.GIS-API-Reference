@@ -1,7 +1,7 @@
 ---
-title: Point.GeometryType
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Point संपत्त. ज्यमत क प्रकर प्रप्त करत है
+title: "Point.GeometryType"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Point प्रॉपर्टी। Geometry का प्रकार प्राप्त करता है"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.geometries/point/geometrytype/
@@ -14,15 +14,15 @@ url: /hi/net/aspose.gis.geometries/point/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-ज्यामिति का प्रकार।
+geometry का प्रकार।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryType](../../geometrytype/)
 * class [Point](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../point/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

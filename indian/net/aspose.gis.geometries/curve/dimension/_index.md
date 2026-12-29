@@ -1,24 +1,24 @@
 ---
-title: Curve.Dimension
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Curve संपत्त. इसक समयक आयम प्रप्त करत हैGeometry .
+title: "Curve.Dimension"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Curve प्रॉपर्टी। इस ज्यामिति का टोपोलॉजिकल आयाम प्राप्त करता है।"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/curve/dimension/
 ---
 ## Curve.Dimension property
 
-इसका सामयिक आयाम प्राप्त करता है[`Geometry`](../../geometry/) .
+इस [`Geometry`](../../geometry/) की टोपोलॉजिकल डाइमेंशन प्राप्त करता है।
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Curve](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../curve/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

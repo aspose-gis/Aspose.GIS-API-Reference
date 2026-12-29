@@ -1,14 +1,14 @@
 ---
-title: Class IdentifiableObject
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.IdentifiableObject कक्ष. उस वस्तु क प्रतनधत्व करत है जसमें EPSG कड और नम ह सकत है
+title: "क्लास IdentifiableObject"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.SpatialReferencing.IdentifiableObject क्लास। एक वस्तु का प्रतिनिधित्व करता है जिसके पास EPSG कोड और नाम हो सकता है।"
 type: docs
-weight: 2150
+weight: 4600
 url: /hi/net/aspose.gis.spatialreferencing/identifiableobject/
 ---
 ## IdentifiableObject class
 
-उस वस्तु का प्रतिनिधित्व करता है जिसमें EPSG कोड और नाम हो सकता है।
+एक ऑब्जेक्ट को दर्शाता है जिसमें EPSG कोड और नाम हो सकता है।
 
 ```csharp
 public class IdentifiableObject
@@ -18,19 +18,19 @@ public class IdentifiableObject
 
 | नाम | विवरण |
 | --- | --- |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि यह वस्तु पहचानकर्ता ईपीएसजी पहचानकर्ता है - इसका कोड लौटाएं। अन्यथा - वापसी -1. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचान योग्य वस्तु का पहचानकर्ता। |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | यदि इस वस्तु का पहचानकर्ता EPSG पहचानकर्ता है - उसका कोड लौटाएँ। अन्यथा -1 लौटाएँ। |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | इस पहचाने योग्य वस्तु का पहचानकर्ता। |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | इस वस्तु का नाम। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | एक स्ट्रिंग रिटर्न जो मौजूदा वस्तु का प्रतिनिधित्व करता है। |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | वर्तमान वस्तु का प्रतिनिधित्व करने वाली स्ट्रिंग लौटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

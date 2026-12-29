@@ -1,14 +1,14 @@
 ---
-title: Class TopoJsonTransform
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.TopoJson.TopoJsonTransform कक्ष. एक ट्रंसफ़र्म ऑब्जेक्ट जसक उपयग TopoJSON फ़इल लखते समय नर्देशंक क परमणत करने के लए कय ज सकत है
+title: "क्लास TopoJsonTransform"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.TopoJson.TopoJsonTransform क्लास। एक ट्रांसफ़ॉर्म ऑब्जेक्ट जो TopoJSON फ़ाइल लिखते समय निर्देशांक को क्वांटाइज़ करने के लिए उपयोग किया जा सकता है"
 type: docs
-weight: 720
+weight: 2380
 url: /hi/net/aspose.gis.formats.topojson/topojsontransform/
 ---
 ## TopoJsonTransform class
 
-एक ट्रांसफ़ॉर्म ऑब्जेक्ट जिसका उपयोग TopoJSON फ़ाइल लिखते समय निर्देशांक को परिमाणित करने के लिए किया जा सकता है।
+एक ट्रांसफ़ॉर्म ऑब्जेक्ट जो TopoJSON फ़ाइल लिखते समय निर्देशांक को क्वांटाइज़ करने के लिए उपयोग किया जा सकता है।
 
 ```csharp
 public class TopoJsonTransform
@@ -18,24 +18,24 @@ public class TopoJsonTransform
 
 | नाम | विवरण |
 | --- | --- |
-| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | का नया उदाहरण बनाएं`TopoJsonTransform` . |
+| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | `TopoJsonTransform` का नया इंस्टेंस बनाएं। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | एक्स निर्देशांक पर लागू करने के लिए स्केल। |
-| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | X निर्देशांक पर लागू करने के लिए अनुवाद करें. |
-| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Y निर्देशांक पर लागू होने वाला पैमाना. |
-| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Y निर्देशांक पर लागू करने के लिए अनुवाद करें. |
+| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | X निर्देशांक पर लागू करने के लिए स्केल। |
+| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | X निर्देशांक पर लागू करने के लिए अनुवाद। |
+| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Y निर्देशांक पर लागू करने के लिए स्केल। |
+| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Y निर्देशांक पर लागू करने के लिए अनुवाद। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-ट्रांसफ़ॉर्म ऑब्जेक्ट पर अधिक जानकारी के लिए TopoJSON विनिर्देश देखें।
+ट्रांसफ़ॉर्म ऑब्जेक्ट के बारे में अधिक विवरण के लिए TopoJSON विनिर्देश देखें।
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
+* assembly [Aspose.GIS](../../)
 
 

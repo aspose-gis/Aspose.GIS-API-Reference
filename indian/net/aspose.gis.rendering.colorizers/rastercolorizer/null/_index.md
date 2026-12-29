@@ -1,24 +1,24 @@
 ---
-title: RasterColorizer.Null
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterColorizer संपत्त. दNullColorizer कुछ भ नहं खंचत है और प्रभव ढंग से उन कशकओं के प्रतपदन क छड़ देत है जन पर इसे लगू कय जत है.
+title: "RasterColorizer.Null"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterColorizer प्रॉपर्टी। NullColorizer कुछ नहीं ड्रॉ करता और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को स्किप करता है जिन पर इसे लागू किया गया है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.rendering.colorizers/rastercolorizer/null/
 ---
 ## RasterColorizer.Null property
 
-द[`NullColorizer`](../../nullcolorizer/) कुछ भी नहीं खींचता है और प्रभावी ढंग से उन कोशिकाओं के प्रतिपादन को छोड़ देता है जिन पर इसे लागू किया जाता है.
+यह [`NullColorizer`](../../nullcolorizer/) कुछ नहीं ड्रॉ करता और प्रभावी रूप से उन कोशिकाओं के रेंडरिंग को स्किप करता है जिन पर इसे लागू किया गया है।
 
 ```csharp
 public static NullColorizer Null { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NullColorizer](../../nullcolorizer/)
 * class [RasterColorizer](../)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: KmlItemIcon.State
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: KmlItemIcon संपत्त. NetworkLink य फ़ल्डर क वर्तमन स्थत नर्दष्ट करत है. डफ़ल्ट मन हैNone .
+title: "KmlItemIcon.State"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "KmlItemIcon property. नेटवर्कलिंक या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है। डिफ़ॉल्ट मान None है।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.formats.kml.styles/kmlitemicon/state/
 ---
 ## KmlItemIcon.State property
 
-NetworkLink या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है. डिफ़ॉल्ट मान हैNone .
+NetworkLink या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है। डिफ़ॉल्ट मान None है।
 
 ```csharp
 public KmlItemIconStates State { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * enum [KmlItemIconStates](../../kmlitemiconstates/)
 * class [KmlItemIcon](../)
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

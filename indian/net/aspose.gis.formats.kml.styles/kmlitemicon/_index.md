@@ -1,14 +1,14 @@
 ---
-title: Class KmlItemIcon
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIcon कक्ष. सूच में एक आइकन संसधन स्थन नर्दष्ट करत है
+title: "क्लास KmlItemIcon"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIcon क्लास। सूची में एक आइकॉन संसाधन स्थान निर्दिष्ट करता है"
 type: docs
-weight: 500
+weight: 2140
 url: /hi/net/aspose.gis.formats.kml.styles/kmlitemicon/
 ---
 ## KmlItemIcon class
 
-सूची में एक आइकन संसाधन स्थान निर्दिष्ट करता है।
+सूची में आइकन संसाधन स्थान निर्दिष्ट करता है।
 
 ```csharp
 public class KmlItemIcon
@@ -24,13 +24,13 @@ public class KmlItemIcon
 
 | नाम | विवरण |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | URL के रूप में संसाधन स्थान निर्दिष्ट करता है। डिफ़ॉल्ट मान है`null` मतलब href कोई नहीं है. |
-| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | NetworkLink या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है. डिफ़ॉल्ट मान हैNone . |
-| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | NetworkLink या फ़ोल्डर की अतिरिक्त स्थिति निर्दिष्ट करता है. डिफ़ॉल्ट मान हैNone . |
+| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | संसाधन स्थान को URL के रूप में निर्दिष्ट करता है। डिफ़ॉल्ट मान `null` का अर्थ है कि href नहीं है। |
+| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | NetworkLink या फ़ोल्डर की वर्तमान स्थिति निर्दिष्ट करता है। डिफ़ॉल्ट मान None है। |
+| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | NetworkLink या फ़ोल्डर की अतिरिक्त स्थिति निर्दिष्ट करता है। डिफ़ॉल्ट मान None है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

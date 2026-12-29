@@ -1,14 +1,14 @@
 ---
-title: Class FeatureAttributeCollection
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.FeatureAttributeCollection कक्ष. एFeatureAttributeCollection परभषत करत है क a के लए कनस वशेषतएँ उपलब्ध हैंFeature .
+title: "क्लास FeatureAttributeCollection"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.FeatureAttributeCollection क्लास। एक FeatureAttributeCollection यह परिभाषित करता है कि एक फीचर के लिए कौन से एट्रिब्यूट उपलब्ध हैं।"
 type: docs
-weight: 150
+weight: 1640
 url: /hi/net/aspose.gis/featureattributecollection/
 ---
 ## FeatureAttributeCollection class
 
-ए`FeatureAttributeCollection` परिभाषित करता है कि a के लिए कौन-सी विशेषताएँ उपलब्ध हैं[`Feature`](../feature/) .
+`FeatureAttributeCollection` यह परिभाषित करता है कि एक [`Feature`](../feature/) के लिए कौन से एट्रिब्यूट उपलब्ध हैं।
 
 ```csharp
 public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
@@ -18,27 +18,27 @@ public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
 
 | नाम | विवरण |
 | --- | --- |
-| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | एट्रिब्यूट्स की संख्या प्राप्त करता है[`Feature`](../feature/) . |
-| [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | यह इंगित करने वाला मान प्राप्त करता है कि यह विशेषता संग्रह लॉक है या नहीं। |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | हो जाता है या सेट करता है[`FeatureAttribute`](../featureattribute/) निर्दिष्ट सूचकांक पर। |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | हो जाता है या सेट करता है[`FeatureAttribute`](../featureattribute/) निर्दिष्ट नाम के साथ. |
+| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | एक [`Feature`](../feature/) में एट्रिब्यूट की संख्या प्राप्त करता है। |
+| [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | यह दर्शाने वाला मान प्राप्त करता है कि यह एट्रिब्यूट संग्रह लॉक है या नहीं। |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | निर्दिष्ट इंडेक्स पर स्थित [`FeatureAttribute`](../featureattribute/) को प्राप्त करता है या सेट करता है। |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | निर्दिष्ट नाम के साथ [`FeatureAttribute`](../featureattribute/) को प्राप्त करता है या सेट करता है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
 | [Add](../../aspose.gis/featureattributecollection/add/)(FeatureAttribute) | संग्रह में एक विशेषता जोड़ता है। |
-| [Contains](../../aspose.gis/featureattributecollection/contains/)(string) | निर्धारित करता है कि विशेषता संग्रह में निर्दिष्ट नाम के साथ एक विशेषता है या नहीं। |
-| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | एक एन्यूमरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
-| [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | एट्रिब्यूट की खोज करता है और उसका शून्य-आधारित इंडेक्स लौटाता है. |
-| [Lock](../../aspose.gis/featureattributecollection/lock/)() | आगे संशोधनों को रोकने के लिए इस विशेषता संग्रह को लॉक करता है। |
+| [Contains](../../aspose.gis/featureattributecollection/contains/)(string) | निर्दिष्ट नाम वाली विशेषता संग्रह में मौजूद है या नहीं निर्धारित करता है। |
+| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | एक इटरेटर लौटाता है जो संग्रह के माध्यम से पुनरावृति करता है। |
+| [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | विशेषता को खोजता है और उसका शून्य-आधारित अनुक्रमांक लौटाता है। |
+| [Lock](../../aspose.gis/featureattributecollection/lock/)() | आगे के संशोधनों को रोकने के लिए इस विशेषता संग्रह को लॉक करता है। |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove)(int) | संग्रह से विशेषता को हटाता है। |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove_1)(string) | संग्रह से विशेषता को हटाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeatureAttribute](../featureattribute/)
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

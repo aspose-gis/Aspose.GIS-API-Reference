@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityName
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Identifier संपत्त. प्रधकरण क एक नम जसने एक दयAuthorityUniqueIdentifier .
+title: "Identifier.AuthorityName"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Identifier प्रॉपर्टी। एक अधिकार का नाम जिसने AuthorityUniqueIdentifier दिया।"
 type: docs
 weight: 30
 url: /hi/net/aspose.gis.spatialreferencing/identifier/authorityname/
 ---
 ## Identifier.AuthorityName property
 
-प्राधिकरण का एक नाम, जिसने एक दिया[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) .
+एक अधिकार का नाम, जिसने एक [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) दिया।
 
 ```csharp
 public string AuthorityName { get; }
 ```
 
-### उदाहरण
+## उदाहरण
 
-ईपीएसजी
+EPSG
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Identifier](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../identifier/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

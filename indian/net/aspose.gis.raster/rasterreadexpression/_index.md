@@ -1,30 +1,30 @@
 ---
-title: Delegate RasterReadExpression
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: एक प्रतनध क प्रतनधत्व करत है ज अभव्यक्त पढ़ रह है
+title: "डेलीगेट RasterReadExpression"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "एक डेलीगेट को दर्शाता है जो अभिव्यक्ति पढ़ रहा है"
 type: docs
-weight: 1400
+weight: 3840
 url: /hi/net/aspose.gis.raster/rasterreadexpression/
 ---
 ## RasterReadExpression delegate
 
-एक प्रतिनिधि का प्रतिनिधित्व करता है, जो अभिव्यक्ति पढ़ रहा है।
+एक डेलीगेट का प्रतिनिधित्व करता है, जो अभिव्यक्ति पढ़ रहा है।
 
 ```csharp
 public delegate void RasterReadExpression(RasterExpressionContext context, 
     IRasterValues rasterValues);
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| context | RasterExpressionContext | मूल्य प्रसंग। |
-| rasterValues | IRasterValues | पढ़े गए मान। |
+| कॉन्टेक्स्ट | RasterExpressionContext | वैल्यू कॉन्टेक्स्ट। |
+| rasterValues | IRasterValues | पढ़ी गई वैल्यूज़। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [RasterExpressionContext](../rasterexpressioncontext/)
 * interface [IRasterValues](../irastervalues/)
-* नाम स्थान [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

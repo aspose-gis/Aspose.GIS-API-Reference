@@ -1,30 +1,30 @@
 ---
-title: Class SvgRenderer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Formats.Svg.SvgRenderer कक्ष. एRenderer ज प्रस्तुत करत हैMap एसवज फ़इल में.
+title: "क्लास SvgRenderer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Formats.Svg.SvgRenderer क्लास। एक Renderer जो Map को SVG फ़ाइल में रेंडर करता है।"
 type: docs
-weight: 1590
+weight: 4040
 url: /hi/net/aspose.gis.rendering.formats.svg/svgrenderer/
 ---
 ## SvgRenderer class
 
-ए[`Renderer`](../../aspose.gis.rendering/renderer/) जो प्रस्तुत करता है[`Map`](../../aspose.gis.rendering/map/) एसवीजी फ़ाइल में.
+एक [`Renderer`](../../aspose.gis.rendering/renderer/) जो [`Map`](../../aspose.gis.rendering/map/) को SVG फ़ाइल में रेंडर करता है।
 
 ```csharp
 public class SvgRenderer : Renderer
 ```
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | मानचित्र प्रस्तुत करता है। |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | मानचित्र प्रस्तुत करता है। |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | मानचित्र को रेंडर करता है। |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | मानचित्र को रेंडर करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* नाम स्थान [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
+* assembly [Aspose.GIS](../../)
 
 

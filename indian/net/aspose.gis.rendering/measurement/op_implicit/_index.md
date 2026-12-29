@@ -1,31 +1,31 @@
 ---
-title: Measurement.op_Implicit
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement तरक. क एक नय उदहरण देत हैमप ज पक्सेल में लंबई क प्रतनधत्व करत है
+title: "Measurement.op_Implicit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement विधि. एक नया Measurement उदाहरण लौटाता है जो पिक्सेल में लंबाई दर्शाता है"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis.rendering/measurement/op_implicit/
 ---
 ## Measurement Implicit operator
 
-का एक नया उदाहरण देता है`माप` जो पिक्सेल में लंबाई का प्रतिनिधित्व करता है।
+एक नया `Measurement` उदाहरण लौटाता है जो पिक्सेल में लंबाई को दर्शाता है।
 
 ```csharp
 public static implicit operator Measurement(double pixels)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| pixels | Double | पिक्सेल की संख्या। |
+| पिक्सेल | Double | पिक्सेल की संख्या। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का नया उदाहरण`माप` कक्षा।
+`Measurement` वर्ग का नया उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

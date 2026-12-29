@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.ReportCommonAttributes
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: OsmXmlOptions संपत्त. समन्य OSM वशेषतओं क रपर्ट करें दृश्य संस्करण परवर्तन टइमस्टैम्प उपयगकर्त और यूआईड
+title: "OsmXmlOptions.ReportCommonAttributes"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "OsmXmlOptions प्रॉपर्टी। सामान्य OSM एट्रिब्यूट्स जैसे visible, version, changeset, timestamp, user और uid को रिपोर्ट करें। सामान्य एट्रिब्यूट्स को फीचर एट्रिब्यूट्स के रूप में osm_ प्रीफ़िक्स के साथ रिपोर्ट किया जाएगा, उदाहरण के लिए osm_user, osm_timestamp आदि"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.formats.osmxml/osmxmloptions/reportcommonattributes/
 ---
 ## OsmXmlOptions.ReportCommonAttributes property
 
-सामान्य OSM विशेषताओं की रिपोर्ट करें: दृश्य, संस्करण, परिवर्तन, टाइमस्टैम्प, उपयोगकर्ता और यूआईडी।
+सामान्य OSM एट्रिब्यूट्स रिपोर्ट करें: visible, version, changeset, timestamp, user और uid। सामान्य एट्रिब्यूट्स को फीचर एट्रिब्यूट्स के रूप में "osm_" प्रीफ़िक्स के साथ रिपोर्ट किया जाएगा, जैसे osm_user, osm_timestamp, आदि।
 
 ```csharp
 public bool ReportCommonAttributes { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [OsmXmlOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

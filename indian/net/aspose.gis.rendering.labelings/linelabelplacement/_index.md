@@ -1,14 +1,14 @@
 ---
-title: Class LineLabelPlacement
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement कक्ष. लइन लेबल प्लेसमेंट लेबल क लइन के सथ रखत है
+title: "क्लास LineLabelPlacement"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement क्लास। लाइन लेबल प्लेसमेंट लेबल को रेखा के साथ रखता है।"
 type: docs
-weight: 1650
+weight: 4100
 url: /hi/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-लाइन लेबल प्लेसमेंट लेबल को लाइन के साथ रखता है।
+लाइन लेबल प्लेसमेंट लेबल को रेखा के साथ रखता है।
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
@@ -18,27 +18,27 @@ public class LineLabelPlacement : LabelPlacement
 
 | नाम | विवरण |
 | --- | --- |
-| [LineLabelPlacement](linelabelplacement/#constructor)() | नया उदाहरण बनाता है। |
-| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | नया उदाहरण बनाता है। |
+| [LineLabelPlacement](linelabelplacement/#constructor)() | नया इंस्टेंस बनाता है। |
+| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | निर्दिष्ट करता है कि कैसे लेबल रैखिक पथ के साथ संरेखित है। डिफ़ॉल्ट हैParallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | जब उपयोग किया जाता हैCurvedघुमावदार लेबल में दो अनुवर्ती वर्णों के बीच डिग्री में अधिकतम कोण सेट करता है। डिफ़ॉल्ट 25. है |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | रैखिक पथ से ऑफ़सेट. धनात्मक मान रेखा के बाईं ओर ऑफ़सेट होते हैं, ऋणात्मक दाईं ओर। डिफ़ॉल्ट 0. है |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | निर्दिष्ट करता है कि लेबल रैखिक पथ के साथ कैसे संरेखित है। डिफ़ॉल्ट रूप से Parallel है। |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | जब Curved के साथ उपयोग किया जाता है तो घुमावदार लेबल में दो क्रमिक अक्षरों के बीच अधिकतम कोण डिग्री में सेट करता है। डिफ़ॉल्ट 25 है। |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | रैखिक पथ से ऑफ़सेट। सकारात्मक मान पथ के बाएँ ओर ऑफ़सेट करते हैं, नकारात्मक दाएँ ओर। डिफ़ॉल्ट 0 है। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | इस उदाहरण को क्लोन करता है। |
+| override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | इस उदाहरण की प्रतिलिपि बनाता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [LabelPlacement](../labelplacement/)
-* नाम स्थान [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

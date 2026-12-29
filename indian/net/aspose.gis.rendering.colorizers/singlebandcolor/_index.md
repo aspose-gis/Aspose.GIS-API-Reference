@@ -1,14 +1,14 @@
 ---
-title: Class SingleBandColor
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Colorizers.SingleBandColor कक्ष. संगल बैंड कलरइज़र रस्टर के लए एक ग्रे घटक नर्दष्ट करत है
+title: "क्लास SingleBandColor"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Colorizers.SingleBandColor क्लास। सिंगल बैंड कलराइज़र रास्टर के लिए एक ग्रे घटक निर्दिष्ट करता है।"
 type: docs
-weight: 1540
+weight: 3990
 url: /hi/net/aspose.gis.rendering.colorizers/singlebandcolor/
 ---
 ## SingleBandColor class
 
-सिंगल बैंड कलराइज़र रास्टर के लिए एक ग्रे घटक निर्दिष्ट करता है।
+सिंगल बैंड कलराइज़र रास्टर के लिए ग्रे घटक निर्दिष्ट करता है।
 
 ```csharp
 public class SingleBandColor : RasterColorizer
@@ -18,7 +18,7 @@ public class SingleBandColor : RasterColorizer
 
 | नाम | विवरण |
 | --- | --- |
-| [SingleBandColor](singlebandcolor/)() | डिफ़ॉल्ट कंस्ट्रक्टर। |
+| [SingleBandColor](singlebandcolor/)() | `SingleBandColor` क्लास का एक नया उदाहरण आरंभ करता है। |
 
 ## गुण
 
@@ -26,10 +26,10 @@ public class SingleBandColor : RasterColorizer
 | --- | --- |
 | [GrayBand](../../aspose.gis.rendering.colorizers/singlebandcolor/grayband/) { get; set; } | हमारे रास्टर के लिए ग्रे घटक निर्दिष्ट करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterColorizer](../rastercolorizer/)
-* नाम स्थान [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

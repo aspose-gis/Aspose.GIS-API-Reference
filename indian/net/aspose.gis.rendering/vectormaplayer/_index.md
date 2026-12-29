@@ -1,14 +1,14 @@
 ---
-title: Class VectorMapLayer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.VectorMapLayer कक्ष. अंदर एक परतMap ज सदश परत डेट क प्रतनधत्व करत है.
+title: "क्लास VectorMapLayer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.VectorMapLayer क्लास। मानचित्र के अंदर एक लेयर जो वेक्टर लेयर डेटा का प्रतिनिधित्व करती है।"
 type: docs
-weight: 2000
+weight: 4450
 url: /hi/net/aspose.gis.rendering/vectormaplayer/
 ---
 ## VectorMapLayer class
 
-अंदर एक परत[`Map`](../map/) जो सदिश परत डेटा का प्रतिनिधित्व करता है.
+एक लेयर [`Map`](../map/) के अंदर जो वेक्टर लेयर डेटा का प्रतिनिधित्व करती है।
 
 ```csharp
 public class VectorMapLayer : MapLayer
@@ -18,35 +18,36 @@ public class VectorMapLayer : MapLayer
 
 | नाम | विवरण |
 | --- | --- |
-| [VectorMapLayer](vectormaplayer/#constructor)(FeaturesSequence) | डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है। |
-| [VectorMapLayer](vectormaplayer/#constructor_1)(FeaturesSequence, VectorSymbolizer) | डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है। |
-| [VectorMapLayer](vectormaplayer/#constructor_5)(VectorLayer, bool) | डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है। |
-| [VectorMapLayer](vectormaplayer/#constructor_2)(FeaturesSequence, VectorSymbolizer, Labeling) | डिफ़ॉल्ट प्रतीक चिह्न के साथ नया उदाहरण बनाता है। |
-| [VectorMapLayer](vectormaplayer/#constructor_4)(VectorLayer, VectorSymbolizer, bool) | नया उदाहरण बनाता है। |
-| [VectorMapLayer](vectormaplayer/#constructor_3)(VectorLayer, VectorSymbolizer, Labeling, bool) | नया उदाहरण बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor)(FeaturesSequence) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor_1)(FeaturesSequence, VectorSymbolizer) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor_6)(VectorLayer, bool) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor_5)(VectorLayer, VectorSymbolizer, bool) | नया इंस्टेंस बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor_2)(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ नया इंस्टेंस बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor_4)(VectorLayer, VectorSymbolizer, Labeling, bool) | नया इंस्टेंस बनाता है। |
+| [VectorMapLayer](vectormaplayer/#constructor_3)(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) | नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | इसके द्वारा प्रस्तुत सुविधाओं का क्रम`वेक्टर मैपलेयर` . |
-| [Labeling](../../aspose.gis.rendering/vectormaplayer/labeling/) { get; set; } | मानचित्र परत के ताना विकल्प निर्दिष्ट करता है। |
-| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | परत की अपारदर्शिता. |
-| [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | परत की सुविधाओं को प्रस्तुत करने के लिए उपयोग करने के लिए प्रतीक। |
+| [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | इस `VectorMapLayer` द्वारा प्रतिनिधित्व किया गया फीचर्स अनुक्रम। |
+| [Labeling](../../aspose.gis.rendering/vectormaplayer/labeling/) { get; set; } | मानचित्र लेयर के वार्प विकल्प निर्दिष्ट करता है। |
+| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | लेयर की अपारदर्शिता। |
+| [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | लेयर के फीचर्स को रेंडर करने के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/vectormaplayer/dispose/)() | संसाधनों का निपटान करता है। |
-| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld)(AbstractPath, SldImportOptions) | निर्दिष्ट पथ पर स्थित स्टाइल लेयर डिस्क्रिप्टर फ़ाइल से आयात शैली। |
-| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld_1)(string, SldImportOptions) | निर्दिष्ट पथ पर स्थित स्टाइल लेयर डिस्क्रिप्टर फ़ाइल से आयात शैली। |
-| [ImportSldFromString](../../aspose.gis.rendering/vectormaplayer/importsldfromstring/)(string, SldImportOptions) | निर्दिष्ट स्टाइल लेयर डिस्क्रिप्टर स्ट्रिंग से आयात शैली। |
+| override [Dispose](../../aspose.gis.rendering/vectormaplayer/dispose/)() | संसाधनों को मुक्त करता है। |
+| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld)(AbstractPath, SldImportOptions) | निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से स्टाइल आयात करता है। |
+| [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld_1)(string, SldImportOptions) | निर्दिष्ट पथ पर स्थित Styled Layer Descriptor फ़ाइल से स्टाइल आयात करता है। |
+| [ImportSldFromString](../../aspose.gis.rendering/vectormaplayer/importsldfromstring/)(string, SldImportOptions) | निर्दिष्ट Styled Layer Descriptor स्ट्रिंग से स्टाइल आयात करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../maplayer/)
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

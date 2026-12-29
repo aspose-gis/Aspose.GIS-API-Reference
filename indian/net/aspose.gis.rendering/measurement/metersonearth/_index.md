@@ -1,31 +1,31 @@
 ---
-title: Measurement.MetersOnEarth
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Measurement तरक. क एक नय उदहरण देत हैमप ज पृथ्व पर मटर में लंबई क प्रतनधत्व करत है.
+title: "Measurement.MetersOnEarth"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Measurement विधि. एक नया Measurement उदाहरण लौटाता है जो पृथ्वी पर मीटर में लंबाई दर्शाता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.rendering/measurement/metersonearth/
 ---
 ## Measurement.MetersOnEarth method
 
-का एक नया उदाहरण देता है`माप` जो पृथ्वी पर मीटर में लंबाई का प्रतिनिधित्व करता है.
+एक नया `Measurement` उदाहरण लौटाता है जो पृथ्वी पर मीटर में लंबाई को दर्शाता है।
 
 ```csharp
 public static Measurement MetersOnEarth(double value)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| value | Double | मीटर की संख्या। |
+| मान | Double | मीटर की संख्या। |
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-का नया उदाहरण`माप` कक्षा।
+`Measurement` वर्ग का नया उदाहरण।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * struct [Measurement](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../measurement/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

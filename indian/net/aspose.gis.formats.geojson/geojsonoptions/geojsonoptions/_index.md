@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.GeoJsonOptions
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeoJsonOptions नर्मत. नय उदहरण बनएं
+title: "GeoJsonOptions.GeoJsonOptions"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeoJsonOptions कंस्ट्रक्टर। नया इंस्टेंस बनाएं"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.formats.geojson/geojsonoptions/geojsonoptions/
 ---
 ## GeoJsonOptions constructor
 
-नया उदाहरण बनाएं।
+नई इंस्टेंस बनाएं।
 
 ```csharp
 public GeoJsonOptions()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeoJsonOptions](../)
-* नाम स्थान [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

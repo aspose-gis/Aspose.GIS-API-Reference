@@ -1,28 +1,28 @@
 ---
-title: WebTile.GetExtent
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: WebTile तरक. इस परत क एक स्थनक सम प्रस्तुत करत है
+title: "WebTile.GetExtent"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "WebTile मेथड। इस लेयर का स्पैशियल एक्सटेंट प्रस्तुत करता है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.raster.web/webtile/getextent/
 ---
 ## WebTile.GetExtent method
 
-इस परत की एक स्थानिक सीमा प्रस्तुत करता है।
+इस लेयर का स्थानिक विस्तार प्रस्तुत करता है।
 
 ```csharp
 public abstract Extent GetExtent()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस परत की एक स्थानिक सीमा।
+इस लेयर का स्पैशियल एक्सटेंट।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WebTile](../)
-* नाम स्थान [Aspose.Gis.Raster.Web](../../webtile/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

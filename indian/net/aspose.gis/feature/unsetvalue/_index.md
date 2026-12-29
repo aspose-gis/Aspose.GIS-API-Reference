@@ -1,36 +1,36 @@
 ---
-title: Feature.UnsetValue
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. इस सुवध से वशेषत मन नकलत है.
+title: "Feature.UnsetValue"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। इस फीचर से विशेषता का मान हटाता है।"
 type: docs
 weight: 130
 url: /hi/net/aspose.gis/feature/unsetvalue/
 ---
 ## Feature.UnsetValue method
 
-इस सुविधा से विशेषता मान निकालता है.
+इस फीचर से गुण का मान हटाता है।
 
 ```csharp
 public void UnsetValue(string attributeName)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
 | attributeName | String | विशेषता का नाम। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidOperationException | इस एट्रिब्यूट का मान सेट नहीं किया जा सकता. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| ArgumentNullException | विशेषता का नाम है`null`. |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidOperationException | इस विशेषता का मान अनसेट नहीं किया जा सकता। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

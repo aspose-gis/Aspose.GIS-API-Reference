@@ -1,0 +1,21 @@
+---
+title: "BufferOptions.MiterLimit"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "BufferOptions संपत्ति."
+type: docs
+weight: 50
+url: /hi/net/aspose.gis.topology.buffer/bufferoptions/miterlimit/
+---
+## BufferOptions.MiterLimit property
+
+```csharp
+public double MiterLimit { get; set; }
+```
+
+### साथ ही देखें
+
+* class [BufferOptions](../)
+* namespace [Aspose.Gis.Topology.Buffer](../../bufferoptions/)
+* assembly [Aspose.GIS](../../../)
+
+

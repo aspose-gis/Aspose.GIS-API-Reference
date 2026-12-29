@@ -1,22 +1,22 @@
 ---
-title: Interface IFeatureStyle
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.IFeatureStyle इंटरफेस. फ़चर शैलयं के पदनुक्रम क इंटरफ़ेस रूट वर्ग
+title: "इंटरफ़ेस IFeatureStyle"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.IFeatureStyle इंटरफ़ेस। फीचर स्टाइल्स पदानुक्रम की इंटरफ़ेस मूल वर्ग।"
 type: docs
-weight: 1260
+weight: 3040
 url: /hi/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-फ़ीचर शैलियों के पदानुक्रम का इंटरफ़ेस रूट वर्ग।
+फ़ीचर स्टाइल्स पदानुक्रम की इंटरफ़ेस रूट क्लास।
 
 ```csharp
 public interface IFeatureStyle
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
-* नाम स्थान [Aspose.Gis](../../aspose.gis/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

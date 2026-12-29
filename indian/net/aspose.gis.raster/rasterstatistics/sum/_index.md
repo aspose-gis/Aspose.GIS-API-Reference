@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Sum
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterStatistics संपत्त. सभ गने हुए सेल य पक्सेल मनं क यग.
+title: "RasterStatistics.Sum"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterStatistics प्रॉपर्टी। सभी गिने गए सेल या पिक्सेल मानों का योग"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.raster/rasterstatistics/sum/
 ---
 ## RasterStatistics.Sum property
 
-सभी गिने हुए सेल या पिक्सेल मानों का योग.
+सभी गिने गए कोशिकाओं या पिक्सेल मानों का योग।
 
 ```csharp
 public double? Sum { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterStatistics](../)
-* नाम स्थान [Aspose.Gis.Raster](../../rasterstatistics/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

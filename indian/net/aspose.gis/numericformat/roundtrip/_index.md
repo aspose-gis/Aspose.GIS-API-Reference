@@ -1,27 +1,27 @@
 ---
-title: NumericFormat.RoundTrip
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: NumericFormat संपत्त. परवर्तत करत है और यह सुनश्चत करने क प्रयस करत है क एक संख्यत्मक मन ज में परवर्तत ह जत है एक स्ट्रंग क उस संख्यत्मक मन में वपस पर्स कय जत है
+title: "NumericFormat.RoundTrip"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "NumericFormat प्रॉपर्टी। एक संख्यात्मक मान को स्ट्रिंग में बदलने के बाद उसे उसी संख्यात्मक मान में पुनः पार्स करने को सुनिश्चित करने का प्रयास करती है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-परिवर्तित करता है और यह सुनिश्चित करने का प्रयास करता है कि एक संख्यात्मक मान जो में परिवर्तित हो जाता है, एक स्ट्रिंग को उसी संख्यात्मक मान में वापस पार्स किया जाता है।
+एक संख्यात्मक मान को स्ट्रिंग में परिवर्तित करने के बाद उसे फिर से उसी संख्यात्मक मान में पार्स किया जा सके, यह सुनिश्चित करने के लिए परिवर्तित करता है और प्रयास करता है।
 
 ```csharp
 public static NumericFormat RoundTrip { get; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-आंतरिक रूप से कोड WKT के माध्यम से संख्या स्ट्रिंग्स उत्पन्न कर रहा है:
+आंतरिक रूप से कोड WKT के लिए नंबर स्ट्रिंग्स जनरेट कर रहा है: coordinate.ToString("R", CultureInfo.InvariantCulture) निर्णय।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [NumericFormat](../)
-* नाम स्थान [Aspose.Gis](../../numericformat/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

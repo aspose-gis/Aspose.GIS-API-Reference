@@ -1,23 +1,23 @@
 ---
-title: Polygon.SetEmpty
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Polygon तरक. इसे बनत हैGeometry खल.
+title: "Polygon.SetEmpty"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Polygon method. इस Geometry को खाली बनाता है"
 type: docs
 weight: 150
 url: /hi/net/aspose.gis.geometries/polygon/setempty/
 ---
 ## Polygon.SetEmpty method
 
-इसे बनाता है[`Geometry`](../../geometry/) खाली.
+यह [`Geometry`](../../geometry/) को खाली बनाता है।
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Polygon](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../polygon/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

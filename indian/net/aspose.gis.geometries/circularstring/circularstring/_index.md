@@ -1,78 +1,78 @@
 ---
-title: CircularString.CircularString
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: CircularString नर्मत. क एक नय उदहरण प्ररंभ करत हैCircularString वर्ग.
+title: "CircularString.CircularString"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "CircularString कन्स्ट्रक्टर। CircularString क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-का एक नया उदाहरण प्रारंभ करता है[`CircularString`](../) वर्ग.
+[`CircularString`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CircularString()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-का एक नया उदाहरण प्रारंभ करता है[`CircularString`](../) वर्ग.
+[`CircularString`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| collection | IEnumerable`1 | अंकों का संग्रह। |
+| संग्रह | IEnumerable`1 | बिंदुओं का संग्रह। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
-| InvalidOperationException | कोई भी बिंदु खाली है (इसकी[`IsEmpty`](../../igeometry/isempty/) है`true`). |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
+| InvalidOperationException | कोई भी बिंदु खाली है (उसका [`IsEmpty`](../../igeometry/isempty/) `true` है)। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(ICircularString) {#constructor_1}
 
-का एक नया उदाहरण प्रारंभ करता है[`CircularString`](../) वर्ग.
+[`CircularString`](../) क्लास का एक नया इंस्टेंस इनिशियलाइज़ करता है।
 
 ```csharp
 public CircularString(ICircularString other)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| other | ICircularString | डेटा कॉपी करने के लिए अन्य स्ट्रिंग। |
+| अन्य | ICircularString | डेटा कॉपी करने के लिए अन्य स्ट्रिंग। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | का तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../circularstring/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

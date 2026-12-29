@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Gpx
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.Gpx नेमस्पेस जपएक्स प्ररूप के सथ कम करने के लए कक्षएं प्रदन करत है.
+title: "Aspose.Gis.Formats.Gpx"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.Gpx नेमस्पेस GPX फ़ॉर्मेट के साथ काम करने के लिए क्लासेज़ प्रदान करता है।"
 type: docs
-weight: 100
+weight: 310
 url: /hi/net/aspose.gis.formats.gpx/
 ---
-`Aspose.Gis.Formats.Gpx` नेमस्पेस जीपीएक्स प्रारूप के साथ काम करने के लिए कक्षाएं प्रदान करता है.
+`Aspose.Gis.Formats.Gpx` नामस्थान GPX फ़ॉर्मेट के साथ काम करने के लिए क्लासेज़ प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [GpxDriver](./gpxdriver/) | GPX प्रारूप के लिए एक ड्राइवर। |
-| [GpxOptions](./gpxoptions/) | जीपीएक्स प्रारूप के लिए ड्राइवर-विशिष्ट विकल्प। |
+| [GpxDriver](./gpxdriver/) | GPX फ़ॉर्मेट के लिए एक ड्राइवर। |
+| [GpxOptions](./gpxoptions/) | GPX फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। |
 
 

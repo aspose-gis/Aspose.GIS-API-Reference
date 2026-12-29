@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasCurveGeometry
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeometryCollection संपत्त. एक मन प्रप्त करत है ज इंगत करत है क यह ज्यमत वक्र है य इसमें वक्र रैखक नहं ज्यमत है
+title: "GeometryCollection.HasCurveGeometry"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeometryCollection गुण. यह मान प्राप्त करता है जो दर्शाता है कि यह ज्यामिति कर्व है या इसमें कर्व (गैर-रेखीय) ज्यामिति शामिल है"
 type: docs
 weight: 50
 url: /hi/net/aspose.gis.geometries/geometrycollection/hascurvegeometry/
 ---
 ## GeometryCollection.HasCurveGeometry property
 
-एक मान प्राप्त करता है जो इंगित करता है कि यह ज्यामिति वक्र है या इसमें वक्र (रैखिक नहीं) ज्यामिति है।
+एक मान प्राप्त करता है जो यह दर्शाता है कि यह ज्यामिति वक्र (रेखीय नहीं) ज्यामिति है या उसमें शामिल है।
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### संपत्ति मूल्य
+### Property Value
 
-`false` अगर यह ज्यामिति और इसमें शामिल सभी ज्यामिति रैखिक हैं; अन्यथा,`true` .
+`false` यदि यह ज्यामिति और उसकी सभी अंतर्निहित ज्यामितियां रैखिक हैं; अन्यथा, `true`।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeometryCollection](../)
-* नाम स्थान [Aspose.Gis.Geometries](../../geometrycollection/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

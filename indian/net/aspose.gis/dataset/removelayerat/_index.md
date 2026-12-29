@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayerAt
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Dataset तरक. नर्दष्ट इंडेक्स पर वेक्टर लेयर क हटत है
+title: "Dataset.RemoveLayerAt"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Dataset method. निर्दिष्ट अनुक्रमणिका पर वेक्टर लेयर हटाता है"
 type: docs
-weight: 140
+weight: 160
 url: /hi/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
@@ -14,23 +14,23 @@ url: /hi/net/aspose.gis/dataset/removelayerat/
 public virtual void RemoveLayerAt(int index)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| index | Int32 | परत का सूचकांक |
+| index | Int32 | लेयर का सूचकांक |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentOutOfRangeException | सूचकांक सीमा से बाहर है। |
-| NotSupportedException | परत हटाना समर्थित नहीं है। |
+| ArgumentOutOfRangeException | इंडेक्स सीमा से बाहर है। |
+| NotSupportedException | लेयर हटाना समर्थित नहीं है। |
 | IOException | एक I/O त्रुटि हुई। |
-| [GisException](../../gisexception/) | परत हटाते समय गड़बड़ी हुई. |
+| [GisException](../../gisexception/) | लेयर हटाते समय त्रुटि। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Dataset](../)
-* नाम स्थान [Aspose.Gis](../../dataset/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

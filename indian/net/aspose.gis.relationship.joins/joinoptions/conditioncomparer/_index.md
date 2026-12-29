@@ -1,31 +1,31 @@
 ---
-title: JoinOptions.ConditionComparer
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: JoinOptions संपत्त. सुवधओं से मूल्यं क तुलन करने में उपयग कए जने वले तर्क क नर्दष्ट करके क्वेर में द परतं क वशेषतओं क संबंधत करने के तरके क परभषत करत है
+title: "JoinOptions.ConditionComparer"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "JoinOptions प्रॉपर्टी. दो लेयर्स की विशेषताओं के बीच क्वेरी में संबंध को परिभाषित करता है, विशेषताओं के मानों की तुलना के लिए उपयोग की जाने वाली लॉजिक निर्दिष्ट करके"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.relationship.joins/joinoptions/conditioncomparer/
 ---
 ## JoinOptions.ConditionComparer property
 
-सुविधाओं से मूल्यों की तुलना करने में उपयोग किए जाने वाले तर्क को निर्दिष्ट करके क्वेरी में दो परतों की विशेषताओं को संबंधित करने के तरीके को परिभाषित करता है।
+क्वेरी में दो लेयर्स की विशेषताओं के संबंध को परिभाषित करता है, विशेषताओं के मानों की तुलना में उपयोग की जाने वाली तर्क को निर्दिष्ट करके।
 
 ```csharp
 public IEqualityComparer<object> ConditionComparer { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-डिफ़ॉल्ट रूप से, यह निर्धारित करता है कि क्या दो ऑब्जेक्ट बराबर हैं:
+डिफ़ॉल्ट रूप से, यह निर्धारित करता है कि दो ऑब्जेक्ट समान हैं या नहीं:
 
 ```csharp
 EqualityComparer<object>.Default;  
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [JoinOptions](../)
-* नाम स्थान [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

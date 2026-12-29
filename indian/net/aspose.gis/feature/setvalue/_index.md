@@ -1,14 +1,14 @@
 ---
-title: Feature.SetValue
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Feature तरक. एक वशेषत क एक नय मन सेट करत है
+title: "Feature.SetValue"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Feature मेथड। एट्रिब्यूट का नया मान सेट करता है।"
 type: docs
 weight: 100
 url: /hi/net/aspose.gis/feature/setvalue/
 ---
 ## Feature.SetValue&lt;T&gt; method
 
-एक विशेषता का एक नया मान सेट करता है।
+किसी गुण का नया मान सेट करता है।
 
 ```csharp
 public void SetValue<T>(string attributeName, T value)
@@ -18,27 +18,27 @@ public void SetValue<T>(string attributeName, T value)
 | --- | --- |
 | T | मान का प्रकार। |
 | attributeName | विशेषता का नाम। |
-| value | विशेषता का मान। |
+| मान | एट्रीब्यूट का मान। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता का नाम है`null`. |
-| ArgumentException | इस परत में इस नाम की विशेषता मौजूद नहीं है। |
-| InvalidOperationException | विशेषता लॉक नहीं है। |
-| InvalidCastException | मूल्य का प्रकार लागू नहीं होता हैIConvertible. |
-| FormatException | रूपांतरण विफल हुआ क्योंकि मान गलत प्रारूप में है। |
-| OverflowException | अतिप्रवाह के कारण रूपांतरण विफल रहा। |
+| ArgumentNullException | विशेषता का नाम `null` है। |
+| ArgumentException | इस लेयर में इस नाम वाला एट्रिब्यूट मौजूद नहीं है। |
+| InvalidOperationException | एट्रिब्यूट लॉक नहीं है। |
+| InvalidCastException | मान का प्रकार IConvertible को लागू नहीं करता है। |
+| FormatException | रूपांतरण विफल रहा क्योंकि मान गलत प्रारूप में है। |
+| OverflowException | ओवरफ़्लो के कारण रूपांतरण विफल रहा। |
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-यह विधि मान को स्वचालित रूप से विशेषता के प्रकार में परिवर्तित करती है।
+यह मेथड मान को स्वचालित रूप से एट्रीब्यूट के प्रकार में बदलता है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../)
-* नाम स्थान [Aspose.Gis](../../feature/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

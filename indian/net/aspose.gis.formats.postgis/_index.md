@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.PostGis
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Formats.PostGis नेमस्पेस PostGIS डेटबेस के सथ कम करने के लए कक्षएं प्रदन करत है
+title: "Aspose.Gis.Formats.PostGis"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Formats.PostGis नेमस्पेस PostGIS डेटाबेस के साथ काम करने के लिए क्लासेज़ प्रदान करता है"
 type: docs
-weight: 170
+weight: 410
 url: /hi/net/aspose.gis.formats.postgis/
 ---
-`Aspose.Gis.Formats.PostGis` नेमस्पेस PostGIS डेटाबेस के साथ काम करने के लिए कक्षाएं प्रदान करता है।
+`Aspose.Gis.Formats.PostGis` नेमस्पेस PostGIS डेटाबेस के साथ काम करने के लिए क्लासेस प्रदान करता है।
 
-## कक्षाओं
+## क्लासेस
 
-| कक्षा | विवरण |
+| क्लास | विवरण |
 | --- | --- |
-| [PostGisDriver](./postgisdriver/) | पोस्टजीआईएस डेटाबेस के लिए एक ड्राइवर। |
-| [PostGisOptions](./postgisoptions/) | पोस्टजीस प्रारूप के लिए ड्राइवर-विशिष्ट विकल्प। फिलहाल, ड्राइवर कोई अनुकूलन योग्य विकल्प प्रदान नहीं करता है। |
+| [PostGisDriver](./postgisdriver/) | PostGIS डेटाबेस के लिए एक ड्राइवर। |
+| [PostGisOptions](./postgisoptions/) | PostGis फ़ॉर्मेट के लिए ड्राइवर-विशिष्ट विकल्प। वर्तमान में, ड्राइवर कोई अनुकूलन योग्य विकल्प प्रदान नहीं करता है। |
 
 

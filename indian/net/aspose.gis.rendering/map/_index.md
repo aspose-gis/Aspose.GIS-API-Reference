@@ -1,14 +1,14 @@
 ---
-title: Class Map
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Aspose.Gis.Rendering.Map कक्ष. मनचत्र परतं क एक संग्रह है जसे एक दूसरे के ऊपर प्रस्तुत कय ज सकत हैRenderer .
+title: "क्लास Map"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Aspose.Gis.Rendering.Map क्लास। Map लेयर्स का एक संग्रह है जिसे Renderer के माध्यम से एक‑दूसरे के ऊपर रेंडर किया जा सकता है।"
 type: docs
-weight: 1720
+weight: 4170
 url: /hi/net/aspose.gis.rendering/map/
 ---
 ## Map class
 
-मानचित्र परतों का एक संग्रह है जिसे एक दूसरे के ऊपर प्रस्तुत किया जा सकता है[`Renderer`](../renderer/) .
+Map लेयर्स का एक संग्रह है जिसे एक‑दूसरे के ऊपर [`Renderer`](../renderer/) के माध्यम से रेंडर किया जा सकता है।
 
 ```csharp
 public class Map : IDisposable, IReadOnlyList<MapLayer>
@@ -18,43 +18,45 @@ public class Map : IDisposable, IReadOnlyList<MapLayer>
 
 | नाम | विवरण |
 | --- | --- |
-| [Map](map/)(Measurement, Measurement) | का नया उदाहरण बनाता है`नक्शा` वर्ग. |
+| [Map](map/#constructor)() | `Map` क्लास का नया इंस्टेंस बनाता है। |
+| [Map](map/#constructor_1)(Measurement, Measurement) | `Map` क्लास का नया इंस्टेंस बनाता है। |
 
 ## गुण
 
 | नाम | विवरण |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.rendering/map/backgroundcolor/) { get; set; } | मानचित्र की पृष्ठभूमि का रंग। करने के लिए चूकTransparent . |
-| [Count](../../aspose.gis.rendering/map/count/) { get; } | मानचित्र में परतों की संख्या प्राप्त करता है। |
-| [Extent](../../aspose.gis.rendering/map/extent/) { get; set; } | प्रस्तुत करने के लिए मानचित्र की सीमा निर्दिष्ट करता है। यदि सेट किया गया है`null` , सभी परतों में सभी ज्यामिति को शामिल करने के लिए रेंडरिंग के दौरान सीमा की गणना की जाती है। |
-| [Height](../../aspose.gis.rendering/map/height/) { get; set; } | मानचित्र की दृश्य ऊंचाई। |
-| [Item](../../aspose.gis.rendering/map/item/) { get; } | निर्दिष्ट सूचकांक पर परत प्राप्त करता है। |
-| [Padding](../../aspose.gis.rendering/map/padding/) { get; set; } | हद तक जोड़ने के लिए पैडिंग निर्दिष्ट करता है। |
-| [Resolution](../../aspose.gis.rendering/map/resolution/) { get; set; } | इस मानचित्र को प्रस्तुत करने और बीच में परिवर्तित करने के लिए उपयोग किया जाने वाला संकल्प[`Measurement`](../measurement/) . डिफ़ॉल्ट 96 है। |
-| [SpatialReferenceSystem](../../aspose.gis.rendering/map/spatialreferencesystem/) { get; set; } | [`SpatialReferenceSystem`](./spatialreferencesystem/) मानचित्र का। |
+| [BackgroundColor](../../aspose.gis.rendering/map/backgroundcolor/) { get; set; } | मानचित्र का बैकग्राउंड रंग। डिफ़ॉल्ट रूप से ट्रांसपेरेंट। |
+| [Count](../../aspose.gis.rendering/map/count/) { get; } | मानचित्र में लेयर्स की संख्या प्राप्त करता है। |
+| [Extent](../../aspose.gis.rendering/map/extent/) { get; set; } | रेंडर करने के लिए मानचित्र की सीमाएँ निर्दिष्ट करता है। यदि `null` सेट किया जाता है, तो रेंडरिंग के दौरान सभी लेयर्स की सभी ज्योमेट्री को शामिल करने के लिए विस्तार की गणना की जाती है। |
+| [Height](../../aspose.gis.rendering/map/height/) { get; set; } | मानचित्र की दृश्य ऊँचाई। |
+| [Item](../../aspose.gis.rendering/map/item/) { get; } | निर्दिष्ट इंडेक्स पर लेयर प्राप्त करता है। |
+| [Padding](../../aspose.gis.rendering/map/padding/) { get; set; } | विस्तार में जोड़ने के लिए पैडिंग निर्दिष्ट करता है। |
+| [Resolution](../../aspose.gis.rendering/map/resolution/) { get; set; } | इस मानचित्र को रेंडर करने और [`Measurement`](../measurement/) के बीच रूपांतरण के लिए उपयोग की जाने वाली रेज़ोल्यूशन। डिफ़ॉल्ट 96। |
+| [SpatialReferenceSystem](../../aspose.gis.rendering/map/spatialreferencesystem/) { get; set; } | मानचित्र का `[SpatialReferenceSystem](./spatialreferencesystem/)`। |
 | [Width](../../aspose.gis.rendering/map/width/) { get; set; } | मानचित्र की दृश्य चौड़ाई। |
 
-## तरीकों
+## विधियाँ
 
 | नाम | विवरण |
 | --- | --- |
-| [Add](../../aspose.gis.rendering/map/add/#add)(FeaturesSequence) | बनाता है और जोड़ता है[`VectorMapLayer`](../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Add](../../aspose.gis.rendering/map/add/#add_4)(MapLayer) | मानचित्र में एक परत जोड़ता है। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Add](../../aspose.gis.rendering/map/add/#add_1)(FeaturesSequence, VectorSymbolizer) | बनाता है और जोड़ता है[`VectorMapLayer`](../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Add](../../aspose.gis.rendering/map/add/#add_7)(VectorLayer, bool) | एक बनाता है[`VectorMapLayer`](../vectormaplayer/) डिफ़ॉल्ट प्रतीक के साथ और इसे मानचित्र में जोड़ता है। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Add](../../aspose.gis.rendering/map/add/#add_2)(FeaturesSequence, VectorSymbolizer, Labeling) | बनाता है और जोड़ता है[`VectorMapLayer`](../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Add](../../aspose.gis.rendering/map/add/#add_3)(RasterLayer, RasterColorizer, bool) | एक बनाता है[`RasterMapLayer`](../rastermaplayer/) डिफ़ॉल्ट कलराइज़र के साथ और इसे मानचित्र में जोड़ता है। |
-| [Add](../../aspose.gis.rendering/map/add/#add_6)(VectorLayer, VectorSymbolizer, bool) | बनाता है और जोड़ता है[`VectorMapLayer`](../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Add](../../aspose.gis.rendering/map/add/#add_5)(VectorLayer, VectorSymbolizer, Labeling, bool) | बनाता है और जोड़ता है[`VectorMapLayer`](../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं। |
-| [Dispose](../../aspose.gis.rendering/map/dispose/)() | संसाधनों का निपटान करता है। |
-| [GetEnumerator](../../aspose.gis.rendering/map/getenumerator/)() | एक प्रगणक लौटाता है जो नक्शे में परतों के माध्यम से पुनरावृति करता है। |
-| [Render](../../aspose.gis.rendering/map/render/#render)(AbstractPath, Renderer) | मानचित्र को एक फ़ाइल में प्रस्तुत करता है। |
-| [Render](../../aspose.gis.rendering/map/render/#render_1)(string, Renderer) | मानचित्र को एक फ़ाइल में प्रस्तुत करता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add)(FeaturesSequence) | एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_4)(MapLayer) | मानचित्र में एक लेयर जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_1)(FeaturesSequence, VectorSymbolizer) | एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_8)(VectorLayer, bool) | डिफ़ॉल्ट सिम्बोलाइज़र के साथ एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_2)(FeaturesSequence, VectorSymbolizer, Labeling) | एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_3)(RasterLayer, RasterColorizer, bool) | डिफ़ॉल्ट कलराइज़र के साथ एक [`RasterMapLayer`](../rastermaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_7)(VectorLayer, VectorSymbolizer, bool) | एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_6)(VectorLayer, VectorSymbolizer, Labeling, bool) | एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Add](../../aspose.gis.rendering/map/add/#add_5)(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) | एक [`VectorMapLayer`](../vectormaplayer/) बनाता है और मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है। |
+| [Dispose](../../aspose.gis.rendering/map/dispose/)() | संसाधनों को मुक्त करता है। |
+| [GetEnumerator](../../aspose.gis.rendering/map/getenumerator/)() | एक एनेमरेटर लौटाता है जो मानचित्र में लेयर्स के माध्यम से इटरेट करता है। |
+| [Render](../../aspose.gis.rendering/map/render/#render)(AbstractPath, Renderer) | मानचित्र को एक फ़ाइल में रेंडर करता है। |
+| [Render](../../aspose.gis.rendering/map/render/#render_1)(string, Renderer) | मानचित्र को एक फ़ाइल में रेंडर करता है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../maplayer/)
-* नाम स्थान [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* सभा [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

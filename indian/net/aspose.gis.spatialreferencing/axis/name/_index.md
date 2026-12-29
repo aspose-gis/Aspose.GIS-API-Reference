@@ -1,7 +1,7 @@
 ---
-title: Axis.Name
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Axis संपत्त. इस अक्ष क नम
+title: "Axis.Name"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Axis प्रॉपर्टी। इस अक्ष का नाम।"
 type: docs
 weight: 70
 url: /hi/net/aspose.gis.spatialreferencing/axis/name/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.spatialreferencing/axis/name/
 public string Name { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Axis](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../axis/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

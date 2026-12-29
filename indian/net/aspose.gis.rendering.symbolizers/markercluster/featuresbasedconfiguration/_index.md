@@ -1,28 +1,28 @@
 ---
-title: MarkerCluster.FeaturesBasedConfiguration
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: MarkerCluster संपत्त. एक कलबैक जसक उपयग क्लस्टर केंद्र क प्रस्तुत करने से पहले इस प्रतक चन्ह क कन्फ़गर करने के लए कय जत है
+title: "MarkerCluster.FeaturesBasedConfiguration"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "MarkerCluster प्रॉपर्टी। एक कॉलबैक जो क्लस्टर सेंटर को रेंडर करने से पहले इस सिम्बोलाइज़र को कॉन्फ़िगर करने के लिए उपयोग किया जाता है।"
 type: docs
 weight: 20
 url: /hi/net/aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/
 ---
 ## MarkerCluster.FeaturesBasedConfiguration property
 
-एक कॉलबैक जिसका उपयोग क्लस्टर केंद्र को प्रस्तुत करने से पहले इस प्रतीक चिन्ह को कॉन्फ़िगर करने के लिए किया जाता है।
+एक कॉलबैक जिसका उपयोग क्लस्टर केंद्र को रेंडर करने से पहले इस सिम्बोलाइज़र को कॉन्फ़िगर करने के लिए किया जाता है।
 
 ```csharp
 public Action<IEnumerable<Feature>, MarkerCluster> FeaturesBasedConfiguration { get; set; }
 ```
 
-### टिप्पणियों
+## टिप्पणियाँ
 
-प्रत्येक क्लस्टर केंद्र को प्रस्तुत करने से पहले यह कॉलबैक लागू किया जाता है। यह एक ऐसी विशेषता को स्वीकार करता है जो रेंडर होने वाली है और इस सिंबलाइज़र का एक क्लोन है। क्लोन के गुणों को बदलकर, सुविधाओं की विशेषताओं के आधार पर प्रतीककर्ता के व्यवहार को अपडेट करना संभव है।
+यह कॉलबैक हर क्लस्टर सेंटर को रेंडर करने से पहले बुलाया जाता है। यह उन फीचर्स को स्वीकार करता है जो रेंडर होने वाले हैं और इस सिम्बोलाइज़र की एक क्लोन। क्लोन की प्रॉपर्टीज़ बदलकर, फीचर्स के एट्रिब्यूट्स के आधार पर सिम्बोलाइज़र के व्यवहार को अपडेट करना संभव है।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [MarkerCluster](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

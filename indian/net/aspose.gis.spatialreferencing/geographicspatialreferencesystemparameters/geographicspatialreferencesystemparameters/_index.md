@@ -1,7 +1,7 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: GeographicSpatialReferenceSystemParameters नर्मत. डफ़ल्ट कंस्ट्रक्टर
+title: "GeographicSpatialReferenceSystemParameters.GeographicSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "GeographicSpatialReferenceSystemParameters कंस्ट्रक्टर। डिफ़ॉल्ट कंस्ट्रक्टर"
 type: docs
 weight: 10
 url: /hi/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/geographicspatialreferencesystemparameters/
@@ -14,10 +14,10 @@ url: /hi/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparam
 public GeographicSpatialReferenceSystemParameters()
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* नाम स्थान [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

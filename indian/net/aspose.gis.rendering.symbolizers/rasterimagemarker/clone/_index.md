@@ -1,27 +1,27 @@
 ---
-title: RasterImageMarker.Clone
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: RasterImageMarker तरक. इस उदहरण क क्लन करत है
+title: "RasterImageMarker.Clone"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "RasterImageMarker मेथड। इस उदाहरण की प्रतिलिपि बनाता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.rendering.symbolizers/rasterimagemarker/clone/
 ---
 ## RasterImageMarker.Clone method
 
-इस उदाहरण को क्लोन करता है।
+इस उदाहरण की प्रतिलिपि बनाता है।
 
 ```csharp
 public RasterImageMarker Clone()
 ```
 
-### प्रतिलाभ की मात्रा
+### रिटर्न वैल्यू
 
-इस उदाहरण का एक क्लोन।
+इस इंस्टेंस की क्लोन।
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterImageMarker](../)
-* नाम स्थान [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

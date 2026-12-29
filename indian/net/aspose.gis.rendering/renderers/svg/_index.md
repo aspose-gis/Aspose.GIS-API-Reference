@@ -1,24 +1,24 @@
 ---
-title: Renderers.Svg
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Renderers संपत्त. एक रेंडरर ज एसवज प्ररूप में प्रस्तुत करत है
+title: "Renderers.Svg"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Renderers प्रॉपर्टी। एक रेंडरर जो SVG फ़ॉर्मेट में रेंडर करता है"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.rendering/renderers/svg/
 ---
 ## Renderers.Svg property
 
-एक रेंडरर जो एसवीजी प्रारूप में प्रस्तुत करता है।
+एक रेंडरर जो SVG फ़ॉर्मेट में रेंडर करता है।
 
 ```csharp
 public static SvgRenderer Svg { get; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [SvgRenderer](../../../aspose.gis.rendering.formats.svg/svgrenderer/)
 * class [Renderers](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../renderers/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

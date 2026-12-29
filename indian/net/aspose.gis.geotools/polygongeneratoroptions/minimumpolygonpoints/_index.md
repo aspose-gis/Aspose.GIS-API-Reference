@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.MinimumPolygonPoints
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: PolygonGeneratorOptions संपत्त. उत्पन्न बहुभुज क न्यूनतम लंबई
+title: "PolygonGeneratorOptions.MinimumPolygonPoints"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "PolygonGeneratorOptions प्रॉपर्टी। उत्पन्न बहुभुज की न्यूनतम लंबाई"
 type: docs
 weight: 40
 url: /hi/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/
 ---
 ## PolygonGeneratorOptions.MinimumPolygonPoints property
 
-उत्पन्न बहुभुज की न्यूनतम लंबाई।
+जनरेट किए गए बहुभुज की न्यूनतम लंबाई।
 
 ```csharp
 public int MinimumPolygonPoints { get; set; }
 ```
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [PolygonGeneratorOptions](../)
-* नाम स्थान [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

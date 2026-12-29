@@ -1,242 +1,277 @@
 ---
-title: Map.Add
-second_title: .NET API संदर्भ के लिए Aspose.GIS
-description: Map तरक. एक बनत हैVectorMapLayer डफ़ल्ट प्रतक के सथ और इसे मनचत्र में जड़त है परतें अतरक्त क्रम में प्रदन क जत हैं
+title: "Map.Add"
+second_title: "Aspose.GIS for .NET API रेफ़रेंस"
+description: "Map मेथड। डिफ़ॉल्ट सिम्बोलाइज़र के साथ एक VectorMapLayer बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।"
 type: docs
 weight: 110
 url: /hi/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-एक बनाता है[`VectorMapLayer`](../../vectormaplayer/) डिफ़ॉल्ट प्रतीक के साथ और इसे मानचित्र में जोड़ता है। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+डिफ़ॉल्ट सिम्बोलाइज़र के साथ एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | प्रतिनिधित्व करने के लिए एक सदिश परत[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` के बाद सदिश परत को खुला छोड़ने के लिए[`Map`](../) वस्तु का निपटान किया जाता है; `false` परत निपटाने के लिए. |
+| layer | VectorLayer | एक वेक्टर लेयर जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
+| keepOpen | Boolean | `true` ताकि वेक्टर लेयर को [`Map`](../) ऑब्जेक्ट नष्ट होने के बाद खुला रखा जाए; `false` लेयर को नष्ट करने के लिए। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-बनाता है और जोड़ता है[`VectorMapLayer`](../../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | प्रतिनिधित्व करने के लिए एक सदिश परत[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाता है। |
-| keepOpen | Boolean | `true` के बाद सदिश परत को खुला छोड़ने के लिए[`Map`](../) वस्तु का निपटान किया जाता है; `false` परत निपटाने के लिए. |
+| layer | VectorLayer | एक वेक्टर लेयर जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
+| keepOpen | Boolean | `true` ताकि वेक्टर लेयर को [`Map`](../) ऑब्जेक्ट नष्ट होने के बाद खुला रखा जाए; `false` लेयर को नष्ट करने के लिए। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-बनाता है और जोड़ता है[`VectorMapLayer`](../../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
     bool keepOpen = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | VectorLayer | प्रतिनिधित्व करने के लिए एक सदिश परत[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाता है। |
-| labeling | Labeling | परत में सुविधाओं को लेबल करने के लिए उपयोग करने के लिए लेबलिंग। अगर`null` , गलती करना[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) इस्तेमाल किया जाएगा. |
-| keepOpen | Boolean | `true` के बाद परत को खुला छोड़ने के लिए[`Map`](../) वस्तु का निपटान किया जाता है; अन्यथा,`false` . |
+| layer | VectorLayer | एक वेक्टर लेयर जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
+| labeling | Labeling | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि `null` है, तो डिफ़ॉल्ट [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| keepOpen | Boolean | `true` ताकि लेयर को [`Map`](../) ऑब्जेक्ट नष्ट होने के बाद खुला रखा जाए; अन्यथा, `false`। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| पैरामीटर | टाइप | विवरण |
+| --- | --- | --- |
+| layer | VectorLayer | एक वेक्टर लेयर जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
+| labeling | Labeling | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि `null` है, तो डिफ़ॉल्ट [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
+| defaultReferenceSystem | SpatialReferenceSystem | यदि स्रोत स्पैशियल रेफ़रेंस (layer\sequence) अनुपलब्ध है तो उसके लिए मान निर्दिष्ट करता है। डिफ़ॉल्ट **null** उपयोग किया जाएगा। |
+| keepOpen | Boolean | `true` ताकि लेयर को [`Map`](../) ऑब्जेक्ट नष्ट होने के बाद खुला रखा जाए; अन्यथा, `false`। |
+
+### अपवाद
+
+| अपवाद | शर्त |
+| --- | --- |
+| ArgumentNullException | लेयर `null` है। |
+
+### साथ ही देखें
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-बनाता है और जोड़ता है[`VectorMapLayer`](../../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | प्रतिनिधित्व करने के लिए एक सुविधा अनुक्रम[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | एक फीचर अनुक्रम जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता क्रम है`null`. |
+| ArgumentNullException | फीचर अनुक्रम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-बनाता है और जोड़ता है[`VectorMapLayer`](../../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | प्रतिनिधित्व करने के लिए एक सुविधा अनुक्रम[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। अगर`null`, डिफ़ॉल्ट प्रतीक चिह्न का उपयोग किया जाता है। |
+| featuresSequence | FeaturesSequence | एक फीचर अनुक्रम जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग करने वाला सिंबोलाइज़र। यदि `null` है, तो डिफ़ॉल्ट सिंबोलाइज़र उपयोग किया जाता है। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता क्रम है`null`. |
+| ArgumentNullException | फीचर अनुक्रम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-बनाता है और जोड़ता है[`VectorMapLayer`](../../vectormaplayer/) नक्शे के लिए। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+एक [`VectorMapLayer`](../../vectormaplayer/) बनाता है और इसे मानचित्र में जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | प्रतिनिधित्व करने के लिए एक सुविधा अनुक्रम[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | प्रतिपादन के लिए उपयोग करने के लिए एक प्रतीक। |
-| labeling | Labeling | परत में सुविधाओं को लेबल करने के लिए उपयोग करने के लिए लेबलिंग। अगर`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) इस्तेमाल किया जाएगा. |
+| featuresSequence | FeaturesSequence | एक फीचर अनुक्रम जिसे [`VectorMapLayer`](../../vectormaplayer/) द्वारा दर्शाया जाता है। |
+| सिंबोलाइज़र | VectorSymbolizer | रेंडरिंग के लिए उपयोग किया जाने वाला सिम्बोलाइज़र। |
+| labeling | Labeling | लेयर में फीचर्स को लेबल करने के लिए उपयोग किया जाने वाला लेबलिंग। यदि `null` है, तो [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) उपयोग किया जाएगा। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | विशेषता क्रम है`null`. |
+| ArgumentNullException | फीचर अनुक्रम `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-मानचित्र में एक परत जोड़ता है। परतें अतिरिक्त क्रम में प्रदान की जाती हैं।
+मानचित्र में एक लेयर जोड़ता है। लेयर्स को जोड़ने के क्रम में रेंडर किया जाता है।
 
 ```csharp
 public void Add(MapLayer mapLayer)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| mapLayer | MapLayer | जोड़ी जाने वाली परत। |
+| mapLayer | MapLayer | जोड़ने के लिए लेयर। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | तर्क है`null`. |
+| ArgumentNullException | आर्ग्यूमेंट `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-एक बनाता है[`RasterMapLayer`](../../rastermaplayer/) डिफ़ॉल्ट कलराइज़र के साथ और इसे मानचित्र में जोड़ता है।
+डिफ़ॉल्ट कलराइज़र के साथ एक [`RasterMapLayer`](../../rastermaplayer/) बनाता है और इसे मानचित्र में जोड़ता है।
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| पैरामीटर | प्रकार | विवरण |
+| पैरामीटर | टाइप | विवरण |
 | --- | --- | --- |
-| layer | RasterLayer | प्रतिनिधित्व करने के लिए एक सदिश परत[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | रेंडरिंग के लिए उपयोग करने के लिए कलराइज़र। अगर`null`, डिफ़ॉल्ट कलराइज़र का उपयोग किया जाता है। |
-| keepOpen | Boolean | `true` के बाद रास्टर लेयर को खुला छोड़ने के लिए[`Map`](../) वस्तु का निपटान किया जाता है; `false` परत निपटाने के लिए. |
+| layer | RasterLayer | एक वेक्टर लेयर जिसे [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) द्वारा दर्शाया जाता है। |
+| colorizer | RasterColorizer | रेंडरिंग के लिए उपयोग किया जाने वाला कलराइज़र। यदि `null` है, तो डिफ़ॉल्ट कलराइज़र उपयोग किया जाता है। |
+| keepOpen | Boolean | `true` ताकि रास्टर लेयर को [`Map`](../) ऑब्जेक्ट नष्ट होने के बाद खुला रखा जाए; `false` लेयर को नष्ट करने के लिए। |
 
 ### अपवाद
 
-| अपवाद | स्थिति |
+| अपवाद | शर्त |
 | --- | --- |
-| ArgumentNullException | परत है`null`. |
+| ArgumentNullException | लेयर `null` है। |
 
-### यह सभी देखें
+### साथ ही देखें
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* नाम स्थान [Aspose.Gis.Rendering](../../map/)
-* सभा [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 
