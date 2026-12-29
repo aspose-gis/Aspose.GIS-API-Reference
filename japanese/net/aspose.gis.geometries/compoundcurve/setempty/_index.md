@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.SetEmpty
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 方法. これを作るGeometry空.
+title: "CompoundCurve.SetEmpty"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve メソッド。 このジオメトリを空にします"
 type: docs
 weight: 180
 url: /ja/net/aspose.gis.geometries/compoundcurve/setempty/
 ---
 ## CompoundCurve.SetEmpty method
 
-これを作る[`Geometry`](../../geometry/)空.
+`[`Geometry`](../../geometry/)` を空にします。
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### 関連項目
 
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

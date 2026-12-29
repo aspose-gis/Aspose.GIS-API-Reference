@@ -1,7 +1,7 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeoConvert 方法. 計算された位置を指定された形式の文字列として返します
+title: "GeoConvert.AsPointText"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeoConvert メソッド。計算された位置を指定された形式の文字列として返します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis/geoconvert/aspointtext/
@@ -14,11 +14,11 @@ url: /ja/net/aspose.gis/geoconvert/aspointtext/
 public static string AsPointText(double latitude, double longitude, PointFormats format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| latitude | Double | 位置緯度。 |
-| longitude | Double | 位置経度。 |
-| format | PointFormats | 結果の形式。 |
+| 緯度 | Double | 位置の緯度。 |
+| 経度 | Double | 位置の経度。 |
+| フォーマット | PointFormats | 結果の形式。 |
 
 ### 戻り値
 
@@ -28,8 +28,8 @@ public static string AsPointText(double latitude, double longitude, PointFormats
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* 名前空間 [Aspose.Gis](../../geoconvert/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,10 +41,10 @@ public static string AsPointText(double latitude, double longitude, PointFormats
 public static string AsPointText(IPoint point, PointFormats format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| point | IPoint | IPoint オブジェクト。 |
-| format | PointFormats | 結果の形式。 |
+| ポイント | IPoint | IPoint オブジェクト。 |
+| フォーマット | PointFormats | 結果の形式。 |
 
 ### 戻り値
 
@@ -55,7 +55,7 @@ public static string AsPointText(IPoint point, PointFormats format)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* 名前空間 [Aspose.Gis](../../geoconvert/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

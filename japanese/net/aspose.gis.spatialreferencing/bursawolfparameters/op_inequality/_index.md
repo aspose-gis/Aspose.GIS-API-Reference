@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.op_Inequality
-second_title: Aspose.GIS for .NET API リファレンス
-description: BursaWolfParameters 方法. 演算子 . を実装します
+title: "BursaWolfParameters.op_Inequality"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "BursaWolfParameters メソッド。演算子を実装します"
 type: docs
 weight: 140
 url: /ja/net/aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/
 ---
 ## BursaWolfParameters Inequality operator
 
-演算子 !=. を実装します
+演算子 != を実装します。
 
 ```csharp
 public static bool operator !=(BursaWolfParameters a, BursaWolfParameters b)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| a | BursaWolfParameters | インスタンス。 |
-| b | BursaWolfParameters | B インスタンス。 |
+| a | BursaWolfParameters | A のインスタンス。 |
+| b | BursaWolfParameters | B のインスタンス。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public static bool operator !=(BursaWolfParameters a, BursaWolfParameters b)
 ### 関連項目
 
 * class [BursaWolfParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

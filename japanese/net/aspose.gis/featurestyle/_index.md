@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.FeatureStyle クラス. フィーチャ スタイル階層の抽象ルート クラス
+title: "クラス FeatureStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.FeatureStyle クラス。フィーチャースタイル階層の抽象ルートクラスです。"
 type: docs
-weight: 160
+weight: 1650
 url: /ja/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-フィーチャ スタイル階層の抽象ルート クラス。
+フィーチャスタイル階層の抽象ルートクラス。
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -23,7 +23,7 @@ public abstract class FeatureStyle : IFeatureStyle
 ### 関連項目
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

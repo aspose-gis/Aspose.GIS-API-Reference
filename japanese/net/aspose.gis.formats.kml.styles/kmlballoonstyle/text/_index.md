@@ -1,14 +1,14 @@
 ---
-title: KmlBalloonStyle.Text
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlBalloonStyle 財産. バルーンに表示されるテキストを指定しますデフォルト値はnull.
+title: "KmlBalloonStyle.Text"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlBalloonStyle プロパティ。バルーンに表示されるテキストを指定します。デフォルト値は null です"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.formats.kml.styles/kmlballoonstyle/text/
 ---
 ## KmlBalloonStyle.Text property
 
-バルーンに表示されるテキストを指定します。デフォルト値は`null`.
+バルーンに表示されるテキストを指定します。デフォルト値は `null` です。
 
 ```csharp
 public string Text { get; set; }
@@ -17,7 +17,7 @@ public string Text { get; set; }
 ### 関連項目
 
 * class [KmlBalloonStyle](../)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

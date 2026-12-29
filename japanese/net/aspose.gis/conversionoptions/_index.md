@@ -1,37 +1,37 @@
 ---
-title: Class ConversionOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.ConversionOptions クラス. フォーマット間でデータを変換するためのオプション.
+title: "クラス ConversionOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.ConversionOptions クラス。フォーマット間でデータを変換するためのオプション"
 type: docs
-weight: 50
+weight: 1400
 url: /ja/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
 
-フォーマット間でデータを変換するためのオプション.
+フォーマット間でデータを変換するためのオプションです。
 
 ```csharp
 public class ConversionOptions
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [ConversionOptions](conversionoptions/)() | デフォルトのコンストラクター。 |
+| [ConversionOptions](conversionoptions/)() | デフォルトコンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | 属性のカスタム コンバーター。宛先属性の名前を変更したり除外したりできます. そうでない場合`null`、ソースレイヤーの各属性に対して呼び出され、必要に応じて変更することが期待されます。 |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | 宛先レイヤーのドライバー固有のオプション. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | 宛先レイヤーに割り当てる空間参照系. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | ソース層のドライバー固有のオプション. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | 属性用のカスタムコンバータ。宛先属性の名前変更や除外が可能です。`null` でない場合、ソースレイヤーの各属性に対して呼び出され、必要に応じて変更されます。 |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | 宛先レイヤー用のドライバ固有オプション。 |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | 宛先レイヤーに割り当てる空間参照システム。 |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | ソースレイヤー用のドライバ固有オプション。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

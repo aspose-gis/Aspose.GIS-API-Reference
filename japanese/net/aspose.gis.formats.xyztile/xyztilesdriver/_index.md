@@ -1,35 +1,35 @@
 ---
-title: Class XyzTilesDriver
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver クラス. XYZ タイル Web マップのドライバー
+title: "クラス XyzTilesDriver"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver クラス。XYZ タイルウェブマップ用のドライバーです"
 type: docs
-weight: 750
+weight: 2420
 url: /ja/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-XYZ タイル Web マップのドライバー。
+XYZ タイル化ウェブマップ用のドライバーです。
 
 ```csharp
 public class XyzTilesDriver : Driver
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [XyzTilesDriver](xyztilesdriver/)() | デフォルトのコンストラクター。 |
+| [XyzTilesDriver](xyztilesdriver/)() | デフォルトコンストラクタです。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | タイル セットを開きます。 |
+| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | タイルセットを開きます。 |
 
 ### 関連項目
 
 * class [Driver](../../aspose.gis/driver/)
-* 名前空間 [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

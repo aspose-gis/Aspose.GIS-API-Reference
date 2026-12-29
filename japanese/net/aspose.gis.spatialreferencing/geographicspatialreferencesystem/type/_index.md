@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.Type
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeographicSpatialReferenceSystem 財産. 戻り値Geographic .
+title: "GeographicSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeographicSpatialReferenceSystem プロパティ。 Geographic を返します"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/type/
 ---
 ## GeographicSpatialReferenceSystem.Type property
 
-戻り値Geographic .
+Geographic を返します。
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeographicSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

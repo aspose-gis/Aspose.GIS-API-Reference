@@ -1,38 +1,38 @@
 ---
-title: GeocentricSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystem 方法. 取得Axisディメンションを説明する.
+title: "GeocentricSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystem メソッド。次元を表す軸を取得します"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/getaxis/
 ---
 ## GeocentricSpatialReferenceSystem.GetAxis method
 
-取得[`Axis`](../../axis/)ディメンションを説明する.
+次元を記述する [`Axis`](../../axis/) を取得します。
 
 ```csharp
 public override Axis GetAxis(int dimension)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| dimension | Int32 | 次元数。 |
+| 次元 | Int32 | 次元の数。 |
 
 ### 戻り値
 
-ディメンションを表す軸。
+次元を記述する軸。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0 未満またはそれ以上[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *次元* は 0 未満または [`DimensionsCount`](../dimensionscount/) 以上です。 |
 
 ### 関連項目
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

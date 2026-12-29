@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.Convert
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorLayer 方法. レイヤーを別の形式に変換します
+title: "VectorLayer.Convert"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorLayer メソッド。レイヤーを別の形式に変換します。"
 type: docs
-weight: 200
+weight: 220
 url: /ja/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
@@ -15,25 +15,25 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
     FileDriver destinationDriver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | sourcePath | String | 変換されるレイヤーへのパス。 |
-| sourceDriver | FileDriver | ソース レイヤーのフォーマット ドライバー。 |
+| sourceDriver | FileDriver | ソースレイヤー用のフォーマットドライバーです。 |
 | destinationPath | String | 変換の結果として作成されるレイヤーへのパス。 |
-| destinationDriver | FileDriver | 宛先レイヤーのフォーマット ドライバー。 |
+| destinationDriver | FileDriver | 宛先レイヤー用のフォーマットドライバーです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | どちらのパスも`null`. |
+| ArgumentNullException | いずれかのパスが `null` です。 |
 
 ### 関連項目
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -46,26 +46,26 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
     AbstractPath destinationPath, FileDriver destinationDriver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | sourcePath | AbstractPath | 変換されるレイヤーへのパス。 |
-| sourceDriver | FileDriver | ソース レイヤーのフォーマット ドライバー。 |
+| sourceDriver | FileDriver | ソースレイヤー用のフォーマットドライバーです。 |
 | destinationPath | AbstractPath | 変換の結果として作成されるレイヤーへのパス。 |
-| destinationDriver | FileDriver | 宛先レイヤーのフォーマット ドライバー。 |
+| destinationDriver | FileDriver | 宛先レイヤー用のフォーマットドライバーです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | どちらのパスも`null`. |
+| ArgumentNullException | いずれかのパスが `null` です。 |
 
 ### 関連項目
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -78,32 +78,32 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
     FileDriver destinationDriver, ConversionOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | sourcePath | String | 変換されるレイヤーへのパス。 |
-| sourceDriver | FileDriver | ソース レイヤーのフォーマット ドライバー。 |
+| sourceDriver | FileDriver | ソースレイヤー用のフォーマットドライバーです。 |
 | destinationPath | String | 変換の結果として作成されるレイヤーへのパス。 |
-| destinationDriver | FileDriver | 宛先レイヤーのフォーマット ドライバー。 |
-| options | ConversionOptions | 変換手順のオプション。 |
+| destinationDriver | FileDriver | 宛先レイヤー用のフォーマットドライバーです。 |
+| オプション | ConversionOptions | 変換手順のオプションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | どちらのパスも`null`. |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| [GisException](../../gisexception/) | ファイルに対するフィーチャの読み取りまたは書き込みでエラーが発生しました。 |
+| ArgumentNullException | いずれかのパスが `null` です。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| [GisException](../../gisexception/) | ファイルへの/からのフィーチャの読み書きエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | で指定された空間参照系*options*によってサポートされていません*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャ ジオメトリの変換に失敗しました。 |
+| NotSupportedException | *options* で指定された空間参照系は *destinationDriver* ではサポートされていません。 |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャジオメトリの変換に失敗しました。 |
 
 ### 関連項目
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -116,24 +116,24 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
     AbstractPath destinationPath, FileDriver destinationDriver, ConversionOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | sourcePath | AbstractPath | 変換されるレイヤーへのパス。 |
-| sourceDriver | FileDriver | ソース レイヤーのフォーマット ドライバー。 |
+| sourceDriver | FileDriver | ソースレイヤー用のフォーマットドライバーです。 |
 | destinationPath | AbstractPath | 変換の結果として作成されるレイヤーへのパス。 |
-| destinationDriver | FileDriver | 宛先レイヤーのフォーマット ドライバー。 |
-| options | ConversionOptions | 変換手順のオプション。 |
+| destinationDriver | FileDriver | 宛先レイヤー用のフォーマットドライバーです。 |
+| オプション | ConversionOptions | 変換手順のオプションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | どちらのパスも`null`. |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| [GisException](../../gisexception/) | ファイルに対するフィーチャの読み取りまたは書き込みでエラーが発生しました。 |
+| ArgumentNullException | いずれかのパスが `null` です。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| [GisException](../../gisexception/) | ファイルへの/からのフィーチャの読み書きエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | で指定された空間参照系*options*によってサポートされていません*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャ ジオメトリの変換に失敗しました。 |
+| NotSupportedException | *options* で指定された空間参照系は *destinationDriver* ではサポートされていません。 |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャジオメトリの変換に失敗しました。 |
 
 ### 関連項目
 
@@ -141,7 +141,7 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

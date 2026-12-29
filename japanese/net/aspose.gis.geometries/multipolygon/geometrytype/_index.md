@@ -1,7 +1,7 @@
 ---
-title: MultiPolygon.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiPolygon 財産. ジオメトリのタイプを取得します
+title: "MultiPolygon.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiPolygon プロパティ。ジオメトリのタイプを取得します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geometries/multipolygon/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/multipolygon/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multipolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

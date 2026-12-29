@@ -1,143 +1,143 @@
 ---
-title: FileDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileDriver 方法. 読み取り用にレイヤーを開きます
+title: "FileDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileDriver メソッド。レイヤーを読み取り用に開きます。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis/filedriver/openlayer/
 ---
 ## OpenLayer(string) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(string path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
+| パス | String | ファイルへのパス。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがベクター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
+| パス | AbstractPath | ファイルへのパス。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがベクター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, DriverOptions) {#openlayer_3}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(string path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがベクター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがベクター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
@@ -145,7 +145,7 @@ public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

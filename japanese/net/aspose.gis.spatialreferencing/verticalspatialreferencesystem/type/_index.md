@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.Type
-second_title: Aspose.GIS for .NET API リファレンス
-description: VerticalSpatialReferenceSystem 財産. 戻るVertical .
+title: "VerticalSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VerticalSpatialReferenceSystem プロパティ。Vertical を返します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/type/
 ---
 ## VerticalSpatialReferenceSystem.Type property
 
-戻るVertical .
+Vertical を返します。
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [VerticalSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

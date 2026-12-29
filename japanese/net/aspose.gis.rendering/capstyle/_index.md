@@ -1,14 +1,14 @@
 ---
-title: Enum CapStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.CapStyle 列挙. 線の端での描画方法を指定します
+title: "列挙型 CapStyle。"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.CapStyle 列挙型。線の端部がどのように描画されるかを指定します。"
 type: docs
-weight: 1490
+weight: 3940
 url: /ja/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-線の端での描画方法を指定します。
+線の端部がどのようにレンダリングされるかを指定します。
 
 ```csharp
 public enum CapStyle
@@ -16,15 +16,15 @@ public enum CapStyle
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Butt | `0` | シャープなスクエアエッジ。 |
-| Round | `1` | 丸みを帯びたエッジ。 |
-| Square | `2` | 少し細長いスクエアエッジ。 |
+| Butt | `0` | 鋭い四角形の端。 |
+| Round | `1` | 丸みを帯びた端。 |
+| Square | `2` | やや伸長した四角形の端。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

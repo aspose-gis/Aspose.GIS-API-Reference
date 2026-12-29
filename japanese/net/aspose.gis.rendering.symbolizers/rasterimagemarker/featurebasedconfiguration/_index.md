@@ -1,28 +1,28 @@
 ---
-title: RasterImageMarker.FeatureBasedConfiguration
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterImageMarker 財産. フィーチャをレンダリングする前にこのシンボライザーを構成するために使用されるコールバック
+title: "RasterImageMarker.FeatureBasedConfiguration"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterImageMarker プロパティ。機能を描画する前にこのシンボライザーを構成するために使用されるコールバックです。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/
 ---
 ## RasterImageMarker.FeatureBasedConfiguration property
 
-フィーチャをレンダリングする前に、このシンボライザーを構成するために使用されるコールバック。
+機能をレンダリングする前にこのシンボライザーを構成するために使用されるコールバック。
 
 ```csharp
 public Action<Feature, RasterImageMarker> FeatureBasedConfiguration { get; set; }
 ```
 
-### 備考
+## 備考
 
-このコールバックは、すべての機能をレンダリングする前に呼び出されます。 be レンダリングされようとしている機能と、このシンボライザーのクローンを受け入れます。クローンのプロパティを変更することで、機能の属性に基づいてシンボライザーの動作を 更新できます.
+このコールバックは各フィーチャの描画前に呼び出されます。描画されようとしているフィーチャとこのシンボライザのクローンを受け取ります。クローンのプロパティを変更することで、フィーチャの属性に基づいてシンボライザの動作を更新できます。
 
 ### 関連項目
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.StartPoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 財産. 曲線の始点のコピーを返します
+title: "CompoundCurve.StartPoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve プロパティ。曲線の開始点のコピーを返します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.geometries/compoundcurve/startpoint/
@@ -16,7 +16,7 @@ public override IPoint StartPoint { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | ジオメトリが空です。 |
 
@@ -24,7 +24,7 @@ public override IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

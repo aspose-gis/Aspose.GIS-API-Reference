@@ -1,7 +1,7 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Aspose.GIS for .NET API リファレンス
-description: Polygon 財産. 内部リングの数を取得します
+title: "Polygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Polygon プロパティ。内部リングの数を取得します"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.geometries/polygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/polygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-内部リングの数.
+内部リングの数です。
 
 ### 関連項目
 
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

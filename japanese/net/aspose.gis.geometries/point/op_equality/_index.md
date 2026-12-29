@@ -1,23 +1,23 @@
 ---
-title: Point.op_Equality
-second_title: Aspose.GIS for .NET API リファレンス
-description: Point 方法. 演算子 . を実装します
+title: "Point.op_Equality"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Point メソッド。演算子を実装します"
 type: docs
 weight: 160
 url: /ja/net/aspose.gis.geometries/point/op_equality/
 ---
 ## Point Equality operator
 
-演算子 ==. を実装します
+演算子 == を実装します。
 
 ```csharp
 public static bool operator ==(Point a, Point b)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| a | Point | インスタンス。 |
-| b | Point | B インスタンス。 |
+| a | Point | A のインスタンス。 |
+| b | Point | B のインスタンス。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public static bool operator ==(Point a, Point b)
 ### 関連項目
 
 * class [Point](../)
-* 名前空間 [Aspose.Gis.Geometries](../../point/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

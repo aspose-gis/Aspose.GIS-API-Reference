@@ -1,7 +1,7 @@
 ---
-title: IRasterValues.GetDataType
-second_title: Aspose.GIS for .NET API リファレンス
-description: IRasterValues 方法. 値の型を取得します
+title: "IRasterValues.GetDataType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IRasterValues メソッド。値の型を取得します"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.raster/irastervalues/getdatatype/
@@ -14,19 +14,19 @@ url: /ja/net/aspose.gis.raster/irastervalues/getdatatype/
 public BandTypes GetDataType(int bandIndex = 0)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| bandIndex | Int32 | バンドのインデックス。番号付けは 0 から始まります。 |
+| bandIndex | Int32 | バンドのインデックスです。番号は0から始まります。 |
 
 ### 戻り値
 
-値のタイプ。
+値の型です。
 
 ### 関連項目
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterValues](../)
-* 名前空間 [Aspose.Gis.Raster](../../irastervalues/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

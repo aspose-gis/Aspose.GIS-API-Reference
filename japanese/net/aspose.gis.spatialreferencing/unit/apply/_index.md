@@ -1,31 +1,31 @@
 ---
-title: Unit.Apply
-second_title: Aspose.GIS for .NET API リファレンス
-description: Unit 方法. 引数をこのインスタンスで記述された単位に変換します.
+title: "Unit.Apply"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Unit メソッド。このインスタンスが記述する単位に引数を変換します"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-引数をこのインスタンスで記述された単位に変換します.
+このインスタンスで記述された単位に引数を変換します。
 
 ```csharp
 public double Apply(double value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| value | Double | 変換する値。ラジアンまたはメートルである必要があります。 |
+| 値 | Double | 変換する値。ラジアンまたはメートルである必要があります。 |
 
 ### 戻り値
 
-この単位に変換された値。
+この単位に変換された値です。
 
 ### 関連項目
 
 * class [Unit](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../unit/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.LinearUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystem 財産. この SRS で使用されるユニット
+title: "GeocentricSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystem プロパティ。この SRS で使用される単位を返します"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/
 ---
 ## GeocentricSpatialReferenceSystem.LinearUnit property
 
-この SRS で使用されるユニット。
+この SRS で使用される単位。
 
 ```csharp
 public Unit LinearUnit { get; }
@@ -18,7 +18,7 @@ public Unit LinearUnit { get; }
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

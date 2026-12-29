@@ -1,14 +1,14 @@
 ---
-title: Rule.Filter
-second_title: Aspose.GIS for .NET API リファレンス
-description: Rule 財産. filterruleが機能にシンボライザーを適用するかどうかを決定します が返される場合trueシンボライザーが使用されますそれ以外の場合機能はスキップされます.
+title: "Rule.Filter"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Rule プロパティ。filterrule がフィーチャにシンボライザーを適用すべきかを判定します。true を返す場合はシンボライザーが使用され、そうでない場合はフィーチャがスキップされます。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-「filter-rule」が機能にシンボライザーを適用するかどうかを決定します。 が返される場合`true`シンボライザーが使用されます。それ以外の場合、機能はスキップされます.
+\"filter-rule\" がフィーチャにシンボライザーを適用すべきかを判断します。`true` を返す場合はシンボライザーが使用され、そうでない場合はフィーチャがスキップされます。
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
@@ -18,7 +18,7 @@ public Func<Feature, bool> Filter { get; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Rule](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 財産. ジオメトリのタイプを取得します
+title: "GeometryCollection.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection プロパティ。ジオメトリのタイプを取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.geometries/geometrycollection/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/geometrycollection/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

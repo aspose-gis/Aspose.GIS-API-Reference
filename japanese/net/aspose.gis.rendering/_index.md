@@ -1,37 +1,37 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering名前空間はマップをレンダリングするためのクラスを提供します.
+title: "Aspose.Gis.Rendering"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering 名前空間はマップをレンダリングするためのクラスを提供します"
 type: docs
-weight: 280
+weight: 660
 url: /ja/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Rendering`名前空間はマップをレンダリングするためのクラスを提供します.
+`Aspose.Gis.Rendering` 名前空間は、マップをレンダリングするためのクラスを提供します。
 
 ## クラス
 
 | クラス | 説明 |
 | --- | --- |
-| [Map](./map/) | マップはレイヤーのコレクションであり、レイヤーを重ねてレンダリングできます。[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | あ`マップレイヤー`内のレイヤーの基本クラスです。[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | 中のレイヤー[`Map`](../aspose.gis.rendering/map/)これはラスター レイヤー データを表します。 |
-| [RasterMapResampling](./rastermapresampling/) | このクラスは、マップをレンダリングするときにラスター レイヤーをリサンプリングする方法を記述します。 |
-| [Renderer](./renderer/) | レンダラーの基本クラス。 |
-| [Renderers](./renderers/) | サポートされているすべての形式のレンダラー. |
-| [VectorMapLayer](./vectormaplayer/) | 中のレイヤー[`Map`](../aspose.gis.rendering/map/)ベクターレイヤー data. を表す |
-## 構造物
+| [Map](./map/) | Map は、[`Renderer`](../aspose.gis.rendering/renderer/) を使用して互いに重ねてレンダリングできるレイヤーのコレクションです。 |
+| [MapLayer](./maplayer/) | `MapLayer` は、[`Map`](../aspose.gis.rendering/map/) 内のレイヤーの基底クラスです。 |
+| [RasterMapLayer](./rastermaplayer/) | [`Map`](../aspose.gis.rendering/map/) 内のレイヤーで、ラスタレイヤーデータを表します。 |
+| [RasterMapResampling](./rastermapresampling/) | このクラスは、マップをレンダリングする際にラスタレイヤーをリサンプリングする方法を説明します。 |
+| [Renderer](./renderer/) | レンダラーの基底クラスです。 |
+| [Renderers](./renderers/) | すべてのサポート対象フォーマット用のレンダラーです。 |
+| [VectorMapLayer](./vectormaplayer/) | [`Map`](../aspose.gis.rendering/map/) 内のレイヤーで、ベクターレイヤーデータを表します。 |
+## Structures
 
-| 構造 | 説明 |
+| 構造体 | 説明 |
 | --- | --- |
-| [Measurement](./measurement/) | レンダリングの測定値を示す数値. |
-## 列挙
+| [Measurement](./measurement/) | レンダリング測定を示す数値です。 |
+## 列挙体
 
-| 列挙 | 説明 |
+| 列挙体 | 説明 |
 | --- | --- |
-| [CapStyle](./capstyle/) | 線の端での描画方法を指定します。 |
+| [CapStyle](./capstyle/) | 線の端部がどのようにレンダリングされるかを指定します。 |
 | [FillStyle](./fillstyle/) | 塗りつぶしパターンを指定します。 |
-| [LineJoin](./linejoin/) | ライン セグメントの交点でのラインのレンダリング方法を決定します。 |
-| [StrokeStyle](./strokestyle/) | ストローク スタイルを指定します。 |
-| [Unit](./unit/) | 測定単位. |
+| [LineJoin](./linejoin/) | 線分の交点で線がどのように描画されるかを決定します。 |
+| [StrokeStyle](./strokestyle/) | ストロークスタイルを指定します。 |
+| [Unit](./unit/) | 測定単位です。 |
 
 

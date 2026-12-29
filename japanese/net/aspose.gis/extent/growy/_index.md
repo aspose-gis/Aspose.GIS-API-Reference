@@ -1,27 +1,27 @@
 ---
-title: Extent.GrowY
-second_title: Aspose.GIS for .NET API リファレンス
-description: Extent 方法. 指定された値が含まれるようにY 軸に沿ってこの範囲を拡張します
+title: "Extent.GrowY"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Extent メソッド。 Y 軸に沿ってこの範囲を拡張し、指定された値を含むようにします。"
 type: docs
 weight: 180
 url: /ja/net/aspose.gis/extent/growy/
 ---
 ## Extent.GrowY method
 
-指定された値が含まれるように、Y 軸に沿ってこの範囲を拡張します。
+この範囲をY軸方向に拡張し、指定された値を含むようにします。
 
 ```csharp
 public void GrowY(double value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| value | Double | 含める値。 |
+| 値 | Double | 含める値。 |
 
 ### 関連項目
 
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

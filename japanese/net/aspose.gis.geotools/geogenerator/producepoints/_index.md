@@ -1,7 +1,7 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeoGenerator 方法. 指定された領域に属する点の配列を作成します
+title: "GeoGenerator.ProducePoints"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeoGenerator メソッド。 指定された領域に属するポイントの配列を作成します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geotools/geogenerator/producepoints/
@@ -14,21 +14,21 @@ url: /ja/net/aspose.gis.geotools/geogenerator/producepoints/
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| rect | Extent | 指定された領域 (参照[`範囲`](../../../aspose.gis/extent/)）。 |
-| options | PointGeneratorOptions | ポイント作成オプション (「[`PointGeneratorOptions`](../../pointgeneratoroptions/)）。 |
+| rect | Extent | 指定領域（[`Extent`](../../../aspose.gis/extent/) を参照）。 |
+| options | PointGeneratorOptions | ポイント作成オプション（[`PointGeneratorOptions`](../../pointgeneratoroptions/) を参照）。 |
 
 ### 戻り値
 
-ポイントの配列 (の列挙を参照)[`IGeometry`](../../../aspose.gis.geometries/igeometry/)）。
+ポイントの配列（[`IGeometry`](../../../aspose.gis.geometries/igeometry/) の列挙を参照）。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | ポイントの数は 1 より大きい必要があります。 |
-| NullReferenceException | エクステントには値が必要です (NULL は不可)。 |
+| ArgumentOutOfRangeException | ポイントの数は1より大きくなければなりません。 |
+| NullReferenceException | Extent は値を持つ必要があります（NULL であってはなりません）。 |
 
 ### 関連項目
 
@@ -36,7 +36,7 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../geogenerator/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

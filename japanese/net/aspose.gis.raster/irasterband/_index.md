@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterBand
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Raster.IRasterBand インターフェース. ラスター バンドに関するメタデータが含まれます
+title: "インターフェイス IRasterBand"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Raster.IRasterBand インターフェイス。ラスタ バンドに関するメタデータを含みます"
 type: docs
-weight: 1330
+weight: 3770
 url: /ja/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
 
-ラスター バンドに関するメタデータが含まれます。
+ラスタ バンドに関するメタデータを含みます。
 
 ```csharp
 public interface IRasterBand
@@ -22,7 +22,7 @@ public interface IRasterBand
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

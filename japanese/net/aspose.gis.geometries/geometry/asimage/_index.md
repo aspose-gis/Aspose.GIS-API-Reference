@@ -1,7 +1,7 @@
 ---
-title: Geometry.AsImage
-second_title: Aspose.GIS for .NET API リファレンス
-description: Geometry 方法. このジオメトリを画像表現にエクスポートします
+title: "Geometry.AsImage"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Geometry メソッド。このジオメトリを画像表現にエクスポートします。"
 type: docs
 weight: 120
 url: /ja/net/aspose.gis.geometries/geometry/asimage/
@@ -15,22 +15,22 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
     Renderer renderer, VectorSymbolizer symbolizer = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| outputPath | AbstractPath | 出力画像へのパス。 |
-| width | Measurement | マップの幅。 |
-| height | Measurement | マップの高さ。 |
-| renderer | Renderer | 使用するレンダラー。 |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。もしも`null`、デフォルトのシンボライザーが使用されます。 |
+| outputPath | AbstractPath | 出力画像へのパスです。 |
+| width | 測定 | マップの幅。 |
+| height | 測定 | マップの高さ。 |
+| renderer | Renderer | 使用する Renderer。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意の引数`null`. |
+| ArgumentNullException | 任意の引数 `null`。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理中または読み取り中にエラーが発生しました。 |
-| ArgumentException | 幅または高さの単位は!:Unit.MapUnits. |
+| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理または読み取り中にエラーが発生しました。 |
+| ArgumentException | 幅または高さの単位は !:Unit.MapUnits です。 |
 | ArgumentOutOfRangeException | 幅または高さが負またはゼロです。 |
 
 ### 関連項目
@@ -40,8 +40,8 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -54,22 +54,22 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
     VectorSymbolizer symbolizer = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| outputPath | String | 出力画像へのパス。 |
-| width | Measurement | マップの幅。 |
-| height | Measurement | マップの高さ。 |
-| renderer | Renderer | 使用するレンダラー。 |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。もしも`null`、デフォルトのシンボライザーが使用されます。 |
+| outputPath | String | 出力画像へのパスです。 |
+| width | 測定 | マップの幅。 |
+| height | 測定 | マップの高さ。 |
+| renderer | Renderer | 使用する Renderer。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意の引数`null`. |
+| ArgumentNullException | 任意の引数 `null`。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理中または読み取り中にエラーが発生しました。 |
-| ArgumentException | 幅または高さの単位は!:Unit.MapUnits. |
+| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理または読み取り中にエラーが発生しました。 |
+| ArgumentException | 幅または高さの単位は !:Unit.MapUnits です。 |
 | ArgumentOutOfRangeException | 幅または高さが負またはゼロです。 |
 
 ### 関連項目
@@ -78,8 +78,8 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -92,12 +92,12 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
     VectorSymbolizer symbolizer = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| width | Measurement | マップの幅。 |
-| height | Measurement | マップの高さ。 |
-| renderer | Renderer | 使用するレンダラー。 |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。もしも`null`、デフォルトのシンボライザーが使用されます。 |
+| width | 測定 | マップの幅。 |
+| height | 測定 | マップの高さ。 |
+| renderer | Renderer | 使用する Renderer。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
 
 ### 戻り値
 
@@ -105,12 +105,12 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意の引数`null`. |
+| ArgumentNullException | 任意の引数 `null`。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理中または読み取り中にエラーが発生しました。 |
-| ArgumentException | 幅または高さの単位は!:Unit.MapUnits. |
+| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理または読み取り中にエラーが発生しました。 |
+| ArgumentException | 幅または高さの単位は !:Unit.MapUnits です。 |
 | ArgumentOutOfRangeException | 幅または高さが負またはゼロです。 |
 
 ### 関連項目
@@ -119,7 +119,7 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

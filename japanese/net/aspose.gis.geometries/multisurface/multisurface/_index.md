@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiSurface コンストラクタ. の新しいインスタンスを初期化しますMultiSurfaceclass.
+title: "MultiSurface.MultiSurface"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiSurface コンストラクタ。 MultiSurface クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-の新しいインスタンスを初期化します[`MultiSurface`](../)class.
+[`MultiSurface`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MultiSurface()
@@ -17,7 +17,7 @@ public MultiSurface()
 ### 関連項目
 
 * class [MultiSurface](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multisurface/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Extent.op_Equality
-second_title: Aspose.GIS for .NET API リファレンス
-description: Extent 方法. 演算子を実装します
+title: "Extent.op_Equality"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Extent メソッド。演算子を実装します"
 type: docs
 weight: 230
 url: /ja/net/aspose.gis/extent/op_equality/
 ---
 ## Extent Equality operator
 
-「==」演算子を実装します。
+'==' 演算子を実装します。
 
 ```csharp
 public static bool operator ==(Extent left, Extent right)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| left | Extent | 最初の引数。 |
-| right | Extent | 2 番目の引数。 |
+| 左 | 範囲 | 最初の引数。 |
+| 右 | 範囲 | 2 番目の引数。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public static bool operator ==(Extent left, Extent right)
 ### 関連項目
 
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

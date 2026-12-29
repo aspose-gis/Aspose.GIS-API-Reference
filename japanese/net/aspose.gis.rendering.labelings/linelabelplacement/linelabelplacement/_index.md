@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineLabelPlacement コンストラクタ. 新しいインスタンスを作成します
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineLabelPlacement コンストラクタ。新しいインスタンスを作成します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
@@ -17,8 +17,8 @@ public LineLabelPlacement()
 ### 関連項目
 
 * class [LineLabelPlacement](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,20 +30,20 @@ public LineLabelPlacement()
 public LineLabelPlacement(LineLabelPlacement other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | LineLabelPlacement | もう一方[`LineLabelPlacement`](../)からデータをコピーします。 |
+| other | LineLabelPlacement | コピー元となる別の [`LineLabelPlacement`](../) です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [LineLabelPlacement](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

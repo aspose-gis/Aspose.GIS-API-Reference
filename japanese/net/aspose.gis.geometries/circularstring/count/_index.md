@@ -1,14 +1,14 @@
 ---
-title: CircularString.Count
-second_title: Aspose.GIS for .NET API リファレンス
-description: CircularString 財産. 内のポイント数を取得しますCircularString .
+title: "CircularString.Count"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CircularString プロパティ。 CircularString の点の数を取得します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geometries/circularstring/count/
 ---
 ## CircularString.Count property
 
-内のポイント数を取得します[`CircularString`](../) .
+[`CircularString`](../) の点の数を取得します
 
 ```csharp
 public int Count { get; }
@@ -17,7 +17,7 @@ public int Count { get; }
 ### 関連項目
 
 * class [CircularString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../circularstring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

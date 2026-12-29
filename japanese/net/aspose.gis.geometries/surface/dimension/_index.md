@@ -1,14 +1,14 @@
 ---
-title: Surface.Dimension
-second_title: Aspose.GIS for .NET API リファレンス
-description: Surface 財産. このトポロジー次元を取得しますGeometry .
+title: "Surface.Dimension"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Surface プロパティ。 この Geometry の位相次元を取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/surface/dimension/
 ---
 ## Surface.Dimension property
 
-このトポロジー次元を取得します[`Geometry`](../../geometry/) .
+この [`Geometry`](../../geometry/) の位相次元を取得します。
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Surface](../)
-* 名前空間 [Aspose.Gis.Geometries](../../surface/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

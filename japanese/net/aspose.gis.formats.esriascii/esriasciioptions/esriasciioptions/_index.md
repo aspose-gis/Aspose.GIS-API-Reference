@@ -1,7 +1,7 @@
 ---
-title: EsriAsciiOptions.EsriAsciiOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: EsriAsciiOptions コンストラクタ. 新しいインスタンスを作成します
+title: "EsriAsciiOptions.EsriAsciiOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "EsriAsciiOptions コンストラクタ。新しいインスタンスを作成します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.formats.esriascii/esriasciioptions/esriasciioptions/
@@ -17,7 +17,7 @@ public EsriAsciiOptions()
 ### 関連項目
 
 * class [EsriAsciiOptions](../)
-* 名前空間 [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
+* assembly [Aspose.GIS](../../../)
 
 

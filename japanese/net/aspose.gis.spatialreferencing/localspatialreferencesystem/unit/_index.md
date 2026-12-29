@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.Unit
-second_title: Aspose.GIS for .NET API リファレンス
-description: LocalSpatialReferenceSystem 財産. この SRS の単位
+title: "LocalSpatialReferenceSystem.Unit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LocalSpatialReferenceSystem プロパティ。 この SRS の単位"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
@@ -18,7 +18,7 @@ public Unit Unit { get; }
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

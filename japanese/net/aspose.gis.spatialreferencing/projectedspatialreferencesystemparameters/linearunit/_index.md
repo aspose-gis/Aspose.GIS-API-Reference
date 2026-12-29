@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.LinearUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: ProjectedSpatialReferenceSystemParameters 財産. この SRS で使用される単位デフォルトはMeter .
+title: "ProjectedSpatialReferenceSystemParameters.LinearUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ProjectedSpatialReferenceSystemParameters プロパティ。この SRS で使用される単位。デフォルトは Meter です。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/linearunit/
 ---
 ## ProjectedSpatialReferenceSystemParameters.LinearUnit property
 
-この SRS で使用される単位。デフォルトは[`Meter`](../../unit/meter/) .
+この SRS で使用される単位。デフォルトは [`Meter`](../../unit/meter/) です。
 
 ```csharp
 public Unit LinearUnit { get; set; }
@@ -18,7 +18,7 @@ public Unit LinearUnit { get; set; }
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

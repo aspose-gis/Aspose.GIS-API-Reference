@@ -1,14 +1,14 @@
 ---
-title: Class PngRenderer
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer クラス. ARendererレンダリングするMap PNGファイルに.
+title: "クラス PngRenderer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.Formats.Png.PngRenderer クラス。Map を PNG ファイルにレンダリングする Renderer。"
 type: docs
-weight: 1580
+weight: 4030
 url: /ja/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/)レンダリングする[`Map`](../../aspose.gis.rendering/map/) PNGファイルに.
+`[`Renderer`](../../aspose.gis.rendering/renderer/)` は [`Map`](../../aspose.gis.rendering/map/) を PNG ファイルにレンダリングします。
 
 ```csharp
 public class PngRenderer : Renderer
@@ -24,7 +24,7 @@ public class PngRenderer : Renderer
 ### 関連項目
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* 名前空間 [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.Join
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorLayer 方法. レイヤーを現在のレイヤーに結合します
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorLayer メソッド。レイヤーを現在のレイヤーに結合します。"
 type: docs
-weight: 140
+weight: 150
 url: /ja/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
@@ -14,26 +14,26 @@ url: /ja/net/aspose.gis/vectorlayer/join/
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| layer | VectorLayer | 結合するレイヤー。 |
-| options | JoinOptions | パラメータを結合します。 |
+| レイヤー | VectorLayer | 結合するレイヤー。 |
+| オプション | JoinOptions | 結合パラメータ。 |
 
 ### 戻り値
 
-2 つのレイヤーを結合した結果としての新しいレイヤー。
+2つのレイヤーを結合した結果としての新しいレイヤー。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数がヌルです。 |
+| ArgumentNullException | 引数が null です。 |
 
 ### 関連項目
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

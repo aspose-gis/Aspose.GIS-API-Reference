@@ -1,14 +1,14 @@
 ---
-title: Identifier.GetEpsgCode
-second_title: Aspose.GIS for .NET API リファレンス
-description: Identifier 方法. このオブジェクトが有効な EPSG 識別子を表している場合 たとえば機関名がEPSGで機関の一意の識別子が整数 はそれを返しますそれ以外の場合  1. を返します
+title: "Identifier.GetEpsgCode"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Identifier メソッド。このオブジェクトが有効な EPSG 識別子を表す場合、たとえば権限名が EPSG で権限固有識別子が整数の場合はそれを返します。それ以外の場合は 1 を返します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.spatialreferencing/identifier/getepsgcode/
 ---
 ## Identifier.GetEpsgCode method
 
-このオブジェクトが有効な EPSG 識別子を表している場合 (たとえば、機関名が「EPSG」で、機関の一意の識別子が整数)、- はそれを返します。それ以外の場合 - -1. を返します
+このオブジェクトが有効な EPSG 識別子を表す場合（例：権限名が "EPSG" で、権限固有識別子が整数の場合）- それを返します。そうでない場合は -1 を返します。
 
 ```csharp
 public int GetEpsgCode()
@@ -16,12 +16,12 @@ public int GetEpsgCode()
 
 ### 戻り値
 
-このオブジェクトによって表される EPSG 識別子。このオブジェクトが EPSG 識別子を表していない場合 - リターン -1.
+このオブジェクトが表す EPSG 識別子です。オブジェクトが EPSG 識別子を表さない場合は -1 を返します。
 
 ### 関連項目
 
 * class [Identifier](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../identifier/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

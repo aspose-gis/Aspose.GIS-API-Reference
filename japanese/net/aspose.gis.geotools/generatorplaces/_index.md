@@ -1,14 +1,14 @@
 ---
-title: Enum GeneratorPlaces
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.GeoTools.GeneratorPlaces 列挙. で使用するオブジェクトの場所について説明しますGeoGenerator .
+title: "列挙体 GeneratorPlaces"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.GeoTools.GeneratorPlaces 列挙体。GeoGenerator が使用するオブジェクトの配置を説明します。"
 type: docs
-weight: 770
+weight: 2450
 url: /ja/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-で使用するオブジェクトの場所について説明します。[`GeoGenerator`](../geogenerator/) .
+[`GeoGenerator`](../geogenerator/) が使用するオブジェクトの配置を説明します。
 
 ```csharp
 public enum GeneratorPlaces
@@ -16,14 +16,14 @@ public enum GeneratorPlaces
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Random | `0` | 場所はランダム。 |
-| Regular | `1` | センターの場所 |
+| Random | `0` | ランダム配置。 |
+| Regular | `1` | 中心に配置 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

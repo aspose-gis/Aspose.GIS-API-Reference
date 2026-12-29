@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.Symbolizer
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorMapLayer 財産. レイヤーの機能をレンダリングするために使用するシンボライザー.
+title: "VectorMapLayer.Symbolizer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorMapLayer プロパティ。レイヤーの機能を描画するために使用するシンボライザー"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering/vectormaplayer/symbolizer/
 ---
 ## VectorMapLayer.Symbolizer property
 
-レイヤーの機能をレンダリングするために使用するシンボライザー.
+レイヤーのフィーチャーをレンダリングするために使用するシンボライザです。
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Symbolizer { get; set; }
 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* 名前空間 [Aspose.Gis.Rendering](../../vectormaplayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: Aspose.GIS for .NET API リファレンス
-description: XyzConnection コンストラクタ. の新しいインスタンスを作成しますXyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "XyzConnection コンストラクタ。XyzConnection の新しいインスタンスを作成します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-の新しいインスタンスを作成します[`XyzConnection`](../) .
+[`XyzConnection`](../) の新しいインスタンスを作成します。
 
 ```csharp
 public XyzConnection(string urlTemplate)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| urlTemplate | String | タイル サーバーの URL テンプレート。このテンプレートには、{z}、{x}、および {y} のプレースホルダーが含まれています。 |
+| urlTemplate | String | タイルサーバーの URL テンプレート。このテンプレートには {z}, {x}, {y} のプレースホルダーが含まれています。 |
 
 ### 関連項目
 
 * class [XyzConnection](../)
-* 名前空間 [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

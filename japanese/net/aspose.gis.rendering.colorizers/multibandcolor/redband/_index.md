@@ -1,14 +1,14 @@
 ---
-title: MultiBandColor.RedBand
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiBandColor 財産. ラスターの赤成分を指定します
+title: "MultiBandColor.RedBand"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiBandColor プロパティ。ラスタの赤成分を指定します"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.rendering.colorizers/multibandcolor/redband/
 ---
 ## MultiBandColor.RedBand property
 
-ラスターの赤成分を指定します。
+ラスタの赤成分を指定します。
 
 ```csharp
 public BandColor RedBand { get; set; }
@@ -18,7 +18,7 @@ public BandColor RedBand { get; set; }
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* 名前空間 [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.GeometryFieldName
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileGdbOptions 財産. ジオメトリ フィールドの名前
+title: "FileGdbOptions.GeometryFieldName"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileGdbOptions プロパティ。ジオメトリ フィールドの名前"
 type: docs
-weight: 40
+weight: 50
 url: /ja/net/aspose.gis.formats.filegdb/filegdboptions/geometryfieldname/
 ---
 ## FileGdbOptions.GeometryFieldName property
 
-ジオメトリ フィールドの名前。
+ジオメトリフィールドの名前。
 
 ```csharp
 public string GeometryFieldName { get; set; }
@@ -16,18 +16,18 @@ public string GeometryFieldName { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | 値は有効なフィールド名ではありません。有効なフィールド名は次のとおりです: ならない`null`空ではないラテン文字またはアンダースコアで始まるラテン文字、数字、またはアンダースコアのみを含む |
+| ArgumentException | 値は有効なフィールド名ではありません。有効なフィールド名は次の条件を満たす必要があります：`null` でなく空でもないこと、ラテン文字またはアンダースコアで始まること、ラテン文字、数字、またはアンダースコアのみで構成されていること |
 
-### 備考
+## 備考
 
-これは作成オプションであり、読み取りには影響しません。 ジオメトリ フィールド (列) の名前を定義します。 デフォルトは「SHAPE」です。 属性がある場合[`Attributes`](../../../aspose.gis/vectorlayer/attributes/)このプロパティの値と同じ名前を持つ場合、 この属性の名前が変更されます.
+これは作成オプションであり、読み取りや編集には影響しません。ジオメトリ フィールド（列）の名前を定義します。既定は "SHAPE" です。[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) のいずれかの属性の名前がこのプロパティの値と同じ場合、その属性は名前が変更されます。
 
 ### 関連項目
 
 * class [FileGdbOptions](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeoJsonOptions 財産. ネストされた属性のコンポーネントを区切るために使用される文字列を取得または設定します. デフォルトは_です.
+title: "GeoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeoJsonOptions プロパティ。ネストされた属性のコンポーネントを区切るために使用される文字列を取得または設定します。既定は _ です。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.formats.geojson/geojsonoptions/nestedpropertiesseparator/
 ---
 ## GeoJsonOptions.NestedPropertiesSeparator property
 
-ネストされた属性のコンポーネントを区切るために使用される文字列を取得または設定します. デフォルトは「_」です.
+入れ子属性のコンポーネントを区切るために使用される文字列を取得または設定します。デフォルトは "_" です。
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### 備考
+## 備考
 
-これは読み取りオプションです - 書き込みには影響しません.
+This is reading option - it does not affect writing。
 
 ### 関連項目
 
 * class [GeoJsonOptions](../)
-* 名前空間 [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

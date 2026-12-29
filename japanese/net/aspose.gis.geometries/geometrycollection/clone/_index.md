@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 方法. このインスタンスを複製します
+title: "GeometryCollection.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection メソッド。このインスタンスをクローンします"
 type: docs
 weight: 130
 url: /ja/net/aspose.gis.geometries/geometrycollection/clone/
 ---
 ## GeometryCollection.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

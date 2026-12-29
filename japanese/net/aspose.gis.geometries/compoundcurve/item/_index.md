@@ -1,30 +1,30 @@
 ---
-title: CompoundCurve.Item
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 財産. を取得しますICurve指定されたインデックスで.
+title: "CompoundCurve.Item"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve プロパティ。指定されたインデックスの ICurve を取得します"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.geometries/compoundcurve/item/
 ---
 ## CompoundCurve indexer
 
-を取得します[`ICurve`](../../icurve/)指定されたインデックスで.
+指定されたインデックスの [`ICurve`](../../icurve/) を取得します。
 
 ```csharp
 public ICurve this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | インデックス。 |
+| インデックス | インデックスです。 |
 
-### プロパティ値
+### Property Value
 
-[`ICurve`](../../icurve/) .
+この [`ICurve`](../../icurve/)。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
 
@@ -32,7 +32,7 @@ public ICurve this[int index] { get; }
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundSpatialReferenceSystem 財産. 最初の基礎となる SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundSpatialReferenceSystem プロパティ。最初の基底 SRS"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
 ---
 ## CompoundSpatialReferenceSystem.Head property
 
-最初の基礎となる SRS.
+最初の基礎 SRS。
 
 ```csharp
 public SpatialReferenceSystem Head { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Head { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

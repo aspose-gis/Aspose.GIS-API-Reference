@@ -1,14 +1,14 @@
 ---
-title: Dataset.CreateLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: Dataset 方法. 新しいベクター レイヤーを作成し追加用に開きます
+title: "Dataset.CreateLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Dataset メソッド。 新しいベクターレイヤーを作成し、追加用に開きます。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis/dataset/createlayer/
 ---
 ## CreateLayer() {#createlayer}
 
-新しいベクター レイヤーを作成し、追加用に開きます。
+新しいベクトルレイヤーを作成し、追記用に開きます。
 
 ```csharp
 public virtual VectorLayer CreateLayer()
@@ -16,68 +16,68 @@ public virtual VectorLayer CreateLayer()
 
 ### 戻り値
 
-あ[`VectorLayer`](../../vectorlayer/)書き込み用に開いています。
+書き込み用に開かれた [`VectorLayer`](../../vectorlayer/)。
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(SpatialReferenceSystem) {#createlayer_2}
 
-新しいベクター レイヤーを作成し、追加用に開きます。
+新しいベクトルレイヤーを作成し、追記用に開きます。
 
 ```csharp
 public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | 新しいレイヤーの空間参照系。 |
 
 ### 戻り値
 
-あ[`VectorLayer`](../../vectorlayer/)書き込み用に開いています。
+書き込み用に開かれた [`VectorLayer`](../../vectorlayer/)。
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(DriverOptions, SpatialReferenceSystem) {#createlayer_1}
 
-新しいベクター レイヤーを作成し、追加用に開きます。
+新しいベクトルレイヤーを作成し、追記用に開きます。
 
 ```csharp
 public virtual VectorLayer CreateLayer(DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| options | DriverOptions | オプションを開きます。 |
+| オプション | DriverOptions | オープンオプション。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 新しいレイヤーの空間参照系。 |
 
 ### 戻り値
 
-あ[`VectorLayer`](../../vectorlayer/)書き込み用に開いています。
+書き込み用に開かれた [`VectorLayer`](../../vectorlayer/)。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | NotSupportedException | このデータセットではレイヤーの作成はサポートされていません。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../gisexception/) | レイヤーの作成中にエラーが発生しました。 |
+| [GisException](../../gisexception/) | レイヤー作成中にエラーが発生しました。 |
 
 ### 関連項目
 
@@ -85,73 +85,73 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-指定した名前で新しいベクター レイヤーを作成し、追加用に開きます。
+指定された名前で新しいベクトルレイヤーを作成し、追記用に開きます。
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | レイヤーの名前。 |
+| 名前 | String | レイヤーの名前。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 新しいレイヤーの空間参照系。 |
 
 ### 戻り値
 
-あ[`VectorLayer`](../../vectorlayer/)書き込み用に開いています。
+書き込み用に開かれた [`VectorLayer`](../../vectorlayer/)。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | NotSupportedException | このデータセットではレイヤーの作成はサポートされていません。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../gisexception/) | レイヤーの作成中にエラーが発生しました。 |
+| [GisException](../../gisexception/) | レイヤー作成中にエラーが発生しました。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-指定した名前で新しいベクター レイヤーを作成し、追加用に開きます。
+指定された名前で新しいベクトルレイヤーを作成し、追記用に開きます。
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | レイヤーの名前。 |
-| options | DriverOptions | オプションを開きます。 |
+| 名前 | String | レイヤーの名前。 |
+| オプション | DriverOptions | オープンオプション。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 新しいレイヤーの空間参照系。 |
 
 ### 戻り値
 
-あ[`VectorLayer`](../../vectorlayer/)書き込み用に開いています。
+書き込み用に開かれた [`VectorLayer`](../../vectorlayer/)。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | NotSupportedException | このデータセットではレイヤーの作成はサポートされていません。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../gisexception/) | レイヤーの作成中にエラーが発生しました。 |
+| [GisException](../../gisexception/) | レイヤー作成中にエラーが発生しました。 |
 
 ### 関連項目
 
@@ -159,7 +159,7 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

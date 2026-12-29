@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.FillStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleFill 財産. 塗りつぶしスタイルを指定します
+title: "SimpleFill.FillStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleFill プロパティ。 塗りつぶしスタイルを指定します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.symbolizers/simplefill/fillstyle/
@@ -18,7 +18,7 @@ public FillStyle FillStyle { get; set; }
 
 * enum [FillStyle](../../../aspose.gis.rendering/fillstyle/)
 * class [SimpleFill](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

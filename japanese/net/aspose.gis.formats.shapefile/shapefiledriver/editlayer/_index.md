@@ -1,7 +1,7 @@
 ---
-title: ShapefileDriver.EditLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: ShapefileDriver 方法. レイヤーを編集用に開きます
+title: "ShapefileDriver.EditLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ShapefileDriver メソッド。 編集用にレイヤーを開きます"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
@@ -14,22 +14,22 @@ url: /ja/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
 public override VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../../aspose.gis/gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
@@ -38,8 +38,8 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,22 +51,22 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | ShapefileOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | ShapefileOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -78,14 +78,14 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | ShapefileOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | ShapefileOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -93,7 +93,7 @@ public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

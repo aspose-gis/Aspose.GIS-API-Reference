@@ -1,7 +1,7 @@
 ---
-title: IGeometry.AsBinary
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このジオメトリを WellKnown Binary 表現に変換します
+title: "IGeometry.AsBinary"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry method. このジオメトリを WellKnown Binary 表現に変換します"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.geometries/igeometry/asbinary/
@@ -16,17 +16,17 @@ public byte[] AsBinary()
 
 ### 戻り値
 
-このジオメトリの既知のバイナリ表現。
+このジオメトリの Well-Known Binary 表現です。
 
-### 備考
+## 備考
 
-このメソッドの出力はIsoWKB バリアント。
+このメソッドの出力は Iso WKB バリアントです。
 
 ### 関連項目
 
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,26 +38,26 @@ public byte[] AsBinary()
 public byte[] AsBinary(WkbVariant variant)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| variant | WkbVariant | 使用する既知のバイナリ バリアント。 |
+| バリアント | WkbVariant | 使用する Well-Known Binary バリアントです。 |
 
 ### 戻り値
 
-このジオメトリの既知のバイナリ表現。
+このジオメトリの Well-Known Binary 表現です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| NotSupportedException | 要求された WKB バリアントでジオメトリを表現できません。現在、これは の場合に発生します[`HasCurveGeometry`](../hascurvegeometry/)ジオメトリの`true`および WKB バリアント is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant*は有効ではありません[`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | Geometry は要求された WKB バリアントで表現できません。現在、これはジオメトリの [`HasCurveGeometry`](../hascurvegeometry/) が `true` で、WKB バリアントが SimpleFeatureAccessOutdated の場合に発生します。 |
+| ArgumentOutOfRangeException | *variant* は有効な [`WkbVariant`](../../wkbvariant/) ではありません。 |
 
 ### 関連項目
 
 * enum [WkbVariant](../../wkbvariant/)
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

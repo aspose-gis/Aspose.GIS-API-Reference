@@ -1,14 +1,14 @@
 ---
-title: Labeling.Null
-second_title: Aspose.GIS for .NET API リファレンス
-description: Labeling 財産. のインスタンスを取得しますNullLabeling.
+title: "Labeling.Null"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Labeling プロパティ。NullLabeling のインスタンスを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-のインスタンスを取得します[`NullLabeling`](../../nulllabeling/).
+[`NullLabeling`](../../nulllabeling/) のインスタンスを取得します。
 
 ```csharp
 public static NullLabeling Null { get; }
@@ -18,7 +18,7 @@ public static NullLabeling Null { get; }
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

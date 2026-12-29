@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundSpatialReferenceSystem 財産. この SRS の本初子午線を返します 両方の場合HeadとTail本初子午線を持つ  head. の本初子午線を返す
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundSpatialReferenceSystem プロパティ。この SRS のプライム・マリディアンを返します。Head と Tail の両方にプライム・マリディアンがある場合は、head のプライム・マリディアンを返します"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-この SRS の本初子午線を返します。 両方の場合[`Head`](../head/)と[`Tail`](../tail/)本初子午線を持つ - head. の本初子午線を返す
+この SRS のプライム・マリディアンを返します。[`Head`](../head/) と [`Tail`](../tail/) の両方にプライム・マリディアンがある場合は、head のプライム・マリディアンを返します。
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

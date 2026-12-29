@@ -1,7 +1,7 @@
 ---
-title: FileDriver.EditLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileDriver 方法. レイヤーを編集用に開きます
+title: "FileDriver.EditLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileDriver メソッド。レイヤーを編集用に開きます。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis/filedriver/editlayer/
@@ -14,22 +14,22 @@ url: /ja/net/aspose.gis/filedriver/editlayer/
 public VectorLayer EditLayer(string path, DriverOptions options = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
@@ -37,8 +37,8 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルからのフィーチャの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルからフィーチャを読み取る際のエラーです。 |
 | NotSupportedException | ドライバーはレイヤーを編集できません。 |
 | IOException | I/O エラーが発生しました。 |
 
-### 備考
+## 備考
 
-ドライバーは、すべての機能を含む内部レイヤーを作成します。ただし、RAM の代わりにディスク領域を使用するオプションがあります。 リソースをより最適に使用するためのドライバーがあります (特定のドライバーのドキュメントを参照してください)。 また、レイヤーを作成して開くことができる場合、ドライバーはレイヤーを編集できます。
+ドライバーはすべてのフィーチャを含む内部レイヤーを作成します。ただし、RAM の代わりにディスク領域を使用するオプションがあります。リソースをより最適に使用できるドライバーが存在します（特定のドライバーのドキュメントを参照）。また、ドライバーはレイヤーを作成および開くことができれば、レイヤーを編集することも可能です。
 
 ### 関連項目
 
@@ -79,7 +79,7 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.RotateMarkers
-second_title: Aspose.GIS for .NET API リファレンス
-description: MarkerLine 財産. マーカーを線に沿って回転させるかどうかを指定します
+title: "MarkerLine.RotateMarkers"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MarkerLine プロパティ。ラインに沿ってマーカーを回転させるかどうかを指定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.rendering.symbolizers/markerline/rotatemarkers/
 ---
 ## MarkerLine.RotateMarkers property
 
-マーカーを線に沿って回転させるかどうかを指定します。
+マーカーをラインに沿って回転させるかどうかを指定します。
 
 ```csharp
 public bool RotateMarkers { get; set; }
@@ -17,7 +17,7 @@ public bool RotateMarkers { get; set; }
 ### 関連項目
 
 * class [MarkerLine](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

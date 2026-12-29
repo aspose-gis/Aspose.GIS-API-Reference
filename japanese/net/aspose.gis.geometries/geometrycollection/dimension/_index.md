@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Dimension
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 財産. このトポロジー次元を取得しますGeometry. コレクションが空の場合Point返されます.
+title: "GeometryCollection.Dimension"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection プロパティ。この Geometry の位相次元を取得します。コレクションが空の場合は Point が返されます"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geometries/geometrycollection/dimension/
 ---
 ## GeometryCollection.Dimension property
 
-このトポロジー次元を取得します[`Geometry`](../../geometry/). コレクションが空の場合、Point返されます.
+この [`Geometry`](../../geometry/) の位相次元を取得します。コレクションが空の場合、Point が返されます。
 
 ```csharp
 public override GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public override GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

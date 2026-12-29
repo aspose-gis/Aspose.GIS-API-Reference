@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Place
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineGeneratorOptions 財産. 生成されたセルにモードを配置します
+title: "LineGeneratorOptions.Place"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineGeneratorOptions プロパティ。生成されたセルの配置モード"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geotools/linegeneratoroptions/place/
 ---
 ## LineGeneratorOptions.Place property
 
-生成されたセルにモードを配置します。
+生成されたセルの配置モード。
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [LineGeneratorOptions](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

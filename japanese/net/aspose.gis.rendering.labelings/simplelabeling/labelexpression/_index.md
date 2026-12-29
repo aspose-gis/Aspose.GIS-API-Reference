@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.LabelExpression
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleLabeling 財産. ラベル テキストをカスタマイズおよびフォーマットする方法を提供します設定されている場合オーバーライドLabelAttribute. どちらかLabelAttributeまたLabelExpressionレンダリング前に設定する必要があります InvalidOperationExceptionそれ以外の場合はスローされます.
+title: "SimpleLabeling.LabelExpression"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleLabeling プロパティ。ラベルテキストをカスタマイズおよび書式設定する方法を提供します。設定した場合、LabelAttribute を上書きします。ラベルの描画前に LabelAttribute または LabelExpression のいずれかが設定されている必要があり、設定されていない場合は InvalidOperationException がスローされます。"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-ラベル テキストをカスタマイズおよびフォーマットする方法を提供します。設定されている場合、オーバーライド[`LabelAttribute`](../labelattribute/). どちらか[`LabelAttribute`](../labelattribute/)また`LabelExpression`レンダリング前に設定する必要があります; InvalidOperationExceptionそれ以外の場合はスローされます.
+ラベルテキストをカスタマイズおよび書式設定する方法を提供します。設定した場合、[`LabelAttribute`](../labelattribute/) を上書きします。ラベルの描画前に [`LabelAttribute`](../labelattribute/) または `LabelExpression` のいずれかが設定されている必要があり、設定されていない場合は InvalidOperationException がスローされます。
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }
@@ -18,7 +18,7 @@ public Func<Feature, string> LabelExpression { get; set; }
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

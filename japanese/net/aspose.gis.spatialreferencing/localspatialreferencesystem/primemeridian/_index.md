@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS for .NET API リファレンス
-description: LocalSpatialReferenceSystem 財産. スローInvalidOperationException ローカル SRS には本初子午線がないため.
+title: "LocalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LocalSpatialReferenceSystem プロパティ。ローカル SRS には本初子午線がないため InvalidOperationException をスローします。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.spatialreferencing/localspatialreferencesystem/primemeridian/
 ---
 ## LocalSpatialReferenceSystem.PrimeMeridian property
 
-スローInvalidOperationException 、ローカル SRS には本初子午線がないため.
+Local SRS には本初子午線がないため、InvalidOperationException がスローされます。
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [LocalSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

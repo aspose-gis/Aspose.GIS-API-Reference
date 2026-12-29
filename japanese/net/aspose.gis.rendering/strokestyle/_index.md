@@ -1,14 +1,14 @@
 ---
-title: Enum StrokeStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.StrokeStyle 列挙. ストローク スタイルを指定します
+title: "列挙型 StrokeStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.StrokeStyle 列挙型。ストロークスタイルを指定します。"
 type: docs
-weight: 1800
+weight: 4250
 url: /ja/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
 
-ストローク スタイルを指定します。
+ストロークスタイルを指定します。
 
 ```csharp
 public enum StrokeStyle
@@ -16,19 +16,19 @@ public enum StrokeStyle
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Solid | `0` | 普通の線を指定します。 |
+| Solid | `0` | 単純な線を指定します。 |
 | None | `1` | 線を描画しないことを指定します。 |
 | Dash | `2` | 破線を指定します。 |
 | Dot | `3` | 点線を指定します。 |
-| DashDot | `4` | ドットとダッシュを交互に指定します 。 |
-| DashDotDot | `5` | 一点鎖線を指定します。 |
-| Custom | `6` | カスタム ダッシュ パターン ライン。 |
+| DashDot | `4` | 点と破線を交互に指定します。 |
+| DashDotDot | `5` | 破線・点・点の線を指定します。 |
+| Custom | `6` | カスタム破線パターンの線です。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

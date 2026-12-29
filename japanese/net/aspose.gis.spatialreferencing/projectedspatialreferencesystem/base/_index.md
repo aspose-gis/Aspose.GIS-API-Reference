@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Base
-second_title: Aspose.GIS for .NET API リファレンス
-description: ProjectedSpatialReferenceSystem 財産. 地理的 SRSProjectionこの SRS. を取得するために適用されました
+title: "ProjectedSpatialReferenceSystem.Base"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ProjectedSpatialReferenceSystem プロパティ。この SRS を取得するために Projection が適用された地理的 SRS"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/
 ---
 ## ProjectedSpatialReferenceSystem.Base property
 
-地理的 SRS[`Projection`](../projection/)この SRS. を取得するために適用されました
+この SRS を取得するために [`Projection`](../projection/) が適用された地理的 SRS。
 
 ```csharp
 public abstract GeographicSpatialReferenceSystem Base { get; }
@@ -18,7 +18,7 @@ public abstract GeographicSpatialReferenceSystem Base { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

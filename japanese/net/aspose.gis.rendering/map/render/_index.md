@@ -1,7 +1,7 @@
 ---
-title: Map.Render
-second_title: Aspose.GIS for .NET API リファレンス
-description: Map 方法. マップをファイルにレンダリングします
+title: "Map.Render"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Map メソッド。 マップをファイルにレンダリングします。"
 type: docs
 weight: 140
 url: /ja/net/aspose.gis.rendering/map/render/
@@ -14,17 +14,17 @@ url: /ja/net/aspose.gis.rendering/map/render/
 public void Render(string outputPath, Renderer renderer)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| outputPath | String | 出力ファイルへのパス。 |
-| renderer | Renderer | 使用するレンダラー。 |
+| outputPath | String | 出力ファイルへのパスです。 |
+| renderer | Renderer | 使用する Renderer。 |
 
 ### 関連項目
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -36,25 +36,25 @@ public void Render(string outputPath, Renderer renderer)
 public void Render(AbstractPath outputPath, Renderer renderer)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| outputPath | AbstractPath | 出力ファイルへのパス。 |
-| renderer | Renderer | 使用するレンダラー。 |
+| outputPath | AbstractPath | 出力ファイルへのパスです。 |
+| renderer | Renderer | 使用する Renderer。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意の引数`null`. |
+| ArgumentNullException | 任意の引数 `null`。 |
 | IOException | I/O エラーが発生しました。 |
-| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理中または読み取り中にエラーが発生しました。 |
+| [GisException](../../../aspose.gis/gisexception/) | GIS データの処理または読み取り中にエラーが発生しました。 |
 
 ### 関連項目
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

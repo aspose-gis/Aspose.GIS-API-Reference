@@ -1,38 +1,39 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. ローカル SRS を作成します
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。ローカルの Spatial Reference System を作成します"
 type: docs
 weight: 370
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-ローカル SRS を作成します。
+ローカル空間参照系を作成します。
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
     ICollection<Axis> axises, Identifier identifier = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | SRSの名前。 |
-| datum | LocalDatum | SRS で使用するデータム。 |
-| unit | Unit | SRSで使用するユニット。 |
-| axises | ICollection`1 | SRSで使用する軸。空でない必要があります |
-| identifier | Identifier | SRS に添付される識別子。識別子をアタッチしても、他の SRS パラメータは変更されません. 識別子と SRS パラメータの一貫性を確保するのはあなた次第です. |
+| 名前 | String | SpatialReferenceSystem の名前。 |
+| データム | LocalDatum | SRSで使用されるデータム。 |
+| 単位 | 単位 | SRS で使用される単位。 |
+| 軸 | ICollection`1 | SRS で使用される軸。空であってはなりません |
+| 識別子 | 識別子 | SRSに付与される識別子。識別子を付与しても他の SRS パラメータは変更されません。識別子と SRS パラメータの一貫性を確保するかどうかはあなた次第です。 |
 
 ### 戻り値
 
-新しいローカル SRS。
+新しいローカル Spatial Reference System。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | *axises*空です。 |
-| ArgumentNullException | を除く任意の引数*identifier*無効である。 |
+| InvalidOperationException | 少なくとも 1 つの軸が必要です。 |
+| InvalidOperationException | *axises* は空です。 |
+| ArgumentNullException | 任意の引数で、*identifier* を除いて null です。 |
 
 ### 関連項目
 
@@ -42,7 +43,7 @@ public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum da
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

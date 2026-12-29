@@ -1,48 +1,48 @@
 ---
-title: Class MultiSurface
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.MultiSurface クラス. AMultiSurfaceは一次元ですGeometryCollectionその要素はISurfaces.
+title: "クラス MultiSurface"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.MultiSurface クラス。MultiSurface は一次元の GeometryCollection で、要素は ISurface です。"
 type: docs
-weight: 1180
+weight: 2960
 url: /ja/net/aspose.gis.geometries/multisurface/
 ---
 ## MultiSurface class
 
-A`MultiSurface`は一次元です[`GeometryCollection`](../geometrycollection/)その要素は[`ISurface`](../isurface/)s.
+`MultiSurface` は一次元の [`GeometryCollection`](../geometrycollection/) で、要素は [`ISurface`](../isurface/) です。
 
 ```csharp
 public class MultiSurface : GeometryCollection, IMultiSurface
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MultiSurface](multisurface/)() | の新しいインスタンスを初期化します`MultiSurface`class. |
+| [MultiSurface](multisurface/)() | `MultiSurface` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [CoordinateDimension](../../aspose.gis.geometries/geometry/coordinatedimension/) { get; } | この座標次元の数を取得します[`Geometry`](../geometry/) . |
-| [Count](../../aspose.gis.geometries/geometrycollection/count/) { get; } | このコレクション内のジオメトリの数を取得します. |
-| [Dimension](../../aspose.gis.geometries/multisurface/dimension/) { get; } | このトポロジー次元を取得します[`Geometry`](../geometry/) . |
+| [CoordinateDimension](../../aspose.gis.geometries/geometry/coordinatedimension/) { get; } | この [`Geometry`](../geometry/) の座標次元数を取得します。 |
+| [Count](../../aspose.gis.geometries/geometrycollection/count/) { get; } | このコレクション内のジオメトリ数を取得します。 |
+| [Dimension](../../aspose.gis.geometries/multisurface/dimension/) { get; } | この [`Geometry`](../geometry/) の位相次元を取得します。 |
 | override [GeometryType](../../aspose.gis.geometries/multisurface/geometrytype/) { get; } | ジオメトリのタイプを取得します。 |
-| override [HasCurveGeometry](../../aspose.gis.geometries/geometrycollection/hascurvegeometry/) { get; } | このジオメトリが曲線 (線形ではない) ジオメトリであるか、曲線を含むかどうかを示す値を取得します。 |
+| override [HasCurveGeometry](../../aspose.gis.geometries/geometrycollection/hascurvegeometry/) { get; } | このジオメトリが曲線（線形でない）ジオメトリであるか、含んでいるかを示す値を取得します。 |
 | override [HasM](../../aspose.gis.geometries/geometrycollection/hasm/) { get; set; } | このインスタンスが M 座標を持つかどうかを示す値を取得します。 |
 | override [HasZ](../../aspose.gis.geometries/geometrycollection/hasz/) { get; set; } | このインスタンスが Z 座標を持つかどうかを示す値を取得します。 |
 | override [IsEmpty](../../aspose.gis.geometries/geometrycollection/isempty/) { get; } | このインスタンスが空かどうかを示す値を取得します。 |
 | [IsSimple](../../aspose.gis.geometries/geometry/issimple/) { get; } | このインスタンスが SFA の観点から単純かどうかを示す値を取得します。 |
 | [IsValid](../../aspose.gis.geometries/geometry/isvalid/) { get; } | このインスタンスが有効かどうかを示す値を取得します。 |
-| [Item](../../aspose.gis.geometries/geometrycollection/item/) { get; } | を取得します[`IGeometry`](../igeometry/)指定されたインデックスで. |
-| override [SpatialReferenceSystem](../../aspose.gis.geometries/geometrycollection/spatialreferencesystem/) { get; set; } | このインスタンスの SpatialReferenceSystem を取得します。 このプロパティは、`null` 、SpatialReferenceSystem は不明です。 新しい SpatialReferenceSystem を割り当てると、座標変換は実行されず、参照のみが変更されます。 |
+| [Item](../../aspose.gis.geometries/geometrycollection/item/) { get; } | 指定されたインデックスの [`IGeometry`](../igeometry/) を取得します。 |
+| override [SpatialReferenceSystem](../../aspose.gis.geometries/geometrycollection/spatialreferencesystem/) { get; set; } | このインスタンスの SpatialReferenceSystem を取得します。このプロパティは `null` にでき、SpatialReferenceSystem が不明な場合です。新しい SpatialReferenceSystem を割り当てても座標変換は行われず、参照のみが変更されます。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| [Add](../../aspose.gis.geometries/geometrycollection/add/)(IGeometry) | 指定したジオメトリをコレクションに追加します。 |
-| [AddRange](../../aspose.gis.geometries/geometrycollection/addrange/)(IEnumerable&lt;IGeometry&gt;) | 指定したジオメトリをコレクションに追加します。 |
+| [Add](../../aspose.gis.geometries/geometrycollection/add/)(IGeometry) | 指定されたジオメトリをコレクションに追加します。 |
+| [AddRange](../../aspose.gis.geometries/geometrycollection/addrange/)(IEnumerable&lt;IGeometry&gt;) | 指定されたジオメトリ群をコレクションに追加します。 |
 | [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)() | このジオメトリを Well-Known Binary 表現に変換します。 |
 | [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)(WkbVariant) | このジオメトリを Well-Known Binary 表現に変換します。 |
 | [AsImage](../../aspose.gis.geometries/geometry/asimage/)(Measurement, Measurement, Renderer, VectorSymbolizer) | このジオメトリを画像表現にエクスポートします。 |
@@ -51,53 +51,54 @@ public class MultiSurface : GeometryCollection, IMultiSurface
 | [AsText](../../aspose.gis.geometries/geometry/astext/)() | このジオメトリを Well-Known Text 表現に変換します。 |
 | [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant) | このジオメトリを Well-Known Text 表現に変換します。 |
 | [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant, NumericFormat) | このジオメトリを Well-Known Text 表現に変換します。 |
-| override [Clone](../../aspose.gis.geometries/multisurface/clone/)() | このインスタンスを複製します。 |
-| [CoveredBy](../../aspose.gis.geometries/geometry/coveredby/)(IGeometry) | このジオメトリが指定されたジオメトリによってカバーされているかどうかを判断します. |
-| [Covers](../../aspose.gis.geometries/geometry/covers/)(IGeometry) | このジオメトリが指定されたジオメトリをカバーするかどうかを決定します. |
-| [Crosses](../../aspose.gis.geometries/geometry/crosses/)(IGeometry) | このジオメトリと指定されたジオメトリが交差するかどうかを決定します. |
-| [Difference](../../aspose.gis.geometries/geometry/difference/)(IGeometry) | このジオメトリから指定されたジオメトリを減算します。 |
-| [Disjoint](../../aspose.gis.geometries/geometry/disjoint/)(IGeometry) | このジオメトリが指定されたジオメトリから切り離されているかどうかを判断します. |
+| override [Clone](../../aspose.gis.geometries/multisurface/clone/)() | このインスタンスをクローンします。 |
+| [CoveredBy](../../aspose.gis.geometries/geometry/coveredby/)(IGeometry) | このジオメトリが指定されたジオメトリに覆われているかどうかを判定します。 |
+| [Covers](../../aspose.gis.geometries/geometry/covers/)(IGeometry) | このジオメトリが指定されたジオメトリを覆っているかどうかを判定します。 |
+| [Crosses](../../aspose.gis.geometries/geometry/crosses/)(IGeometry) | このジオメトリと指定されたジオメトリが交差しているかどうかを判定します。 |
+| [Difference](../../aspose.gis.geometries/geometry/difference/)(IGeometry) | 指定されたジオメトリをこのジオメトリから減算します。 |
+| [Disjoint](../../aspose.gis.geometries/geometry/disjoint/)(IGeometry) | このジオメトリが指定されたジオメトリと離散しているかどうかを判定します。 |
 | [Equals](../../aspose.gis.geometries/geometrycollection/equals/)(IGeometryCollection) | 現在のオブジェクトが同じ型の別のオブジェクトと等しいかどうかを示します。 |
-| override [Equals](../../aspose.gis.geometries/geometrycollection/equals/)(object) | 指定されたオブジェクトが現在のオブジェクトと等しいかどうかを判断します。 |
-| [GetArea](../../aspose.gis.geometries/geometry/getarea/)() | このジオメトリの面積を計算します. |
-| [GetBuffer](../../aspose.gis.geometries/geometry/getbuffer/)(double, int) | このジオメトリの周囲のバッファ領域を計算します. |
+| override [Equals](../../aspose.gis.geometries/geometrycollection/equals/)(object) | 指定されたオブジェクトが現在のオブジェクトと等しいかどうかを判定します。 |
+| [GetArea](../../aspose.gis.geometries/geometry/getarea/)() | このジオメトリの面積を計算します。 |
+| [GetBuffer](../../aspose.gis.geometries/geometry/getbuffer/)(double, int) | このジオメトリの周囲にバッファ領域を計算します。 |
 | [GetCentroid](../../aspose.gis.geometries/geometry/getcentroid/)() | このジオメトリの重心を計算します。 |
-| [GetConvexHull](../../aspose.gis.geometries/geometry/getconvexhull/)() | このジオメトリの凸包を計算します. |
-| [GetDistanceTo](../../aspose.gis.geometries/geometry/getdistanceto/)(IGeometry) | このジオメトリと指定されたジオメトリ間の最小距離を計算します. |
+| [GetConvexHull](../../aspose.gis.geometries/geometry/getconvexhull/)() | このジオメトリの凸包を計算します。 |
+| [GetDistanceTo](../../aspose.gis.geometries/geometry/getdistanceto/)(IGeometry) | このジオメトリと指定されたジオメトリ間の最小距離を計算します。 |
 | [GetEnumerator](../../aspose.gis.geometries/geometrycollection/getenumerator/)() | コレクションを反復処理する列挙子を返します。 |
-| [GetExtent](../../aspose.gis.geometries/geometry/getextent/)() | このジオメトリの境界範囲を計算して返します. |
+| [GetExtent](../../aspose.gis.geometries/geometry/getextent/)() | このジオメトリのバウンディング範囲を計算し、返します。 |
 | override [GetHashCode](../../aspose.gis.geometries/geometrycollection/gethashcode/)() | デフォルトのハッシュ関数として機能します。 |
-| [GetLength](../../aspose.gis.geometries/geometry/getlength/)() | このジオメトリの長さを計算します. |
-| [GetPointOnSurface](../../aspose.gis.geometries/geometrycollection/getpointonsurface/)() | このコレクション内のサーフェスの 1 つにあることが保証されているポイントを見つけます。 |
-| [Intersection](../../aspose.gis.geometries/geometry/intersection/)(IGeometry) | このジオメトリと指定されたジオメトリの間の交差を構築します。 |
-| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(Extent) | このジオメトリが指定された範囲と交差するかどうかを決定します. |
-| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(IGeometry) | このジオメトリと指定されたジオメトリが交差するかどうかを決定します。 |
-| [Overlaps](../../aspose.gis.geometries/geometry/overlaps/)(IGeometry) | このジオメトリが指定されたジオメトリとオーバーラップするかどうかを決定します。 |
-| [Relate](../../aspose.gis.geometries/geometry/relate/)(IGeometry, string) | このジオメトリと指定されたジオメトリの DE-9IM 交差行列が、指定されたパターンと一致するかどうかを決定します。 |
-| [RemoveAt](../../aspose.gis.geometries/geometrycollection/removeat/)(int) | 指定したジオメトリをコレクションから削除します。 |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/geometrycollection/replacepolygonsbylines/)() | このジオメトリのラインとして表されるポリゴンを取得します. (2 methods) |
+| [GetLength](../../aspose.gis.geometries/geometry/getlength/)() | このジオメトリの長さを計算します。 |
+| [GetPointOnSurface](../../aspose.gis.geometries/geometrycollection/getpointonsurface/)() | このコレクション内のいずれかのサーフェス上に必ず存在する点を見つけます。 |
+| [Intersection](../../aspose.gis.geometries/geometry/intersection/)(IGeometry) | このジオメトリと指定されたジオメトリの交差を作成します。 |
+| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(Extent) | このジオメトリが指定された範囲と交差するかどうかを判定します。 |
+| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(IGeometry) | このジオメトリと指定されたジオメトリが交差するかどうかを判定します。 |
+| [Overlaps](../../aspose.gis.geometries/geometry/overlaps/)(IGeometry) | このジオメトリが指定されたジオメトリと重なるかどうかを判定します。 |
+| [Relate](../../aspose.gis.geometries/geometry/relate/)(IGeometry, string) | このジオメトリと指定されたジオメトリの DE-9IM 交差行列が提供されたパターンと一致するかどうかを判定します。 |
+| [RemoveAt](../../aspose.gis.geometries/geometrycollection/removeat/)(int) | 指定されたジオメトリをコレクションから削除します。 |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/geometrycollection/replacepolygonsbylines/)() | このジオメトリの線として表現されたポリゴンを取得します。（2 つのメソッド） |
 | [RoundM](../../aspose.gis.geometries/geometry/roundm/)(int) | M 座標を指定された小数桁数に丸めます。 |
-| [RoundXY](../../aspose.gis.geometries/geometry/roundxy/)(int) | X 座標と Y 座標を、指定された小数点以下の桁数に丸めます。 |
+| [RoundXY](../../aspose.gis.geometries/geometry/roundxy/)(int) | X および Y 座標を指定された小数桁数に丸めます。 |
 | [RoundZ](../../aspose.gis.geometries/geometry/roundz/)(int) | Z 座標を指定された小数桁数に丸めます。 |
-| override [SetEmpty](../../aspose.gis.geometries/geometrycollection/setempty/)() | これを作る[`Geometry`](../geometry/)空. |
-| [SpatiallyContains](../../aspose.gis.geometries/geometry/spatiallycontains/)(IGeometry) | このジオメトリが指定されたジオメトリを空間的に含むかどうかを決定します. |
-| [SpatiallyEquals](../../aspose.gis.geometries/geometry/spatiallyequals/)(IGeometry) | このジオメトリが指定されたジオメトリと空間的に等しいかどうかを決定します. |
-| [SymDifference](../../aspose.gis.geometries/geometry/symdifference/)(IGeometry) | このジオメトリと指定されたジオメトリの間の対称差分を作成します。 |
-| [ToEditable](../../aspose.gis.geometries/multisurface/toeditable/#toeditable_2)() | このジオメトリの編集可能なコピーを取得します. (3 methods) |
-| [ToEditable&lt;T&gt;](../../aspose.gis.geometries/geometry/toeditable/)() | このジオメトリの編集可能なコピーを取得します. |
-| [ToLinearGeometry](../../aspose.gis.geometries/multisurface/tolineargeometry/#tolineargeometry_4)() | デフォルトを使用して、このジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します`許容範囲` . (3 methods) |
-| [ToLinearGeometry](../../aspose.gis.geometries/multisurface/tolineargeometry/#tolineargeometry_5)(double) | 指定された値を使用して、このジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します`許容範囲`. (3 methods) |
+| override [SetEmpty](../../aspose.gis.geometries/geometrycollection/setempty/)() | この [`Geometry`](../geometry/) を空にします。 |
+| [SpatiallyContains](../../aspose.gis.geometries/geometry/spatiallycontains/)(IGeometry) | このジオメトリが指定されたジオメトリを空間的に含むかどうかを判定します。 |
+| [SpatiallyEquals](../../aspose.gis.geometries/geometry/spatiallyequals/)(IGeometry) | このジオメトリが指定されたジオメトリと空間的に等しいかどうかを判定します。 |
+| [SymDifference](../../aspose.gis.geometries/geometry/symdifference/)(IGeometry) | このジオメトリと指定されたジオメトリの対称差を作成します。 |
+| [ToEditable](../../aspose.gis.geometries/multisurface/toeditable/#toeditable_2)() | このジオメトリの編集可能なコピーを取得します。（3 つのメソッド） |
+| [ToEditable&lt;T&gt;](../../aspose.gis.geometries/geometry/toeditable/)() | このジオメトリの編集可能なコピーを取得します。 |
+| [ToLinearGeometry](../../aspose.gis.geometries/multisurface/tolineargeometry/#tolineargeometry_4)() | デフォルトの `tolerance` を使用して、このジオメトリの近似または等価な非曲線バージョンを取得します。（3 つのメソッド） |
+| [ToLinearGeometry](../../aspose.gis.geometries/multisurface/tolineargeometry/#tolineargeometry_5)(double) | 指定された `tolerance` を使用して、このジオメトリの近似または等価な非曲線バージョンを取得します。（3 つのメソッド） |
 | override [ToString](../../aspose.gis.geometries/geometry/tostring/)() | 現在のオブジェクトを表す文字列を返します。 |
-| [Touches](../../aspose.gis.geometries/geometry/touches/)(IGeometry) | このジオメトリと指定されたジオメトリが接触するかどうかを決定します. |
+| [ToSvg](../../aspose.gis.geometries/geometry/tosvg/)(Extent) | このジオメトリを Svg 表現に変換します。 |
+| [Touches](../../aspose.gis.geometries/geometry/touches/)(IGeometry) | このジオメトリと指定されたジオメトリが接触するかどうかを判定します。 |
 | [Union](../../aspose.gis.geometries/geometry/union/)(IGeometry) | このジオメトリと指定されたジオメトリを結合します。 |
-| [Within](../../aspose.gis.geometries/geometry/within/)(Extent) | このジオメトリが指定された範囲内にあるかどうかを判断します. |
-| [Within](../../aspose.gis.geometries/geometry/within/)(IGeometry) | このジオメトリが指定されたジオメトリ内にあるかどうかを判断します. |
+| [Within](../../aspose.gis.geometries/geometry/within/)(Extent) | このジオメトリが指定された範囲内にあるかどうかを判定します。 |
+| [Within](../../aspose.gis.geometries/geometry/within/)(IGeometry) | このジオメトリが指定されたジオメトリ内にあるかどうかを判定します。 |
 
 ### 関連項目
 
 * class [GeometryCollection](../geometrycollection/)
 * interface [IMultiSurface](../imultisurface/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

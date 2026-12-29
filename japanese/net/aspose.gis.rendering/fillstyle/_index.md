@@ -1,9 +1,9 @@
 ---
-title: Enum FillStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.FillStyle 列挙. 塗りつぶしパターンを指定します
+title: "列挙型 FillStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.FillStyle 列挙型。塗りパターンを指定します。"
 type: docs
-weight: 1550
+weight: 4000
 url: /ja/net/aspose.gis.rendering/fillstyle/
 ---
 ## FillStyle enumeration
@@ -16,20 +16,20 @@ public enum FillStyle
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Solid | `0` | しっかり埋めます。 |
-| None | `1` | 記入しないでください。 |
-| HorizontalHatch | `2` | 水平線のパターン。 |
-| VerticalHatch | `3` | 縦線のパターン。 |
-| CrossHatch | `4` | 交差する水平線と垂直線のパターン。 |
-| ForwardDiagonalHatch | `5` | 左上から右下への対角線上の線のパターン。 |
-| BackwardDiagonalHatch | `6` | 右上から左下への対角線上の線のパターン。 |
-| DiagonalCrossHatch | `7` | 十字の斜め線のパターン。 |
+| Solid | `0` | 単色塗りです。 |
+| None | `1` | 塗りつぶさないでください。 |
+| HorizontalHatch | `2` | 水平線のパターンです。 |
+| VerticalHatch | `3` | 垂直線のパターンです。 |
+| CrossHatch | `4` | 交差する水平線と垂直線のパターンです。 |
+| ForwardDiagonalHatch | `5` | 左上から右下へ斜めに走る線のパターンです。 |
+| BackwardDiagonalHatch | `6` | 右上から左下へ斜めに走る線のパターンです。 |
+| DiagonalCrossHatch | `7` | 交差する斜め線のパターンです。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

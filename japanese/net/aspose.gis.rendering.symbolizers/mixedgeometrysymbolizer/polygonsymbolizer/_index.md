@@ -1,14 +1,14 @@
 ---
-title: MixedGeometrySymbolizer.PolygonSymbolizer
-second_title: Aspose.GIS for .NET API リファレンス
-description: MixedGeometrySymbolizer 財産. レイヤー内のポリゴン ジオメトリに使用するシンボライザーを指定します
+title: "MixedGeometrySymbolizer.PolygonSymbolizer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MixedGeometrySymbolizer プロパティ。レイヤー内のポリゴンジオメトリに使用するシンボライザーを指定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PolygonSymbolizer property
 
-レイヤー内のポリゴン ジオメトリに使用するシンボライザーを指定します。
+レイヤー内のポリゴンジオメトリに使用するシンボライザーを指定します。
 
 ```csharp
 public VectorSymbolizer PolygonSymbolizer { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer PolygonSymbolizer { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

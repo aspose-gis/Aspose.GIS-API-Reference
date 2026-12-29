@@ -1,36 +1,36 @@
 ---
-title: KmlDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlDriver 方法. 指定された空間参照系がドライバーでサポートされているかどうかを判断します
+title: "KmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlDriver メソッド。指定された空間参照系がドライバーでサポートされているかどうかを判断します"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
 ---
 ## KmlDriver.SupportsSpatialReferenceSystem method
 
-指定された空間参照系がドライバーでサポートされているかどうかを判断します。
+指定された空間参照系がドライバでサポートされているかどうかを判定します。
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | 空間参照系。 |
 
 ### 戻り値
 
-指定された空間参照系がドライバーでサポートされているかどうかを示すブール値。
+ブール値。指定された空間参照系がドライバーでサポートされているかどうかを示します。
 
-### 備考
+## 備考
 
-KML の場合、サポートされている唯一の空間参照系は WGS84 です。
+KMLの場合、サポートされている唯一の空間参照系はWGS84です。
 
 ### 関連項目
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

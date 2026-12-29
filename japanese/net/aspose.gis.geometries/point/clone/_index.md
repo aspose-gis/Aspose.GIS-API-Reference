@@ -1,14 +1,14 @@
 ---
-title: Point.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: Point 方法. このインスタンスを複製します
+title: "Point.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Point メソッド。 このインスタンスをクローンします"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.geometries/point/clone/
 ---
 ## Point.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [Point](../)
-* 名前空間 [Aspose.Gis.Geometries](../../point/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

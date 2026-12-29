@@ -1,14 +1,14 @@
 ---
-title: Geometry.SpatialReferenceSystem
-second_title: Aspose.GIS for .NET API リファレンス
-description: Geometry 財産. このインスタンスの SpatialReferenceSystem を取得します このプロパティはnull SpatialReferenceSystem は不明です 新しい SpatialReferenceSystem を割り当てると座標変換は実行されず参照のみが変更されます
+title: "Geometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Geometry プロパティ。このインスタンスの SpatialReferenceSystem を取得します。このプロパティは、SpatialReferenceSystem が不明な場合は null になる可能性があります。新しい SpatialReferenceSystem を割り当てても座標変換は行われず、参照のみが変更されます。"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.geometries/geometry/spatialreferencesystem/
 ---
 ## Geometry.SpatialReferenceSystem property
 
-このインスタンスの SpatialReferenceSystem を取得します。 このプロパティは、`null` 、SpatialReferenceSystem は不明です。 新しい SpatialReferenceSystem を割り当てると、座標変換は実行されず、参照のみが変更されます。
+このインスタンスの SpatialReferenceSystem を取得します。このプロパティは `null` にでき、SpatialReferenceSystem が不明な場合です。新しい SpatialReferenceSystem を割り当てても座標変換は行われず、参照のみが変更されます。
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public abstract SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

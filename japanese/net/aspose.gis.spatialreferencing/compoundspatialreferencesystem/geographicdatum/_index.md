@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundSpatialReferenceSystem 財産. この SRS の地理データを返します 両方の場合HeadとTailhave geographic datam  head. の地理データムを返す
+title: "CompoundSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundSpatialReferenceSystem プロパティ。 この SRS の測地データムを返します。 Head と Tail の両方が測地データムを持つ場合は、head の測地データムを返します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/geographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.GeographicDatum property
 
-この SRS の地理データを返します。 両方の場合[`Head`](../head/)と[`Tail`](../tail/)have geographic datam - head. の地理データムを返す
+この SRS の測地データムを返します。 [`Head`](../head/) と [`Tail`](../tail/) の両方が測地データムを持つ場合は、head の測地データムを返します。
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [CompoundSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

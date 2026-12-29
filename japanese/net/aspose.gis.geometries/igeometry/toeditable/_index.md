@@ -1,14 +1,14 @@
 ---
-title: IGeometry.ToEditable
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このジオメトリの編集可能なコピーを取得します.
+title: "IGeometry.ToEditable"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry メソッド。 このジオメトリの編集可能なコピーを取得します"
 type: docs
 weight: 340
 url: /ja/net/aspose.gis.geometries/igeometry/toeditable/
 ---
 ## ToEditable() {#toeditable}
 
-このジオメトリの編集可能なコピーを取得します.
+このジオメトリの編集可能なコピーを取得します。
 
 ```csharp
 public Geometry ToEditable()
@@ -16,45 +16,45 @@ public Geometry ToEditable()
 
 ### 戻り値
 
-このジオメトリの編集可能なコピー。
+このジオメトリの編集可能なコピーです。
 
 ### 関連項目
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToEditable&lt;T&gt;() {#toeditable_1}
 
-このジオメトリの編集可能なコピーを取得します.
+このジオメトリの編集可能なコピーを取得します。
 
 ```csharp
 public T ToEditable<T>()
     where T : Geometry
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| T | 取得するジオメトリのタイプ。の継承者でなければなりません[`Geometry`](../../geometry/)class. |
+| T | 取得するジオメトリのタイプ。[`Geometry`](../../geometry/) クラスの派生クラスである必要があります。 |
 
 ### 戻り値
 
-このジオメトリの編集可能なコピー。
+このジオメトリの編集可能なコピーです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidCastException | このジオメトリの編集可能なコピーを型にキャストできません*T* . |
+| InvalidCastException | このジオメトリの編集可能なコピーを型 *T* にキャストできません。 |
 
 ### 関連項目
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

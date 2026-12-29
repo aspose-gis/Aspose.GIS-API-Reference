@@ -1,20 +1,20 @@
 ---
-title: Class TransformationException
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.SpatialReferencing.TransformationException クラス. 座標の変換中または変換の作成中にエラーが発生した場合変換例外がスローされます
+title: "クラス TransformationException"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.SpatialReferencing.TransformationException クラス。座標の変換中または変換の作成中にエラーが発生した場合に、変換例外がスローされます。"
 type: docs
-weight: 2280
+weight: 4730
 url: /ja/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
 
-座標の変換中または変換の作成中にエラーが発生した場合、変換例外がスローされます。
+Transformation exception は、座標の変換中または変換作成中にエラーが発生したときにスローされます。
 
 ```csharp
 public class TransformationException : Exception
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
@@ -24,7 +24,7 @@ public class TransformationException : Exception
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

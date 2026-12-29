@@ -1,14 +1,14 @@
 ---
-title: Extent.Center
-second_title: Aspose.GIS for .NET API リファレンス
-description: Extent 財産. 範囲の中心
+title: "Extent.Center"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Extent プロパティ。範囲の中心。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/extent/center/
 ---
 ## Extent.Center property
 
-範囲の中心。
+エクステントの中心です。
 
 ```csharp
 public IPoint Center { get; }
@@ -18,7 +18,7 @@ public IPoint Center { get; }
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

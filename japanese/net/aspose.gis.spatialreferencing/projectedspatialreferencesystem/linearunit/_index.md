@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.LinearUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: ProjectedSpatialReferenceSystem 財産. 単位この SRS の直線寸法と直線パラメータに使用されますProjection .
+title: "ProjectedSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ProjectedSpatialReferenceSystem プロパティ。この SRS の線形寸法および Projection の線形パラメータに使用される単位です。"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/
 ---
 ## ProjectedSpatialReferenceSystem.LinearUnit property
 
-単位。この SRS の直線寸法と直線パラメータに使用されます。[`Projection`](../projection/) .
+この SRS の線形寸法および [`Projection`](../projection/) の線形パラメータに使用される単位です。
 
 ```csharp
 public abstract Unit LinearUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit LinearUnit { get; }
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

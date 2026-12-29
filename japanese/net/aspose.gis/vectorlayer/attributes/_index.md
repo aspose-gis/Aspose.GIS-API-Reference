@@ -1,28 +1,28 @@
 ---
-title: VectorLayer.Attributes
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorLayer 財産. この内のフィーチャのカスタム属性のコレクションを取得しますVectorLayer.
+title: "VectorLayer.Attributes"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorLayer プロパティ。この VectorLayer のフィーチャーのカスタム属性コレクションを取得します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-この内のフィーチャのカスタム属性のコレクションを取得します[`VectorLayer`](../).
+この [`VectorLayer`](../) のフィーチャーのカスタム属性コレクションを取得します。
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-属性のコレクション。
+属性のコレクションです。
 
 ### 関連項目
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

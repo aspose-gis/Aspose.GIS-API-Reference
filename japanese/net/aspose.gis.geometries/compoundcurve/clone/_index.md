@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 方法. このインスタンスを複製します
+title: "CompoundCurve.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve メソッド。このインスタンスをクローンします"
 type: docs
 weight: 130
 url: /ja/net/aspose.gis.geometries/compoundcurve/clone/
 ---
 ## CompoundCurve.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

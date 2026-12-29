@@ -1,29 +1,31 @@
 ---
-title: Aspose.Gis.GeoTools
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.GeoTools名前空間には地理ツールを表すクラスが含まれています
+title: "Aspose.Gis.GeoTools"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.GeoTools 名前空間には、ジオツールを表すクラスが含まれています。"
 type: docs
-weight: 230
+weight: 490
 url: /ja/net/aspose.gis.geotools/
 ---
-`Aspose.Gis.GeoTools`名前空間には、地理ツールを表すクラスが含まれています。
+`Aspose.Gis.GeoTools` 名前空間には、ジオツールを表すクラスが含まれています。
 
 ## クラス
 
 | クラス | 説明 |
 | --- | --- |
-| [GeoGenerator](./geogenerator/) | 与えられた平面上のランダムな点、線、および多角形のジェネレーター. |
-| [GeometryOperations](./geometryoperations/) | ジオメトリ操作クラスは、ジオメトリ用の追加のジオプロセシング アルゴリズムを提供します。 |
-| [LineGeneratorOptions](./linegeneratoroptions/) | サーフェスまたはエリアの生成ラインからのオプション. |
-| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | 互いに近すぎるポイントを削除するためのオプション. |
-| [PointGeneratorOptions](./pointgeneratoroptions/) | サーフェスまたはエリアに点を生成するオプション。 |
-| [PolygonGeneratorOptions](./polygongeneratoroptions/) | サーフェスまたはエリアの生成ラインからのオプション. |
-| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | オプション[`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/) . |
-| [StarGeneratorOptions](./stargeneratoroptions/) | ジェネレーター固有のオプション[`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/) . |
-## 列挙
+| [GeneratorTiles](./generatortiles/) | タイルのジェネレーターです。 |
+| [GeneratorTilesRenderOptions](./generatortilesrenderoptions/) | タイルをレンダリングするオプションです。 |
+| [GeoGenerator](./geogenerator/) | 指定された平面上のランダムな点、線、ポリゴンを生成するジェネレーターです。 |
+| [GeometryOperations](./geometryoperations/) | ジオメトリ操作クラスは、ジオメトリ向けの追加のジオプロセシングアルゴリズムを提供します。 |
+| [LineGeneratorOptions](./linegeneratoroptions/) | 表面または領域上に線を生成するオプションです。 |
+| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | 互いに近すぎる点を削除するためのオプションです。 |
+| [PointGeneratorOptions](./pointgeneratoroptions/) | 表面または領域上に点を生成するオプションです。 |
+| [PolygonGeneratorOptions](./polygongeneratoroptions/) | 表面または領域上に線を生成するオプションです。 |
+| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | [`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/) のオプションです。 |
+| [StarGeneratorOptions](./stargeneratoroptions/) | [`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/) 用のジェネレーター固有のオプションです。 |
+## 列挙体
 
-| 列挙 | 説明 |
+| 列挙体 | 説明 |
 | --- | --- |
-| [GeneratorPlaces](./generatorplaces/) | で使用するオブジェクトの場所について説明します。[`GeoGenerator`](../aspose.gis.geotools/geogenerator/) . |
+| [GeneratorPlaces](./generatorplaces/) | [`GeoGenerator`](../aspose.gis.geotools/geogenerator/) を使用してオブジェクトの配置を記述します。 |
 
 

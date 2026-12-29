@@ -1,23 +1,23 @@
 ---
-title: Identifier.op_Inequality
-second_title: Aspose.GIS for .NET API リファレンス
-description: Identifier 方法. 演算子 . を実装します
+title: "Identifier.op_Inequality"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Identifier メソッド。演算子を実装します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.spatialreferencing/identifier/op_inequality/
 ---
 ## Identifier Inequality operator
 
-演算子 !=. を実装します
+演算子 != を実装します。
 
 ```csharp
 public static bool operator !=(Identifier a, Identifier b)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| a | Identifier | インスタンス。 |
-| b | Identifier | B インスタンス。 |
+| a | 識別子 | A のインスタンス。 |
+| b | 識別子 | B のインスタンス。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public static bool operator !=(Identifier a, Identifier b)
 ### 関連項目
 
 * class [Identifier](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../identifier/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

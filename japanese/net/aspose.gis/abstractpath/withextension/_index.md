@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.WithExtension
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. 新しいものを返しますAbstractPathファイル拡張子が指定された値に変更された.
+title: "AbstractPath.WithExtension"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。 ファイル拡張子が指定された値に変更された新しい AbstractPath を返します。"
 type: docs
 weight: 130
 url: /ja/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-新しいものを返します[`AbstractPath`](../)ファイル拡張子が指定された値に変更された.
+ファイル拡張子が指定された値に変更された新しい [`AbstractPath`](../) を返します。
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| newExtension | String | 新しい拡張機能。 |
+| newExtension | String | 新しい拡張子。 |
 
 ### 戻り値
 
-新しい[`AbstractPath`](../) 、同じディレクトリ内のファイルを指しますが、新しい拡張子. が付いています
+同じディレクトリ内のファイルを指し、拡張子が新しい [`AbstractPath`](../) を返します。
 
-### 備考
+## 備考
 
-通常、継承者はこのメソッドをオーバーライドすべきではありません。デフォルトの実装は、拡張子を に置き換えて呼び出します[`WithLocation`](../withlocation/) .
+通常、継承クラスはこのメソッドをオーバーライドすべきではありません。デフォルト実装は拡張子を置き換え、[`WithLocation`](../withlocation/) を呼び出します。
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

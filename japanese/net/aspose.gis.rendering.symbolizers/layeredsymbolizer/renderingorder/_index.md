@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.RenderingOrder
-second_title: Aspose.GIS for .NET API リファレンス
-description: LayeredSymbolizer 財産. レンダリング順序を決定します ByFeatures  機能のすべてのシンボライザーをレンダリングしてから次の機能に進みますByLayers  シンボライザーですべての機能をレンダリングしてから次のシンボライザーに進みます
+title: "LayeredSymbolizer.RenderingOrder"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LayeredSymbolizer プロパティ。レンダリング順序を決定します。ByFeatures は、各フィーチャーに対してすべてのシンボライザーをレンダリングし、次のフィーチャーへ進みます。ByLayers は、シンボライザーごとにすべてのフィーチャーをレンダリングし、次のシンボライザーへ進みます。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/
 ---
 ## LayeredSymbolizer.RenderingOrder property
 
-レンダリング順序を決定します。 ByFeatures - 機能のすべてのシンボライザーをレンダリングしてから、次の機能に進みます。ByLayers - シンボライザーですべての機能をレンダリングしてから、次のシンボライザーに進みます。
+レンダリング順序を決定します。ByFeatures - 各フィーチャのすべてのシンボライザーをレンダリングし、次のフィーチャへ進みます。ByLayers - シンボライザーで全フィーチャをレンダリングし、次のシンボライザーへ進みます。
 
 ```csharp
 public RenderingOrder RenderingOrder { get; set; }
@@ -18,7 +18,7 @@ public RenderingOrder RenderingOrder { get; set; }
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

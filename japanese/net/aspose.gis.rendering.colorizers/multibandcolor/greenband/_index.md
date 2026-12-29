@@ -1,14 +1,14 @@
 ---
-title: MultiBandColor.GreenBand
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiBandColor 財産. ラスターの緑のコンポーネントを指定します
+title: "MultiBandColor.GreenBand"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiBandColor プロパティ。ラスタの緑成分を指定します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.colorizers/multibandcolor/greenband/
 ---
 ## MultiBandColor.GreenBand property
 
-ラスターの緑のコンポーネントを指定します。
+ラスタの緑成分を指定します。
 
 ```csharp
 public BandColor GreenBand { get; set; }
@@ -18,7 +18,7 @@ public BandColor GreenBand { get; set; }
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* 名前空間 [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

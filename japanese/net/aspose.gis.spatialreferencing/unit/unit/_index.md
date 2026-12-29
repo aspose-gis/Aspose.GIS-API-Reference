@@ -1,7 +1,7 @@
 ---
-title: Unit.Unit
-second_title: Aspose.GIS for .NET API リファレンス
-description: Unit コンストラクタ. 新しいインスタンスを作成します
+title: "Unit.Unit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Unit コンストラクタ。新しいインスタンスを作成します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.spatialreferencing/unit/unit/
@@ -14,17 +14,17 @@ url: /ja/net/aspose.gis.spatialreferencing/unit/unit/
 public Unit(string name, double factor, Identifier identifier = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | ユニットの名前。 |
-| factor | Double | 長さの単位の場合はメートルに、角度の単位の場合はラジアンに換算します。 |
-| identifier | Identifier | ユニットの識別子。 |
+| 名前 | String | 単位の名前。 |
+| 係数 | Double | 長さ単位の場合はメートルへの係数、角度単位の場合はラジアンへの係数です。 |
+| 識別子 | 識別子 | 単位の識別子。 |
 
 ### 関連項目
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../unit/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

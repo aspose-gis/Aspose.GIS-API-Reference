@@ -1,14 +1,14 @@
 ---
-title: Drivers.EsriJson
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. EsriJson 形式のドライバー
+title: "Drivers.EsriJson"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。EsriJson フォーマットのドライバーです"
 type: docs
-weight: 30
+weight: 40
 url: /ja/net/aspose.gis/drivers/esrijson/
 ---
 ## Drivers.EsriJson property
 
-EsriJson 形式のドライバー。
+EsriJson 形式用のドライバーです。
 
 ```csharp
 public static EsriJsonDriver EsriJson { get; }
@@ -18,7 +18,7 @@ public static EsriJsonDriver EsriJson { get; }
 
 * class [EsriJsonDriver](../../../aspose.gis.formats.esrijson/esrijsondriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

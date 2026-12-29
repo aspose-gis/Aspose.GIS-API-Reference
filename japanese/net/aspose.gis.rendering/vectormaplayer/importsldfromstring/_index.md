@@ -1,7 +1,7 @@
 ---
-title: VectorMapLayer.ImportSldFromString
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorMapLayer 方法. 指定された Styled Layer Descriptor 文字列からスタイルをインポートします
+title: "VectorMapLayer.ImportSldFromString"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorMapLayer メソッド。指定された Styled Layer Descriptor 文字列からスタイルをインポートします。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.rendering/vectormaplayer/importsldfromstring/
@@ -14,28 +14,28 @@ url: /ja/net/aspose.gis.rendering/vectormaplayer/importsldfromstring/
 public void ImportSldFromString(string sld, SldImportOptions options = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| sld | String | スタイル付きレイヤー記述子。 |
-| options | SldImportOptions | インポート オプション。 |
+| sld | String | Styled Layer Descriptor。 |
+| オプション | SldImportOptions | インポートオプションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 | XmlException | XML の解析中にエラーが発生しました。 |
-| FormatException | XML に SLD スタイルが見つかりませんでした。 |
+| FormatException | XML 内に SLD スタイルが見つかりませんでした。 |
 
-### 備考
+## 備考
 
-このメソッドは、[`Symbolizer`](../symbolizer/)プロパティ.
+このメソッドは [`Symbolizer`](../symbolizer/) プロパティの値を上書きします。
 
 ### 関連項目
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* 名前空間 [Aspose.Gis.Rendering](../../vectormaplayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

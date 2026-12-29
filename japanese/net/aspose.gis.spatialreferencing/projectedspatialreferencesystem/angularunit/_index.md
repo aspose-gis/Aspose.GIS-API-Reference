@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: ProjectedSpatialReferenceSystem 財産. この SRS の角度値と角度パラメータに使用される単位Projection. の角度単位に一致Base .
+title: "ProjectedSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ProjectedSpatialReferenceSystem プロパティ。この SRS の角度値および Projection の角度パラメータに使用される単位です。Base の角度単位と一致します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/
 ---
 ## ProjectedSpatialReferenceSystem.AngularUnit property
 
-この SRS の角度値と角度パラメータに使用される単位[`Projection`](../projection/). の角度単位に一致[`Base`](../base/) .
+この SRS の角度値および [`Projection`](../projection/) の角度パラメータに使用される単位です。[`Base`](../base/) の角度単位と一致します。
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

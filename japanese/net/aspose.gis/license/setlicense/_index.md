@@ -1,42 +1,46 @@
 ---
-title: License.SetLicense
-second_title: Aspose.GIS for .NET API リファレンス
-description: License 方法. コンポーネントのライセンスを取得します
+title: "License.SetLicense"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "License メソッド。コンポーネントにライセンスを適用します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/license/setlicense/
 ---
 ## SetLicense(string) {#setlicense_1}
 
-コンポーネントのライセンスを取得します。
+コンポーネントにライセンスを付与します。
 
 ```csharp
 public void SetLicense(string licenseName)
 ```
 
-### 備考
+## 備考
 
-次の場所でライセンスを見つけようとします。
+以下の場所でライセンスを検索します：
 
 1. 明示的なパス。
 
-2. Aspose コンポーネント アセンブリを含むフォルダー。
+2. Aspose コンポーネント アセンブリが含まれるフォルダー。
 
-3. クライアントの呼び出しアセンブリを含むフォルダー。
+3. クライアントの呼び出しアセンブリが含まれるフォルダー。
 
-4. エントリ (スタートアップ) アセンブリを含むフォルダー。
+4. エントリ（スタートアップ）アセンブリが含まれるフォルダー。
 
 5. クライアントの呼び出しアセンブリに埋め込まれたリソース。
 
-**ノート：**.NET Compact Framework では、次の場所でのみライセンスを見つけようとします。
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. 明示的なパス。
 
 2. クライアントの呼び出しアセンブリに埋め込まれたリソース。
 
-### 例
+2. Aspose コンポーネント JAR ファイルが含まれるフォルダー。
 
-この例では、 コンポーネントを含むフォルダー、呼び出しアセンブリを含むフォルダー、エントリ アセンブリのフォルダー内の 、そして次に呼び出し元アセンブリの埋め込みリソース. 完全なファイル名または短いファイル名、または埋め込みリソースの名前を指定できます。 評価モードに切り替えるには、空の文字列を使用します。
+3. クライアントの呼び出し JAR ファイルが含まれるフォルダー。
+
+## 例
+
+この例では、コンポーネントが含まれるフォルダー、呼び出しアセンブリが含まれるフォルダー、エントリアセンブリのフォルダー、そして呼び出しアセンブリの埋め込みリソース内で、MyLicense.lic という名前のライセンスファイルを検索しようとします。
 
 ```csharp
 [C#]
@@ -51,31 +55,40 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
+コンポーネントの JAR ファイル:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+完全または短いファイル名、または埋め込みリソースの名前を指定できます。空文字列を使用すると評価モードに切り替わります。
+
 ### 関連項目
 
 * class [License](../)
-* 名前空間 [Aspose.Gis](../../license/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SetLicense(Stream) {#setlicense}
 
-コンポーネントのライセンスを取得します。
+コンポーネントにライセンスを付与します。
 
 ```csharp
 public void SetLicense(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | ライセンスを含むストリーム。 |
+| stream | Stream | ライセンスを含むストリームです。 |
 
-### 備考
+## 備考
 
 このメソッドを使用して、ストリームからライセンスをロードします。
 
-### 例
+## 例
 
 ```csharp
 [C#]
@@ -88,12 +101,15 @@ license.SetLicense(myStream);
 
 Dim license as License = new License
 license.SetLicense(myStream)
+
+License license = new License();
+license.setLicense(myStream);
 ```
 
 ### 関連項目
 
 * class [License](../)
-* 名前空間 [Aspose.Gis](../../license/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

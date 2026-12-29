@@ -1,14 +1,14 @@
 ---
-title: LineString.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineString 方法. このインスタンスを複製します
+title: "LineString.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineString メソッド。このインスタンスをクローンします"
 type: docs
 weight: 120
 url: /ja/net/aspose.gis.geometries/linestring/clone/
 ---
 ## LineString.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [LineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

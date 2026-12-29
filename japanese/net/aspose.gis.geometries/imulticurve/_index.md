@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiCurve
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.IMultiCurve インターフェース. AMultiCurveは一次元ですGeometryCollection の要素はCurves.
+title: "インターフェイス IMultiCurve"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.IMultiCurve インターフェイス。MultiCurve は、要素が Curve である一次元の GeometryCollection です。"
 type: docs
-weight: 1040
+weight: 2820
 url: /ja/net/aspose.gis.geometries/imulticurve/
 ---
 ## IMultiCurve interface
 
-A[`MultiCurve`](../multicurve/)は一次元です[`GeometryCollection`](../geometrycollection/) の要素は[`Curve`](../curve/)s.
+[`MultiCurve`](../multicurve/) は、要素が [`Curve`](../curve/) である一次元の [`GeometryCollection`](../geometrycollection/) です。
 
 ```csharp
 public interface IMultiCurve : IGeometryCollection
@@ -18,14 +18,14 @@ public interface IMultiCurve : IGeometryCollection
 
 | 名前 | 説明 |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | このジオメトリの編集可能なコピーを取得します. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | デフォルトを使用して、このジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します`許容範囲` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | 指定された値を使用して、このジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します`許容範囲`. |
+| [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | このジオメトリの編集可能なコピーを取得します。 |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | デフォルトの `tolerance` を使用して、このジオメトリの近似または等価な非曲線バージョンを取得します。 |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | 指定された `tolerance` を使用して、このジオメトリの近似または等価な非曲線バージョンを取得します。 |
 
 ### 関連項目
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

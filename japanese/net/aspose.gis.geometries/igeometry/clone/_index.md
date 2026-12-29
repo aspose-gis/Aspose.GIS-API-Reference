@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このインスタンスを複製します
+title: "IGeometry.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry メソッド。 このインスタンスをクローンします"
 type: docs
 weight: 130
 url: /ja/net/aspose.gis.geometries/igeometry/clone/
 ---
 ## IGeometry.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public Geometry Clone()
@@ -22,7 +22,7 @@ public Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

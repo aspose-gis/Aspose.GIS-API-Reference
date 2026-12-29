@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.Place
-second_title: Aspose.GIS for .NET API リファレンス
-description: StarGeneratorOptions 財産. 生成されたセルにモードを配置します
+title: "StarGeneratorOptions.Place"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "StarGeneratorOptions プロパティ。生成されたセルの配置モード"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.geotools/stargeneratoroptions/place/
 ---
 ## StarGeneratorOptions.Place property
 
-生成されたセルにモードを配置します。
+生成されたセルの配置モード。
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [StarGeneratorOptions](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

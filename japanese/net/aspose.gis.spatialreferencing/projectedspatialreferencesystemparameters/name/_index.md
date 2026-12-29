@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS for .NET API リファレンス
-description: ProjectedSpatialReferenceSystemParameters 財産. 投影された SRS の名前デフォルトは無名です.
+title: "ProjectedSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ProjectedSpatialReferenceSystemParameters プロパティ。投影された SRS の名前。デフォルトは Unnamed です。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Name property
 
-投影された SRS の名前。デフォルトは「無名」です.
+投影 SRS の名前です。デフォルトは "Unnamed" です。
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### 関連項目
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

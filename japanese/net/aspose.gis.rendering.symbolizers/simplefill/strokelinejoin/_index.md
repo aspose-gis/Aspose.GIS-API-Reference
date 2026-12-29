@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.StrokeLineJoin
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleFill 財産. ライン セグメントの交点でのラインのレンダリング方法を決定します
+title: "SimpleFill.StrokeLineJoin"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleFill プロパティ。 線分の交差点で線がどのように描画されるかを決定します"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/
 ---
 ## SimpleFill.StrokeLineJoin property
 
-ライン セグメントの交点でのラインのレンダリング方法を決定します。
+線分の交点で線がどのように描画されるかを決定します。
 
 ```csharp
 public LineJoin StrokeLineJoin { get; set; }
@@ -18,7 +18,7 @@ public LineJoin StrokeLineJoin { get; set; }
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleFill](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

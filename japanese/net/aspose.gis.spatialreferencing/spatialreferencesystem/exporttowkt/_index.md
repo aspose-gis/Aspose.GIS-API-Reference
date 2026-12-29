@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.ExportToWkt
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. この SRS の表現を WKT 文字列として返します
+title: "SpatialReferenceSystem.ExportToWkt"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。この SRS の表現を WKT 文字列として返します。結果の WKT 文字列は通常 WKT1 と呼ばれる OGC 01009 仕様に一致します。"
 type: docs
 weight: 190
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/
 ---
 ## SpatialReferenceSystem.ExportToWkt method
 
-この SRS の表現を WKT 文字列として返します。
+この SRS の表現を WKT 文字列として返します。結果の WKT 文字列は OGC 01-009 仕様に合致し、通常は "WKT1" と呼ばれます。
 
 ```csharp
 public string ExportToWkt()
@@ -20,14 +20,14 @@ public string ExportToWkt()
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | この SRS 表現には、NaN、PositiveInfinityまたNegativeInfinity . |
+| InvalidOperationException | この SRS の表現には NaN、PositiveInfinity、または NegativeInfinity が含まれる可能性があります。 |
 
 ### 関連項目
 
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

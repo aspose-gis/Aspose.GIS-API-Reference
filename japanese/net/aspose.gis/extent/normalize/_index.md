@@ -1,14 +1,14 @@
 ---
-title: Extent.Normalize
-second_title: Aspose.GIS for .NET API リファレンス
-description: Extent 方法. スワップXMinとXMaxもしもWidth負の and YMinとYMaxもしもHeight負です.
+title: "Extent.Normalize"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Extent メソッド。 幅が負の場合は XMin と XMax を入れ替え、 高さが負の場合は YMin と YMax を入れ替えます。"
 type: docs
 weight: 200
 url: /ja/net/aspose.gis/extent/normalize/
 ---
 ## Extent.Normalize method
 
-スワップ[`XMin`](../xmin/)と[`XMax`](../xmax/)もしも[`Width`](../width/)負の and [`YMin`](../ymin/)と[`YMax`](../ymax/)もしも[`Height`](../height/)負です.
+[`Width`](../width/) が負の場合は [`XMin`](../xmin/) と [`XMax`](../xmax/) を入れ替え、 [`Height`](../height/) が負の場合は [`YMin`](../ymin/) と [`YMax`](../ymax/) を入れ替えます。
 
 ```csharp
 public void Normalize()
@@ -17,7 +17,7 @@ public void Normalize()
 ### 関連項目
 
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

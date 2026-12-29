@@ -1,14 +1,14 @@
 ---
-title: KmlCoordinate.YUnits
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlCoordinate 財産. 値を指定する単位デフォルト値はFraction.
+title: "KmlCoordinate.YUnits"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlCoordinate プロパティ。Y 値が指定される単位。デフォルト値は Fraction です。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.formats.kml.styles/kmlcoordinate/yunits/
 ---
 ## KmlCoordinate.YUnits property
 
-値を指定する単位。デフォルト値はFraction.
+Y 値が指定される単位です。デフォルト値は Fraction（分数）です。
 
 ```csharp
 public KmlUnits YUnits { get; set; }
@@ -18,7 +18,7 @@ public KmlUnits YUnits { get; set; }
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Drivers.XyzTiles
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. OpenStreetMapsGoogle マップなどのタイル Web マップのドライバー
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。OpenStreetMaps や Google Maps などのタイル化ウェブマップ用ドライバー"
 type: docs
-weight: 190
+weight: 260
 url: /ja/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-OpenStreetMaps、Google マップなどのタイル Web マップのドライバー。
+OpenStreetMaps、Google Maps などのタイル状ウェブマップ用のドライバーです。
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
@@ -18,7 +18,7 @@ public static XyzTilesDriver XyzTiles { get; }
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

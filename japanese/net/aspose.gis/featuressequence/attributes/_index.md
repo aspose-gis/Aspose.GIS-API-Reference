@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeaturesSequence 財産. この内のフィーチャのカスタム属性のコレクションを取得しますVectorLayer.
+title: "FeaturesSequence.Attributes"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeaturesSequence プロパティ。 この VectorLayer のフィーチャのカスタム属性コレクションを取得します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-この内のフィーチャのカスタム属性のコレクションを取得します[`VectorLayer`](../../vectorlayer/).
+この [`VectorLayer`](../../vectorlayer/) のフィーチャのカスタム属性コレクションを取得します。
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-属性のコレクション。
+属性のコレクションです。
 
 ### 関連項目
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* 名前空間 [Aspose.Gis](../../featuressequence/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: RuleBasedLabeling.Item
-second_title: Aspose.GIS for .NET API リファレンス
-description: RuleBasedLabeling 財産. 指定された index のルールを取得します
+title: "RuleBasedLabeling.Item"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RuleBasedLabeling プロパティ。 指定されたインデックスのルールを取得します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.rendering.labelings/rulebasedlabeling/item/
 ---
 ## RuleBasedLabeling indexer
 
-指定された index のルールを取得します。
+指定されたインデックスのルールを取得します。
 
 ```csharp
 public LabelingRule this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | 取得するルールのゼロから始まるインデックス。 |
+| インデックス | 取得するルールのゼロベースインデックスです。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public LabelingRule this[int index] { get; }
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

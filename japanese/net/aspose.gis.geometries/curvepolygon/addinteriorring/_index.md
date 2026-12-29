@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: Aspose.GIS for .NET API リファレンス
-description: CurvePolygon 方法. 内部リングを追加します
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CurvePolygon メソッド。 内部リングを追加します"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -14,22 +14,22 @@ url: /ja/net/aspose.gis.geometries/curvepolygon/addinteriorring/
 public void AddInteriorRing(ICurve ring)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| ring | ICurve | 追加するリング。 |
+| リング | ICurve | 追加するリング。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)このジオメトリの[`SpatialReferenceSystem`](../spatialreferencesystem/)の引数はどちらも not です`null`互いに等しくない. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` このジオメトリのものと、引数の [`SpatialReferenceSystem`](../spatialreferencesystem/) はどちらも `null` ではなく、互いに等しくありません。 |
 
 ### 関連項目
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

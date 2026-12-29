@@ -1,7 +1,7 @@
 ---
-title: Point.HasZ
-second_title: Aspose.GIS for .NET API リファレンス
-description: Point 財産. このインスタンスが Z 座標を持つかどうかを示す値を取得します
+title: "Point.HasZ"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Point プロパティ。このインスタンスが Z 座標を持つかどうかを示す値を取得します"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.geometries/point/hasz/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/point/hasz/
 public override bool HasZ { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-`true`このインスタンスが Z 座標を持っている場合。さもないと、`false` .
+`true` このインスタンスが Z 座標を持つ場合; それ以外の場合は `false`。
 
 ### 関連項目
 
 * class [Point](../)
-* 名前空間 [Aspose.Gis.Geometries](../../point/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

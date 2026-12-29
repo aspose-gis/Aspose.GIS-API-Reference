@@ -1,60 +1,60 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Aspose.GIS for .NET API リファレンス
-description: MarkerCluster コンストラクタ. の新しいインスタンスを初期化しますMarkerClusterclass.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MarkerCluster コンストラクタ。MarkerCluster クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-の新しいインスタンスを初期化します[`MarkerCluster`](../)class.
+[`MarkerCluster`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MarkerCluster(Measurement distance)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| distance | Measurement | 最も近いポイントを収集する距離を指定します。 |
+| distance | 測定 | 最近接ポイントを収集する距離を指定します。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 引数がゼロ以下です。 |
+| ArgumentOutOfRangeException | 引数は 0 以下です。 |
 
 ### 関連項目
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-の新しいインスタンスを初期化します[`MarkerCluster`](../)class.
+[`MarkerCluster`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | MarkerCluster | もう一方[`MarkerCluster`](../)からデータをコピーします。 |
+| other | MarkerCluster | データをコピーする元となる別の [`MarkerCluster`](../) です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [MarkerCluster](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

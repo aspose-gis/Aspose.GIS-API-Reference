@@ -1,20 +1,20 @@
 ---
-title: PrecisionModel.Rounding
-second_title: Aspose.GIS for .NET API リファレンス
-description: PrecisionModel 方法. 丸め精度モデルを返します 丸め精度モデルによると有効な桁数は限られています
+title: "PrecisionModel.Rounding"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "PrecisionModel メソッド。丸め精度モデルを返します。丸め精度モデルでは、限られた桁数のみが有効です"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/precisionmodel/rounding/
 ---
 ## PrecisionModel.Rounding method
 
-丸め精度モデルを返します。 丸め精度モデルによると、有効な桁数は限られています。
+丸め精度モデルを返します。丸め精度モデルでは、限られた桁数だけが有効です。
 
 ```csharp
 public static PrecisionModel Rounding(int significantDigits)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | significantDigits | Int32 | 有効桁数。 |
 
@@ -24,13 +24,13 @@ public static PrecisionModel Rounding(int significantDigits)
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 有効桁数が 0 未満または 15 を超えています。 |
+| ArgumentOutOfRangeException | 有効桁数が 0 未満または 15 を超える場合です。 |
 
-### 備考
+## 備考
 
-座標に適用すると、次のコードを使用して精度が低下します:
+座標に適用される場合、精度を下げるために次のコードが使用されます：
 
 ```csharp
 double rounded = Math.Round(value, significantDigits);
@@ -39,7 +39,7 @@ double rounded = Math.Round(value, significantDigits);
 ### 関連項目
 
 * class [PrecisionModel](../)
-* 名前空間 [Aspose.Gis](../../precisionmodel/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: Measurement.MapUnits
-second_title: Aspose.GIS for .NET API リファレンス
-description: Measurement 方法. の新しいインスタンスを返します測定マップで長さを表す 空間参照単位.
+title: "Measurement.MapUnits"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Measurement メソッド。長さをマップの空間参照単位で表す新しい Measurement インスタンスを返します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering/measurement/mapunits/
 ---
 ## Measurement.MapUnits method
 
-の新しいインスタンスを返します`測定`マップで長さを表す 空間参照単位.
+マップの空間参照単位での長さを表す `Measurement` の新しいインスタンスを返します。
 
 ```csharp
 public static Measurement MapUnits(double value)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| value | Double | ユニット数。 |
+| 値 | Double | 単位数。 |
 
 ### 戻り値
 
-の新しいインスタンス`測定`クラス。
+`Measurement` クラスの新しいインスタンス。
 
 ### 関連項目
 
 * struct [Measurement](../)
-* 名前空間 [Aspose.Gis.Rendering](../../measurement/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

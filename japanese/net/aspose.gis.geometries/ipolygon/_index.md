@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.IPolygon インターフェース. AICurvePolygonその境界は線形リングによって定義されます.
+title: "インターフェイス IPolygon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.IPolygon インターフェイス。境界が線形リングで定義される IPolygon。"
 type: docs
-weight: 1100
+weight: 2880
 url: /ja/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/)その境界は線形リングによって定義されます.
+`IPolygon` は境界が線形リングで定義されています。
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -25,12 +25,12 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 | 名前 | 説明 |
 | --- | --- |
 | [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | インデックスで内部リングを取得します。 |
-| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | このジオメトリの編集可能なコピーを取得します. |
+| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | このジオメトリの編集可能なコピーを取得します。 |
 
 ### 関連項目
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.MarkerLine
-second_title: Aspose.GIS for .NET API リファレンス
-description: MarkerLine コンストラクタ. の新しいインスタンスを初期化しますMarkerLineclass.
+title: "MarkerLine.MarkerLine"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MarkerLine コンストラクタ。MarkerLine クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-の新しいインスタンスを初期化します[`MarkerLine`](../)class.
+[`MarkerLine`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MarkerLine()
@@ -17,33 +17,33 @@ public MarkerLine()
 ### 関連項目
 
 * class [MarkerLine](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-の新しいインスタンスを初期化します[`MarkerLine`](../)class.
+[`MarkerLine`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MarkerLine(MarkerLine other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | MarkerLine | もう一方[`MarkerLine`](../)からデータをコピーします。 |
+| other | MarkerLine | データをコピーするための他の[`MarkerLine`](../)です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [MarkerLine](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

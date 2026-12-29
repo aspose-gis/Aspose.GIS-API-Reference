@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.ReplacePolygonsByLines
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 方法. このジオメトリのラインとして表されるポリゴンを取得します.
+title: "GeometryCollection.ReplacePolygonsByLines"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection メソッド。このジオメトリのポリゴンを線として取得します。"
 type: docs
 weight: 190
 url: /ja/net/aspose.gis.geometries/geometrycollection/replacepolygonsbylines/
 ---
 ## GeometryCollection.ReplacePolygonsByLines method
 
-このジオメトリのラインとして表されるポリゴンを取得します.
+このジオメトリの線として表現されたポリゴンを取得します。
 
 ```csharp
 public IGeometryCollection ReplacePolygonsByLines()
@@ -16,11 +16,11 @@ public IGeometryCollection ReplacePolygonsByLines()
 
 ### 戻り値
 
-ポリゴン ジオメトリを持たないジオメトリ。次の変換が適用されます: Polygon は linearized (に変換されます)LineStrings)MultiPolygonに結合されますMultiLineStrings
+ポリゴンジオメトリを持たないジオメトリです。以下の変換が適用されます：ポリゴンは線形化され（LineString に変換され）、マルチポリゴンはマルチラインストリングに結合されます。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
@@ -28,7 +28,7 @@ public IGeometryCollection ReplacePolygonsByLines()
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

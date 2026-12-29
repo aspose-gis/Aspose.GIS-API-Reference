@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.Resampling
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterMapLayer 財産. マップ上のレイヤーのワープ オプションを指定します
+title: "RasterMapLayer.Resampling"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterMapLayer プロパティ。マップ上のレイヤーのワープオプションを指定します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.rendering/rastermaplayer/resampling/
 ---
 ## RasterMapLayer.Resampling property
 
-マップ上のレイヤーのワープ オプションを指定します。
+マップ上のレイヤーのワープオプションを指定します。
 
 ```csharp
 public RasterMapResampling Resampling { get; set; }
@@ -18,7 +18,7 @@ public RasterMapResampling Resampling { get; set; }
 
 * class [RasterMapResampling](../../rastermapresampling/)
 * class [RasterMapLayer](../)
-* 名前空間 [Aspose.Gis.Rendering](../../rastermaplayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

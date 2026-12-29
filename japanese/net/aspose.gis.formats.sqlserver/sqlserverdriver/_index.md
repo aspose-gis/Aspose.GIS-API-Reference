@@ -1,14 +1,14 @@
 ---
-title: Class SqlServerDriver
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Formats.SqlServer.SqlServerDriver クラス. SQL Server データベースのドライバー
+title: "クラス SqlServerDriver"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Formats.SqlServer.SqlServerDriver クラス。SQL Server データベース用のドライバー。"
 type: docs
-weight: 680
+weight: 2330
 url: /ja/net/aspose.gis.formats.sqlserver/sqlserverdriver/
 ---
 ## SqlServerDriver class
 
-SQL Server データベースのドライバー。
+SQL Server データベース用のドライバーです。
 
 ```csharp
 public class SqlServerDriver : DatabaseDriver
@@ -23,7 +23,7 @@ public class SqlServerDriver : DatabaseDriver
 ### 関連項目
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* 名前空間 [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
+* assembly [Aspose.GIS](../../)
 
 

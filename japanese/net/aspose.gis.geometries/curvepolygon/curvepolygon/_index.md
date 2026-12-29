@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.CurvePolygon
-second_title: Aspose.GIS for .NET API リファレンス
-description: CurvePolygon コンストラクタ. の新しいインスタンスを初期化しますCurvePolygonclass.
+title: "CurvePolygon.CurvePolygon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CurvePolygon コンストラクタ。CurvePolygon クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/curvepolygon/curvepolygon/
 ---
 ## CurvePolygon() {#constructor}
 
-の新しいインスタンスを初期化します[`CurvePolygon`](../)class.
+[`CurvePolygon`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CurvePolygon()
@@ -17,62 +17,62 @@ public CurvePolygon()
 ### 関連項目
 
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve) {#constructor_1}
 
-の新しいインスタンスを初期化します[`CurvePolygon`](../)class.
+[`CurvePolygon`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| exteriorRing | ICurve | 外装リングです。 |
+| exteriorRing | ICurve | 外部リング。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve, IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-の新しいインスタンスを初期化します[`CurvePolygon`](../)class.
+[`CurvePolygon`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| exteriorRing | ICurve | 外装リングです。 |
-| interiorRings | IEnumerable`1 | 内部が鳴ります。 |
+| exteriorRing | ICurve | 外部リング。 |
+| interiorRings | IEnumerable`1 | 内部リング。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Aspose.GIS for .NET API リファレンス
-description: CurvePolygon 方法. この曲がった多角形上にあることが保証されている点を見つけます.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CurvePolygon メソッド。 この曲線ポリゴン上に必ず存在する点を検索します"
 type: docs
 weight: 150
 url: /ja/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-この曲がった多角形上にあることが保証されている点を見つけます.
+この曲線ポリゴン上に必ず存在する点を検索します。
 
 ```csharp
 public override IPoint GetPointOnSurface()
@@ -16,11 +16,11 @@ public override IPoint GetPointOnSurface()
 
 ### 戻り値
 
-この曲がった多角形上の点。この曲がった多角形に内部がない場合は空のポイント。
+この曲線ポリゴン上の点。内部がない場合は空の点です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | 曲線ポリゴンが無効なため、操作を完了できません。 |
 
@@ -28,7 +28,7 @@ public override IPoint GetPointOnSurface()
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

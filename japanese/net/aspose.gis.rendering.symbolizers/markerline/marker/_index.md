@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.Marker
-second_title: Aspose.GIS for .NET API リファレンス
-description: MarkerLine 財産. ラインに沿ってマーカー シンボライザーを指定します
+title: "MarkerLine.Marker"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MarkerLine プロパティ。ラインに沿ったマーカーシンボライザーを指定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.symbolizers/markerline/marker/
 ---
 ## MarkerLine.Marker property
 
-ラインに沿ってマーカー シンボライザーを指定します。
+ライン上のマーカーシンボライザーを指定します。
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerLine](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

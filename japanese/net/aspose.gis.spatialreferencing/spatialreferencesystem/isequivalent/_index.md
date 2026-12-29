@@ -1,56 +1,56 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. この SRS が他の SRS と同等かどうかを検出します .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。この SRS が他の SRS と等価かどうかを検出します。"
 type: docs
 weight: 220
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-この SRS が他の SRS と同等かどうかを検出します。 .
+この SRS が他の SRS と等価かどうかを検出します。
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | その他のSR。 |
+| 他 | SpatialReferenceSystem | 他の SRS。 |
 
 ### 戻り値
 
-この SRS が他の SRS と同等かどうかを示す bool 値。
+bool 値。この SRS が他の SRS と等価かどうかを示します。
 
 ### 関連項目
 
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-2 つの SRS が等しいかどうかを決定します。 同等の SRS の同じ座標は、地球上の同じ場所と一致します。 同等の SRS の一部のパラメーターは異なる場合があります。たとえば、[`Name`](../../identifiableobject/name/) .
+2 つの SRS が等価かどうかを判断します。等価な SRS の同じ座標は地球上の同じ場所を指します。等価な SRS の一部パラメータは異なる場合があります。例として [`Name`](../../identifiableobject/name/) があります。
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| srs1 | SpatialReferenceSystem | 初SR。 |
-| srs2 | SpatialReferenceSystem | 2度目のSR。 |
+| srs1 | SpatialReferenceSystem | 最初の SRS。 |
+| srs2 | SpatialReferenceSystem | 2 番目の SRS。 |
 
 ### 戻り値
 
-2 つの SRS が等しいかどうかを示す bool 値。
+bool 値で、2 つの SRS が等価かどうかを示します。
 
 ### 関連項目
 
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

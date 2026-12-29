@@ -1,40 +1,40 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. これから変換を作成します空間参照システム別の人に空間参照システム .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。この SpatialReferenceSystem から別の SpatialReferenceSystem への変換を作成します"
 type: docs
 weight: 180
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-これから変換を作成します`空間参照システム`別の人に`空間参照システム` .
+この `SpatialReferenceSystem` から別の `SpatialReferenceSystem` への変換を作成します。
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | 別`空間参照システム`. |
+| targetSrs | SpatialReferenceSystem | 別の `SpatialReferenceSystem`。 |
 
 ### 戻り値
 
-これからの変身`空間参照システム`別の人に`空間参照システム`.
+この `SpatialReferenceSystem` から別の `SpatialReferenceSystem` への変換。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| NotSupportedException | この間の変換`空間参照システム`and argument is not supported. これは、プロジェクションの 1 つがサポートされていないか、システムの 1 つがサポートされていないために発生する可能性があります。[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/)or [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | 内部のパラメーターが間違っているため、変換を作成できませんでした`空間参照システム` . |
+| NotSupportedException | この `SpatialReferenceSystem` と引数との間の変換はサポートされていません。これは、投影のいずれかがサポートされていないか、システムのいずれかが [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) または [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) であるために発生する可能性があります。 |
+| [TransformationException](../../transformationexception/) | `SpatialReferenceSystem` 内のパラメータが誤っているため、変換の作成に失敗しました。 |
 
 ### 関連項目
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

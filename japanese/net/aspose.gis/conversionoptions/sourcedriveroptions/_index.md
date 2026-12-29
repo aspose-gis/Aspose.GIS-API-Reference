@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.SourceDriverOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: ConversionOptions 財産. ソース層のドライバー固有のオプション.
+title: "ConversionOptions.SourceDriverOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ConversionOptions プロパティ。ソースレイヤー用のドライバー固有オプション。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/conversionoptions/sourcedriveroptions/
 ---
 ## ConversionOptions.SourceDriverOptions property
 
-ソース層のドライバー固有のオプション.
+ソースレイヤー用のドライバ固有オプション。
 
 ```csharp
 public DriverOptions SourceDriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions SourceDriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* 名前空間 [Aspose.Gis](../../conversionoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

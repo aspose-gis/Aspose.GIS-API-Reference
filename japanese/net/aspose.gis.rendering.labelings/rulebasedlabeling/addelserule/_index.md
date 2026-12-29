@@ -1,34 +1,34 @@
 ---
-title: RuleBasedLabeling.AddElseRule
-second_title: Aspose.GIS for .NET API リファレンス
-description: RuleBasedLabeling 方法. フィルタリング ルールに一致しないフィーチャに適用されるラベルを追加します
+title: "RuleBasedLabeling.AddElseRule"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RuleBasedLabeling メソッド。 いずれのフィルタリングルールにも一致しないフィーチャーに適用されるラベリングを追加します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/
 ---
 ## RuleBasedLabeling.AddElseRule method
 
-フィルタリング ルールに一致しないフィーチャに適用されるラベルを追加します。
+フィルタリングルールに一致しないフィーチャに適用されるラベリングを追加します。
 
 ```csharp
 public void AddElseRule(Labeling labeling)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| labeling | Labeling | ラベル付け。 |
+| ラベリング | ラベリング | ラベリングです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

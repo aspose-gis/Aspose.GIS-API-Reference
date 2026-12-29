@@ -1,14 +1,14 @@
 ---
-title: Enum ParameterType
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.SpatialReferencing.ParameterType 列挙. パラメータのタイプを決定しますProjection .
+title: "列挙体 ParameterType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.SpatialReferencing.ParameterType 列挙体。投影におけるパラメータのタイプを決定します"
 type: docs
-weight: 2190
+weight: 4640
 url: /ja/net/aspose.gis.spatialreferencing/parametertype/
 ---
 ## ParameterType enumeration
 
-パラメータのタイプを決定します[`Projection`](../projection/) .
+[`Projection`](../projection/) のパラメータのタイプを決定します。
 
 ```csharp
 public enum ParameterType
@@ -16,15 +16,15 @@ public enum ParameterType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Other | `0` | パラメータのタイプが不明であるか、以下のいずれでもない. |
-| Linear | `1` | パラメーターのタイプは線形です (例: "false_easting"). |
-| Angular | `2` | パラメータのタイプは角度です (例: "longitude_of_origin"). |
+| Other | `0` | パラメータのタイプは不明、または以下のいずれでもありません。 |
+| Linear | `1` | パラメータのタイプは線形です（例: \"false_easting\"）。 |
+| Angular | `2` | パラメータのタイプは角度です（例: \"longitude_of_origin\"）。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

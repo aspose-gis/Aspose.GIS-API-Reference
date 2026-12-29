@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.ZAttribute
-second_title: Aspose.GIS for .NET API リファレンス
-description: GpxOptions 財産. ウェイポイントルート ポイントおよびトラック ポイントのZ座標としてエクスポートされる GPX 属性を決定しますnull Z 座標としてエクスポートされる属性はありません デフォルトはeleです 可能な値はdouble として表すことができるすべての GPX XML 属性の名前です たとえばspeedmagvargeoidheightなど 
+title: "GpxOptions.ZAttribute"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GpxOptions プロパティ。どの GPX 属性をウェイポイント、ルートポイント、トラックポイントの Z 座標としてエクスポートするかを決定します。null の場合、Z 座標としてエクスポートされる属性はありません。デフォルトは ele です。可能な値は、double として表現できるすべての GPX XML 属性名（例: speed、magvar、geoidheight など）です。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.formats.gpx/gpxoptions/zattribute/
 ---
 ## GpxOptions.ZAttribute property
 
-ウェイポイント、ルート ポイント、およびトラック ポイントの「Z」座標としてエクスポートされる GPX 属性を決定します。`null` 'Z' 座標としてエクスポートされる属性はありません。 デフォルトは「ele」です。 可能な値は、double として表すことができるすべての GPX XML 属性の名前です (たとえば、「speed」、「magvar」、「geoidheight」など)。 )
+どの GPX 属性がウェイポイント、ルートポイント、トラックポイントの 'Z' 座標としてエクスポートされるかを決定します。`null` の場合、'Z' 座標としてエクスポートされる属性はありません。デフォルトは "ele" です。可能な値は、double として表現できるすべての GPX XML 属性名（例: "speed", "magvar", "geoidheight" など）です。
 
 ```csharp
 public string ZAttribute { get; set; }
@@ -17,7 +17,7 @@ public string ZAttribute { get; set; }
 ### 関連項目
 
 * class [GpxOptions](../)
-* 名前空間 [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Polygon.Polygon
-second_title: Aspose.GIS for .NET API リファレンス
-description: Polygon コンストラクタ. の新しいインスタンスを初期化しますPolygonclass.
+title: "Polygon.Polygon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Polygon コンストラクタ。 Polygon クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-の新しいインスタンスを初期化します[`Polygon`](../)class.
+[`Polygon`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Polygon()
@@ -17,62 +17,62 @@ public Polygon()
 ### 関連項目
 
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-の新しいインスタンスを初期化します[`Polygon`](../)class.
+[`Polygon`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| exteriorRing | ILinearRing | 外装リングです。 |
+| exteriorRing | ILinearRing | 外部リング。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-の新しいインスタンスを初期化します[`Polygon`](../)class.
+[`Polygon`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| exteriorRing | ILinearRing | 外装リングです。 |
-| interiorRings | IEnumerable`1 | 内部が鳴ります。 |
+| exteriorRing | ILinearRing | 外部リング。 |
+| interiorRings | IEnumerable`1 | 内部リング。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.Name
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeoJsonOptions 財産. フィーチャ コレクション レベルの名前 レイヤー作成用
+title: "GeoJsonOptions.Name"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeoJsonOptions プロパティ。レイヤー作成時のフィーチャコレクションレベルでの名前"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.formats.geojson/geojsonoptions/name/
 ---
 ## GeoJsonOptions.Name property
 
-フィーチャ コレクション レベルの名前 (レイヤー作成用)
+レイヤー作成用のフィーチャコレクションレベルの名前
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### 関連項目
 
 * class [GeoJsonOptions](../)
-* 名前空間 [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

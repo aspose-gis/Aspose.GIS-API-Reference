@@ -1,36 +1,36 @@
 ---
-title: RasterDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterDriver 方法. 読み取り用にレイヤーを開きます
+title: "RasterDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterDriver メソッド。レイヤーを読み取り用に開きます"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/rasterdriver/openlayer/
 ---
 ## OpenLayer(AbstractPath, RasterDriverOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | RasterDriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | RasterDriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがラスター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはラスターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
@@ -38,110 +38,110 @@ public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* 名前空間 [Aspose.Gis](../../rasterdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public RasterLayer OpenLayer(string path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
+| パス | String | ファイルへのパス。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
+| ArgumentNullException | パスは `null` です。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがラスター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはラスターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriver](../)
-* 名前空間 [Aspose.Gis](../../rasterdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
+| パス | AbstractPath | ファイルへのパス。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
+| ArgumentNullException | パスは `null` です。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがラスター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはラスターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriver](../)
-* 名前空間 [Aspose.Gis](../../rasterdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, RasterDriverOptions) {#openlayer_3}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | RasterDriverOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | RasterDriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがラスター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはラスターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* 名前空間 [Aspose.Gis](../../rasterdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

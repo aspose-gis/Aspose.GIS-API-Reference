@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeatureAttribute 財産. この属性がロックされているかどうかを示す値を取得します
+title: "FeatureAttribute.IsLocked"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeatureAttribute プロパティ。この属性がロックされているかどうかを示す値を取得します"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis/featureattribute/islocked/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis/featureattribute/islocked/
 public bool IsLocked { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`true`この属性がロックされている場合。さもないと、`false` .
+`true` この属性がロックされている場合は、そうでなければ `false`。
 
 ### 関連項目
 
 * class [FeatureAttribute](../)
-* 名前空間 [Aspose.Gis](../../featureattribute/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

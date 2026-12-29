@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS for .NET API リファレンス
-description: ICurvePolygon 財産. 内部リングの数を取得します
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ICurvePolygon プロパティ。内部リングの数を取得します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-内部リングの数.
+内部リングの数です。
 
 ### 関連項目
 
 * interface [ICurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../icurvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

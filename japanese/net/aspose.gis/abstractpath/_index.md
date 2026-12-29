@@ -1,14 +1,14 @@
 ---
-title: Class AbstractPath
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.AbstractPath クラス. アン抽象パスローカルファイルシステムリモートファイルストレージZIPアーカイブなどのファイルシステム に似た環境で一意の場所を指定するクラスの基本クラスです.
+title: "クラス AbstractPath"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.AbstractPath クラス。AbstractPath は、ローカルファイルシステムやリモートファイルストレージ、ZIP アーカイブなど、ファイルシステムに似た環境で一意の場所を指定するクラスの基底クラスです。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis/abstractpath/
 ---
 ## AbstractPath class
 
-アン`抽象パス`ローカルファイルシステム、リモートファイルストレージ、ZIPアーカイブなどのファイルシステム に似た環境で一意の場所を指定するクラスの基本クラスです.
+`AbstractPath` は、ローカルファイルシステム、リモートファイルストレージ、ZIP アーカイブなど、ファイルシステムに似た環境内で一意の場所を指定するクラスの基底クラスです。
 
 ```csharp
 public abstract class AbstractPath
@@ -18,32 +18,32 @@ public abstract class AbstractPath
 
 | 名前 | 説明 |
 | --- | --- |
-| abstract [Location](../../aspose.gis/abstractpath/location/) { get; } | この場所の文字列表現を取得します`抽象パス` . |
-| abstract [Separator](../../aspose.gis/abstractpath/separator/) { get; } | のディレクトリ レベルを区切るために使用される区切り文字を取得します。[`Location`](./location/)弦。 |
+| abstract [Location](../../aspose.gis/abstractpath/location/) { get; } | `AbstractPath` の場所の文字列表現を取得します。 |
+| abstract [Separator](../../aspose.gis/abstractpath/separator/) { get; } | [`Location`](./location/) 文字列のディレクトリ階層を区切るために使用される区切り文字を取得します。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
-| static [FromLocalPath](../../aspose.gis/abstractpath/fromlocalpath/)(string) | を作成します`AbstractPath`ローカルファイルシステム上の場所を表します. |
-| static [FromStream](../../aspose.gis/abstractpath/fromstream/)(Stream) | を作成します`AbstractPath`からStream . |
-| virtual [Combine](../../aspose.gis/abstractpath/combine/)(string) | これを組み合わせる`AbstractPath`指定されたパス コンポーネントで. |
+| static [FromLocalPath](../../aspose.gis/abstractpath/fromlocalpath/)(string) | ローカルファイルシステム上の場所を表す `AbstractPath` を作成します。 |
+| static [FromStream](../../aspose.gis/abstractpath/fromstream/)(Stream) | ストリームから `AbstractPath` を作成します。 |
+| virtual [Combine](../../aspose.gis/abstractpath/combine/)(string) | この `AbstractPath` と指定されたパスコンポーネントを結合します。 |
 | abstract [Delete](../../aspose.gis/abstractpath/delete/)() | このパスが指すファイルを削除します。 |
-| [GetExtension](../../aspose.gis/abstractpath/getextension/)() | この拡張子を返します`AbstractPath` . |
-| [GetFileName](../../aspose.gis/abstractpath/getfilename/)() | このファイルの名前と拡張子を返します`AbstractPath` . |
-| [GetFileNameWithoutExtension](../../aspose.gis/abstractpath/getfilenamewithoutextension/)() | このファイル名を返します`AbstractPath`拡張子なし. |
-| abstract [IsFile](../../aspose.gis/abstractpath/isfile/)() | このパスが読み取り用に開くことができる既存のファイルを指しているかどうかを示す値を取得します。 |
-| abstract [ListDirectory](../../aspose.gis/abstractpath/listdirectory/)() | この中にあるパスを返します`抽象パス`、ディレクトリの場合. |
-| abstract [Open](../../aspose.gis/abstractpath/open/)(FileAccess) | これを開く`抽象パス`ファイルとして. |
-| virtual [WithExtension](../../aspose.gis/abstractpath/withextension/)(string) | 新しいものを返します`AbstractPath`ファイル拡張子が指定された値に変更された. |
+| [GetExtension](../../aspose.gis/abstractpath/getextension/)() | この `AbstractPath` の拡張子を返します。 |
+| [GetFileName](../../aspose.gis/abstractpath/getfilename/)() | この `AbstractPath` のファイル名と拡張子を返します。 |
+| [GetFileNameWithoutExtension](../../aspose.gis/abstractpath/getfilenamewithoutextension/)() | この `AbstractPath` の拡張子なしのファイル名を返します。 |
+| abstract [IsFile](../../aspose.gis/abstractpath/isfile/)() | このパスが既存のファイルを指しており、読み取り用に開くことができるかどうかを示す値を取得します。 |
+| abstract [ListDirectory](../../aspose.gis/abstractpath/listdirectory/)() | この`AbstractPath`がディレクトリの場合、その内部にあるパスを返します。 |
+| abstract [Open](../../aspose.gis/abstractpath/open/)(FileAccess) | この `AbstractPath` をファイルとして開きます。 |
+| virtual [WithExtension](../../aspose.gis/abstractpath/withextension/)(string) | ファイル拡張子が指定された値に変更された新しい `AbstractPath` を返します。 |
 
-### 備考
+## 備考
 
-アン`抽象パス`ローカル ファイル システム上の場所、リモート ファイルシステム 上の場所、または Azure Blob ストレージなどの外部ストレージなどを指定する場合があります。この場所は、既存または存在しない ファイルのようなオブジェクト、ディレクトリのようなオブジェクトを指している場合や、それが属する環境に適したその他の意味を持っている場合があります。 例として、`抽象パス`ローカル ファイル システム上の場所を表す継承者は、existing ファイル、ディレクトリ、またはまだ作成されていないファイル システム内の場所を指すことができます。 新しいファイルシステムのようなストレージを利用できるようにするため`Aspose.GIS`、この class を継承し、その抽象メソッドを実装する必要があります.
+`AbstractPath` は、ローカルファイルシステム上の場所、リモートファイルシステム上の場所、または Azure Blob ストレージのような外部ストレージなどを指定することがあります。場所は、既存または未存在のファイル類似オブジェクト、ディレクトリ類似オブジェクトを指す場合や、所属する環境にとって妥当な他の意味を持つ場合があります。例として、ローカルファイルシステム上の場所を表す `AbstractPath` の継承クラスは、既存のファイルやディレクトリ、あるいはまだ作成されていないファイルシステム上の場所を指すことができます。`Aspose.GIS` で新しいファイルシステム類似のストレージを利用可能にするには、このクラスを継承し、抽象メソッドを実装する必要があります。
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

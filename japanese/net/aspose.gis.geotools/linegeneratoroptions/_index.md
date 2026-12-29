@@ -1,32 +1,32 @@
 ---
-title: Class LineGeneratorOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.GeoTools.LineGeneratorOptions クラス. サーフェスまたはエリアの生成ラインからのオプション.
+title: "クラス LineGeneratorOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.GeoTools.LineGeneratorOptions クラス。表面や領域上で線を生成するためのオプション"
 type: docs
-weight: 800
+weight: 2560
 url: /ja/net/aspose.gis.geotools/linegeneratoroptions/
 ---
 ## LineGeneratorOptions class
 
-サーフェスまたはエリアの生成ラインからのオプション.
+表面または領域上に線を生成するオプションです。
 
 ```csharp
 public class LineGeneratorOptions
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [LineGeneratorOptions](linegeneratoroptions/)() | デフォルトのコンストラクター。 |
+| [LineGeneratorOptions](linegeneratoroptions/)() | デフォルトで初期フィールドを持つインスタンスを作成します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | 作成する行数. |
-| [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | 生成されたセルにモードを配置します。 |
-| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | 一連の疑似乱数のシード値を計算するために使用される数値. |
+| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | 作成する線の数。 |
+| [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | 生成されたセルの配置モード。 |
+| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | 疑似乱数列のシード値を計算するために使用される数値。 |
 
 ## メソッド
 
@@ -37,7 +37,7 @@ public class LineGeneratorOptions
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

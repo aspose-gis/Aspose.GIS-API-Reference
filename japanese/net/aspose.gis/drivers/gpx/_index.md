@@ -1,14 +1,14 @@
 ---
-title: Drivers.Gpx
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. GPX フォーマット用のドライバー
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。GPX 形式用のドライバ。"
 type: docs
-weight: 90
+weight: 110
 url: /ja/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
 
-GPX フォーマット用のドライバー。
+GPX 形式用のドライバーです。
 
 ```csharp
 public static GpxDriver Gpx { get; }
@@ -18,7 +18,7 @@ public static GpxDriver Gpx { get; }
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

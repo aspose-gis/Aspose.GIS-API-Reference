@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.ToWgs84Parameters
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeographicDatum 財産. このデータムの座標を WGS84 データムの座標に変換するために使用できる BursaWolfParamters.
+title: "GeographicDatum.ToWgs84Parameters"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeographicDatum プロパティ。 このデータムの座標を WGS84 データムの座標に変換するために使用できる BursaWolf パラメータ"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/
 ---
 ## GeographicDatum.ToWgs84Parameters property
 
-このデータムの座標を WGS84 データムの座標に変換するために使用できる BursaWolfParamters.
+BursaWolfParamters は、このデータムの座標を WGS84 データムの座標に変換するために使用できます。
 
 ```csharp
 public BursaWolfParameters ToWgs84Parameters { get; }
@@ -18,7 +18,7 @@ public BursaWolfParameters ToWgs84Parameters { get; }
 
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [GeographicDatum](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

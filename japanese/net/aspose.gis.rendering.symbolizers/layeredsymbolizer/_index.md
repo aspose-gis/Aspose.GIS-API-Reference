@@ -1,20 +1,20 @@
 ---
-title: Class LayeredSymbolizer
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer クラス. 他のいくつかのシンボライザーをレンダリングするシンボライザー.
+title: "クラス LayeredSymbolizer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer クラス。�数の他のシンボライザーをレンダリングするシンボライザーです。"
 type: docs
-weight: 1830
+weight: 4280
 url: /ja/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ---
 ## LayeredSymbolizer class
 
-他のいくつかのシンボライザーをレンダリングするシンボライザー.
+複数のシンボライザをレンダリングするシンボライザです。
 
 ```csharp
 public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolizer>
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
@@ -26,8 +26,8 @@ public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolize
 | 名前 | 説明 |
 | --- | --- |
 | [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | シンボライザーの数を取得します。 |
-| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | 指定された index にあるシンボライザーを取得します。 |
-| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | レンダリング順序を決定します。 ByFeatures - 機能のすべてのシンボライザーをレンダリングしてから、次の機能に進みます。ByLayers - シンボライザーですべての機能をレンダリングしてから、次のシンボライザーに進みます。 |
+| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | 指定されたインデックスのシンボライザーを取得します。 |
+| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | レンダリング順序を決定します。ByFeatures - 各フィーチャのすべてのシンボライザーをレンダリングし、次のフィーチャへ進みます。ByLayers - シンボライザーで全フィーチャをレンダリングし、次のシンボライザーへ進みます。 |
 
 ## メソッド
 
@@ -39,7 +39,7 @@ public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolize
 ### 関連項目
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

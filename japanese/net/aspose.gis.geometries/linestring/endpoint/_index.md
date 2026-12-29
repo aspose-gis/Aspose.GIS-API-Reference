@@ -1,7 +1,7 @@
 ---
-title: LineString.EndPoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineString 財産. 曲線の終点のコピーを返します
+title: "LineString.EndPoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineString プロパティ。曲線の終点のコピーを返します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geometries/linestring/endpoint/
@@ -16,7 +16,7 @@ public override IPoint EndPoint { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | ジオメトリが空です。 |
 
@@ -24,7 +24,7 @@ public override IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

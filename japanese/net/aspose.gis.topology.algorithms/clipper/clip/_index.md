@@ -1,0 +1,23 @@
+---
+title: "Clipper.Clip"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Clipper メソッド。"
+type: docs
+weight: 10
+url: /ja/net/aspose.gis.topology.algorithms/clipper/clip/
+---
+## Clipper.Clip method
+
+```csharp
+public static IReadOnlyList<Chain> Clip(Chain input, BoundingRectangle clipRect)
+```
+
+### 関連項目
+
+* class [Chain](../../../aspose.gis.topology/chain/)
+* class [BoundingRectangle](../../../aspose.gis.common/boundingrectangle/)
+* class [Clipper](../)
+* namespace [Aspose.Gis.Topology.Algorithms](../../clipper/)
+* assembly [Aspose.GIS](../../../)
+
+

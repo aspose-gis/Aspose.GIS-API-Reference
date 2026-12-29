@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeographicSpatialReferenceSystemParameters 財産. この SRS の本初子午線デフォルトはGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeographicSpatialReferenceSystemParameters プロパティ。この SRS の本初子午線。デフォルトはグリニッジです"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-この SRS の本初子午線。デフォルトは[`Greenwich`](../../primemeridian/greenwich/) .
+この SRS のプライム・マリディアン。デフォルトは [`Greenwich`](../../primemeridian/greenwich/) です。
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
@@ -18,7 +18,7 @@ public PrimeMeridian PrimeMeridian { get; set; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,41 +1,41 @@
 ---
-title: Feature.CopyValues
-second_title: Aspose.GIS for .NET API リファレンス
-description: Feature 方法. 別の機能から属性の値をコピーします
+title: "Feature.CopyValues"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Feature メソッド。他の feature から属性の値をコピーします"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/feature/copyvalues/
 ---
 ## Feature.CopyValues method
 
-別の機能から属性の値をコピーします。
+別のフィーチャから属性の値をコピーします。
 
 ```csharp
 public void CopyValues(Feature inputFeature)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| inputFeature | Feature | 値のコピー元の機能。 |
+| inputFeature | Feature | コピー元となる feature。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | この名前の属性は、このレイヤーには存在しません。 |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | このレイヤーには、この名前の属性は存在しません。 |
 | InvalidOperationException | 属性はロックされていません。 |
-| InvalidOperationException | 入力値が null です。この機能の属性を null にすることはできません。 |
-| [GisException](../../gisexception/) | 属性の名前は同じですが、フィーチャ内のデータ タイプが異なります。 |
+| InvalidOperationException | 入力値が null であり、この feature の属性は null にできません。 |
+| [GisException](../../gisexception/) | 属性は同じ名前ですが、feature 間でデータ型が異なります。 |
 
-### 備考
+## 備考
 
-このメソッドは、名前が一致する属性のみをコピーします。
+このメソッドは一致する名前の属性のみをコピーします。
 
 ### 関連項目
 
 * class [Feature](../)
-* 名前空間 [Aspose.Gis](../../feature/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

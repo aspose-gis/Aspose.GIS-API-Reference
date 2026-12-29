@@ -1,14 +1,14 @@
 ---
-title: NullVectorSymbolizer.Instance
-second_title: Aspose.GIS for .NET API リファレンス
-description: NullVectorSymbolizer 財産. のインスタンスを取得しますNullSymbolizer .
+title: "NullVectorSymbolizer.Instance"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "NullVectorSymbolizer プロパティ。NullSymbolizer のインスタンスを取得します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/
 ---
 ## NullVectorSymbolizer.Instance property
 
-のインスタンスを取得します`NullSymbolizer` .
+`NullSymbolizer` のインスタンスを取得します。
 
 ```csharp
 public static NullVectorSymbolizer Instance { get; }
@@ -17,7 +17,7 @@ public static NullVectorSymbolizer Instance { get; }
 ### 関連項目
 
 * class [NullVectorSymbolizer](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../nullvectorsymbolizer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../nullvectorsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

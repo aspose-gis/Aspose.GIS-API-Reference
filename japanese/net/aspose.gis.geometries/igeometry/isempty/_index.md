@@ -1,27 +1,27 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 財産. このインスタンスが空かどうかを示す値を取得します 空のポイント セットを表します
+title: "IGeometry.IsEmpty"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry property. このインスタンスが空であるかどうかを示す値を取得します（空の点集合を表します）"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.geometries/igeometry/isempty/
 ---
 ## IGeometry.IsEmpty property
 
-このインスタンスが空かどうかを示す値を取得します (空のポイント セットを表します)。
+このインスタンスが空かどうかを示す値を取得します（空の点集合を表します）。
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`true`このインスタンスが空の場合。さもないと、`false` .
+`true` はこのインスタンスが空の場合です。そうでなければ `false` です。
 
 ### 関連項目
 
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

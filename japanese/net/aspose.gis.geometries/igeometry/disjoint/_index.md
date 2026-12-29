@@ -1,48 +1,50 @@
 ---
-title: IGeometry.Disjoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このジオメトリが指定されたジオメトリから切り離されているかどうかを判断します.
+title: "IGeometry.Disjoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry メソッド。 このジオメトリが指定されたジオメトリと交差しないかどうかを判定します"
 type: docs
 weight: 180
 url: /ja/net/aspose.gis.geometries/igeometry/disjoint/
 ---
 ## IGeometry.Disjoint method
 
-このジオメトリが指定されたジオメトリから切り離されているかどうかを判断します.
+このジオメトリが指定されたジオメトリと離散しているかどうかを判定します。
 
 ```csharp
 public bool Disjoint(IGeometry other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | IGeometry | ジオメトリ。 |
+| 他 | IGeometry | ジオメトリです。 |
 
 ### 戻り値
 
-`true`このジオメトリが別のジオメトリから「空間的に分離」している場合。`false`そうでなければ.
+`true` このジオメトリが別のジオメトリと「空間的に離散」な場合。`false` それ以外の場合。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | ジオメトリの 1 つが無効であるため、操作を完了できません。 |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)のジオメトリが同等ではありません. を使用できます[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)ジオメトリを同じ spatial 参照系に変換するため. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | ジオメトリの一つが無効であるため、操作を完了できません。 |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) のジオメトリは等価ではありません。同じ空間参照系にジオメトリを変換するために、[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) を使用できます。 |
 
-### 備考
+## 備考
 
-このメソッドは、ジオメトリが DE-9IM 交差行列に関してばらばらであるかどうかをテストします。 基本的に、2 つのジオメトリに共通点がないことをテストします。 このメソッドは、 と同等です。 DE-9IM の詳細については、OpenGIS Simple Features Specification を参照してください。
+このメソッドは、DE-9IM 交差行列に基づいてジオメトリが離散しているかどうかをテストします。基本的に、2 つのジオメトリに共通点がないかを確認します。このメソッドは次と同等です：
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
+DE-9IM の詳細については OpenGIS Simple Features Specification を参照してください。
+
 ### 関連項目
 
 * method [Intersects](../intersects/)
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

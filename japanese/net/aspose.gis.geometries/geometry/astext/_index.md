@@ -1,7 +1,7 @@
 ---
-title: Geometry.AsText
-second_title: Aspose.GIS for .NET API リファレンス
-description: Geometry 方法. このジオメトリを WellKnown Text 表現に変換します
+title: "Geometry.AsText"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Geometry メソッド。このジオメトリを WellKnown Text 表現に変換します"
 type: docs
 weight: 130
 url: /ja/net/aspose.gis.geometries/geometry/astext/
@@ -16,17 +16,17 @@ public string AsText()
 
 ### 戻り値
 
-このジオメトリの Well-Known Text 表現。
+このジオメトリの Well-Known Text 表現です。
 
-### 備考
+## 備考
 
-このメソッドの出力はIsoWKT variant. デフォルトの数値形式は[`General`](../../../aspose.gis/numericformat/general/)(精度「0」).
+このメソッドの出力は Iso WKT バリアントです。デフォルトの数値形式は [`General`](../../../aspose.gis/numericformat/general/)（\"0\"精度）です。
 
 ### 関連項目
 
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,31 +38,31 @@ public string AsText()
 public string AsText(WktVariant variant)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| variant | WktVariant | 使用する Well-Known Text バリアント。 |
+| バリアント | WktVariant | 使用する Well-Known Text バリアントです。 |
 
 ### 戻り値
 
-このジオメトリの Well-Known Text 表現。
+このジオメトリの Well-Known Text 表現です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| NotSupportedException | 要求された WKT バリアントでジオメトリを表現できません。現在、これは when で発生します[`HasCurveGeometry`](../hascurvegeometry/)ジオメトリの`true`および WKT バリアント is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant*は有効ではありません[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | ジオメトリは要求された WKT バリアントで表現できません。現在、これはジオメトリの [`HasCurveGeometry`](../hascurvegeometry/) が `true` で、WKT バリアントが SimpleFeatureAccessOutdated の場合に発生します。 |
+| ArgumentOutOfRangeException | *variant* は有効な [`WktVariant`](../../wktvariant/) ではありません。 |
 
-### 備考
+## 備考
 
-デフォルトの数値形式は[`General`](../../../aspose.gis/numericformat/general/)(精度「0」).
+デフォルトの数値形式は [`General`](../../../aspose.gis/numericformat/general/)（\"0\"精度）です。
 
 ### 関連項目
 
 * enum [WktVariant](../../wktvariant/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -74,28 +74,28 @@ public string AsText(WktVariant variant)
 public string AsText(WktVariant variant, NumericFormat format)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| variant | WktVariant | 使用する Well-Known Text バリアント。 |
-| format | NumericFormat | 文字列に変換する座標形式。を参照してください[`NumericFormat`](../../../aspose.gis/numericformat/)それを得るために。 |
+| バリアント | WktVariant | 使用する Well-Known Text バリアントです。 |
+| format | NumericFormat | 文字列への変換用座標形式です。取得するには [`NumericFormat`](../../../aspose.gis/numericformat/) を参照してください。 |
 
 ### 戻り値
 
-このジオメトリの Well-Known Text 表現。
+このジオメトリの Well-Known Text 表現です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| NotSupportedException | 要求された WKT バリアントでジオメトリを表現できません。現在、これは when で発生します[`HasCurveGeometry`](../hascurvegeometry/)ジオメトリの`true`および WKT バリアント is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant*は有効ではありません[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | ジオメトリは要求された WKT バリアントで表現できません。現在、これはジオメトリの [`HasCurveGeometry`](../hascurvegeometry/) が `true` で、WKT バリアントが SimpleFeatureAccessOutdated の場合に発生します。 |
+| ArgumentOutOfRangeException | *variant* は有効な [`WktVariant`](../../wktvariant/) ではありません。 |
 
 ### 関連項目
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

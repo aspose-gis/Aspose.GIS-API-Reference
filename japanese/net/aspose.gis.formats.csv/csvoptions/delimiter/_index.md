@@ -1,14 +1,14 @@
 ---
-title: CsvOptions.Delimiter
-second_title: Aspose.GIS for .NET API リファレンス
-description: CsvOptions 財産. 値を区切る区切り文字として使用される文字を取得または設定します デフォルトはです
+title: "CsvOptions.Delimiter"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CsvOptions プロパティ。値を区切るために使用される区切り文字を取得または設定します。デフォルトは"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.formats.csv/csvoptions/delimiter/
 ---
 ## CsvOptions.Delimiter property
 
-値を区切る区切り文字として使用される文字を取得または設定します。 デフォルトは「,」です。
+値を区切るデリミタとして使用される文字を取得または設定します。デフォルトは ',' です。
 
 ```csharp
 public char Delimiter { get; set; }
@@ -17,7 +17,7 @@ public char Delimiter { get; set; }
 ### 関連項目
 
 * class [CsvOptions](../)
-* 名前空間 [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

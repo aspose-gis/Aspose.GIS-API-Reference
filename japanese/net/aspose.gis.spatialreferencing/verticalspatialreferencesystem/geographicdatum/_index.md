@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS for .NET API リファレンス
-description: VerticalSpatialReferenceSystem 財産. スローInvalidOperationException 垂直 SRS には地理データムがないため.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VerticalSpatialReferenceSystem プロパティ。Vertical SRS には測地基準がないため InvalidOperationException をスローします"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-スローInvalidOperationException 、垂直 SRS には地理データムがないため.
+垂直 SRS には地理データムがないため、InvalidOperationException をスローします。
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

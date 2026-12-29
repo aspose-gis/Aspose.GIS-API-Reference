@@ -1,34 +1,34 @@
 ---
-title: Class AttributesConverterActions
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.AttributesConverterActions クラス. 宛先レイヤーの属性を持つオプションのアクション.
+title: "クラス AttributesConverterActions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.AttributesConverterActions クラス。宛先レイヤーの属性に対するオプションのアクションです。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis/attributesconverteractions/
 ---
 ## AttributesConverterActions class
 
-宛先レイヤーの属性を持つオプションのアクション.
+宛先レイヤーの属性に対するオプションの操作です。
 
 ```csharp
 public class AttributesConverterActions
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [AttributesConverterActions](attributesconverteractions/)() | デフォルトのコンストラクター。 |
+| [AttributesConverterActions](attributesconverteractions/)() | デフォルトコンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | セット`true`宛先レイヤーから属性を除外します。初期値は`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | `true` を設定すると属性を宛先レイヤーから除外します。初期値は `false` です。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

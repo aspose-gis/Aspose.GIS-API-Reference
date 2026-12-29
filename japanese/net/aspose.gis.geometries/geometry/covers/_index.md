@@ -1,38 +1,38 @@
 ---
-title: Geometry.Covers
-second_title: Aspose.GIS for .NET API リファレンス
-description: Geometry 方法. このジオメトリが指定されたジオメトリをカバーするかどうかを決定します.
+title: "Geometry.Covers"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Geometry メソッド。 このジオメトリが指定されたジオメトリをカバーしているかどうかを判定します"
 type: docs
 weight: 160
 url: /ja/net/aspose.gis.geometries/geometry/covers/
 ---
 ## Geometry.Covers method
 
-このジオメトリが指定されたジオメトリをカバーするかどうかを決定します.
+このジオメトリが指定されたジオメトリを覆っているかどうかを判定します。
 
 ```csharp
 public bool Covers(IGeometry other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | IGeometry | ジオメトリ。 |
+| 他 | IGeometry | ジオメトリです。 |
 
 ### 戻り値
 
-`true`このジオメトリが別のジオメトリを「空間的にカバー」している場合。`false`そうでなければ.
+`true` このジオメトリが別のジオメトリを "空間的にカバー" している場合。 `false` それ以外の場合。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | ジオメトリの 1 つが無効であるため、操作を完了できません。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)のジオメトリが同等ではありません. を使用できます[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)ジオメトリを同じ spatial 参照系に変換するため. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | ジオメトリの一つが無効であるため、操作を完了できません。 |
+| ArgumentException | ジオメトリの [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) が等価ではありません。同じ空間参照系にジオメトリを変換するには、[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) を使用できます。 |
 
-### 備考
+## 備考
 
-このメソッドは、DE-9IM 交差行列に関して、あるジオメトリが別のジオメトリをカバーしているかどうかをテストします。 ジオメトリに別のジオメトリのすべてのポイントが含まれている場合、1 つのジオメトリが別のジオメトリをカバーしています。[`SpatiallyContains`](../../igeometry/spatiallycontains/) 、しかし戻ります`true`多くの場合、 は内部ポイントと境界ポイントを区別しないためです。したがって、ジオメトリ A が ジオメトリ B の境界上にある場合、[`SpatiallyContains`](../../igeometry/spatiallycontains/)戻り値`false`, このメソッドが戻る間`true`. このメソッドは、 と同等です。
+このメソッドは DE-9IM 交差行列に基づき、あるジオメトリが別のジオメトリをカバーしているかをテストします。ジオメトリが別のジオメトリのすべての点を含む場合、前者は後者をカバーするとみなされます。このメソッドは [`SpatiallyContains`](../../igeometry/spatiallycontains/) と似ていますが、内部点と境界点を区別しないため、`true` を返す頻度が高くなります。したがって、ジオメトリ A がジオメトリ B の境界上にある場合、[`SpatiallyContains`](../../igeometry/spatiallycontains/) は `false` を返しますが、このメソッドは `true` を返します。このメソッドは次と同等です:
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
@@ -44,7 +44,7 @@ this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relat
 * method [CoveredBy](../../igeometry/coveredby/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

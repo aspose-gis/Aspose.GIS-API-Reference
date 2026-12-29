@@ -1,129 +1,129 @@
 ---
-title: FeaturesSequence.SaveTo
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeaturesSequence 方法. フィーチャ シーケンスをレイヤーに保存します
+title: "FeaturesSequence.SaveTo"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeaturesSequence メソッド。フィーチャシーケンスをレイヤーに保存します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/featuressequence/saveto/
 ---
 ## SaveTo(string, FileDriver) {#saveto_2}
 
-フィーチャ シーケンスをレイヤーに保存します。
+フィーチャシーケンスをレイヤーに保存します。
 
 ```csharp
 public void SaveTo(string destinationPath, FileDriver destinationDriver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| destinationPath | String | 出力層へのパス。 |
-| destinationDriver | FileDriver | 出力レイヤーのフォーマット ドライバー。 |
+| destinationPath | String | 出力レイヤーへのパス。 |
+| destinationDriver | FileDriver | 出力レイヤー用のフォーマットドライバー。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | どんな引数も`null`. |
-| [GisException](../../gisexception/) | ファイルに対するフィーチャの読み取りまたは書き込みでエラーが発生しました。 |
+| ArgumentNullException | 任意の引数は `null` です。 |
+| [GisException](../../gisexception/) | ファイルへの/からのフィーチャの読み書きエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャ ジオメトリの変換に失敗しました。 |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャジオメトリの変換に失敗しました。 |
 
 ### 関連項目
 
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* 名前空間 [Aspose.Gis](../../featuressequence/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SaveTo(AbstractPath, FileDriver) {#saveto}
 
-フィーチャ シーケンスをレイヤーに保存します。
+フィーチャシーケンスをレイヤーに保存します。
 
 ```csharp
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| destinationPath | AbstractPath | 出力層へのパス。 |
-| destinationDriver | FileDriver | 出力レイヤーのフォーマット ドライバー。 |
+| destinationPath | AbstractPath | 出力レイヤーへのパス。 |
+| destinationDriver | FileDriver | 出力レイヤー用のフォーマットドライバー。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| [GisException](../../gisexception/) | ファイルに対するフィーチャの読み取りまたは書き込みでエラーが発生しました。 |
+| [GisException](../../gisexception/) | ファイルへの/からのフィーチャの読み書きエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャ ジオメトリの変換に失敗しました。 |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャジオメトリの変換に失敗しました。 |
 
 ### 関連項目
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* 名前空間 [Aspose.Gis](../../featuressequence/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SaveTo(string, FileDriver, SavingOptions) {#saveto_3}
 
-フィーチャ シーケンスをレイヤーに保存します。
+フィーチャシーケンスをレイヤーに保存します。
 
 ```csharp
 public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| destinationPath | String | 出力層へのパス。 |
-| destinationDriver | FileDriver | 出力レイヤーのフォーマット ドライバー。 |
-| options | SavingOptions | 保存手順のオプション。 |
+| destinationPath | String | 出力レイヤーへのパス。 |
+| destinationDriver | FileDriver | 出力レイヤー用のフォーマットドライバー。 |
+| オプション | SavingOptions | 保存手順のオプション。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| [GisException](../../gisexception/) | ファイルに対するフィーチャの読み取りまたは書き込みでエラーが発生しました。 |
+| [GisException](../../gisexception/) | ファイルへの/からのフィーチャの読み書きエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャ ジオメトリの変換に失敗しました。 |
-| NotSupportedException | で指定された空間参照系*options*によってサポートされていません*destinationDriver* . |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャジオメトリの変換に失敗しました。 |
+| NotSupportedException | *options* で指定された空間参照系は *destinationDriver* ではサポートされていません。 |
 
 ### 関連項目
 
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* 名前空間 [Aspose.Gis](../../featuressequence/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SaveTo(AbstractPath, FileDriver, SavingOptions) {#saveto_1}
 
-フィーチャ シーケンスをレイヤーに保存します。
+フィーチャシーケンスをレイヤーに保存します。
 
 ```csharp
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver, 
     SavingOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| destinationPath | AbstractPath | 出力層へのパス。 |
-| destinationDriver | FileDriver | 出力レイヤーのフォーマット ドライバー。 |
-| options | SavingOptions | 保存手順のオプション。 |
+| destinationPath | AbstractPath | 出力レイヤーへのパス。 |
+| destinationDriver | FileDriver | 出力レイヤー用のフォーマットドライバー。 |
+| オプション | SavingOptions | 保存手順のオプション。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| [GisException](../../gisexception/) | ファイルに対するフィーチャの読み取りまたは書き込みでエラーが発生しました。 |
+| [GisException](../../gisexception/) | ファイルへの/からのフィーチャの読み書きエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャ ジオメトリの変換に失敗しました。 |
-| NotSupportedException | で指定された空間参照系*options*によってサポートされていません*destinationDriver* . |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | ソース空間参照系からターゲット空間参照系へのフィーチャジオメトリの変換に失敗しました。 |
+| NotSupportedException | *options* で指定された空間参照系は *destinationDriver* ではサポートされていません。 |
 
 ### 関連項目
 
@@ -131,7 +131,7 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* 名前空間 [Aspose.Gis](../../featuressequence/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

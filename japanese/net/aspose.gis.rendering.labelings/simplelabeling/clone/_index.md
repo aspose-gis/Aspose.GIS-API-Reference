@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleLabeling 方法. このインスタンスを複製します
+title: "SimpleLabeling.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleLabeling メソッド。このインスタンスをクローンします。"
 type: docs
 weight: 150
 url: /ja/net/aspose.gis.rendering.labelings/simplelabeling/clone/
 ---
 ## SimpleLabeling.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public SimpleLabeling Clone()
@@ -21,7 +21,7 @@ public SimpleLabeling Clone()
 ### 関連項目
 
 * class [SimpleLabeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

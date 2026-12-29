@@ -1,31 +1,31 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions クラス. サーフェスまたはエリアの生成ジオメトリからのオプション.
+title: "クラス MapGeneratorOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions クラス。表面または領域上にジオメトリを生成するためのオプションです。"
 type: docs
-weight: 810
+weight: 2570
 url: /ja/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-サーフェスまたはエリアの生成ジオメトリからのオプション.
+表面または領域上でジオメトリを生成するオプションです。
 
 ```csharp
 public class MapGeneratorOptions
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | デフォルトのコンストラクター。 |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | デフォルトオプションを使用してインスタンスを作成します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | マップの高さ (行数)。 |
-| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | マップの幅 (列数)。 |
+| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | マップの高さ（行数）。 |
+| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | マップの幅（列数）。 |
 
 ## メソッド
 
@@ -35,7 +35,7 @@ public class MapGeneratorOptions
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

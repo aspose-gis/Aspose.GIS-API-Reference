@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.Rz
-second_title: Aspose.GIS for .NET API リファレンス
-description: BursaWolfParameters 財産. 秒単位の Rz
+title: "BursaWolfParameters.Rz"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "BursaWolfParameters プロパティ。Rz（秒）"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.spatialreferencing/bursawolfparameters/rz/
 ---
 ## BursaWolfParameters.Rz property
 
-秒単位の Rz。
+Rz（秒）です。
 
 ```csharp
 public double Rz { get; }
@@ -17,7 +17,7 @@ public double Rz { get; }
 ### 関連項目
 
 * class [BursaWolfParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

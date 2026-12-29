@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.Offset
-second_title: Aspose.GIS for .NET API リファレンス
-description: MarkerLine 財産. 元の線からのオフセットを指定します 正の距離の場合オフセットは入力線の左側になります 線の方向に対して 負の距離の場合右側になります
+title: "MarkerLine.Offset"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MarkerLine プロパティ。元の線からのオフセットを指定します。正の距離の場合、オフセットは線の方向に対して入力線の左側に配置されます。負の距離の場合、右側に配置されます"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.rendering.symbolizers/markerline/offset/
 ---
 ## MarkerLine.Offset property
 
-元の線からのオフセットを指定します。 正の距離の場合、オフセットは入力線の左側になります (線の方向に対して)。 負の距離の場合、右側になります。
+元のラインからのオフセットを指定します。正の距離の場合、オフセットは入力ラインの左側（ラインの方向に対して）に配置されます。負の距離の場合、右側に配置されます。
 
 ```csharp
 public Measurement Offset { get; set; }
@@ -18,7 +18,7 @@ public Measurement Offset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Aspose.GIS for .NET API リファレンス
-description: IAttributesConverter 方法. を調整しますFeatureAttributeターゲットレイヤーの必要に応じて.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IAttributesConverter メソッド。 対象レイヤーに必要に応じて FeatureAttribute を調整します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-を調整します[`FeatureAttribute`](../../featureattribute/)ターゲットレイヤーの必要に応じて.
+対象レイヤーに必要に応じて [`FeatureAttribute`](../../featureattribute/) を調整します。
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| attribute | FeatureAttribute | ソース レイヤーの属性のコピー。 |
-| actions | AttributesConverterActions | 宛先レイヤーの属性を持つオプションのアクションを指定します. たとえば、属性を除外できます. |
+| 属性 | FeatureAttribute | ソースレイヤーの属性のコピーです。 |
+| アクション | AttributesConverterActions | 宛先レイヤーの属性に対するオプションのアクションを指定します。たとえば、属性を除外できるようにします。 |
 
 ### 関連項目
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* 名前空間 [Aspose.Gis](../../iattributesconverter/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

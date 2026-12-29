@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetFileNameWithoutExtension
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. このファイル名を返しますAbstractPath拡張子なし.
+title: "AbstractPath.GetFileNameWithoutExtension"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。この AbstractPath の拡張子なしのファイル名を返します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis/abstractpath/getfilenamewithoutextension/
 ---
 ## AbstractPath.GetFileNameWithoutExtension method
 
-このファイル名を返します[`AbstractPath`](../)拡張子なし.
+この [`AbstractPath`](../) の拡張子なしのファイル名を返します。
 
 ```csharp
 public string GetFileNameWithoutExtension()
@@ -16,16 +16,16 @@ public string GetFileNameWithoutExtension()
 
 ### 戻り値
 
-によって返される文字列[`GetFileName`](../getfilename/)最後のピリオドとそれに続くすべての文字を差し引いたもの.
+[`GetFileName`](../getfilename/) が返す文字列から、最後のピリオドとそれ以降のすべての文字を除いたものです。
 
-### 例
+## 例
 
-`抽象パス`と[`Location`](../location/)に等しい`「/ディレクトリ/ファイル.txt」` と[`Separator`](../separator/)に等しい`/'`、このメソッドは戻ります`"ファイル"` .
+`AbstractPath` の [`Location`](../location/) が `\"/directory/file.txt\"` で、[`Separator`](../separator/) が '/' の場合、このメソッドは `\"file\"` を返します。
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

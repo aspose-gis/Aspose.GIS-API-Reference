@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.IsEmpty
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 財産. このインスタンスが空かどうかを示す値を取得します
+title: "CompoundCurve.IsEmpty"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve プロパティ。 このインスタンスが空であるかどうかを示す値を取得します"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.geometries/compoundcurve/isempty/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/compoundcurve/isempty/
 public override bool IsEmpty { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`true`このインスタンスが空の場合。さもないと、`false` .
+`true` はこのインスタンスが空の場合です。そうでなければ `false` です。
 
 ### 関連項目
 
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

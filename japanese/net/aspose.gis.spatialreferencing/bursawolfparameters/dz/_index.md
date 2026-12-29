@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.Dz
-second_title: Aspose.GIS for .NET API リファレンス
-description: BursaWolfParameters 財産. メートル単位の Dz
+title: "BursaWolfParameters.Dz"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "BursaWolfParameters プロパティ。 Dz はメートルです"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.spatialreferencing/bursawolfparameters/dz/
 ---
 ## BursaWolfParameters.Dz property
 
-メートル単位の Dz。
+Dz（メートル）です。
 
 ```csharp
 public double Dz { get; }
@@ -17,7 +17,7 @@ public double Dz { get; }
 ### 関連項目
 
 * class [BursaWolfParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

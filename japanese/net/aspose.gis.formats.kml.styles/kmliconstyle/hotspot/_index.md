@@ -1,14 +1,14 @@
 ---
-title: KmlIconStyle.HotSpot
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlIconStyle 財産. Placemark で指定されたポイントに固定されるアイコン上の参照ポイントの位置を指定します デフォルト値はnullホットスポットが見つからないことを意味します.
+title: "KmlIconStyle.HotSpot"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlIconStyle プロパティ。Placemark で指定されたポイントにアンカーされるアイコン上の基準点の位置を指定します。デフォルト値が null の場合、HotSpot が設定されていません。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.formats.kml.styles/kmliconstyle/hotspot/
 ---
 ## KmlIconStyle.HotSpot property
 
-Placemark で指定されたポイントに固定されるアイコン上の参照ポイントの位置を指定します。 デフォルト値は`null`ホットスポットが見つからないことを意味します.
+Placemark で指定されたポイントにアンカーされるアイコン上の基準点の位置を指定します。デフォルト値は `null` で、HotSpot が欠落していることを意味します。
 
 ```csharp
 public KmlCoordinate HotSpot { get; set; }
@@ -18,7 +18,7 @@ public KmlCoordinate HotSpot { get; set; }
 
 * class [KmlCoordinate](../../kmlcoordinate/)
 * class [KmlIconStyle](../)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

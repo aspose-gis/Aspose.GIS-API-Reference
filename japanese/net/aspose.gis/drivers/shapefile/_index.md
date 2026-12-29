@@ -1,14 +1,14 @@
 ---
-title: Drivers.Shapefile
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. Shapefile フォーマット用のドライバー
+title: "Drivers.Shapefile"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。Shapefile フォーマットのドライバーです"
 type: docs
-weight: 160
+weight: 210
 url: /ja/net/aspose.gis/drivers/shapefile/
 ---
 ## Drivers.Shapefile property
 
-Shapefile フォーマット用のドライバー。
+Shapefile 形式用のドライバーです。
 
 ```csharp
 public static ShapefileDriver Shapefile { get; }
@@ -18,7 +18,7 @@ public static ShapefileDriver Shapefile { get; }
 
 * class [ShapefileDriver](../../../aspose.gis.formats.shapefile/shapefiledriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

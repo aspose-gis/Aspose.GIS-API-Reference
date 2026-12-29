@@ -1,14 +1,14 @@
 ---
-title: Interface IAttributesConverter
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.IAttributesConverter インターフェース. レイヤー属性のカスタム コンバーター
+title: "インターフェイス IAttributesConverter"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.IAttributesConverter インターフェイス。レイヤ属性用のカスタムコンバータです。"
 type: docs
-weight: 1250
+weight: 3030
 url: /ja/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-レイヤー属性のカスタム コンバーター。
+レイヤー属性用のカスタムコンバータ。
 
 ```csharp
 public interface IAttributesConverter
@@ -18,11 +18,11 @@ public interface IAttributesConverter
 
 | 名前 | 説明 |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | を調整します[`FeatureAttribute`](../featureattribute/)ターゲットレイヤーの必要に応じて. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | 対象レイヤに必要に応じて [`FeatureAttribute`](../featureattribute/) を調整します。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

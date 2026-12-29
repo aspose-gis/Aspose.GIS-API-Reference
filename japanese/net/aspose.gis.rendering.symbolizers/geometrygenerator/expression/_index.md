@@ -1,14 +1,14 @@
 ---
-title: GeometryGenerator.Expression
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryGenerator 財産. フィーチャ ジオメトリをシンボライザー用に変更されたものに置き換える方法を提供します デフォルトはnullフィーチャ ジオメトリをそのまま使用.
+title: "GeometryGenerator.Expression"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryGenerator プロパティ。シンボライザ用に変更されたジオメトリでフィーチャジオメトリを置き換える方法を提供します。デフォルトは null で、フィーチャジオメトリをそのまま使用します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.rendering.symbolizers/geometrygenerator/expression/
 ---
 ## GeometryGenerator.Expression property
 
-フィーチャ ジオメトリをシンボライザー用に変更されたものに置き換える方法を提供します。 デフォルトは`null`(フィーチャ ジオメトリをそのまま使用).
+シンボライザー用に変更されたジオメトリでフィーチャーのジオメトリを置き換える方法を提供します。デフォルトは `null` です（フィーチャーのジオメトリをそのまま使用）。
 
 ```csharp
 public Func<Feature, IGeometry> Expression { get; set; }
@@ -19,7 +19,7 @@ public Func<Feature, IGeometry> Expression { get; set; }
 * class [Feature](../../../aspose.gis/feature/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryGenerator](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 
