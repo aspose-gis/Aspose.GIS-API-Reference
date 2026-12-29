@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.AngularUnit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedSpatialReferenceSystem. الوحدة المستخدمة للقيم الزاوية في هذا SRS وللمعلمات الزاوية لـ Projection. تتطابق مع الوحدة الزاوية لـ Base"
+description: "ProjectedSpatialReferenceSystem property. الوحدة المستخدمة للقيم الزاوية في هذا SRS وللمعلمات الزاوية للـ Projection. تتطابق مع الوحدة الزاوية للـ Base"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/
 ---
 ## ProjectedSpatialReferenceSystem.AngularUnit property
 
-الوحدة المستخدمة للقيم الزاوية في هذا SRS وللمعلمات الزاوية لـ [`Projection`](../projection/). تتطابق مع الوحدة الزاوية لـ [`Base`](../base/).
+الوحدة المستخدمة للقيم الزاوية في هذا SRS وللمعلمات الزاوية للـ [`Projection`](../projection/). تتطابق مع الوحدة الزاوية للـ [`Base`](../base/).
 
 ```csharp
 public abstract Unit AngularUnit { get; }

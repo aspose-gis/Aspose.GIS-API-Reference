@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. يحصل على نسخة قابلة للتحرير من هذا الشكل"
+description: "طريقة IGeometry. تحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
 type: docs
 weight: 340
 url: /ar/net/aspose.gis.geometries/igeometry/toeditable/
@@ -16,7 +16,7 @@ public Geometry ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 
@@ -38,13 +38,13 @@ public T ToEditable<T>()
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع الشكل المراد الحصول عليه. يجب أن يكون مشتقًا من الفئة [`Geometry`](../../geometry/). |
+| T | نوع الشكل الهندسي المطلوب الحصول عليه. يجب أن يكون مُشتقًا من الفئة [`Geometry`](../../geometry/). |
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

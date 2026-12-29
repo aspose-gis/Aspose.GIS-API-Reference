@@ -1,7 +1,7 @@
 ---
-title: "الفئة BinaryDataWriter"
+title: "فئة BinaryDataWriter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Common.IO.BinaryDataWriter."
+description: "Aspose.Gis.Common.IO.BinaryDataWriter فئة."
 type: docs
 weight: 1210
 url: /ar/net/aspose.gis.common.io/binarydatawriter/

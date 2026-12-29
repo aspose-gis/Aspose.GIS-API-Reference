@@ -1,14 +1,14 @@
 ---
 title: "CircularString.CircularString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ CircularString. يهيئ نسخة جديدة من فئة CircularString"
+description: "منشئ CircularString. يهيئ مثيلًا جديدًا من الفئة CircularString"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-يهيئ نسخة جديدة من الفئة [`CircularString`](../).
+يهيئ مثيلًا جديدًا من الفئة [`CircularString`](../).
 
 ```csharp
 public CircularString()
@@ -24,7 +24,7 @@ public CircularString()
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-يهيئ نسخة جديدة من الفئة [`CircularString`](../).
+يهيئ مثيلًا جديدًا من الفئة [`CircularString`](../).
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
@@ -34,12 +34,12 @@ public CircularString(IEnumerable<IPoint> collection)
 | --- | --- | --- |
 | مجموعة | IEnumerable`1 | مجموعة النقاط. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
-| InvalidOperationException | أي نقطة فارغة (‏[`IsEmpty`](../../igeometry/isempty/) الخاصة بها هي `true`). |
+| ArgumentNullException | المعامل هو `null`. |
+| InvalidOperationException | أي نقطة فارغة (إن [`IsEmpty`](../../igeometry/isempty/) الخاص بها هو `true`). |
 
 ### انظر أيضًا
 
@@ -52,7 +52,7 @@ public CircularString(IEnumerable<IPoint> collection)
 
 ## CircularString(ICircularString) {#constructor_1}
 
-يهيئ نسخة جديدة من الفئة [`CircularString`](../).
+يهيئ مثيلًا جديدًا من الفئة [`CircularString`](../).
 
 ```csharp
 public CircularString(ICircularString other)
@@ -62,11 +62,11 @@ public CircularString(ICircularString other)
 | --- | --- | --- |
 | آخر | ICircularString | السلسلة الأخرى لنسخ البيانات منها. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

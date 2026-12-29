@@ -1,7 +1,7 @@
 ---
 title: "RuleBasedLabeling.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RuleBasedLabeling. يحصل على عدد القواعد"
+description: "خاصية RuleBasedLabeling. تحصل على عدد القواعد"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/

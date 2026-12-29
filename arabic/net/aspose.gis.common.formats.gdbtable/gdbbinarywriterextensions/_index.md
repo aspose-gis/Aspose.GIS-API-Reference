@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbBinaryWriterExtensions"
+title: "فئة GdbBinaryWriterExtensions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbBinaryWriterExtensions فئة."
 type: docs

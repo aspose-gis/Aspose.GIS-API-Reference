@@ -1,7 +1,7 @@
 ---
 title: "FeaturesSequence.SaveTo"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تحفظ تسلسل الكائنات إلى الطبقة."
+description: "طريقة FeaturesSequence. تحفظ تسلسل الميزات إلى الطبقة"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis/featuressequence/saveto/
@@ -19,7 +19,7 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver)
 | destinationPath | String | المسار إلى الطبقة الناتجة. |
 | destinationDriver | FileDriver | برنامج تشغيل الصيغة للطبقة الناتجة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -50,7 +50,7 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 | destinationPath | AbstractPath | المسار إلى الطبقة الناتجة. |
 | destinationDriver | FileDriver | برنامج تشغيل الصيغة للطبقة الناتجة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -80,9 +80,9 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingO
 | --- | --- | --- |
 | destinationPath | String | المسار إلى الطبقة الناتجة. |
 | destinationDriver | FileDriver | برنامج تشغيل الصيغة للطبقة الناتجة. |
-| options | SavingOptions | خيارات عملية الحفظ. |
+| الخيارات | SavingOptions | خيارات لإجراء الحفظ. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -114,9 +114,9 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 | --- | --- | --- |
 | destinationPath | AbstractPath | المسار إلى الطبقة الناتجة. |
 | destinationDriver | FileDriver | برنامج تشغيل الصيغة للطبقة الناتجة. |
-| options | SavingOptions | خيارات عملية الحفظ. |
+| الخيارات | SavingOptions | خيارات لإجراء الحفظ. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

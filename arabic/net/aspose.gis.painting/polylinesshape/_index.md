@@ -1,7 +1,7 @@
 ---
 title: "الفئة PolylinesShape"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PolylinesShape الفئة."
+description: "فئة Aspose.Gis.Painting.PolylinesShape."
 type: docs
 weight: 3600
 url: /ar/net/aspose.gis.painting/polylinesshape/

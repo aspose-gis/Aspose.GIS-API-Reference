@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/drivers/geojsonseq/
 ---
 ## Drivers.GeoJsonSeq property
 
-برنامج تشغيل لتنسيق GeoJsonSeq: تسلسل من ميزات GeoJSON.
+برنامج تشغيل لتنسيق GeoJsonSeq: تسلسل ميزات GeoJSON.
 
 ```csharp
 public static GeoJsonSeqDriver GeoJsonSeq { get; }

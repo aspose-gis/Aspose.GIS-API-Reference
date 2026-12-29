@@ -1,7 +1,7 @@
 ---
 title: "NodeMap.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية NodeMap."
+description: "NodeMap خاصية."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.topology.graph/nodemap/count/

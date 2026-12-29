@@ -1,14 +1,14 @@
 ---
 title: "JoinOptions.JoinOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ JoinOptions. إنشاء مثال جديد"
+description: "منشئ JoinOptions. إنشاء نسخة جديدة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
 ---
 ## JoinOptions constructor
 
-إنشاء مثال جديد.
+إنشاء نسخة جديدة.
 
 ```csharp
 public JoinOptions()

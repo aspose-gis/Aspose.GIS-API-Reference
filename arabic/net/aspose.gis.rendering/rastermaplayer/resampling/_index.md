@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/rastermaplayer/resampling/
 ---
 ## RasterMapLayer.Resampling property
 
-يحدد خيارات الالتواء للطبقة على الخريطة.
+يحدد خيارات التشويه للطبقة على الخريطة.
 
 ```csharp
 public RasterMapResampling Resampling { get; set; }

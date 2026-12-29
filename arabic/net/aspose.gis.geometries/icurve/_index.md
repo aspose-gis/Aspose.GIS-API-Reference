@@ -1,14 +1,14 @@
 ---
 title: "الواجهة ICurve"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.ICurve. واجهة لنوع ICurve هي تسلسل من النقاط"
+description: "Aspose.Gis.Geometries.ICurve واجهة. واجهة لـ ICurve من النوع ICurve هي تسلسل من النقاط"
 type: docs
 weight: 2760
 url: /ar/net/aspose.gis.geometries/icurve/
 ---
 ## ICurve interface
 
-واجهة لنوع ICurve `ICurve` هي تسلسل من النقاط.
+واجهة لـ ICurve من النوع `ICurve` هي تسلسل من النقاط.
 
 ```csharp
 public interface ICurve : IGeometry
@@ -27,8 +27,8 @@ public interface ICurve : IGeometry
 | الاسم | الوصف |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | يحصل على نسخة قابلة للتحرير من هذه الهندسة. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة. |
 
 ### انظر أيضًا
 

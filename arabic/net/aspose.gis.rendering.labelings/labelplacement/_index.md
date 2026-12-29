@@ -1,7 +1,7 @@
 ---
-title: "فئة LabelPlacement"
+title: "الفئة LabelPlacement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.Labelings.LabelPlacement. يحدد وضع العلامة كيف يتم وضع الملصقات نسبياً إلى هندسة المعالم"
+description: "الفئة Aspose.Gis.Rendering.Labelings.LabelPlacement. موضع التسمية يوضح كيفية وضع التسميات بالنسبة إلى هندسة المميزات"
 type: docs
 weight: 4060
 url: /ar/net/aspose.gis.rendering.labelings/labelplacement/

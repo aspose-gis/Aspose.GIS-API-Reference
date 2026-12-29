@@ -1,7 +1,7 @@
 ---
 title: "AbstractPath.GetFileNameWithoutExtension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة AbstractPath. تُرجع اسم الملف لهذا الـ AbstractPath بدون الامتداد"
+description: "طريقة AbstractPath. تُرجع اسم الملف لهذا AbstractPath بدون الامتداد."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/abstractpath/getfilenamewithoutextension/
@@ -16,11 +16,11 @@ public string GetFileNameWithoutExtension()
 
 ### قيمة الإرجاع
 
-السلسلة التي تُرجعها [`GetFileName`](../getfilename/) بعد إزالة آخر نقطة وجميع الأحرف التي تليها.
+السلسلة التي تُرجعها [`GetFileName`](../getfilename/) باستثناء النقطة الأخيرة وجميع الأحرف التي تليها.
 
 ## أمثلة
 
-بالنسبة إلى `AbstractPath` مع [`Location`](../location/) يساوي `"/directory/file.txt"` و[`Separator`](../separator/) يساوي `'/'`، تُرجع هذه الطريقة `"file"`.
+بالنسبة إلى `AbstractPath` مع [`Location`](../location/) يساوي `\"/directory/file.txt\"` و[`Separator`](../separator/) يساوي `'/'`، تُرجع هذه الطريقة `\"file\"`.
 
 ### انظر أيضًا
 

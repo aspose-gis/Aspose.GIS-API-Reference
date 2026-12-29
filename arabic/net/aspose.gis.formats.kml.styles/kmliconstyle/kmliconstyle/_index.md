@@ -1,7 +1,7 @@
 ---
 title: "KmlIconStyle.KmlIconStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ KmlIconStyle. المنشئ الافتراضي"
+description: "KmlIconStyle constructor. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.kml.styles/kmliconstyle/kmliconstyle/

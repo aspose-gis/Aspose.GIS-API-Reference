@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geotools/generatortilesrenderoptions/tilesize/
 ---
 ## GeneratorTilesRenderOptions.TileSize property
 
-حجم البلاط
+حجم البلاطة
 
 ```csharp
 public double TileSize { get; }

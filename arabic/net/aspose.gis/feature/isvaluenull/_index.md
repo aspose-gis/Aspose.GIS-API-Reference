@@ -1,7 +1,7 @@
 ---
 title: "Feature.IsValueNull"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Feature. تحدد ما إذا كانت الخاصية المحددة قد تم تعيينها صراحةً إلى قيمة null."
+description: "طريقة Feature. تحدد ما إذا كانت السمة المحددة قد تم تعيينها صراحةً إلى قيمة `null`."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis/feature/isvaluenull/
@@ -20,15 +20,15 @@ public bool IsValueNull(string attributeName)
 
 ### قيمة الإرجاع
 
-`true` إذا كانت قيمة الخاصية `null`؛ وإلا `false`.
+`true` إذا كانت قيمة السمة `null`؛ وإلا `false`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | InvalidOperationException | السمة غير مقفلة. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

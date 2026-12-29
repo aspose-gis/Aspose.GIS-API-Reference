@@ -1,7 +1,7 @@
 ---
 title: "الفئة Renderers"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Renderers. عارضات لجميع الصيغ المدعومة"
+description: "فئة Aspose.Gis.Rendering.Renderers. عارضات لجميع الصيغ المدعومة."
 type: docs
 weight: 4230
 url: /ar/net/aspose.gis.rendering/renderers/
@@ -18,10 +18,10 @@ public static class Renderers
 
 | الاسم | الوصف |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | عارض يحول إلى صيغة BMP. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | عارض يحول إلى صيغة JPEG. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | عارض يحول إلى صيغة PNG. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | عارض يحول إلى صيغة SVG. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | عارض يقوم بالتحويل إلى تنسيق BMP. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | عارض يقوم بالتحويل إلى تنسيق JPEG. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | عارض يقوم بالتحويل إلى تنسيق PNG. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | عارض يقوم بالتحويل إلى تنسيق SVG. |
 
 ### انظر أيضًا
 

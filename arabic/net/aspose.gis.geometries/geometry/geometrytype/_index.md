@@ -1,14 +1,14 @@
 ---
 title: "Geometry.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Geometry. تُعيد نوع الهندسة."
+description: "خاصية Geometry. تحصل على نوع الهندسة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geometries/geometry/geometrytype/
 ---
 ## Geometry.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public abstract GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

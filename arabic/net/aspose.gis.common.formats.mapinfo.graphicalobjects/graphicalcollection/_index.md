@@ -1,7 +1,7 @@
 ---
 title: "الفئة GraphicalCollection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalCollection."
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalCollection الفئة."
 type: docs
 weight: 580
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalcollection/

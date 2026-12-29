@@ -1,7 +1,7 @@
 ---
 title: "GmlOptions.NestedPropertiesSeparator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GmlOptions. تحصل أو تعيين سلسلة تُستخدم لفصل مكونات السمات المتداخلة. القيمة الافتراضية هي _"
+description: "خاصية GmlOptions. يحصل أو يضبط سلسلة تُستخدم لفصل مكونات السمات المتداخلة. القيمة الافتراضية هي _"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.gml/gmloptions/nestedpropertiesseparator/

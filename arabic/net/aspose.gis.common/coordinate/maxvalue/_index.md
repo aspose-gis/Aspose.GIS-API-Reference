@@ -1,7 +1,7 @@
 ---
-title: "Coordinate.MaxValue"
+title: "Coordinate.القيمة_القصوى"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Coordinate خاصية."
+description: "خاصية Coordinate."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common/coordinate/maxvalue/

@@ -1,7 +1,7 @@
 ---
 title: "Ellipse.op_Equality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Ellipse طريقة."
+description: "طريقة Ellipse."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/op_equality/

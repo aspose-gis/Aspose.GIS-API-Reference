@@ -1,7 +1,7 @@
 ---
 title: "ProjectedCrsEntry.Name"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedCrsEntry."
+description: "ProjectedCrsEntry الخاصية."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.epsg/projectedcrsentry/name/

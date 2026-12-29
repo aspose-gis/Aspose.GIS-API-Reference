@@ -1,7 +1,7 @@
 ---
 title: "XmlIndex2.ReadElement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "XmlIndex2 طريقة."
+description: "XmlIndex2 الطريقة."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.common.formats.xml/xmlindex2/readelement/

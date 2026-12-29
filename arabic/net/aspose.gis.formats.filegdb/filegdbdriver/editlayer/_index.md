@@ -1,7 +1,7 @@
 ---
 title: "FileGdbDriver.EditLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FileGdbDriver. يفتح طبقة للتحرير"
+description: "طريقة FileGdbDriver. تفتح طبقة للتحرير"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.formats.filegdb/filegdbdriver/editlayer/
@@ -16,12 +16,12 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "Arc.EllipseCoordinate2"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Arc خاصية."
+description: "خاصية Arc."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/ellipsecoordinate2/

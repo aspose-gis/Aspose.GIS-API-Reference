@@ -16,18 +16,18 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -53,12 +53,12 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | ShapefileOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | ShapefileOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 
@@ -80,12 +80,12 @@ public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | ShapefileOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | ShapefileOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 

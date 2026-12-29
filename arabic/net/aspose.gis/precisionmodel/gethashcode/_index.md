@@ -1,7 +1,7 @@
 ---
 title: "PrecisionModel.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PrecisionModel. تعمل كدالة التجزئة الافتراضية"
+description: "طريقة PrecisionModel. تعمل كدالة تجزئة افتراضية"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis/precisionmodel/gethashcode/

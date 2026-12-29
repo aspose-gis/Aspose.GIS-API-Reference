@@ -1,7 +1,7 @@
 ---
 title: "Map.GetEnumerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Map. تُعيد عدّادًا يتنقل عبر الطبقات في الخريطة."
+description: "طريقة Map. تُعيد عدّاداً يتنقل عبر الطبقات في الخريطة."
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.rendering/map/getenumerator/

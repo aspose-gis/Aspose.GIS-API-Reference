@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.MapHeader"
+title: "رأس الخريطة.رأس الخريطة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader منشئ. المنشئ الافتراضي"
+description: "منشئ رأس الخريطة. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/mapheader/

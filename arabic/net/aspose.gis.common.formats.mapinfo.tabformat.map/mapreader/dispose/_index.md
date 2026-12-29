@@ -1,7 +1,7 @@
 ---
-title: "MapReader.Dispose"
+title: "MapReader.تحرير_الموارد"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapReader طريقة."
+description: "طريقة MapReader."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/dispose/

@@ -1,14 +1,14 @@
 ---
 title: "LocalSpatialReferenceSystem.AsLocal"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LocalSpatialReferenceSystem. إرجاع هذا."
+description: "خاصية LocalSpatialReferenceSystem. إرجاع هذا"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
 ---
 ## LocalSpatialReferenceSystem.AsLocal property
 
-إرجاع هذا.
+أرجع هذا.
 
 ```csharp
 public override LocalSpatialReferenceSystem AsLocal { get; }

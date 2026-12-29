@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.Dz"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BursaWolfParameters خاصية. Dz بالأمتار"
+description: "خاصية BursaWolfParameters. Dz بالمتر"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/dz/

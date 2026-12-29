@@ -1,7 +1,7 @@
 ---
 title: "PngWDriver.OpenLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PngWDriver. يفتح الطبقة للقراءة"
+description: "PngWDriver طريقة. يفتح الطبقة للقراءة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.pngw/pngwdriver/openlayer/
@@ -16,12 +16,12 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | RasterDriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | RasterDriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثيل لـ [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+مثال من [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### انظر أيضًا
 

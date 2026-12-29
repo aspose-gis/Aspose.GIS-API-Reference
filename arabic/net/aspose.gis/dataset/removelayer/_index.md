@@ -1,14 +1,14 @@
 ---
 title: "Dataset.RemoveLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Dataset. تزيل طبقة المتجه ذات الاسم المحدد"
+description: "طريقة Dataset. تزيل الطبقة المتجهة ذات الاسم المحدد"
 type: docs
 weight: 150
 url: /ar/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-يزيل الطبقة المتجهة بالاسم المحدد.
+يزيل طبقة المتجه بالاسم المحدد.
 
 ```csharp
 public virtual void RemoveLayer(string name)
@@ -18,7 +18,7 @@ public virtual void RemoveLayer(string name)
 | --- | --- | --- |
 | الاسم | String | اسم الطبقة |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

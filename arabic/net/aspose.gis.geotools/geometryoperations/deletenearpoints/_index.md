@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geotools/geometryoperations/deletenearpoints/
 ---
 ## GeometryOperations.DeleteNearPoints method
 
-حذف النقاط التي تكون قريبة جدًا من بعضها البعض.
+حذف النقاط التي هي قريبة جدًا من بعضها البعض.
 
 ```csharp
 public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOptions options)
@@ -17,7 +17,7 @@ public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOp
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | هندسة | IGeometry | الهندسة لحذف أقرب النقاط. |
-| options | NearPointsCleanerOptions | خيارات حذف أقرب النقاط. |
+| الخيارات | NearPointsCleanerOptions | خيارات حذف أقرب النقاط. |
 
 ### قيمة الإرجاع
 

@@ -1,7 +1,7 @@
 ---
 title: "Unit.Meter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Unit. احصل على Unit التي تمثل الأمتار"
+description: "خاصية Unit. احصل على الوحدة التي تمثل الأمتار"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.spatialreferencing/unit/meter/

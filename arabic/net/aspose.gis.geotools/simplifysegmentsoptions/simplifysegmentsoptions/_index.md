@@ -1,14 +1,14 @@
 ---
 title: "SimplifySegmentsOptions.SimplifySegmentsOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SimplifySegmentsOptions. إنشاء مثال مع الحقول الأولية بشكل افتراضي"
+description: "منشئ SimplifySegmentsOptions. إنشاء كائن مع الحقول الأولية بشكل افتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools/simplifysegmentsoptions/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions() {#constructor}
 
-إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
+إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
 
 ```csharp
 public SimplifySegmentsOptions()
@@ -24,7 +24,7 @@ public SimplifySegmentsOptions()
 
 ## SimplifySegmentsOptions(SimplifySegmentsOptions) {#constructor_1}
 
-إنشاء نسخة من المثال [`SimplifySegmentsOptions`](../).
+إنشاء نسخة من الكائن [`SimplifySegmentsOptions`](../).
 
 ```csharp
 public SimplifySegmentsOptions(SimplifySegmentsOptions source)

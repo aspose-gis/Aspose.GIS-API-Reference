@@ -1,14 +1,14 @@
 ---
 title: "الفئة RasterDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.RasterDriver. برنامج تشغيل لتنسيق مبني على raster محدد"
+description: "الفئة Aspose.Gis.RasterDriver. برنامج تشغيل لتنسيق مبني على Raster محدد"
 type: docs
 weight: 3900
 url: /ar/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-محرك لتنسيق مبني على raster محدد.
+محرك لصيغة نقطية محددة.
 
 ```csharp
 public abstract class RasterDriver : Driver
@@ -18,7 +18,7 @@ public abstract class RasterDriver : Driver
 
 | الاسم | الوصف |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر. |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر. |
 
 ## الطرق
 

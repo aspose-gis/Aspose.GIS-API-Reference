@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.Driver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterLayer. تحصل على السائق (Driver) الذي أنشأ هذه الطبقة"
+description: "خاصية RasterLayer. يحصل على السائق (Driver) الذي أنشأ هذه الطبقة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-يحصل على `Driver` الذي أنشأ هذه الطبقة.
+يحصل على الـ `Driver` الذي أنشأ هذه الطبقة.
 
 ```csharp
 public abstract Driver Driver { get; }

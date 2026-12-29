@@ -1,7 +1,7 @@
 ---
 title: "Feature.Geometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Feature. الحصول على أو تعيين هندسة العنصر. لا يمكن أن تكون null استخدم Null للإشارة إلى هندسة مفقودة"
+description: "خاصية Feature. الحصول على أو تعيين هندسة العنصر. لا يمكن أن تكون null استخدم Null للإشارة إلى هندسة مفقودة."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/feature/geometry/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis/feature/geometry/
 public IGeometry Geometry { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

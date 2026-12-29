@@ -18,17 +18,17 @@ public class StarGeneratorOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [StarGeneratorOptions](stargeneratoroptions/)() | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
+| [StarGeneratorOptions](stargeneratoroptions/)() | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | عدد المضلعات لإنشائها. |
-| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | الحد الأقصى للركن الخارجي للجانب المُولد. |
-| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | الحد الأدنى للركن الخارجي للجانب المُولد. |
-| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المُولدة. |
-| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | عدد يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | عدد المضلعات التي سيتم إنشاؤها. |
+| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | الحد الأقصى للركن الخارجي للجانب المولد. |
+| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | الحد الأدنى للركن الخارجي للجانب المولد. |
+| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المولدة. |
+| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | رقم يُستخدم لحساب قيمة البذرة لسلسلة من الأعداد العشوائية الزائفة. |
 
 ## الطرق
 

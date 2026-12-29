@@ -1,7 +1,7 @@
 ---
 title: "GlobOptions.SingleChar"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GlobOptions."
+description: "GlobOptions خاصية."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common/globoptions/singlechar/

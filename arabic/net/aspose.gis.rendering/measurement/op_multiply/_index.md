@@ -16,8 +16,8 @@ public static Measurement operator *(Measurement measurement, double factor)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| measurement | القياس | القياس للضرب. |
-| factor | Double | العامل للقسمة عليه. |
+| القياس | القياس | القياس للضرب. |
+| العامل | Double | العامل للقسمة عليه. |
 
 ### قيمة الإرجاع
 

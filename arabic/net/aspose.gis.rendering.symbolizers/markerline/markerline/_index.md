@@ -1,14 +1,14 @@
 ---
 title: "MarkerLine.MarkerLine"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MarkerLine. يهيئ مثيلاً جديداً لفئة MarkerLine"
+description: "منشئ MarkerLine. يهيئ مثيلاً جديداً من الفئة MarkerLine"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-يهيئ مثيلاً جديداً للفئة [`MarkerLine`](../).
+يهيئ مثيلاً جديداً من الفئة [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine()
@@ -24,7 +24,7 @@ public MarkerLine()
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-يهيئ مثيلاً جديداً للفئة [`MarkerLine`](../).
+يهيئ مثيلاً جديداً من الفئة [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine(MarkerLine other)
@@ -34,11 +34,11 @@ public MarkerLine(MarkerLine other)
 | --- | --- | --- |
 | other | MarkerLine | الـ [`MarkerLine`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

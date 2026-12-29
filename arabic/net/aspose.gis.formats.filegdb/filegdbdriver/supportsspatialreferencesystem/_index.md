@@ -1,14 +1,14 @@
 ---
 title: "FileGdbDriver.SupportsSpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FileGdbDriver. تحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق"
+description: "طريقة FileGdbDriver. تحدد ما إذا كان نظام الإسناد المكاني المحدد مدعومًا من قبل السائق"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.formats.filegdb/filegdbdriver/supportsspatialreferencesystem/
 ---
 ## FileGdbDriver.SupportsSpatialReferenceSystem method
 
-يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل البرنامج تشغيل.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,7 +16,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
@@ -24,7 +24,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 ## ملاحظات
 
-ESRI File Geodatabase تدعم جميع أنظمة الإحداثيات المكانية.
+قاعدة بيانات ESRI File Geodatabase تدعم جميع أنظمة الإسناد المكاني.
 
 ### انظر أيضًا
 

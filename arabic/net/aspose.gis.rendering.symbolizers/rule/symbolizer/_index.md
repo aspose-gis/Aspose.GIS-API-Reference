@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering.symbolizers/rule/symbolizer/
 ---
 ## Rule.Symbolizer property
 
-الرمز لتطبيقه على الميزة.
+symbolizer لتطبيقه على الميزة.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; }

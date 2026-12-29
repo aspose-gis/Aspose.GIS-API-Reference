@@ -1,14 +1,14 @@
 ---
-title: "الفئة PngWDriver"
+title: "فئة PngWDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Formats.PngW.PngWDriver. برنامج تشغيل لتنسيق PngW النقطي"
+description: "Aspose.Gis.Formats.PngW.PngWDriver فئة. محرك لـ PngW raster"
 type: docs
 weight: 2280
 url: /ar/net/aspose.gis.formats.pngw/pngwdriver/
 ---
 ## PngWDriver class
 
-محرك لصورة PngW النقطية.
+محرك لـ PngW النقطية.
 
 ```csharp
 public class PngWDriver : WorldRasterDriver
@@ -18,7 +18,7 @@ public class PngWDriver : WorldRasterDriver
 
 | الاسم | الوصف |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.pngw/pngwdriver/canopenlayers/) { get; } | يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر. |
+| override [CanOpenLayers](../../aspose.gis.formats.pngw/pngwdriver/canopenlayers/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر. |
 
 ## الطرق
 

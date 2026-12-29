@@ -1,14 +1,14 @@
 ---
 title: "ImageMetadataReader.GetReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ImageMetadataReader. ينشئ مثيل قارئ لوسوم EXIF"
+description: "طريقة ImageMetadataReader. ينشئ مثيل قارئ لعلامات EXIF"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.imagemetadata/imagemetadatareader/getreader/
 ---
 ## GetReader(string) {#getreader_1}
 
-ينشئ مثيل قارئ لعلامات EXIF
+ينشئ مثيل قارئ لوسوم EXIF
 
 ```csharp
 public static ImageMetadataReader GetReader(string fileName)
@@ -24,7 +24,7 @@ public static ImageMetadataReader GetReader(string fileName)
 
 ## ملاحظات
 
-سيتم قفل ملف الصورة للتغييرات حتى يتم تنفيذ Dispose الخاص بالقارئ.
+سيتم قفل ملف الصورة للتغييرات حتى يتم تنفيذ Dispose للقارئ.
 
 ### انظر أيضًا
 
@@ -36,7 +36,7 @@ public static ImageMetadataReader GetReader(string fileName)
 
 ## GetReader(Stream) {#getreader}
 
-ينشئ مثيل قارئ لعلامات EXIF
+ينشئ مثيل قارئ لوسوم EXIF
 
 ```csharp
 public static ImageMetadataReader GetReader(Stream stream)
@@ -44,7 +44,7 @@ public static ImageMetadataReader GetReader(Stream stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تدفق | تدفق | تدفق مصدر بيانات الصورة |
+| stream | Stream | دفق مصدر بيانات الصورة |
 
 ### قيمة الإرجاع
 
@@ -52,7 +52,7 @@ public static ImageMetadataReader GetReader(Stream stream)
 
 ## ملاحظات
 
-من المهم عدم إغلاق تدفق المصدر حتى يتم تنفيذ Dispose الخاص بالقارئ.
+من المهم عدم إغلاق دفق المصدر حتى يتم تنفيذ Dispose للقارئ.
 
 ### انظر أيضًا
 

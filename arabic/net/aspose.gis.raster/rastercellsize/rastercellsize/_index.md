@@ -1,14 +1,14 @@
 ---
 title: "RasterCellSize.RasterCellSize"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ RasterCellSize. إنشاء نسخة من RasterCellSize"
+description: "منشئ RasterCellSize. إنشاء مثال من RasterCellSize"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.raster/rastercellsize/rastercellsize/
 ---
 ## RasterCellSize constructor
 
-إنشاء نسخة من [`RasterCellSize`](../).
+إنشاء مثال من [`RasterCellSize`](../).
 
 ```csharp
 public RasterCellSize()

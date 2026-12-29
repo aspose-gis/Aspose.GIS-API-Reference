@@ -1,7 +1,7 @@
 ---
 title: "MeasuredLine.IsClosed"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MeasuredLine."
+description: "MeasuredLine خاصية."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.labeling.line/measuredline/isclosed/

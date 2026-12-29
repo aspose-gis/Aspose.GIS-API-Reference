@@ -1,7 +1,7 @@
 ---
 title: "MapTransform.XDisplacement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MapTransform."
+description: "MapTransform خاصية."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/maptransform/xdisplacement/

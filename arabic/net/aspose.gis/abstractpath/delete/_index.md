@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis/abstractpath/delete/
 public abstract void Delete()
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -22,7 +22,7 @@ public abstract void Delete()
 
 ## ملاحظات
 
-لا يتم إلقاء استثناء إذا لم يكن الملف موجودًا.
+لا يتم رمي استثناء إذا لم يكن الملف موجودًا.
 
 ### انظر أيضًا
 

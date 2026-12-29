@@ -1,7 +1,7 @@
 ---
 title: "Rectangle.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Rectangle."
+description: "Rectangle طريقة."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/rectangle/op_inequality/

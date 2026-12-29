@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbCircularArcSegment"
+title: "فئة GdbCircularArcSegment"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbCircularArcSegment فئة."
 type: docs

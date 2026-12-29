@@ -1,7 +1,7 @@
 ---
-title: "صنف MeasuredLineSegment"
+title: "الفئة MeasuredLineSegment"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.Line.MeasuredLineSegment فئة."
+description: "الفئة Aspose.Gis.Labeling.Line.MeasuredLineSegment."
 type: docs
 weight: 3340
 url: /ar/net/aspose.gis.labeling.line/measuredlinesegment/

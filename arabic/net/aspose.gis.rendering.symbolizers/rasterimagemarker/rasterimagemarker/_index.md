@@ -1,14 +1,14 @@
 ---
 title: "RasterImageMarker.RasterImageMarker"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ RasterImageMarker. يقوم بإنشاء نسخة جديدة من فئة RasterImageMarker"
+description: "منشئ RasterImageMarker. يهيئ مثيلاً جديداً من فئة RasterImageMarker"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rasterimagemarker/
 ---
 ## RasterImageMarker(string) {#constructor_2}
 
-يقوم بإنشاء نسخة جديدة من الفئة [`RasterImageMarker`](../).
+يهيئ مثيلاً جديداً من الفئة [`RasterImageMarker`](../).
 
 ```csharp
 public RasterImageMarker(string imagePath)
@@ -28,7 +28,7 @@ public RasterImageMarker(string imagePath)
 
 ## RasterImageMarker(AbstractPath) {#constructor}
 
-يقوم بإنشاء نسخة جديدة من الفئة [`RasterImageMarker`](../).
+يهيئ مثيلاً جديداً من الفئة [`RasterImageMarker`](../).
 
 ```csharp
 public RasterImageMarker(AbstractPath imagePath)
@@ -49,7 +49,7 @@ public RasterImageMarker(AbstractPath imagePath)
 
 ## RasterImageMarker(RasterImageMarker) {#constructor_1}
 
-يقوم بإنشاء نسخة جديدة من الفئة [`RasterImageMarker`](../).
+يهيئ مثيلاً جديداً من الفئة [`RasterImageMarker`](../).
 
 ```csharp
 public RasterImageMarker(RasterImageMarker other)
@@ -59,11 +59,11 @@ public RasterImageMarker(RasterImageMarker other)
 | --- | --- | --- |
 | other | RasterImageMarker | الـ [`RasterImageMarker`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

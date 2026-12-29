@@ -1,7 +1,7 @@
 ---
 title: "ChainSegment.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "ChainSegment طريقة."
+description: "طريقة ChainSegment."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.topology/chainsegment/equals/

@@ -1,7 +1,7 @@
 ---
-title: "تعداد ImageFormat"
+title: "التعداد ImageFormat"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.ImageMetadata.ImageFormat enum. يحدد تنسيق ملف الصورة"
+description: "التعداد Aspose.Gis.ImageMetadata.ImageFormat. يحدد تنسيق ملف الصورة"
 type: docs
 weight: 3070
 url: /ar/net/aspose.gis.imagemetadata/imageformat/

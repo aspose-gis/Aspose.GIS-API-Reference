@@ -1,7 +1,7 @@
 ---
-title: "الواجهة IDataRow"
+title: "واجهة IDataRow"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.IDataRow الواجهة."
+description: "Aspose.Gis.Common.Formats.MapInfo.IDataRow واجهة."
 type: docs
 weight: 710
 url: /ar/net/aspose.gis.common.formats.mapinfo/idatarow/

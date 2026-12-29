@@ -1,7 +1,7 @@
 ---
-title: "فئة LabelPosition"
+title: "الفئة LabelPosition"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.LabelPosition فئة."
+description: "الفئة Aspose.Gis.Labeling.LabelPosition."
 type: docs
 weight: 3240
 url: /ar/net/aspose.gis.labeling/labelposition/

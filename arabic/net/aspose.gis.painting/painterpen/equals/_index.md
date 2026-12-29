@@ -1,7 +1,7 @@
 ---
 title: "PainterPen.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PainterPen."
+description: "PainterPen طريقة."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.painting/painterpen/equals/

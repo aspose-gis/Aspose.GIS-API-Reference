@@ -1,7 +1,7 @@
 ---
-title: "بنية Size"
+title: "الهيكل Size"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Common.Size."
+description: "الهيكل Aspose.Gis.Common.Size."
 type: docs
 weight: 1380
 url: /ar/net/aspose.gis.common/size/

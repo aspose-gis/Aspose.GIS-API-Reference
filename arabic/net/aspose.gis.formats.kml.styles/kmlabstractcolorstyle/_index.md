@@ -1,7 +1,7 @@
 ---
 title: "الفئة KmlAbstractColorStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle. توفر عناصر لتحديد اللون ووضع اللون لأنواع الأنماط التي تُشتق منها."
+description: "الفئة Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle. توفر عناصر لتحديد اللون ووضع اللون لأنواع الأنماط التي تُشتق منها"
 type: docs
 weight: 2060
 url: /ar/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
@@ -24,8 +24,8 @@ public class KmlAbstractColorStyle
 
 | الاسم | الوصف |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | تحدد لون العنصر الرسومي. القيمة الافتراضية White. |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | تحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: normal. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | تحدد لون العنصر الرسومي. القيمة الافتراضية أبيض. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | تحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: عادي. |
 
 ### انظر أيضًا
 

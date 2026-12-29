@@ -1,7 +1,7 @@
 ---
 title: "MultiSurface.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiSurface. تحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
+description: "طريقة MultiSurface. تحصل على نسخة قابلة للتحرير من هذا geometry"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.geometries/multisurface/toeditable/
@@ -16,7 +16,7 @@ public MultiSurface ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 

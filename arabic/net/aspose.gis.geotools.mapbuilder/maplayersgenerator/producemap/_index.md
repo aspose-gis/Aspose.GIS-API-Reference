@@ -1,7 +1,7 @@
 ---
 title: "MapLayersGenerator.ProduceMap"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MapLayersGenerator. إنتاج الخريطة"
+description: "MapLayersGenerator طريقة. إنشاء الخريطة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
@@ -16,7 +16,7 @@ public static Map ProduceMap(MapGeneratorOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| options | MapGeneratorOptions | خيارات مولد الخريطة. |
+| الخيارات | MapGeneratorOptions | خيارات مولد الخريطة. |
 
 ### قيمة الإرجاع
 

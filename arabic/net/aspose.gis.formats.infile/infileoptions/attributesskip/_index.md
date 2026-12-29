@@ -1,7 +1,7 @@
 ---
 title: "InFileOptions.AttributesSkip"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية InFileOptions. تتحكم في ترجمة السمات نعم تخطي جميع السمات"
+description: "خاصية InFileOptions. يتحكم في تحويل السمات نعم  تخطي جميع السمات"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.infile/infileoptions/attributesskip/

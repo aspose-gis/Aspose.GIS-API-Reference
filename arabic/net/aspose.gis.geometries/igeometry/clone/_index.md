@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. تنسخ هذا الكائن"
+description: "طريقة IGeometry. تستنسخ هذه الحالة"
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.geometries/igeometry/clone/
@@ -16,7 +16,7 @@ public Geometry Clone()
 
 ### قيمة الإرجاع
 
-النسخة المستنسخة من هذه النسخة
+النسخة المستنسخة من هذه النسخة.
 
 ### انظر أيضًا
 

@@ -18,13 +18,13 @@ public void AddPoint(IPoint point)
 | --- | --- | --- |
 | نقطة | IPoint | النقطة لإضافتها. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 | ArgumentException | المعامل فارغ (دالته [`IsEmpty`](../../igeometry/isempty/) هي `true`). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل و[`SpatialReferenceSystem`](../spatialreferencesystem/) للمعامل كلاهما ليس `null` ولا يساويان بعضهما البعض. |
+| ArgumentException | نظام الإحداثيات [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل و [`SpatialReferenceSystem`](../spatialreferencesystem/) للمعامل كلاهما ليسا `null` ولا يتساويان. |
 
 ### انظر أيضًا
 

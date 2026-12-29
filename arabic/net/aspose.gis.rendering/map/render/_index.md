@@ -1,14 +1,14 @@
 ---
 title: "Map.Render"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Map. تُصوّر الخريطة إلى ملف."
+description: "طريقة Map. تُصَيِّر الخريطة إلى ملف."
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.rendering/map/render/
 ---
 ## Render(string, Renderer) {#render_1}
 
-يعرض الخريطة في ملف.
+يصوّر الخريطة في ملف.
 
 ```csharp
 public void Render(string outputPath, Renderer renderer)
@@ -17,7 +17,7 @@ public void Render(string outputPath, Renderer renderer)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | outputPath | String | المسار إلى ملف الإخراج. |
-| renderer | Renderer | Renderer للاستخدام. |
+| renderer | Renderer | المُظهر للاستخدام. |
 
 ### انظر أيضًا
 
@@ -30,7 +30,7 @@ public void Render(string outputPath, Renderer renderer)
 
 ## Render(AbstractPath, Renderer) {#render}
 
-يعرض الخريطة في ملف.
+يصوّر الخريطة في ملف.
 
 ```csharp
 public void Render(AbstractPath outputPath, Renderer renderer)
@@ -39,9 +39,9 @@ public void Render(AbstractPath outputPath, Renderer renderer)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | outputPath | AbstractPath | المسار إلى ملف الإخراج. |
-| renderer | Renderer | Renderer للاستخدام. |
+| renderer | Renderer | المُظهر للاستخدام. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

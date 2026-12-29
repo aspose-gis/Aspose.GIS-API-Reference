@@ -1,14 +1,14 @@
 ---
 title: "الفئة BursaWolfParameters"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.SpatialReferencing.BursaWolfParameters. فئة تحتوي على معلمات صيغة BursaWolf للتحويل إلى معيار آخر."
+description: "الفئة Aspose.Gis.SpatialReferencing.BursaWolfParameters. الفئة التي تحتوي على معلمات صيغة BursaWolf للتحويل إلى معيار آخر"
 type: docs
 weight: 4500
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/
 ---
 ## BursaWolfParameters class
 
-فئة تحتوي على معلمات صيغة بورسا-وولف للتحويل إلى مرجع آخر.
+فئة تحتوي على معلمات صيغة بورسا-وولف للتحويل إلى معيار آخر.
 
 ```csharp
 public class BursaWolfParameters : IEquatable<BursaWolfParameters>

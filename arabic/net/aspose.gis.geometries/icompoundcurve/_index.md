@@ -1,7 +1,7 @@
 ---
 title: "الواجهة ICompoundCurve"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.ICompoundCurve. منحنى يمثل تسلسلًا من المنحنيات المتجاورة بحيث تُربط المنحنيات المتجاورة بنقاط نهايتها"
+description: "الواجهة Aspose.Gis.Geometries.ICompoundCurve. منحنى يمثل تسلسلًا من المنحنيات المتصلة بحيث يتم ربط المنحنيات المتجاورة عند نقاط النهاية."
 type: docs
 weight: 2750
 url: /ar/net/aspose.gis.geometries/icompoundcurve/
@@ -19,7 +19,7 @@ public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompo
 | الاسم | الوصف |
 | --- | --- |
 | [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | يحصل على عدد المنحنيات في `ICompoundCurve`. |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | يحصل على الـ[`ICurve`](../icurve/) عند الفهرس المحدد. |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | يحصل على [`ICurve`](../icurve/) عند الفهرس المحدد. |
 
 ## الطرق
 

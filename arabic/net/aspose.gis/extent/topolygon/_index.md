@@ -1,7 +1,7 @@
 ---
 title: "Extent.ToPolygon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Extent. تحول هذا الـ extent إلى مضلع مستطيل يمثلّه."
+description: "طريقة Extent. تحول هذا النطاق إلى مضلع مستطيل يمثلّه."
 type: docs
 weight: 210
 url: /ar/net/aspose.gis/extent/topolygon/
@@ -16,7 +16,7 @@ public Polygon ToPolygon()
 
 ### قيمة الإرجاع
 
-مضلع [`Polygon`](../../../aspose.gis.geometries/polygon/) مستطيل يمثل هذا الـ extent. بالنسبة للـ extents غير الصالحة يتم إرجاع مضلع فارغ.
+مضلع مستطيل [`Polygon`](../../../aspose.gis.geometries/polygon/) يمثل هذا النطاق. بالنسبة للنطاقات غير الصالحة يتم إرجاع مضلع فارغ.
 
 ### انظر أيضًا
 

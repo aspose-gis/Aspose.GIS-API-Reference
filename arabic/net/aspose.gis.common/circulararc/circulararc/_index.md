@@ -1,7 +1,7 @@
 ---
 title: "CircularArc.CircularArc"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CircularArc constructor."
+description: "CircularArc منشئ."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common/circulararc/circulararc/

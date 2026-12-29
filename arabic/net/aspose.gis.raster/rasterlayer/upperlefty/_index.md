@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.UpperLeftY"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterLayer. يحصل على إحداثي الصادي للزاوية العلوية اليسرى للراستر"
+description: "خاصية RasterLayer. يحصل على الإحداثي الصادي للزاوية العليا اليسرى للراستر"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.raster/rasterlayer/upperlefty/
 ---
 ## RasterLayer.UpperLeftY property
 
-يسترجع إحداثي y للزاوية العليا اليسرى للراستر.
+يحصل على الإحداثي y للزاوية العلوية اليسرى للراستر.
 
 ```csharp
 public abstract double UpperLeftY { get; }

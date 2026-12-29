@@ -1,14 +1,14 @@
 ---
 title: "CompoundCurve.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundCurve. تحصل على نوع الهندسة"
+description: "خاصية CompoundCurve. تُعيد نوع الشكل"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geometries/compoundcurve/geometrytype/
 ---
 ## CompoundCurve.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public override GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public override GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

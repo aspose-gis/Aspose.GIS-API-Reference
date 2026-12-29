@@ -1,14 +1,14 @@
 ---
 title: "KmlAbstractColorStyle.Color"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlAbstractColorStyle. تحدد لون العنصر الرسومي. القيمة الافتراضية أبيض"
+description: "خاصية KmlAbstractColorStyle. تحدد لون العنصر الرسومي. القيمة الافتراضية White"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/
 ---
 ## KmlAbstractColorStyle.Color property
 
-تحدد لون العنصر الرسومي. القيمة الافتراضية White.
+تحدد لون العنصر الرسومي. القيمة الافتراضية أبيض.
 
 ```csharp
 public Color Color { get; set; }

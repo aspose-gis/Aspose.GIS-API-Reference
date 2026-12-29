@@ -1,7 +1,7 @@
 ---
 title: "IDataRow.ReadFloat"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "IDataRow طريقة."
+description: "طريقة IDataRow."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.common.formats.mapinfo/idatarow/readfloat/

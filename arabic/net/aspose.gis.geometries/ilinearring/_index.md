@@ -1,7 +1,7 @@
 ---
 title: "الواجهة ILinearRing"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.ILinearRing. حلقة متعددة الرؤوس"
+description: "Aspose.Gis.Geometries.ILinearRing الواجهة. حلقة متعددة الرؤوس"
 type: docs
 weight: 2810
 url: /ar/net/aspose.gis.geometries/ilinearring/
@@ -18,7 +18,7 @@ public interface ILinearRing : ILineString
 
 | الاسم | الوصف |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | يحدد ما إذا كانت الحلقة لها دوران باتجاه عقارب الساعة |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | يحدد ما إذا كانت الحلقة لها لفّ باتجاه عقارب الساعة |
 | [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | يحصل على نسخة قابلة للتحرير من هذه الهندسة. |
 
 ### انظر أيضًا

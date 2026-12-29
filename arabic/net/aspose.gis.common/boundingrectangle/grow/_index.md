@@ -1,5 +1,5 @@
 ---
-title: "BoundingRectangle تكبير"
+title: "BoundingRectangle.Grow"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "BoundingRectangle طريقة."
 type: docs

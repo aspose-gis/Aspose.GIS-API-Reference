@@ -1,7 +1,7 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ ProjectedSpatialReferenceSystemParameters. ينشئ مثيلاً جديداً"
+description: "منشئ ProjectedSpatialReferenceSystemParameters. ينشئ نسخة جديدة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/

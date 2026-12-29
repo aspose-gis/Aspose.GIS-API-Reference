@@ -1,14 +1,14 @@
 ---
 title: "SingleBandColor.GrayBand"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SingleBandColor. تحدد المكوّن الرمادي لراسترنا"
+description: "خاصية SingleBandColor. تحدد المكوّن الرمادي للراستر الخاص بنا"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
 ---
 ## SingleBandColor.GrayBand property
 
-يحدد المكوّن الرمادي للراستر الخاص بنا.
+يحدد المكوّن الرمادي لصورتنا النقطية.
 
 ```csharp
 public BandColor GrayBand { get; set; }

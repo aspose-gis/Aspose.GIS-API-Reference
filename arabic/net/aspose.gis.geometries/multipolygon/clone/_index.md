@@ -1,7 +1,7 @@
 ---
 title: "MultiPolygon.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiPolygon. تنسخ هذه المثيلة"
+description: "طريقة MultiPolygon. تستنسخ هذه المثيلة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geometries/multipolygon/clone/
@@ -16,7 +16,7 @@ public override Geometry Clone()
 
 ### قيمة الإرجاع
 
-النسخة المستنسخة من هذه النسخة
+النسخة المستنسخة من هذه النسخة.
 
 ### انظر أيضًا
 

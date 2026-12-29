@@ -1,7 +1,7 @@
 ---
 title: "الفئة WktNumber"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Common.Formats.Wkt.WktNumber."
+description: "Aspose.Gis.Common.Formats.Wkt.WktNumber فئة."
 type: docs
 weight: 1020
 url: /ar/net/aspose.gis.common.formats.wkt/wktnumber/

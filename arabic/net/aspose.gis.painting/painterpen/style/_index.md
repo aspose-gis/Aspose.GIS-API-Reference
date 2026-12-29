@@ -1,7 +1,7 @@
 ---
 title: "PainterPen.Style"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PainterPen."
+description: "PainterPen خاصية."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.painting/painterpen/style/

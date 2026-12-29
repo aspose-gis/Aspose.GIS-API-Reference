@@ -1,7 +1,7 @@
 ---
-title: "Coordinate.op_GreaterThanOrEqual"
+title: "Coordinate.op_أكبر_من_أو_يساوي"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Coordinate طريقة."
+description: "طريقة Coordinate."
 type: docs
 weight: 150
 url: /ar/net/aspose.gis.common/coordinate/op_greaterthanorequal/

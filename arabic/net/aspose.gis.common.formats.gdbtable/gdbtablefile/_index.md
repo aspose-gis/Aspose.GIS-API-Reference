@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbTableFile"
+title: "فئة GdbTableFile"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbTableFile فئة."
 type: docs

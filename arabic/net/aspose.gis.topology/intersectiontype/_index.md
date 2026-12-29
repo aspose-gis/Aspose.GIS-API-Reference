@@ -1,7 +1,7 @@
 ---
-title: "تعداد IntersectionType"
+title: "التعداد IntersectionType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "تعداد Aspose.Gis.Topology.IntersectionType."
+description: "التعداد Aspose.Gis.Topology.IntersectionType."
 type: docs
 weight: 5000
 url: /ar/net/aspose.gis.topology/intersectiontype/

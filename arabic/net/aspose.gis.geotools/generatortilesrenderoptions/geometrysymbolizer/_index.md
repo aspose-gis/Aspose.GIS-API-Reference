@@ -1,14 +1,14 @@
 ---
 title: "GeneratorTilesRenderOptions.GeometrySymbolizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeneratorTilesRenderOptions. تطبق الرموز الصحيحة على هندسة الميزة وفقًا لنوع هندستها"
+description: "خاصية GeneratorTilesRenderOptions. يطبق الرموز الصحيحة على هندسة الميزة وفقًا لنوع هندستها"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools/generatortilesrenderoptions/geometrysymbolizer/
 ---
 ## GeneratorTilesRenderOptions.GeometrySymbolizer property
 
-يطبق الرموز الصحيحة على هندسة الميزة وفقًا لنوع هندستها
+يطبق الرموز الصحيحة على هندسة العنصر وفقًا لنوع هندستها
 
 ```csharp
 public MixedGeometrySymbolizer GeometrySymbolizer { get; set; }

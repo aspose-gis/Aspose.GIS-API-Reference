@@ -1,5 +1,5 @@
 ---
-title: "فئة AbstractPathInternalExtensions"
+title: "الفئة AbstractPathInternalExtensions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Common.AbstractPathInternalExtensions."
 type: docs

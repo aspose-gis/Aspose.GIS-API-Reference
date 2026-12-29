@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterLayer. تحصل على عرض الراستر بالبكسل. كما تُعرف بعدد الأعمدة"
+description: "خاصية RasterLayer. يحصل على عرض الراستر بالبكسل. كما يُعرف بعدد الأعمدة"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.raster/rasterlayer/width/
 ---
 ## RasterLayer.Width property
 
-يسترجع عرض الراستر بالبكسل. كما يُعرف أيضًا بعدد الأعمدة.
+يحصل على عرض الراستر بالبكسل. كما يُعرف أيضًا بعدد الأعمدة.
 
 ```csharp
 public abstract int Width { get; }

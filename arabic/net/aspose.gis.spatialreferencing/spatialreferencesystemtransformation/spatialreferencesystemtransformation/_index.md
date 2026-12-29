@@ -20,12 +20,12 @@ public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs,
 | sourceSrs | SpatialReferenceSystem | المصدر [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
 | targetSrs | SpatialReferenceSystem | الهدف [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | التحويل بين أنظمة الإحداثيات المحددة غير مدعوم. |
-| [TransformationException](../../transformationexception/) | فشل إنشاء التحويل بسبب معلمات غير صحيحة داخل SRS. |
+| NotSupportedException | التحويل بين أنظمة الإسناد المكاني المحددة غير مدعوم. |
+| [TransformationException](../../transformationexception/) | فشل إنشاء التحويل بسبب معلمات خاطئة داخل نظام الإسناد المكاني. |
 
 ### انظر أيضًا
 

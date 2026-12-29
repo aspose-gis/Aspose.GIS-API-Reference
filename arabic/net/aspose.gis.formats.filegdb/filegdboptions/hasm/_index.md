@@ -1,7 +1,7 @@
 ---
 title: "FileGdbOptions.HasM"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FileGdbOptions. هل يمكن للطبقة أن تحتوي على إحداثية m. القيمة الافتراضية هي true"
+description: "خاصية FileGdbOptions. هل يمكن للهندسات في الطبقة أن تحتوي على إحداثي M. القيمة الافتراضية هي true"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.formats.filegdb/filegdboptions/hasm/

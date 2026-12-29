@@ -1,5 +1,5 @@
 ---
-title: "تعداد PenStyle"
+title: "التعداد PenStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.PenStyle تعداد."
 type: docs

@@ -1,5 +1,5 @@
 ---
-title: "BoundingRectangle العرض"
+title: "BoundingRectangle.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "BoundingRectangle خاصية."
 type: docs

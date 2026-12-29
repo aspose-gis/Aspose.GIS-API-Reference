@@ -1,7 +1,7 @@
 ---
-title: "الفئة BufferOptions"
+title: "فئة BufferOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Buffer.BufferOptions."
+description: "Aspose.Gis.Topology.Buffer.BufferOptions فئة."
 type: docs
 weight: 4810
 url: /ar/net/aspose.gis.topology.buffer/bufferoptions/

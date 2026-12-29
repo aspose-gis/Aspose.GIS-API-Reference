@@ -20,7 +20,7 @@ public static Identifier Epsg(int epsgCode)
 
 ### قيمة الإرجاع
 
-معرف جديد مع [`AuthorityName`](../authorityname/) "EPSG" و [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode*. إذا كان *epsgCode* أقل من 0 - أرجع `null`؛
+معرف جديد مع [`AuthorityName`](../authorityname/) "EPSG" و [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode*. إذا كان *epsgCode* أقل من 0 - أرجع `null`;
 
 ### انظر أيضًا
 

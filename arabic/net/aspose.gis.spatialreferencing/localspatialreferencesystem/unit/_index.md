@@ -1,14 +1,14 @@
 ---
 title: "LocalSpatialReferenceSystem.Unit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LocalSpatialReferenceSystem. وحدة هذا SRS."
+description: "خاصية LocalSpatialReferenceSystem. وحدة هذا SRS"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
 ---
 ## LocalSpatialReferenceSystem.Unit property
 
-وحدة هذا SRS.
+وحدة هذا النظام.
 
 ```csharp
 public Unit Unit { get; }

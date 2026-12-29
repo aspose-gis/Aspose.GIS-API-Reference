@@ -1,7 +1,7 @@
 ---
 title: "Dataset.EditLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Dataset. تفتح الطبقة بالاسم المحدد للتحرير"
+description: "طريقة Dataset. تفتح الطبقة بالاسم المحدد للتعديل"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/dataset/editlayer/
@@ -17,22 +17,22 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم | String | اسم الطبقة للتحرير. |
-| options | DriverOptions | خيارات الفتح. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية للأشكال الهندسية الجديدة. |
+| الاسم | String | اسم الطبقة للتعديل. |
+| الخيارات | DriverOptions | خيارات الفتح. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكاني للأشكال الهندسية الجديدة. |
 
 ### قيمة الإرجاع
 
-تم فتح الطبقة للتحرير.
+الطبقة المفتوحة للتحرير.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | الطبقة بالاسم المحدد غير موجودة؛ كائن Options له نوع غير صحيح لهذا مجموعة البيانات. |
+| ArgumentException | الطبقة ذات الاسم المحدد غير موجودة؛ كائن Options له نوع غير صحيح لهذا مجموعة البيانات. |
 | ArgumentException | كائن Options له نوع غير صحيح لهذا مجموعة البيانات. |
 | ArgumentNullException | الاسم هو `null`. |
-| [GisException](../../gisexception/) | خطأ في قراءة الميزة من الطبقة. |
+| [GisException](../../gisexception/) | خطأ في قراءة العنصر من الطبقة. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 
 ### انظر أيضًا

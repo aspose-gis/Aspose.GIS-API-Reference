@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.CreateFromWkt"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystem. تنشئ SpatialReferenceSystem جديدة بناءً على سلسلة نصية WKT WellKnown Text."
+description: "طريقة SpatialReferenceSystem. تنشئ SpatialReferenceSystem جديدًا بناءً على سلسلة نصية WKT WellKnown Text"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromwkt/
@@ -22,7 +22,7 @@ public static SpatialReferenceSystem CreateFromWkt(string wkt)
 
 جديد `SpatialReferenceSystem`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

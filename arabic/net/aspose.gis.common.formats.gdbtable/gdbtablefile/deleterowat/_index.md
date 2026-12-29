@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.DeleteRowAt"
+title: "GdbTableFile.حذف_صف_في"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile method."
+description: "طريقة GdbTableFile."
 type: docs
 weight: 150
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/deleterowat/

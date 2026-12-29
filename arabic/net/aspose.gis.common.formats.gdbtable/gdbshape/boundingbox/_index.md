@@ -1,7 +1,7 @@
 ---
-title: "GdbShape.BoundingBox"
+title: "GdbShape.صندوق_الحدود"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbShape property."
+description: "خاصية GdbShape."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbshape/boundingbox/

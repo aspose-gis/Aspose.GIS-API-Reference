@@ -1,7 +1,7 @@
 ---
-title: "الفئة ValuesRangesListTValue"
+title: "فئة ValuesRangesListTValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Indexing.ValuesRangesList1TValue."
+description: "Aspose.Gis.Indexing.ValuesRangesList1TValue فئة."
 type: docs
 weight: 3210
 url: /ar/net/aspose.gis.indexing/valuesrangeslist-1/

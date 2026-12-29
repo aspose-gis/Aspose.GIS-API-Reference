@@ -1,14 +1,14 @@
 ---
 title: "NullVectorSymbolizer.Instance"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية NullVectorSymbolizer. تحصل على مثيل من NullSymbolizer"
+description: "خاصية NullVectorSymbolizer. تحصل على نسخة من NullSymbolizer"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/
 ---
 ## NullVectorSymbolizer.Instance property
 
-يحصل على مثيل من `NullSymbolizer`.
+يحصل على نسخة من `NullSymbolizer`.
 
 ```csharp
 public static NullVectorSymbolizer Instance { get; }

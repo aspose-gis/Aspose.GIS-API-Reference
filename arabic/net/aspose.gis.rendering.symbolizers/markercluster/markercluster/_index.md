@@ -1,14 +1,14 @@
 ---
 title: "MarkerCluster.MarkerCluster"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MarkerCluster. يهيئ مثيلاً جديداً لفئة MarkerCluster"
+description: "منشئ MarkerCluster. يهيئ مثيلًا جديدًا من فئة MarkerCluster"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-يهيئ مثيلاً جديداً للفئة [`MarkerCluster`](../).
+يهيئ مثيلًا جديدًا من الفئة [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(Measurement distance)
@@ -16,13 +16,13 @@ public MarkerCluster(Measurement distance)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المسافة | القياس | يحدد المسافة التي تجمع أقرب النقاط. |
+| distance | القياس | يحدد المسافة التي تجمع أقرب النقاط. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | المعامل أقل من أو يساوي الصفر. |
+| ArgumentOutOfRangeException | الوسيط أقل من أو يساوي الصفر. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public MarkerCluster(Measurement distance)
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-يهيئ مثيلاً جديداً للفئة [`MarkerCluster`](../).
+يهيئ مثيلًا جديدًا من الفئة [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
@@ -45,11 +45,11 @@ public MarkerCluster(MarkerCluster other)
 | --- | --- | --- |
 | other | MarkerCluster | الـ [`MarkerCluster`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

@@ -1,5 +1,5 @@
 ---
-title: "فئة MapReader"
+title: "الفئة MapReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.MapInfo.TabFormat.Map.MapReader فئة."
 type: docs

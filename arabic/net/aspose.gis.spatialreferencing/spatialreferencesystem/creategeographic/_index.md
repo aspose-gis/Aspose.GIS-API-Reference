@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeograph
 ---
 ## SpatialReferenceSystem.CreateGeographic method
 
-إنشاء نظام إسناد جغرافي من معلمات مخصصة.
+إنشاء SRS جغرافية من معلمات مخصصة.
 
 ```csharp
 public static GeographicSpatialReferenceSystem CreateGeographic(
@@ -17,12 +17,12 @@ public static GeographicSpatialReferenceSystem CreateGeographic(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلمات | GeographicSpatialReferenceSystemParameters | المعلمات لإنشاء منها. |
-| معرّف | معرّف | المعرّف الذي سيُرفق بـ SRS. إرفاق معرّف لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان اتساق المعرف ومعلمات SRS. |
+| معلمات | GeographicSpatialReferenceSystemParameters | معلمات لإنشاء منها. |
+| معرف | معرف | Identifier، الذي سيتم إرفاقه بـ SRS. إرفاق Identifier لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان توافق Identifier ومعلمات SRS. |
 
 ### قيمة الإرجاع
 
-نظام إسناد جغرافي جديد.
+نظام إسناد جغرافي جديد SRS.
 
 ### انظر أيضًا
 

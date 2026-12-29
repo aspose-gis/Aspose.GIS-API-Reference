@@ -1,7 +1,7 @@
 ---
 title: "PainterBrush.op_Equality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PainterBrush."
+description: "PainterBrush طريقة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.painting/painterbrush/op_equality/

@@ -1,7 +1,7 @@
 ---
 title: "Line.Start"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Line."
+description: "Line خاصية."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/start/

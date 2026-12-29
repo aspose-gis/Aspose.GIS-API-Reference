@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
 ---
 ## KmlDriver.SupportsSpatialReferenceSystem method
 
-يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل البرنامج تشغيل.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,7 +16,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 

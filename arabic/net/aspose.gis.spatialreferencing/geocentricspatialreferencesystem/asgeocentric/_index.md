@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asge
 ---
 ## GeocentricSpatialReferenceSystem.AsGeocentric property
 
-إرجاع هذا.
+أرجع هذا.
 
 ```csharp
 public override GeocentricSpatialReferenceSystem AsGeocentric { get; }

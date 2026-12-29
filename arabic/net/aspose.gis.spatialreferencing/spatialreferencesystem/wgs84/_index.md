@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.Wgs84"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SpatialReferenceSystem. نظام إسناد مكاني WGS 84 EPSG4326"
+description: "خاصية SpatialReferenceSystem. نظام إحداثيات مرجعي WGS 84 EPSG4326"
 type: docs
 weight: 330
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs84/
 ---
 ## SpatialReferenceSystem.Wgs84 property
 
-نظام الإحداثيات المكانية WGS 84 (EPSG:4326).
+نظام الإسناد المكاني WGS 84 (EPSG:4326).
 
 ```csharp
 public static GeographicSpatialReferenceSystem Wgs84 { get; }

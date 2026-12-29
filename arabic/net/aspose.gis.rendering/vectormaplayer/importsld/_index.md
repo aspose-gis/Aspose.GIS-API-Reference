@@ -1,7 +1,7 @@
 ---
 title: "VectorMapLayer.ImportSld"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorMapLayer. تستورد النمط من ملف Styled Layer Descriptor الموجود في المسار المحدد"
+description: "طريقة VectorMapLayer. تستورد النمط من ملف Styled Layer Descriptor الموجود في المسار المحدد."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.rendering/vectormaplayer/importsld/
@@ -16,10 +16,10 @@ public void ImportSld(string path, SldImportOptions options = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى ملف Styled Layer Descriptor. |
-| options | SldImportOptions | خيارات الاستيراد. |
+| المسار | String | المسار إلى ملف Styled Layer Descriptor. |
+| الخيارات | SldImportOptions | خيارات الاستيراد. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -29,7 +29,7 @@ public void ImportSld(string path, SldImportOptions options = null)
 
 ## ملاحظات
 
-هذه الطريقة تستبدل قيمة خاصية [`Symbolizer`](../symbolizer/).
+هذه الطريقة تستبدل قيمة الخاصية [`Symbolizer`](../symbolizer/).
 
 ### انظر أيضًا
 
@@ -50,10 +50,10 @@ public void ImportSld(AbstractPath path, SldImportOptions options = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى ملف Styled Layer Descriptor. |
-| options | SldImportOptions | خيارات الاستيراد. |
+| المسار | AbstractPath | المسار إلى ملف Styled Layer Descriptor. |
+| الخيارات | SldImportOptions | خيارات الاستيراد. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -63,7 +63,7 @@ public void ImportSld(AbstractPath path, SldImportOptions options = null)
 
 ## ملاحظات
 
-هذه الطريقة تستبدل قيمة خاصية [`Symbolizer`](../symbolizer/).
+هذه الطريقة تستبدل قيمة الخاصية [`Symbolizer`](../symbolizer/).
 
 ### انظر أيضًا
 

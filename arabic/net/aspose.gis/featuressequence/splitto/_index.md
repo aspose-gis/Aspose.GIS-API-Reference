@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.SplitTo"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تقسم العناصر حسب نوع الهندسة"
+description: "طريقة FeaturesSequence. تقسيم الميزات حسب نوع الهندسة"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis/featuressequence/splitto/
 ---
 ## FeaturesSequence.SplitTo method
 
-يقسم الميزات حسب نوع الهندسة.
+تقسيم الميزات حسب نوع الهندسة.
 
 ```csharp
 public VectorLayer[] SplitTo()
@@ -18,7 +18,7 @@ public VectorLayer[] SplitTo()
 
 الطبقات ذات نفس نوع الهندسة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

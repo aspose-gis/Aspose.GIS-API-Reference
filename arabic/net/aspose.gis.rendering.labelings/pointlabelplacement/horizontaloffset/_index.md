@@ -1,7 +1,7 @@
 ---
 title: "PointLabelPlacement.HorizontalOffset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PointLabelPlacement. تحدد الإزاحة الأفقية من موقع النقطة إلى نقطة ارتكاز الملصقات"
+description: "خاصية PointLabelPlacement. تحدد الإزاحة الأفقية من موقع النقطة إلى نقطة ارتكاز التوسيم."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/

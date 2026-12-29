@@ -1,7 +1,7 @@
 ---
 title: "Arc.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Arc طريقة."
+description: "طريقة Arc."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/equals/

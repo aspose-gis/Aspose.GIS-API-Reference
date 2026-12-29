@@ -1,14 +1,14 @@
 ---
 title: "الفئة GeoTiffDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Formats.GeoTiff.GeoTiffDriver. محرك لتنسيق Geo TIFF النقطي"
+description: "الفئة Aspose.Gis.Formats.GeoTiff.GeoTiffDriver. مشغل لتنسيق Geo TIFF النقطي."
 type: docs
 weight: 1930
 url: /ar/net/aspose.gis.formats.geotiff/geotiffdriver/
 ---
 ## GeoTiffDriver class
 
-سائق لتنسيق Geo TIFF للراستر.
+محرك لتنسيق الراستر Geo TIFF.
 
 ```csharp
 public class GeoTiffDriver : RasterDriver
@@ -18,7 +18,7 @@ public class GeoTiffDriver : RasterDriver
 
 | الاسم | الوصف |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر. |
+| override [CanOpenLayers](../../aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر. |
 
 ## الطرق
 

@@ -1,7 +1,7 @@
 ---
 title: "MapInfoSizes.CoordinateHeader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapInfoSizes حقل."
+description: "حقل MapInfoSizes."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.mapinfo/mapinfosizes/coordinateheader/

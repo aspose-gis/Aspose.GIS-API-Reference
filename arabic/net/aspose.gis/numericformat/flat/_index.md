@@ -1,14 +1,14 @@
 ---
 title: "NumericFormat.Flat"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة NumericFormat. يحول عددًا إلى نص ثابت النقطة دون تدوين علمي"
+description: "طريقة NumericFormat. يحول رقمًا إلى نص ثابت النقطة دون تدوين علمي"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-يحول عددًا إلى نص ثابت النقطة دون استخدام الصيغة العلمية.
+يقوم بتحويل رقم إلى نص بنقطة ثابتة دون استخدام الصيغة العلمية.
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
@@ -16,17 +16,17 @@ public static NumericFormat Flat(int significantDigits)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| significantDigits | Int32 | عدد الأرقام ذات الدلالة. الحد الأقصى المتاح للدقة هو "308" |
+| significantDigits | Int32 | عدد الأرقام المهمة. الحد الأقصى للدقة المتاحة هو "308" |
 
 ### قيمة الإرجاع
 
 محدد دقة التقريب.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | عدد الأرقام ذات الدلالة أقل من 0 أو أكثر من 308. |
+| ArgumentOutOfRangeException | عدد الأرقام المهمة أقل من 0 أو أكثر من 308. |
 
 ## ملاحظات
 

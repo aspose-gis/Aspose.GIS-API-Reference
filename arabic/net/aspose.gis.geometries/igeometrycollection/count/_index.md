@@ -1,7 +1,7 @@
 ---
 title: "IGeometryCollection.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IGeometryCollection. يحصل على عدد الأشكال الهندسية في هذه المجموعة"
+description: "IGeometryCollection property. Gets the number of geometries in this collection"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/igeometrycollection/count/

@@ -1,14 +1,14 @@
 ---
 title: "VectorLayerExtention.GetObjects"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayerExtention. قراءة ميزات باستخدام قائمة عامة"
+description: "طريقة VectorLayerExtention. قراءة الميزات باستخدام قائمة عامة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools.extensions/vectorlayerextention/getobjects/
 ---
 ## VectorLayerExtention.GetObjects&lt;T&gt; method
 
-قراءة ميزات باستخدام قائمة عامة.
+قراءة العناصر باستخدام قائمة عامة.
 
 ```csharp
 public static List<T> GetObjects<T>(this VectorLayer layer)
@@ -18,7 +18,7 @@ public static List<T> GetObjects<T>(this VectorLayer layer)
 | معامل | الوصف |
 | --- | --- |
 | T | النوع العام. |
-| الطبقة | الطبقة للقراءة. |
+| layer | الطبقة للقراءة. |
 
 ### قيمة الإرجاع
 

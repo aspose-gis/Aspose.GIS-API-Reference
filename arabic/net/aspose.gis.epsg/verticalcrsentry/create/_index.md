@@ -1,5 +1,5 @@
 ---
-title: "VerticalCrsEntry.Create"
+title: "VerticalCrsEntry.إنشاء"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "VerticalCrsEntry طريقة."
 type: docs

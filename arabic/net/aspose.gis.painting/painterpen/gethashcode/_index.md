@@ -1,7 +1,7 @@
 ---
 title: "PainterPen.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PainterPen."
+description: "PainterPen طريقة."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.painting/painterpen/gethashcode/

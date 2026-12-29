@@ -1,7 +1,7 @@
 ---
-title: "بنية Brush"
+title: "هيكل Brush"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.Styling.Brush بنية."
+description: "هيكل Aspose.Gis.Common.Formats.MapInfo.Styling.Brush."
 type: docs
 weight: 810
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/brush/

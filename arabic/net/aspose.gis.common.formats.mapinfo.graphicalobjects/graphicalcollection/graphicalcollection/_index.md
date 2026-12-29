@@ -1,7 +1,7 @@
 ---
 title: "GraphicalCollection.GraphicalCollection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GraphicalCollection منشئ. المنشئ الافتراضي"
+description: "GraphicalCollection المنشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalcollection/graphicalcollection/

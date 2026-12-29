@@ -1,7 +1,7 @@
 ---
 title: "IGeometryCollection.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometryCollection. تحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
+description: "طريقة IGeometryCollection. تحصل على نسخة قابلة للتحرير من هذه geometry"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.geometries/igeometrycollection/toeditable/
@@ -16,7 +16,7 @@ public GeometryCollection ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 

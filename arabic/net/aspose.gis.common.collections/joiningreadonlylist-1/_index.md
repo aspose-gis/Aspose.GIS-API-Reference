@@ -1,7 +1,7 @@
 ---
-title: "الفئة JoiningReadOnlyListT"
+title: "فئة JoiningReadOnlyListT"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Collections.JoiningReadOnlyList1T."
+description: "Aspose.Gis.Common.Collections.JoiningReadOnlyList1T فئة."
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.common.collections/joiningreadonlylist-1/

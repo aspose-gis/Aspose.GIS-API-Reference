@@ -1,5 +1,5 @@
 ---
-title: "فئة MapInfoSizes"
+title: "الفئة MapInfoSizes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.MapInfo.MapInfoSizes فئة."
 type: docs

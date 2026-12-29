@@ -1,7 +1,7 @@
 ---
 title: "GeographicDatumEntry.Create"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeographicDatumEntry."
+description: "GeographicDatumEntry طريقة."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.epsg/geographicdatumentry/create/

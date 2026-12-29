@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.ToolBlocksCount"
+title: "MapHeader.عدد_كتل_الأدوات"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 260
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/toolblockscount/

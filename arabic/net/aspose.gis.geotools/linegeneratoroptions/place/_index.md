@@ -1,14 +1,14 @@
 ---
 title: "LineGeneratorOptions.Place"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LineGeneratorOptions. وضعية التوضع في الخلايا المولدة"
+description: "خاصية LineGeneratorOptions. وضع التوضع في الخلايا المولدة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools/linegeneratoroptions/place/
 ---
 ## LineGeneratorOptions.Place property
 
-وضعية التوزيع في الخلايا المُولدة.
+وضعية التوزيع في الخلايا المولدة.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }

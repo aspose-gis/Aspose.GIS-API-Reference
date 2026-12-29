@@ -1,7 +1,7 @@
 ---
 title: "TopoJsonOptions.NestedPropertiesSeparator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية TopoJsonOptions. تحصل أو تعيين سلسلة تُستخدم لفصل مكونات السمات المتداخلة. القيمة الافتراضية هي _"
+description: "خاصية TopoJsonOptions. يحصل أو يضبط سلسلة تُستخدم لفصل مكونات السمات المتداخلة. القيمة الافتراضية هي _"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.topojson/topojsonoptions/nestedpropertiesseparator/
@@ -16,7 +16,7 @@ public string NestedPropertiesSeparator { get; set; }
 
 ## ملاحظات
 
-هذا خيار قراءة - لا يؤثر على الكتابة.
+هذا خيار القراءة - لا يؤثر على الكتابة.
 
 ### انظر أيضًا
 

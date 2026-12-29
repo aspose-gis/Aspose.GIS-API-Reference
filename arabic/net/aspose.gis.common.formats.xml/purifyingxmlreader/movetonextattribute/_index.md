@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.MoveToNextAttribute"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PurifyingXmlReader."
+description: "PurifyingXmlReader طريقة."
 type: docs
 weight: 190
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/movetonextattribute/

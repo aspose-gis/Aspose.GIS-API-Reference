@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.HasGeographicDatum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedSpatialReferenceSystem. تُرجع true لأن SRS المُسقطة دائمًا ما يكون لها خط طول رئيسي"
+description: "ProjectedSpatialReferenceSystem property. تُرجع true لأن SRS المُسقطة دائمًا ما يكون لها خط الزوال الرئيسي"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/
 ---
 ## ProjectedSpatialReferenceSystem.HasGeographicDatum property
 
-يعيد true، لأن الـ SRS المسقَّط دائمًا ما يكون له خط الزوال الأساسي.
+يرجع true، لأن الـ SRS المُسقَّط دائمًا يحتوي على prime meridian.
 
 ```csharp
 public bool HasGeographicDatum { get; }

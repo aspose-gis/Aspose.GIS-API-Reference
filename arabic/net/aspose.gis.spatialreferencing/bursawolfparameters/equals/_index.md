@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BursaWolfParameters طريقة. يحدد ما إذا كان الكائن المحدد متساوٍ مع الكائن الحالي"
+description: "طريقة BursaWolfParameters. تحدد ما إذا كان الكائن المحدد يساوي الكائن الحالي"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/equals/
@@ -20,7 +20,7 @@ public override bool Equals(object obj)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن المحدد يساوي الكائن الحالي؛ وإلا، خطأ.
+true إذا كان الكائن المحدد مساويًا للكائن الحالي؛ وإلا، false.
 
 ### انظر أيضًا
 
@@ -44,7 +44,7 @@ public bool Equals(BursaWolfParameters other)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن الحالي يساوي المعامل *other*؛ وإلا، خطأ.
+true إذا كان الكائن الحالي مساويًا للمعامل *other*؛ وإلا، false.
 
 ### انظر أيضًا
 

@@ -1,14 +1,14 @@
 ---
 title: "الواجهة IFeatureStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.IFeatureStyle واجهة. الفئة الجذرية للواجهة في تسلسل أنماط المميزات"
+description: "الواجهة Aspose.Gis.IFeatureStyle. الفئة الجذرية للواجهة في التسلسل الهرمي لأنماط الميزة"
 type: docs
 weight: 3040
 url: /ar/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-فئة الجذر للواجهة في هرمية أنماط الميزة.
+الفئة الجذرية للواجهة لهرمية أنماط الميزة.
 
 ```csharp
 public interface IFeatureStyle

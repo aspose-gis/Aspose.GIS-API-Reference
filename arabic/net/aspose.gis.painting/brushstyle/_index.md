@@ -1,5 +1,5 @@
 ---
-title: "تعداد BrushStyle"
+title: "التعداد BrushStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.BrushStyle تعداد."
 type: docs

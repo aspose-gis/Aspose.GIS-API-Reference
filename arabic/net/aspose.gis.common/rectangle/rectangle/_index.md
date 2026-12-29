@@ -1,7 +1,7 @@
 ---
 title: "Rectangle.Rectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Rectangle منشئ."
+description: "منشئ Rectangle."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common/rectangle/rectangle/

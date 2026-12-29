@@ -1,14 +1,14 @@
 ---
 title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundSpatialReferenceSystem. يحتوي Compound SRS على خط طول رئيسي إذا كان أي من SRS الأساسيين يحتوي على خط طول رئيسي"
+description: "خاصية CompoundSpatialReferenceSystem. يحتوي Compound SRS على prime meridian إذا كان أي من الأنظمة المرجعية الأساسية يحتوي على prime meridian"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
 ---
 ## CompoundSpatialReferenceSystem.HasPrimeMeridian property
 
-تحتوي SRS المركبة على خط الطول الرئيسي إذا كان أي من SRS الأساسي يحتوي على خط الطول الرئيسي.
+نظام الإسناد المكاني المركب يحتوي على خط الزوال الأصلي إذا كان أي من الأنظمة الأساسية يحتوي على خط الزوال الأصلي.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }

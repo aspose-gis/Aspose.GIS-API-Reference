@@ -1,24 +1,24 @@
 ---
 title: "FileGdbCoordinatePrecisionGrid.ZScale"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FileGdbCoordinatePrecisionGrid. تحصل على مقياس إحداثية Z أو تعينه. إذا تم تعيينها إلى null تُستخدم القيمة الافتراضية"
+description: "خاصية FileGdbCoordinatePrecisionGrid. يحصل أو يضبط مقياس إحداثية Z. إذا تم تعيينها إلى null يتم استخدام القيمة الافتراضية"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZScale property
 
-يحصل أو يضبط مقياس إحداثية Z. إذا تم تعيينه إلى `null` تُستخدم القيمة الافتراضية.
+يحصل أو يعيّن مقياس إحداثية Z. إذا تم تعيينه إلى `null` يتم استخدام القيمة الافتراضية.
 
 ```csharp
 public double? ZScale { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | المعامل ليس موجبًا. |
+| ArgumentOutOfRangeException | المعامل ليس إيجابياً. |
 
 ## ملاحظات
 

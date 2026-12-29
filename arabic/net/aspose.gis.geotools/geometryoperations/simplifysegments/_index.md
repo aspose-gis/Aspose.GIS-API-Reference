@@ -1,14 +1,14 @@
 ---
 title: "GeometryOperations.SimplifySegments"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeometryOperations. حذف النقاط الواقعة على نفس المقطع"
+description: "طريقة GeometryOperations. حذف النقاط الواقعة على نفس القطعة"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
 
-حذف النقاط الواقعة على نفس المقطع.
+حذف النقاط الواقعة على نفس القطعة.
 
 ```csharp
 public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOptions options)
@@ -17,7 +17,7 @@ public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOpt
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | هندسة | IGeometry | الهندسة لحذف النقطة الزائدة |
-| options | SimplifySegmentsOptions | خيارات حذف النقطة الزائدة |
+| الخيارات | SimplifySegmentsOptions | خيارات حذف النقطة الزائدة |
 
 ### قيمة الإرجاع
 

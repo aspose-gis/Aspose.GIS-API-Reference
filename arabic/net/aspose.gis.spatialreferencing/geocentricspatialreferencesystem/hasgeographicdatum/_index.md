@@ -1,14 +1,14 @@
 ---
 title: "GeocentricSpatialReferenceSystem.HasGeographicDatum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeocentricSpatialReferenceSystem. إرجاع true لأن النظام المرجعي المكاني الجيوسنترى دائمًا يحتوي على معيار جغرافي"
+description: "خاصية GeocentricSpatialReferenceSystem. إرجاع true لأن SRS الجيوسنترية دائمًا لديها بيانات جغرافية."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasgeographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.HasGeographicDatum property
 
-يعيد `true`، لأن الـ geocentric SRS دائمًا ما يكون له مرجع جغرافي.
+أرجع `true`، لأن Geocentric SRS دائمًا ما يحتوي على البيانات الجغرافية.
 
 ```csharp
 public override bool HasGeographicDatum { get; }

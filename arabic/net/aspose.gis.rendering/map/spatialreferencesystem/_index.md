@@ -1,7 +1,7 @@
 ---
 title: "Map.SpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Map. SpatialReferenceSystem للخريطة."
+description: "خاصية Map. نظام الإحداثيات المرجعية SpatialReferenceSystem للخريطة."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.rendering/map/spatialreferencesystem/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.rendering/map/spatialreferencesystem/
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

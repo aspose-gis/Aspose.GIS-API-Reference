@@ -1,14 +1,14 @@
 ---
-title: "الفئة MapGeneratorOptions"
+title: "فئة MapGeneratorOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions فئة. خيارات لإنشاء الأشكال الهندسية على السطح أو المنطقة"
+description: "فئة Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions. خيارات لإنشاء الأشكال الهندسية على السطح أو المنطقة"
 type: docs
 weight: 2570
 url: /ar/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-خيارات لإنشاء الأشكال الهندسية على السطح أو المنطقة.
+خيارات لإنتاج أشكال هندسية على السطح أو المنطقة.
 
 ```csharp
 public class MapGeneratorOptions

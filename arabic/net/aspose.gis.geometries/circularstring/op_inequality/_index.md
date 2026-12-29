@@ -1,7 +1,7 @@
 ---
 title: "CircularString.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CircularString. تنفذ العملية"
+description: "طريقة CircularString. تنفذ المعامل"
 type: docs
 weight: 210
 url: /ar/net/aspose.gis.geometries/circularstring/op_inequality/
@@ -21,7 +21,7 @@ public static bool operator !=(CircularString a, CircularString b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "Line.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Line."
+description: "Line طريقة."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/gethashcode/

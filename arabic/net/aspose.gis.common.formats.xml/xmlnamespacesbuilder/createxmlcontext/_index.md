@@ -1,7 +1,7 @@
 ---
 title: "XmlNamespacesBuilder.CreateXmlContext"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "XmlNamespacesBuilder خاصية."
+description: "XmlNamespacesBuilder طريقة."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.xml/xmlnamespacesbuilder/createxmlcontext/

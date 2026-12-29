@@ -1,5 +1,5 @@
 ---
-title: "فئة MapInfoException"
+title: "الفئة MapInfoException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.MapInfo.MapInfoException فئة."
 type: docs

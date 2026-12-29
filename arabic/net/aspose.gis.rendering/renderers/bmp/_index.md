@@ -1,14 +1,14 @@
 ---
 title: "Renderers.Bmp"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Renderers. عارض يقوم بالعرض بصيغة BMP."
+description: "خاصية Renderers. معالج يُعيد العرض إلى تنسيق BMP"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering/renderers/bmp/
 ---
 ## Renderers.Bmp property
 
-عارض يحول إلى صيغة BMP.
+عارض يقوم بالتحويل إلى تنسيق BMP.
 
 ```csharp
 public static BmpRenderer Bmp { get; }

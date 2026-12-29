@@ -1,7 +1,7 @@
 ---
 title: "GeoJsonSeqOptions.GeoJsonSeqOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ GeoJsonSeqOptions. إنشاء نسخة جديدة"
+description: "منشئ GeoJsonSeqOptions. إنشاء مثيل جديد"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.geojsonseq/geojsonseqoptions/geojsonseqoptions/

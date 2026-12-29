@@ -1,7 +1,7 @@
 ---
 title: "IRasterCellSize.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IRasterCellSize. يحصل على عرض الخلية أو البكسل دائمًا موجب"
+description: "خاصية IRasterCellSize. تحصل على عرض الخلية أو البكسل دائمًا إيجابيًا"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.raster/irastercellsize/width/

@@ -1,7 +1,7 @@
 ---
 title: "KmlBalloonStyle.Text"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlBalloonStyle. تحدد النص المعروض في البالون. القيمة الافتراضية هي null"
+description: "خاصية KmlBalloonStyle. تحدد النص المعروض في الفقاعة. القيمة الافتراضية هي null"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.kml.styles/kmlballoonstyle/text/

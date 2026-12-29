@@ -1,7 +1,7 @@
 ---
 title: "VectorMapLayer.VectorMapLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ VectorMapLayer. ينشئ مثيلاً جديداً باستخدام المُرمّز الافتراضي"
+description: "منشئ VectorMapLayer. ينشئ نسخة جديدة مع Symbolizer افتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering/vectormaplayer/vectormaplayer/
@@ -18,7 +18,7 @@ public VectorMapLayer(FeaturesSequence featuresSequence)
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | تسلسل الميزات. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -44,9 +44,9 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | تسلسل الميزات. |
-| symbolizer | VectorSymbolizer | المُرمّز المستخدم لعرض الطبقة. إذا كان `null`، سيُستخدم المُرمّز الافتراضي. |
+| symbolizer | VectorSymbolizer | Symbolizer لاستخدامه في عرض الطبقة. إذا كان `null`، سيتم استخدام Symbolizer الافتراضي. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -74,11 +74,11 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | تسلسل الميزات. |
-| symbolizer | VectorSymbolizer | المُرمّز المستخدم لعرض الطبقة. إذا كان `null`، سيُستخدم المُرمّز الافتراضي. |
-| labeling | Labeling | التصنيف المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيتم استخدام [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
-| defaultReferenceSystem | SpatialReferenceSystem | يحدد قيمة لمرجع فضائي مصدر (layer\sequence) إذا كان مفقودًا. سيتم استخدام **null** الافتراضي. |
+| symbolizer | VectorSymbolizer | Symbolizer لاستخدامه في عرض الطبقة. إذا كان `null`، سيتم استخدام Symbolizer الافتراضي. |
+| labeling | Labeling | التصنيف (Labeling) المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيُستخدم [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
+| defaultReferenceSystem | SpatialReferenceSystem | يحدد قيمة للمرجع المكاني المصدر (layer\\sequence) إذا كان مفقودًا. القيمة الافتراضية **null** ستُستخدم. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -106,10 +106,10 @@ public VectorMapLayer(VectorLayer layer, bool keepOpen = true)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة متجهية. |
-| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا، `false`. |
+| layer | VectorLayer | طبقة متجهة. |
+| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -134,11 +134,11 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, bool keepO
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة متجهية. |
-| symbolizer | VectorSymbolizer | المُرمّز المستخدم لعرض الطبقة. إذا كان `null`، سيُستخدم المُرمّز الافتراضي. |
-| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا، `false`. |
+| layer | VectorLayer | طبقة متجهة. |
+| symbolizer | VectorSymbolizer | Symbolizer لاستخدامه في عرض الطبقة. إذا كان `null`، سيتم استخدام Symbolizer الافتراضي. |
+| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -165,12 +165,12 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة متجهية. |
-| symbolizer | VectorSymbolizer | المُرمّز المستخدم لعرض الطبقة. إذا كان `null`، سيُستخدم المُرمّز الافتراضي. |
-| labeling | Labeling | التصنيف المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيتم استخدام [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
-| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا، `false`. |
+| layer | VectorLayer | طبقة متجهة. |
+| symbolizer | VectorSymbolizer | Symbolizer لاستخدامه في عرض الطبقة. إذا كان `null`، سيتم استخدام Symbolizer الافتراضي. |
+| labeling | Labeling | التصنيف (Labeling) المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيُستخدم [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
+| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -198,13 +198,13 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة متجهية. |
-| symbolizer | VectorSymbolizer | المُرمّز المستخدم لعرض الطبقة. إذا كان `null`، سيُستخدم المُرمّز الافتراضي. |
-| labeling | Labeling | التصنيف المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيتم استخدام [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
-| defaultReferenceSystem | SpatialReferenceSystem | يحدد قيمة لمرجع فضائي مصدر (layer\sequence) إذا كان مفقودًا. سيتم استخدام **null** الافتراضي. |
-| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا، `false`. |
+| layer | VectorLayer | طبقة متجهة. |
+| symbolizer | VectorSymbolizer | Symbolizer لاستخدامه في عرض الطبقة. إذا كان `null`، سيتم استخدام Symbolizer الافتراضي. |
+| labeling | Labeling | التصنيف (Labeling) المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيُستخدم [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
+| defaultReferenceSystem | SpatialReferenceSystem | يحدد قيمة للمرجع المكاني المصدر (layer\\sequence) إذا كان مفقودًا. القيمة الافتراضية **null** ستُستخدم. |
+| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../)؛ وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

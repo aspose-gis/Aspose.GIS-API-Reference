@@ -1,14 +1,14 @@
 ---
-title: "واجهة IGeometryCollection"
+title: "الواجهة IGeometryCollection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.IGeometryCollection. IGeometryCollection هي IGeometry تُعد مجموعة من هندسة واحدة أو أكثر."
+description: "الواجهة Aspose.Gis.Geometries.IGeometryCollection. الـ IGeometryCollection هو IGeometry يمثل مجموعة من هندسة واحدة أو أكثر"
 type: docs
 weight: 2790
 url: /ar/net/aspose.gis.geometries/igeometrycollection/
 ---
 ## IGeometryCollection interface
 
-`IGeometryCollection` هي [`IGeometry`](../igeometry/) تُعد مجموعة من هندسة واحدة أو أكثر.
+`IGeometryCollection` هو [`IGeometry`](../igeometry/) يمثل مجموعة من هندسة واحدة أو أكثر.
 
 ```csharp
 public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeometryCollection>, 
@@ -29,8 +29,8 @@ public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeome
 | [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | يجد نقطة مضمونة أن تكون على أحد الأسطح في هذه المجموعة. |
 | [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | يحصل على المضلعات الممثلة كخطوط لهذه الهندسة. |
 | [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | يحصل على نسخة قابلة للتحرير من هذه الهندسة. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة. |
 
 ### انظر أيضًا
 

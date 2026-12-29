@@ -1,7 +1,7 @@
 ---
 title: "LabelingRule.IsElseRule"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LabelingRule. يحصل على قيمة تشير إلى ما إذا كانت هذه القاعدة هي elserule"
+description: "خاصية LabelingRule. تحصل على قيمة تشير إلى ما إذا كانت هذه القاعدة هي elserule."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.rendering.labelings/labelingrule/iselserule/
@@ -16,7 +16,7 @@ public bool IsElseRule { get; }
 
 ## ملاحظات
 
-"Else-rule" يطبق وضع العلامة على المعلم إذا لم يتطابق المعلم مع أي قاعدة تصفية.
+"Else-rule" يطبق التسمية على عنصر إذا لم يتطابق العنصر مع أي قاعدة تصفية.
 
 ### انظر أيضًا
 

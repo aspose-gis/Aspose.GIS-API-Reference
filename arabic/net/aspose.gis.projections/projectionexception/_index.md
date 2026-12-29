@@ -1,7 +1,7 @@
 ---
 title: "الفئة ProjectionException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Projections.ProjectionException."
+description: "Aspose.Gis.Projections.ProjectionException الفئة."
 type: docs
 weight: 3730
 url: /ar/net/aspose.gis.projections/projectionexception/

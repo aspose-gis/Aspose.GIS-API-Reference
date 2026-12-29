@@ -1,14 +1,14 @@
 ---
 title: "GeometryOperations.CloseLinearRing"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeometryOperations. تغلق المقاطع الهندسية في الحلقات إذا لزم الأمر"
+description: "طريقة GeometryOperations. يغلق القطاعات الهندسية في الحلقات إذا لزم الأمر"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools/geometryoperations/closelinearring/
 ---
 ## GeometryOperations.CloseLinearRing method
 
-يغلق المقاطع الهندسية في الحلقات إذا لزم الأمر.
+إغلاق القطع الهندسية في الحلقات إذا لزم الأمر.
 
 ```csharp
 public static IGeometry CloseLinearRing(IGeometry geometry)
@@ -16,11 +16,11 @@ public static IGeometry CloseLinearRing(IGeometry geometry)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| هندسة | IGeometry | الجيومتري للإغلاق. |
+| هندسة | IGeometry | الهندسة للإغلاق. |
 
 ### قيمة الإرجاع
 
-الجيومتري بعد الإغلاق.
+الهندسة بعد الإغلاق.
 
 ### انظر أيضًا
 

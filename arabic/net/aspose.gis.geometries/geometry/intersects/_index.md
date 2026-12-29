@@ -22,7 +22,7 @@ public bool Intersects(Extent extent)
 
 `true` إذا كان هذا الشكل الهندسي يتقاطع مع المدى؛ `false` خلاف ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -40,7 +40,7 @@ public bool Intersects(Extent extent)
 
 ## Intersects(IGeometry) {#intersects_1}
 
-يحدد ما إذا كانت هذه الهندسة وهندسة محددة تتقاطع.
+يحدد ما إذا كانت هذه الهندسة والهندسة المحددة تتقاطع.
 
 ```csharp
 public bool Intersects(IGeometry other)
@@ -48,19 +48,19 @@ public bool Intersects(IGeometry other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| آخر | IGeometry | هندسة. |
+| آخر | IGeometry | شكل. |
 
 ### قيمة الإرجاع
 
 `true` إذا كان هذا الشكل الهندسي "يتقاطع مكانيًا" مع شكل هندسي آخر. `false` خلاف ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نفس نظام الإسناد المكاني. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ## ملاحظات
 

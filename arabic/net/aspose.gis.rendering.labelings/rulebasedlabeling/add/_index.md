@@ -1,14 +1,14 @@
 ---
 title: "RuleBasedLabeling.Add"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة RuleBasedLabeling. تُضيف LabelingRule جديدة"
+description: "طريقة RuleBasedLabeling. تضيف LabelingRule جديدة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-يضيف `LabelingRule` جديدة [`LabelingRule`](../../labelingrule/).
+يضيف جديدًا [`LabelingRule`](../../labelingrule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
@@ -16,8 +16,8 @@ public void Add(Func<Feature, bool> filter, Labeling labeling)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فلتر | Func`2 | يحدد متى يجب تطبيق التوسيم على عنصر. |
-| وضع العلامة | وضع العلامة | التوسيم لتطبيقه على عنصر عندما *filter* يُعيد true. |
+| تصفية | Func`2 | يحدد متى يجب تطبيق التسمية على عنصر. |
+| التسمية | التسمية | التسمية لتطبيقها على عنصر عندما *filter* يُعيد true. |
 
 ### انظر أيضًا
 
@@ -41,7 +41,7 @@ public void Add(LabelingRule rule)
 | --- | --- | --- |
 | قاعدة | LabelingRule | قاعدة للإضافة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

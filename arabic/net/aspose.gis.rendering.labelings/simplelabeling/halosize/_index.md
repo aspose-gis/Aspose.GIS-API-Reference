@@ -1,24 +1,24 @@
 ---
 title: "SimpleLabeling.HaloSize"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleLabeling. حجم الحد الهالوي حول النص."
+description: "خاصية SimpleLabeling. حجم خط الهالة حول النص"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-حجم الهالة (الخط) حول النص.
+حجم الهالة (الحد) حول النص.
 
 ```csharp
 public Measurement HaloSize { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | القيمة سالبة. |
+| ArgumentException | القيمة سلبية. |
 
 ### انظر أيضًا
 

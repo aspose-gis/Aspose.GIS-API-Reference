@@ -1,7 +1,7 @@
 ---
 title: "SystemDrawingPaintEngine.SystemDrawingPaintEngine"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SystemDrawingPaintEngine."
+description: "SystemDrawingPaintEngine المُنشئ."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.painting/systemdrawingpaintengine/systemdrawingpaintengine/

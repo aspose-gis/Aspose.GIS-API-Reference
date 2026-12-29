@@ -1,7 +1,7 @@
 ---
-title: "الفئة TextIndex"
+title: "فئة TextIndex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IO.TextIndex."
+description: "Aspose.Gis.Common.IO.TextIndex فئة."
 type: docs
 weight: 1280
 url: /ar/net/aspose.gis.common.io/textindex/

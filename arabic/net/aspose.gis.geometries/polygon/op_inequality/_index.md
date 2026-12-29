@@ -1,7 +1,7 @@
 ---
 title: "Polygon.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Polygon. تنفّذ المشغل"
+description: "طريقة Polygon. تنفذ المشغل"
 type: docs
 weight: 180
 url: /ar/net/aspose.gis.geometries/polygon/op_inequality/
@@ -21,7 +21,7 @@ public static bool operator !=(Polygon a, Polygon b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

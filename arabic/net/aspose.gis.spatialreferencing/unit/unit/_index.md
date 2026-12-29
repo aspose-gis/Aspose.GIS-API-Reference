@@ -1,7 +1,7 @@
 ---
 title: "Unit.Unit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ Unit. إنشاء نسخة جديدة"
+description: "منشئ Unit. أنشئ مثيلًا جديدًا"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.spatialreferencing/unit/unit/
@@ -17,8 +17,8 @@ public Unit(string name, double factor, Identifier identifier = null)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الاسم | String | اسم الوحدة. |
-| factor | Double | العامل إلى المتر، إذا كانت هذه وحدة طول، أو إلى الراديان، إذا كانت وحدة زاوية. |
-| معرّف | معرّف | معرف الوحدة. |
+| العامل | Double | العامل إلى المتر، إذا كانت هذه وحدة طول، أو إلى الراديان، إذا كانت وحدة زاوية. |
+| معرف | معرف | معرف الوحدة. |
 
 ### انظر أيضًا
 

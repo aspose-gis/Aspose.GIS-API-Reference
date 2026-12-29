@@ -1,7 +1,7 @@
 ---
 title: "PointGeneratorOptions.ToString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PointGeneratorOptions method. إرجاع سلسلة تمثل الكائن الحالي"
+description: "طريقة PointGeneratorOptions. تُرجع سلسلة تمثل الكائن الحالي"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.geotools/pointgeneratoroptions/tostring/
@@ -16,7 +16,7 @@ public override string ToString()
 
 ### قيمة الإرجاع
 
-سلسلة تمثِّل الكائن الحالي.
+سلسلة تمثل الكائن الحالي.
 
 ### انظر أيضًا
 

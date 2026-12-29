@@ -1,14 +1,14 @@
 ---
 title: "CompoundSpatialReferenceSystem.Tail"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundSpatialReferenceSystem. ثاني SRS أساسي"
+description: "خاصية CompoundSpatialReferenceSystem. النظام المرجعي الأساسي الثاني"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/tail/
 ---
 ## CompoundSpatialReferenceSystem.Tail property
 
-ثاني SRS أساسي.
+نظام الإسناد الأساسي الثاني.
 
 ```csharp
 public SpatialReferenceSystem Tail { get; }

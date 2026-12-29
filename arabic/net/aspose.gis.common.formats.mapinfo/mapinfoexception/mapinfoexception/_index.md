@@ -1,7 +1,7 @@
 ---
 title: "MapInfoException.MapInfoException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapInfoException المُنشئ. المُنشئ الافتراضي"
+description: "منشئ MapInfoException. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo/mapinfoexception/mapinfoexception/

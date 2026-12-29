@@ -1,7 +1,7 @@
 ---
 title: "PainterPen.DashOffset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PainterPen."
+description: "PainterPen خاصية."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.painting/painterpen/dashoffset/

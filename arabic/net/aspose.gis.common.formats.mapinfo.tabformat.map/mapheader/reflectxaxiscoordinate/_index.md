@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.ReflectXAxisCoordinate"
+title: "MapHeader.انعكاس_إحداثي_محور_X"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 220
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/reflectxaxiscoordinate/

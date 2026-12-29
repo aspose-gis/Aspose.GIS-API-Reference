@@ -1,7 +1,7 @@
 ---
 title: "Feature.GetValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Feature. تحصل على قيمة السمة."
+description: "طريقة Feature. تحصل على قيمة سمة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/feature/getvalue/
@@ -22,18 +22,18 @@ public object GetValue(string attributeName)
 
 قيمة السمة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
 | InvalidOperationException | السمة غير مقفلة. |
-| InvalidOperationException | قيمة هذه السمة غير مُحددة لهذا العنصر. |
+| InvalidOperationException | قيمة هذه السمة غير مضبوطة لهذه الميزة. |
 
 ## ملاحظات
 
-إذا لم تكن الطبقة تتطلب أن تحتوي ميزاتها على قيم لجميع السمات المعرفة للطبقة، قد تفشل هذه الطريقة مع InvalidOperationException عند طلب قيمة مفقودة. عند العمل مع مثل هذه الطبقات، يُنصح باستخدام [`GetValueOrDefault`](../getvalueordefault/).
+إذا لم تتطلب الطبقة أن تحتوي ميزاتها على قيم لجميع السمات المعرفة للطبقة، قد تفشل هذه الطريقة مع InvalidOperationException عند طلب قيمة مفقودة. عند العمل مع مثل هذه الطبقات، فكر في استخدام [`GetValueOrDefault`](../getvalueordefault/).
 
 ### انظر أيضًا
 
@@ -60,22 +60,22 @@ public T GetValue<T>(string attributeName)
 
 قيمة السمة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
 | InvalidOperationException | السمة غير مقفلة. |
-| InvalidOperationException | قيمة هذه السمة غير مُحددة لهذا العنصر. |
-| InvalidCastException | النوع المطلوب لا يُطبق الواجهة IConvertible. |
+| InvalidOperationException | قيمة هذه السمة غير مضبوطة لهذه الميزة. |
+| InvalidCastException | النوع المطلوب لا يُنفّذ الواجهة IConvertible. |
 | InvalidCastException | قيمة السمة هي `null`، لكن النوع المطلوب هو نوع قيمة. |
 | FormatException | فشل التحويل لأن القيمة بتنسيق غير صحيح. |
 | OverflowException | فشل التحويل بسبب تجاوز السعة. |
 
 ## ملاحظات
 
-هذه الطريقة تحول القيمة تلقائيًا إلى النوع المطلوب في معامل النوع العام. إذا لم تكن الطبقة تتطلب أن تحتوي ميزاتها على قيم لجميع السمات المعرفة للطبقة، قد تفشل هذه الطريقة مع InvalidOperationException عند طلب قيمة مفقودة. عند العمل مع مثل هذه الطبقات، يُنصح باستخدام [`GetValueOrDefault`](../getvalueordefault/).
+هذه الطريقة تحول القيمة تلقائيًا إلى النوع المطلوب في معامل النوع العام. إذا لم تتطلب الطبقة أن تحتوي ميزاتها على قيم لجميع السمات المعرفة للطبقة، قد تفشل هذه الطريقة مع InvalidOperationException عند طلب قيمة مفقودة. عند العمل مع مثل هذه الطبقات، فكر في استخدام [`GetValueOrDefault`](../getvalueordefault/).
 
 ### انظر أيضًا
 

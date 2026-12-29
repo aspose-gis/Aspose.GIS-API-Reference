@@ -1,7 +1,7 @@
 ---
 title: "Drivers.GeoTiff"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Drivers. برنامج تشغيل لتنسيق GeoTIFF أو TIFF النقطي"
+description: "خاصية Drivers. برنامج تشغيل لتنسيق رستر GeoTIFF أو TIFF"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/drivers/geotiff/

@@ -1,14 +1,14 @@
 ---
 title: "KmlFeatureStyle.Icon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlFeatureStyle. تحدد كيفية رسم أيقونات العلامات النقطية. استخدم null للإشارة إلى نمط مفقود. القيمة الافتراضية هي null"
+description: "خاصية KmlFeatureStyle. تحدد كيف يتم رسم أيقونات العلامات النقطية. استخدم null للإشارة إلى نمط مفقود. القيمة الافتراضية هي null"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/
 ---
 ## KmlFeatureStyle.Icon property
 
-تحدد كيفية رسم الأيقونات للعلامات النقطية. استخدم `null` للإشارة إلى نمط مفقود. القيمة الافتراضية هي `null`.
+يحدد كيفية رسم الأيقونات لعلامات النقطة. استخدم `null` للإشارة إلى نمط مفقود. القيمة الافتراضية هي `null`.
 
 ```csharp
 public KmlIconStyle Icon { get; set; }

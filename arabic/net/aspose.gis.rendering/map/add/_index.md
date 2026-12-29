@@ -1,14 +1,14 @@
 ---
 title: "Map.Add"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Map. تنشئ VectorMapLayer مع symbolizer الافتراضي وتضيفه إلى الخريطة. تُعرض الطبقات بترتيب الإضافة."
+description: "طريقة Map. تُنشئ VectorMapLayer مع symbolizer الافتراضي وتضيفه إلى الخريطة. تُرسم الطبقات بترتيب الإضافة"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.rendering/map/add/
 ---
 ## Add(VectorLayer, bool) {#add_8}
 
-إنشاء [`VectorMapLayer`](../../vectormaplayer/) مع symbolizer الافتراضي وإضافته إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ [`VectorMapLayer`](../../vectormaplayer/) مع symbolizer الافتراضي ويضيفه إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
@@ -17,9 +17,9 @@ public void Add(VectorLayer layer, bool keepOpen = false)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | layer | VectorLayer | طبقة متجهة لتمثيلها بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` لترك طبقة المتجه مفتوحة بعد التخلص من كائن [`Map`](../)؛ `false` لتدمير الطبقة. |
+| keepOpen | Boolean | `true` لترك الطبقة المتجهة مفتوحة بعد التخلص من كائن [`Map`](../); `false` لتدمير الطبقة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -36,7 +36,7 @@ public void Add(VectorLayer layer, bool keepOpen = false)
 
 ## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
@@ -45,10 +45,10 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | layer | VectorLayer | طبقة متجهة لتمثيلها بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
-| keepOpen | Boolean | `true` لترك طبقة المتجه مفتوحة بعد التخلص من كائن [`Map`](../)؛ `false` لتدمير الطبقة. |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
+| keepOpen | Boolean | `true` لترك الطبقة المتجهة مفتوحة بعد التخلص من كائن [`Map`](../); `false` لتدمير الطبقة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -66,7 +66,7 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = 
 
 ## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
@@ -76,11 +76,11 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | layer | VectorLayer | طبقة متجهة لتمثيلها بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
-| labeling | Labeling | التصنيف المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيتم استخدام [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
-| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`Map`](../)؛ وإلا `false`. |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
+| labeling | Labeling | التصنيف (Labeling) المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيُستخدم [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
+| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`Map`](../); وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -99,7 +99,7 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 
 ## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
 
-ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
@@ -109,12 +109,12 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | layer | VectorLayer | طبقة متجهة لتمثيلها بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
-| labeling | Labeling | التصنيف المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيتم استخدام [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
-| defaultReferenceSystem | SpatialReferenceSystem | يحدد قيمة لمرجع فضائي مصدر (layer\sequence) إذا كان مفقودًا. سيتم استخدام **null** الافتراضي. |
-| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`Map`](../)؛ وإلا `false`. |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
+| labeling | Labeling | التصنيف (Labeling) المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيُستخدم [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) الافتراضي. |
+| defaultReferenceSystem | SpatialReferenceSystem | يحدد قيمة للمرجع المكاني المصدر (layer\\sequence) إذا كان مفقودًا. القيمة الافتراضية **null** ستُستخدم. |
+| keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`Map`](../); وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -134,7 +134,7 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 
 ## Add(FeaturesSequence) {#add}
 
-ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
@@ -142,9 +142,9 @@ public void Add(FeaturesSequence featuresSequence)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | تسلسل المميزات لتمثيله بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | تسلسل مميزات لتمثيله بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -161,7 +161,7 @@ public void Add(FeaturesSequence featuresSequence)
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
@@ -169,10 +169,10 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | تسلسل المميزات لتمثيله بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
+| featuresSequence | FeaturesSequence | تسلسل مميزات لتمثيله بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -190,7 +190,7 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
+ينشئ ويضيف [`VectorMapLayer`](../../vectormaplayer/) إلى الخريطة. تُرسم الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
@@ -198,11 +198,11 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | تسلسل المميزات لتمثيله بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. |
-| labeling | Labeling | التصنيف المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيتم استخدام [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
+| featuresSequence | FeaturesSequence | تسلسل مميزات لتمثيله بواسطة [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | symbolizer للاستخدام في التصيير. |
+| labeling | Labeling | التصنيف (Labeling) المستخدم لتسمية المميزات في الطبقة. إذا كان `null`، سيُستخدم [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -221,7 +221,7 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 
 ## Add(MapLayer) {#add_4}
 
-يضيف طبقة إلى الخريطة. يتم عرض الطبقات بترتيب الإضافة.
+يضيف طبقة إلى الخريطة. تُعرض الطبقات بترتيب الإضافة.
 
 ```csharp
 public void Add(MapLayer mapLayer)
@@ -229,9 +229,9 @@ public void Add(MapLayer mapLayer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| mapLayer | MapLayer | الطبقة التي سيتم إضافتها. |
+| mapLayer | MapLayer | الطبقة التي ستُضاف. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -257,10 +257,10 @@ public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOp
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | layer | RasterLayer | طبقة متجهة لتمثيلها بواسطة [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| ملون | RasterColorizer | colorizer للاستخدام في العرض. إذا كان `null`، يتم استخدام colorizer الافتراضي. |
-| keepOpen | Boolean | `true` لترك طبقة الـ raster مفتوحة بعد التخلص من كائن [`Map`](../)؛ `false` لتدمير الطبقة. |
+| مُلوّن | RasterColorizer | مُلوّن لاستخدامه في التصيير. إذا كان `null`، يُستخدم المُلوّن الافتراضي. |
+| keepOpen | Boolean | `true` لترك طبقة الراستر مفتوحة بعد التخلص من كائن [`Map`](../)؛ `false` لتدمير الطبقة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

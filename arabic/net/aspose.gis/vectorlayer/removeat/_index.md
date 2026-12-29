@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/vectorlayer/removeat/
 ---
 ## VectorLayer.RemoveAt method
 
-إزالة الـ [`Feature`](../../feature/) عند الفهرس المحدد.
+إزالة [`Feature`](../../feature/) عند الفهرس المحدد.
 
 ```csharp
 public virtual void RemoveAt(int index)
@@ -16,13 +16,13 @@ public virtual void RemoveAt(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | فهرس الـ feature. |
+| الفهرس | Int32 | فهرس الميزة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | يتم إلقاؤه إذا كانت الطبقة غير قابلة للتحرير. |
+| InvalidOperationException | يُرمى إذا كانت الطبقة غير قابلة للتحرير. |
 | ArgumentOutOfRangeException | الفهرس خارج النطاق. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 

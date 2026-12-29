@@ -1,5 +1,5 @@
 ---
-title: "ProjectionMethodEntry.Create"
+title: "ProjectionMethodEntry.إنشاء"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "ProjectionMethodEntry طريقة."
 type: docs

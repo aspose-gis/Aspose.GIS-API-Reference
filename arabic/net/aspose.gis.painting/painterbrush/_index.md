@@ -1,7 +1,7 @@
 ---
-title: "فئة PainterBrush"
+title: "الفئة PainterBrush"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PainterBrush فئة."
+description: "فئة Aspose.Gis.Painting.PainterBrush."
 type: docs
 weight: 3520
 url: /ar/net/aspose.gis.painting/painterbrush/

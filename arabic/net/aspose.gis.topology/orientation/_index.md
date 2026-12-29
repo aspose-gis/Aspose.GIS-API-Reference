@@ -1,7 +1,7 @@
 ---
 title: "تعداد Orientation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "تعداد Aspose.Gis.Topology.Orientation."
+description: "Aspose.Gis.Topology.Orientation تعداد."
 type: docs
 weight: 5020
 url: /ar/net/aspose.gis.topology/orientation/

@@ -1,7 +1,7 @@
 ---
 title: "FileDriver.CreateLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FileDriver. ينشئ الطبقة ويفتحها للإلحاق"
+description: "طريقة FileDriver. تنشئ الطبقة وتفتحها للإلحاق"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis/filedriver/createlayer/
@@ -16,20 +16,20 @@ public VectorLayer CreateLayer(string path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
+| المسار | String | المسار إلى الملف. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه إنشاء طبقات المتجهات (انظر [`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | المشغل لا يمكنه إنشاء طبقات المتجه (انظر [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### انظر أيضًا
 
@@ -50,20 +50,20 @@ public VectorLayer CreateLayer(AbstractPath path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
+| المسار | AbstractPath | المسار إلى الملف. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه إنشاء طبقات المتجهات (انظر [`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | المشغل لا يمكنه إنشاء طبقات المتجه (انظر [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### انظر أيضًا
 
@@ -85,22 +85,22 @@ public VectorLayer CreateLayer(string path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه إنشاء طبقات المتجهات (انظر [`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | المشغل لا يمكنه إنشاء طبقات المتجه (انظر [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### انظر أيضًا
 
@@ -122,22 +122,22 @@ public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه إنشاء طبقات المتجهات (انظر [`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | المشغل لا يمكنه إنشاء طبقات المتجه (انظر [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### انظر أيضًا
 
@@ -160,21 +160,21 @@ public VectorLayer CreateLayer(string path, SpatialReferenceSystem spatialRefere
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | String | المسار إلى الملف. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
+| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل المشغل. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
 
 ### انظر أيضًا
 
@@ -196,21 +196,21 @@ public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatial
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
+| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل المشغل. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
 
 ### انظر أيضًا
 
@@ -234,24 +234,24 @@ public VectorLayer CreateLayer(string path, DriverOptions options,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
-| NotSupportedException | السائق لا يمكنه إنشاء طبقات المتجهات (انظر [`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل المشغل. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
+| NotSupportedException | المشغل لا يمكنه إنشاء طبقات المتجه (انظر [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### انظر أيضًا
 
@@ -275,24 +275,24 @@ public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
-| NotSupportedException | السائق لا يمكنه إنشاء طبقات المتجهات (انظر [`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل المشغل. استخدم [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
+| NotSupportedException | المشغل لا يمكنه إنشاء طبقات المتجه (انظر [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### انظر أيضًا
 

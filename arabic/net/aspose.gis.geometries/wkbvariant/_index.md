@@ -18,9 +18,9 @@ public enum WkbVariant
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Well-Known Binary المتوافق مع مواصفة Simple Feature Access، الإصدار 1.1. |
-| Iso | `1` | Well-Known Binary المتوافق مع المعيار ISO "SQL Multimedia and application packages - Part 3: Spatial" ومواصفة Simple Feature Access، الإصدار 1.2. |
-| ExtendedPostGis | `2` | متغيّر Extended Well-Known Binary المصمم بواسطة PostGIS والذي يصدر معرف نظام الإسناد المكاني (رمز EPSG). |
+| SimpleFeatureAccessOutdated | `0` | الـ Well-Known Binary المتوافق مع مواصفة Simple Feature Access، الإصدار 1.1. |
+| Iso | `1` | الـ Well-Known Binary المتوافق مع المعيار ISO "SQL Multimedia and application packages - Part 3: Spatial" ومواصفة Simple Feature Access، الإصدار 1.2. |
+| ExtendedPostGis | `2` | المتغيّر الـ Extended Well-Known Binary المصمم بواسطة PostGIS والذي يصدر معرف نظام الإحداثيات المكانية (رمز EPSG). |
 
 ### انظر أيضًا
 

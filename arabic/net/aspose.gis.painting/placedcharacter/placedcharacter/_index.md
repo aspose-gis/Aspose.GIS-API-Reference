@@ -1,7 +1,7 @@
 ---
 title: "PlacedCharacter.PlacedCharacter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ PlacedCharacter. المنشئ الافتراضي"
+description: "PlacedCharacter المُنشئ. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.painting/placedcharacter/placedcharacter/

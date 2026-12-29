@@ -1,7 +1,7 @@
 ---
 title: "WayLayerGenerator.AddRoad"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "WayLayerGenerator طريقة. إضافة طريق إلى الخلية"
+description: "طريقة WayLayerGenerator. إضافة طريق إلى الخلية"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools.wayanalyzer/waylayergenerator/addroad/
@@ -18,7 +18,7 @@ public void AddRoad(Point startPoint, Point endPoint, double velocity)
 | --- | --- | --- |
 | startPoint | Point | نقطة البداية. |
 | endPoint | Point | نقطة النهاية. |
-| velocity | Double | السرعة. |
+| السرعة | Double | السرعة. |
 
 ### انظر أيضًا
 

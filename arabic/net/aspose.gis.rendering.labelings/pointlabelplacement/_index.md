@@ -1,14 +1,14 @@
 ---
 title: "الفئة PointLabelPlacement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.Labelings.PointLabelPlacement. وضع تسمية النقاط يضع التسميات بالقرب من مراكز الأشكال الهندسية."
+description: "الفئة Aspose.Gis.Rendering.Labelings.PointLabelPlacement. يضع وضع تسمية النقاط التسميات بالقرب من مراكز الأشكال."
 type: docs
 weight: 4130
 url: /ar/net/aspose.gis.rendering.labelings/pointlabelplacement/
 ---
 ## PointLabelPlacement class
 
-موضع تسمية النقاط يضع التسميات قرب مراكز الأشكال الهندسية.
+وضع تسمية النقاط يضع التسميات بالقرب من مراكز الأشكال الهندسية.
 
 ```csharp
 public class PointLabelPlacement : LabelPlacement

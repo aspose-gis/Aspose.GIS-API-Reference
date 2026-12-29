@@ -1,7 +1,7 @@
 ---
 title: "Extent.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Extent. عرض النطاق"
+description: "خاصية Extent. عرض النطاق."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis/extent/width/

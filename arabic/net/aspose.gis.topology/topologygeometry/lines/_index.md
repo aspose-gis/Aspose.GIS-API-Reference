@@ -1,7 +1,7 @@
 ---
 title: "TopologyGeometry.Lines"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "TopologyGeometry خاصية."
+description: "خاصية TopologyGeometry."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.topology/topologygeometry/lines/

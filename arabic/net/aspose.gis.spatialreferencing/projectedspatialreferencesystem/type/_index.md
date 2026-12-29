@@ -1,7 +1,7 @@
 ---
 title: "ProjectedSpatialReferenceSystem.Type"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedSpatialReferenceSystem. تُرجع Projected"
+description: "ProjectedSpatialReferenceSystem property. تُرجع Projected"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/

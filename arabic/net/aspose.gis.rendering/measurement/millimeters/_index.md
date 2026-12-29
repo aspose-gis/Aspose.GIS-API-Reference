@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-يعيد نسخة جديدة من `Measurement` تمثل الطول بالمليمتر.
+يعيد نسخة جديدة من `Measurement` تمثل الطول بالمليمترات.
 
 ```csharp
 public static Measurement Millimeters(double value)

@@ -1,14 +1,14 @@
 ---
 title: "MapLayerOptions.LayerSpatialRefSys"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "حقل MapLayerOptions. يحدد قيمة للمرجع المكاني للطبقة"
+description: "MapLayerOptions حقل. يحدد قيمة لـ layer spatial reference"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.geotools.layersmap/maplayeroptions/layerspatialrefsys/
 ---
 ## MapLayerOptions.LayerSpatialRefSys field
 
-يحدد قيمة للمرجع المكاني للطبقة.
+يحدد قيمة لمرجع الفضاء للطبقة.
 
 ```csharp
 public SpatialReferenceSystem LayerSpatialRefSys;

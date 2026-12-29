@@ -1,14 +1,14 @@
 ---
 title: "IMultiSurface.ToLinearGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IMultiSurface. يحصل على نسخة تقريبية أو مكافئة غير منحنية من هذا الشكل الهندسي باستخدام التسامح الافتراضي"
+description: "طريقة IMultiSurface. يحصل على نسخة تقريبية أو مكافئة غير منحنية من هذه الهندسة باستخدام التسامح الافتراضي"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/imultisurface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry()
@@ -16,13 +16,13 @@ public IMultiPolygon ToLinearGeometry()
 
 ### قيمة الإرجاع
 
-‏[`IMultiPolygon`](../../imultipolygon/) التي تقرب أو تعادل هذا [`IMultiSurface`](../). هذا هو المكافئ لـ `ToLinearGeometry` مع `tolerance` الافتراضي. قيمة `tolerance` الافتراضية تعتمد على [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) لهذا الشكل الهندسي: بالنسبة إلى SRS الإسقاطي يكون التسامح 0.001 متر (بوحدات SRS) بالنسبة إلى SRS الجغرافي يكون التسامح `1e-5` درجة (بوحدات SRS) بالنسبة إلى SRS غير المعروف يكون التسامح `1e-5` للحصول على مزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات `ToLinearGeometry`.
+[`IMultiPolygon`](../../imultipolygon/) التي تقرب أو تعادل هذا [`IMultiSurface`](../). هذه هي المكافئة لـ `ToLinearGeometry` مع `tolerance` الافتراضي. قيمة `tolerance` الافتراضية تعتمد على [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) لهذه الهندسة:  بالنسبة إلى نظام إسناد مكاني (SRS) مسقّط يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام إسناد مكاني جغرافي يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إسناد مكاني غير معروف يكون التسامح `1e-5` للحصول على مزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات `ToLinearGeometry`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public IMultiPolygon ToLinearGeometry()
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry(double tolerance)
@@ -43,18 +43,18 @@ public IMultiPolygon ToLinearGeometry(double tolerance)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| التسامح | Double | قيمة `tolerance` المراد استخدامها. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الهندسة المنحنية، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الهندسة الحد الأقصى لكل ربع، وهو حاليًا يساوي 10000 نقطة. |
+| التسامح | Double | قيمة `tolerance` المستخدمة. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الهندسة المنحنية، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الهندسة الحد الأقصى لكل ربع، وهو حاليًا يساوي 10000 نقطة. |
 
 ### قيمة الإرجاع
 
-‏[`IMultiPolygon`](../../imultipolygon/) التي تقرب أو تعادل هذا [`IMultiSurface`](../): إذا كان هذا الكائن هو [`IMultiPolygon`](../../imultipolygon/) نفسه فإن النتيجة تعادل هذا الكائن إذا لم يكن هذا الكائن هو [`IMultiPolygon`](../../imultipolygon/) - يتم تحويل جميع الأسطح إلى خطية ويتم إنشاء `IMultiPolygon` جديد
+[`IMultiPolygon`](../../imultipolygon/) التي تقرب أو تعادل هذا [`IMultiSurface`](../): إذا كان هذا الكائن هو نفسه [`IMultiPolygon`](../../imultipolygon/) فإن النتيجة تكون مكافئة لهذا الكائن. إذا لم يكن هذا الكائن [`IMultiPolygon`](../../imultipolygon/) - يتم تحويل جميع الأسطح إلى خطوط ويتم إنشاء `IMultiPolygon` جديد
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | `tolerance` أصغر من أو يساوي `0`. |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 

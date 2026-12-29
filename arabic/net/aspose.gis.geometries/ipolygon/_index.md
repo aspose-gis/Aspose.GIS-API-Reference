@@ -1,14 +1,14 @@
 ---
 title: "الواجهة IPolygon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.IPolygon. IPolygon التي تُحدَّد حدودها بواسطة حلقات خطية"
+description: "واجهة Aspose.Gis.Geometries.IPolygon. الـ IPolygon الذي حدوده مُعرّفة بحلقات خطية."
 type: docs
 weight: 2880
 url: /ar/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-`IPolygon` التي تُحدَّد حدودها بواسطة حلقات خطية.
+الـ `IPolygon` الذي حدوده مُعرّفة بحلقات خطية.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>

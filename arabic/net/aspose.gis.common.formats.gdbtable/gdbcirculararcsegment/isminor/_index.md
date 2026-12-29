@@ -1,5 +1,5 @@
 ---
-title: "GdbCircularArcSegment.IsMinor"
+title: "GdbCircularArcSegment.صغير"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "GdbCircularArcSegment خاصية."
 type: docs

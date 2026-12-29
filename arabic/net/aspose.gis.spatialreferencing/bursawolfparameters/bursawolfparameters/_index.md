@@ -1,14 +1,14 @@
 ---
 title: "BursaWolfParameters.BursaWolfParameters"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ BursaWolfParameters. ينشئ مثيلاً جديداً من BursaWolfParameters"
+description: "منشئ BursaWolfParameters. ينشئ نسخة جديدة من BursaWolfParameters"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-ينشئ مثيلاً جديداً من [`BursaWolfParameters`](../).
+ينشئ نسخة جديدة من [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
@@ -30,7 +30,7 @@ public BursaWolfParameters(double dx, double dy, double dz)
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-ينشئ مثيلاً جديداً من [`BursaWolfParameters`](../).
+ينشئ نسخة جديدة من [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
@@ -45,7 +45,7 @@ public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry
 | rx | Double | Rx بالثواني. |
 | ry | Double | Ry بالثواني. |
 | rz | Double | Rz بالثواني. |
-| scale | Double | المقياس بالأجزاء في المليون. |
+| المقياس | Double | المقياس بالأجزاء في المليون. |
 
 ### انظر أيضًا
 

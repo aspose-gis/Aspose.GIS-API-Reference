@@ -1,7 +1,7 @@
 ---
 title: "IDatabaseDataSource.ReadAsync"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IDatabaseDataSource. طريقة لقراءة البيانات الجغرافية المكانية"
+description: "IDatabaseDataSource طريقة. طريقة لقراءة البيانات الجغرافية المكانية"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.database/idatabasedatasource/readasync/
@@ -17,7 +17,7 @@ public Task<VectorLayer> ReadAsync(DbConnection connection,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاتصال | DbConnection | كائن الاتصال. |
+| الاتصال | DbConnection | كائن Connection. |
 | sqlParametrs | IDictionary`2 | مجموعة من معلمات SQL |
 
 ### قيمة الإرجاع
@@ -48,7 +48,7 @@ public Task<VectorLayer> ReadAsync(DbConnection connection, DbTransaction transa
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاتصال | DbConnection | كائن الاتصال. |
+| الاتصال | DbConnection | كائن Connection. |
 | المعاملة | DbTransaction | المعاملة الحالية. |
 | sqlParametrs | IDictionary`2 | مجموعة من معلمات SQL |
 

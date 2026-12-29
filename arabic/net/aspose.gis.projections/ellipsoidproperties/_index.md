@@ -1,7 +1,7 @@
 ---
 title: "الفئة EllipsoidProperties"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Projections.EllipsoidProperties."
+description: "Aspose.Gis.Projections.EllipsoidProperties الفئة."
 type: docs
 weight: 3710
 url: /ar/net/aspose.gis.projections/ellipsoidproperties/

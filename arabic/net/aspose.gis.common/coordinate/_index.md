@@ -1,7 +1,7 @@
 ---
-title: "الهيكل Coordinate"
+title: "البنية Coordinate"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الهيكل Aspose.Gis.Common.Coordinate."
+description: "البنية Aspose.Gis.Common.Coordinate."
 type: docs
 weight: 220
 url: /ar/net/aspose.gis.common/coordinate/

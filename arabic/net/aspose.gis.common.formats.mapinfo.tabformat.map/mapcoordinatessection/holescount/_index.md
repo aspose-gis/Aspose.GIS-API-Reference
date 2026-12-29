@@ -1,7 +1,7 @@
 ---
-title: "MapCoordinatesSection.HolesCount"
+title: "قسم إحداثيات الخريطة.عدد الفتحات"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapCoordinatesSection خاصية."
+description: "خاصية قسم إحداثيات الخريطة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinatessection/holescount/

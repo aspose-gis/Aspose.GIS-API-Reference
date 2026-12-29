@@ -1,14 +1,14 @@
 ---
 title: "الفئة PolygonGeneratorOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.GeoTools.PolygonGeneratorOptions. خيارات لإنتاج خطوط على السطح أو المنطقة"
+description: "الفئة Aspose.Gis.GeoTools.PolygonGeneratorOptions. خيارات لإنشاء خطوط على السطح أو المنطقة"
 type: docs
 weight: 2610
 url: /ar/net/aspose.gis.geotools/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions class
 
-خيارات لإنشاء خطوط على السطح أو المنطقة.
+خيارات لإنتاج خطوط على السطح أو المنطقة.
 
 ```csharp
 public class PolygonGeneratorOptions
@@ -18,17 +18,17 @@ public class PolygonGeneratorOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [PolygonGeneratorOptions](polygongeneratoroptions/)() | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
+| [PolygonGeneratorOptions](polygongeneratoroptions/)() | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | عدد المضلعات لإنشائها. |
+| [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | عدد المضلعات التي سيتم إنشاؤها. |
 | [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | الحد الأقصى لطول المضلع المُولد. |
 | [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | الحد الأدنى لطول المضلع المُولد. |
-| [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المُولدة. |
-| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | عدد يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المولدة. |
+| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | رقم يُستخدم لحساب قيمة البذرة لسلسلة من الأعداد العشوائية الزائفة. |
 
 ## الطرق
 

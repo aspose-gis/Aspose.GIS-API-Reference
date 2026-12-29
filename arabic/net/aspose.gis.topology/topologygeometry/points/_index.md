@@ -1,7 +1,7 @@
 ---
 title: "TopologyGeometry.Points"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "TopologyGeometry خاصية."
+description: "خاصية TopologyGeometry."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.topology/topologygeometry/points/

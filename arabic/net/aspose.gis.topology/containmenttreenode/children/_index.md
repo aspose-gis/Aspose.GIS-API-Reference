@@ -1,7 +1,7 @@
 ---
 title: "ContainmentTreeNode.Children"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ContainmentTreeNode."
+description: "ContainmentTreeNode خاصية."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.topology/containmenttreenode/children/

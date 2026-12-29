@@ -1,7 +1,7 @@
 ---
 title: "Edge.InnerLocation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Edge."
+description: "Edge طريقة."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.topology.graph/edge/innerlocation/

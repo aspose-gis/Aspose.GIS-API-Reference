@@ -18,7 +18,7 @@ public VerticalDatum(string name, int datumType, Identifier identifier = null)
 | --- | --- | --- |
 | الاسم | String | اسم datum. |
 | datumType | Int32 | عدد صحيح، يمثل نوع datum. |
-| معرّف | معرّف | معرف datum. |
+| معرف | معرف | معرف datum. |
 
 ### انظر أيضًا
 

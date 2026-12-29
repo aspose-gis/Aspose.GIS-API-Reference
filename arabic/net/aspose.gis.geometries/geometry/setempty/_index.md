@@ -1,7 +1,7 @@
 ---
 title: "Geometry.SetEmpty"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تجعل هذه الهندسة فارغة."
+description: "طريقة Geometry. تجعل هذه الهندسة فارغة"
 type: docs
 weight: 350
 url: /ar/net/aspose.gis.geometries/geometry/setempty/

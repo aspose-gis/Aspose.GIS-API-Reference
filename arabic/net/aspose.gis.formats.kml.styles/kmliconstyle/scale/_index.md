@@ -1,14 +1,14 @@
 ---
 title: "KmlIconStyle.Scale"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlIconStyle. تحدد عامل مقياس يُطبق على العنصر الرسومي. القيمة الافتراضية هي 1"
+description: "KmlIconStyle property. يحدد عامل المقياس الذي سيُطبق على العنصر الرسومي. القيمة الافتراضية هي 1"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.formats.kml.styles/kmliconstyle/scale/
 ---
 ## KmlIconStyle.Scale property
 
-تحدد عامل المقياس الذي سيُطبق على العنصر الرسومي. القيمة الافتراضية هي '1'.
+يحدد عامل مقياس يُطبق على العنصر الرسومي. القيمة الافتراضية هي '1'.
 
 ```csharp
 public double Scale { get; set; }

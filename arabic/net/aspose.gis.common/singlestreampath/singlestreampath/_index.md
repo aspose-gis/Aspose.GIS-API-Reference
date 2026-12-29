@@ -1,7 +1,7 @@
 ---
 title: "SingleStreamPath.SingleStreamPath"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "SingleStreamPath منشئ."
+description: "منشئ SingleStreamPath."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common/singlestreampath/singlestreampath/

@@ -16,7 +16,7 @@ public bool HasZ { get; set; }
 
 ### Property Value
 
-`true` إذا كان لهذا الكائن إحداثي Z؛ وإلا `false`.
+`true` إذا كان هذا الكائن يحتوي على إحداثي Z؛ وإلا `false`.
 
 ### انظر أيضًا
 

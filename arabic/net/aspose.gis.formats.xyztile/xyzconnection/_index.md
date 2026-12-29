@@ -1,7 +1,7 @@
 ---
 title: "الفئة XyzConnection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Formats.XyzTile.XyzConnection. اتصال لتنسيق XyzTiles"
+description: "الفئة Aspose.Gis.Formats.XyzTile.XyzConnection. اتصال لتنسيق XyzTiles"
 type: docs
 weight: 2400
 url: /ar/net/aspose.gis.formats.xyztile/xyzconnection/

@@ -1,14 +1,14 @@
 ---
 title: "SimpleLabeling.LabelExpression"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleLabeling. توفر طريقة لتخصيص وتنسيق نص التسمية. إذا تم تعيينها تتجاوز LabelAttribute. يجب تعيين إما LabelAttribute أو LabelExpression قبل العرض وإلا يتم رمي InvalidOperationException."
+description: "خاصية SimpleLabeling. توفر طريقة لتخصيص وتنسيق نص الوسم. إذا تم تعيينه يتجاوز LabelAttribute. يجب تعيين إما LabelAttribute أو LabelExpression قبل العرض، وإلا يُرمى InvalidOperationException."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-توفر طريقة لتخصيص وتنسيق نص التسمية. إذا تم تعيينها، تتجاوز [`LabelAttribute`](../labelattribute/). يجب تعيين إما [`LabelAttribute`](../labelattribute/) أو `LabelExpression` قبل العرض؛ يتم رمي InvalidOperationException وإلا.
+توفر طريقة لتخصيص وتنسيق نص الوسم. إذا تم تعيينه، يتجاوز [`LabelAttribute`](../labelattribute/). يجب تعيين إما [`LabelAttribute`](../labelattribute/) أو `LabelExpression` قبل العرض؛ وإلا يُرمى InvalidOperationException.
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }

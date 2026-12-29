@@ -1,7 +1,7 @@
 ---
 title: "ICurve.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ICurve. تحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
+description: "طريقة ICurve. يحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geometries/icurve/toeditable/
@@ -16,7 +16,7 @@ public Curve ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 

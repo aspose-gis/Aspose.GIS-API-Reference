@@ -1,14 +1,14 @@
 ---
 title: "الفئة DatabaseDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.DatabaseDriver. برنامج تشغيل لتنسيق يعتمد على قاعدة بيانات محددة"
+description: "الفئة Aspose.Gis.DatabaseDriver. مشغل لتنسيق يعتمد على قاعدة بيانات محددة"
 type: docs
 weight: 1410
 url: /ar/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
 
-محرك لتنسيق يعتمد على قاعدة بيانات محددة.
+برنامج تشغيل لتنسيق يعتمد على قاعدة بيانات محددة.
 
 ```csharp
 public abstract class DatabaseDriver : Driver

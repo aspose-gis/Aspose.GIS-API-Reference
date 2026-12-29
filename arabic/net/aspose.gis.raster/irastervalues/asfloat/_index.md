@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsFloat"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة عائمة"
+description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة عائمة."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.raster/irastervalues/asfloat/
 ---
 ## IRasterValues.AsFloat method
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة `float`.
+يحول بيانات الشريط المحددة إلى قيمة `float`.
 
 ```csharp
 public float AsFloat(int bandIndex = 0)

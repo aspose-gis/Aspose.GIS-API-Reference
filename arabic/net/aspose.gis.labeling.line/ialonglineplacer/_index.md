@@ -1,7 +1,7 @@
 ---
-title: "واجهة IAlongLinePlacer"
+title: "الواجهة IAlongLinePlacer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.Line.IAlongLinePlacer واجهة."
+description: "الواجهة Aspose.Gis.Labeling.Line.IAlongLinePlacer."
 type: docs
 weight: 3300
 url: /ar/net/aspose.gis.labeling.line/ialonglineplacer/

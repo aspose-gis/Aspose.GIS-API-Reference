@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/vectormaplayer/featuressequence/
 ---
 ## VectorMapLayer.FeaturesSequence property
 
-تسلسل الميزات الممثل بواسطة هذا `VectorMapLayer`.
+تسلسل الميزات الممثَّل بواسطة هذا `VectorMapLayer`.
 
 ```csharp
 public FeaturesSequence FeaturesSequence { get; }

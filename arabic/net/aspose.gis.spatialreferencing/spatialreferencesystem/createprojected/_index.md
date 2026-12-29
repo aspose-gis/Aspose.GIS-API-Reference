@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.CreateProjected"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystem. أنشئ SRS مسقَّط من معلمات مخصصة"
+description: "طريقة SpatialReferenceSystem. إنشاء SRS مسقطة من معلمات مخصصة"
 type: docs
 weight: 380
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-إنشاء نظام إسناد إسقاطي من معلمات مخصصة.
+إنشاء SRS مسقطة من معلمات مخصصة.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(
@@ -17,18 +17,18 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلمات | ProjectedSpatialReferenceSystemParameters | المعلمات لإنشاء منها. |
-| معرّف | معرّف | المعرّف الذي سيُرفق بـ SRS. إرفاق معرّف لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان اتساق المعرف ومعلمات SRS. |
+| معلمات | ProjectedSpatialReferenceSystemParameters | معلمات لإنشاء منها. |
+| معرف | معرف | Identifier، الذي سيتم إرفاقه بـ SRS. إرفاق Identifier لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان توافق Identifier ومعلمات SRS. |
 
 ### قيمة الإرجاع
 
-نظام إسناد مكاني مسقط جديد.
+نظام إحداثيات مسقطة جديد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | نظام الإسناد المكاني الأساسي في المعلمات هو `null`. طريقة الإسقاط في المعلمات هي `null`. |
+| InvalidOperationException | نظام الإحداثيات الأساسي في المعلمات هو `null`. طريقة الإسقاط في المعلمات هي `null`. |
 
 ### انظر أيضًا
 

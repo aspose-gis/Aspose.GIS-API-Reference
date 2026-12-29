@@ -1,7 +1,7 @@
 ---
 title: "IRasterCellSize.ScaleX"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IRasterCellSize. يحصل على xcomponent لعرض الخلية أو البكسل xscale"
+description: "خاصية IRasterCellSize. تحصل على المكوّن x للخلية أو عرض البكسل xscale"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.raster/irastercellsize/scalex/

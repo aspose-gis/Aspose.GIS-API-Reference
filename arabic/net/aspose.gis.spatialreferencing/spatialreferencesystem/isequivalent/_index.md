@@ -20,7 +20,7 @@ public virtual bool IsEquivalent(SpatialReferenceSystem other)
 
 ### قيمة الإرجاع
 
-قيمة من نوع bool، تشير إلى ما إذا كان هذا SRS مكافئًا لـ SRS آخر.
+قيمة من نوع bool، تُشير إلى ما إذا كان هذا SRS مكافئًا لـ SRS آخر.
 
 ### انظر أيضًا
 
@@ -32,7 +32,7 @@ public virtual bool IsEquivalent(SpatialReferenceSystem other)
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-يحدد ما إذا كان نظاما إحداثيين (SRS) متكافئين. نفس إحداثيات نظام إحداثيات متكافئ تتطابق مع نفس الموقع على الأرض. يمكن أن تكون بعض معلمات نظام الإحداثيات المتكافئ مختلفة، على سبيل المثال [`Name`](../../identifiableobject/name/).
+يحدد ما إذا كان SRSان مكافئين. نفس إحداثيات SRS المكافئ تتطابق مع نفس الموقع على الأرض. بعض معلمات SRS المكافئ يمكن أن تكون مختلفة، على سبيل المثال [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
@@ -45,7 +45,7 @@ public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSys
 
 ### قيمة الإرجاع
 
-قيمة من نوع bool، تشير إلى ما إذا كان نظاما إحداثيين (SRS) متكافئين.
+قيمة bool، تشير إلى ما إذا كان SRSان مكافئين.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "Ensure.MultiplesTo"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Ensure طريقة."
+description: "طريقة Ensure."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.common/ensure/multiplesto/

@@ -1,7 +1,7 @@
 ---
-title: "الفئة CallbackEnumerableT"
+title: "فئة CallbackEnumerableT"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Collections.CallbackEnumerable1T."
+description: "Aspose.Gis.Common.Collections.CallbackEnumerable1T فئة."
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.common.collections/callbackenumerable-1/

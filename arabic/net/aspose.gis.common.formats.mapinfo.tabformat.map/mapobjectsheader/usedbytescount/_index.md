@@ -1,5 +1,5 @@
 ---
-title: "MapObjectsHeader.UsedBytesCount"
+title: "MapObjectsHeader.عدد_البايتات_المستخدمة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "MapObjectsHeader خاصية."
 type: docs

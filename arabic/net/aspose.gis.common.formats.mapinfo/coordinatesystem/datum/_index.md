@@ -1,7 +1,7 @@
 ---
 title: "CoordinateSystem.Datum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CoordinateSystem خاصية."
+description: "خاصية CoordinateSystem."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common.formats.mapinfo/coordinatesystem/datum/

@@ -1,7 +1,7 @@
 ---
-title: "MapReader.GetEnumerator"
+title: "MapReader.الحصول_على_المُعدِّد"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapReader طريقة."
+description: "طريقة MapReader."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/getenumerator/

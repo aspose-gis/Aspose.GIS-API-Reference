@@ -1,7 +1,7 @@
 ---
-title: "الفئة MatrixDictionaryTData"
+title: "فئة MatrixDictionaryTData"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Collections.MatrixDictionary1TData."
+description: "Aspose.Gis.Common.Collections.MatrixDictionary1TData فئة."
 type: docs
 weight: 180
 url: /ar/net/aspose.gis.common.collections/matrixdictionary-1/

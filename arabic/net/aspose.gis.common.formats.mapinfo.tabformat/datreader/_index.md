@@ -1,7 +1,7 @@
 ---
 title: "الفئة DatReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.TabFormat.DatReader."
+description: "Aspose.Gis.Common.Formats.MapInfo.TabFormat.DatReader فئة."
 type: docs
 weight: 850
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat/datreader/

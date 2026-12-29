@@ -16,7 +16,7 @@ public override bool IsEmpty { get; }
 
 ### Property Value
 
-`true` إذا كان هذا الكائن فارغًا؛ وإلا `false`.
+`true` إذا كانت هذه الحالة فارغة؛ وإلا `false`.
 
 ### انظر أيضًا
 

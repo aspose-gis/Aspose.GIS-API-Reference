@@ -1,14 +1,14 @@
 ---
 title: "الواجهة ICurvePolygon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.ICurvePolygon. سطح مستوٍ يُعرّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية"
+description: "Aspose.Gis.Geometries.ICurvePolygon واجهة. سطح مستوي يُعرّف بـ 1 حد خارجي و0 أو أكثر من الحدود الداخلية"
 type: docs
 weight: 2770
 url: /ar/net/aspose.gis.geometries/icurvepolygon/
 ---
 ## ICurvePolygon interface
 
-سطح مستوي، يُعرّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية.
+سطح مستوي، يُعرَّف بحد خارجي واحد و0 أو أكثر من الحدود الداخلية.
 
 ```csharp
 public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface

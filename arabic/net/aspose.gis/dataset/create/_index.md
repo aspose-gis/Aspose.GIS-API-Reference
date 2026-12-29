@@ -1,7 +1,7 @@
 ---
 title: "Dataset.Create"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Dataset. ينشئ مجموعة بيانات"
+description: "طريقة Dataset. تنشئ مجموعة بيانات"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/dataset/create/
@@ -16,22 +16,22 @@ public static Dataset Create(string path, FileDriver driver)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار مجموعة البيانات. |
-| المحرك | FileDriver | Driver للاستخدام. |
+| المسار | String | المسار إلى مجموعة البيانات. |
+| محرك | FileDriver | المحرك للاستخدام. |
 
 ### قيمة الإرجاع
 
-كائن من [`Dataset`](../).
+مثال من [`Dataset`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | Driver لا يمكنه فتح مجموعات البيانات. |
+| NotSupportedException | المحرك لا يمكنه فتح مجموعات البيانات. |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا
@@ -53,22 +53,22 @@ public static Dataset Create(AbstractPath path, FileDriver driver)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| المحرك | FileDriver | Driver للاستخدام. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| محرك | FileDriver | المحرك للاستخدام. |
 
 ### قيمة الإرجاع
 
-كائن من [`Dataset`](../).
+مثال من [`Dataset`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | Driver لا يمكنه فتح مجموعات البيانات. |
+| NotSupportedException | المحرك لا يمكنه فتح مجموعات البيانات. |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا
@@ -91,23 +91,23 @@ public static Dataset Create(string path, FileDriver driver, DriverOptions optio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار مجموعة البيانات. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى مجموعة البيانات. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`Dataset`](../).
+مثال من [`Dataset`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | Driver لا يمكنه فتح مجموعات البيانات. |
+| NotSupportedException | المحرك لا يمكنه فتح مجموعات البيانات. |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا
@@ -130,23 +130,23 @@ public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`Dataset`](../).
+مثال من [`Dataset`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | Driver لا يمكنه فتح مجموعات البيانات. |
+| NotSupportedException | المحرك لا يمكنه فتح مجموعات البيانات. |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا

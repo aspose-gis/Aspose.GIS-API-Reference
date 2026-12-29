@@ -1,14 +1,14 @@
 ---
-title: "الفئة NullVectorSymbolizer"
+title: "فئة NullVectorSymbolizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer فئة. لا يرسم NullSymbolizer شيئاً ويتخطى فعلياً رسم الشكل الهندسي الذي يُطبّق عليه"
+description: "فئة Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer. لا يرسم NullSymbolizer شيئًا ويتخطى فعليًا رسم الهندسة التي يُطبق عليها"
 type: docs
 weight: 4340
 url: /ar/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ---
 ## NullVectorSymbolizer class
 
-يقوم الـ `NullSymbolizer` بعدم رسم أي شيء ويتخطى فعليًا عرض الهندسة التي يُطبق عليها.
+يقوم `NullSymbolizer` بعدم رسم أي شيء ويتخطى فعليًا عرض الشكل الهندسي الذي يُطبق عليه.
 
 ```csharp
 public class NullVectorSymbolizer : VectorSymbolizer
@@ -18,7 +18,7 @@ public class NullVectorSymbolizer : VectorSymbolizer
 
 | الاسم | الوصف |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | يحصل على مثيل من `NullSymbolizer`. |
+| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | يحصل على نسخة من `NullSymbolizer`. |
 
 ### انظر أيضًا
 

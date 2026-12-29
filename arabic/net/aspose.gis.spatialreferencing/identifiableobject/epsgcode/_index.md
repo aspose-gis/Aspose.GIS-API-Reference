@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/identifiableobject/epsgcode/
 ---
 ## IdentifiableObject.EpsgCode property
 
-إذا كان معرف هذا الكائن هو معرف EPSG - أعد رمزه. وإلا - أعد -1.
+إذا كان معرف هذا الكائن هو معرف EPSG - أرجع رمزه. وإلا - أرجع -1.
 
 ```csharp
 public int EpsgCode { get; }

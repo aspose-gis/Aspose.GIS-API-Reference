@@ -1,14 +1,14 @@
 ---
 title: "تعداد GeocentricAxisesOrder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder تعداد. يمثل ترتيب المحاور في نظام الإحداثيات الجيوسنترية (SRS)"
+description: "تعداد Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder. يمثل ترتيب المحاور في نظام الإحداثيات الجيوسنترية."
 type: docs
 weight: 4530
 url: /ar/net/aspose.gis.spatialreferencing/geocentricaxisesorder/
 ---
 ## GeocentricAxisesOrder enumeration
 
-يمثل ترتيب المحاور في نظام الإحداثيات المرجعية الجيوسنترية.
+يمثل ترتيب المحاور في نظام الإحداثيات المرجعي الجيوسنترى.
 
 ```csharp
 public enum GeocentricAxisesOrder
@@ -18,7 +18,7 @@ public enum GeocentricAxisesOrder
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Invalid | `-1` | نظام الإحداثيات الجيوسنترية (SRS) غير صالح ولا يمكن تحديد ترتيب المحاور. |
+| Invalid | `-1` | نظام الإحداثيات الجيوسنترية غير صالح ولا يمكن تحديد ترتيب المحاور. |
 | XYZ | `0` | الترتيب هو X, Y, Z. |
 | XZY | `1` | الترتيب هو X, Z, Y. |
 | YXZ | `2` | الترتيب هو Y, X, Z. |

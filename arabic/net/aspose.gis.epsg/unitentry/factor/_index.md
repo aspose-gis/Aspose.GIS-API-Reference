@@ -1,7 +1,7 @@
 ---
 title: "UnitEntry.Factor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية UnitEntry."
+description: "UnitEntry الخاصية."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.epsg/unitentry/factor/

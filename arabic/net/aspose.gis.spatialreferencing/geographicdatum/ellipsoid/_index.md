@@ -1,14 +1,14 @@
 ---
 title: "GeographicDatum.Ellipsoid"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeographicDatum. Ellipsoid المستخدم في هذه النقطة المرجعية لتقريب الأرض"
+description: "خاصية GeographicDatum. الشكل البيضاوي المستخدم في هذا النظام لتقريب شكل الأرض"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.spatialreferencing/geographicdatum/ellipsoid/
 ---
 ## GeographicDatum.Ellipsoid property
 
-الشكل البيضاوي، المستخدم في هذا المرجع لتقريب شكل الأرض.
+القطع الناقص، يُستخدم في هذه النقطة لتقريب شكل الأرض.
 
 ```csharp
 public Ellipsoid Ellipsoid { get; }

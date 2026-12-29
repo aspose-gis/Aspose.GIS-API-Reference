@@ -1,7 +1,7 @@
 ---
 title: "MidReader.Dispose"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MidReader."
+description: "MidReader طريقة."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/dispose/

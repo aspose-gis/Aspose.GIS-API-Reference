@@ -18,17 +18,17 @@ public class RasterCellSize : IRasterCellSize
 
 | الاسم | الوصف |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | أنشئ مثيلًا من `RasterCellSize`. |
+| [RasterCellSize](rastercellsize/)() | إنشاء مثال من `RasterCellSize`. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | احسب ارتفاع البكسل. |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | يسترجع أو يضبط المكوّن x لعرض البكسل (مقياس x). |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | يسترجع أو يعيّن المكوّن y لارتفاع البكسل (y‑scale)، عادةً سالب. |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | يسترجع أو يعيّن المكوّن x لارتفاع البكسل (x‑skew). |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | يسترجع أو يعيّن المكوّن y لعرض البكسل (y‑skew). |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | يحصل أو يعيّن المكوّن x لعرض البكسل (مقياس x). |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | يحصل أو يعيّن المكوّن y لارتفاع البكسل (مقياس y)، عادةً سالب. |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | يحصل أو يعيّن المكوّن x لارتفاع البكسل (انحراف x). |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | يحصل أو يعيّن المكوّن y لعرض البكسل (انحراف y). |
 | [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | احسب عرض البكسل. |
 
 ## الطرق

@@ -1,7 +1,7 @@
 ---
 title: "MapGeneratorOptions.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MapGeneratorOptions. عرض عدد أعمدة الخريطة"
+description: "MapGeneratorOptions خاصية. عرض عدد أعمدة الخريطة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/

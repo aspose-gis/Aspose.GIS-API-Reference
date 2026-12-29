@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering.symbolizers/markerline/interval/
 ---
 ## MarkerLine.Interval property
 
-يحدد الفاصل بين العلامات على طول الخط.
+يحدد الفاصل الزمني بين العلامات على طول الخط.
 
 ```csharp
 public Measurement Interval { get; set; }

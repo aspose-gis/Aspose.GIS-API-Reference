@@ -1,14 +1,14 @@
 ---
 title: "AttributesConverterActions.Exclude"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية AttributesConverterActions. تعيين true لاستبعاد السمة من طبقة الوجهة. القيمة الأولية هي false"
+description: "خاصية AttributesConverterActions. تعيين true لاستبعاد السمة من الطبقة الوجهة. القيمة الأولية هي false"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-يضبط `true` لاستبعاد الخاصية من طبقة الوجهة. القيمة الأولية هي `false`.
+يضبط `true` لاستبعاد السمة من الطبقة الوجهة. القيمة الأولية هي `false`.
 
 ```csharp
 public bool Exclude { get; set; }

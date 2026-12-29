@@ -1,14 +1,14 @@
 ---
 title: "VectorLayerExtention.AddFeatures"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayerExtention. إضافة ميزات باستخدام قائمة عامة"
+description: "طريقة VectorLayerExtention. إضافة الميزات باستخدام قائمة عامة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools.extensions/vectorlayerextention/addfeatures/
 ---
 ## AddFeatures&lt;T&gt;(this VectorLayer, List&lt;T&gt;) {#addfeatures_1}
 
-إضافة ميزات باستخدام قائمة عامة.
+إضافة العناصر باستخدام قائمة عامة.
 
 ```csharp
 public static void AddFeatures<T>(this VectorLayer layer, List<T> featuresData)
@@ -18,7 +18,7 @@ public static void AddFeatures<T>(this VectorLayer layer, List<T> featuresData)
 | معامل | الوصف |
 | --- | --- |
 | T | النوع العام. |
-| الطبقة | الطبقة لإضافتها. |
+| layer | الطبقة للإضافة. |
 | featuresData | بيانات الإدخال. |
 
 ### انظر أيضًا
@@ -32,7 +32,7 @@ public static void AddFeatures<T>(this VectorLayer layer, List<T> featuresData)
 
 ## AddFeatures(this VectorLayer, IEnumerable&lt;IGeometry&gt;) {#addfeatures}
 
-إضافة ميزات باستخدام قائمة عامة.
+إضافة العناصر باستخدام قائمة عامة.
 
 ```csharp
 public static void AddFeatures(this VectorLayer layer, IEnumerable<IGeometry> geometries)
@@ -40,8 +40,8 @@ public static void AddFeatures(this VectorLayer layer, IEnumerable<IGeometry> ge
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | الطبقة لإضافتها. |
-| الهياكل الهندسية | IEnumerable`1 | الهياكل الهندسية للإدخال. |
+| layer | VectorLayer | الطبقة للإضافة. |
+| geometries | IEnumerable`1 | هياكل الإدخال. |
 
 ### انظر أيضًا
 

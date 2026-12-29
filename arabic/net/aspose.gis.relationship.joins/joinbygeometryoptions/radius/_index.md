@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.relationship.joins/joinbygeometryoptions/radius/
 ---
 ## JoinByGeometryOptions.Radius property
 
-يحدد نصف قطر للبحث عن الهندسة المرتبطة.
+يحدد نصف قطر للبحث عن الهندسة المدمجة.
 
 ```csharp
 public double Radius { get; set; }

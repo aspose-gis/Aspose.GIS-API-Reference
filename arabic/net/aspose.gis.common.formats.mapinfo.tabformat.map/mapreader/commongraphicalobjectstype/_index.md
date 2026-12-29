@@ -1,5 +1,5 @@
 ---
-title: "MapReader.CommonGraphicalObjectsType"
+title: "MapReader.نوع_الكائنات_الرسومية_الشائعة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "خاصية MapReader."
 type: docs

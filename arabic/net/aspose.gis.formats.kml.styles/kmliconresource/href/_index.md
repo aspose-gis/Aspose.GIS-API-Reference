@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.kml.styles/kmliconresource/href/
 ---
 ## KmlIconResource.Href property
 
-تحدد موقع المورد كعنوان URL. القيمة الافتراضية هي `null` تعني عدم وجود href.
+تحدد موقع المورد كعنوان URL. القيمة الافتراضية هي `null` تعني أن href غير موجود.
 
 ```csharp
 public string Href { get; set; }

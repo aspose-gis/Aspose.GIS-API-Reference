@@ -1,14 +1,14 @@
 ---
 title: "Geometry.Null"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Geometry. تحصّل على مثيل من هندسة فارغة"
+description: "خاصية Geometry. تحصل على نسخة من هندسة فارغة."
 type: docs
 weight: 460
 url: /ar/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
 
-يحصل على مثيل من الشكل الهندسي الفارغ (null).
+يحصل على نسخة من null geometry.
 
 ```csharp
 public static IGeometry Null { get; }

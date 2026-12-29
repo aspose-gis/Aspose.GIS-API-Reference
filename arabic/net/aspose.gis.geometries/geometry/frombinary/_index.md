@@ -1,14 +1,14 @@
 ---
 title: "Geometry.FromBinary"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تنشئ شكلًا هندسيًا من تمثيله الثنائي المعروف"
+description: "طريقة Geometry. تنشئ Geometry من تمثيله WellKnown Binary."
 type: docs
 weight: 470
 url: /ar/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-ينشئ شكلًا هندسيًا من تمثيله الثنائي المعروف (Well-Known Binary).
+ينشئ هندسة من تمثيلها الثنائي المعروف (Well-Known Binary).
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -20,15 +20,15 @@ public static IGeometry FromBinary(byte[] wkb)
 
 ### قيمة الإرجاع
 
-شكل هندسي ممثل بالمعطى.
+هندسة ممثلة بالمعطى.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المعطى فارغ. |
-| NotSupportedException | المعطى يمثل شكلاً هندسيًا من نوع غير مدعوم. |
-| FormatException | المعامل غير صالح كـ Well-Known Binary. |
+| NotSupportedException | المعطى يمثل هندسة من نوع غير مدعوم. |
+| FormatException | المعامل غير صالح Well-Known Binary. |
 
 ### انظر أيضًا
 
@@ -41,7 +41,7 @@ public static IGeometry FromBinary(byte[] wkb)
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-ينشئ شكلًا هندسيًا من تمثيله الثنائي المعروف (Well-Known Binary).
+ينشئ هندسة من تمثيلها الثنائي المعروف (Well-Known Binary).
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
@@ -50,23 +50,23 @@ public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialRef
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | wkb | Byte[] | تمثيل Well-Known Binary لشكل هندسي. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية لتعيينه إلى الشكل الهندسي. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني سيتم تعيينه إلى الـ Geometry. |
 
 ### قيمة الإرجاع
 
-شكل هندسي ممثل بالمعطى.
+هندسة ممثلة بالمعطى.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المعطى فارغ. |
-| NotSupportedException | المعطى يمثل شكلاً هندسيًا من نوع غير مدعوم. |
-| FormatException | المعامل غير صالح كـ Well-Known Binary. |
+| NotSupportedException | المعطى يمثل هندسة من نوع غير مدعوم. |
+| FormatException | المعامل غير صالح Well-Known Binary. |
 
 ## ملاحظات
 
-إذا كان هناك بايتات إضافية بعد الشكل الهندسي، يتم رمي استثناء FormatException.
+إذا كان هناك بايتات إضافية بعد الـ Geometry يتم إلقاء استثناء FormatException.
 
 ### انظر أيضًا
 

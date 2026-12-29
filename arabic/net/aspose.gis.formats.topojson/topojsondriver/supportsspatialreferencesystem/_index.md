@@ -1,14 +1,14 @@
 ---
 title: "TopoJsonDriver.SupportsSpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة TopoJsonDriver. تحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق"
+description: "طريقة TopoJsonDriver. تحدد ما إذا كان نظام الإشارة المكانية المحدد مدعومًا من قبل السائق"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.formats.topojson/topojsondriver/supportsspatialreferencesystem/
 ---
 ## TopoJsonDriver.SupportsSpatialReferenceSystem method
 
-يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل البرنامج تشغيل.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,7 +16,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
@@ -24,7 +24,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 ## ملاحظات
 
-بالنسبة إلى TopoJSON، نظام الإحداثيات المكانية الوحيد المدعوم هو 'null'، لأنه لا توجد طريقة لتخزين معلومات نظام الإحداثيات المكانية في ملف TopoJSON ولا تحدد مواصفة TopoJSON ما هو نظام الإحداثيات المكانية للأشكال الهندسية في ملف TopoJSON.
+بالنسبة إلى TopoJSON، نظام الإشارة المكانية المدعوم الوحيد هو 'null'، لأنه لا توجد طريقة لتخزين معلومات نظام الإشارة المكانية في ملف TopoJSON ولا تحدد مواصفة TopoJSON ما هو نظام الإشارة المكانية للأشكال الهندسية في ملف TopoJSON.
 
 ### انظر أيضًا
 

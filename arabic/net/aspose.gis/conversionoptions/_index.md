@@ -1,7 +1,7 @@
 ---
 title: "الفئة ConversionOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.ConversionOptions. خيارات لتحويل البيانات بين الصيغ"
+description: "Aspose.Gis.ConversionOptions فئة. خيارات تحويل البيانات بين الصيغ."
 type: docs
 weight: 1400
 url: /ar/net/aspose.gis/conversionoptions/
@@ -25,9 +25,9 @@ public class ConversionOptions
 | الاسم | الوصف |
 | --- | --- |
 | [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | محول مخصص للسمات. يسمح لنا بإعادة تسمية أو استبعاد سمات الوجهة. إذا لم يكن `null`، يتم استدعاؤه لكل سمة في طبقة المصدر ومن المتوقع أن يغيّرها إذا لزم الأمر. |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | خيارات خاصة بالمحرك للطبقة الوجهة. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | نظام الإشارة المكانية لتعيينه إلى الطبقة الوجهة. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | خيارات خاصة بالمحرك للطبقة المصدر. |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | خيارات خاصة بالمشغل للطبقة الوجهة. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | نظام الإحداثيات المكانية لتعيينه إلى الطبقة الوجهة. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | خيارات خاصة بالمشغل للطبقة المصدر. |
 
 ### انظر أيضًا
 

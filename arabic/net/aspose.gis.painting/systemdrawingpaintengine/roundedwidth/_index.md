@@ -1,7 +1,7 @@
 ---
 title: "SystemDrawingPaintEngine.RoundedWidth"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SystemDrawingPaintEngine."
+description: "SystemDrawingPaintEngine خاصية."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.painting/systemdrawingpaintengine/roundedwidth/

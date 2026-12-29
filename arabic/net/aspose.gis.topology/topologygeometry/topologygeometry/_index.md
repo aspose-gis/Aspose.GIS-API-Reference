@@ -1,7 +1,7 @@
 ---
 title: "TopologyGeometry.TopologyGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "TopologyGeometry منشئ. المنشئ الافتراضي"
+description: "منشئ TopologyGeometry. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.topology/topologygeometry/topologygeometry/

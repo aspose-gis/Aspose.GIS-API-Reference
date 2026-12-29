@@ -1,7 +1,7 @@
 ---
 title: "WktWriter.WktWriter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ WktWriter."
+description: "WktWriter منشئ."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.wkt/wktwriter/wktwriter/

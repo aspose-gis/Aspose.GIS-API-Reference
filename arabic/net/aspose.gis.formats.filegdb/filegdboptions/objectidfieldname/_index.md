@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.formats.filegdb/filegdboptions/objectidfieldname/
 public string ObjectIdFieldName { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -22,7 +22,7 @@ public string ObjectIdFieldName { get; set; }
 
 ## ملاحظات
 
-هذا خيار إنشاء ولا يؤثر على القراءة والتحرير. يحدد اسم حقل معرف الكائن (العمود). القيمة الافتراضية هي "OBJECTID". إذا كان أي سمة في [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) لها اسم يساوي قيمة هذه الخاصية، فسيتم إعادة تسمية تلك السمة.
+هذا خيار إنشاء ولا يؤثر على القراءة والتحرير. يحدد اسم حقل معرف الكائن (العمود). القيمة الافتراضية هي \"OBJECTID\". إذا كان أي سمة في [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) لها اسم يساوي قيمة هذه الخاصية، فسيتم إعادة تسمية تلك السمة.
 
 ### انظر أيضًا
 

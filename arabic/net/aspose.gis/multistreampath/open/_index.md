@@ -1,14 +1,14 @@
 ---
 title: "MultiStreamPath.Open"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiStreamPath. تُجرد مجموعة من صيغ الملفات المتعددة المفتوحة كمسار للوصول إلى البيانات."
+description: "طريقة MultiStreamPath. تجريد مجموعة من صيغ الملفات المتعددة المفتوحة كمسار للوصول إلى البيانات"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/multistreampath/open/
 ---
 ## MultiStreamPath.Open method
 
-يُجرد مجموعة من صيغ الملفات المتعددة المفتوحة المتدفقة كمسار للوصول إلى البيانات.
+يُجرد مجموعة من صيغ الملفات المتعددة المفتوحة المتدفقة مسارًا للوصول إلى البيانات.
 
 ```csharp
 public override Stream Open(FileAccess access)
@@ -16,7 +16,7 @@ public override Stream Open(FileAccess access)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الوصول | FileAccess | يحدد مجموعة فرعية من العمليات التي يمكن تنفيذها على Stream. |
+| وصول | FileAccess | يحدد مجموعة فرعية من العمليات التي يمكن إجراؤها على Stream. |
 
 ### قيمة الإرجاع
 

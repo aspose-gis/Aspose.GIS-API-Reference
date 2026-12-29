@@ -1,7 +1,7 @@
 ---
 title: "LabelPosition.BoundingRectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LabelPosition خاصية."
+description: "خاصية LabelPosition."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.labeling/labelposition/boundingrectangle/

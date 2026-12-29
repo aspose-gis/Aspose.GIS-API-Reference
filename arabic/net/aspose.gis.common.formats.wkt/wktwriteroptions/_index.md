@@ -1,7 +1,7 @@
 ---
 title: "الفئة WktWriterOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Common.Formats.Wkt.WktWriterOptions."
+description: "Aspose.Gis.Common.Formats.Wkt.WktWriterOptions فئة."
 type: docs
 weight: 1100
 url: /ar/net/aspose.gis.common.formats.wkt/wktwriteroptions/

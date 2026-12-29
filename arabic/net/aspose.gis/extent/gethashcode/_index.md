@@ -1,7 +1,7 @@
 ---
 title: "Extent.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Extent طريقة. تعمل كدالة التجزئة الافتراضية."
+description: "طريقة Extent. تعمل كدالة التجزئة الافتراضية."
 type: docs
 weight: 140
 url: /ar/net/aspose.gis/extent/gethashcode/

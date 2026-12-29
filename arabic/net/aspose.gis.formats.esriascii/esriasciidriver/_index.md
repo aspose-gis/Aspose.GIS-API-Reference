@@ -1,14 +1,14 @@
 ---
 title: "الفئة EsriAsciiDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver. سائق لتنسيق Esri ASCII Grid"
+description: "الفئة Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver. برنامج تشغيل لشبكة Esri ASCII"
 type: docs
 weight: 1800
 url: /ar/net/aspose.gis.formats.esriascii/esriasciidriver/
 ---
 ## EsriAsciiDriver class
 
-محرك لشبكة Esri ASCII Grid.
+محرك لتنسيق Esri ASCII Grid.
 
 ```csharp
 public class EsriAsciiDriver : RasterDriver
@@ -18,7 +18,7 @@ public class EsriAsciiDriver : RasterDriver
 
 | الاسم | الوصف |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر. |
+| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر. |
 
 ## الطرق
 

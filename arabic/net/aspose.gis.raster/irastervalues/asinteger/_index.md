@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsInteger"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة عدد صحيح"
+description: "طريقة IRasterValues. يحول بيانات النطاق المحددة إلى قيمة int"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.raster/irastervalues/asinteger/
 ---
 ## IRasterValues.AsInteger method
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة `int`.
+يحول بيانات الشريط المحددة إلى قيمة `int`.
 
 ```csharp
 public int AsInteger(int bandIndex = 0)

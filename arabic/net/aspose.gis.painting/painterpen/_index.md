@@ -1,5 +1,5 @@
 ---
-title: "فئة PainterPen"
+title: "الفئة PainterPen"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.PainterPen فئة."
 type: docs

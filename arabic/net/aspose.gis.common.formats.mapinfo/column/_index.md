@@ -1,7 +1,7 @@
 ---
-title: "بنية Column"
+title: "الهيكل Column"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.Column بنية."
+description: "Aspose.Gis.Common.Formats.MapInfo.Column هيكل."
 type: docs
 weight: 520
 url: /ar/net/aspose.gis.common.formats.mapinfo/column/

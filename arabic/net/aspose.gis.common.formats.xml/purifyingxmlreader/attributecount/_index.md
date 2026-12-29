@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.AttributeCount"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PurifyingXmlReader."
+description: "PurifyingXmlReader خاصية."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/attributecount/

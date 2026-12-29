@@ -1,7 +1,7 @@
 ---
-title: "Enum KmlColorModes"
+title: "التعداد KmlColorModes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.Kml.Styles.KmlColorModes enum. يحدد وضع اللون لعنصر رسومي"
+description: "التعداد Aspose.Gis.Formats.Kml.Styles.KmlColorModes. يحدد وضع اللون لعنصر رسومي"
 type: docs
 weight: 2080
 url: /ar/net/aspose.gis.formats.kml.styles/kmlcolormodes/

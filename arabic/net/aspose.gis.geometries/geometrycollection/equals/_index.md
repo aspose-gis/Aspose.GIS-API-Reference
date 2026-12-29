@@ -1,7 +1,7 @@
 ---
 title: "GeometryCollection.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GeometryCollection method. تحدد ما إذا كان الكائن المحدد يساوي الكائن الحالي"
+description: "طريقة GeometryCollection. تحدد ما إذا كان الكائن المحدد مساويًا للكائن الحالي"
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.geometries/geometrycollection/equals/
@@ -20,7 +20,7 @@ public override bool Equals(object obj)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن المحدد يساوي الكائن الحالي؛ وإلا، خطأ.
+true إذا كان الكائن المحدد مساويًا للكائن الحالي؛ وإلا، false.
 
 ### انظر أيضًا
 
@@ -44,7 +44,7 @@ public bool Equals(IGeometryCollection other)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن الحالي يساوي المعامل *other*؛ وإلا، خطأ.
+true إذا كان الكائن الحالي مساويًا للمعامل *other*؛ وإلا، false.
 
 ### انظر أيضًا
 

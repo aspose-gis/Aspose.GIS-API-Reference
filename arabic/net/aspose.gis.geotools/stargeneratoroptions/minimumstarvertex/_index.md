@@ -1,14 +1,14 @@
 ---
 title: "StarGeneratorOptions.MinimumStarVertex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية StarGeneratorOptions. الحد الأدنى للنقطة الخارجية للجانب المُولد"
+description: "خاصية StarGeneratorOptions. الحد الأدنى للنقطة الخارجية للجانب المولد"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/
 ---
 ## StarGeneratorOptions.MinimumStarVertex property
 
-الحد الأدنى للركن الخارجي للجانب المُولد.
+الحد الأدنى للركن الخارجي للجانب المولد.
 
 ```csharp
 public int MinimumStarVertex { get; set; }

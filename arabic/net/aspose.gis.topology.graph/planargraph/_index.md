@@ -1,7 +1,7 @@
 ---
 title: "الفئة PlanarGraph"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Graph.PlanarGraph."
+description: "الفئة Aspose.Gis.Topology.Graph.PlanarGraph."
 type: docs
 weight: 4960
 url: /ar/net/aspose.gis.topology.graph/planargraph/

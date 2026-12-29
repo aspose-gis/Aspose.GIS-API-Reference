@@ -1,14 +1,14 @@
 ---
 title: "GeoJsonOptions.GeometryAsCollection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeoJsonOptions. التحكم في ترجمة الأشكال الهندسية نعم  تغليف الأشكال بـ نوع GeometryCollection"
+description: "خاصية GeoJsonOptions. التحكم في ترجمة الأشكال نعم  تغليف الأشكال بنوع GeometryCollection"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.formats.geojson/geojsonoptions/geometryascollection/
 ---
 ## GeoJsonOptions.GeometryAsCollection property
 
-التحكم في تحويل الأشكال الهندسية: نعم - تغليف الأشكال بـ نوع GeometryCollection
+يتحكم في ترجمة الأشكال الهندسية: نعم - تغليف الأشكال بنوع GeometryCollection
 
 ```csharp
 public bool GeometryAsCollection { get; set; }

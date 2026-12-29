@@ -1,7 +1,7 @@
 ---
 title: "EllipsoidProperties.FirstEccentricitySquared"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "EllipsoidProperties خاصية."
+description: "خاصية EllipsoidProperties."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.projections/ellipsoidproperties/firsteccentricitysquared/

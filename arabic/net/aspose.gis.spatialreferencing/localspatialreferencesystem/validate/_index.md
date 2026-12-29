@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/localspatialreferencesystem/validate/
 ---
 ## LocalSpatialReferenceSystem.Validate method
 
-حدد ما إذا كان هذا SRS صالحًا. راجع [`Validate`](../../spatialreferencesystem/validate/) للحصول على وصف الصلاحية.
+تحديد ما إذا كان هذا SRS صالحًا. راجع [`Validate`](../../spatialreferencesystem/validate/) للحصول على وصف الصلاحية.
 
 ```csharp
 public override bool Validate(out string errorMessage)

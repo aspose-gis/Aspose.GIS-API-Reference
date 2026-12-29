@@ -1,14 +1,14 @@
 ---
 title: "الفئة GeometryGenerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Symbolizers.GeometryGenerator. قم بتزيين رمز لتعديل هندسة المميزات قبل التصيير."
+description: "الفئة Aspose.Gis.Rendering.Symbolizers.GeometryGenerator. تزيين symbolizer لتعديل هندسة الميزة قبل العرض"
 type: docs
 weight: 4260
 url: /ar/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-تزيين مُرمّز لتعديل هندسة الميزة قبل العرض.
+تزيين مُرمّز لتعديل هندسة العنصر قبل العرض.
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
@@ -24,8 +24,8 @@ public class GeometryGenerator : VectorSymbolizer
 
 | الاسم | الوصف |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | يوفر طريقة لاستبدال هندسة الميزة بأخرى تم تعديلها لرمز. القيمة الافتراضية هي `null` (استخدم هندسة الميزة كما هي). |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | يحدد رمزًا لتطبيقه على الهندسة المعدلة. القيمة الافتراضية هي `NullVectorSymbolizer`. |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | يوفر طريقة لاستبدال هندسة الميزة بأخرى تم تعديلها لsymbolizer. القيمة الافتراضية هي `null` (استخدام هندسة الميزة كما هي). |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | يحدد symbolizer لتطبيقه على الهندسة المعدلة. القيمة الافتراضية هي `NullVectorSymbolizer`. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.HorizontalOffset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد الإزاحة الأفقية من موقع النقطة إلى نقطة تثبيت الشكل"
+description: "خاصية SimpleMarker. تحدد الإزاحة الأفقية من موقع نقطة إلى نقطة ارتكاز الشكل."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/horizontaloffset/

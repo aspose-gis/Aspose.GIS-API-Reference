@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.Lock"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeatureAttributeCollection. تقفل مجموعة السمات هذه لمنع التعديلات الإضافية"
+description: "طريقة FeatureAttributeCollection. تقفل مجموعة السمات هذه لمنع أي تعديلات أخرى"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis/featureattributecollection/lock/
 ---
 ## FeatureAttributeCollection.Lock method
 
-يقفل مجموعة الخصائص هذه لمنع المزيد من التعديلات.
+يقفل مجموعة السمات هذه لمنع التعديلات الإضافية.
 
 ```csharp
 public void Lock()

@@ -1,7 +1,7 @@
 ---
-title: "فئة SolidPainterBrush"
+title: "الفئة SolidPainterBrush"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.SolidPainterBrush فئة."
+description: "فئة Aspose.Gis.Painting.SolidPainterBrush."
 type: docs
 weight: 3610
 url: /ar/net/aspose.gis.painting/solidpainterbrush/

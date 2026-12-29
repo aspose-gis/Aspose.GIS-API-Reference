@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.AsInMemory"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. إنشاء نسخة طبقة بصيغة InMemory"
+description: "طريقة VectorLayer. إنشاء نسخة من الطبقة بتنسيق InMemory."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/vectorlayer/asinmemory/
 ---
 ## VectorLayer.AsInMemory method
 
-أنشئ نسخة من الطبقة بصيغة InMemory.
+إنشاء نسخة من الطبقة بتنسيق InMemory.
 
 ```csharp
 public VectorLayer AsInMemory()

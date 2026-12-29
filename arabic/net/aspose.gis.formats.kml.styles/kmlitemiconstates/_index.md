@@ -1,7 +1,7 @@
 ---
-title: "Enum KmlItemIconStates"
+title: "التعداد KmlItemIconStates"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates enum. يحدد الحالة الحالية لـ kmlNetworkLink أو kmlFolder"
+description: "التعداد Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates. يحدد الحالة الحالية لـ kmlNetworkLink أو kmlFolder"
 type: docs
 weight: 2150
 url: /ar/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
@@ -18,10 +18,10 @@ public enum KmlItemIconStates
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| None | `0` | غير معرف (لا شيء). |
-| Open | `1` | مجلد مفتوح. |
-| Closed | `2` | مجلد مغلق. |
-| Error | `3` | خطأ في الجلب. |
+| None | `0` | غير معرف (none). |
+| Open | `1` | فتح المجلد. |
+| Closed | `2` | المجلد مغلق. |
+| Error | `3` | خطأ في جلب البيانات. |
 | Fetching0 | `4` | حالة الجلب 0. |
 | Fetching1 | `5` | حالة الجلب 1. |
 | Fetching2 | `6` | حالة الجلب 2. |

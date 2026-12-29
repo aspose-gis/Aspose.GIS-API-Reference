@@ -1,7 +1,7 @@
 ---
 title: "تعداد AxisDirection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.SpatialReferencing.AxisDirection تعداد. يحدد اتجاه المحور الاتجاه الذي يشير إليه المحور"
+description: "التعداد Aspose.Gis.SpatialReferencing.AxisDirection. اتجاه المحور يحدد الاتجاه الذي يشير إليه المحور"
 type: docs
 weight: 4490
 url: /ar/net/aspose.gis.spatialreferencing/axisdirection/
@@ -25,7 +25,7 @@ public enum AxisDirection
 | West | `4` | المحور يشير إلى الغرب. |
 | Up | `5` | المحور يشير إلى الأعلى. |
 | Down | `6` | المحور يشير إلى الأسفل. |
-| Other | `7` | المحور يشير إلى اتجاه آخر. قد يكون هذا المحور 'X' في نظام الإحداثيات الجيوسنترية (SRS) (يشير إلى خط الزوال الأصلي). |
+| Other | `7` | المحور يشير إلى اتجاه آخر. قد يكون هذا المحور 'X' في نظام الإحداثيات الجيوسنترية (يشير إلى خط الزوال الأصلي). |
 
 ### انظر أيضًا
 

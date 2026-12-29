@@ -1,7 +1,7 @@
 ---
 title: "VectorLayer.FindIndex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. البحث عن فهرس ميزة وفقًا للشرط"
+description: "طريقة VectorLayer. البحث عن فهرس Feature وفقًا للشرط"
 type: docs
 weight: 140
 url: /ar/net/aspose.gis/vectorlayer/findindex/
@@ -16,17 +16,17 @@ public virtual int FindIndex(Func<Feature, bool> match)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| match | Func`2 | دالة شرط للبحث. |
+| مطابقة | Func`2 | دالة شرط للبحث. |
 
 ### قيمة الإرجاع
 
-الفهرس الصفري للظهور الأول لـ [`Feature`](../../feature/) الذي يطابق الشروط المحددة بواسطة *match*، إذا وجد؛ وإلا -1.
+الفهرس الصفري للظهور الأول لـ [`Feature`](../../feature/) الذي يطابق الشروط المحددة بواسطة *match*، إذا تم العثور عليه؛ وإلا، -1.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | إذا كانت الدالة الشرطية فارغة. |
+| ArgumentNullException | إذا كان الشرط null. |
 
 ### انظر أيضًا
 

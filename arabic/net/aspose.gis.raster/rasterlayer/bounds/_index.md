@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.Bounds"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterLayer. تحصل على حدود الراستر"
+description: "خاصية RasterLayer. يحصل على حدود الراستر"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.raster/rasterlayer/bounds/
 ---
 ## RasterLayer.Bounds property
 
-يسترجع حدود الراستر.
+يحصل على حدود الراستر.
 
 ```csharp
 public RasterRect Bounds { get; }

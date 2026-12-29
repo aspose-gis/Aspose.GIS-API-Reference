@@ -1,14 +1,14 @@
 ---
 title: "SimpleFill.VerticalOffset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleFill. تحدد الإزاحة العمودية من موقع المضلع إلى الشكل المرسوم"
+description: "SimpleFill خاصية. يحدد الإزاحة العمودية من موقع المضلع إلى الشكل المرسوم"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.rendering.symbolizers/simplefill/verticaloffset/
 ---
 ## SimpleFill.VerticalOffset property
 
-يحدد الإزاحة الرأسية من موقع مضلع إلى الشكل المُرسم.
+يحدد الإزاحة العمودية من موقع مضلع إلى الشكل المُرسم.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }

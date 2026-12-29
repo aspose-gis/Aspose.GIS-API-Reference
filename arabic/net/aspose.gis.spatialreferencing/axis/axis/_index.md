@@ -17,7 +17,7 @@ public Axis(string name, AxisDirection direction)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الاسم | String | اسم المحور. |
-| اتجاه | AxisDirection | اتجاه المحور. |
+| الاتجاه | AxisDirection | اتجاه المحور. |
 
 ### انظر أيضًا
 

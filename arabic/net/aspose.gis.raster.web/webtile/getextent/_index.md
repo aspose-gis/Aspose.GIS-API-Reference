@@ -1,7 +1,7 @@
 ---
 title: "WebTile.GetExtent"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة WebTile. تعرض امتدادًا مكانيًا لهذه الطبقة"
+description: "طريقة WebTile. تعرض النطاق المكاني لهذه الطبقة"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.raster.web/webtile/getextent/

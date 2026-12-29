@@ -1,5 +1,5 @@
 ---
-title: "فئة Ensure"
+title: "الفئة Ensure"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Common.Ensure."
 type: docs

@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.StrokeDashOffset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد المسافة من بداية الخط إلى بداية نمط الشرط"
+description: "خاصية SimpleMarker. تحدد المسافة من بداية الخط إلى بداية نمط الشرط المتقطع."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/

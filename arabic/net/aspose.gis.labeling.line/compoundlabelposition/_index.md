@@ -1,7 +1,7 @@
 ---
-title: "صنف CompoundLabelPosition"
+title: "الفئة CompoundLabelPosition"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.Line.CompoundLabelPosition فئة."
+description: "الفئة Aspose.Gis.Labeling.Line.CompoundLabelPosition."
 type: docs
 weight: 3280
 url: /ar/net/aspose.gis.labeling.line/compoundlabelposition/

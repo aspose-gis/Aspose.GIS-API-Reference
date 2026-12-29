@@ -1,7 +1,7 @@
 ---
 title: "Curve.EndPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Curve. تُرجع نسخة من نقطة النهاية للمنحنى"
+description: "Curve property. Returns a copy of the end point of the curve"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/curve/endpoint/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.geometries/curve/endpoint/
 public abstract IPoint EndPoint { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

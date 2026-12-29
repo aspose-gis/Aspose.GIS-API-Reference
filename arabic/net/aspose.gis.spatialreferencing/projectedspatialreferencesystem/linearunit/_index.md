@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.LinearUnit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedSpatialReferenceSystem. الوحدة المستخدمة للأبعاد الخطية في هذا SRS وللمعلمات الخطية لـ Projection"
+description: "ProjectedSpatialReferenceSystem property. الوحدة المستخدمة للأبعاد الخطية في هذا SRS وللمعلمات الخطية للـ Projection"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/
 ---
 ## ProjectedSpatialReferenceSystem.LinearUnit property
 
-الوحدة المستخدمة للأبعاد الخطية في هذا SRS وللمعلمات الخطية لـ [`Projection`](../projection/).
+الوحدة المستخدمة للأبعاد الخطية في هذا SRS وللمعلمات الخطية للـ [`Projection`](../projection/).
 
 ```csharp
 public abstract Unit LinearUnit { get; }

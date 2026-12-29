@@ -1,14 +1,14 @@
 ---
 title: "الفئة LayersMapBuilder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.GeoTools.LayersMap.LayersMapBuilder. تحتوي على طريقة لإنشاء الخرائط وجميع الدوال التي تعتمد عليها"
+description: "الفئة Aspose.Gis.GeoTools.LayersMap.LayersMapBuilder. تحتوي على طريقة لإنشاء الخرائط وجميع الدوال التي تعتمد عليها"
 type: docs
 weight: 2500
 url: /ar/net/aspose.gis.geotools.layersmap/layersmapbuilder/
 ---
 ## LayersMapBuilder class
 
-يحتوي على طريقة لإنشاء الخرائط وجميع الدوال التي تعتمد عليها.
+تحتوي على طريقة لإنشاء الخرائط وجميع الدوال التي تعتمد عليها.
 
 ```csharp
 public class LayersMapBuilder
@@ -24,7 +24,7 @@ public class LayersMapBuilder
 
 | الاسم | الوصف |
 | --- | --- |
-| static [CreateMap](../../aspose.gis.geotools.layersmap/layersmapbuilder/createmap/)(MapOptions) | ينشئ خريطة باستخدام الخيارات المقدمة ويحتوي على عرضها في System.IO.MemoryStream. |
+| static [CreateMap](../../aspose.gis.geotools.layersmap/layersmapbuilder/createmap/)(MapOptions) | ينشئ خريطة باستخدام الخيارات المقدمة ويحتوي على عملية العرض الخاصة بها في System.IO.MemoryStream. |
 
 ### انظر أيضًا
 

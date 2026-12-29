@@ -1,20 +1,20 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.XAxis"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedSpatialReferenceSystemParameters. المحور الذي يصف البعد الأفقي X. الافتراضي هو المحور المتجه شرقًا."
+description: "خاصية ProjectedSpatialReferenceSystemParameters. المحور الذي يصف البُعد الأفقي X. القيمة الافتراضية هي المحور المتجه نحو الشرق."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-المحور الذي يصف البُعد X (الأفقي). القيمة الافتراضية هي المحور المتجه شرقًا.
+المحور الذي يصف البعد X (الأفقي). الافتراضي هو المحور المتجه شرقًا.
 
 ```csharp
 public Axis XAxis { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

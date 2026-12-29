@@ -16,29 +16,29 @@ public bool Disjoint(IGeometry other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| آخر | IGeometry | هندسة. |
+| آخر | IGeometry | شكل. |
 
 ### قيمة الإرجاع
 
-`true` إذا كان هذا الشكل الهندسي "منفصل مكانيًا" عن شكل هندسي آخر. `false` غير ذلك.
+`true` إذا كانت هذه الهندسة "منفصلة مكانيًا" عن هندسة أخرى. `false` غير ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نظام إسناد مكاني موحد. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ## ملاحظات
 
-تختبر هذه الطريقة ما إذا كانت الأشكال الهندسية منفصلة وفقًا لمصفوفة تقاطع DE-9IM. أساسًا، تختبر أن شكلين هندسيين لا يملكان نقاطًا مشتركة. هذه الطريقة تعادل:
+هذه الطريقة تختبر ما إذا كانت الهندسات منفصلة وفقًا لمصفوفة تقاطع DE-9IM. أساسًا، تختبر أن هندستين لا تشتركان في أي نقاط. هذه الطريقة مكافئة لـ:
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
-انظر مواصفة OpenGIS Simple Features لمزيد من التفاصيل حول DE-9IM.
+راجع مواصفة OpenGIS Simple Features لمزيد من التفاصيل حول DE-9IM.
 
 ### انظر أيضًا
 

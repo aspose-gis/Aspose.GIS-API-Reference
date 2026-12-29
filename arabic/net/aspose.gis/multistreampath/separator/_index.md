@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/multistreampath/separator/
 ---
 ## MultiStreamPath.Separator property
 
-يحصل على حرف فاصل يُستخدم لفصل مستويات الدليل في سلسلة [`Location`](../location/).
+يحصل على حرف فاصل يُستخدم لفصل مستويات الدليل في سلسلة [`Location`](../location/)
 
 ```csharp
 public override char Separator { get; }

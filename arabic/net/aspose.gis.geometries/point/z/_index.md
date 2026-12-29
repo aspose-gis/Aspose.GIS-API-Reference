@@ -8,13 +8,13 @@ url: /ar/net/aspose.gis.geometries/point/z/
 ---
 ## Point.Z property
 
-يحصل أو يعيّن قيمة لإحداثي z.
+يحصل أو يعيّن قيمة لإحداثية z.
 
 ```csharp
 public double Z { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

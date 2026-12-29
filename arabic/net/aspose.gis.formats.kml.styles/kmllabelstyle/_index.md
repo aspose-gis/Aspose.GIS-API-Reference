@@ -24,9 +24,9 @@ public class KmlLabelStyle : KmlAbstractColorStyle
 
 | الاسم | الوصف |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | تحدد لون العنصر الرسومي. القيمة الافتراضية White. |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | تحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: normal. |
-| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | تحدد عامل مقياس يُطبق على التسمية. القيمة الافتراضية هي '1'. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | تحدد لون العنصر الرسومي. القيمة الافتراضية أبيض. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | تحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: عادي. |
+| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | تحدد عامل المقياس الذي يُطبق على التسمية. القيمة الافتراضية هي '1'. |
 
 ### انظر أيضًا
 

@@ -17,9 +17,9 @@ public void ImportSldFromString(string sld, SldImportOptions options = null)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | sld | String | Styled Layer Descriptor. |
-| options | SldImportOptions | خيارات الاستيراد. |
+| الخيارات | SldImportOptions | خيارات الاستيراد. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -29,7 +29,7 @@ public void ImportSldFromString(string sld, SldImportOptions options = null)
 
 ## ملاحظات
 
-هذه الطريقة تستبدل قيمة خاصية [`Symbolizer`](../symbolizer/).
+هذه الطريقة تستبدل قيمة الخاصية [`Symbolizer`](../symbolizer/).
 
 ### انظر أيضًا
 

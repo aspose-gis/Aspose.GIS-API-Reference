@@ -1,7 +1,7 @@
 ---
 title: "Dataset.CreateLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Dataset. ينشئ طبقة متجهة جديدة ويفتحها للإلحاق"
+description: "طريقة Dataset. تنشئ طبقة متجهة جديدة وتفتحها للإلحاق"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis/dataset/createlayer/
@@ -16,7 +16,7 @@ public virtual VectorLayer CreateLayer()
 
 ### قيمة الإرجاع
 
-تم فتح [`VectorLayer`](../../vectorlayer/) للكتابة.
+طبقة [`VectorLayer`](../../vectorlayer/) مفتوحة للكتابة.
 
 ### انظر أيضًا
 
@@ -37,11 +37,11 @@ public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSy
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني للطبقة الجديدة. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 ### قيمة الإرجاع
 
-تم فتح [`VectorLayer`](../../vectorlayer/) للكتابة.
+طبقة [`VectorLayer`](../../vectorlayer/) مفتوحة للكتابة.
 
 ### انظر أيضًا
 
@@ -64,18 +64,18 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| options | DriverOptions | خيارات الفتح. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني للطبقة الجديدة. |
+| الخيارات | DriverOptions | خيارات الفتح. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 ### قيمة الإرجاع
 
-تم فتح [`VectorLayer`](../../vectorlayer/) للكتابة.
+طبقة [`VectorLayer`](../../vectorlayer/) مفتوحة للكتابة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | إنشاء الطبقة غير مدعوم لهذه مجموعة البيانات. |
+| NotSupportedException | إنشاء الطبقة غير مدعوم لهذا الـ Dataset. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء الطبقة. |
 
@@ -102,17 +102,17 @@ public virtual VectorLayer CreateLayer(string name,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الاسم | String | اسم الطبقة. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني للطبقة الجديدة. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 ### قيمة الإرجاع
 
-تم فتح [`VectorLayer`](../../vectorlayer/) للكتابة.
+طبقة [`VectorLayer`](../../vectorlayer/) مفتوحة للكتابة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | إنشاء الطبقة غير مدعوم لهذه مجموعة البيانات. |
+| NotSupportedException | إنشاء الطبقة غير مدعوم لهذا الـ Dataset. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء الطبقة. |
 
@@ -138,18 +138,18 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الاسم | String | اسم الطبقة. |
-| options | DriverOptions | خيارات الفتح. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني للطبقة الجديدة. |
+| الخيارات | DriverOptions | خيارات الفتح. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية للطبقة الجديدة. |
 
 ### قيمة الإرجاع
 
-تم فتح [`VectorLayer`](../../vectorlayer/) للكتابة.
+طبقة [`VectorLayer`](../../vectorlayer/) مفتوحة للكتابة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | إنشاء الطبقة غير مدعوم لهذه مجموعة البيانات. |
+| NotSupportedException | إنشاء الطبقة غير مدعوم لهذا الـ Dataset. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 | [GisException](../../gisexception/) | خطأ أثناء إنشاء الطبقة. |
 

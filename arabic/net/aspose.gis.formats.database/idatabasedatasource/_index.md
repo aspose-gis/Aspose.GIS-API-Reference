@@ -1,7 +1,7 @@
 ---
-title: "واجهة IDatabaseDataSource"
+title: "الواجهة IDatabaseDataSource"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Formats.Database.IDatabaseDataSource. توفر القدرة على قراءة البيانات الجغرافية المكانية من قاعدة البيانات"
+description: "الواجهة Aspose.Gis.Formats.Database.IDatabaseDataSource. توفر القدرة على قراءة البيانات الجغرافية من قاعدة البيانات"
 type: docs
 weight: 1790
 url: /ar/net/aspose.gis.formats.database/idatabasedatasource/

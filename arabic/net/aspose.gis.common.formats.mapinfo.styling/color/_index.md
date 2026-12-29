@@ -1,7 +1,7 @@
 ---
-title: "بنية Color"
+title: "هيكل Color"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.Styling.Color بنية."
+description: "هيكل Aspose.Gis.Common.Formats.MapInfo.Styling.Color."
 type: docs
 weight: 820
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/color/

@@ -16,14 +16,14 @@ public void AddInteriorRing(ICurve ring)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| حلقة | ICurve | الحلقة التي ستُضاف. |
+| حلقة | ICurve | الحلقة المراد إضافتها. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل و[`SpatialReferenceSystem`](../spatialreferencesystem/) للمعامل كلاهما ليس `null` ولا يساويان بعضهما البعض. |
+| ArgumentNullException | المعامل هو `null`. |
+| ArgumentException | نظام الإحداثيات [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل و [`SpatialReferenceSystem`](../spatialreferencesystem/) للمعامل كلاهما ليسا `null` ولا يتساويان. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "BoundingRectangle.BoundingRectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BoundingRectangle منشئ. المنشئ الافتراضي"
+description: "BoundingRectangle منشئ. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common/boundingrectangle/boundingrectangle/

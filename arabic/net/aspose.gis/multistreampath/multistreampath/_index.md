@@ -16,8 +16,8 @@ public MultiStreamPath(string entryFileName, Dictionary<string, Stream> streamSe
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| entryFileName | String | الملف الرئيسي الذي يمثل تنسيقًا متعدد الملفات. |
-| streamSet | Dictionary`2 | المجموعة الكاملة لأسماء الملفات وتدفقاتها. |
+| entryFileName | String | الملف الرئيسي الذي يمثل صيغة متعددة الملفات. |
+| streamSet | Dictionary`2 | المجموعة الكاملة من أسماء الملفات وتدفقاتها. |
 
 ### انظر أيضًا
 

@@ -1,14 +1,14 @@
 ---
 title: "Projection.ParametersNames"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Projection. تحصل على مجموعة قابلة للتعداد من أسماء المعاملات المخصصة لهذا الإسقاط"
+description: "خاصية Projection. يحصل على مجموعة قابلة للتعداد من أسماء المعاملات المخصصة لهذا الإسقاط"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.spatialreferencing/projection/parametersnames/
 ---
 ## Projection.ParametersNames property
 
-يحصل على مجموعة قابلة للتعداد لأسماء المعلمات المخصصة لهذا الإسقاط
+يحصل على مجموعة قابلة للتعداد من أسماء المعلمات المُعطاة لهذا الإسقاط
 
 ```csharp
 public IList<string> ParametersNames { get; }

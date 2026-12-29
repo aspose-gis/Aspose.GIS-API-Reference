@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.Item"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IRasterValues. تحصل على قيمة النطاق كنوع مزدوج"
+description: "خاصية IRasterValues. يحصل على قيمة النطاق كنوع double"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-يسترجع قيمة النطاق كنوع `double`.
+يحصل على قيمة الشريط كنوع `double`.
 
 ```csharp
 public double this[int bandIndex] { get; }

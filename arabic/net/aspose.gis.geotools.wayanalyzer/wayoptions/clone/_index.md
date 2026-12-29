@@ -1,7 +1,7 @@
 ---
 title: "WayOptions.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة WayOptions. استنساخ كائن إلى آخر"
+description: "طريقة WayOptions. استنساخ الكائن إلى آخر"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.geotools.wayanalyzer/wayoptions/clone/

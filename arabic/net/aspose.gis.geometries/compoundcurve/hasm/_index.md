@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.HasM"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundCurve. تحصل على قيمة تشير إلى ما إذا كان هذا الكائن يحتوي على إحداثي M"
+description: "خاصية CompoundCurve. تُعيد قيمة تُظهر ما إذا كان هذا الكائن يحتوي على إحداثي M"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.geometries/compoundcurve/hasm/

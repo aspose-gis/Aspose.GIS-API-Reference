@@ -1,5 +1,5 @@
 ---
-title: "فئة StrokeTemplates"
+title: "الفئة StrokeTemplates"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.StrokeTemplates فئة."
 type: docs

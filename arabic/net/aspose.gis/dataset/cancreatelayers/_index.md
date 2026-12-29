@@ -1,14 +1,14 @@
 ---
 title: "Dataset.CanCreateLayers"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Dataset. تحصل على قيمة تشير إلى ما إذا كانت مجموعة البيانات هذه يمكنها إنشاء طبقات متجهة"
+description: "خاصية Dataset. تُرجع قيمة تُشير إلى ما إذا كانت مجموعة البيانات هذه يمكنها إنشاء طبقات متجهية"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/dataset/cancreatelayers/
 ---
 ## Dataset.CanCreateLayers property
 
-يحصل على قيمة تشير إلى ما إذا كان يمكن لهذه مجموعة البيانات إنشاء طبقات متجهة.
+يحصل على قيمة تشير إلى ما إذا كانت مجموعة البيانات هذه يمكنها إنشاء طبقات متجهة.
 
 ```csharp
 public virtual bool CanCreateLayers { get; }
@@ -16,7 +16,7 @@ public virtual bool CanCreateLayers { get; }
 
 ### Property Value
 
-`true`، إذا كانت مجموعة البيانات هذه يمكنها إنشاء طبقات متجهة؛ وإلا، `false`.
+`true`، إذا كانت مجموعة البيانات هذه يمكنها إنشاء طبقات متجهة؛ وإلا `false`.
 
 ### انظر أيضًا
 

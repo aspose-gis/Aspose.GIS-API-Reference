@@ -16,17 +16,17 @@ public virtual FeaturesSequence WhereLinq(Func<Feature, bool> filteringPredicate
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| filteringPredicate | Func`2 | دالة لامدا للتصفية. |
+| filteringPredicate | Func`2 | دالة لامبدا للتصفية. |
 
 ### قيمة الإرجاع
 
-ميزات ذات قيمة سمة تلبي شروط الاختيار.
+الميزات ذات قيمة السمة التي تلبي شروط الاختيار.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NullReferenceException | إذا كانت السلسلة الأساسية `null` أو كان الشرط `null`. |
+| NullReferenceException | إذا كان تسلسل الأساس `null` أو كان الشرط `null`. |
 
 ### انظر أيضًا
 

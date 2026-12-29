@@ -1,7 +1,7 @@
 ---
 title: "Measurement.MetersOnEarth"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة القياس. تُرجع نسخة جديدة من Measurement تمثل الطول بالأمتار على الأرض"
+description: "طريقة Measurement. تُرجع نسخة جديدة من Measurement تمثل الطول بالأمتار على الأرض"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.rendering/measurement/metersonearth/

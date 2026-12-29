@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.Item"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية VectorLayer. تحصل على الـ Feature في الفهرس المحدد"
+description: "خاصية VectorLayer. تحصل على الـFeature عند الفهرس المحدد"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-يحصل على [`Feature`](../../feature/) في الفهرس المحدد.
+يحصل على [`Feature`](../../feature/) عند الفهرس المحدد.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,13 +16,13 @@ public virtual Feature this[int index] { get; }
 
 | معامل | الوصف |
 | --- | --- |
-| فهرس | فهرس الـ feature. |
+| الفهرس | فهرس الميزة. |
 
 ### Property Value
 
-الـ [`Feature`](../../feature/).
+الـ[`Feature`](../../feature/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

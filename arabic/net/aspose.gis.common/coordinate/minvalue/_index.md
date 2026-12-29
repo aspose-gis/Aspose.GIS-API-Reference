@@ -1,7 +1,7 @@
 ---
 title: "Coordinate.MinValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Coordinate خاصية."
+description: "خاصية Coordinate."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common/coordinate/minvalue/

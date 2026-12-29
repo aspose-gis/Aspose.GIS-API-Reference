@@ -1,7 +1,7 @@
 ---
 title: "IRasterValues.GetDataType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تحصل على نوع القيم"
+description: "طريقة IRasterValues. يحصل على نوع القيم"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.raster/irastervalues/getdatatype/

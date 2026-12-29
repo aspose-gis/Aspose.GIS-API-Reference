@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.MoveToElement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PurifyingXmlReader."
+description: "PurifyingXmlReader طريقة."
 type: docs
 weight: 170
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/movetoelement/

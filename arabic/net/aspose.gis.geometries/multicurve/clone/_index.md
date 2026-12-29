@@ -1,7 +1,7 @@
 ---
 title: "MultiCurve.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiCurve. تستنسخ هذا المثيل"
+description: "طريقة MultiCurve. تستنسخ هذا الكائن"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.geometries/multicurve/clone/
@@ -16,7 +16,7 @@ public override Geometry Clone()
 
 ### قيمة الإرجاع
 
-النسخة المستنسخة من هذه النسخة
+النسخة المستنسخة من هذه النسخة.
 
 ### انظر أيضًا
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/rastermapresampling/height/
 ---
 ## RasterMapResampling.Height property
 
-يحدد ارتفاع النقطية على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب الارتفاع تلقائيًا. القيمة الافتراضية هي "0".
+يحدد ارتفاع الراستر على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب الارتفاع تلقائيًا. القيمة الافتراضية هي "0".
 
 ```csharp
 public int Height { get; set; }

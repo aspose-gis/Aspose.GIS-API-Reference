@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.GetStatistics"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة RasterLayer. احسب إحصاءات ملخصة تتكون من العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى"
+description: "طريقة RasterLayer. تحسب إحصاءات ملخصية تتضمن العدد والمجموع والمتوسط والحد الأدنى والحد الأقصى"
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.raster/rasterlayer/getstatistics/
 ---
 ## RasterLayer.GetStatistics method
 
-احسب إحصائيات ملخصة تتضمن العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى.
+احسب إحصاءات ملخصة تتكون من العدد، المجموع، المتوسط، الحد الأدنى، الحد الأقصى.
 
 ```csharp
 public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue = true)
@@ -21,7 +21,7 @@ public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue
 
 ### قيمة الإرجاع
 
-إحصاءات الملخص.
+الإحصاءات الملخصية.
 
 ### انظر أيضًا
 

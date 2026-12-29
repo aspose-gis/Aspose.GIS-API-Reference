@@ -1,5 +1,5 @@
 ---
-title: "فئة PaintEngineState"
+title: "الفئة PaintEngineState"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.PaintEngineState فئة."
 type: docs

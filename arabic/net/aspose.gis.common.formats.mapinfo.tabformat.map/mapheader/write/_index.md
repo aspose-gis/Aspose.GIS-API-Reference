@@ -1,5 +1,5 @@
 ---
-title: "MapHeader.Write"
+title: "MapHeader.كتابة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "طريقة MapHeader."
 type: docs

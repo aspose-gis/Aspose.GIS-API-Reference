@@ -1,7 +1,7 @@
 ---
 title: "Polygon.Polygon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ Polygon. المنشئ الافتراضي"
+description: "Polygon منشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/polygon/

@@ -1,14 +1,14 @@
 ---
 title: "DatabaseEditableDataSourceBuilder.Build"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة DatabaseEditableDataSourceBuilder. تقوم بتكوين وبناء IDatabaseEditableDataSource"
+description: "طريقة DatabaseEditableDataSourceBuilder. تقوم بتهيئة وبناء IDatabaseEditableDataSource"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.database.dataediting/databaseeditabledatasourcebuilder/build/
 ---
 ## DatabaseEditableDataSourceBuilder.Build method
 
-يقوم بتكوين وبناء [`IDatabaseEditableDataSource`](../../idatabaseeditabledatasource/)
+تهيئ وتبني [`IDatabaseEditableDataSource`](../../idatabaseeditabledatasource/)
 
 ```csharp
 public IDatabaseEditableDataSource Build()

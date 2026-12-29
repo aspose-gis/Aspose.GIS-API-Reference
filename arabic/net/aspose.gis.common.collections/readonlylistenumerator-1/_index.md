@@ -1,7 +1,7 @@
 ---
 title: "الفئة ReadOnlyListEnumeratorT"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Collections.ReadOnlyListEnumerator1T."
+description: "الفئة Aspose.Gis.Common.Collections.ReadOnlyListEnumerator1T."
 type: docs
 weight: 210
 url: /ar/net/aspose.gis.common.collections/readonlylistenumerator-1/

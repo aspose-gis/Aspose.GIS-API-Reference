@@ -1,7 +1,7 @@
 ---
-title: "التعداد MultipartMode"
+title: "تعداد MultipartMode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "التعداد Aspose.Gis.Rendering.Labelings.MultipartMode. يحدد كيفية عرض التسميات للعناصر التي تحتوي على أشكال هندسية متعددة الأجزاء."
+description: "تعداد Aspose.Gis.Rendering.Labelings.MultipartMode. يحدد كيفية عرض التسميات للميزات التي تحتوي على أشكال متعددة الأجزاء"
 type: docs
 weight: 4110
 url: /ar/net/aspose.gis.rendering.labelings/multipartmode/

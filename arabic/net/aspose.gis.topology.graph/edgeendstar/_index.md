@@ -1,7 +1,7 @@
 ---
 title: "الفئة EdgeEndStar"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Graph.EdgeEndStar."
+description: "الفئة Aspose.Gis.Topology.Graph.EdgeEndStar."
 type: docs
 weight: 4910
 url: /ar/net/aspose.gis.topology.graph/edgeendstar/

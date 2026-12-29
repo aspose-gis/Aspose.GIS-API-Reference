@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.op_Equality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة BursaWolfParameters. تنفذ المشغل"
+description: "طريقة BursaWolfParameters. تنفذ العامل"
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/op_equality/
@@ -21,7 +21,7 @@ public static bool operator ==(BursaWolfParameters a, BursaWolfParameters b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

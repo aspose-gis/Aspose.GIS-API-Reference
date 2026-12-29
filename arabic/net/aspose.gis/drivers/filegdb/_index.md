@@ -1,7 +1,7 @@
 ---
 title: "Drivers.FileGdb"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Drivers. برنامج تشغيل لتنسيق ESRI File Geodatabase"
+description: "خاصية Drivers. برنامج تشغيل لتنسيق قاعدة بيانات ملفات ESRI"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis/drivers/filegdb/

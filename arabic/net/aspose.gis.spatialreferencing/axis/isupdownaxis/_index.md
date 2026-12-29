@@ -1,14 +1,14 @@
 ---
 title: "Axis.IsUpDownAxis"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Axis. يكتشف ما إذا كان اتجاه المحور أعلى أو أسفل"
+description: "خاصية المحور. يكتشف ما إذا كان اتجاه المحور أعلى أو أسفل"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.spatialreferencing/axis/isupdownaxis/
 ---
 ## Axis.IsUpDownAxis property
 
-يكشف إذا كان اتجاه المحور أعلى أو أسفل.
+يكشف ما إذا كان اتجاه المحور أعلى أو أسفل.
 
 ```csharp
 public bool IsUpDownAxis { get; }

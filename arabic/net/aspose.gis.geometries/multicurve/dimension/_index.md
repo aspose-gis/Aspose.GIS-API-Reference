@@ -1,7 +1,7 @@
 ---
 title: "MultiCurve.Dimension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MultiCurve. تحصل على البعد الطوبولوجي لهذه الهندسة"
+description: "خاصية MultiCurve. تحصل على البُعد الطوبولوجي لهذا الشكل الهندسي"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/multicurve/dimension/

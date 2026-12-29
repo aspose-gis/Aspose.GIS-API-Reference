@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/createcompound
 ---
 ## SpatialReferenceSystem.CreateCompound method
 
-إنشاء نظام إسناد مركب.
+إنشاء SRS مركب.
 
 ```csharp
 public static CompoundSpatialReferenceSystem CreateCompound(string name, 
@@ -17,21 +17,21 @@ public static CompoundSpatialReferenceSystem CreateCompound(string name,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم | String | اسم نظام الإسناد المكاني الجديد. |
-| head | SpatialReferenceSystem | نظام الإسناد المكاني الرئيسي للنظام الجديد. |
-| tail | SpatialReferenceSystem | نظام الإسناد المكاني الفرعي للنظام الجديد. |
-| معرّف | معرّف | المعرّف الذي سيُرفق بـ SRS. إرفاق معرّف لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان اتساق المعرف ومعلمات SRS. |
+| الاسم | String | اسم النظام الجديد. |
+| رأس | SpatialReferenceSystem | الجزء العلوي SRS من SRS الجديد. |
+| الذيل | SpatialReferenceSystem | الجزء السفلي SRS من SRS الجديد. |
+| معرف | معرف | Identifier، الذي سيتم إرفاقه بـ SRS. إرفاق Identifier لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان توافق Identifier ومعلمات SRS. |
 
 ### قيمة الإرجاع
 
-نظام إسناد مكاني مركب جديد.
+SRS مركب جديد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | أي وسيط باستثناء *identifier* هو `null`. |
-| InvalidOperationException | *head* أو *tail* هما نظام إسناد مكاني مركب بحد ذاتهما. |
+| ArgumentNullException | أي وسيط غير *identifier* هو `null`. |
+| InvalidOperationException | *head* أو *tail* هما SRS مركبان بحد ذاتهما. |
 
 ### انظر أيضًا
 

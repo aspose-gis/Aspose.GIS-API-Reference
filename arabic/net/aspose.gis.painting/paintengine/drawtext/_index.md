@@ -1,7 +1,7 @@
 ---
 title: "PaintEngine.DrawText"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PaintEngine طريقة."
+description: "طريقة PaintEngine."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.painting/paintengine/drawtext/

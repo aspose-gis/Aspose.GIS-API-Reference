@@ -1,7 +1,7 @@
 ---
 title: "BomStream.SetLength"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BomStream طريقة."
+description: "طريقة BomStream."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.common.io/bomstream/setlength/

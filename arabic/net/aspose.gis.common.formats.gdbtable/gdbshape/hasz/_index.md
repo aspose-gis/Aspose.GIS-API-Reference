@@ -1,7 +1,7 @@
 ---
-title: "GdbShape.HasZ"
+title: "GdbShape.يحتوي_على_Z"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbShape property."
+description: "خاصية GdbShape."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbshape/hasz/

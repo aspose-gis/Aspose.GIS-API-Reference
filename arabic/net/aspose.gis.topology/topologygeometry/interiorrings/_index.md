@@ -1,7 +1,7 @@
 ---
 title: "TopologyGeometry.InteriorRings"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "TopologyGeometry خاصية."
+description: "خاصية TopologyGeometry."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.topology/topologygeometry/interiorrings/

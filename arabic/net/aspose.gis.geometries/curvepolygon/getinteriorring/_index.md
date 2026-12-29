@@ -1,7 +1,7 @@
 ---
 title: "CurvePolygon.GetInteriorRing"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CurvePolygon. يحصل على الحلقة الداخلية حسب فهرستها"
+description: "طريقة CurvePolygon. يحصل على الحلقة الداخلية حسب الفهرس"
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.geometries/curvepolygon/getinteriorring/
@@ -16,13 +16,13 @@ public ICurve GetInteriorRing(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | الفهرس. |
+| الفهرس | Int32 | الفهرس. |
 
 ### قيمة الإرجاع
 
 الحلقة الداخلية.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

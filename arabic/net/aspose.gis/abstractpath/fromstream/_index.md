@@ -1,14 +1,14 @@
 ---
 title: "AbstractPath.FromStream"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة AbstractPath. تنشئ AbstractPath من تدفق"
+description: "طريقة AbstractPath. تنشئ AbstractPath من Stream"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-ينشئ [`AbstractPath`](../) من تدفق.
+ينشئ [`AbstractPath`](../) من Stream.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
@@ -20,11 +20,11 @@ public static AbstractPath FromStream(Stream stream)
 
 ### قيمة الإرجاع
 
-مثال من [`AbstractPath`](../) يحتوي على التدفق المحدد كمحتواه.
+مثيل من [`AbstractPath`](../) يحتوي على Stream المحدد كمحتواه.
 
 ## ملاحظات
 
-هذه الطريقة مفيدة لتمرير تدفق بيانات بصيغة ملف واحد (مثل GeoJSON أو KML) إلى طرق تتوقع [`AbstractPath`](../).
+هذه الطريقة مفيدة لتمرير تدفق بيانات بصيغة ملف واحد (مثل GeoJSON أو KML) إلى الطرق التي تتوقع [`AbstractPath`](../).
 
 ### انظر أيضًا
 

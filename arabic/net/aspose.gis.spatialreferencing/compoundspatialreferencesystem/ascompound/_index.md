@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascomp
 ---
 ## CompoundSpatialReferenceSystem.AsCompound property
 
-إرجاع هذا.
+أرجع هذا.
 
 ```csharp
 public override CompoundSpatialReferenceSystem AsCompound { get; }

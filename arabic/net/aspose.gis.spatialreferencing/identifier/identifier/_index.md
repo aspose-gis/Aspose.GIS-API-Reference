@@ -19,7 +19,7 @@ public Identifier(string authorityName, string authorityUniqueIdentifier)
 | authorityName | String | [`AuthorityName`](../authorityname/). |
 | authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/). |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

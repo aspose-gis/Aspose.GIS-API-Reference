@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.Contains"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeatureAttributeCollection. تحدد ما إذا كانت مجموعة السمات تحتوي على سمة بالاسم المحدد"
+description: "FeatureAttributeCollection method. تحدد ما إذا كانت مجموعة الخصائص تحتوي على خاصية بالاسم المحدد."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis/featureattributecollection/contains/
 ---
 ## FeatureAttributeCollection.Contains method
 
-يحدد ما إذا كانت مجموعة الخصائص تحتوي على خاصية بالاسم المحدد.
+يحدد ما إذا كانت مجموعة السمات تحتوي على سمة بالاسم المحدد.
 
 ```csharp
 public bool Contains(string name)
@@ -20,13 +20,13 @@ public bool Contains(string name)
 
 ### قيمة الإرجاع
 
-`true` إذا كانت مجموعة السمات تحتوي على سمة بالاسم المحدد؛ وإلا، `false`.
+`true` إذا كانت مجموعة الخصائص تحتوي على خاصية بالاسم المحدد؛ وإلا، `false`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

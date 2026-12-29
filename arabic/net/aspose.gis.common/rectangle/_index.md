@@ -1,7 +1,7 @@
 ---
-title: "بنية Rectangle"
+title: "الهيكل Rectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Common.Rectangle."
+description: "الهيكل Aspose.Gis.Common.Rectangle."
 type: docs
 weight: 1350
 url: /ar/net/aspose.gis.common/rectangle/

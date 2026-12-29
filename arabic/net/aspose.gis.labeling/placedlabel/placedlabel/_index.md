@@ -1,7 +1,7 @@
 ---
 title: "PlacedLabel.PlacedLabel"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PlacedLabel منشئ."
+description: "منشئ PlacedLabel."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.labeling/placedlabel/placedlabel/

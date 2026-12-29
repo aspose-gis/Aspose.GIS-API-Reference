@@ -1,7 +1,7 @@
 ---
 title: "LabelPlacement.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة LabelPlacement. تنسخ هذا المثيل."
+description: "طريقة LabelPlacement. ينسخ هذه النسخة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.labelings/labelplacement/clone/

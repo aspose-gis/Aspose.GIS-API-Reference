@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/cancreatedatasets/
 ---
 ## MapInfoTabDriver.CanCreateDatasets property
 
-يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج تشغيل يمكنه إنشاء مجموعات البيانات.
+يحصل على قيمة تشير إلى ما إذا كان هذا المحرك يمكنه إنشاء مجموعات البيانات.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
@@ -16,7 +16,7 @@ public override bool CanCreateDatasets { get; }
 
 ### Property Value
 
-`true`، إذا كان هذا السائق يمكنه إنشاء مجموعات بيانات؛ وإلا `false`.
+`true`، إذا كان هذا السائق يمكنه إنشاء مجموعات البيانات؛ وإلا، `false`.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "Ensure.NotNull"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Ensure طريقة."
+description: "طريقة Ensure."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.common/ensure/notnull/

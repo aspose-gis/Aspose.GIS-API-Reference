@@ -1,7 +1,7 @@
 ---
 title: "الفئة SvgOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.SvgOptions الفئة."
+description: "فئة Aspose.Gis.Painting.SvgOptions."
 type: docs
 weight: 3640
 url: /ar/net/aspose.gis.painting/svgoptions/

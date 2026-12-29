@@ -1,7 +1,7 @@
 ---
 title: "FeatureAttribute.Name"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttribute. يحصل على اسم الخاصية."
+description: "خاصية FeatureAttribute. تحصل على اسم السمة"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis/featureattribute/name/
@@ -18,12 +18,12 @@ public string Name { get; set; }
 
 اسم السمة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
-| InvalidOperationException | السمة مقفلة. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
+| InvalidOperationException | الخاصية مقفلة. |
 
 ### انظر أيضًا
 

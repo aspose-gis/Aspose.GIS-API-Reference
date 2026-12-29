@@ -1,14 +1,14 @@
 ---
 title: "WarpOptions.DefaultSpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية WarpOptions. تحدد قيمة للمرجع المكاني المصدر إذا كان مفقودًا"
+description: "خاصية WarpOptions. تحدد قيمة للإشارة المكانية المصدر إذا كانت مفقودة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.raster/warpoptions/defaultspatialreferencesystem/
 ---
 ## WarpOptions.DefaultSpatialReferenceSystem property
 
-يحدد قيمة للمرجع المكاني المصدر إذا كان مفقودًا.
+يحدد قيمة للمرجع المكاني المصدر إذا كانت مفقودة.
 
 ```csharp
 public SpatialReferenceSystem DefaultSpatialReferenceSystem { get; set; }

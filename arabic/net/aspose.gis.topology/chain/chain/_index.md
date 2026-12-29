@@ -1,7 +1,7 @@
 ---
 title: "Chain.Chain"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Chain منشئ."
+description: "منشئ Chain."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.topology/chain/chain/

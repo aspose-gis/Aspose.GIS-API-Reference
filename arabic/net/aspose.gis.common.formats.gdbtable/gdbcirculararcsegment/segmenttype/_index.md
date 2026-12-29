@@ -1,5 +1,5 @@
 ---
-title: "GdbCircularArcSegment.SegmentType"
+title: "GdbCircularArcSegment.نوع_المقطع"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "GdbCircularArcSegment خاصية."
 type: docs

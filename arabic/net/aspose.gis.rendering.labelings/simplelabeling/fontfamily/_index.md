@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 public string FontFamily { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

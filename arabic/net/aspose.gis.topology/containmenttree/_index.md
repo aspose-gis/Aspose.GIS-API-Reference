@@ -1,7 +1,7 @@
 ---
-title: "فئة ContainmentTree"
+title: "الفئة ContainmentTree"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.ContainmentTree."
+description: "الفئة Aspose.Gis.Topology.ContainmentTree."
 type: docs
 weight: 4860
 url: /ar/net/aspose.gis.topology/containmenttree/

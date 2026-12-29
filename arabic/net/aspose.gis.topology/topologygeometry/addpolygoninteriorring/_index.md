@@ -1,7 +1,7 @@
 ---
 title: "TopologyGeometry.AddPolygonInteriorRing"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "TopologyGeometry طريقة."
+description: "طريقة TopologyGeometry."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.topology/topologygeometry/addpolygoninteriorring/

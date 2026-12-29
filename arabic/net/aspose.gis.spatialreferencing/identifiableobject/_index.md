@@ -1,7 +1,7 @@
 ---
-title: "الفئة IdentifiableObject"
+title: "فئة IdentifiableObject"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.SpatialReferencing.IdentifiableObject. تمثل كائنًا قد يحتوي على رمز EPSG واسم."
+description: "فئة Aspose.Gis.SpatialReferencing.IdentifiableObject. تمثل كائنًا قد يحتوي على رمز EPSG واسم"
 type: docs
 weight: 4600
 url: /ar/net/aspose.gis.spatialreferencing/identifiableobject/
@@ -18,7 +18,7 @@ public class IdentifiableObject
 
 | الاسم | الوصف |
 | --- | --- |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | إذا كان معرف هذا الكائن هو معرف EPSG - أعد رمزه. وإلا - أعد -1. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | إذا كان معرف هذا الكائن هو معرف EPSG - أرجع رمزه. وإلا - أرجع -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | معرف هذا الكائن القابل للتعريف. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | اسم هذا الكائن. |
 

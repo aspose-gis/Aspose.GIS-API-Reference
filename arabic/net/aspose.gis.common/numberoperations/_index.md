@@ -1,7 +1,7 @@
 ---
 title: "الفئة NumberOperations"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.NumberOperations."
+description: "الفئة Aspose.Gis.Common.NumberOperations."
 type: docs
 weight: 1330
 url: /ar/net/aspose.gis.common/numberoperations/

@@ -1,7 +1,7 @@
 ---
 title: "الفئة RoundedRectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.RoundedRectangle."
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.RoundedRectangle الفئة."
 type: docs
 weight: 690
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/roundedrectangle/

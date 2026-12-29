@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.esrijson/esrijsondriver/cancreatelayers/
 ---
 ## EsriJsonDriver.CanCreateLayers property
 
-يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج تشغيل يمكنه إنشاء طبقات متجهية.
+يحصل على قيمة تشير إلى ما إذا كان هذا المحرك يمكنه إنشاء طبقات متجهية.
 
 ```csharp
 public override bool CanCreateLayers { get; }
@@ -16,7 +16,7 @@ public override bool CanCreateLayers { get; }
 
 ### Property Value
 
-`true`، إذا كان هذا السائق يمكنه إنشاء طبقات المتجهات؛ وإلا `false`.
+`true`، إذا كان هذا السائق يمكنه إنشاء طبقات متجهة؛ وإلا، `false`.
 
 ### انظر أيضًا
 

@@ -8,13 +8,13 @@ url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
 ---
 ## SpatialReferenceSystem.PrimeMeridian property
 
-يعيد خط الزوال الأساسي لهذا الـ SRS.
+يرجع prime meridian لهذا SRS.
 
 ```csharp
 public abstract PrimeMeridian PrimeMeridian { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

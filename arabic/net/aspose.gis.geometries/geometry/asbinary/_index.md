@@ -1,14 +1,14 @@
 ---
 title: "Geometry.AsBinary"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تُحوِّل هذه الهندسة إلى تمثيل WellKnown Binary الخاص بها"
+description: "طريقة Geometry. تُحوّل هذا الشكل إلى تمثيله الثنائي المعروف WellKnown Binary"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.geometries/geometry/asbinary/
 ---
 ## AsBinary() {#asbinary}
 
-يحوّل هذه الـ geometry إلى تمثيل Well-Known Binary الخاص بها.
+يحوّل هذه الهندسة إلى تمثيل Well-Known Binary الخاص بها.
 
 ```csharp
 public byte[] AsBinary()
@@ -16,11 +16,11 @@ public byte[] AsBinary()
 
 ### قيمة الإرجاع
 
-تمثيل Well-Known Binary لهذه الهندسة.
+تمثيل Well-Known Binary لهذا الشكل.
 
 ## ملاحظات
 
-إخراج هذه الطريقة يكون في نسخة Iso WKB.
+إخراج هذه الطريقة بصيغة Iso WKB variant.
 
 ### انظر أيضًا
 
@@ -32,7 +32,7 @@ public byte[] AsBinary()
 
 ## AsBinary(WkbVariant) {#asbinary_1}
 
-يحوّل هذه الـ geometry إلى تمثيل Well-Known Binary الخاص بها.
+يحوّل هذه الهندسة إلى تمثيل Well-Known Binary الخاص بها.
 
 ```csharp
 public byte[] AsBinary(WkbVariant variant)
@@ -40,18 +40,18 @@ public byte[] AsBinary(WkbVariant variant)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نسخة | WkbVariant | نسخة Well-Known Binary للاستخدام. |
+| متغيّر | WkbVariant | متغيّر Well-Known Binary للاستخدام. |
 
 ### قيمة الإرجاع
 
-تمثيل Well-Known Binary لهذه الهندسة.
+تمثيل Well-Known Binary لهذا الشكل.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | لا يمكن تمثيل Geometry في نسخة WKB المطلوبة. يحدث هذا حالياً عندما يكون [`HasCurveGeometry`](../hascurvegeometry/) الخاص بالهندسة `true` وتكون نسخة WKB هي SimpleFeatureAccessOutdated. |
-| ArgumentOutOfRangeException | *variant* ليست قيمة صالحة لـ [`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | لا يمكن تمثيل Geometry في متغيّر WKB المطلوب. يحدث هذا حاليًا عندما يكون [`HasCurveGeometry`](../hascurvegeometry/) للشكل `true` ومتغيّر WKB هو SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* ليس متغيّرًا صالحًا لـ [`WkbVariant`](../../wkbvariant/). |
 
 ### انظر أيضًا
 

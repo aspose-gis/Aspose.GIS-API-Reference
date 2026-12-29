@@ -1,7 +1,7 @@
 ---
 title: "CoordinateSystem.ProjectionId"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CoordinateSystem خاصية."
+description: "خاصية CoordinateSystem."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.mapinfo/coordinatesystem/projectionid/

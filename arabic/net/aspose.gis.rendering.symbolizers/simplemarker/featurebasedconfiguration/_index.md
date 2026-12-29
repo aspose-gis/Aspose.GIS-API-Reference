@@ -1,14 +1,14 @@
 ---
 title: "SimpleMarker.FeatureBasedConfiguration"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. استدعاء رد نداء يُستخدم لتكوين هذا المُرمّز قبل عرض العنصر"
+description: "خاصية SimpleMarker. رد نداء يُستخدم لتكوين هذا الرمز قبل عرض العنصر"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/featurebasedconfiguration/
 ---
 ## SimpleMarker.FeatureBasedConfiguration property
 
-دالة رد نداء تُستخدم لتكوين هذا المُرمّز قبل عرض ميزة.
+دالة استدعاء تُستخدم لتكوين هذا الرمز قبل عرض ميزة.
 
 ```csharp
 public Action<Feature, SimpleMarker> FeatureBasedConfiguration { get; set; }
@@ -16,7 +16,7 @@ public Action<Feature, SimpleMarker> FeatureBasedConfiguration { get; set; }
 
 ## ملاحظات
 
-يتم استدعاء رد النداء هذا قبل عرض كل ميزة. يقبل ميزة على وشك العرض ونسخة من هذا الرمز. من خلال تغيير خصائص النسخة، يمكن تحديث سلوك الرمز بناءً على سمات الميزة.
+يتم استدعاء هذا رد النداء قبل رسم كل ميزة. يقبل ميزة على وشك الرسم ونسخة من هذا الرمّز. من خلال تغيير خصائص النسخة، يمكن تحديث سلوك الرمّز بناءً على سمات الميزة.
 
 ### انظر أيضًا
 

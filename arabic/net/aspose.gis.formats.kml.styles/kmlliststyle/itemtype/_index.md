@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.kml.styles/kmlliststyle/itemtype/
 ---
 ## KmlListStyle.ItemType property
 
-تحدد كيفية عرض kml:Folder ومحتوياته كعناصر في عرض القائمة. القيمة الافتراضية هي Check.
+يحدد كيفية عرض kml:Folder ومحتوياته كعناصر في عرض القائمة. القيمة الافتراضية هي Check.
 
 ```csharp
 public KmlItemTypes ItemType { get; set; }

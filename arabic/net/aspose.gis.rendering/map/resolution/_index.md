@@ -1,20 +1,20 @@
 ---
 title: "Map.Resolution"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Map. الدقة المستخدمة لعرض هذه الخريطة وللتحويل بين Measurement. القيمة الافتراضية 96."
+description: "خاصية Map. الدقة التي ستُستخدم لتصيير هذه الخريطة وللتحويل بين Measurement. القيمة الافتراضية 96"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.rendering/map/resolution/
 ---
 ## Map.Resolution property
 
-الدقة المستخدمة لعرض هذه الخريطة وللتحويل بين [`Measurement`](../../measurement/). القيمة الافتراضية 96.
+الدقة التي ستُستخدم لتصيير هذه الخريطة وللتحويل بين [`Measurement`](../../measurement/). القيمة الافتراضية 96.
 
 ```csharp
 public double Resolution { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

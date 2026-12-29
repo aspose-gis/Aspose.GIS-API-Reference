@@ -1,7 +1,7 @@
 ---
 title: "LayersMapBuilder.LayersMapBuilder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ LayersMapBuilder. المنشئ الافتراضي"
+description: "LayersMapBuilder constructor. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools.layersmap/layersmapbuilder/layersmapbuilder/

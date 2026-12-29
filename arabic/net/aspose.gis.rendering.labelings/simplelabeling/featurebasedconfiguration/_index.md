@@ -1,7 +1,7 @@
 ---
 title: "SimpleLabeling.FeatureBasedConfiguration"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleLabeling. استدعاء رد نداء يُستخدم لتكوين هذه التسمية قبل معالجة معلم."
+description: "خاصية SimpleLabeling. رد نداء يُستخدم لتكوين هذا الوسم قبل معالجة ميزة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/featurebasedconfiguration/
@@ -16,7 +16,7 @@ public Action<Feature, SimpleLabeling> FeatureBasedConfiguration { get; set; }
 
 ## ملاحظات
 
-يتم استدعاء هذا الرد نداء قبل تسمية كل معلم. يقبل معلمًا على وشك أن يُسمى ونسخة من هذه التسمية. من خلال تغيير خصائص النسخة، يمكن تحديث سلوك التسمية بناءً على سمات المعلم.
+يتم استدعاء رد النداء هذا قبل وسم كل ميزة. يقبل ميزة على وشك أن تُوسم ونسخة من هذا الوسم. من خلال تغيير خصائص النسخة، يمكن تحديث سلوك الوسم بناءً على سمات الميزة.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.FillColor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد اللون والشفافية للتعبئة"
+description: "خاصية SimpleMarker. يحدد اللون والشفافية للتعبئة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/fillcolor/

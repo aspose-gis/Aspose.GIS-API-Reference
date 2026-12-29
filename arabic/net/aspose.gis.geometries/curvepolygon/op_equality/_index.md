@@ -21,7 +21,7 @@ public static bool operator ==(CurvePolygon a, CurvePolygon b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.relationship.joins/joinbygeometryoptions/joinbygeometryo
 ---
 ## JoinByGeometryOptions constructor
 
-إنشاء مثال جديد.
+إنشاء نسخة جديدة.
 
 ```csharp
 public JoinByGeometryOptions()

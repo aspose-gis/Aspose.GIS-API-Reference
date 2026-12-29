@@ -1,7 +1,7 @@
 ---
 title: "ImageMetadataReader.SetGeoLocation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ImageMetadataReader. حفظ علامات EXIF GPSLatitudeRef و GPSLongitudeRef و GPSLatitude و GPSLongitude بإضافة أو استبدال البيانات"
+description: "طريقة ImageMetadataReader. حفظ وسوم EXIF GPSLatitudeRef GPSLongitudeRef GPSLatitude و GPSLongitude وإضافة أو استبدال البيانات"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.imagemetadata/imagemetadatareader/setgeolocation/

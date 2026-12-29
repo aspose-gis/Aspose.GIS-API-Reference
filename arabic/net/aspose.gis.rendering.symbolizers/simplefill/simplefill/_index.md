@@ -1,7 +1,7 @@
 ---
 title: "SimpleFill.SimpleFill"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SimpleFill. ينشئ مثلاً جديداً"
+description: "منشئ SimpleFill. ينشئ مثيلاً جديدًا"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
@@ -24,7 +24,7 @@ public SimpleFill()
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-يُهيئ مثلاً جديداً من الفئة [`SimpleFill`](../).
+يُهيئ مثيلاً جديدًا من الفئة [`SimpleFill`](../).
 
 ```csharp
 public SimpleFill(SimpleFill other)
@@ -34,11 +34,11 @@ public SimpleFill(SimpleFill other)
 | --- | --- | --- |
 | other | SimpleFill | الـ [`SimpleFill`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

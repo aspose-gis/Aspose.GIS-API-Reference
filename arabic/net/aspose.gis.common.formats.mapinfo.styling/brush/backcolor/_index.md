@@ -1,7 +1,7 @@
 ---
 title: "Brush.BackColor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Brush الخاصية."
+description: "خاصية Brush."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/brush/backcolor/

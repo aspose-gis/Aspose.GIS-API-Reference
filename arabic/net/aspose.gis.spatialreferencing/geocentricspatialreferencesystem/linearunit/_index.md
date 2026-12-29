@@ -1,14 +1,14 @@
 ---
 title: "GeocentricSpatialReferenceSystem.LinearUnit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeocentricSpatialReferenceSystem. الوحدة المستخدمة في هذا النظام المرجعي المكاني"
+description: "خاصية GeocentricSpatialReferenceSystem. الوحدة المستخدمة في هذا SRS."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/
 ---
 ## GeocentricSpatialReferenceSystem.LinearUnit property
 
-الوحدة المستخدمة في هذا الـ SRS.
+الوحدة، المستخدمة في هذا SRS.
 
 ```csharp
 public Unit LinearUnit { get; }

@@ -1,7 +1,7 @@
 ---
 title: "LabelPosition.Cost"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LabelPosition خاصية."
+description: "خاصية LabelPosition."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.labeling/labelposition/cost/

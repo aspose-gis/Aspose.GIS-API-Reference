@@ -1,7 +1,7 @@
 ---
 title: "الفئة PaintingExtensions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PaintingExtensions الفئة."
+description: "فئة Aspose.Gis.Painting.PaintingExtensions."
 type: docs
 weight: 3550
 url: /ar/net/aspose.gis.painting/paintingextensions/

@@ -1,14 +1,14 @@
 ---
 title: "LocalSpatialReferenceSystem.HasGeographicDatum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LocalSpatialReferenceSystem. تُعيد false لأن الـ Local SRS لا يحتوي على نظام مرجعي جغرافي."
+description: "خاصية LocalSpatialReferenceSystem. تُرجع false لأن Local SRS لا يحتوي على مرجع جغرافي"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasgeographicdatum/
 ---
 ## LocalSpatialReferenceSystem.HasGeographicDatum property
 
-يرجع `false`، لأن نظام الإحداثيات المحلي لا يحتوي على مرجع جغرافي.
+يرجع `false`، لأن نظام الإحداثيات المحلي لا يحتوي على نقطة بيانات جغرافية.
 
 ```csharp
 public override bool HasGeographicDatum { get; }

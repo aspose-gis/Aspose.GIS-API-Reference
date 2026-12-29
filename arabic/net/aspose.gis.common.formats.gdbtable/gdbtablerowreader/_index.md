@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbTableRowReader"
+title: "فئة GdbTableRowReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbTableRowReader فئة."
 type: docs

@@ -1,7 +1,7 @@
 ---
 title: "RasterStatistics.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterStatistics. عدد الخلايا أو البكسلات المُحصاة لإحصاءات الملخص"
+description: "خاصية RasterStatistics. عدد الخلايا أو البكسلات التي تم حسابها للإحصاءات الملخصة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.raster/rasterstatistics/count/

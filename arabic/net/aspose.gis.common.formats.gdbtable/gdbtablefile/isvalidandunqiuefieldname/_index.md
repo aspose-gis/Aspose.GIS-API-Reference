@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.IsValidAndUnqiueFieldName"
+title: "GdbTableFile.اسم_حقل_صالح_ومميز"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile method."
+description: "طريقة GdbTableFile."
 type: docs
 weight: 190
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/isvalidandunqiuefieldname/

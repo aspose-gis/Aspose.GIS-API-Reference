@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/list/
 ---
 ## KmlFeatureStyle.List property
 
-تحدد كيفية عرض العنصر في عرض القائمة. استخدم `null` للإشارة إلى نمط مفقود. القيمة الافتراضية هي `null`.
+يحدد كيفية عرض الميزة في عرض القائمة. استخدم `null` للإشارة إلى نمط مفقود. القيمة الافتراضية هي `null`.
 
 ```csharp
 public KmlListStyle List { get; set; }

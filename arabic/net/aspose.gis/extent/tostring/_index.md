@@ -1,7 +1,7 @@
 ---
 title: "Extent.ToString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Extent. تُرجع سلسلة تمثل الكائن الحالي."
+description: "طريقة Extent. تُرجع سلسلة تمثل الكائن الحالي"
 type: docs
 weight: 220
 url: /ar/net/aspose.gis/extent/tostring/
@@ -16,7 +16,7 @@ public override string ToString()
 
 ### قيمة الإرجاع
 
-سلسلة تمثِّل الكائن الحالي.
+سلسلة تمثل الكائن الحالي.
 
 ### انظر أيضًا
 

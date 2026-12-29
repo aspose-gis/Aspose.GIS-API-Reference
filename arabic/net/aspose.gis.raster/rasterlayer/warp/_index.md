@@ -16,19 +16,19 @@ public RasterLayer Warp(WarpOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| options | WarpOptions | خيارات لإجراء إعادة الإسقاط. |
+| الخيارات | WarpOptions | خيارات لإجراء إعادة الإسقاط. |
 
 ### قيمة الإرجاع
 
 طبقة الراستر المشوهة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | لا يمكن أن يكون الوسيط null. اسم المعامل: options. |
-| ArgumentException | نظام الإحداثيات المكانية للمصدر غير معروف. |
-| InvalidOperationException | لا يمكن أن تكون الطبقة الأصلية WarpRasterLayer أخرى. |
+| ArgumentNullException | المعامل لا يمكن أن يكون فارغًا. اسم المعامل: options. |
+| ArgumentException | نظام الإحداثيات المكانية المصدر غير معروف. |
+| InvalidOperationException | الطبقة الأصلية لا يمكن أن تكون WarpRasterLayer أخرى. |
 
 ### انظر أيضًا
 

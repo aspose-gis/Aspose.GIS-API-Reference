@@ -1,14 +1,14 @@
 ---
 title: "DatabaseQueryDataSourceBuilder.SridField"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة DatabaseQueryDataSourceBuilder. تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإسناد المكاني srid."
+description: "طريقة DatabaseQueryDataSourceBuilder. تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكانية srid."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.formats.database/databasequerydatasourcebuilder/sridfield/
 ---
 ## DatabaseQueryDataSourceBuilder.SridField method
 
-تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإسناد المكاني (srid).
+تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكانية (srid).
 
 ```csharp
 public DatabaseQueryDataSourceBuilder SridField(string name)
@@ -16,7 +16,7 @@ public DatabaseQueryDataSourceBuilder SridField(string name)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاسم | String | اسم حقل الاستعلام الذي يحتوي على معرف نظام الإسناد المكاني. |
+| الاسم | String | اسم حقل الاستعلام الذي يحتوي على معرف نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 

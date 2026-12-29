@@ -21,7 +21,7 @@ public static bool operator !=(GeometryCollection a, GeometryCollection b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

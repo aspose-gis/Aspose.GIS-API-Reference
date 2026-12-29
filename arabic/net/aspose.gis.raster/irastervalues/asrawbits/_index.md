@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsRawBits"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. احصل على البتات الخام لجميع قيم النطاقات"
+description: "طريقة IRasterValues. الحصول على البتات الخام لجميع قيم النطاقات."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.raster/irastervalues/asrawbits/
 ---
 ## IRasterValues.AsRawBits method
 
-احصل على البتات الخام لجميع قيم النطاقات.
+احصل على البتات الخام لجميع قيم الأشرطة.
 
 ```csharp
 public BitArray AsRawBits()

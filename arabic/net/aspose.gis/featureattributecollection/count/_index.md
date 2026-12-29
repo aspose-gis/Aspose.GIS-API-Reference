@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttributeCollection. تحصل على عدد السمات في عنصر Feature."
+description: "خاصية FeatureAttributeCollection. تُرجع عدد السمات في Feature"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-يحصل على عدد السمات في [`Feature`](../../feature/).
+تُرجع عدد السمات في [`Feature`](../../feature/).
 
 ```csharp
 public int Count { get; }

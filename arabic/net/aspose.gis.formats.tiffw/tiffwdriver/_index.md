@@ -1,14 +1,14 @@
 ---
-title: "الفئة TiffWDriver"
+title: "فئة TiffWDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Formats.TiffW.TiffWDriver. سائق لتنسيق TiffW الراستر"
+description: "فئة Aspose.Gis.Formats.TiffW.TiffWDriver. برنامج تشغيل لصور TiffW النقطية"
 type: docs
 weight: 2350
 url: /ar/net/aspose.gis.formats.tiffw/tiffwdriver/
 ---
 ## TiffWDriver class
 
-محرك لصورة TiffW النقطية.
+محرك لـ TiffW النقطية.
 
 ```csharp
 public class TiffWDriver : WorldRasterDriver
@@ -18,7 +18,7 @@ public class TiffWDriver : WorldRasterDriver
 
 | الاسم | الوصف |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.tiffw/tiffwdriver/canopenlayers/) { get; } | يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر. |
+| override [CanOpenLayers](../../aspose.gis.formats.tiffw/tiffwdriver/canopenlayers/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر. |
 
 ## الطرق
 

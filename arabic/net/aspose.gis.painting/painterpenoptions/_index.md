@@ -1,7 +1,7 @@
 ---
-title: "فئة PainterPenOptions"
+title: "الفئة PainterPenOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PainterPenOptions فئة."
+description: "فئة Aspose.Gis.Painting.PainterPenOptions."
 type: docs
 weight: 3540
 url: /ar/net/aspose.gis.painting/painterpenoptions/

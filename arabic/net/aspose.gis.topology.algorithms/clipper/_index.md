@@ -1,5 +1,5 @@
 ---
-title: "الفئة Clipper"
+title: "فئة Clipper"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Topology.Algorithms.Clipper فئة."
 type: docs

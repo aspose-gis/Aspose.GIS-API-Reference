@@ -1,7 +1,7 @@
 ---
 title: "Painter.DrawShape"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Painter طريقة."
+description: "طريقة Painter."
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.painting/painter/drawshape/

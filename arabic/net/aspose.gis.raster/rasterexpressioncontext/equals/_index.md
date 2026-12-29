@@ -1,7 +1,7 @@
 ---
 title: "RasterExpressionContext.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة RasterExpressionContext. تشير إلى ما إذا كان الكائن الحالي يساوي كائنًا آخر من نفس النوع"
+description: "طريقة RasterExpressionContext. تشير إلى ما إذا كان الكائن الحالي مساوٍ لكائن آخر من نفس النوع"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -20,7 +20,7 @@ public bool Equals(RasterExpressionContext other)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن الحالي يساوي المعامل *other*؛ وإلا، خطأ.
+true إذا كان الكائن الحالي مساويًا للمعامل *other*؛ وإلا، false.
 
 ### انظر أيضًا
 
@@ -32,7 +32,7 @@ public bool Equals(RasterExpressionContext other)
 
 ## Equals(object) {#equals_1}
 
-يشير إلى ما إذا كان هذا الكائن والكائن المحدد متساويين.
+يشير إلى ما إذا كان هذا المثال وكائن محدد متساويين.
 
 ```csharp
 public override bool Equals(object obj)
@@ -40,11 +40,11 @@ public override bool Equals(object obj)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | Object | الكائن للمقارنة مع المثيل الحالي. |
+| obj | Object | الكائن للمقارنة مع النسخة الحالية. |
 
 ### قيمة الإرجاع
 
-صحيح إذا كان *obj* وهذا المثيل من نفس النوع ويمثلان نفس القيمة؛ وإلا، خطأ.
+صحيح إذا كان *obj* وهذه النسخة من نفس النوع وتمثل نفس القيمة؛ وإلا، خطأ.
 
 ### انظر أيضًا
 

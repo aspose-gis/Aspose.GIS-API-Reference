@@ -1,7 +1,7 @@
 ---
 title: "Symbol.op_Equality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Symbol طريقة."
+description: "طريقة Symbol."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/symbol/op_equality/

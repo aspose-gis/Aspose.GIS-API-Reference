@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.bmpw/bmpwdriver/canopenlayers/
 ---
 ## BmpWDriver.CanOpenLayers property
 
-يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر.
+يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر.
 
 ```csharp
 public override bool CanOpenLayers { get; }
@@ -16,7 +16,7 @@ public override bool CanOpenLayers { get; }
 
 ### Property Value
 
-`true`، إذا كان هذا driver يمكنه فتح طبقات الراستر؛ وإلا `false`.
+`true`، إذا كان هذا المشغل يمكنه فتح طبقات الراستر؛ وإلا `false`.
 
 ### انظر أيضًا
 

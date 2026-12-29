@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.ReadAttributeValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PurifyingXmlReader."
+description: "PurifyingXmlReader طريقة."
 type: docs
 weight: 210
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/readattributevalue/

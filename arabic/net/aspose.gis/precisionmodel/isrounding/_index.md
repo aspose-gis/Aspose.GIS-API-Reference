@@ -1,14 +1,14 @@
 ---
 title: "PrecisionModel.IsRounding"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PrecisionModel. تحصل على قيمة تُشير إلى ما إذا كان نموذج الدقة هذا تقريبيًا"
+description: "خاصية PrecisionModel. يحصل على قيمة تشير إلى ما إذا كان نموذج الدقة هذا يتم التقريب"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis/precisionmodel/isrounding/
 ---
 ## PrecisionModel.IsRounding property
 
-يحصل على قيمة تشير إلى ما إذا كان نموذج الدقة هذا يقوم بالتقريب.
+يحصل على قيمة تشير إلى ما إذا كان نموذج الدقة هذا يستخدم التقريب.
 
 ```csharp
 public bool IsRounding { get; }
@@ -16,7 +16,7 @@ public bool IsRounding { get; }
 
 ### Property Value
 
-`true` إذا كان نموذج الدقة هذا تقريبيًا؛ `false` غير ذلك.
+`true` إذا كان نموذج الدقة هذا يتم التقريب؛ `false` خلاف ذلك.
 
 ### انظر أيضًا
 

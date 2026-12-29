@@ -1,14 +1,14 @@
 ---
 title: "KmlItemIcon.SubState"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlItemIcon. تحدد الحالة الإضافية لـ NetworkLink أو المجلد. القيمة الافتراضية هي None"
+description: "KmlItemIcon property. يحدد الحالة الإضافية لـ NetworkLink أو Folder. القيمة الافتراضية هي None"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.kml.styles/kmlitemicon/substate/
 ---
 ## KmlItemIcon.SubState property
 
-تحدد الحالة الإضافية لـ NetworkLink أو Folder. القيمة الافتراضية هي None.
+يحدد الحالة الإضافية لـ NetworkLink أو Folder. القيمة الافتراضية هي None.
 
 ```csharp
 public KmlItemIconStates SubState { get; set; }

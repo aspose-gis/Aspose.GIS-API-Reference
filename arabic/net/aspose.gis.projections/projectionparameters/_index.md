@@ -1,7 +1,7 @@
 ---
 title: "الفئة ProjectionParameters"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Projections.ProjectionParameters."
+description: "Aspose.Gis.Projections.ProjectionParameters الفئة."
 type: docs
 weight: 3750
 url: /ar/net/aspose.gis.projections/projectionparameters/

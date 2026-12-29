@@ -1,7 +1,7 @@
 ---
 title: "DriverOptions.WritePolygonsAsLines"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية DriverOptions. تحدد ما إذا كان تحويل المضلع أو المضلع المتعدد إلى خط متعدد مسموحًا به. القيمة الافتراضية هي false"
+description: "خاصية DriverOptions. تحدد ما إذا كان تحويل المضلع أو المضلع المتعدد إلى خط متعدد مسموحًا به. القيمة الافتراضية هي false."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis/driveroptions/writepolygonsaslines/

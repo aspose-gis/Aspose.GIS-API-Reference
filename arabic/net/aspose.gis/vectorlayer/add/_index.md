@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.Add"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. يضيف عنصرًا جديدًا إلى الطبقة إذا كان VectorLayers Driver يدعم ذلك."
+description: "طريقة VectorLayer. تضيف ميزة جديدة إلى الطبقة إذا كان Driver الخاص بـ VectorLayers يدعم ذلك"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-يضيف عنصرًا جديدًا إلى الطبقة، إذا كان [`VectorLayer`](../) الخاص بـ[`Driver`](../driver/) يدعم ذلك.
+يضيف ميزة جديدة إلى الطبقة، إذا كان ذلك مدعومًا من قبل [`VectorLayer`](../) الخاص بـ [`Driver`](../driver/).
 
 ```csharp
 public virtual void Add(Feature feature)
@@ -16,13 +16,13 @@ public virtual void Add(Feature feature)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عنصر | Feature | العنصر المراد إضافته. |
+| feature | Feature | الميزة المراد إضافتها. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | يتم إلقاؤه إذا كانت الطبقة للقراءة فقط. |
+| InvalidOperationException | يُرمى إذا كانت الطبقة للقراءة فقط. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public virtual void Add(Feature feature)
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-يضيف عنصرًا جديدًا مع النمط المحدد إلى الطبقة، إذا كان [`VectorLayer`](../) الخاص بـ[`Driver`](../driver/) يدعم ذلك.
+يضيف ميزة جديدة مع النمط المحدد إلى الطبقة، إذا كان ذلك مدعومًا من قبل [`VectorLayer`](../) الخاص بـ [`Driver`](../driver/).
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
@@ -43,16 +43,16 @@ public virtual void Add(Feature feature, IFeatureStyle style)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| عنصر | Feature | العنصر المراد إضافته. |
-| نمط | IFeatureStyle | نمط العنصر. استخدم `null` للإشارة إلى عدم وجود نمط. |
+| feature | Feature | الميزة المراد إضافتها. |
+| style | IFeatureStyle | نمط الميزة. استخدم `null` للدلالة على عدم وجود نمط. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | يتم إلقاؤه إذا كانت الطبقة لا تدعم الأنماط أو كانت الطبقة للقراءة فقط. |
-| InvalidOperationException | يتم إلقاؤه إذا كانت الطبقات القابلة للتحرير لا تدعم الأنماط. |
-| ArgumentException | يتم إلقاؤه إذا كان النمط لا يتطابق مع نوع السائق. |
+| InvalidOperationException | يُرمى إذا كانت الطبقة لا تدعم الأنماط أو كانت للقراءة فقط. |
+| InvalidOperationException | يُرمى إذا كانت الطبقات القابلة للتحرير لا تدعم الأنماط. |
+| ArgumentException | يتم إلقاؤه إذا لم يتطابق النمط مع نوع برنامج التشغيل. |
 
 ### انظر أيضًا
 

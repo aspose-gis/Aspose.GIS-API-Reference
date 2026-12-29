@@ -1,7 +1,7 @@
 ---
 title: "GdbTableException.GdbTableException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ GdbTableException. المنشئ الافتراضي"
+description: "GdbTableException منشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtableexception/gdbtableexception/

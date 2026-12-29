@@ -1,7 +1,7 @@
 ---
 title: "PaintLayerOptions.WithScale"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PaintLayerOptions."
+description: "PaintLayerOptions طريقة."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.painting/paintlayeroptions/withscale/

@@ -1,7 +1,7 @@
 ---
 title: "EllipsoidEntry.Name"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية EllipsoidEntry."
+description: "EllipsoidEntry الخاصية."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.epsg/ellipsoidentry/name/

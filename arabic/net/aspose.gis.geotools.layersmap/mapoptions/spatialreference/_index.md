@@ -1,7 +1,7 @@
 ---
 title: "MapOptions.SpatialReference"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "حقل MapOptions. المرجع المكاني. القيمة الافتراضية هي Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.WebMercator"
+description: "حقل MapOptions. الإشارة المكانية. القيمة الافتراضية هي Aspose.Gis.SpatialReferencing.SpatialReferenceSystem.WebMercator"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.geotools.layersmap/mapoptions/spatialreference/

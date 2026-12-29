@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.GetUnit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystem. احصل على وحدة البُعد"
+description: "طريقة SpatialReferenceSystem. احصل على وحدة البُعد."
 type: docs
 weight: 210
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/getunit/
@@ -16,17 +16,17 @@ public abstract Unit GetUnit(int dimension)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البُعد | Int32 | عدد الأبعاد. |
+| dimension | Int32 | عدد الأبعاد. |
 
 ### قيمة الإرجاع
 
 وحدة البُعد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* أقل من 0 أو أكبر أو يساوي [`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* أقل من 0 أو أكبر أو يساوي [`DimensionsCount`](../dimensionscount/). |
 
 ### انظر أيضًا
 

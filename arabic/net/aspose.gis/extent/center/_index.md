@@ -1,7 +1,7 @@
 ---
 title: "Extent.Center"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Extent خاصية. مركز الامتداد."
+description: "خاصية Extent. مركز النطاق."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/extent/center/

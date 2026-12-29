@@ -1,7 +1,7 @@
 ---
-title: "الفئة CoordinateSystem"
+title: "فئة CoordinateSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.CoordinateSystem الفئة."
+description: "Aspose.Gis.Common.Formats.MapInfo.CoordinateSystem فئة."
 type: docs
 weight: 540
 url: /ar/net/aspose.gis.common.formats.mapinfo/coordinatesystem/

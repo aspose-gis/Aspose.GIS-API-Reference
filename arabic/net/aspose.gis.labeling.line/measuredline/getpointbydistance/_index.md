@@ -1,7 +1,7 @@
 ---
 title: "MeasuredLine.GetPointByDistance"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MeasuredLine."
+description: "MeasuredLine طريقة."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.labeling.line/measuredline/getpointbydistance/

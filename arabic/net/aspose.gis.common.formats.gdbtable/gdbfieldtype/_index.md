@@ -1,5 +1,5 @@
 ---
-title: "التعداد GdbFieldType"
+title: "تعداد GdbFieldType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbFieldType تعداد."
 type: docs

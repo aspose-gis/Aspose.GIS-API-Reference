@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttribute.DataType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttribute. تحصّل على نوع البيانات للسمة"
+description: "FeatureAttribute property. تحصل على نوع البيانات للخاصية."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis/featureattribute/datatype/
 ---
 ## FeatureAttribute.DataType property
 
-يحصل على نوع البيانات للسمة.
+يحصل على نوع البيانات للسمّة.
 
 ```csharp
 public AttributeDataType DataType { get; set; }
@@ -16,13 +16,13 @@ public AttributeDataType DataType { get; set; }
 
 ### Property Value
 
-نوع البيانات للسمة.
+نوع البيانات للخاصية.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | السمة مقفلة. |
+| InvalidOperationException | الخاصية مقفلة. |
 
 ### انظر أيضًا
 

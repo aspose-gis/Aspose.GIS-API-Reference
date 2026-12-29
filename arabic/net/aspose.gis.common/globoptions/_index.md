@@ -1,7 +1,7 @@
 ---
-title: "فئة GlobOptions"
+title: "الفئة GlobOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.GlobOptions."
+description: "الفئة Aspose.Gis.Common.GlobOptions."
 type: docs
 weight: 1190
 url: /ar/net/aspose.gis.common/globoptions/

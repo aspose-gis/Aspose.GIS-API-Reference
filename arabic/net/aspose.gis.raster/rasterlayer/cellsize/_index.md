@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.raster/rasterlayer/cellsize/
 ---
 ## RasterLayer.CellSize property
 
-يسترجع حجم الخلية أو البكسل للراستر.
+يحصل على حجم الخلية أو البكسل للراستر.
 
 ```csharp
 public abstract IRasterCellSize CellSize { get; }

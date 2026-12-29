@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsByte"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة بايت"
+description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة بايت."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.raster/irastervalues/asbyte/
 ---
 ## IRasterValues.AsByte method
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة `byte`.
+يحول بيانات الشريط المحددة إلى قيمة `byte`.
 
 ```csharp
 public byte AsByte(int bandIndex = 0)

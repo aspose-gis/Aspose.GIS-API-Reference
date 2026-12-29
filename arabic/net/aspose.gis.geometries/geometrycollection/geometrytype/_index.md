@@ -1,14 +1,14 @@
 ---
 title: "GeometryCollection.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeometryCollection. تحصل على نوع الهندسة"
+description: "خاصية GeometryCollection. تحصل على نوع الشكل الهندسي"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geometries/geometrycollection/geometrytype/
 ---
 ## GeometryCollection.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public override GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public override GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

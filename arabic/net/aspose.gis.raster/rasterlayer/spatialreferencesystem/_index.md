@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.raster/rasterlayer/spatialreferencesystem/
 ---
 ## RasterLayer.SpatialReferenceSystem property
 
-يسترجع نظام الإحداثيات المكانية للراستر. يمكن أن يكون `null` إذا كان غير معروف.
+يحصل على نظام الإحداثيات المكانية للراستر. يمكن أن يكون `null` إذا كان غير معروف.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }

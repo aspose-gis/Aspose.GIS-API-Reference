@@ -1,7 +1,7 @@
 ---
 title: "Geometry.Within"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تحدد ما إذا كانت هذه الهندسة داخل نطاق محدد"
+description: "طريقة Geometry. تحدد ما إذا كان هذا الشكل الهندسي داخل نطاق محدد"
 type: docs
 weight: 450
 url: /ar/net/aspose.gis.geometries/geometry/within/
@@ -20,9 +20,9 @@ public bool Within(Extent extent)
 
 ### قيمة الإرجاع
 
-`true` إذا كانت هذه الهندسة داخل النطاق؛ `false` خلاف ذلك.
+`true` إذا كان هذا الشكل الهندسي داخل النطاق؛ `false` خلاف ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -48,29 +48,29 @@ public bool Within(IGeometry other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| آخر | IGeometry | هندسة. |
+| آخر | IGeometry | شكل. |
 
 ### قيمة الإرجاع
 
-`true` إذا كانت هذه الهندسة "موجودة مكانيًا داخل" هندسة أخرى. `false` خلاف ذلك.
+`true` إذا كان هذا الشكل الهندسي "موجودًا مكانيًا" داخل شكل هندسي آخر. `false` خلاف ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نفس نظام الإسناد المكاني. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ## ملاحظات
 
-تختبر هذه الطريقة ما إذا كانت هندسة واحدة داخل أخرى وفقًا لمصفوفة تقاطع DE-9IM. تكون الهندسة داخل أخرى إذا كانت الهندسة الأخرى تحتوي على كل نقطة من الهندسة وتتقاطع داخليات الهندستين. هذه الطريقة تعادل:
+تختبر هذه الطريقة ما إذا كان شكل هندسي داخل آخر من حيث مصفوفة تقاطع DE-9IM. يكون الشكل الهندسي داخل آخر إذا كان الشكل الهندسي الآخر يحتوي على كل نقطة من الشكل الهندسي وتتقاطع داخليات الأشكال. هذه الطريقة تعادل:
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
 
-انظر مواصفة OpenGIS Simple Features لمزيد من التفاصيل حول DE-9IM وعلاقة "الموجود مكانيًا داخل".
+انظر مواصفة OpenGIS Simple Features لمزيد من التفاصيل حول DE-9IM وعلاقة "الموجود مكانيًا".
 
 ### انظر أيضًا
 

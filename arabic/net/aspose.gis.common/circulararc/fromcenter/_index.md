@@ -1,7 +1,7 @@
 ---
 title: "CircularArc.FromCenter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CircularArc method."
+description: "CircularArc طريقة."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common/circulararc/fromcenter/

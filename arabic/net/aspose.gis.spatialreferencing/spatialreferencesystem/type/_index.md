@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.Type"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SpatialReferenceSystem. تحصل على نوع هذا الـ SRS انظر SpatialReferenceSystemType"
+description: "خاصية SpatialReferenceSystem. تحصل على نوع هذا SRS؛ انظر SpatialReferenceSystemType"
 type: docs
 weight: 170
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/type/
 ---
 ## SpatialReferenceSystem.Type property
 
-تحصل على نوع هذا الـ SRS، انظر [`SpatialReferenceSystemType`](../../spatialreferencesystemtype/).
+احصل على نوع هذا SRS، انظر [`SpatialReferenceSystemType`](../../spatialreferencesystemtype/).
 
 ```csharp
 public abstract SpatialReferenceSystemType Type { get; }

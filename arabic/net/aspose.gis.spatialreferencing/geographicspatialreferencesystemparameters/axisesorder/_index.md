@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparam
 public GeographicAxisesOrder AxisesOrder { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | يُرمى في الدالة setter عندما يكون الوسيط غير عضو صالح في التعداد. |
+| ArgumentException | يُرمى في الدالة setter عندما يكون الوسيط ليس عضوًا صالحًا في التعداد. |
 
 ### انظر أيضًا
 

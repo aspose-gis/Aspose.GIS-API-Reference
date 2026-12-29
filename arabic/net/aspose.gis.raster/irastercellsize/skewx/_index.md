@@ -1,7 +1,7 @@
 ---
 title: "IRasterCellSize.SkewX"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IRasterCellSize. يسترجع المكوّن x لارتفاع الخلية أو البكسل xskew"
+description: "خاصية IRasterCellSize. تحصل على المكوّن x للخلية أو ارتفاع البكسل xskew"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.raster/irastercellsize/skewx/

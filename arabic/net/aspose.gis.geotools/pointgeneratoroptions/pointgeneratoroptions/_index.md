@@ -1,7 +1,7 @@
 ---
 title: "PointGeneratorOptions.PointGeneratorOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PointGeneratorOptions constructor. إنشاء كائن باستخدام الخيارات الافتراضية"
+description: "منشئ PointGeneratorOptions. إنشاء كائن باستخدام الخيارات الافتراضية"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools/pointgeneratoroptions/pointgeneratoroptions/

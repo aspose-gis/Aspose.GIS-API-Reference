@@ -1,7 +1,7 @@
 ---
-title: "CircularArc.End"
+title: "CircularArc.نهاية"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CircularArc property."
+description: "CircularArc خاصية."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common/circulararc/end/

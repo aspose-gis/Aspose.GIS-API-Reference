@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-يقص طبقة الراستر باستخدام شكل (و قناع القناة).
+يقص طبقة الراستر باستخدام شكل (وقناع حزمة).
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
@@ -16,20 +16,20 @@ public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| هندسة | IGeometry | Geometry تمثّل الشكل. |
+| هندسة | IGeometry | الجيومتري تمثلت الشكل. |
 | أقنعة | Double[] | قناع لطبقة القص |
 
 ### قيمة الإرجاع
 
-طبقة الراستر المقصوصة. إذا لم تُعثر على تقاطعات تُعيد `null`.
+طبقة الراستر المقصوصة. إذا لم يتم العثور على تقاطعات تُعيد `null`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | لا يمكن أن يكون الوسيط null. اسم المعامل: geometry. |
-| NotSupportedException | لا يمكن أن يكون الوسيط مختلفًا عن مضلع أو سطح. اسم المعامل: geometry. |
-| InvalidOperationException | لا يمكن أن تكون الطبقة الأصلية CropRasterLayer أخرى. |
+| ArgumentNullException | المعامل لا يمكن أن يكون فارغًا. اسم المعامل: geometry. |
+| NotSupportedException | المعامل لا يمكن أن يكون مختلفًا عن المضلع أو السطح. اسم المعامل: geometry. |
+| InvalidOperationException | الطبقة الأصلية لا يمكن أن تكون CropRasterLayer أخرى. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ أثناء قص الطبقة. |
 
 ### انظر أيضًا
@@ -43,7 +43,7 @@ public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 
 ## Crop(double[]) {#crop_1}
 
-يقص طبقة الراستر باستخدام قناع القناة).
+يقص طبقة الراستر باستخدام قناع حزمة).
 
 ```csharp
 public RasterLayer Crop(double[] masks)
@@ -55,9 +55,9 @@ public RasterLayer Crop(double[] masks)
 
 ### قيمة الإرجاع
 
-طبقة الراستر المقصوصة. إذا لم تُعثر على تقاطعات تُعيد `null`.
+طبقة الراستر المقصوصة. إذا لم يتم العثور على تقاطعات تُعيد `null`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

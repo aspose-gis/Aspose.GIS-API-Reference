@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/icurve/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية.
 
 ```csharp
 public ILineString ToLinearGeometry()
@@ -16,13 +16,13 @@ public ILineString ToLinearGeometry()
 
 ### قيمة الإرجاع
 
-`[`ILineString`](../../ilinestring/) التي تقرب أو تعادل هذا المنحنى. هذا هو المكافئ لـ `ToLinearGeometry` مع `tolerance` الافتراضي. قيمة `tolerance` الافتراضية تعتمد على [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) لهذا الشكل الهندسي:  بالنسبة إلى نظام الإحداثيات الإسقاطي (SRS) يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام الإحداثيات الجغرافي (SRS) يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إحداثيات غير معروف يكون التسامح `1e-5`. لمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفة `ToLinearGeometry`.`
+ـ[`ILineString`](../../ilinestring/) الذي يقترب أو يعادل هذا المنحنى. هذا هو المكافئ لـ `ToLinearGeometry` مع `tolerance` الافتراضي. قيمة `tolerance` الافتراضية تعتمد على [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) لهذا الشكل الهندسي: بالنسبة إلى نظام الإحداثيات الإسقاطي (Projected SRS) يكون التسامح 0.001 متر (بوحدات النظام). بالنسبة إلى نظام الإحداثيات الجغرافي (Geographic SRS) يكون التسامح `1e-5` درجة (بوحدات النظام). بالنسبة إلى نظام إحداثيات غير معروف يكون التسامح `1e-5`. لمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات `ToLinearGeometry`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public ILineString ToLinearGeometry()
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة.
 
 ```csharp
 public ILineString ToLinearGeometry(double tolerance)
@@ -43,18 +43,18 @@ public ILineString ToLinearGeometry(double tolerance)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| التسامح | Double | قيمة `tolerance` المراد استخدامها. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الهندسة المنحنية، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الهندسة الحد الأقصى لكل ربع، وهو حاليًا يساوي 10000 نقطة. |
+| التسامح | Double | قيمة `tolerance` المستخدمة. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الهندسة المنحنية، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الهندسة الحد الأقصى لكل ربع، وهو حاليًا يساوي 10000 نقطة. |
 
 ### قيمة الإرجاع
 
-‏[`ILineString`](../../ilinestring/) تقريبي أو مكافئ لهذا المنحنى:  إذا كان هذا الكائن هو [`ILineString`](../../ilinestring/) نفسه فإن النتيجة تكون مكافئة لهذا الكائن إذا كان هذا الكائن هو [`ICircularString`](../../icircularstring/) فإن النتيجة تكون السلسلة الدائرية مُخطَّطة بالتسامح المحدد *tolerance* إذا كان هذا الكائن هو [`ICompoundCurve`](../../icompoundcurve/) - يتم تخطيط جميع المنحنيات منه ثم دمجها في [`ILineString`](../../ilinestring/)
+A [`ILineString`](../../ilinestring/) that approximates or equivalent to this curve:  If this object is [`ILineString`](../../ilinestring/) itself the result is equivalent to this object If this object is [`ICircularString`](../../icircularstring/) the result is the circular string linearized with the specified *tolerance* If this object is [`ICompoundCurve`](../../icompoundcurve/) - all curves from it are linearized and then joined into [`ILineString`](../../ilinestring/)
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | `tolerance` أصغر من أو يساوي `0`. |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 

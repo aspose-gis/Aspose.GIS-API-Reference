@@ -1,7 +1,7 @@
 ---
-title: "الفئة BufferLineSimplifier"
+title: "فئة BufferLineSimplifier"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Buffer.BufferLineSimplifier."
+description: "Aspose.Gis.Topology.Buffer.BufferLineSimplifier فئة."
 type: docs
 weight: 4800
 url: /ar/net/aspose.gis.topology.buffer/bufferlinesimplifier/

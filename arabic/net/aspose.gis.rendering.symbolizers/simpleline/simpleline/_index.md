@@ -1,7 +1,7 @@
 ---
 title: "SimpleLine.SimpleLine"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SimpleLine. ينشئ مثالًا جديدًا"
+description: "منشئ SimpleLine. ينشئ مثلاً جديداً"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
@@ -24,7 +24,7 @@ public SimpleLine()
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-يُهيئ مثالًا جديدًا من الفئة [`SimpleLine`](../).
+يُهيئ مثلاً جديداً من الفئة [`SimpleLine`](../).
 
 ```csharp
 public SimpleLine(SimpleLine other)
@@ -34,11 +34,11 @@ public SimpleLine(SimpleLine other)
 | --- | --- | --- |
 | other | SimpleLine | الـ [`SimpleLine`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

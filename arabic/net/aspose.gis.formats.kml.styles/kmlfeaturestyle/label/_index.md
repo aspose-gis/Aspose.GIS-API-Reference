@@ -1,14 +1,14 @@
 ---
 title: "KmlFeatureStyle.Label"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlFeatureStyle. تحدد كيفية رسم تسميات العنصر. استخدم null للإشارة إلى نمط مفقود. القيمة الافتراضية هي null"
+description: "خاصية KmlFeatureStyle. تحدد كيف يتم رسم تسميات Feature. استخدم null للإشارة إلى نمط مفقود. القيمة الافتراضية هي null"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/label/
 ---
 ## KmlFeatureStyle.Label property
 
-تحدد كيفية رسم تسميات العنصر. استخدم `null` للإشارة إلى نمط مفقود. القيمة الافتراضية هي `null`.
+يحدد كيفية رسم تسميات الميزة. استخدم `null` للإشارة إلى نمط مفقود. القيمة الافتراضية هي `null`.
 
 ```csharp
 public KmlLabelStyle Label { get; set; }

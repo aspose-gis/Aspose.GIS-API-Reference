@@ -1,7 +1,7 @@
 ---
 title: "IdentifiableObject.Identifier"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IdentifiableObject. معرف هذا الكائن القابل للتحديد"
+description: "خاصية IdentifiableObject. معرف هذا الكائن القابل للتعريف"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.spatialreferencing/identifiableobject/identifier/

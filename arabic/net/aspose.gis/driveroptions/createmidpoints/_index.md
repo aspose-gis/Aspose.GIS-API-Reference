@@ -1,7 +1,7 @@
 ---
 title: "DriverOptions.CreateMidpoints"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية DriverOptions. تحدد ما إذا كان يتم إضافة نقطة جديدة في الوسط لكل مقطع من الشكل الهندسي. القيمة الافتراضية هي false"
+description: "خاصية DriverOptions. تحدد ما إذا كان يتم إضافة نقطة جديدة في الوسط لكل مقطع من الشكل. القيمة الافتراضية هي false"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/driveroptions/createmidpoints/

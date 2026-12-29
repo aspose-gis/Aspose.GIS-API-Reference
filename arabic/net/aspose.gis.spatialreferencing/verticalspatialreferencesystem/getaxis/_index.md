@@ -16,17 +16,17 @@ public override Axis GetAxis(int dimension)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| البُعد | Int32 | عدد الأبعاد. |
+| dimension | Int32 | عدد الأبعاد. |
 
 ### قيمة الإرجاع
 
-Axis الذي يصف البُعد.
+المحور الذي يصف البُعد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* أقل من 0 أو أكبر أو يساوي [`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* أقل من 0 أو أكبر أو يساوي [`DimensionsCount`](../dimensionscount/). |
 
 ### انظر أيضًا
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparame
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodName property
 
-اسم طريقة الإسقاط. لا توجد قيمة افتراضية ويجب عليك ضبط هذا المعامل ليكون غير `null`، لأن SRS المُسقَّط بدون اسم طريقة إسقاط لا فائدة منه.
+اسم طريقة الإسقاط. لا توجد قيمة افتراضية ويجب عليك تعيين هذه المعلمة إلى قيمة غير `null`، لأن الـ SRS المُسقَّط بدون اسم طريقة إسقاط لا فائدة منه.
 
 ```csharp
 public string ProjectionMethodName { get; set; }

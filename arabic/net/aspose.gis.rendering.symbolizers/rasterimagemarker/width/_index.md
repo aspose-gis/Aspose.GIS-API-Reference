@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
 public Measurement Width { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | القيمة أقل من الصفر. |
+| ArgumentOutOfRangeException | القيمة أصغر من الصفر. |
 
 ### انظر أيضًا
 

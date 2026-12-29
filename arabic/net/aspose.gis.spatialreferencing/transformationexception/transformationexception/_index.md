@@ -32,7 +32,7 @@ public TransformationException(string message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| message | String | رسالة الخطأ. |
+| رسالة | String | رسالة الخطأ. |
 
 ### انظر أيضًا
 
@@ -52,8 +52,8 @@ public TransformationException(string message, Exception inner)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| message | String | رسالة الخطأ. |
-| inner | Exception | الاستثناء الداخلي |
+| رسالة | String | رسالة الخطأ. |
+| داخلي | استثناء | الاستثناء الداخلي |
 
 ### انظر أيضًا
 

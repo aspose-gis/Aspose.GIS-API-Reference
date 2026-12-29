@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.HasCurveGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IGeometry. يحصل على قيمة تشير إلى ما إذا كان هذا الشكل هو أو يحتوي على منحنى غير خطي"
+description: "خاصية IGeometry. تحصل على قيمة تشير إلى ما إذا كان هذا الشكل الهندسي هو منحنى أو يحتوي على منحنى وليس شكلًا هندسيًا خطيًا"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geometries/igeometry/hascurvegeometry/
 ---
 ## IGeometry.HasCurveGeometry property
 
-يحصل على قيمة تشير إلى ما إذا كانت هذه الـ geometry هي أو تحتوي على هندسة منحنية (غير خطية).
+يحصل على قيمة تشير إلى ما إذا كانت هذه الهندسة أو تحتوي على هندسة منحنى (غير خطية).
 
 ```csharp
 public bool HasCurveGeometry { get; }

@@ -1,7 +1,7 @@
 ---
-title: "بنية ProjectionParameterValueEntry"
+title: "الهيكل ProjectionParameterValueEntry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Epsg.ProjectionParameterValueEntry."
+description: "الهيكل Aspose.Gis.Epsg.ProjectionParameterValueEntry."
 type: docs
 weight: 1560
 url: /ar/net/aspose.gis.epsg/projectionparametervalueentry/

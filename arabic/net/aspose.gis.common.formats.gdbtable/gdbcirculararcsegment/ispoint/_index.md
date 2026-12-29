@@ -1,5 +1,5 @@
 ---
-title: "GdbCircularArcSegment.IsPoint"
+title: "GdbCircularArcSegment.نقطة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "GdbCircularArcSegment خاصية."
 type: docs

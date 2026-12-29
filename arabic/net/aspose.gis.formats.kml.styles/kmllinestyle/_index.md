@@ -24,9 +24,9 @@ public class KmlLineStyle : KmlAbstractColorStyle
 
 | الاسم | الوصف |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | تحدد لون العنصر الرسومي. القيمة الافتراضية White. |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | تحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: normal. |
-| [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | عرض الخط بالبكسل. القيمة الافتراضية هي '1'. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | تحدد لون العنصر الرسومي. القيمة الافتراضية أبيض. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | تحدد وضع اللون للعنصر الرسومي. القيمة الافتراضية: عادي. |
+| [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | عرض الخط، بالبكسل. القيمة الافتراضية هي '1'. |
 
 ### انظر أيضًا
 

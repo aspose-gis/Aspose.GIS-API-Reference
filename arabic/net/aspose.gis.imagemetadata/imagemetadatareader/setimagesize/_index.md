@@ -1,7 +1,7 @@
 ---
 title: "ImageMetadataReader.SetImageSize"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ImageMetadataReader. حفظ وسوم EXIF ImageWidth و ImageHeight مع إضافة أو استبدال البيانات"
+description: "طريقة ImageMetadataReader. حفظ علامات EXIF ImageWidth و ImageHeight وإضافة أو استبدال البيانات"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.imagemetadata/imagemetadatareader/setimagesize/
@@ -16,8 +16,8 @@ public void SetImageSize(int width, int height)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العرض | Int32 | العرض. |
-| الارتفاع | Int32 | الارتفاع. |
+| width | Int32 | العرض. |
+| height | Int32 | الارتفاع. |
 
 ### انظر أيضًا
 

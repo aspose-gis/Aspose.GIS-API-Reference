@@ -1,7 +1,7 @@
 ---
 title: "GdbShapeFieldDescription.GdbShapeFieldDescription"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbShapeFieldDescription منشئ. المنشئ الافتراضي"
+description: "منشئ GdbShapeFieldDescription. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbshapefielddescription/gdbshapefielddescription/

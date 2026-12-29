@@ -1,7 +1,7 @@
 ---
-title: "الفئة Feature"
+title: "فئة Feature"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Feature. ميزة جغرافية مكوّنة من شكل وسمات معرفة من قبل المستخدم"
+description: "فئة Aspose.Gis.Feature. ميزة جغرافية مكوّنة من شكل هندسي وسمات معرفة من قبل المستخدم"
 type: docs
 weight: 1620
 url: /ar/net/aspose.gis/feature/
@@ -18,7 +18,7 @@ public class Feature
 
 | الاسم | الوصف |
 | --- | --- |
-| [Geometry](../../aspose.gis/feature/geometry/) { get; set; } | يحصل أو يعيّن الشكل للميزة. لا يمكن أن يكون `null`، استخدم [`Null`](../../aspose.gis.geometries/geometry/null/) للإشارة إلى شكل مفقود. |
+| [Geometry](../../aspose.gis/feature/geometry/) { get; set; } | يحصل أو يعيّن الشكل الهندسي للميزة. لا يمكن أن يكون `null`، استخدم [`Null`](../../aspose.gis.geometries/geometry/null/) للإشارة إلى الشكل الهندسي المفقود. |
 
 ## الطرق
 
@@ -30,14 +30,14 @@ public class Feature
 | [GetValueOrDefault](../../aspose.gis/feature/getvalueordefault/#getvalueordefault)(string, object) | يحصل على قيمة سمة، أو [`DefaultValue`](../featureattribute/defaultvalue/) إذا كانت القيمة غير محددة أو `null`. |
 | [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_1)(string) | يحصل على قيمة سمة، أو [`DefaultValue`](../featureattribute/defaultvalue/) إذا كانت القيمة غير محددة أو `null`. |
 | [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_2)(string, object) | يحصل على قيمة سمة، أو [`DefaultValue`](../featureattribute/defaultvalue/) إذا كانت القيمة غير محددة أو `null`. |
-| [GetValues](../../aspose.gis/feature/getvalues/)(object[], object) | يعيد القيم لجميع السمات في مصفوفة. |
-| [GetValuesDump](../../aspose.gis/feature/getvaluesdump/)(object) | يعيد القيم لجميع السمات في مصفوفة. يُنصح باستخدام طريقة [`GetValues`](./getvalues/) لتجنب تخصيص ذاكرة إضافي. |
+| [GetValues](../../aspose.gis/feature/getvalues/)(object[], object) | يرجع القيم لجميع السمات في مصفوفة. |
+| [GetValuesDump](../../aspose.gis/feature/getvaluesdump/)(object) | يرجع القيم لجميع السمات في مصفوفة. يُنصح باستخدام طريقة [`GetValues`](./getvalues/) لتجنب تخصيص الذاكرة الإضافي. |
 | [GetValuesList&lt;T&gt;](../../aspose.gis/feature/getvalueslist/)(string, string, int) | يحصل على قيم تسلسل السمات كقائمة. |
 | [IsValueNull](../../aspose.gis/feature/isvaluenull/)(string) | يحدد ما إذا كانت السمة المحددة قد تم تعيينها صراحةً إلى القيمة `null`. |
-| [IsValueSet](../../aspose.gis/feature/isvalueset/)(string) | يتحقق مما إذا كانت قيمة السمة مُعينة في هذه الميزة. |
-| [SetValue&lt;T&gt;](../../aspose.gis/feature/setvalue/)(string, T) | يضبط قيمة جديدة لسمة. |
-| [SetValueNull](../../aspose.gis/feature/setvaluenull/)(string) | يضبط قيمة السمة إلى `null`. |
-| [SetValues](../../aspose.gis/feature/setvalues/)(object[]) | يضبط قيمًا جديدة لجميع السمات. كما يُنصح باستخدام طريقة [`CopyValues`](./copyvalues/) لتبسيط تعيين القيم في استدعاء واحد. |
+| [IsValueSet](../../aspose.gis/feature/isvalueset/)(string) | يتحقق مما إذا كانت قيمة السمة مضبوطة في هذه الميزة. |
+| [SetValue&lt;T&gt;](../../aspose.gis/feature/setvalue/)(string, T) | يعيّن قيمة جديدة لسمة. |
+| [SetValueNull](../../aspose.gis/feature/setvaluenull/)(string) | يعيّن قيمة السمة إلى `null`. |
+| [SetValues](../../aspose.gis/feature/setvalues/)(object[]) | يعيّن قيمًا جديدة لجميع السمات. كما يُنصح باستخدام طريقة [`CopyValues`](./copyvalues/) لتبسيط تعيين القيم في استدعاء واحد. |
 | [UnsetValue](../../aspose.gis/feature/unsetvalue/)(string) | يزيل قيمة السمة من هذه الميزة. |
 
 ### انظر أيضًا

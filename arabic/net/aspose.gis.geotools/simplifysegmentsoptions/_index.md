@@ -1,7 +1,7 @@
 ---
 title: "الفئة SimplifySegmentsOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.GeoTools.SimplifySegmentsOptions. خيارات لـ SimplifySegments"
+description: "الفئة Aspose.Gis.GeoTools.SimplifySegmentsOptions. خيارات لـ SimplifySegments"
 type: docs
 weight: 2620
 url: /ar/net/aspose.gis.geotools/simplifysegmentsoptions/
@@ -18,14 +18,14 @@ public class SimplifySegmentsOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
 | [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | إنشاء نسخة من المثيل `SimplifySegmentsOptions`. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | معامل للتحقق هو نقطة قريبة من مقطع الخط. القيمة الافتراضية هي 0. |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | معامل للتحقق ما إذا كانت النقطة قريبة من قطعة الخط. القيمة الافتراضية هي 0. |
 
 ## الطرق
 

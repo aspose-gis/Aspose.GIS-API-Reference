@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.FirstIndexBlockPosition"
+title: "رأس الخريطة.موضع أول كتلة فهرس"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/firstindexblockposition/

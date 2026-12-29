@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geotools/geometryoperations/extractgeometrycollection/
 ---
 ## GeometryOperations.ExtractGeometryCollection method
 
-استخراج مجموعة الهندسة من الطبقة
+استخراج مجموعة الأشكال الهندسية من الطبقة
 
 ```csharp
 public static IGeometry ExtractGeometryCollection(VectorLayer layer)
@@ -16,7 +16,7 @@ public static IGeometry ExtractGeometryCollection(VectorLayer layer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة الإدخال |
+| layer | VectorLayer | طبقة الإدخال |
 
 ### قيمة الإرجاع
 

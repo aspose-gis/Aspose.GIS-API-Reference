@@ -1,14 +1,14 @@
 ---
 title: "ImageMetadataReader.ReadData"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ImageMetadataReader. تستخرج جميع وسوم EXIF المدعومة"
+description: "طريقة ImageMetadataReader. استخراج جميع وسوم EXIF المدعومة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.imagemetadata/imagemetadatareader/readdata/
 ---
 ## ImageMetadataReader.ReadData method
 
-يستخرج جميع علامات EXIF المدعومة
+يستخرج جميع وسوم EXIF المدعومة
 
 ```csharp
 public ImageData ReadData()
@@ -16,7 +16,7 @@ public ImageData ReadData()
 
 ### قيمة الإرجاع
 
-ImageData التي تمثل مجموعة الوسوم المدعومة
+ImageData التي تمثل مجموعة من الوسوم المدعومة
 
 ### انظر أيضًا
 

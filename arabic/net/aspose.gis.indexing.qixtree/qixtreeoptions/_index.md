@@ -1,7 +1,7 @@
 ---
-title: "الفئة QixTreeOptions"
+title: "الفئة QixTree"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Indexing.QixTree.QixTreeOptions."
+description: "الفئة Aspose.Gis.Indexing.QixTree.QixTree."
 type: docs
 weight: 3150
 url: /ar/net/aspose.gis.indexing.qixtree/qixtreeoptions/

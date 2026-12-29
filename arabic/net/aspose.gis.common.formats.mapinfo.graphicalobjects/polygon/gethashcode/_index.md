@@ -1,7 +1,7 @@
 ---
 title: "Polygon.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Polygon."
+description: "Polygon طريقة."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/gethashcode/

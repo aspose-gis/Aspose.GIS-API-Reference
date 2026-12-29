@@ -1,14 +1,14 @@
 ---
 title: "NumericFormat.RoundTrip"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية NumericFormat. يحول ويحاول التأكد من أن القيمة الرقمية التي تم تحويلها إلى سلسلة يتم تحليلها مرة أخرى إلى نفس القيمة الرقمية"
+description: "خاصية NumericFormat. تقوم بتحويل القيمة الرقمية إلى سلسلة وتحاول ضمان أن يتم تحليل السلسلة مرة أخرى إلى نفس القيمة الرقمية."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-يحول ويحاول التأكد من أن القيمة العددية التي تم تحويلها إلى سلسلة تُعاد تحليلها إلى نفس القيمة العددية.
+يقوم بالتحويل ويحاول ضمان أن القيمة الرقمية التي تم تحويلها إلى سلسلة يتم تحليلها مرة أخرى إلى نفس القيمة الرقمية.
 
 ```csharp
 public static NumericFormat RoundTrip { get; }

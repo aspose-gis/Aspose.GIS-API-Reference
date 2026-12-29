@@ -1,14 +1,14 @@
 ---
 title: "LayeredSymbolizer.GetEnumerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة LayeredSymbolizer. تُعيد عدّاداً يتنقل عبر المجموعة"
+description: "طريقة LayeredSymbolizer. تُعيد مُعددًا يتنقل عبر المجموعة"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/
 ---
 ## LayeredSymbolizer.GetEnumerator method
 
-يرجع عدّادًا يتنقل عبر المجموعة.
+يعيد عدّادًا يتنقل عبر المجموعة.
 
 ```csharp
 public IEnumerator<VectorSymbolizer> GetEnumerator()
@@ -16,7 +16,7 @@ public IEnumerator<VectorSymbolizer> GetEnumerator()
 
 ### قيمة الإرجاع
 
-عداد يمكن استخدامه للتنقل عبر المجموعة.
+عدّاد يمكن استخدامه للتنقل عبر المجموعة.
 
 ### انظر أيضًا
 

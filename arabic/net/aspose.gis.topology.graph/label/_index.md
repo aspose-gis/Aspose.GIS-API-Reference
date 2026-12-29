@@ -1,7 +1,7 @@
 ---
-title: "فئة Label"
+title: "الفئة Label"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Graph.Label."
+description: "Aspose.Gis.Topology.Graph.Label فئة."
 type: docs
 weight: 4920
 url: /ar/net/aspose.gis.topology.graph/label/

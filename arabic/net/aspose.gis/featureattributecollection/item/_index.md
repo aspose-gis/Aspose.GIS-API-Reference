@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.Item"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttributeCollection. يحصل أو يضبط الـ FeatureAttribute عند الفهرس المحدد"
+description: "FeatureAttributeCollection property. تحصل أو تعيّن الـ FeatureAttribute في الفهرس المحدد"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-يحصل أو يضبط الـ [`FeatureAttribute`](../../featureattribute/) عند الفهرس المحدد.
+تحصل أو تعيّن الـ [`FeatureAttribute`](../../featureattribute/) في الفهرس المحدد.
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
@@ -16,13 +16,13 @@ public FeatureAttribute this[int index] { get; set; }
 
 | معامل | الوصف |
 | --- | --- |
-| فهرس | الفهرس الصفري للسمة التي يتم الحصول عليها أو ضبطها. |
+| الفهرس | الفهرس الصفري للخاصية التي سيتم الحصول عليها أو تعيينها. |
 
 ### قيمة الإرجاع
 
-السمة عند الفهرس المحدد.
+الخاصية في الفهرس المحدد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -40,7 +40,7 @@ public FeatureAttribute this[int index] { get; set; }
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-يحصل أو يضبط الـ [`FeatureAttribute`](../../featureattribute/) بالاسم المحدد.
+تحصل أو تعيّن الـ [`FeatureAttribute`](../../featureattribute/) بالاسم المحدد.
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
@@ -48,17 +48,17 @@ public FeatureAttribute this[string name] { get; }
 
 | معامل | الوصف |
 | --- | --- |
-| الاسم | اسم السمات. |
+| الاسم | اسم الخصائص. |
 
 ### قيمة الإرجاع
 
-السمة بالاسم المحدد، أو `null` إذا لم يتم العثور عليها.
+الخاصية بالاسم المحدد، أو `null` إذا لم تُعثر عليها.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

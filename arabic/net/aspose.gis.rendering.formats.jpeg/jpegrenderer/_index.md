@@ -1,14 +1,14 @@
 ---
 title: "الفئة JpegRenderer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer. معالج يعرض Map إلى ملف JPEG"
+description: "Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer الفئة. عارض يقوم بتحويل الخريطة إلى ملف JPEG."
 type: docs
 weight: 4020
 url: /ar/net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 ---
 ## JpegRenderer class
 
-مُعالج [`Renderer`](../../aspose.gis.rendering/renderer/) الذي يعرض [`Map`](../../aspose.gis.rendering/map/) إلى ملف JPEG.
+عارض [`Renderer`](../../aspose.gis.rendering/renderer/) يقوم بتحويل [`Map`](../../aspose.gis.rendering/map/) إلى ملف JPEG.
 
 ```csharp
 public class JpegRenderer : Renderer
@@ -18,8 +18,8 @@ public class JpegRenderer : Renderer
 
 | الاسم | الوصف |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | يعرض الخريطة. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | يعرض الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | يرسم الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | يرسم الخريطة. |
 
 ### انظر أيضًا
 

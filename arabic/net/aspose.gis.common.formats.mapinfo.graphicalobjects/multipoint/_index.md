@@ -1,7 +1,7 @@
 ---
 title: "الفئة MultiPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.MultiPoint."
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.MultiPoint الفئة."
 type: docs
 weight: 620
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/

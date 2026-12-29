@@ -1,7 +1,7 @@
 ---
-title: "الفئة IndexableStreamReader"
+title: "فئة IndexableStreamReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IO.IndexableStreamReader."
+description: "Aspose.Gis.Common.IO.IndexableStreamReader فئة."
 type: docs
 weight: 1260
 url: /ar/net/aspose.gis.common.io/indexablestreamreader/

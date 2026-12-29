@@ -24,7 +24,7 @@ public class KmlIconResource
 
 | الاسم | الوصف |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | تحدد موقع المورد كعنوان URL. القيمة الافتراضية هي `null` تعني عدم وجود href. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | تحدد موقع المورد كعنوان URL. القيمة الافتراضية هي `null` تعني أن href غير موجود. |
 
 ### انظر أيضًا
 

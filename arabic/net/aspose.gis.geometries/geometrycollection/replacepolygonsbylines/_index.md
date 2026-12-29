@@ -16,9 +16,9 @@ public IGeometryCollection ReplacePolygonsByLines()
 
 ### قيمة الإرجاع
 
-هندسة لا تحتوي على هندسات مضلعة. يتم تطبيق التحويلات التالية: يتم تحويل المضلعات إلى خطوط (تحويلها إلى LineStrings) وتُدمج الـ MultiPolygons في MultiLineStrings
+هندسة لا تحتوي على مضلعات. يتم تطبيق التحويلات التالية: يتم تحويل المضلعات إلى خطوط (تحويل إلى LineStrings) وتُدمج الـ MultiPolygons في MultiLineStrings
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

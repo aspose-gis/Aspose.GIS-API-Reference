@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.IsValid"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SpatialReferenceSystem. نفس Validate لكن لا تُرجع رسالة خطأ"
+description: "خاصية SpatialReferenceSystem. نفس Validate لكن لا تُرجع رسالة خطأ."
 type: docs
 weight: 150
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/
@@ -16,7 +16,7 @@ public bool IsValid { get; }
 
 ### قيمة الإرجاع
 
-`true` إذا كان الـ SRS صالحًا، `false` خلاف ذلك.
+`true` إذا كان SRS صالحًا، `false` خلاف ذلك.
 
 ### انظر أيضًا
 

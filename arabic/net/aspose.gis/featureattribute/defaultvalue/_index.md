@@ -1,29 +1,29 @@
 ---
 title: "FeatureAttribute.DefaultValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttribute. يحصل أو يعيّن قيمة للخاصية التي تشير إلى بيانات مفقودة"
+description: "خاصية FeatureAttribute. تحصل أو تعيّن قيمة للسمة تشير إلى بيانات مفقودة"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis/featureattribute/defaultvalue/
 ---
 ## FeatureAttribute.DefaultValue property
 
-يحصل أو يضبط قيمة للسمة، تشير إلى بيانات مفقودة.
+يحصل على أو يضبط قيمة للسمّة، تشير إلى بيانات مفقودة.
 
 ```csharp
 public object DefaultValue { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | السمة مقفلة. |
-| InvalidOperationException | الخاصية لا تسمح بقيم `null`. |
+| InvalidOperationException | الخاصية مقفلة. |
+| InvalidOperationException | السمة لا تسمح بقيم `null`. |
 
 ## ملاحظات
 
-هذه هي القيمة التي تمثل قطعة مفقودة من المعلومات، عندما لا تسمح خاصية بقيمة `null`. بالنسبة للخصائص التي تسمح بقيم `null` ([`CanBeNull`](../canbenull/) == `true`)، تكون `DefaultValue` هي `null` ما لم يتم تغييرها صراحةً.
+هذه هي القيمة التي تمثل قطعة مفقودة من المعلومات، عندما لا تسمح السمة بقيمة `null`. بالنسبة للسمات التي تسمح بقيم `null` ([`CanBeNull`](../canbenull/) == `true`)، تكون `DefaultValue` هي `null` ما لم يتم تغييرها صراحةً.
 
 ### انظر أيضًا
 

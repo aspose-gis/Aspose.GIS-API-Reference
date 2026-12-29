@@ -1,7 +1,7 @@
 ---
-title: "فئة DatabaseQueryDataSourceBuilder"
+title: "الفئة DatabaseQueryDataSourceBuilder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Formats.Database.DatabaseQueryDataSourceBuilder. توفر القدرة على تكوين استعلام إلى قاعدة البيانات لاستخراج المعلومات الجغرافية المكانية"
+description: "الفئة Aspose.Gis.Formats.Database.DatabaseQueryDataSourceBuilder. توفر القدرة على تكوين استعلام إلى قاعدة البيانات لاستخراج المعلومات الجغرافية المكانية"
 type: docs
 weight: 1750
 url: /ar/net/aspose.gis.formats.database/databasequerydatasourcebuilder/
@@ -21,10 +21,10 @@ public class DatabaseQueryDataSourceBuilder
 | [AddAttribute](../../aspose.gis.formats.database/databasequerydatasourcebuilder/addattribute/#addattribute)(string, AttributeDataType) | يضبط اسم الحقل الذي سيحتوي على معلومات سمة الميزة. |
 | [AddAttribute](../../aspose.gis.formats.database/databasequerydatasourcebuilder/addattribute/#addattribute_1)(string, AttributeDataType, DbType) | يضبط اسم الحقل الذي سيحتوي على معلومات سمة الميزة. |
 | [AsTrackableForChanges](../../aspose.gis.formats.database/databasequerydatasourcebuilder/astrackableforchanges/)(string, string, bool, string) | قم بتكوين الطبقة الناتجة لتتبع التغييرات وإنشاء مصدر بيانات لمزامنة التغييرات التي تم إجراؤها. |
-| [Build](../../aspose.gis.formats.database/databasequerydatasourcebuilder/build/)() | الطريقة تسترجع تنفيذًا لـ [`IDatabaseDataSource`](../idatabasedatasource/) |
+| [Build](../../aspose.gis.formats.database/databasequerydatasourcebuilder/build/)() | الطريقة تسترجع تنفيذًا للـ [`IDatabaseDataSource`](../idatabasedatasource/) |
 | [GeometryField](../../aspose.gis.formats.database/databasequerydatasourcebuilder/geometryfield/)(string) | يضبط اسم الحقل الذي سيتم استخراج الهندسة منه. |
-| [SridField](../../aspose.gis.formats.database/databasequerydatasourcebuilder/sridfield/)(string) | تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإسناد المكاني (srid). |
-| [UseExternalSrsFromQuery](../../aspose.gis.formats.database/databasequerydatasourcebuilder/useexternalsrsfromquery/)(string) | يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإسناد المكاني من طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS. |
+| [SridField](../../aspose.gis.formats.database/databasequerydatasourcebuilder/sridfield/)(string) | تكوين اسم حقل الاستعلام الذي سيحتوي على معرف نظام الإحداثيات المكانية (srid). |
+| [UseExternalSrsFromQuery](../../aspose.gis.formats.database/databasequerydatasourcebuilder/useexternalsrsfromquery/)(string) | يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام إحداثيات طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS. |
 
 ### انظر أيضًا
 

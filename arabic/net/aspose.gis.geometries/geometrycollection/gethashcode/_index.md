@@ -1,7 +1,7 @@
 ---
 title: "GeometryCollection.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GeometryCollection method. تعمل كدالة التجزئة الافتراضية"
+description: "طريقة GeometryCollection. تعمل كدالة التجزئة الافتراضية"
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.geometries/geometrycollection/gethashcode/

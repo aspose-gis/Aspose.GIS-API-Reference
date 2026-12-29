@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
 public double Opacity { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | المعامل أقل من 0 أو أكبر من 1. |
+| ArgumentOutOfRangeException | الوسيط أصغر من 0 أو أكبر من 1. |
 
 ### انظر أيضًا
 

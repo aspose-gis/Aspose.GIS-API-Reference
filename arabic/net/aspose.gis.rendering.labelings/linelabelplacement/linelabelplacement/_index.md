@@ -34,11 +34,11 @@ public LineLabelPlacement(LineLabelPlacement other)
 | --- | --- | --- |
 | other | LineLabelPlacement | الآخر [`LineLabelPlacement`](../) لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

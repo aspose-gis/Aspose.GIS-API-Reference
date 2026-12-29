@@ -1,14 +1,14 @@
 ---
 title: "CompoundSpatialReferenceSystem.IsCompound"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundSpatialReferenceSystem. تُعيد true"
+description: "خاصية CompoundSpatialReferenceSystem. تُرجع true"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/iscompound/
 ---
 ## CompoundSpatialReferenceSystem.IsCompound property
 
-تُعيد `true`.
+يرجع `true`.
 
 ```csharp
 public override bool IsCompound { get; }

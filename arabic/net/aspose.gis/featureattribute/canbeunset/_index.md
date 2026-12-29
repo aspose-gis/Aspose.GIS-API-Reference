@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttribute.CanBeUnset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttribute. تحصّل أو تعيّن قيمة تشير إلى ما إذا كان يمكن إغفال قيمة هذه السمة"
+description: "خاصية FeatureAttribute. تحصل أو تعيّن قيمة تشير إلى ما إذا كان يمكن حذف قيمة هذه السمة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/featureattribute/canbeunset/
 ---
 ## FeatureAttribute.CanBeUnset property
 
-يحصل أو يضبط قيمة تشير إلى ما إذا كان يمكن إغفال القيمة لهذه السمة.
+يحصل على أو يضبط قيمة تشير إلى ما إذا كان يمكن إغفال قيمة هذه السمة.
 
 ```csharp
 public bool CanBeUnset { get; set; }
@@ -16,13 +16,13 @@ public bool CanBeUnset { get; set; }
 
 ### Property Value
 
-`true` إذا كان يمكن إلغاء تعيين هذا الكائن؛ وإلا، `false`.
+`true` إذا كان هذا الكائن يمكن إلغاء تعيينه؛ وإلا `false`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | السمة مقفلة. |
+| InvalidOperationException | الخاصية مقفلة. |
 
 ### انظر أيضًا
 

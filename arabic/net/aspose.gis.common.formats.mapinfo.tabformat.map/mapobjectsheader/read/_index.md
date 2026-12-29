@@ -1,5 +1,5 @@
 ---
-title: "MapObjectsHeader.Read"
+title: "MapObjectsHeader اقرأ"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "MapObjectsHeader طريقة."
 type: docs

@@ -1,7 +1,7 @@
 ---
 title: "Label.Priority"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Label خاصية."
+description: "خاصية Label."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.labeling/label/priority/

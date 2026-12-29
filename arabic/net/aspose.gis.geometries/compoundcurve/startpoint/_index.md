@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.StartPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundCurve. تُرجع نسخة من نقطة البداية للمنحنى"
+description: "خاصية CompoundCurve. تُعيد نسخة من نقطة البداية للمنحنى"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.geometries/compoundcurve/startpoint/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.geometries/compoundcurve/startpoint/
 public override IPoint StartPoint { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

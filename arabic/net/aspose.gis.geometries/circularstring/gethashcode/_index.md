@@ -1,7 +1,7 @@
 ---
 title: "CircularString.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CircularString. تعمل كدالة تجزئة افتراضية"
+description: "طريقة CircularString. تعمل كدالة التجزئة الافتراضية"
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.geometries/circularstring/gethashcode/

@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.GetLength"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. تحسب طول هذه الهندسة"
+description: "طريقة IGeometry. تحسب طول هذا الشكل الهندسي"
 type: docs
 weight: 250
 url: /ar/net/aspose.gis.geometries/igeometry/getlength/
@@ -16,7 +16,7 @@ public double GetLength()
 
 ### قيمة الإرجاع
 
-طول هذه الهندسة. المحيط إذا كانت هذه [`Polygon`](../../polygon/). مجموع أطوال عناصر هذه الهندسة إذا كانت هذه الهندسة [`GeometryCollection`](../../geometrycollection/).
+طول هذا الشكل الهندسي. المحيط إذا كان هذا [`Polygon`](../../polygon/). مجموع أطوال عناصر هذا الشكل الهندسي إذا كان هذا الشكل الهندسي عبارة عن [`GeometryCollection`](../../geometrycollection/).
 
 ### انظر أيضًا
 

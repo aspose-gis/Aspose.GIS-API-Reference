@@ -1,14 +1,14 @@
 ---
 title: "GeographicDatum.Wgs72"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeographicDatum. نقطة مرجعية WGS 72"
+description: "خاصية GeographicDatum. datum WGS 72"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.spatialreferencing/geographicdatum/wgs72/
 ---
 ## GeographicDatum.Wgs72 property
 
-المرجع WGS 72.
+نقطة البيانات WGS 72.
 
 ```csharp
 public static GeographicDatum Wgs72 { get; }

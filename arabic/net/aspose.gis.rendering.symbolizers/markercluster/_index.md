@@ -1,7 +1,7 @@
 ---
 title: "الفئة MarkerCluster"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Rendering.Symbolizers.MarkerCluster فئة. مُرمّز مجموعة العلامات"
+description: "الفئة Aspose.Gis.Rendering.Symbolizers.MarkerCluster. مُرمّز مجموعة العلامات."
 type: docs
 weight: 4290
 url: /ar/net/aspose.gis.rendering.symbolizers/markercluster/
@@ -18,16 +18,16 @@ public class MarkerCluster : VectorSymbolizer
 
 | الاسم | الوصف |
 | --- | --- |
-| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | ينشئ مثلاً جديداً من الفئة `MarkerCluster`. |
-| [MarkerCluster](markercluster/#constructor)(Measurement) | ينشئ مثلاً جديداً من الفئة `MarkerCluster`. |
+| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | ينشئ مثيلاً جديدًا للفئة `MarkerCluster`. |
+| [MarkerCluster](markercluster/#constructor)(Measurement) | ينشئ مثيلاً جديدًا للفئة `MarkerCluster`. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | استدعاء رد نداء يُستخدم لتكوين هذا المُرمّز قبل رسم مركز المجموعة. |
-| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | يحدد مُرمّز العلامة في مركز المجموعة. |
-| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | يحدد مُرمّز العلامة لنقاط المجموعة المتداخلة. الافتراضي هو [`Null`](../vectorsymbolizer/null/). |
+| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | استدعاء رد نداء يُستخدم لتكوين هذا المُرمّز قبل رسم مركز العنقود. |
+| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | يحدد مُرمّز العلامة في مركز العنقود. |
+| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | يحدد مُرمّز العلامة لنقاط العنقود المتداخلة. القيمة الافتراضية هي [`Null`](../vectorsymbolizer/null/). |
 
 ### انظر أيضًا
 

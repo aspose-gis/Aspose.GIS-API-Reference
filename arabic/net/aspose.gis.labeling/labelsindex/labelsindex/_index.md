@@ -1,7 +1,7 @@
 ---
 title: "LabelsIndex.LabelsIndex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LabelsIndex منشئ. المنشئ الافتراضي"
+description: "منشئ LabelsIndex. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.labeling/labelsindex/labelsindex/

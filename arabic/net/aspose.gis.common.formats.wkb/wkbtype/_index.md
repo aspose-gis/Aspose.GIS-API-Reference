@@ -1,7 +1,7 @@
 ---
-title: "تعداد WkbType"
+title: "التعداد WkbType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.Wkb.WkbType عدد."
+description: "التعداد Aspose.Gis.Common.Formats.Wkb.WkbType."
 type: docs
 weight: 980
 url: /ar/net/aspose.gis.common.formats.wkb/wkbtype/

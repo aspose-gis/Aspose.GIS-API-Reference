@@ -1,14 +1,14 @@
 ---
 title: "PolygonGeneratorOptions.PolygonGeneratorOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PolygonGeneratorOptions constructor. إنشاء كائن مع الحقول الأولية بشكل افتراضي"
+description: "PolygonGeneratorOptions مُنشئ. إنشاء نسخة مع الحقول الأولية بشكل افتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools/polygongeneratoroptions/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions constructor
 
-إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
+إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
 
 ```csharp
 public PolygonGeneratorOptions()

@@ -1,7 +1,7 @@
 ---
-title: "الفئة Line"
+title: "فئة Line"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Line الفئة."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Line."
 type: docs
 weight: 610
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/

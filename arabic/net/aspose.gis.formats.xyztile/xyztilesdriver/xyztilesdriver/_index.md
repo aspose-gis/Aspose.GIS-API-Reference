@@ -1,7 +1,7 @@
 ---
 title: "XyzTilesDriver.XyzTilesDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ XyzTilesDriver. المنشئ الافتراضي"
+description: "XyzTilesDriver منشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/

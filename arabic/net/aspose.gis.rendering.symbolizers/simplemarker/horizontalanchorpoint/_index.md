@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.HorizontalAnchorPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد أي جانب من شكل العلامة سيتم محاذاته أفقياً مع موقع النقطة"
+description: "خاصية SimpleMarker. يحدد أي جانب من شكل العلامة سيتم محاذاته أفقياً مع موقع النقطة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/

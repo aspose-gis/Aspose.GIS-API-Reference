@@ -1,7 +1,7 @@
 ---
 title: "PolygonGeneratorOptions.ToString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PolygonGeneratorOptions. تُرجع سلسلة تمثل الكائن الحالي"
+description: "PolygonGeneratorOptions طريقة. تُرجع سلسلة تمثل الكائن الحالي"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
@@ -16,7 +16,7 @@ public override string ToString()
 
 ### قيمة الإرجاع
 
-سلسلة تمثِّل الكائن الحالي.
+سلسلة تمثل الكائن الحالي.
 
 ### انظر أيضًا
 

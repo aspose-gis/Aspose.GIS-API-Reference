@@ -1,7 +1,7 @@
 ---
 title: "Arc.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Arc طريقة."
+description: "طريقة Arc."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/op_inequality/

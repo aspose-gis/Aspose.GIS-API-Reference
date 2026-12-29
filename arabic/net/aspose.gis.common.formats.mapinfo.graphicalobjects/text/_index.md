@@ -1,7 +1,7 @@
 ---
 title: "الفئة Text"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Text."
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Text الفئة."
 type: docs
 weight: 700
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/text/

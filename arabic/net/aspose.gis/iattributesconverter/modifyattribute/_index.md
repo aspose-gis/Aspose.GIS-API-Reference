@@ -1,14 +1,14 @@
 ---
 title: "IAttributesConverter.ModifyAttribute"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IAttributesConverter. تعدّل FeatureAttribute حسب الحاجة للطبقة المستهدفة"
+description: "طريقة IAttributesConverter. تُعدل FeatureAttribute حسب الحاجة للطبقة المستهدفة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-يضبط [`FeatureAttribute`](../../featureattribute/) حسب الحاجة للطبقة المستهدفة.
+تُعدل [`FeatureAttribute`](../../featureattribute/) حسب الحاجة للطبقة المستهدفة.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
@@ -16,8 +16,8 @@ public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| سمة | FeatureAttribute | نسخة من سمة الطبقة المصدر. |
-| الإجراءات | AttributesConverterActions | يحدد الإجراءات الاختيارية مع سمات الطبقة الوجهة. على سبيل المثال، يسمح لنا باستبعاد السمة الخاصة بنا. |
+| سمة | FeatureAttribute | نسخة من سمة في الطبقة المصدر. |
+| actions | AttributesConverterActions | يحدد الإجراءات الاختيارية مع سمات الطبقة الوجهة. على سبيل المثال، يسمح لنا باستبعاد السمة الخاصة بنا. |
 
 ### انظر أيضًا
 

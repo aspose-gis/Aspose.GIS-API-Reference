@@ -1,7 +1,7 @@
 ---
-title: "الفئة OffsetCurveBuilder"
+title: "فئة OffsetCurveBuilder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Buffer.OffsetCurveBuilder."
+description: "Aspose.Gis.Topology.Buffer.OffsetCurveBuilder فئة."
 type: docs
 weight: 4830
 url: /ar/net/aspose.gis.topology.buffer/offsetcurvebuilder/

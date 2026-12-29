@@ -1,7 +1,7 @@
 ---
 title: "Drivers.TiffW"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Drivers خاصية. محرك لتنسيق TiffW النقطي."
+description: "خاصية Drivers. برنامج تشغيل لتنسيق TiffW raster"
 type: docs
 weight: 230
 url: /ar/net/aspose.gis/drivers/tiffw/

@@ -1,7 +1,7 @@
 ---
 title: "RasterStatistics.Min"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterStatistics. القيمة الدنيا للخلايا أو قيم البكسل المُحصاة"
+description: "خاصية RasterStatistics. القيمة الدنيا للخلية أو قيم البكسل التي تم حسابها"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.raster/rasterstatistics/min/

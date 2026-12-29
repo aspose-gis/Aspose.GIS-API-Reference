@@ -1,7 +1,7 @@
 ---
 title: "الفئة PaintEngine"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PaintEngine الفئة."
+description: "فئة Aspose.Gis.Painting.PaintEngine."
 type: docs
 weight: 3460
 url: /ar/net/aspose.gis.painting/paintengine/

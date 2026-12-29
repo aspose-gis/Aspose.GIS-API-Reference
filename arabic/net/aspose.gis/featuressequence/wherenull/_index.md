@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.WhereNull"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تختار الكائنات ذات السمة التي تساوي `null`."
+description: "طريقة FeaturesSequence. تختار الـ features التي لها سمة مساوية لـ null"
 type: docs
 weight: 140
 url: /ar/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-يختار المعالم التي تكون قيمة الخاصية فيها مساوية لـ null.
+يختار الميزات التي سمةها تساوي null.
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
@@ -16,17 +16,17 @@ public virtual FeaturesSequence WhereNull(string attributeName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| attributeName | String | السمة المراد التصفية بناءً عليها. |
+| attributeName | String | السمة للترشيح بناءً عليها. |
 
 ### قيمة الإرجاع
 
-الكائنات التي قيمة سمتها تساوي `null`.
+الـ features التي قيمة سمتها مساوية لـ null.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الكائنات هذا. |
+| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الـ features هذا. |
 
 ### انظر أيضًا
 

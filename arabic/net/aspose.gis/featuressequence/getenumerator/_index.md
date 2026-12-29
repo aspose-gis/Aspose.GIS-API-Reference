@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.GetEnumerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تُرجع مُعدِّدًا يتنقل عبر المجموعة"
+description: "طريقة FeaturesSequence. تُعيد مُعدِّدًا يتنقل عبر المجموعة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/featuressequence/getenumerator/
 ---
 ## FeaturesSequence.GetEnumerator method
 
-يرجع عدّادًا يتنقل عبر المجموعة.
+يعيد عدّادًا يتنقل عبر المجموعة.
 
 ```csharp
 public abstract IEnumerator<Feature> GetEnumerator()
@@ -16,13 +16,13 @@ public abstract IEnumerator<Feature> GetEnumerator()
 
 ### قيمة الإرجاع
 
-عداد يمكن استخدامه للتنقل عبر المجموعة.
+عدّاد يمكن استخدامه للتنقل عبر المجموعة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | يتم إلقاؤه إذا لم تكن العملية مدعومة من قبل الطبقة. |
+| InvalidOperationException | يُرمى إذا لم تكن العملية مدعومة من قبل الطبقة. |
 
 ### انظر أيضًا
 

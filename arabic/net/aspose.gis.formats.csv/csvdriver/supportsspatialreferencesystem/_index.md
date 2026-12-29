@@ -1,14 +1,14 @@
 ---
 title: "CsvDriver.SupportsSpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CsvDriver. تحدد ما إذا كان نظام الإحداثيات المحدد مدعومًا من قبل السائق"
+description: "طريقة CsvDriver. تحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.formats.csv/csvdriver/supportsspatialreferencesystem/
 ---
 ## CsvDriver.SupportsSpatialReferenceSystem method
 
-يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل البرنامج تشغيل.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,7 +16,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
@@ -24,7 +24,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 ## ملاحظات
 
-بالنسبة إلى CSV، نظام الإحداثيات المدعوم الوحيد هو WGS84.
+بالنسبة إلى CSV، نظام الإحداثيات المكانية الوحيد المدعوم هو WGS84.
 
 ### انظر أيضًا
 

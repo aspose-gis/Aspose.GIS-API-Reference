@@ -1,7 +1,7 @@
 ---
 title: "Axis.Name"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Axis. اسم هذا المحور"
+description: "خاصية Axis. اسم هذا axis"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.spatialreferencing/axis/name/

@@ -1,7 +1,7 @@
 ---
 title: "Color.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Color طريقة."
+description: "طريقة Color."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/color/op_inequality/

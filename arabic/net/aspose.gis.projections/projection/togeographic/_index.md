@@ -1,7 +1,7 @@
 ---
 title: "Projection.ToGeographic"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Projection طريقة."
+description: "طريقة Projection."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.projections/projection/togeographic/

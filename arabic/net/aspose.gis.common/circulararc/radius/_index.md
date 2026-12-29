@@ -1,7 +1,7 @@
 ---
-title: "CircularArc.Radius"
+title: "CircularArc.نصف_القطر"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CircularArc property."
+description: "CircularArc خاصية."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.common/circulararc/radius/

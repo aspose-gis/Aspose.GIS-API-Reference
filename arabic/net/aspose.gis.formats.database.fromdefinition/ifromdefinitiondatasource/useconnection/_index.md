@@ -1,7 +1,7 @@
 ---
 title: "IFromDefinitionDataSource.UseConnection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IFromDefinitionDataSource. تكوين إلزامي للاتصال الحالي"
+description: "طريقة IFromDefinitionDataSource. تكوين إلزامي للاتصال الحالي."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/useconnection/
@@ -16,7 +16,7 @@ public void UseConnection(DbConnection connection)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الاتصال | DbConnection | كائن الاتصال. |
+| الاتصال | DbConnection | كائن Connection. |
 
 ### انظر أيضًا
 

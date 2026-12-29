@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-ينشئ قاعدة جديدة تطبق رمزًا على الميزة كلما لم تتطابق مع أي قاعدة تصفية.
+ينشئ قاعدة جديدة تطبق symbolizer على الميزة كلما لم تتطابق مع أي قاعدة تصفية.
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)

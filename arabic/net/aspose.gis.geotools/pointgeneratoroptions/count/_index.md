@@ -1,14 +1,14 @@
 ---
 title: "PointGeneratorOptions.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PointGeneratorOptions property. عدد النقاط لإنشائها"
+description: "خاصية PointGeneratorOptions. عدد النقاط لإنشائها"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools/pointgeneratoroptions/count/
 ---
 ## PointGeneratorOptions.Count property
 
-عدد النقاط لإنشائها.
+عدد النقاط التي سيتم إنشاؤها.
 
 ```csharp
 public int Count { get; set; }

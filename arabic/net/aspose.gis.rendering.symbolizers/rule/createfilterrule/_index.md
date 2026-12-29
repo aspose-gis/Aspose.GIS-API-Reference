@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering.symbolizers/rule/createfilterrule/
 ---
 ## Rule.CreateFilterRule method
 
-ينشئ قاعدة جديدة تطبق رمزًا على الميزة كلما نجحت في التصفية.
+ينشئ قاعدة جديدة تطبق symbolizer على الميزة كلما مرت الفلتر.
 
 ```csharp
 public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
@@ -16,18 +16,18 @@ public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فلتر | Func`2 | يحدد متى يجب استخدام المُرمّز. |
+| تصفية | Func`2 | يحدد متى يجب استخدام الرموز. |
 | symbolizer | VectorSymbolizer | الرمز لتطبيقه. |
 
 ### قيمة الإرجاع
 
-كائن القاعدة الجديد.
+الكائن Rule الجديد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الفلتر هو `null`. |
+| ArgumentNullException | المرشح هو `null`. |
 
 ### انظر أيضًا
 

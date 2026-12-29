@@ -1,14 +1,14 @@
 ---
 title: "الفئة NullLabeling"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.Labelings.NullLabeling. يتخطى NullLabeling وضع العلامات على الهندسة التي يُطبق عليها"
+description: "الفئة Aspose.Gis.Rendering.Labelings.NullLabeling. تقوم NullLabeling بتخطي تسمية الهندسة التي تُطبق عليها"
 type: docs
 weight: 4120
 url: /ar/net/aspose.gis.rendering.labelings/nulllabeling/
 ---
 ## NullLabeling class
 
-يتخطى `NullLabeling` وضع العلامات على الهندسة التي يُطبق عليها.
+تقوم `NullLabeling` بتخطي تسمية الهندسة التي تُطبق عليها.
 
 ```csharp
 public class NullLabeling : Labeling

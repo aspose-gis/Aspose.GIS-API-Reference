@@ -1,5 +1,5 @@
 ---
-title: "CompoundCrsEntry.Create"
+title: "CompoundCrsEntry.إنشاء"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "CompoundCrsEntry طريقة."
 type: docs

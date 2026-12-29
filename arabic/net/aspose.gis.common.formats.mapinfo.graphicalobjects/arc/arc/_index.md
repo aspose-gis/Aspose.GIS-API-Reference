@@ -1,7 +1,7 @@
 ---
 title: "Arc.Arc"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Arc منشئ. المنشئ الافتراضي"
+description: "منشئ Arc. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/arc/arc/

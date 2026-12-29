@@ -1,7 +1,7 @@
 ---
 title: "PlanarGraph.SelectDifference"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PlanarGraph طريقة."
+description: "طريقة PlanarGraph."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.topology.graph/planargraph/selectdifference/
