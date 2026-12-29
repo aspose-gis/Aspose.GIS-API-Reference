@@ -1,5 +1,5 @@
 ---
-title: "فئة LabelPositionIntersector"
+title: "الفئة LabelPositionIntersector"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Labeling.LabelPositionIntersector فئة."
 type: docs

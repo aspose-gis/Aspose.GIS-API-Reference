@@ -1,5 +1,5 @@
 ---
-title: "تعداد PenLineJoin"
+title: "التعداد PenLineJoin"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.PenLineJoin تعداد."
 type: docs

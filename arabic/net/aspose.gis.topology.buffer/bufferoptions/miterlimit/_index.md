@@ -1,7 +1,7 @@
 ---
 title: "BufferOptions.MiterLimit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BufferOptions خاصية."
+description: "خاصية BufferOptions."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.topology.buffer/bufferoptions/miterlimit/

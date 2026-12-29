@@ -1,14 +1,14 @@
 ---
 title: "AbstractPath.FromLocalPath"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة AbstractPath. تُنشئ AbstractPath يمثل موقعًا على نظام الملفات المحلي"
+description: "طريقة AbstractPath. تُنشئ AbstractPath تمثل موقعًا على نظام الملفات المحلي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-تنشئ [`AbstractPath`](../) يمثل موقعًا على نظام الملفات المحلي.
+تنشئ [`AbstractPath`](../) تمثل موقعًا على نظام الملفات المحلي.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
@@ -16,17 +16,17 @@ public static AbstractPath FromLocalPath(string path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار على نظام الملفات المحلي، مثل `"C:\\file.shp"` أو `"D:\\directory\\"`. |
+| المسار | String | مسار على نظام الملفات المحلي، مثل `"C:\\file.shp"` أو `"D:\\directory\\"`. |
 
 ### قيمة الإرجاع
 
-`[`AbstractPath`](../)` الذي يمثل الموقع المحدد بواسطة *المسار*.
+`[`AbstractPath`](../)` تمثل الموقع المحدد بواسطة *path*.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

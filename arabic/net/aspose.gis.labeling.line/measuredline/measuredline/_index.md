@@ -1,7 +1,7 @@
 ---
 title: "MeasuredLine.MeasuredLine"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MeasuredLine."
+description: "MeasuredLine منشئ."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.labeling.line/measuredline/measuredline/

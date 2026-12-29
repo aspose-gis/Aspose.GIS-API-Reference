@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.FirstGarbageBlockPosition"
+title: "رأس الخريطة.موضع أول كتلة نفايات"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/firstgarbageblockposition/

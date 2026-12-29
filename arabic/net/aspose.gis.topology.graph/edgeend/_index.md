@@ -1,5 +1,5 @@
 ---
-title: "فئة EdgeEnd"
+title: "الفئة EdgeEnd"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Topology.Graph.EdgeEnd فئة."
 type: docs

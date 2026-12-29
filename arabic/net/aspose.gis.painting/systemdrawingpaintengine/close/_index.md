@@ -1,7 +1,7 @@
 ---
 title: "SystemDrawingPaintEngine.Close"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SystemDrawingPaintEngine."
+description: "SystemDrawingPaintEngine طريقة."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.painting/systemdrawingpaintengine/close/

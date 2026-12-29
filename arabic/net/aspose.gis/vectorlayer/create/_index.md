@@ -16,19 +16,19 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
+| المسار | String | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
 
 ### قيمة الإرجاع
 
 طبقة للكتابة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 
@@ -51,20 +51,20 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 طبقة للكتابة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 
@@ -88,19 +88,19 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
 
 ### قيمة الإرجاع
 
 طبقة للكتابة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 
@@ -124,20 +124,20 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 طبقة للكتابة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في كتابة الميزة إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 
@@ -163,15 +163,15 @@ public static VectorLayer Create(string path, FileDriver driver,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | String | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
 كائن من [`VectorLayer`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -201,15 +201,15 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
 كائن من [`VectorLayer`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -240,21 +240,21 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | String | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
 كائن من [`VectorLayer`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في قراءة أو كتابة الميزة من/إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 | NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. استخدم [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |
@@ -281,21 +281,21 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
 كائن من [`VectorLayer`](../).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | [GisException](../../gisexception/) | خطأ في قراءة أو كتابة الميزة من/إلى الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 | NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. استخدم [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) للتحقق مما إذا كان نظام الإحداثيات المكانية مدعومًا. |

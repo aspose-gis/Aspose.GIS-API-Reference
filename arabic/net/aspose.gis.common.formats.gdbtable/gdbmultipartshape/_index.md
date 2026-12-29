@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbMultiPartShape"
+title: "فئة GdbMultiPartShape"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbMultiPartShape فئة."
 type: docs

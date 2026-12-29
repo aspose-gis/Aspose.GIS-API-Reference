@@ -1,14 +1,14 @@
 ---
 title: "XyzTilesDriver.OpenLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة XyzTilesDriver. يفتح مجموعة البلاط"
+description: "XyzTilesDriver طريقة. يفتح مجموعة البلاط"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
 ---
 ## XyzTilesDriver.OpenLayer method
 
-يفتح مجموعة البلاط.
+يفتح مجموعة البلاطات.
 
 ```csharp
 public XyzTiles OpenLayer(XyzConnection connection)
@@ -20,9 +20,9 @@ public XyzTiles OpenLayer(XyzConnection connection)
 
 ### قيمة الإرجاع
 
-نسخة من [`XyzTiles`](../../xyztiles/).
+مثال على [`XyzTiles`](../../xyztiles/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

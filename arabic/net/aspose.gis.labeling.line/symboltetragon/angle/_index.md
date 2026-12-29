@@ -1,7 +1,7 @@
 ---
 title: "SymbolTetragon.Angle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "SymbolTetragon خاصية."
+description: "خاصية SymbolTetragon."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.labeling.line/symboltetragon/angle/

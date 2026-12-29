@@ -1,7 +1,7 @@
 ---
 title: "VectorLayerExtention.ReadGeometries"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayerExtention. قراءة فقط للهياكل الهندسية من الطبقة"
+description: "طريقة VectorLayerExtention. قراءة الهياكل فقط من الطبقة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geotools.extensions/vectorlayerextention/readgeometries/
@@ -16,7 +16,7 @@ public static IEnumerable<IGeometry> ReadGeometries(this VectorLayer layer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | الطبقة للقراءة. |
+| layer | VectorLayer | الطبقة للقراءة. |
 
 ### قيمة الإرجاع
 

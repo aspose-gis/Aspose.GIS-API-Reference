@@ -1,7 +1,7 @@
 ---
 title: "ICurvePolygon.GetInteriorRing"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ICurvePolygon. تحصل على الحلقة الداخلية حسب الفهرس"
+description: "طريقة ICurvePolygon. تحصل على الحلقة الداخلية حسب مؤشرها"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
@@ -16,7 +16,7 @@ public ICurve GetInteriorRing(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | الفهرس. |
+| الفهرس | Int32 | الفهرس. |
 
 ### قيمة الإرجاع
 

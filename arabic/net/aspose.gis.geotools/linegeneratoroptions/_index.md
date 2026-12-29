@@ -1,14 +1,14 @@
 ---
-title: "فئة LineGeneratorOptions"
+title: "الفئة LineGeneratorOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.GeoTools.LineGeneratorOptions. خيارات لإنشاء خطوط على السطح أو المنطقة"
+description: "الفئة Aspose.Gis.GeoTools.LineGeneratorOptions. خيارات لإنتاج خطوط على السطح أو المنطقة"
 type: docs
 weight: 2560
 url: /ar/net/aspose.gis.geotools/linegeneratoroptions/
 ---
 ## LineGeneratorOptions class
 
-خيارات لإنشاء خطوط على السطح أو المنطقة.
+خيارات لإنتاج خطوط على السطح أو المنطقة.
 
 ```csharp
 public class LineGeneratorOptions
@@ -18,15 +18,15 @@ public class LineGeneratorOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [LineGeneratorOptions](linegeneratoroptions/)() | إنشاء نسخة مع الحقول الأولية بشكل افتراضي. |
+| [LineGeneratorOptions](linegeneratoroptions/)() | إنشاء مثيل مع حقول التهيئة بشكل افتراضي. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | عدد الخطوط التي سيتم إنشاؤها. |
-| [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المُولدة. |
-| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | عدد يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المولدة. |
+| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | رقم يُستخدم لحساب قيمة البذرة لسلسلة من الأعداد العشوائية الزائفة. |
 
 ## الطرق
 

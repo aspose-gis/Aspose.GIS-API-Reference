@@ -1,7 +1,7 @@
 ---
 title: "RasterMapLayer.RasterMapLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ RasterMapLayer. ينشئ نسخة جديدة"
+description: "منشئ RasterMapLayer. إنشاء نسخة جديدة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering/rastermaplayer/rastermaplayer/
@@ -16,11 +16,11 @@ public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | RasterLayer | طبقة Raster. |
-| ملون | RasterColorizer | Symbolizer لاستخدامه في تصيير الطبقة. إذا كان `null`، سيتم استخدام colorizer الافتراضي. |
+| layer | RasterLayer | طبقة الراستر. |
+| مُلوّن | RasterColorizer | Symbolizer لاستخدامه في عرض الطبقة. إذا كان `null`، سيتم استخدام colorizer الافتراضي. |
 | keepOpen | Boolean | `true` لترك الطبقة مفتوحة بعد التخلص من كائن [`VectorMapLayer`](../../vectormaplayer/); وإلا، `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

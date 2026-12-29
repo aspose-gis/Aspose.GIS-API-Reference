@@ -1,14 +1,14 @@
 ---
 title: "Point.Point"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ Point. يهيئ مثيلة جديدة من فئة Point"
+description: "منشئ Point. يهيئ مثيلاً جديداً من فئة Point"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-يهيئ مثيلة جديدة من الفئة [`Point`](../) .
+يهيئ مثيلاً جديداً من الفئة [`Point`](../).
 
 ```csharp
 public Point()
@@ -24,7 +24,7 @@ public Point()
 
 ## Point(double, double) {#constructor_2}
 
-يهيئ مثيلة جديدة من الفئة [`Point`](../) .
+يهيئ مثيلاً جديداً من الفئة [`Point`](../).
 
 ```csharp
 public Point(double x, double y)
@@ -45,7 +45,7 @@ public Point(double x, double y)
 
 ## Point(double, double, double) {#constructor_3}
 
-يهيئ مثيلة جديدة من الفئة [`Point`](../) .
+يهيئ مثيلاً جديداً من الفئة [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z)
@@ -67,7 +67,7 @@ public Point(double x, double y, double z)
 
 ## Point(double, double, double, double) {#constructor_4}
 
-يهيئ مثيلة جديدة من الفئة [`Point`](../) .
+يهيئ مثيلاً جديداً من الفئة [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z, double m)
@@ -90,7 +90,7 @@ public Point(double x, double y, double z, double m)
 
 ## Point(IPoint) {#constructor_1}
 
-يهيئ مثيلة جديدة من الفئة [`Point`](../) .
+يهيئ مثيلاً جديداً من الفئة [`Point`](../).
 
 ```csharp
 public Point(IPoint other)
@@ -100,11 +100,11 @@ public Point(IPoint other)
 | --- | --- | --- |
 | other | IPoint | الـ [`IPoint`](../../ipoint/) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

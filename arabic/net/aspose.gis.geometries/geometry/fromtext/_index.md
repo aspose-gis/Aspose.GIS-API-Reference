@@ -1,14 +1,14 @@
 ---
 title: "Geometry.FromText"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تنشئ شكلاً هندسيًا من تمثيله بنص WellKnown."
+description: "طريقة Geometry. تُنشئ هندسة من تمثيل WellKnown Text الخاص بها"
 type: docs
 weight: 480
 url: /ar/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-ينشئ شكلًا هندسيًا من تمثيله النصي المعروف (Well-Known Text).
+ينشئ هندسة من تمثيلها النصي المعروف (Well-Known Text).
 
 ```csharp
 public static IGeometry FromText(string wkt)
@@ -16,19 +16,19 @@ public static IGeometry FromText(string wkt)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| wkt | String | تمثيل Well-Known Text لشكل هندسي. |
+| wkt | String | تمثيل Well-Known Text لهندسة. |
 
 ### قيمة الإرجاع
 
-شكل هندسي ممثل بالمعطى.
+هندسة ممثلة بالمعطى.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المعطى فارغ. |
-| NotSupportedException | المعطى يمثل شكلاً هندسيًا من نوع غير مدعوم. |
-| FormatException | المعامل غير صالح كنص معروف جيدًا. |
+| NotSupportedException | المعطى يمثل هندسة من نوع غير مدعوم. |
+| FormatException | المعامل غير صالح Well-Known Text. |
 
 ### انظر أيضًا
 
@@ -41,7 +41,7 @@ public static IGeometry FromText(string wkt)
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-ينشئ شكلًا هندسيًا من تمثيله النصي المعروف (Well-Known Text).
+ينشئ هندسة من تمثيلها النصي المعروف (Well-Known Text).
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,20 +49,20 @@ public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialRefer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| wkt | String | تمثيل Well-Known Text لشكل هندسي. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية لتعيينه إلى الشكل الهندسي. |
+| wkt | String | تمثيل Well-Known Text لهندسة. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني سيتم تعيينه إلى الـ Geometry. |
 
 ### قيمة الإرجاع
 
-شكل هندسي ممثل بالمعطى.
+هندسة ممثلة بالمعطى.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المعطى فارغ. |
-| NotSupportedException | المعطى يمثل شكلاً هندسيًا من نوع غير مدعوم. |
-| FormatException | المعامل غير صالح كنص معروف جيدًا. |
+| NotSupportedException | المعطى يمثل هندسة من نوع غير مدعوم. |
+| FormatException | المعامل غير صالح Well-Known Text. |
 
 ### انظر أيضًا
 

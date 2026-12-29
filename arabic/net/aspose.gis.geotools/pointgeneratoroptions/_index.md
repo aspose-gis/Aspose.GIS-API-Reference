@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geotools/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions class
 
-خيارات لإنشاء نقاط على السطح أو المنطقة.
+خيارات لإنتاج نقاط على السطح أو المنطقة.
 
 ```csharp
 public class PointGeneratorOptions
@@ -24,9 +24,9 @@ public class PointGeneratorOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/pointgeneratoroptions/count/) { get; set; } | عدد النقاط لإنشائها. |
-| [Place](../../aspose.gis.geotools/pointgeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المُولدة. |
-| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | عدد يُستخدم لحساب قيمة البذرة لتسلسل من الأعداد العشوائية الزائفة. |
+| [Count](../../aspose.gis.geotools/pointgeneratoroptions/count/) { get; set; } | عدد النقاط التي سيتم إنشاؤها. |
+| [Place](../../aspose.gis.geotools/pointgeneratoroptions/place/) { get; set; } | وضعية التوزيع في الخلايا المولدة. |
+| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | رقم يُستخدم لحساب قيمة البذرة لسلسلة من الأعداد العشوائية الزائفة. |
 
 ## الطرق
 

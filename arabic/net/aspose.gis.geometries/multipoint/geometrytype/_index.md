@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/multipoint/geometrytype/
 ---
 ## MultiPoint.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public override GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public override GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

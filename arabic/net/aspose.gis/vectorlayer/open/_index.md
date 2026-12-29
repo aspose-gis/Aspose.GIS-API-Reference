@@ -1,7 +1,7 @@
 ---
 title: "VectorLayer.Open"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. فتح الطبقة للقراءة"
+description: "طريقة VectorLayer. افتح الطبقة للقراءة."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/vectorlayer/open/
@@ -16,18 +16,18 @@ public static VectorLayer Open(string path, FileDriver driver)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
+| المسار | String | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
 
 ### قيمة الإرجاع
 
 طبقة للقراءة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -51,18 +51,18 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
 
 ### قيمة الإرجاع
 
 طبقة للقراءة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -87,19 +87,19 @@ public static VectorLayer Open(string path, FileDriver driver, DriverOptions opt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 طبقة للقراءة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -124,19 +124,19 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| المحرك | FileDriver | Driver للاستخدام. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| محرك | FileDriver | المحرك للاستخدام. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 طبقة للقراءة فقط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |

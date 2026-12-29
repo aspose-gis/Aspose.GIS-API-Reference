@@ -1,14 +1,14 @@
 ---
 title: "AbstractPath.Separator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية AbstractPath. تحصل على حرف الفاصل المستخدم لفصل مستويات الدليل في سلسلة Location"
+description: "خاصية AbstractPath. تحصل على حرف فاصل يُستخدم لفصل مستويات الدليل في سلسلة Location."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-يحصل على حرف فاصل يُستخدم لفصل مستويات الدليل في سلسلة [`Location`](../location/).
+يحصل على حرف فاصل يُستخدم لفصل مستويات الدليل في سلسلة [`Location`](../location/)
 
 ```csharp
 public abstract char Separator { get; }

@@ -1,7 +1,7 @@
 ---
 title: "RasterCellSize.Height"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterCellSize. حساب ارتفاع البكسل"
+description: "خاصية RasterCellSize. احسب ارتفاع البكسل"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.raster/rastercellsize/height/

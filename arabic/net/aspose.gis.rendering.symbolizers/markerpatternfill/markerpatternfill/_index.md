@@ -34,11 +34,11 @@ public MarkerPatternFill(MarkerPatternFill other)
 | --- | --- | --- |
 | other | MarkerPatternFill | الـ [`MarkerPatternFill`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

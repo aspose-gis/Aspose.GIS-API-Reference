@@ -1,14 +1,14 @@
 ---
 title: "GmlDriver.SupportsSpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GmlDriver. تحدد ما إذا كان نظام الإسناد المكاني المحدد مدعومًا من قبل السائق"
+description: "طريقة GmlDriver. يحدد ما إذا كان نظام الإسناد المكاني المحدد مدعومًا من قبل السائق"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.formats.gml/gmldriver/supportsspatialreferencesystem/
 ---
 ## GmlDriver.SupportsSpatialReferenceSystem method
 
-يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل البرنامج تشغيل.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,7 +16,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 

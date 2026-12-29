@@ -1,7 +1,7 @@
 ---
-title: "Coordinate.op_Inequality"
+title: "Coordinate.op_عدم_المساواة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Coordinate طريقة."
+description: "طريقة Coordinate."
 type: docs
 weight: 170
 url: /ar/net/aspose.gis.common/coordinate/op_inequality/

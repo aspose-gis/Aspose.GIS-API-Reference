@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.AddCurve"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CompoundCurve. تُضيف منحنى إلى نهاية هذا الـCompoundCurve"
+description: "طريقة CompoundCurve. تُضيف منحنى إلى نهاية هذا CompoundCurve"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.geometries/compoundcurve/addcurve/
@@ -16,14 +16,14 @@ public void AddCurve(ICurve curve)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| منحنى | ICurve | المنحنى المراد إضافته. |
+| منحنى | ICurve | المنحنى للإضافة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | نوع الوسائط هو [`CompoundCurve`](../) الوسيط فارغ [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذه الهندسة و[`SpatialReferenceSystem`](../spatialreferencesystem/) للوسيط كلاهما ليس `null` ولا يساويان بعضهما البعض |
+| ArgumentException | نوع الوسائط هو [`CompoundCurve`](../). الوسيط هو [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) فارغ لهذا الشكل و[`SpatialReferenceSystem`](../spatialreferencesystem/) للوسيط كلاهما ليس `null` ولا يتساويان. |
 
 ### انظر أيضًا
 

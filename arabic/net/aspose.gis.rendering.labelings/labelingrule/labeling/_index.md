@@ -1,7 +1,7 @@
 ---
 title: "LabelingRule.Labeling"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LabelingRule. وضع العلامة لتطبيقه على المعلم"
+description: "خاصية LabelingRule. التسمية لتطبيقها على العنصر."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.rendering.labelings/labelingrule/labeling/

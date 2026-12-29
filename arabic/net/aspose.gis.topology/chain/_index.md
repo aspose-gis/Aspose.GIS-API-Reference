@@ -1,7 +1,7 @@
 ---
-title: "فئة Chain"
+title: "الفئة Chain"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Chain."
+description: "الفئة Aspose.Gis.Topology.Chain."
 type: docs
 weight: 4840
 url: /ar/net/aspose.gis.topology/chain/

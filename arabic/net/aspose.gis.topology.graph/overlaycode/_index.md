@@ -1,5 +1,5 @@
 ---
-title: "تعداد OverlayCode"
+title: "التعداد OverlayCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Topology.Graph.OverlayCode تعداد."
 type: docs

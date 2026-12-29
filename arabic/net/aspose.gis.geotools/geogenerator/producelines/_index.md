@@ -1,14 +1,14 @@
 ---
 title: "GeoGenerator.ProduceLines"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeoGenerator. تنشئ عدّاد ILineString جديد بعدد معين من العناصر العشوائية جميعها داخل مدى محدد"
+description: "طريقة GeoGenerator. تنشئ كائن ILineString Enumerator جديد بعدد محدد من العناصر العشوائية جميعها داخل امتداد معين"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-إنشاء ILineString Enumerator جديد بعدد محدد من العناصر العشوائية، جميعها ضمن نطاق محدد.
+ينشئ عداد ILineString جديد بعدد محدد من العناصر العشوائية، جميعها داخل النطاق المحدد.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
@@ -23,12 +23,12 @@ public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOp
 
 مصفوفة من الخطوط (انظر تعداد [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | يجب أن يكون عدد الخطوط أكبر من واحد. |
-| NullReferenceException | يجب أن يكون للمدى قيمة (ليس NULL) |
+| NullReferenceException | يجب أن يحتوي النطاق على قيمة (ليس NULL) |
 
 ### انظر أيضًا
 

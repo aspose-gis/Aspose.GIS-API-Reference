@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.WhereNotEqual"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تختار الميزات ذات قيمة السمة غير مساوية للقيمة المقدمة."
+description: "طريقة FeaturesSequence. تختار الكائنات ذات قيمة السمة غير مساوية للقيمة المقدمة"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis/featuressequence/wherenotequal/
 ---
 ## FeaturesSequence.WhereNotEqual&lt;T&gt; method
 
-يختار المعالم التي تكون قيمة الخاصية فيها غير مساوية للقيمة المقدمة.
+يختار الميزات التي قيمة سمةها لا تساوي القيمة المقدمة.
 
 ```csharp
 public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
@@ -16,19 +16,19 @@ public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع القيمة للمقارنة ضدها. |
-| attributeName | السمة المراد التصفية بناءً عليها. |
-| القيمة | القيمة للمقارنة ضدها. |
+| T | نوع القيمة للمقارنة معها. |
+| attributeName | السمة للترشيح بناءً عليها. |
+| القيمة | القيمة للمقارنة معها. |
 
 ### قيمة الإرجاع
 
-ميزات ذات قيمة سمة غير مساوية للقيمة المقدمة.
+الكائنات ذات قيمة السمة غير مساوية للقيمة المقدمة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الكائنات هذا. |
+| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الـ features هذا. |
 
 ### انظر أيضًا
 

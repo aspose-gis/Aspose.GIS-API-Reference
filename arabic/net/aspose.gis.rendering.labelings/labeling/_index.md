@@ -1,7 +1,7 @@
 ---
 title: "الفئة Labeling"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.Labelings.Labeling. الفئة الجذرية المجردة لفئات التسمية التي تصف كيفية وضع التسميات على العناصر."
+description: "الفئة Aspose.Gis.Rendering.Labelings.Labeling. الفئة الجذرية المجردة لفئات التسمية التي تصف كيفية وضع التسميات على الميزات."
 type: docs
 weight: 4070
 url: /ar/net/aspose.gis.rendering.labelings/labeling/

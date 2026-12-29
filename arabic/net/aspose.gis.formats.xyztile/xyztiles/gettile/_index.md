@@ -1,7 +1,7 @@
 ---
 title: "XyzTiles.GetTile"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة XyzTiles. يحمل البلاط المحدد"
+description: "XyzTiles طريقة. يقوم بتحميل البلاط المحدد"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.xyztile/xyztiles/gettile/
@@ -16,8 +16,8 @@ public WebTile GetTile(int zoom, int x, int y)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تكبير | Int32 | مستوى التكبير لتحميل البلاط. أعلى مستوى تكبير هو 0. معظم مزودي البلاط لديهم حوالي 22 مستوى تكبير كحد أقصى. |
-| x | Int32 | عمود x للبلاط. |
+| التكبير | Int32 | مستوى التكبير لتحميل البلاط. أعلى مستوى تكبير هو 0. معظم مزودي البلاط لديهم حوالي 22 مستوى تكبير أقصى. |
+| x | Int32 | عمود س للبلاط. |
 | y | Int32 | صف y للبلاط. |
 
 ### قيمة الإرجاع

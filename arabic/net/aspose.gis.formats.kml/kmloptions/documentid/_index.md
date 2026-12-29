@@ -1,14 +1,14 @@
 ---
 title: "KmlOptions.DocumentId"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlOptions. تُستخدم لتحديد معرّف عقدة المستند الجذر"
+description: "خاصية KmlOptions. تُستخدم لتحديد معرف عقدة المستند الجذرية"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.kml/kmloptions/documentid/
 ---
 ## KmlOptions.DocumentId property
 
-يُستخدم لتحديد معرف العقدة الجذرية 'Document'
+يُستخدم لتحديد معرّف عقدة 'Document' الجذرية
 
 ```csharp
 public string DocumentId { get; set; }

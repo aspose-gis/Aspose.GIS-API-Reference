@@ -1,14 +1,14 @@
 ---
 title: "Renderer.Render"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Renderer. تُظهر الخريطة"
+description: "طريقة Renderer. يرسم الخريطة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering/renderer/render/
 ---
 ## Render(Map, string) {#render_1}
 
-يعرض الخريطة.
+يرسم الخريطة.
 
 ```csharp
 public void Render(Map map, string outputPath)
@@ -19,7 +19,7 @@ public void Render(Map map, string outputPath)
 | خريطة | خريطة | خريطة للعرض. |
 | outputPath | String | المسار إلى ملف الإخراج. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -37,7 +37,7 @@ public void Render(Map map, string outputPath)
 
 ## Render(Map, AbstractPath) {#render}
 
-يعرض الخريطة.
+يرسم الخريطة.
 
 ```csharp
 public void Render(Map map, AbstractPath outputPath)
@@ -48,7 +48,7 @@ public void Render(Map map, AbstractPath outputPath)
 | خريطة | خريطة | خريطة للعرض. |
 | outputPath | AbstractPath | المسار إلى ملف الإخراج. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

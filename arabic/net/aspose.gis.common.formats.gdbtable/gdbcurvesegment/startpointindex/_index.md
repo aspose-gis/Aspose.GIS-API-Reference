@@ -1,7 +1,7 @@
 ---
 title: "GdbCurveSegment.StartPointIndex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GdbCurveSegment."
+description: "GdbCurveSegment خاصية."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbcurvesegment/startpointindex/

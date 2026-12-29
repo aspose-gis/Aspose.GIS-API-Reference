@@ -1,7 +1,7 @@
 ---
 title: "الفئة GeocentricCrsEntry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Epsg.GeocentricCrsEntry."
+description: "الفئة Aspose.Gis.Epsg.GeocentricCrsEntry."
 type: docs
 weight: 1500
 url: /ar/net/aspose.gis.epsg/geocentriccrsentry/

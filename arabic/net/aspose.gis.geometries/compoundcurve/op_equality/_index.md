@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.op_Equality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CompoundCurve. تنفذ العامل"
+description: "طريقة CompoundCurve. تنفذ المشغل"
 type: docs
 weight: 200
 url: /ar/net/aspose.gis.geometries/compoundcurve/op_equality/
@@ -21,7 +21,7 @@ public static bool operator ==(CompoundCurve a, CompoundCurve b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

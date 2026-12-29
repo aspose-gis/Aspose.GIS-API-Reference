@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/featureattributecollection/remove/
 ---
 ## Remove(string) {#remove_1}
 
-يزيل الخاصية من المجموعة.
+يزيل السمة من المجموعة.
 
 ```csharp
 public void Remove(string name)
@@ -18,11 +18,11 @@ public void Remove(string name)
 | --- | --- | --- |
 | الاسم | String | اسم السمة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 | InvalidOperationException | المجموعة مقفلة. |
 
 ### انظر أيضًا
@@ -35,7 +35,7 @@ public void Remove(string name)
 
 ## Remove(int) {#remove}
 
-يزيل الخاصية من المجموعة.
+يزيل السمة من المجموعة.
 
 ```csharp
 public void Remove(int index)
@@ -43,9 +43,9 @@ public void Remove(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | فهرس السمة. |
+| الفهرس | Int32 | فهرس السمة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

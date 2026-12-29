@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.csv/csvoptions/columny/
 ---
 ## CsvOptions.ColumnY property
 
-يحصل أو يضبط اسم العمود الذي يحتوي على قيمة إحداثي Y. القيمة الافتراضية هي `null`.
+يحصل أو يعيّن اسم العمود الذي يحتوي على قيمة إحداثي Y. القيمة الافتراضية هي `null`.
 
 ```csharp
 public string ColumnY { get; set; }
@@ -16,7 +16,7 @@ public string ColumnY { get; set; }
 
 ## ملاحظات
 
-إذا كانت قيمة العمود `null` أو `empty string` لن يتم إنشاء هندسة نقطة.
+إذا كانت قيمة العمود `null` أو `empty string` فلن يتم إنشاء هندسة نقطة.
 
 ### انظر أيضًا
 

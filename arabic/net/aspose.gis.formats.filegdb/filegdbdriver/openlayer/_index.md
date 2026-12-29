@@ -1,7 +1,7 @@
 ---
 title: "FileGdbDriver.OpenLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FileGdbDriver. يفتح طبقة للقراءة"
+description: "طريقة FileGdbDriver. تفتح طبقة للقراءة"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.formats.filegdb/filegdbdriver/openlayer/
@@ -16,12 +16,12 @@ public VectorLayer OpenLayer(string path, FileGdbOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | FileGdbOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | FileGdbOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | FileGdbOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | FileGdbOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 

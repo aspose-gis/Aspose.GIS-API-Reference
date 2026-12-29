@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsLong"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة من نوع long"
+description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة طويلة"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.raster/irastervalues/aslong/
 ---
 ## IRasterValues.AsLong method
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة `long`.
+يحول بيانات الشريط المحددة إلى قيمة `long`.
 
 ```csharp
 public long AsLong(int bandIndex = 0)

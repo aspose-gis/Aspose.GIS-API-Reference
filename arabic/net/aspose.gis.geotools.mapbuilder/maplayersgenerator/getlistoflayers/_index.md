@@ -1,7 +1,7 @@
 ---
 title: "MapLayersGenerator.GetListOfLayers"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MapLayersGenerator. احصل على قائمة الطبقات roadLayer buildingLayer parkLayer parkRoadLayer industrialLayer"
+description: "MapLayersGenerator طريقة. احصل على قائمة الطبقات roadLayer buildingLayer parkLayer parkRoadLayer industrialLayer"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/
@@ -16,7 +16,7 @@ public static List<VectorLayer> GetListOfLayers(MapGeneratorOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| options | MapGeneratorOptions | خيارات مولد الخريطة. |
+| الخيارات | MapGeneratorOptions | خيارات مولد الخريطة. |
 
 ### قيمة الإرجاع
 

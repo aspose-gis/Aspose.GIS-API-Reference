@@ -1,7 +1,7 @@
 ---
 title: "الفئة GraphicalObject"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObject."
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObject الفئة."
 type: docs
 weight: 590
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobject/

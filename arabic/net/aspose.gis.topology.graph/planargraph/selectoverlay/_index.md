@@ -1,7 +1,7 @@
 ---
 title: "PlanarGraph.SelectOverlay"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PlanarGraph طريقة."
+description: "طريقة PlanarGraph."
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.topology.graph/planargraph/selectoverlay/

@@ -1,7 +1,7 @@
 ---
-title: "تعداد Location"
+title: "التعداد Location"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "تعداد Aspose.Gis.Topology.Location."
+description: "التعداد Aspose.Gis.Topology.Location."
 type: docs
 weight: 5010
 url: /ar/net/aspose.gis.topology/location/

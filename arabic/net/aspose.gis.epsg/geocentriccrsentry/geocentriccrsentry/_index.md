@@ -1,7 +1,7 @@
 ---
 title: "GeocentricCrsEntry.GeocentricCrsEntry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GeocentricCrsEntry مُنشئ. المُنشئ الافتراضي"
+description: "GeocentricCrsEntry منشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.epsg/geocentriccrsentry/geocentriccrsentry/

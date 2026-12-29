@@ -1,14 +1,14 @@
 ---
 title: "MultiCurve.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MultiCurve. يحصل على نوع الهندسة"
+description: "خاصية MultiCurve. تحصل على نوع الهندسة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geometries/multicurve/geometrytype/
 ---
 ## MultiCurve.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public override GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public override GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

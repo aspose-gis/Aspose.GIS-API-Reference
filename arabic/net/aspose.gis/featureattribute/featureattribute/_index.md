@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttribute.FeatureAttribute"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ FeatureAttribute. يهيئ نسخة جديدة من الفئة FeatureAttribute"
+description: "FeatureAttribute constructor. يهيئ نسخة جديدة من فئة FeatureAttribute."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-يهيئ نسخة جديدة من الفئة [`FeatureAttribute`](../).
+يُهيئ نسخة جديدة من فئة [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
@@ -17,7 +17,7 @@ public FeatureAttribute(string name, AttributeDataType dataType)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الاسم | String | اسم السمة. |
-| dataType | AttributeDataType | نوع البيانات للسمة. |
+| dataType | AttributeDataType | نوع البيانات للخاصية. |
 
 ### انظر أيضًا
 
@@ -30,7 +30,7 @@ public FeatureAttribute(string name, AttributeDataType dataType)
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-يهيئ نسخة جديدة من الفئة [`FeatureAttribute`](../).
+يُهيئ نسخة جديدة من فئة [`FeatureAttribute`](../).
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
@@ -39,14 +39,14 @@ public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الاسم | String | اسم السمة. |
-| dataType | AttributeDataType | نوع البيانات للسمة. |
-| canBeNull | Boolean | `true` إذا كان هذا الكائن يمكن أن يكون فارغًا؛ وإلا، `false`. |
+| dataType | AttributeDataType | نوع البيانات للخاصية. |
+| canBeNull | Boolean | `true` إذا كان هذا الكائن يمكن أن يكون null؛ وإلا `false`. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

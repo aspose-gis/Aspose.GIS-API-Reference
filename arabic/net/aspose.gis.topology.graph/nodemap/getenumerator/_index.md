@@ -1,7 +1,7 @@
 ---
 title: "NodeMap.GetEnumerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة NodeMap."
+description: "NodeMap طريقة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.topology.graph/nodemap/getenumerator/

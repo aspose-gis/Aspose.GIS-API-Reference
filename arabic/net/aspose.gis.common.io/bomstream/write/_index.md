@@ -1,7 +1,7 @@
 ---
 title: "BomStream.Write"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BomStream طريقة."
+description: "طريقة BomStream."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.common.io/bomstream/write/

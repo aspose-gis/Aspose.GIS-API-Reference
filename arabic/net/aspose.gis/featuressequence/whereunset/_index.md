@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.WhereUnset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تختار الميزات حيث السمة المحددة غير مضبوطة."
+description: "طريقة FeaturesSequence. تختار الميزات حيث السمة المحددة غير مضبوطة"
 type: docs
 weight: 180
 url: /ar/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-يختار المعالم التي لم يتم تعيين الخاصية المحددة لها.
+يختار العناصر حيث السمة المحددة غير مُعينة.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
@@ -16,11 +16,11 @@ public virtual FeaturesSequence WhereUnset(string attributeName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| attributeName | String | السمة المراد التصفية بناءً عليها. |
+| attributeName | String | السمة للترشيح بناءً عليها. |
 
 ### قيمة الإرجاع
 
-ميزات ذات قيمة سمة غير مضبوطة.
+الميزات ذات قيمة سمة غير مضبوطة.
 
 ### انظر أيضًا
 

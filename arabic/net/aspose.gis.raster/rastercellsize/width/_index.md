@@ -1,7 +1,7 @@
 ---
 title: "RasterCellSize.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterCellSize. حساب عرض البكسل"
+description: "خاصية RasterCellSize. تحسب عرض البكسل"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.raster/rastercellsize/width/

@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.TryCreateTransformationTo"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystem. تنشئ تحويلًا من هذا SpatialReferenceSystem إلى SpatialReferenceSystem آخر"
+description: "طريقة SpatialReferenceSystem. ينشئ تحويلًا من هذا SpatialReferenceSystem إلى SpatialReferenceSystem آخر"
 type: docs
 weight: 230
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/
@@ -18,7 +18,7 @@ public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs,
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | targetSrs | SpatialReferenceSystem | آخر `SpatialReferenceSystem`. |
-| القيمة | SpatialReferenceSystemTransformation& | عند إرجاع هذه الطريقة `true`، يحتوي على تحويل؛ وإلا يحتوي على `null`. |
+| القيمة | SpatialReferenceSystemTransformation& | عندما تُرجع هذه الطريقة `true`، يحتوي على تحويل؛ وإلا، يحتوي على `null`. |
 
 ### قيمة الإرجاع
 

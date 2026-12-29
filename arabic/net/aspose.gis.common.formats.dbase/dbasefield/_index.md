@@ -1,7 +1,7 @@
 ---
-title: "بنية DBaseField"
+title: "الهيكل DBaseField"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.DBase.DBaseField بنية."
+description: "الهيكل Aspose.Gis.Common.Formats.DBase.DBaseField."
 type: docs
 weight: 280
 url: /ar/net/aspose.gis.common.formats.dbase/dbasefield/

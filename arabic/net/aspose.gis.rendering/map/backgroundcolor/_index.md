@@ -1,14 +1,14 @@
 ---
 title: "Map.BackgroundColor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Map. لون الخلفية للخريطة. القيمة الافتراضية شفافة"
+description: "خاصية Map. لون الخلفية للخريطة. القيمة الافتراضية هي شفاف"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering/map/backgroundcolor/
 ---
 ## Map.BackgroundColor property
 
-لون الخلفية للخريطة. القيمة الافتراضية هي شفاف.
+لون خلفية الخريطة. الافتراضي شفاف.
 
 ```csharp
 public Color BackgroundColor { get; set; }
@@ -16,7 +16,7 @@ public Color BackgroundColor { get; set; }
 
 ## ملاحظات
 
-إذا لم يكن الخلفية الشفافة مدعومة من قبل تنسيق الإخراج، يتم تعيين لون الخلفية إلى الأبيض.
+إذا لم يكن الخلفية الشفافة مدعومةً من قبل تنسيق الإخراج، يتم تعيين لون الخلفية إلى الأبيض.
 
 ### انظر أيضًا
 

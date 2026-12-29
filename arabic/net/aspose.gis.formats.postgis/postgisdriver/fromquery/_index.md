@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.postgis/postgisdriver/fromquery/
 ---
 ## PostGisDriver.FromQuery method
 
-تكوين مصدر البيانات لاستعلامات قاعدة بيانات مخصصة.
+تكوين مصدر البيانات لاستعلامات قاعدة البيانات المخصصة.
 
 ```csharp
 public DatabaseQueryDataSourceBuilder FromQuery(string query)
@@ -16,7 +16,7 @@ public DatabaseQueryDataSourceBuilder FromQuery(string query)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| query | String | سلسلة الاستعلام. |
+| استعلام | String | سلسلة الاستعلام. |
 
 ### قيمة الإرجاع
 

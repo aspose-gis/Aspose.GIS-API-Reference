@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.infile/infileoptions/countoffeatureinpart/
 ---
 ## InFileOptions.CountOfFeatureInPart property
 
-الحد الأقصى لعدد الميزات في كل جزء من الملف
+العدد الأقصى للميزات في كل جزء من الملف
 
 ```csharp
 public int CountOfFeatureInPart { get; set; }

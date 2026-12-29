@@ -16,8 +16,8 @@ public RasterExpressionContext(int cellX, int cellY)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| cellX | Int32 | قيمة العمود (x-coordinate). |
-| cellY | Int32 | قيمة الصف (y-coordinate). |
+| cellX | Int32 | قيمة العمود (الإحداثي السيني). |
+| cellY | Int32 | قيمة الصف (الإحداثي الصادي). |
 
 ### انظر أيضًا
 

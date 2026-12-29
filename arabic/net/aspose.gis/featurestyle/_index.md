@@ -1,7 +1,7 @@
 ---
 title: "الفئة FeatureStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.FeatureStyle. الفئة الجذرية المجردة لتسلسل feature styles"
+description: "الفئة Aspose.Gis.FeatureStyle. الفئة الجذرية المجردة لهرمية أنماط الميزة"
 type: docs
 weight: 1650
 url: /ar/net/aspose.gis/featurestyle/
@@ -18,7 +18,7 @@ public abstract class FeatureStyle : IFeatureStyle
 
 | الاسم | الوصف |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | يحصل على نسخة من النمط null. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | يحصل على نسخة من النمط الفارغ. |
 
 ### انظر أيضًا
 

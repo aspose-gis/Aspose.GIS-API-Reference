@@ -1,7 +1,7 @@
 ---
 title: "IDatabaseEditableDataSource.SubmitChangesAsync"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IDatabaseEditableDataSource. تسمح لك بحفظ التغييرات المتراكمة في قاعدة البيانات"
+description: "طريقة IDatabaseEditableDataSource. تسمح لك بحفظ التغييرات المتراكمة إلى قاعدة البيانات"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.database.dataediting/idatabaseeditabledatasource/submitchangesasync/
@@ -17,7 +17,7 @@ public Task SubmitChangesAsync(VectorLayer layer, DbConnection connection,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة ذات القدرة على تتبع التغييرات. |
+| layer | VectorLayer | طبقة لديها القدرة على تتبع التغييرات. |
 | الاتصال | DbConnection | اتصال مفتوح بقاعدة البيانات. |
 | المعاملة | DbTransaction | المعاملة |
 
@@ -25,7 +25,7 @@ public Task SubmitChangesAsync(VectorLayer layer, DbConnection connection,
 
 المهمة
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -33,7 +33,7 @@ public Task SubmitChangesAsync(VectorLayer layer, DbConnection connection,
 
 ## ملاحظات
 
-في حال عدم امتلاك الطبقة للقدرة على تتبع التغييرات، سيتم رمي استثناء InvalidOperationException. إذا لم يكن الاتصال مفتوحًا، سيتم رمي استثناء InvalidOperationException.
+في حال عدم امتلاك الطبقة للقدرة على تتبع التغييرات، سيتم إلقاء استثناء InvalidOperationException. إذا لم يكن الاتصال مفتوحًا، سيتم إلقاء استثناء InvalidOperationException.
 
 ### انظر أيضًا
 

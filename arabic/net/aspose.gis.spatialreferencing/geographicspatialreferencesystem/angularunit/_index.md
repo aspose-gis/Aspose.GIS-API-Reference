@@ -1,14 +1,14 @@
 ---
 title: "GeographicSpatialReferenceSystem.AngularUnit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GeographicSpatialReferenceSystem خاصية. الوحدة المستخدمة للأبعاد الزاوية في هذا SRS"
+description: "خاصية GeographicSpatialReferenceSystem. الوحدة المستخدمة للأبعاد الزاوية في هذا SRS"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-الوحدة، المستخدمة للأبعاد الزاوية، في هذا النظام (SRS).
+الوحدة، المستخدمة للأبعاد الزاوية، في هذا النظام.
 
 ```csharp
 public abstract Unit AngularUnit { get; }

@@ -1,7 +1,7 @@
 ---
 title: "CurvePolygon.HasZ"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CurvePolygon. تحصل على قيمة تشير إلى ما إذا كان هذا الكائن يحتوي على إحداثية Z"
+description: "خاصية CurvePolygon. تحصل على قيمة تشير إلى ما إذا كانت هذه المثيلة تحتوي على إحداثي Z"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.geometries/curvepolygon/hasz/
@@ -16,7 +16,7 @@ public bool HasZ { get; set; }
 
 ### Property Value
 
-`true` إذا كان لهذا الكائن إحداثي Z؛ وإلا `false`.
+`true` إذا كان هذا الكائن يحتوي على إحداثي Z؛ وإلا `false`.
 
 ### انظر أيضًا
 

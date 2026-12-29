@@ -1,14 +1,14 @@
 ---
 title: "SimpleMarker.SimpleMarker"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SimpleMarker. يهيئ مثيلاً جديداً من الفئة SimpleMarker"
+description: "منشئ SimpleMarker. يُنشئ مثلاً جديدًا من فئة SimpleMarker"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-يهيئ مثيلاً جديداً من الفئة [`SimpleMarker`](../).
+يُنشئ مثلاً جديدًا من الفئة [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker()
@@ -24,7 +24,7 @@ public SimpleMarker()
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-يهيئ مثيلاً جديداً من الفئة [`SimpleMarker`](../).
+يُنشئ مثلاً جديدًا من الفئة [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
@@ -34,11 +34,11 @@ public SimpleMarker(SimpleMarker other)
 | --- | --- | --- |
 | other | SimpleMarker | الـ [`SimpleMarker`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

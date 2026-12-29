@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.JoinByGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. يدمج طبقة مع الطبقة الحالية عن طريق الهندسة"
+description: "طريقة VectorLayer. يدمج طبقة مع الطبقة الحالية حسب الهندسة."
 type: docs
 weight: 160
 url: /ar/net/aspose.gis/vectorlayer/joinbygeometry/
 ---
 ## VectorLayer.JoinByGeometry method
 
-يجمع طبقة مع الطبقة الحالية حسب الهندسة.
+ينضم طبقة إلى الطبقة الحالية حسب الهندسة.
 
 ```csharp
 public VectorLayer JoinByGeometry(VectorLayer layer, JoinByGeometryOptions options)
@@ -16,14 +16,14 @@ public VectorLayer JoinByGeometry(VectorLayer layer, JoinByGeometryOptions optio
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة للانضمام. |
-| options | JoinByGeometryOptions | معلمات الانضمام. |
+| layer | VectorLayer | طبقة للدمج. |
+| الخيارات | JoinByGeometryOptions | معلمات الدمج. |
 
 ### قيمة الإرجاع
 
 طبقة جديدة نتيجة دمج طبقتين.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

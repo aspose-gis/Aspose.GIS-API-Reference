@@ -1,7 +1,7 @@
 ---
-title: "الواجهة ICacheTKeyTValue"
+title: "واجهة ICacheTKeyTValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Common.Collections.ICache2TKeyTValue."
+description: "Aspose.Gis.Common.Collections.ICache2TKeyTValue واجهة."
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.common.collections/icache-2/

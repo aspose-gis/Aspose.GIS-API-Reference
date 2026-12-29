@@ -1,14 +1,14 @@
 ---
 title: "RasterExpressionContext.ToString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة RasterExpressionContext. تُرجع الاسم المؤهل بالكامل لهذا المثيل"
+description: "طريقة RasterExpressionContext. تُرجع الاسم المؤهل بالكامل للنوع لهذا المثيل"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.raster/rasterexpressioncontext/tostring/
 ---
 ## RasterExpressionContext.ToString method
 
-يعيد الاسم المؤهل بالكامل لنوع هذا الكائن.
+يعيد اسم النوع المؤهل بالكامل لهذا الكائن.
 
 ```csharp
 public override string ToString()

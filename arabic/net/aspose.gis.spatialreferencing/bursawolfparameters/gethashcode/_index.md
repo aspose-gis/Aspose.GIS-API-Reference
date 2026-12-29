@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BursaWolfParameters طريقة. يعمل كدالة تجزئة افتراضية"
+description: "طريقة BursaWolfParameters. تعمل كدالة التجزئة الافتراضية"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
@@ -20,7 +20,7 @@ public override int GetHashCode()
 
 ## ملاحظات
 
-نظرًا لأن Equals في هذه الفئة يستخدم مقارنة القيم العشرية مع دلتا، لا يمكن استخدام شيء أفضل من ثابت لهذه الطريقة. يُشجعك على عدم استخدام كائنات هذه الفئة كمفاتيح في جدول التجزئة لتجنب خسائر الأداء losidentifier2s.
+نظرًا لأن طريقة Equals في هذه الفئة تستخدم مقارنة القيم العشرية مع دلتا، لا يمكن استخدام شيء أفضل من ثابت لهذه الطريقة. يُنصح بعدم استخدام كائنات هذه الفئة كمفاتيح في جدول التجزئة لتجنب خسائر الأداء.
 
 ### انظر أيضًا
 

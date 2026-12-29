@@ -1,5 +1,5 @@
 ---
-title: "فئة SvgGeometryOptions"
+title: "الفئة SvgGeometryOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.SvgGeometryOptions فئة."
 type: docs

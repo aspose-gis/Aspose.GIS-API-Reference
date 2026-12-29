@@ -1,7 +1,7 @@
 ---
 title: "FileDriver.OpenLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FileDriver. تفتح الطبقة للقراءة"
+description: "طريقة FileDriver. يفتح الطبقة للقراءة"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/filedriver/openlayer/
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
+| المسار | String | المسار إلى الملف. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | المشغل لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
 
 ### انظر أيضًا
 
@@ -50,20 +50,20 @@ public VectorLayer OpenLayer(AbstractPath path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
+| المسار | AbstractPath | المسار إلى الملف. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | المشغل لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
 
 ### انظر أيضًا
 
@@ -85,22 +85,22 @@ public VectorLayer OpenLayer(string path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | المشغل لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
 
 ### انظر أيضًا
 
@@ -122,22 +122,22 @@ public abstract VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | المشغل لا يمكنه فتح طبقات المتجهات (انظر [`CanOpenLayers`](../canopenlayers/)). |
 
 ### انظر أيضًا
 

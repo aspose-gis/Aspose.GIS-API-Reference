@@ -1,7 +1,7 @@
 ---
 title: "MapOptions.BackgroundColor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MapOptions. لون خلفية الخريطة. القيمة الافتراضية System.Drawing.Color.Transparent"
+description: "خاصية MapOptions. لون الخلفية للخريطة. القيمة الافتراضية هي System.Drawing.Color.Transparent"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools.layersmap/mapoptions/backgroundcolor/

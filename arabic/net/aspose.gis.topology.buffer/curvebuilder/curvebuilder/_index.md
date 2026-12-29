@@ -1,7 +1,7 @@
 ---
 title: "CurveBuilder.CurveBuilder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CurveBuilder منشئ."
+description: "منشئ CurveBuilder."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.topology.buffer/curvebuilder/curvebuilder/

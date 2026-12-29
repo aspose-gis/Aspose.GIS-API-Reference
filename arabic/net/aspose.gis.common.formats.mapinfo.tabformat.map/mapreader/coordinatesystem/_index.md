@@ -1,5 +1,5 @@
 ---
-title: "MapReader.CoordinateSystem"
+title: "MapReader.نظام_الإحداثيات"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "خاصية MapReader."
 type: docs

@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.AsImage"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. صدّر هذه الهندسة إلى تمثيل صورة"
+description: "طريقة IGeometry. تصدير هذا الشكل إلى تمثيل صورة"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.geometries/igeometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-يصدّر هذه الـ geometry إلى تمثيل صورة.
+يصدّر هذه الهندسة إلى تمثيل صورة.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
@@ -18,12 +18,12 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | outputPath | AbstractPath | المسار إلى صورة الإخراج. |
-| العرض | القياس | عرض الخريطة. |
-| الارتفاع | القياس | ارتفاع الخريطة. |
-| renderer | Renderer | Renderer للاستخدام. |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
+| width | القياس | عرض الخريطة. |
+| height | القياس | ارتفاع الخريطة. |
+| renderer | Renderer | المُظهر للاستخدام. |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -47,7 +47,7 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-يصدّر هذه الـ geometry إلى تمثيل صورة.
+يصدّر هذه الهندسة إلى تمثيل صورة.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
@@ -57,12 +57,12 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | outputPath | String | المسار إلى صورة الإخراج. |
-| العرض | القياس | عرض الخريطة. |
-| الارتفاع | القياس | ارتفاع الخريطة. |
-| renderer | Renderer | Renderer للاستخدام. |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
+| width | القياس | عرض الخريطة. |
+| height | القياس | ارتفاع الخريطة. |
+| renderer | Renderer | المُظهر للاستخدام. |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -85,7 +85,7 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-يصدّر هذه الـ geometry إلى تمثيل صورة.
+يصدّر هذه الهندسة إلى تمثيل صورة.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
@@ -94,16 +94,16 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العرض | القياس | عرض الخريطة. |
-| الارتفاع | القياس | ارتفاع الخريطة. |
-| renderer | Renderer | Renderer للاستخدام. |
-| symbolizer | VectorSymbolizer | symbolizer للاستخدام في العرض. إذا كان `null`، يُستخدم symbolizer الافتراضي. |
+| width | القياس | عرض الخريطة. |
+| height | القياس | ارتفاع الخريطة. |
+| renderer | Renderer | المُظهر للاستخدام. |
+| symbolizer | VectorSymbolizer | رمّاز للاستخدام في العرض. إذا كان `null`، يتم استخدام الرّمّاز الافتراضي. |
 
 ### قيمة الإرجاع
 
 الصورة كتيار
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

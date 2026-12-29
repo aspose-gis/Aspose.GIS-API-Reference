@@ -1,14 +1,14 @@
 ---
-title: "فئة WorldRasterDriver"
+title: "الفئة WorldRasterDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.WorldFile.WorldRasterDriver فئة. محرك لتنسيقات النقطية مع ملف العالم"
+description: "الفئة Aspose.Gis.Formats.WorldFile.WorldRasterDriver. برنامج تشغيل لتنسيقات الراستر مع ملف العالم"
 type: docs
 weight: 2390
 url: /ar/net/aspose.gis.formats.worldfile/worldrasterdriver/
 ---
 ## WorldRasterDriver class
 
-برنامج تشغيل لصيغ الراستر مع ملف WorldFile
+برنامج تشغيل لصيغ النقطية مع ملف world
 
 ```csharp
 public class WorldRasterDriver : RasterDriver
@@ -18,7 +18,7 @@ public class WorldRasterDriver : RasterDriver
 
 | الاسم | الوصف |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.worldfile/worldrasterdriver/canopenlayers/) { get; } | يعطي قيمة تشير إلى ما إذا كان هذا driver يمكنه فتح طبقات الراستر. |
+| override [CanOpenLayers](../../aspose.gis.formats.worldfile/worldrasterdriver/canopenlayers/) { get; } | يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج التشغيلي يمكنه فتح طبقات الراستر. |
 
 ## الطرق
 

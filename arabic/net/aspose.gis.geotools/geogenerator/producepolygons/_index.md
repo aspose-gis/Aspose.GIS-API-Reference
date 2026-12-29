@@ -1,14 +1,14 @@
 ---
 title: "GeoGenerator.ProducePolygons"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeoGenerator. تنشئ عدّاد IPolygon جديد بعدد معين من العناصر العشوائية جميعها داخل مدى محدد"
+description: "طريقة GeoGenerator. تنشئ كائن IPolygon Enumerator جديد بعدد محدد من العناصر العشوائية جميعها داخل امتداد معين"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools/geogenerator/producepolygons/
 ---
 ## GeoGenerator.ProducePolygons method
 
-إنشاء IPolygon Enumerator جديد بعدد محدد من العناصر العشوائية، جميعها ضمن نطاق محدد.
+ينشئ عداد IPolygon جديد بعدد محدد من العناصر العشوائية، جميعها داخل النطاق المحدد.
 
 ```csharp
 public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGeneratorOptions options)
@@ -23,13 +23,13 @@ public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGenerato
 
 مصفوفة من المضلعات (انظر تعداد [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | يجب أن يكون عدد المضلعات أكبر من واحد. |
-| NullReferenceException | يجب أن يكون للمدى قيمة (ليس NULL) |
-| ArgumentException | يجب أن تكون الأطوال الدنيا والقصوى غير متساوية وأكبر من 0 |
+| NullReferenceException | يجب أن يحتوي النطاق على قيمة (ليس NULL) |
+| ArgumentException | يجب أن يكون الحد الأدنى والحد الأقصى للطول غير متساويين وأكبر من 0 |
 | ArgumentException | يجب أن يكون الطول الأقصى أكبر من الحد الأدنى |
 
 ### انظر أيضًا

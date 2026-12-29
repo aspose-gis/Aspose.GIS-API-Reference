@@ -1,14 +1,14 @@
 ---
 title: "MarkerCluster.Marker"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MarkerCluster. تحدد مُرمّز العلامة في مركز التجمع"
+description: "خاصية MarkerCluster. تحدد رمّز العلامة في مركز التجمع"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 ---
 ## MarkerCluster.Marker property
 
-يحدد مُرمّز العلامة في مركز المجموعة.
+يحدد مُرمّز العلامة في مركز العنقود.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }

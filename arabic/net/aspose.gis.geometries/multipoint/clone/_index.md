@@ -1,7 +1,7 @@
 ---
 title: "MultiPoint.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiPoint. تستنسخ هذه النسخة"
+description: "طريقة MultiPoint. تستنسخ هذا المثيل"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geometries/multipoint/clone/
@@ -16,7 +16,7 @@ public override Geometry Clone()
 
 ### قيمة الإرجاع
 
-النسخة المستنسخة من هذه النسخة
+النسخة المستنسخة من هذه النسخة.
 
 ### انظر أيضًا
 

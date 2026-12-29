@@ -1,7 +1,7 @@
 ---
-title: "رمز الهيكل"
+title: "هيكل Symbol"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol بنية."
+description: "هيكل Aspose.Gis.Common.Formats.MapInfo.Styling.Symbol."
 type: docs
 weight: 840
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/symbol/

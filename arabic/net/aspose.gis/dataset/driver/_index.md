@@ -1,14 +1,14 @@
 ---
 title: "Dataset.Driver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Dataset. تحصل على Driver الذي أنشأ مجموعة البيانات هذه"
+description: "خاصية Dataset. تُرجع الـ Driver الذي أنشأ مجموعة البيانات هذه"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-يحصل على `Driver` الذي أنشأ مجموعة البيانات هذه.
+يُرجع الـ `Driver` الذي أنشأ مجموعة البيانات هذه.
 
 ```csharp
 public abstract Driver Driver { get; }

@@ -1,5 +1,5 @@
 ---
-title: "الواجهة IGraphcialObjectsFile"
+title: "واجهة IGraphcialObjectsFile"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.MapInfo.IGraphcialObjectsFile واجهة."
 type: docs

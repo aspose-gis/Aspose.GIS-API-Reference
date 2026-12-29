@@ -1,7 +1,7 @@
 ---
 title: "Map.Height"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Map. الارتفاع البصري للخريطة"
+description: "خاصية الخريطة. الارتفاع البصري للخريطة."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.rendering/map/height/
@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.rendering/map/height/
 public Measurement Height { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) للقيمة هو MapUnits أو MetersOnEarth. |
+| ArgumentException | [`Unit`](../../measurement/unit/) للقيمة هي MapUnits أو MetersOnEarth. |
 | ArgumentOutOfRangeException | القيمة سلبية أو صفر. |
 
 ### انظر أيضًا

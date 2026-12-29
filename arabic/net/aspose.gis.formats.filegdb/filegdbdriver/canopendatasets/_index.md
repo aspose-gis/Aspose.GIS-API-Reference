@@ -1,14 +1,14 @@
 ---
 title: "FileGdbDriver.CanOpenDatasets"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FileGdbDriver. يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح مجموعات البيانات"
+description: "خاصية FileGdbDriver. تحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح مجموعات البيانات"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.filegdb/filegdbdriver/canopendatasets/
 ---
 ## FileGdbDriver.CanOpenDatasets property
 
-يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج تشغيل يمكنه فتح مجموعات البيانات.
+يحصل على قيمة تشير إلى ما إذا كان هذا المحرك يمكنه فتح مجموعات البيانات.
 
 ```csharp
 public override bool CanOpenDatasets { get; }
@@ -16,7 +16,7 @@ public override bool CanOpenDatasets { get; }
 
 ### Property Value
 
-`true`، إذا كان هذا السائق يمكنه فتح مجموعات البيانات؛ وإلا `false`.
+`true`، إذا كان هذا المشغل يمكنه فتح مجموعات البيانات؛ وإلا `false`.
 
 ### انظر أيضًا
 

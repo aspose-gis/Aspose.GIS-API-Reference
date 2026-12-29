@@ -1,7 +1,7 @@
 ---
 title: "الهيكل WktToken"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "هيكل Aspose.Gis.Common.Formats.Wkt.WktToken."
+description: "الهيكل Aspose.Gis.Common.Formats.Wkt.WktToken."
 type: docs
 weight: 1050
 url: /ar/net/aspose.gis.common.formats.wkt/wkttoken/

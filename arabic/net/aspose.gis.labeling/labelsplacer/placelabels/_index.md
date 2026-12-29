@@ -1,7 +1,7 @@
 ---
 title: "LabelsPlacer.PlaceLabels"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LabelsPlacer طريقة."
+description: "طريقة LabelsPlacer."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.labeling/labelsplacer/placelabels/

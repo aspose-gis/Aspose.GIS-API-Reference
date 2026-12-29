@@ -1,7 +1,7 @@
 ---
 title: "الفئة SavingOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.SavingOptions. خيارات حفظ FeaturesSequence إلى ملف"
+description: "الفئة Aspose.Gis.SavingOptions. خيارات حفظ FeaturesSequence إلى ملف."
 type: docs
 weight: 4460
 url: /ar/net/aspose.gis/savingoptions/
@@ -24,9 +24,9 @@ public class SavingOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | محول مخصص للسمات. إذا لم يكن `null`، يتم استدعاؤه لكل سمة من طبقة المصدر ومن المتوقع أن يغيّرها إذا لزم الأمر. |
-| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | خيارات خاصة بالمُشغِّل للطبقة الناتجة. |
-| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | خيارات خاصة بالمُشغِّل للطبقة الناتجة. |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | محول مخصص للسمات. إذا لم يكن `null`، يتم استدعاؤه لكل سمة في طبقة المصدر ومن المتوقع أن يغيّرها إذا لزم الأمر. |
+| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | خيارات خاصة بالمشغل للطبقة الناتجة. |
+| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | خيارات خاصة بالمشغل للطبقة الناتجة. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "ChainSegment.C2"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "ChainSegment خاصية."
+description: "خاصية ChainSegment."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.topology/chainsegment/c2/

@@ -1,7 +1,7 @@
 ---
-title: "MapHeaderConst.TabVersion"
+title: "MapHeaderConst.إصدار_الجدول"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeaderConst حقل."
+description: "حقل MapHeaderConst."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheaderconst/tabversion/

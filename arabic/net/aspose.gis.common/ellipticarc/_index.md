@@ -1,7 +1,7 @@
 ---
-title: "بنية EllipticArc"
+title: "الهيكل EllipticArc"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Common.EllipticArc."
+description: "الهيكل Aspose.Gis.Common.EllipticArc."
 type: docs
 weight: 240
 url: /ar/net/aspose.gis.common/ellipticarc/

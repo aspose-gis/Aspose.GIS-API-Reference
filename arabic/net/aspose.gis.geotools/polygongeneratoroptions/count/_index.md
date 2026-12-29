@@ -1,14 +1,14 @@
 ---
 title: "PolygonGeneratorOptions.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PolygonGeneratorOptions property. عدد المضلعات لإنشائها"
+description: "PolygonGeneratorOptions خاصية. عدد المضلعات لإنشائها"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools/polygongeneratoroptions/count/
 ---
 ## PolygonGeneratorOptions.Count property
 
-عدد المضلعات لإنشائها.
+عدد المضلعات التي سيتم إنشاؤها.
 
 ```csharp
 public int Count { get; set; }

@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.Size"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد حجم العلامة"
+description: "خاصية SimpleMarker. يحدد حجم العلامة"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/size/
@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/size/
 public Measurement Size { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | القيمة أقل من الصفر. |
+| ArgumentOutOfRangeException | القيمة أصغر من الصفر. |
 
 ### انظر أيضًا
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/geometry/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية.
 
 ```csharp
 public IGeometry ToLinearGeometry()
@@ -16,13 +16,13 @@ public IGeometry ToLinearGeometry()
 
 ### قيمة الإرجاع
 
-شكل هندسي لا يحتوي على أشكال منحنية. هذا هو ما يعادل [`ToLinearGeometry`](../../igeometry/tolineargeometry/) مع `tolerance` الافتراضي. `tolerance` الافتراضي يُعرّف بواسطة [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل الهندسي:  بالنسبة إلى نظام الإسناد المكاني (SRS) المُسقَّط يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام الإسناد المكاني الجغرافي يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إسناد غير معروف يكون التسامح `1e-5` للمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات [`ToLinearGeometry`](../../igeometry/tolineargeometry/).
+شكل هندسي لا يحتوي على أشكال منحنية. هذا هو المكافئ لـ [`ToLinearGeometry`](../../igeometry/tolineargeometry/) مع `tolerance` الافتراضي. `tolerance` الافتراضي يُعرّف بواسطة [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل الهندسي:  بالنسبة إلى نظام الإحداثيات المُسقَّط (SRS) يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام الإحداثيات الجغرافي (SRS) يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إحداثيات غير معروف يكون التسامح `1e-5`. للحصول على مزيد من التفاصيل حول التحويلات المطبقة راجع مواصفة [`ToLinearGeometry`](../../igeometry/tolineargeometry/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public IGeometry ToLinearGeometry()
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة.
 
 ```csharp
 public IGeometry ToLinearGeometry(double tolerance)
@@ -43,18 +43,18 @@ public IGeometry ToLinearGeometry(double tolerance)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| التسامح | Double | قيمة `tolerance` المراد استخدامها. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الشكل المنحني، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الشكل الحد الأقصى لكل ربع حاليًا وهو يساوي 10000 نقطة. |
+| التسامح | Double | `tolerance` المطلوب استخدامه. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الشكل المنحني، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الشكل الحد الأقصى لكل ربع وهو حاليًا يساوي 10000 نقطة. |
 
 ### قيمة الإرجاع
 
-شكل هندسي لا يحتوي على أشكال منحنية. التحويلات التالية تُطبق: يتم تقويم CircularStrings (تحويلها إلى LineStrings مع *tolerance* المحدد) تُدمج CompoundCurves في `LineString`s تُحول CurvePolygons إلى Polygons تُحول MultiCurves إلى MultiLineStrings تُحول MultiSurfaces إلى MultiPolygons  نتيجة لذلك، تكون قيمة [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) للشكل الناتج `false`.
+شكل هندسي لا يحتوي على أشكال منحنية. التحويلات التالية تُطبق: يتم تحويل CircularStrings إلى خطية (تحويل إلى LineStrings مع *tolerance* المحدد) يتم دمج CompoundCurves في `LineString`s يتم تحويل CurvePolygons إلى Polygons يتم تحويل MultiCurves إلى MultiLineStrings يتم تحويل MultiSurfaces إلى MultiPolygons  نتيجة لذلك، تكون قيمة [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) للشكل الناتج `false`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | `tolerance` أصغر من أو يساوي `0`. |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 

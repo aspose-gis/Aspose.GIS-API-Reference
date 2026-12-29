@@ -1,5 +1,5 @@
 ---
-title: "فئة LocalFilePath"
+title: "الفئة LocalFilePath"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Common.LocalFilePath."
 type: docs

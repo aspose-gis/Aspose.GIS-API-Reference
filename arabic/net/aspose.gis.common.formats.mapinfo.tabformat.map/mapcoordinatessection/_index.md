@@ -1,7 +1,7 @@
 ---
-title: "بنية MapCoordinatesSection"
+title: "الهيكل MapCoordinatesSection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.TabFormat.Map.MapCoordinatesSection بنية."
+description: "Aspose.Gis.Common.Formats.MapInfo.TabFormat.Map.MapCoordinatesSection هيكل."
 type: docs
 weight: 870
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapcoordinatessection/

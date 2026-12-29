@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ProjectedSpatialReferenceSystemParameters. يحصل على معلمة الإسقاط بالاسم المحدد"
+description: "طريقة ProjectedSpatialReferenceSystemParameters. يحصل على معامل الإسقاط بالاسم المحدد"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-يحصل على معامل الإسقاط بالاسم المحدد.
+يحصل على معلمة الإسقاط بالاسم المحدد.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
@@ -22,11 +22,11 @@ public double GetProjectionParameter(string parameterName)
 
 قيمة معلمة الإسقاط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم المعلمة هو null. |
+| ArgumentNullException | اسم المعلمة فارغ. |
 | InvalidOperationException | المعلمة بهذا الاسم غير مضبوطة. |
 
 ### انظر أيضًا

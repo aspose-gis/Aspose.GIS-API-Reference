@@ -1,7 +1,7 @@
 ---
 title: "CircularArc.GetCoordinate"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CircularArc method."
+description: "CircularArc طريقة."
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.common/circulararc/getcoordinate/

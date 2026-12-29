@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.IsEmpty"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundCurve. يحصل على قيمة تشير إلى ما إذا كان هذا الكائن فارغًا"
+description: "خاصية CompoundCurve. تحصل على قيمة تشير إلى ما إذا كان هذا الكائن فارغًا"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.geometries/compoundcurve/isempty/
@@ -16,7 +16,7 @@ public override bool IsEmpty { get; }
 
 ### Property Value
 
-`true` إذا كان هذا الكائن فارغًا؛ وإلا `false`.
+`true` إذا كانت هذه الحالة فارغة؛ وإلا `false`.
 
 ### انظر أيضًا
 

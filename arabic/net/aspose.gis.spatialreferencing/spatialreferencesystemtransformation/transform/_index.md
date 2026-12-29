@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystemTransformation.Transform"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystemTransformation. تحول الهندسة من نظام الإحداثيات المصدري إلى نظام الإحداثيات الهدف"
+description: "طريقة SpatialReferenceSystemTransformation. تحول الهندسة من نظام الإسناد المكاني المصدر إلى نظام الإسناد المكاني الهدف"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
 ---
 ## SpatialReferenceSystemTransformation.Transform method
 
-يحول الهندسة من نظام الإسناد المكاني المصدر إلى نظام الإسناد المكاني الهدف.
+يقوم بتحويل الهندسة من نظام الإحداثيات المكانية المصدر إلى نظام الإحداثيات المكانية الهدف.
 
 ```csharp
 public Geometry Transform(IGeometry geometry)
@@ -20,9 +20,9 @@ public Geometry Transform(IGeometry geometry)
 
 ### قيمة الإرجاع
 
-هندسة جديدة في نظام الإحداثيات الهدف.
+هندسة جديدة في نظام الإسناد المكاني الهدف.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

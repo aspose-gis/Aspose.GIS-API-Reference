@@ -1,14 +1,14 @@
 ---
-title: "واجهة IMultiPolygon"
+title: "الواجهة IMultiPolygon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.IMultiPolygon. IMultiPolygon هي IGeometryCollection أحادية البعد تكون عناصرها IPolygons."
+description: "الواجهة Aspose.Gis.Geometries.IMultiPolygon. الـ IMultiPolygon هو مجموعة IGeometryCollection أحادية البعد تكون عناصرها IPolygons"
 type: docs
 weight: 2850
 url: /ar/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-`IMultiPolygon` هي [`IGeometryCollection`](../igeometrycollection/) أحادية البعد تكون عناصرها [`IPolygon`](../ipolygon/)s.
+`IMultiPolygon` هو [`IGeometryCollection`](../igeometrycollection/) أحادي البعد تكون عناصره [`IPolygon`](../ipolygon/)s.
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface

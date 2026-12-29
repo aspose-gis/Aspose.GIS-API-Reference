@@ -1,14 +1,14 @@
 ---
 title: "VectorLayerExtention.ReadFeatures"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayerExtention. قراءة ميزات باستخدام قائمة عامة نفس ما هو"
+description: "طريقة VectorLayerExtention. قراءة الميزات باستخدام قائمة عامة كما هو"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools.extensions/vectorlayerextention/readfeatures/
 ---
 ## VectorLayerExtention.ReadFeatures&lt;T&gt; method
 
-قراءة ميزات باستخدام قائمة عامة (نفس ما هو &gt;).
+قراءة العناصر باستخدام قائمة عامة (نفس ما هو &gt;).
 
 ```csharp
 public static List<T> ReadFeatures<T>(this VectorLayer layer)
@@ -18,7 +18,7 @@ public static List<T> ReadFeatures<T>(this VectorLayer layer)
 | معامل | الوصف |
 | --- | --- |
 | T | النوع العام. |
-| الطبقة | الطبقة للقراءة. |
+| layer | الطبقة للقراءة. |
 
 ### قيمة الإرجاع
 

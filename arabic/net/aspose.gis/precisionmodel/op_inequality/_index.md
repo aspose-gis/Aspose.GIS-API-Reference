@@ -1,7 +1,7 @@
 ---
 title: "PrecisionModel.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PrecisionModel. تنفّذ المشغل"
+description: "طريقة PrecisionModel. تنفّذ المعامل"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/precisionmodel/op_inequality/
@@ -21,7 +21,7 @@ public static bool operator !=(PrecisionModel a, PrecisionModel b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

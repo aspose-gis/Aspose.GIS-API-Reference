@@ -1,14 +1,14 @@
 ---
 title: "DatabaseQueryDataSourceBuilder.UseExternalSrsFromQuery"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة DatabaseQueryDataSourceBuilder. تسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام إحداثيات مكاني من طرف ثالث متجاوزةً البيانات المثبتة مسبقًا في مكتبة Aspose.GIS"
+description: "طريقة DatabaseQueryDataSourceBuilder. تسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإحداثيات المكاني من طرف ثالث متجاوزةً البيانات المثبتة مسبقًا في مكتبة Aspose.GIS"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.formats.database/databasequerydatasourcebuilder/useexternalsrsfromquery/
 ---
 ## DatabaseQueryDataSourceBuilder.UseExternalSrsFromQuery method
 
-يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام الإسناد المكاني من طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS.
+يسمح لك بتكوين مصدر البيانات لاستخدام بيانات نظام إحداثيات طرف ثالث، متجاوزًا البيانات المثبتة مسبقًا في مكتبة Aspose.GIS.
 
 ```csharp
 public DatabaseExternalSrsSettingsBuilder UseExternalSrsFromQuery(string srsQuery)
@@ -16,7 +16,7 @@ public DatabaseExternalSrsSettingsBuilder UseExternalSrsFromQuery(string srsQuer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| srsQuery | String | استعلام لاسترجاع معلومات حول أنظمة الإحداثيات المكانية الإضافية المستخدمة في الاستعلام الرئيسي لاسترجاع المميزات. |
+| srsQuery | String | استعلام لاسترجاع معلومات حول أنظمة الإحداثيات المكانية الإضافية المستخدمة في الاستعلام الرئيسي لاسترجاع الميزات. |
 
 ### قيمة الإرجاع
 
@@ -24,7 +24,7 @@ public DatabaseExternalSrsSettingsBuilder UseExternalSrsFromQuery(string srsQuer
 
 ## ملاحظات
 
-من المهم معرفة أنه في حالة عدم وجود نظام إحداثيات مكاني في القائمة المستخرجة مسبقًا من قاعدة البيانات ولكن تم استخدامه في الاستعلام الرئيسي، ستُحاول المكتبة استخدام نظام إحداثيات مدمج. مثال الاستعلام: SELECT auth_srid, srtext FROM spatial_ref_sys WHERE srid = 4284
+من المهم معرفة أنه في حالة عدم وجود نظام إحداثيات مكاني في القائمة المستخرجة مسبقًا من قاعدة البيانات ولكنه مستخدم في الاستعلام الرئيسي، ستحاول المكتبة استخدام نظام الإحداثيات المدمج. مثال على الاستعلام: SELECT auth_srid, srtext FROM spatial_ref_sys WHERE srid = 4284
 
 ### انظر أيضًا
 

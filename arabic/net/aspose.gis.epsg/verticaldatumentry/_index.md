@@ -1,7 +1,7 @@
 ---
-title: "بنية VerticalDatumEntry"
+title: "الهيكل VerticalDatumEntry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Epsg.VerticalDatumEntry."
+description: "الهيكل Aspose.Gis.Epsg.VerticalDatumEntry."
 type: docs
 weight: 1600
 url: /ar/net/aspose.gis.epsg/verticaldatumentry/

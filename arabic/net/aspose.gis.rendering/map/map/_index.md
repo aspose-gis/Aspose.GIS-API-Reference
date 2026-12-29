@@ -1,14 +1,14 @@
 ---
 title: "Map.Map"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ Map. ينشئ نسخة جديدة من فئة Map."
+description: "منشئ Map. ينشئ مثيلاً جديداً من فئة Map."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering/map/map/
 ---
 ## Map(Measurement, Measurement) {#constructor_1}
 
-ينشئ نسخة جديدة من الفئة `Map`.
+ينشئ نسخة جديدة من فئة `Map`.
 
 ```csharp
 public Map(Measurement width, Measurement height)
@@ -16,10 +16,10 @@ public Map(Measurement width, Measurement height)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| العرض | القياس | عرض الخريطة. |
-| الارتفاع | القياس | ارتفاع الخريطة. |
+| width | القياس | عرض الخريطة. |
+| height | القياس | ارتفاع الخريطة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -37,7 +37,7 @@ public Map(Measurement width, Measurement height)
 
 ## Map() {#constructor}
 
-ينشئ نسخة جديدة من الفئة `Map`.
+ينشئ نسخة جديدة من فئة `Map`.
 
 ```csharp
 public Map()

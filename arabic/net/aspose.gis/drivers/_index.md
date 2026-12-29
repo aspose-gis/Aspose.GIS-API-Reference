@@ -1,7 +1,7 @@
 ---
-title: "الفئة Drivers"
+title: "فئة Drivers"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Drivers. Drivers لجميع الصيغ المدعومة."
+description: "فئة Aspose.Gis.Drivers. برامج تشغيل لجميع الصيغ المدعومة"
 type: docs
 weight: 1460
 url: /ar/net/aspose.gis/drivers/
@@ -25,12 +25,12 @@ public static class Drivers
 | static [FileGdb](../../aspose.gis/drivers/filegdb/) { get; } | محرك لتنسيق قاعدة بيانات ESRI File Geodatabase. |
 | static [GDAL](../../aspose.gis/drivers/gdal/) { get; } | برنامج تشغيل لتنسيق GDAL. |
 | static [GeoJson](../../aspose.gis/drivers/geojson/) { get; } | برنامج تشغيل لتنسيق GeoJSON. |
-| static [GeoJsonSeq](../../aspose.gis/drivers/geojsonseq/) { get; } | برنامج تشغيل لتنسيق GeoJsonSeq: تسلسل من ميزات GeoJSON. |
+| static [GeoJsonSeq](../../aspose.gis/drivers/geojsonseq/) { get; } | برنامج تشغيل لتنسيق GeoJsonSeq: تسلسل ميزات GeoJSON. |
 | static [GeoTiff](../../aspose.gis/drivers/geotiff/) { get; } | برنامج تشغيل لتنسيق GeoTIFF أو TIFF النقطي. |
 | static [Gml](../../aspose.gis/drivers/gml/) { get; } | برنامج تشغيل لتنسيق GML. |
 | static [Gpx](../../aspose.gis/drivers/gpx/) { get; } | برنامج تشغيل لتنسيق GPX. |
 | static [InFile](../../aspose.gis/drivers/infile/) { get; } | برنامج تشغيل للعمل مع البيانات وحفظ التغييرات في ملف على القرص الصلب. |
-| static [InMemory](../../aspose.gis/drivers/inmemory/) { get; } | محرك للعمل مع البيانات في الذاكرة. |
+| static [InMemory](../../aspose.gis/drivers/inmemory/) { get; } | برنامج تشغيل للعمل مع البيانات في الذاكرة. |
 | static [JpegW](../../aspose.gis/drivers/jpegw/) { get; } | برنامج تشغيل لتنسيق JpegW النقطي. |
 | static [Kml](../../aspose.gis/drivers/kml/) { get; } | برنامج تشغيل لتنسيق KML. |
 | static [MapInfoInterchange](../../aspose.gis/drivers/mapinfointerchange/) { get; } | برنامج تشغيل لتنسيق MapInfo Interchange. |

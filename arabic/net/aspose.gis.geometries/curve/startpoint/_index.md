@@ -1,7 +1,7 @@
 ---
 title: "Curve.StartPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Curve. تُرجع نسخة من نقطة البداية للمنحنى"
+description: "Curve property. Returns a copy of the starting point of the curve"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geometries/curve/startpoint/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.geometries/curve/startpoint/
 public abstract IPoint StartPoint { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

@@ -1,7 +1,7 @@
 ---
-title: "فئة DBaseOptions"
+title: "الفئة DBaseOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.DBase.DBaseOptions فئة."
+description: "الفئة Aspose.Gis.Common.Formats.DBase.DBaseOptions."
 type: docs
 weight: 290
 url: /ar/net/aspose.gis.common.formats.dbase/dbaseoptions/

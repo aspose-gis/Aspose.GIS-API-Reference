@@ -1,7 +1,7 @@
 ---
 title: "Polygon.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Polygon."
+description: "Polygon طريقة."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/equals/

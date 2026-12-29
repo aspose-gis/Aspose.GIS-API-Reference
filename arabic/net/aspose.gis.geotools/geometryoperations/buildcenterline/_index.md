@@ -20,7 +20,7 @@ public static List<LineString> BuildCenterline(IEnumerable<Point> sites)
 
 ### قيمة الإرجاع
 
-مجموعة من حواف الخط المركزي
+مجموعة حواف الخط المركزي
 
 ### انظر أيضًا
 
@@ -46,7 +46,7 @@ public static List<LineString> BuildCenterline(Polygon polygon)
 
 ### قيمة الإرجاع
 
-مجموعة من حواف الخط المركزي
+مجموعة حواف الخط المركزي
 
 ### انظر أيضًا
 

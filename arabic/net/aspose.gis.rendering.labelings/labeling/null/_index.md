@@ -1,7 +1,7 @@
 ---
 title: "Labeling.Null"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Labeling. تحصل على مثيل من NullLabeling"
+description: "خاصية Labeling. تحصل على مثيل من NullLabeling."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.labelings/labeling/null/

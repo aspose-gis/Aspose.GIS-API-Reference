@@ -1,14 +1,14 @@
 ---
 title: "StarGeneratorOptions.StarGeneratorOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ StarGeneratorOptions. إنشاء نسخة مع الحقول الابتدائية بشكل افتراضي"
+description: "منشئ StarGeneratorOptions. إنشاء نسخة مع الحقول الأولية بشكل افتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
+إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
 
 ```csharp
 public StarGeneratorOptions()

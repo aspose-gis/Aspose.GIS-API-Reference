@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.GdbTableVersion"
+title: "GdbTableFile.إصدار_جدول_Gdb"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile property."
+description: "خاصية GdbTableFile."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/gdbtableversion/

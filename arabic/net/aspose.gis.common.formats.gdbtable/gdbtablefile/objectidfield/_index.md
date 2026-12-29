@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.ObjectIdField"
+title: "GdbTableFile.حقل_معرف_الكائن"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile property."
+description: "خاصية GdbTableFile."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/objectidfield/

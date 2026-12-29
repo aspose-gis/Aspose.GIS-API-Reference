@@ -1,7 +1,7 @@
 ---
 title: "MultiPoint.MultiPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MultiPoint. المنشئ الافتراضي"
+description: "MultiPoint منشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/multipoint/

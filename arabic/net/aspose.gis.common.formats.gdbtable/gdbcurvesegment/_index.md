@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbCurveSegment"
+title: "فئة GdbCurveSegment"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbCurveSegment فئة."
 type: docs

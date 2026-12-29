@@ -1,14 +1,14 @@
 ---
-title: "الفئة RasterImageMarker"
+title: "فئة RasterImageMarker"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Symbolizers.RasterImageMarker. هذا الرمز يرسم صورة نقطية مقدَّمة."
+description: "فئة Aspose.Gis.Rendering.Symbolizers.RasterImageMarker. هذا الرمز يعرض صورة نقطية مقدمة"
 type: docs
 weight: 4350
 url: /ar/net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 ---
 ## RasterImageMarker class
 
-يقوم هذا الـ symbolizer بعرض صورة نقطية مُقدمة.
+هذا المُرمّز يعرض صورة نقطية مُقدمة.
 
 ```csharp
 public class RasterImageMarker : VectorSymbolizer
@@ -18,22 +18,22 @@ public class RasterImageMarker : VectorSymbolizer
 
 | الاسم | الوصف |
 | --- | --- |
-| [RasterImageMarker](rasterimagemarker/#constructor)(AbstractPath) | ينشئ مثيلاً جديداً للفئة `RasterImageMarker`. |
-| [RasterImageMarker](rasterimagemarker/#constructor_1)(RasterImageMarker) | ينشئ مثيلاً جديداً للفئة `RasterImageMarker`. |
-| [RasterImageMarker](rasterimagemarker/#constructor_2)(string) | ينشئ مثيلاً جديداً للفئة `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor)(AbstractPath) | يقوم بتهيئة نسخة جديدة من الفئة `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor_1)(RasterImageMarker) | يقوم بتهيئة نسخة جديدة من الفئة `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor_2)(string) | يقوم بتهيئة نسخة جديدة من الفئة `RasterImageMarker`. |
 
 ## الخصائص
 
 | الاسم | الوصف |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | دالة رد نداء تُستخدم لتكوين هذا المُرمّز قبل عرض ميزة. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | دالة استدعاء تُستخدم لتكوين هذا الرمز قبل عرض ميزة. |
 | [Height](../../aspose.gis.rendering.symbolizers/rasterimagemarker/height/) { get; set; } | يحدد ارتفاع العلامة. |
 | [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/) { get; set; } | يحدد أي جانب من شكل العلامة سيتم محاذاته أفقياً مع موقع النقطة. |
 | [HorizontalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/) { get; set; } | يحدد الإزاحة الأفقية من موقع النقطة إلى نقطة تثبيت الشكل. |
 | [Opacity](../../aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/) { get; set; } | شفافية الطبقة. القيمة الافتراضية هي 1.0. |
 | [Rotation](../../aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/) { get; set; } | يحدد دوران الرمز حول نقطة مركزه، بالدرجات العشرية. القيم الموجبة تشير إلى دوران في اتجاه عقارب الساعة، والقيم السالبة تشير إلى دوران عكس اتجاه عقارب الساعة. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/) { get; set; } | يحدد أي جانب من شكل العلامة سيتم محاذاته عمودياً مع موقع النقطة. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/) { get; set; } | يحدد الإزاحة العمودية من موقع النقطة إلى نقطة تثبيت الشكل. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/) { get; set; } | يحدد أي جانب من شكل العلامة سيتم محاذاته رأسياً مع موقع النقطة. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/) { get; set; } | يحدد الإزاحة الرأسية من موقع النقطة إلى نقطة تثبيت الشكل. |
 | [Width](../../aspose.gis.rendering.symbolizers/rasterimagemarker/width/) { get; set; } | يحدد عرض العلامة. |
 
 ## الطرق

@@ -1,14 +1,14 @@
 ---
 title: "الفئة VectorMapLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.VectorMapLayer. طبقة داخل Map تمثل بيانات طبقة متجهة"
+description: "الفئة Aspose.Gis.Rendering.VectorMapLayer. طبقة داخل الخريطة تمثل بيانات طبقة متجهية"
 type: docs
 weight: 4450
 url: /ar/net/aspose.gis.rendering/vectormaplayer/
 ---
 ## VectorMapLayer class
 
-طبقة داخل [`Map`](../map/) تمثل بيانات طبقة متجهة.
+طبقة داخل [`Map`](../map/) تمثل بيانات طبقة متجهية.
 
 ```csharp
 public class VectorMapLayer : MapLayer
@@ -30,7 +30,7 @@ public class VectorMapLayer : MapLayer
 
 | الاسم | الوصف |
 | --- | --- |
-| [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | تسلسل الميزات الممثل بواسطة هذا `VectorMapLayer`. |
+| [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | تسلسل الميزات الممثَّل بواسطة هذا `VectorMapLayer`. |
 | [Labeling](../../aspose.gis.rendering/vectormaplayer/labeling/) { get; set; } | يحدد خيارات الالتواء لطبقة الخريطة. |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | شفافية الطبقة. |
 | [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | المُرمّز المستخدم لتصوير ميزات الطبقة. |
@@ -39,7 +39,7 @@ public class VectorMapLayer : MapLayer
 
 | الاسم | الوصف |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/vectormaplayer/dispose/)() | يقوم بتحرير الموارد. |
+| override [Dispose](../../aspose.gis.rendering/vectormaplayer/dispose/)() | يفرغ الموارد. |
 | [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld)(AbstractPath, SldImportOptions) | يستورد النمط من ملف Styled Layer Descriptor الموجود في المسار المحدد. |
 | [ImportSld](../../aspose.gis.rendering/vectormaplayer/importsld/#importsld_1)(string, SldImportOptions) | يستورد النمط من ملف Styled Layer Descriptor الموجود في المسار المحدد. |
 | [ImportSldFromString](../../aspose.gis.rendering/vectormaplayer/importsldfromstring/)(string, SldImportOptions) | يستورد النمط من سلسلة Styled Layer Descriptor المحددة. |

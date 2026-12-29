@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.gdal/gdaloptions/gdaloptions/
 ---
 ## GdalOptions constructor
 
-إنشاء مثال جديد.
+إنشاء نسخة جديدة.
 
 ```csharp
 public GdalOptions(string tempDirectory = null)
@@ -16,7 +16,7 @@ public GdalOptions(string tempDirectory = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| tempDirectory | String | المسار إلى الملفات المؤقتة. مجلد المستخدم المؤقت بشكل افتراضي. |
+| tempDirectory | String | المسار إلى الملفات المؤقتة. المجلد المؤقت للمستخدم بشكل افتراضي. |
 
 ### انظر أيضًا
 

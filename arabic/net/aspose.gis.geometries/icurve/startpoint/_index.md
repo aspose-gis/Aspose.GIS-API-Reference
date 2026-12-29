@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.geometries/icurve/startpoint/
 public IPoint StartPoint { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

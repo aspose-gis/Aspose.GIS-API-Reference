@@ -1,14 +1,14 @@
 ---
 title: "CompoundSpatialReferenceSystem.PrimeMeridian"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CompoundSpatialReferenceSystem. إرجاع خط الزوال الأساسي لهذا SRS. إذا كان كل من Head و Tail لهما خط الزوال الأساسي، إرجاع خط الزوال الأساسي للـ Head"
+description: "خاصية CompoundSpatialReferenceSystem. إرجاع خط الطول الرئيسي لهذا SRS. إذا كان كل من Head و Tail لهما خط طول رئيسي، إرجاع خط الطول الرئيسي للـ Head"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-إرجاع خط الزوال الأساسي لهذا SRS. إذا كان كل من [`Head`](../head/) و [`Tail`](../tail/) لهما خط الزوال الأساسي - إرجاع خط الزوال الأساسي للـ head.
+إرجاع خط الطول الرئيسي لهذا SRS. إذا كان كل من [`Head`](../head/) و [`Tail`](../tail/) لهما خط طول رئيسي - إرجاع خط الطول الرئيسي للـ Head.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }

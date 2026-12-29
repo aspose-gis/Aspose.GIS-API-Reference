@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.IndexOf"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeatureAttributeCollection. تبحث عن السمة وتُرجع فهرسها الصفري."
+description: "FeatureAttributeCollection method. تبحث عن الخاصية وتُرجع فهرسها الصفري."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-يبحث عن الخاصية ويعيد فهرسها الصفري.
+يبحث عن السمة ويعيد فهرسها الصفري.
 
 ```csharp
 public int IndexOf(string name)
@@ -20,13 +20,13 @@ public int IndexOf(string name)
 
 ### قيمة الإرجاع
 
-الفهرس الصفري للسمة داخل المجموعة، إذا تم العثور عليه؛ وإلا، –1.
+الفهرس الصفري للخاصية داخل المجموعة، إذا وُجدت؛ وإلا، –1.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

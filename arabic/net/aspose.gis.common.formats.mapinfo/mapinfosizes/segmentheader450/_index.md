@@ -1,7 +1,7 @@
 ---
 title: "MapInfoSizes.SegmentHeader450"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapInfoSizes حقل."
+description: "حقل MapInfoSizes."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common.formats.mapinfo/mapinfosizes/segmentheader450/

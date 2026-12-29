@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.Rotation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد دوران الرمز حول نقطة مركزه بالدرجات العشرية. القيم الموجبة تشير إلى الدوران في اتجاه عقارب الساعة والقيم السالبة تشير إلى الدوران عكس اتجاه عقارب الساعة"
+description: "خاصية SimpleMarker. يحدد دوران الرمز حول نقطة مركزه بالدرجات العشرية. القيم الموجبة تشير إلى دوران في اتجاه عقارب الساعة والقيم السالبة تشير إلى دوران عكس اتجاه عقارب الساعة"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/rotation/

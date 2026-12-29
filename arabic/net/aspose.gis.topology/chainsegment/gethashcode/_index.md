@@ -1,7 +1,7 @@
 ---
 title: "ChainSegment.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "ChainSegment طريقة."
+description: "طريقة ChainSegment."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.topology/chainsegment/gethashcode/

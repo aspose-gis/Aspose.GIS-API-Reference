@@ -1,14 +1,14 @@
 ---
 title: "MapRasterOptions.PixelPerColumn"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MapRasterOptions. عرض raster بالبكسل"
+description: "خاصية MapRasterOptions. عرض الراستر بالبكسل"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools.layersmap/maprasteroptions/pixelpercolumn/
 ---
 ## MapRasterOptions.PixelPerColumn property
 
-عرض النقطية بالبكسل.
+عرض الراستر بالبكسل.
 
 ```csharp
 public int PixelPerColumn { get; set; }

@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.TryCreateFromWkt"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystem. تنشئ SpatialReferenceSystem جديدة بناءً على سلسلة نصية WKT WellKnown Text."
+description: "طريقة SpatialReferenceSystem. تنشئ SpatialReferenceSystem جديدًا بناءً على سلسلة نصية WKT WellKnown Text"
 type: docs
 weight: 410
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromwkt/
@@ -21,7 +21,7 @@ public static bool TryCreateFromWkt(string wkt, out SpatialReferenceSystem value
 
 ### قيمة الإرجاع
 
-`true` إذا تم إنشاء الـ SRS بنجاح؛ `false` خلاف ذلك.
+`true` إذا تم إنشاء SRS بنجاح؛ `false` خلاف ذلك.
 
 ### انظر أيضًا
 

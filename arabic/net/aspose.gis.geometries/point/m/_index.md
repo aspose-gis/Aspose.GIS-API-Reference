@@ -1,20 +1,20 @@
 ---
 title: "Point.M"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Point. تحصل أو تعيّن قيمة لإحداثي m"
+description: "خاصية Point. تحصل أو تعين قيمة إحداثي الم"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.geometries/point/m/
 ---
 ## Point.M property
 
-يحصل أو يعيّن قيمة لإحداثي m.
+يحصل أو يعيّن قيمة لإحداثية m.
 
 ```csharp
 public double M { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

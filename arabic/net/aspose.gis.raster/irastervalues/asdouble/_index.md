@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsDouble"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة مزدوجة"
+description: "طريقة IRasterValues. تحول بيانات النطاق المحدد إلى قيمة مزدوجة."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.raster/irastervalues/asdouble/
 ---
 ## IRasterValues.AsDouble method
 
-يقوم بتحويل بيانات النطاق المحدد إلى قيمة `double`.
+يحول بيانات الشريط المحددة إلى قيمة `double`.
 
 ```csharp
 public double AsDouble(int bandIndex = 0)

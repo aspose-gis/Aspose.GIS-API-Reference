@@ -1,7 +1,7 @@
 ---
 title: "IdentifiableObject.ToString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IdentifiableObject. تُعيد سلسلة تمثل الكائن الحالي"
+description: "طريقة IdentifiableObject. تُرجع سلسلة تمثل الكائن الحالي"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
@@ -16,7 +16,7 @@ public override string ToString()
 
 ### قيمة الإرجاع
 
-سلسلة تمثِّل الكائن الحالي.
+سلسلة تمثل الكائن الحالي.
 
 ### انظر أيضًا
 

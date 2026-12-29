@@ -1,7 +1,7 @@
 ---
 title: "KmlLabelStyle.KmlLabelStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "KmlLabelStyle constructor. المُنشئ الافتراضي"
+description: "منشئ KmlLabelStyle. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.kml.styles/kmllabelstyle/kmllabelstyle/

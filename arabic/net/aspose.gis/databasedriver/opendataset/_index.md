@@ -1,7 +1,7 @@
 ---
 title: "DatabaseDriver.OpenDataset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة DatabaseDriver. تفتح مجموعة البيانات"
+description: "طريقة DatabaseDriver. تفتح مجموعة البيانات."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/databasedriver/opendataset/
@@ -22,7 +22,7 @@ public abstract Dataset OpenDataset(IDbConnection connection)
 
 كائن من [`Dataset`](../../dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

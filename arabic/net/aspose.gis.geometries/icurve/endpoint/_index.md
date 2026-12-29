@@ -1,7 +1,7 @@
 ---
 title: "ICurve.EndPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ICurve. تُرجع نسخة من نقطة النهاية للمنحنى"
+description: "خاصية ICurve. تُرجع نسخة من نقطة النهاية للمنحنى."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/icurve/endpoint/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.geometries/icurve/endpoint/
 public IPoint EndPoint { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

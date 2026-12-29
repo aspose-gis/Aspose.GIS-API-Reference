@@ -1,7 +1,7 @@
 ---
 title: "DBaseField.DBaseField"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ DBaseField."
+description: "DBaseField المُنشئ."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.dbase/dbasefield/dbasefield/

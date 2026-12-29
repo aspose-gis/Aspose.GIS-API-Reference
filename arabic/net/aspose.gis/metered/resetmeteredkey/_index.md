@@ -1,7 +1,7 @@
 ---
 title: "Metered.ResetMeteredKey"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Metered. تزيل الترخيص المُعد مسبقًا"
+description: "طريقة Metered. يزيل الترخيص الذي تم إعداده مسبقًا"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/metered/resetmeteredkey/

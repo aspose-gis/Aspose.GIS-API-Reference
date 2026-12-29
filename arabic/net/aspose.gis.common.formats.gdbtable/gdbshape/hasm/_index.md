@@ -1,7 +1,7 @@
 ---
-title: "GdbShape.HasM"
+title: "GdbShape.يحتوي_على_M"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbShape property."
+description: "خاصية GdbShape."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbshape/hasm/

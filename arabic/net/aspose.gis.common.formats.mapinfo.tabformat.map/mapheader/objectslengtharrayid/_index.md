@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.ObjectsLengthArrayId"
+title: "رأس الخريطة.معرف مصفوفة طول الكائنات"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 190
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/objectslengtharrayid/

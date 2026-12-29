@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.PensCount"
+title: "MapHeader.عدد_الأقلام"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 200
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/penscount/

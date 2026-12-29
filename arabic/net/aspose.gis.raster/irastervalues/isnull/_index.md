@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.IsNull"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تتحقق مما إذا كانت قيمة الراستر مضبوطة في النطاق المحدد"
+description: "طريقة IRasterValues. تتحقق مما إذا كانت قيمة الراستر مضبوطة في النطاق المحدد."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.raster/irastervalues/isnull/
 ---
 ## IRasterValues.IsNull method
 
-يتحقق مما إذا تم تعيين قيمة الراستر في النطاق المحدد.
+يتحقق مما إذا كانت قيمة الراستر مضبوطة في الشريط المحدد.
 
 ```csharp
 public bool IsNull(int bandIndex = 0)
@@ -20,7 +20,7 @@ public bool IsNull(int bandIndex = 0)
 
 ### قيمة الإرجاع
 
-أرجع 'false' إذا لم يكن موجودًا.
+إرجاع 'false' إذا لم توجد.
 
 ### انظر أيضًا
 

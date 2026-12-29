@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-يعكس ترتيب النقاط في هذا [`CircularString`](../).
+تعكس ترتيب النقاط في هذا [`CircularString`](../).
 
 ```csharp
 public override void Reverse()

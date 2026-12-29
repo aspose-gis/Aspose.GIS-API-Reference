@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg
 ---
 ## SpatialReferenceSystem.CreateFromEpsg method
 
-أنشئ نظام إحداثيات مكاني بناءً على رمز EPSG المحدد.
+إنشاء نظام إسناد مكاني بناءً على رمز EPSG المحدد.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
@@ -20,13 +20,13 @@ public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 
 ### قيمة الإرجاع
 
-نظام إسناد مكاني جديد بالرمز EPSG المحدد.
+نظام إسناد مكاني جديد مع رمز EPSG المحدد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | المعامل ليس موجبًا. |
+| ArgumentOutOfRangeException | المعامل ليس إيجابياً. |
 | NotSupportedException | رمز EPSG المحدد غير معروف. |
 
 ### انظر أيضًا

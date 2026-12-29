@@ -1,7 +1,7 @@
 ---
 title: "Extent.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Extent. تستنسخ هذه المثيلة"
+description: "طريقة Extent. تنسخ هذه النسخة."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis/extent/clone/
@@ -16,7 +16,7 @@ public Extent Clone()
 
 ### قيمة الإرجاع
 
-نسخة من هذه المثيلة.
+نسخة من هذه النسخة.
 
 ### انظر أيضًا
 

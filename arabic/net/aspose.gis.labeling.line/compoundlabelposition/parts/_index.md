@@ -1,7 +1,7 @@
 ---
 title: "CompoundLabelPosition.Parts"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CompoundLabelPosition خاصية."
+description: "خاصية CompoundLabelPosition."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.labeling.line/compoundlabelposition/parts/

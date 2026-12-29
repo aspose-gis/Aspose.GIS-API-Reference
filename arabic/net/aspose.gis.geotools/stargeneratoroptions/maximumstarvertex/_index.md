@@ -1,14 +1,14 @@
 ---
 title: "StarGeneratorOptions.MaximumStarVertex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية StarGeneratorOptions. الحد الأقصى للنقطة الخارجية للجانب المُولد"
+description: "StarGeneratorOptions خاصية. الحد الأقصى للنقطة الخارجية للجانب المُولد"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/
 ---
 ## StarGeneratorOptions.MaximumStarVertex property
 
-الحد الأقصى للركن الخارجي للجانب المُولد.
+الحد الأقصى للركن الخارجي للجانب المولد.
 
 ```csharp
 public int MaximumStarVertex { get; set; }

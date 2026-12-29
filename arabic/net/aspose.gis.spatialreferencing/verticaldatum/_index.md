@@ -1,14 +1,14 @@
 ---
-title: "الفئة VerticalDatum"
+title: "فئة VerticalDatum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.SpatialReferencing.VerticalDatum. تشير إلى الطريقة المستخدمة للقياسات الرأسية"
+description: "فئة Aspose.Gis.SpatialReferencing.VerticalDatum. تشير إلى الطريقة المستخدمة للقياسات العمودية"
 type: docs
 weight: 4750
 url: /ar/net/aspose.gis.spatialreferencing/verticaldatum/
 ---
 ## VerticalDatum class
 
-يشير إلى الطريقة المستخدمة للقياسات العمودية.
+يشير إلى الطريقة المستخدمة للقياسات الرأسية.
 
 ```csharp
 public class VerticalDatum : IdentifiableObject
@@ -25,7 +25,7 @@ public class VerticalDatum : IdentifiableObject
 | الاسم | الوصف |
 | --- | --- |
 | [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | عدد صحيح، يشير إلى الطريقة التي تم استخدامها. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | إذا كان معرف هذا الكائن هو معرف EPSG - أعد رمزه. وإلا - أعد -1. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | إذا كان معرف هذا الكائن هو معرف EPSG - أرجع رمزه. وإلا - أرجع -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | معرف هذا الكائن القابل للتعريف. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | اسم هذا الكائن. |
 

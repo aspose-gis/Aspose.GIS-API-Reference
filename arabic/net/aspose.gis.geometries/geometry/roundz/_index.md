@@ -18,11 +18,11 @@ public void RoundZ(int digits)
 | --- | --- | --- |
 | الأرقام | Int32 | عدد الأرقام العشرية. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | *الأرقام* أقل من 0 أو أكبر من 15. |
+| ArgumentOutOfRangeException | *digits* أقل من 0 أو أكبر من 15. |
 
 ### انظر أيضًا
 

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/rastermapresampling/width/
 ---
 ## RasterMapResampling.Width property
 
-يحدد عرض النقطية على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب العرض تلقائيًا. القيمة الافتراضية هي "0".
+يحدد عرض الراستر على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب العرض تلقائيًا. القيمة الافتراضية هي "0".
 
 ```csharp
 public int Width { get; set; }

@@ -1,5 +1,5 @@
 ---
-title: "فئة Node"
+title: "الفئة Node"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Topology.Graph.Node فئة."
 type: docs

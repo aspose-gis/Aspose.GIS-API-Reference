@@ -1,7 +1,7 @@
 ---
 title: "SolidPainterBrush.SolidPainterBrush"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SolidPainterBrush. المنشئ الافتراضي"
+description: "SolidPainterBrush منشئ. المنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.painting/solidpainterbrush/solidpainterbrush/

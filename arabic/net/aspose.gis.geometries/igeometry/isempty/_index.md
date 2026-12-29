@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.IsEmpty"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IGeometry. تُعيد قيمة تُشير إلى ما إذا كان هذا الكائن فارغًا يمثل مجموعة نقاط فارغة"
+description: "خاصية IGeometry. يحصل على قيمة تشير إلى ما إذا كانت هذه الحالة فارغة تمثل مجموعة نقاط فارغة"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.geometries/igeometry/isempty/
 ---
 ## IGeometry.IsEmpty property
 
-يحصل على قيمة تشير إلى ما إذا كان هذا المثيل فارغًا (يمثل مجموعة نقاط فارغة).
+يحصل على قيمة تشير إلى ما إذا كان هذا الكائن فارغًا (يمثل مجموعة النقاط الفارغة).
 
 ```csharp
 public bool IsEmpty { get; }
@@ -16,7 +16,7 @@ public bool IsEmpty { get; }
 
 ### Property Value
 
-`true` إذا كان هذا الكائن فارغًا؛ وإلا `false`.
+`true` إذا كانت هذه الحالة فارغة؛ وإلا `false`.
 
 ### انظر أيضًا
 

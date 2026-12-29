@@ -1,7 +1,7 @@
 ---
 title: "BomStream.BomStream"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BomStream منشئ."
+description: "منشئ BomStream."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.io/bomstream/bomstream/

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
 ---
 ## CompoundSpatialReferenceSystem.Head property
 
-أول SRS أساسي.
+نظام الإسناد الأساسي الأول.
 
 ```csharp
 public SpatialReferenceSystem Head { get; }

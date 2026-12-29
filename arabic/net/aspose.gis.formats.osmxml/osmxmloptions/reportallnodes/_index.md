@@ -1,7 +1,7 @@
 ---
 title: "OsmXmlOptions.ReportAllNodes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية OsmXmlOptions. الإبلاغ عن جميع العقد كميزات حتى إذا لم تكن لديها أي وسوم ذات أهمية"
+description: "خاصية OsmXmlOptions. أبلغ عن جميع العقد كميزات حتى إذا لم تكن لديها أي وسوم ذات أهمية"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.osmxml/osmxmloptions/reportallnodes/

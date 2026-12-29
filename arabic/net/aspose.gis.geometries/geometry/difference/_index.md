@@ -1,7 +1,7 @@
 ---
 title: "Geometry.Difference"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تطرح شكلًا هندسيًا محددًا من هذا الشكل الهندسي"
+description: "طريقة Geometry. تطرح Geometry محددًا من هذا Geometry"
 type: docs
 weight: 180
 url: /ar/net/aspose.gis.geometries/geometry/difference/
@@ -20,15 +20,15 @@ public IGeometry Difference(IGeometry other)
 
 ### قيمة الإرجاع
 
-شكل هندسي يمثل الفرق بين هذا الشكل الهندسي ومعامل. يحتوي الشكل الناتج على مجموعة نقاط موجودة في هذا الشكل الهندسي ولكن غير موجودة في المعامل.
+شكل هندسي يمثل الفرق بين هذا الـ Geometry ومعامل. يحتوي الـ Geometry الناتج على مجموعة نقاط موجودة في هذا الـ Geometry ولكنها غير موجودة في المعامل.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | *other* هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نفس نظام الإسناد المكاني. |
+| ArgumentNullException | *other* هو null. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ### انظر أيضًا
 

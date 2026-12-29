@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.Transform"
+title: "MapHeader.تحويل"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 270
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/transform/

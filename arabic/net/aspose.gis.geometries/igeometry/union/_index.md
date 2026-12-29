@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.Union"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. توحّد هذه الهندسة مع هندسة محددة"
+description: "طريقة IGeometry. يجمع هذا الشكل مع شكل محدد"
 type: docs
 weight: 370
 url: /ar/net/aspose.gis.geometries/igeometry/union/
 ---
 ## IGeometry.Union method
 
-يوحد هذه الهندسة وهندسة محددة.
+يوحد هذه الهندسة والهندسة المحددة.
 
 ```csharp
 public IGeometry Union(IGeometry other)
@@ -20,15 +20,15 @@ public IGeometry Union(IGeometry other)
 
 ### قيمة الإرجاع
 
-شكل هندسي يمثل اتحاد هذا الشكل الهندسي ومعامل. يحتوي الشكل الهندسي الناتج على مجموعة نقاط موجودة في هذا الشكل الهندسي أو في المعامل.
+شكل هندسي يمثل اتحاد هذا الشكل الهندسي ومعطى. يحتوي الشكل الهندسي الناتج على مجموعة نقاط موجودة في هذا الشكل الهندسي أو في المعطى.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | *other* هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نظام إسناد مكاني موحد. |
+| ArgumentNullException | *other* هو null. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ### انظر أيضًا
 

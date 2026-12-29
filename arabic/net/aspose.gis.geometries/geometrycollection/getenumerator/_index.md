@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/geometrycollection/getenumerator/
 ---
 ## GeometryCollection.GetEnumerator method
 
-يرجع عدّادًا يتنقل عبر المجموعة.
+يعيد عدّادًا يتنقل عبر المجموعة.
 
 ```csharp
 public IEnumerator<IGeometry> GetEnumerator()
@@ -16,7 +16,7 @@ public IEnumerator<IGeometry> GetEnumerator()
 
 ### قيمة الإرجاع
 
-عداد يمكن استخدامه للتنقل عبر المجموعة.
+عدّاد يمكن استخدامه للتنقل عبر المجموعة.
 
 ### انظر أيضًا
 

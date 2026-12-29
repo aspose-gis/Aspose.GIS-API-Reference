@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-يسترجع نوع الهندسة للطبقة.
+يحصل على نوع الهندسة للطبقة.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
@@ -16,9 +16,9 @@ public abstract GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

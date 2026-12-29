@@ -1,14 +1,14 @@
 ---
 title: "CompoundCurve.CompoundCurve"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ CompoundCurve. يهيئ مثيلًا جديدًا من فئة CompoundCurve"
+description: "منشئ CompoundCurve. يهيئ نسخة جديدة من فئة CompoundCurve"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-يهيئ مثيلًا جديدًا من الفئة [`CompoundCurve`](../).
+يهيئ نسخة جديدة من فئة [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve()
@@ -24,7 +24,7 @@ public CompoundCurve()
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-يهيئ مثيلًا جديدًا من الفئة [`CompoundCurve`](../).
+يهيئ نسخة جديدة من فئة [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
@@ -32,14 +32,14 @@ public CompoundCurve(IEnumerable<ICurve> curves)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| منحنيات | IEnumerable`1 | مجموعة المنحنيات. |
+| المنحنيات | IEnumerable`1 | مجموعة المنحنيات. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط أو أي من عناصره هو `null`. |
-| ArgumentException | هناك نظاما إسناد مكاني غير فارغ على الأقل لا يتساويان مع بعضهما. |
+| ArgumentNullException | المعامل أو أي من عناصره هو `null`. |
+| ArgumentException | هناك على الأقل نظاما مرجعيان مكانيان غير فارغين غير متساويين. |
 
 ### انظر أيضًا
 
@@ -52,7 +52,7 @@ public CompoundCurve(IEnumerable<ICurve> curves)
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-يهيئ مثيلًا جديدًا من الفئة [`CompoundCurve`](../).
+يهيئ نسخة جديدة من فئة [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
@@ -62,11 +62,11 @@ public CompoundCurve(ICompoundCurve other)
 | --- | --- | --- |
 | آخر | ICompoundCurve | الخط الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

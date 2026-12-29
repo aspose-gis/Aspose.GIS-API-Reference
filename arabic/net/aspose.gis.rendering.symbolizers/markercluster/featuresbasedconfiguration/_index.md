@@ -1,14 +1,14 @@
 ---
 title: "MarkerCluster.FeaturesBasedConfiguration"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MarkerCluster. رد نداء يُستخدم لتكوين هذا المُرمّز قبل عرض مركز التجمع"
+description: "خاصية MarkerCluster. رد نداء يُستخدم لتكوين هذا الرمّز قبل عرض مركز التجمع"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/
 ---
 ## MarkerCluster.FeaturesBasedConfiguration property
 
-استدعاء رد نداء يُستخدم لتكوين هذا المُرمّز قبل رسم مركز المجموعة.
+استدعاء رد نداء يُستخدم لتكوين هذا المُرمّز قبل رسم مركز العنقود.
 
 ```csharp
 public Action<IEnumerable<Feature>, MarkerCluster> FeaturesBasedConfiguration { get; set; }
@@ -16,7 +16,7 @@ public Action<IEnumerable<Feature>, MarkerCluster> FeaturesBasedConfiguration { 
 
 ## ملاحظات
 
-يتم استدعاء رد النداء هذا قبل عرض كل مركز تجمّع. يقبل ميزات على وشك العرض ونسخة من هذا المُرمّز. من خلال تغيير خصائص النسخة، يمكن تحديث سلوك المُرمّز بناءً على سمات الميزات.
+يتم استدعاء رد النداء هذا قبل عرض كل مركز تجمع. إنه يقبل ميزات على وشك العرض ونسخة من هذا الرمّز. من خلال تغيير خصائص النسخة، يمكن تحديث سلوك الرمّز بناءً على سمات الميزات.
 
 ### انظر أيضًا
 

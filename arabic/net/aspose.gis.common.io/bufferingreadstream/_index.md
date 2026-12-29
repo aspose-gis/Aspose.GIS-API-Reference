@@ -1,7 +1,7 @@
 ---
-title: "الفئة BufferingReadStream"
+title: "فئة BufferingReadStream"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IO.BufferingReadStream."
+description: "Aspose.Gis.Common.IO.BufferingReadStream فئة."
 type: docs
 weight: 1230
 url: /ar/net/aspose.gis.common.io/bufferingreadstream/

@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbEllipticArcSegment"
+title: "فئة GdbEllipticArcSegment"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbEllipticArcSegment فئة."
 type: docs

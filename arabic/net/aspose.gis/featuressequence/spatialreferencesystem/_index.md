@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.SpatialReferenceSystem"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeaturesSequence. يحصل على نظام الإسناد المكاني لهذه السلسلة من الميزات"
+description: "خاصية FeaturesSequence. تحصل على نظام الإسناد المكاني لهذا تسلسل الميزات"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis/featuressequence/spatialreferencesystem/
 ---
 ## FeaturesSequence.SpatialReferenceSystem property
 
-يسترجع نظام الإحداثيات المكاني لتسلسل هذه الميزات.
+يحصل على نظام الإحداثيات المكانية لهذا التسلسل من الميزات.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }

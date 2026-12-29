@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptio
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-إنشاء نسخة مع الحقول الأولية بشكل افتراضي.
+إنشاء مثيل مع حقول التهيئة بشكل افتراضي.
 
 ```csharp
 public NearPointsCleanerOptions()

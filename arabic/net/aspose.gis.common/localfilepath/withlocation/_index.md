@@ -1,7 +1,7 @@
 ---
 title: "LocalFilePath.WithLocation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LocalFilePath طريقة."
+description: "طريقة LocalFilePath."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.common/localfilepath/withlocation/

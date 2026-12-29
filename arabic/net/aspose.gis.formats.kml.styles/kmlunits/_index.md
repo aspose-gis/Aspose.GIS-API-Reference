@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 ## KmlUnits enumeration
 
-يحدد الوحدات لنظام إحداثيات الصورة.
+يحدد الوحدات fof لنظام إحداثيات الصورة.
 
 ```csharp
 public enum KmlUnits
@@ -20,7 +20,7 @@ public enum KmlUnits
 | --- | --- | --- |
 | Pixels | `0` | يشير إلى قيمة x بالبكسل. |
 | Fraction | `1` | يشير إلى أن قيمة x هي جزء من الأيقونة. |
-| InsetPixels | `2` | يشير إلى المسافة من الحافة اليمنى للأيقونة. |
+| InsetPixels | `2` | يشير إلى المسافة البادئة من الحافة اليمنى للأيقونة. |
 
 ### انظر أيضًا
 

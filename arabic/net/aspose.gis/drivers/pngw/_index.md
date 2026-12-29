@@ -1,7 +1,7 @@
 ---
 title: "Drivers.PngW"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Drivers. برنامج تشغيل لتنسيق PngW النقطي"
+description: "خاصية Drivers. برنامج تشغيل لتنسيق رستر PngW"
 type: docs
 weight: 190
 url: /ar/net/aspose.gis/drivers/pngw/

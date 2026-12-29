@@ -1,7 +1,7 @@
 ---
-title: "تعداد LineJoin"
+title: "التعداد LineJoin"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "تعداد Aspose.Gis.Rendering.LineJoin. يحدد كيفية عرض الخطوط عند تقاطعات مقاطع الخط."
+description: "التعداد Aspose.Gis.Rendering.LineJoin. يحدد كيفية عرض الخطوط عند تقاطعات مقاطع الخط."
 type: docs
 weight: 4160
 url: /ar/net/aspose.gis.rendering/linejoin/

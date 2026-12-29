@@ -1,7 +1,7 @@
 ---
 title: "Datum.Datum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Datum منشئ. المنشئ الافتراضي"
+description: "Datum مُنشئ. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo/datum/datum/

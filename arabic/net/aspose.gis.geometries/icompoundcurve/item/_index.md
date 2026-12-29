@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/icompoundcurve/item/
 ---
 ## ICompoundCurve indexer
 
-يحصل على الـ[`ICurve`](../../icurve/) في الفهرس المحدد.
+تحصل على [`ICurve`](../../icurve/) عند الفهرس المحدد.
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -16,11 +16,11 @@ public ICurve this[int index] { get; }
 
 | معامل | الوصف |
 | --- | --- |
-| فهرس | الفهرس. |
+| الفهرس | الفهرس. |
 
 ### Property Value
 
-الـ[`ICurve`](../../icurve/).
+الـ [`ICurve`](../../icurve/).
 
 ### انظر أيضًا
 

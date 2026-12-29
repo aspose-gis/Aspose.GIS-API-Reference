@@ -1,14 +1,14 @@
 ---
 title: "Geometry.AsText"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تُحوِّل هذه الهندسة إلى تمثيل النص المعروف WellKnown Text الخاص بها"
+description: "طريقة Geometry. تُحوّل هذا الشكل الهندسي إلى تمثيله بنص WellKnown Text"
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.geometries/geometry/astext/
 ---
 ## AsText() {#astext}
 
-يحوّل هذه الـ geometry إلى تمثيل Well-Known Text الخاص بها.
+يحوّل هذه الهندسة إلى تمثيل Well-Known Text الخاص بها.
 
 ```csharp
 public string AsText()
@@ -16,11 +16,11 @@ public string AsText()
 
 ### قيمة الإرجاع
 
-تمثيل النص المعروف Well-Known Text لهذه الهندسة.
+تمثيل النص المعروف (Well-Known Text) لهذا الشكل الهندسي.
 
 ## ملاحظات
 
-مخرجات هذه الطريقة تكون بصيغة Iso WKT. التنسيق الرقمي الافتراضي هو [`General`](../../../aspose.gis/numericformat/general/) (بدقة "0").
+إخراج هذه الطريقة يكون بنسخة Iso WKT. التنسيق الرقمي الافتراضي هو [`General`](../../../aspose.gis/numericformat/general/) (بدقة "0").
 
 ### انظر أيضًا
 
@@ -32,7 +32,7 @@ public string AsText()
 
 ## AsText(WktVariant) {#astext_1}
 
-يحوّل هذه الـ geometry إلى تمثيل Well-Known Text الخاص بها.
+يحوّل هذه الهندسة إلى تمثيل Well-Known Text الخاص بها.
 
 ```csharp
 public string AsText(WktVariant variant)
@@ -40,22 +40,22 @@ public string AsText(WktVariant variant)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نسخة | WktVariant | متغيّر Well-Known Text لاستخدامه. |
+| متغيّر | WktVariant | نسخة النص المعروف (Well-Known Text) للاستخدام. |
 
 ### قيمة الإرجاع
 
-تمثيل النص المعروف Well-Known Text لهذه الهندسة.
+تمثيل النص المعروف (Well-Known Text) لهذا الشكل الهندسي.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | لا يمكن تمثيل الهندسة في متغيّر WKT المطلوب. يحدث هذا حاليًا عندما يكون [`HasCurveGeometry`](../hascurvegeometry/) الخاص بالهندسة `true` ومتغيّر WKT هو SimpleFeatureAccessOutdated. |
-| ArgumentOutOfRangeException | *variant* ليس متغيّر [`WktVariant`](../../wktvariant/) صالح. |
+| NotSupportedException | لا يمكن تمثيل Geometry في نسخة WKT المطلوبة. يحدث هذا حاليًا عندما يكون [`HasCurveGeometry`](../hascurvegeometry/) الخاص بالـ geometry هو `true` وتكون نسخة WKT هي SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* ليس قيمة صالحة لـ [`WktVariant`](../../wktvariant/). |
 
 ## ملاحظات
 
-تنسيق الأرقام الافتراضي هو [`General`](../../../aspose.gis/numericformat/general/) (بدقة "0").
+التنسيق الرقمي الافتراضي هو [`General`](../../../aspose.gis/numericformat/general/) (بدقة "0").
 
 ### انظر أيضًا
 
@@ -68,7 +68,7 @@ public string AsText(WktVariant variant)
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-يحوّل هذه الـ geometry إلى تمثيل Well-Known Text الخاص بها.
+يحوّل هذه الهندسة إلى تمثيل Well-Known Text الخاص بها.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
@@ -76,19 +76,19 @@ public string AsText(WktVariant variant, NumericFormat format)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نسخة | WktVariant | متغيّر Well-Known Text لاستخدامه. |
+| متغيّر | WktVariant | نسخة النص المعروف (Well-Known Text) للاستخدام. |
 | format | NumericFormat | تنسيق الإحداثيات للتحويل إلى سلسلة. راجع [`NumericFormat`](../../../aspose.gis/numericformat/) للحصول عليه. |
 
 ### قيمة الإرجاع
 
-تمثيل النص المعروف Well-Known Text لهذه الهندسة.
+تمثيل النص المعروف (Well-Known Text) لهذا الشكل الهندسي.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| NotSupportedException | لا يمكن تمثيل الهندسة في متغيّر WKT المطلوب. يحدث هذا حاليًا عندما يكون [`HasCurveGeometry`](../hascurvegeometry/) الخاص بالهندسة `true` ومتغيّر WKT هو SimpleFeatureAccessOutdated. |
-| ArgumentOutOfRangeException | *variant* ليس متغيّر [`WktVariant`](../../wktvariant/) صالح. |
+| NotSupportedException | لا يمكن تمثيل Geometry في نسخة WKT المطلوبة. يحدث هذا حاليًا عندما يكون [`HasCurveGeometry`](../hascurvegeometry/) الخاص بالـ geometry هو `true` وتكون نسخة WKT هي SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* ليس قيمة صالحة لـ [`WktVariant`](../../wktvariant/). |
 
 ### انظر أيضًا
 

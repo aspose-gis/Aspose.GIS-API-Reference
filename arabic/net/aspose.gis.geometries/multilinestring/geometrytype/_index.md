@@ -1,14 +1,14 @@
 ---
 title: "MultiLineString.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MultiLineString. تحصل على نوع الـ geometry."
+description: "خاصية MultiLineString. تحصل على نوع الهندسة."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/multilinestring/geometrytype/
 ---
 ## MultiLineString.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public override GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public override GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

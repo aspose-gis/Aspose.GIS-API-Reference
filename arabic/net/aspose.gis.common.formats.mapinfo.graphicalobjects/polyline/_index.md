@@ -1,7 +1,7 @@
 ---
 title: "الفئة Polyline"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Polyline."
+description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Polyline الفئة."
 type: docs
 weight: 660
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/

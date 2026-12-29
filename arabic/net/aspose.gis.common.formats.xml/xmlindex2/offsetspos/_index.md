@@ -1,7 +1,7 @@
 ---
 title: "XmlIndex2.OffsetsPos"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "XmlIndex2 خاصية."
+description: "XmlIndex2 الخاصية."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.xml/xmlindex2/offsetspos/

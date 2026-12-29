@@ -1,14 +1,14 @@
 ---
 title: "WayOptions.IsMoveOnlyRoad"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية WayOptions. العثور على الطريق عبر الطريق فقط"
+description: "خاصية WayOptions. العثور على الطريق فقط عبر الطريق"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools.wayanalyzer/wayoptions/ismoveonlyroad/
 ---
 ## WayOptions.IsMoveOnlyRoad property
 
-إيجاد الطريق عبر الطريق فقط
+ابحث عن الطريق فقط بالطرق
 
 ```csharp
 public bool IsMoveOnlyRoad { get; set; }

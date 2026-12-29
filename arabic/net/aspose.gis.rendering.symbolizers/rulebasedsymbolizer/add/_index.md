@@ -1,14 +1,14 @@
 ---
 title: "RuleBasedSymbolizer.Add"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة RuleBasedSymbolizer. تضيف قاعدة جديدة"
+description: "طريقة RuleBasedSymbolizer. يضيف قاعدة جديدة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, VectorSymbolizer) {#add_1}
 
-تضيف قاعدة جديدة [`Rule`](../../rule/).
+يضيف قاعدة جديدة [`Rule`](../../rule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
@@ -16,8 +16,8 @@ public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فلتر | Func`2 | يحدد متى يجب تطبيق المُرمّز على ميزة. |
-| symbolizer | VectorSymbolizer | المُرمّز لتطبيقه على ميزة عندما يُعيد *filter* القيمة true. |
+| تصفية | Func`2 | يحدد متى يجب تطبيق الرمّز على ميزة. |
+| symbolizer | VectorSymbolizer | الرمّز لتطبيقه على ميزة عندما يُعيد *filter* true. |
 
 ### انظر أيضًا
 
@@ -41,7 +41,7 @@ public void Add(Rule rule)
 | --- | --- | --- |
 | قاعدة | Rule | قاعدة للإضافة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

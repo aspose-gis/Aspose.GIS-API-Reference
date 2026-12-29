@@ -1,7 +1,7 @@
 ---
 title: "GeometryCollection.AddRange"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeometryCollection. تضيف الأشكال المحددة إلى المجموعة"
+description: "طريقة GeometryCollection. تُضيف الأشكال المحددة إلى المجموعة"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.geometries/geometrycollection/addrange/
@@ -16,13 +16,13 @@ public void AddRange(IEnumerable<IGeometry> geometries)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الهياكل الهندسية | IEnumerable`1 | الأشكال المراد إضافتها. |
+| geometries | IEnumerable`1 | الأشكال التي ستُضاف. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 | ArgumentException | المجموعة لا تقبل الهندسات من هذا النوع. |
 
 ### انظر أيضًا

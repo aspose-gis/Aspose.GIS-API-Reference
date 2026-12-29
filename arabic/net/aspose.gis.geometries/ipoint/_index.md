@@ -1,14 +1,14 @@
 ---
 title: "الواجهة IPoint"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.IPoint. موقع واحد في فضاء الإحداثيات."
+description: "Aspose.Gis.Geometries.IPoint الواجهة. موقع واحد في فضاء الإحداثيات"
 type: docs
 weight: 2870
 url: /ar/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-موقع واحد في فضاء الإحداثيات.
+موقع واحد في الفضاء الإحداثي.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry

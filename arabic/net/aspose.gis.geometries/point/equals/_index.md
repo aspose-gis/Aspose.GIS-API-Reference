@@ -1,7 +1,7 @@
 ---
 title: "Point.Equals"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Point. تحدد ما إذا كان الكائن المحدد مساويًا للكائن الحالي"
+description: "طريقة Point. تحدد ما إذا كان الكائن المحدد يساوي الكائن الحالي"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.geometries/point/equals/
@@ -20,7 +20,7 @@ public override bool Equals(object obj)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن المحدد يساوي الكائن الحالي؛ وإلا، خطأ.
+true إذا كان الكائن المحدد مساويًا للكائن الحالي؛ وإلا، false.
 
 ### انظر أيضًا
 
@@ -44,7 +44,7 @@ public bool Equals(IPoint other)
 
 ### قيمة الإرجاع
 
-صحيح إذا كان الكائن الحالي يساوي المعامل *other*؛ وإلا، خطأ.
+true إذا كان الكائن الحالي مساويًا للمعامل *other*؛ وإلا، false.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "PlanarGraph.HasSplittedEdges"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "PlanarGraph طريقة."
+description: "طريقة PlanarGraph."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.topology.graph/planargraph/hassplittededges/

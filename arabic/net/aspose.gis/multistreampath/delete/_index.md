@@ -1,7 +1,7 @@
 ---
 title: "MultiStreamPath.Delete"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiStreamPath. تحذف ملفًا يشير إليه هذا المسار."
+description: "طريقة MultiStreamPath. تحذف ملفًا يشير إليه هذا المسار"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis/multistreampath/delete/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis/multistreampath/delete/
 public override void Delete()
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -22,7 +22,7 @@ public override void Delete()
 
 ## ملاحظات
 
-لا يتم إلقاء استثناء إذا لم يكن الملف موجودًا.
+لا يتم رمي استثناء إذا لم يكن الملف موجودًا.
 
 ### انظر أيضًا
 

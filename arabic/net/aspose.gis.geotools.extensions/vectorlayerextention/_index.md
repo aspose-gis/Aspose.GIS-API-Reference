@@ -1,14 +1,14 @@
 ---
 title: "الفئة VectorLayerExtention"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.GeoTools.Extensions.VectorLayerExtention. امتداد طبقة المتجه"
+description: "Aspose.Gis.GeoTools.Extensions.VectorLayerExtention الفئة. امتداد طبقة المتجه"
 type: docs
 weight: 2440
 url: /ar/net/aspose.gis.geotools.extensions/vectorlayerextention/
 ---
 ## VectorLayerExtention class
 
-امتداد طبقة المتجه.
+امتداد الطبقة المتجهية.
 
 ```csharp
 public static class VectorLayerExtention
@@ -18,10 +18,10 @@ public static class VectorLayerExtention
 
 | الاسم | الوصف |
 | --- | --- |
-| static [AddFeatures](../../aspose.gis.geotools.extensions/vectorlayerextention/addfeatures/#addfeatures)(this VectorLayer, IEnumerable&lt;IGeometry&gt;) | إضافة ميزات باستخدام قائمة عامة. |
-| static [AddFeatures&lt;T&gt;](../../aspose.gis.geotools.extensions/vectorlayerextention/addfeatures/#addfeatures_1)(this VectorLayer, List&lt;T&gt;) | إضافة ميزات باستخدام قائمة عامة. |
-| static [GetObjects&lt;T&gt;](../../aspose.gis.geotools.extensions/vectorlayerextention/getobjects/)(this VectorLayer) | قراءة ميزات باستخدام قائمة عامة. |
-| static [ReadFeatures&lt;T&gt;](../../aspose.gis.geotools.extensions/vectorlayerextention/readfeatures/)(this VectorLayer) | قراءة ميزات باستخدام قائمة عامة (نفس ما هو &gt;). |
+| static [AddFeatures](../../aspose.gis.geotools.extensions/vectorlayerextention/addfeatures/#addfeatures)(this VectorLayer, IEnumerable&lt;IGeometry&gt;) | إضافة العناصر باستخدام قائمة عامة. |
+| static [AddFeatures&lt;T&gt;](../../aspose.gis.geotools.extensions/vectorlayerextention/addfeatures/#addfeatures_1)(this VectorLayer, List&lt;T&gt;) | إضافة العناصر باستخدام قائمة عامة. |
+| static [GetObjects&lt;T&gt;](../../aspose.gis.geotools.extensions/vectorlayerextention/getobjects/)(this VectorLayer) | قراءة العناصر باستخدام قائمة عامة. |
+| static [ReadFeatures&lt;T&gt;](../../aspose.gis.geotools.extensions/vectorlayerextention/readfeatures/)(this VectorLayer) | قراءة العناصر باستخدام قائمة عامة (نفس ما هو &gt;). |
 | static [ReadGeometries](../../aspose.gis.geotools.extensions/vectorlayerextention/readgeometries/)(this VectorLayer) | قراءة الهندسات فقط من الطبقة. |
 
 ### انظر أيضًا

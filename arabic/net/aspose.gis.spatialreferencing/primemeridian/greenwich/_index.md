@@ -1,7 +1,7 @@
 ---
 title: "PrimeMeridian.Greenwich"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PrimeMeridian. خط غرينتش."
+description: "PrimeMeridian property. خط غرينيتش"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.spatialreferencing/primemeridian/greenwich/

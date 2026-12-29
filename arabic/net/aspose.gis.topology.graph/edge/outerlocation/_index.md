@@ -1,7 +1,7 @@
 ---
 title: "Edge.OuterLocation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Edge."
+description: "Edge طريقة."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.topology.graph/edge/outerlocation/

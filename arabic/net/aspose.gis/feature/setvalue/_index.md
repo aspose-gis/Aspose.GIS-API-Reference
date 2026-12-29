@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/feature/setvalue/
 ---
 ## Feature.SetValue&lt;T&gt; method
 
-يضبط قيمة جديدة لسمة.
+يعيّن قيمة جديدة لسمة.
 
 ```csharp
 public void SetValue<T>(string attributeName, T value)
@@ -20,20 +20,20 @@ public void SetValue<T>(string attributeName, T value)
 | attributeName | اسم السمة. |
 | القيمة | قيمة السمة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
 | InvalidOperationException | السمة غير مقفلة. |
-| InvalidCastException | نوع القيمة لا يُطبق الواجهة IConvertible. |
+| InvalidCastException | نوع القيمة لا يدعم IConvertible. |
 | FormatException | فشل التحويل لأن القيمة بتنسيق غير صحيح. |
 | OverflowException | فشل التحويل بسبب تجاوز السعة. |
 
 ## ملاحظات
 
-هذه الطريقة تحوّل القيمة تلقائيًا إلى نوع السمة.
+تحول هذه الطريقة القيمة تلقائيًا إلى نوع السمة.
 
 ### انظر أيضًا
 

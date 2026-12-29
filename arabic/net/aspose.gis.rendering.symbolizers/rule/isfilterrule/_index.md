@@ -16,7 +16,7 @@ public bool IsFilterRule { get; }
 
 ## ملاحظات
 
-"filter-rule" يطبق المُرمّز على العنصر إذا كان [`Filter`](../filter/) يُعيد `true` للعنصر.
+"filter-rule" يطبق الرموز على العنصر إذا كان [`Filter`](../filter/) يعيد `true` للعنصر.
 
 ### انظر أيضًا
 

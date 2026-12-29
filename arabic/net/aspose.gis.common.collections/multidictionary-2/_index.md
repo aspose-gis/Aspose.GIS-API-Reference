@@ -1,7 +1,7 @@
 ---
 title: "الفئة MultiDictionaryTKeyTValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Collections.MultiDictionary2TKeyTValue."
+description: "الفئة Aspose.Gis.Common.Collections.MultiDictionary2TKeyTValue."
 type: docs
 weight: 190
 url: /ar/net/aspose.gis.common.collections/multidictionary-2/

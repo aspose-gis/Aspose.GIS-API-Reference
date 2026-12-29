@@ -1,7 +1,7 @@
 ---
-title: "فئة LabelsIndex"
+title: "الفئة LabelsIndex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.LabelsIndex فئة."
+description: "الفئة Aspose.Gis.Labeling.LabelsIndex."
 type: docs
 weight: 3260
 url: /ar/net/aspose.gis.labeling/labelsindex/

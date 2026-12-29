@@ -1,7 +1,7 @@
 ---
 title: "الفئة PlacedCharacter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PlacedCharacter الفئة."
+description: "فئة Aspose.Gis.Painting.PlacedCharacter."
 type: docs
 weight: 3590
 url: /ar/net/aspose.gis.painting/placedcharacter/

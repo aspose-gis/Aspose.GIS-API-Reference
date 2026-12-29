@@ -1,7 +1,7 @@
 ---
 title: "الفئة GisException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.GisException. الاستثناء الذي يُرمى عندما يحدث خطأ أثناء معالجة بيانات GIS"
+description: "الفئة Aspose.Gis.GisException. الاستثناء الذي يُرمى عندما يحدث خطأ أثناء معالجة بيانات GIS"
 type: docs
 weight: 3020
 url: /ar/net/aspose.gis/gisexception/
@@ -18,9 +18,9 @@ public class GisException : Exception
 
 | الاسم | الوصف |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | يُنشئ مثيلاً جديداً لفئة `GisException`. |
-| [GisException](gisexception/#constructor_1)(string) | يُنشئ مثيلاً جديداً لفئة `GisException`. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | يُنشئ مثيلاً جديداً لفئة `GisException`. |
+| [GisException](gisexception/#constructor)() | يُنشئ مثلاً جديداً من الفئة `GisException`. |
+| [GisException](gisexception/#constructor_1)(string) | يُنشئ مثلاً جديداً من الفئة `GisException`. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | يُنشئ مثلاً جديداً من الفئة `GisException`. |
 
 ### انظر أيضًا
 

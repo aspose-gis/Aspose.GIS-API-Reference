@@ -1,7 +1,7 @@
 ---
 title: "Map.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Map. العرض البصري للخريطة."
+description: "خاصية الخريطة. العرض البصري للخريطة"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.rendering/map/width/
@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.rendering/map/width/
 public Measurement Width { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) للقيمة هو MapUnits أو MetersOnEarth. |
+| ArgumentException | [`Unit`](../../measurement/unit/) للقيمة هي MapUnits أو MetersOnEarth. |
 | ArgumentOutOfRangeException | القيمة سلبية أو صفر. |
 
 ### انظر أيضًا

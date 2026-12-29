@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/geometry/tosvg/
 ---
 ## Geometry.ToSvg method
 
-يحوّل هذه الهندسة إلى تمثيل Svg.
+يترجم هذه الهندسة إلى تمثيل Svg.
 
 ```csharp
 public string ToSvg(Extent extent = null)
@@ -16,7 +16,7 @@ public string ToSvg(Extent extent = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| مدى | مدى | النطاق لتحويل هذه الهندسة إلى Svg |
+| مدى | مدى | المدى لتحويل هذه الهندسة إلى Svg |
 
 ### قيمة الإرجاع
 

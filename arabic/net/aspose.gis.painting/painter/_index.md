@@ -1,7 +1,7 @@
 ---
 title: "الفئة Painter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.Painter الفئة."
+description: "فئة Aspose.Gis.Painting.Painter."
 type: docs
 weight: 3510
 url: /ar/net/aspose.gis.painting/painter/

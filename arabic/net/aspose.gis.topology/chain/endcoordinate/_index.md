@@ -1,7 +1,7 @@
 ---
 title: "Chain.EndCoordinate"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Chain خاصية."
+description: "خاصية Chain."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.topology/chain/endcoordinate/

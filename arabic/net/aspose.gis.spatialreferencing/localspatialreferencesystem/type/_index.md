@@ -1,7 +1,7 @@
 ---
 title: "LocalSpatialReferenceSystem.Type"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LocalSpatialReferenceSystem خاصية. تُرجِع Local"
+description: "خاصية LocalSpatialReferenceSystem. إرجاع Local"
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.spatialreferencing/localspatialreferencesystem/type/

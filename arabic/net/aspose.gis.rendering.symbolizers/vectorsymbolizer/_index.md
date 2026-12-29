@@ -1,14 +1,14 @@
 ---
 title: "الفئة VectorSymbolizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer. الفئة الجذرية المجردة للمُرمّزين الذين يصورون ميزات المتجهات"
+description: "الفئة Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer. الفئة الجذرية المجردة للمُرمّزين الذين يعرضون ميزات المتجه."
 type: docs
 weight: 4420
 url: /ar/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/
 ---
 ## VectorSymbolizer class
 
-الفئة الجذرية المجردة للـ symbolizers التي تقوم بتصيير العناصر المتجهة.
+الفئة الجذرية المجردة للمُرمّزين الذين يعرضون ميزات المتجهات.
 
 ```csharp
 public abstract class VectorSymbolizer
@@ -18,7 +18,7 @@ public abstract class VectorSymbolizer
 
 | الاسم | الوصف |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | الـ [`NullVectorSymbolizer`](../nullvectorsymbolizer/) لا يرسم شيئاً ويتخطى فعلياً تصيير الشكل الهندسي الذي يُطبّق عليه. |
+| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | الـ[`NullVectorSymbolizer`](../nullvectorsymbolizer/) لا يرسم شيئًا ويتخطى فعليًا عرض الهندسة التي يُطبق عليها. |
 
 ### انظر أيضًا
 

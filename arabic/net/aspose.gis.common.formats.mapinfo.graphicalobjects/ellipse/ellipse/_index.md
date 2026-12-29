@@ -1,7 +1,7 @@
 ---
 title: "Ellipse.Ellipse"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Ellipse المُنشئ. المُنشئ الافتراضي"
+description: "Ellipse مُنشئ. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/ellipse/

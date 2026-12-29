@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-يهيئ مثيلة جديدة من فئة [`Polygon`](../).
+يهيئ مثيلة جديدة من الفئة [`Polygon`](../).
 
 ```csharp
 public Polygon()
@@ -24,7 +24,7 @@ public Polygon()
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-يهيئ مثيلة جديدة من فئة [`Polygon`](../).
+يهيئ مثيلة جديدة من الفئة [`Polygon`](../).
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
@@ -34,11 +34,11 @@ public Polygon(ILinearRing exteriorRing)
 | --- | --- | --- |
 | exteriorRing | ILinearRing | الحلقة الخارجية. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 
@@ -51,7 +51,7 @@ public Polygon(ILinearRing exteriorRing)
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-يهيئ مثيلة جديدة من فئة [`Polygon`](../).
+يهيئ مثيلة جديدة من الفئة [`Polygon`](../).
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
@@ -62,11 +62,11 @@ public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 | exteriorRing | ILinearRing | الحلقة الخارجية. |
 | interiorRings | IEnumerable`1 | الحلقات الداخلية. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

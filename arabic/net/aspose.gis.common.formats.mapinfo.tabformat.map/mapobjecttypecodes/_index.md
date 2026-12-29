@@ -1,5 +1,5 @@
 ---
-title: "تعداد MapObjectTypeCodes"
+title: "التعداد MapObjectTypeCodes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.MapInfo.TabFormat.Map.MapObjectTypeCodes تعداد."
 type: docs

@@ -1,7 +1,7 @@
 ---
 title: "InMemoryDriver.CreateLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة InMemoryDriver. تنشئ طبقة وتفتحها لإضافة ميزات جديدة"
+description: "طريقة InMemoryDriver. ينشئ طبقة ويفتحها لإضافة ميزات جديدة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
@@ -17,15 +17,15 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
@@ -45,7 +45,7 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 ## CreateLayer(FeaturesSequence) {#createlayer_5}
 
-ينشئ طبقة من تسلسل الميزات ويفتحها لإضافة ميزات جديدة.
+ينشئ طبقة من تسلسل المميزات ويفتحها لإضافة ميزات جديدة.
 
 ```csharp
 public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
@@ -57,7 +57,7 @@ public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 
@@ -79,11 +79,11 @@ public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 
@@ -105,7 +105,7 @@ public VectorLayer CreateLayer()
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### انظر أيضًا
 

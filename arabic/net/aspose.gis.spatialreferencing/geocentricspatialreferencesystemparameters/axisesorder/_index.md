@@ -1,7 +1,7 @@
 ---
 title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeocentricSpatialReferenceSystemParameters. ترتيب المحاور. القيمة الافتراضية هي XYZ"
+description: "خاصية GeocentricSpatialReferenceSystemParameters. ترتيب المحاور. الافتراضي هو XYZ"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
@@ -14,11 +14,11 @@ url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparam
 public GeocentricAxisesOrder AxisesOrder { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | يُرمى في الدالة setter عندما يكون الوسيط غير عضو صالح في التعداد. |
+| ArgumentException | يُرمى في الدالة setter عندما يكون الوسيط ليس عضوًا صالحًا في التعداد. |
 
 ### انظر أيضًا
 

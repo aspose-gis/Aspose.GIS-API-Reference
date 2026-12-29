@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.CopyAttributes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. تنسخ سمات VectorLayer أخرى إلى هذه"
+description: "طريقة VectorLayer. ينسخ السمات من VectorLayer أخرى إلى هذه"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-ينسخ سمات [`VectorLayer`](../) أخرى إلى هذه.
+ينسخ السمات من [`VectorLayer`](../) إلى هذه.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
@@ -18,11 +18,11 @@ public void CopyAttributes(FeaturesSequence featuresSequence)
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | تسلسل الميزات لنسخ السمات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الطبقة المدخلة هي `null`. |
+| ArgumentNullException | طبقة الإدخال هي `null`. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public void CopyAttributes(FeaturesSequence featuresSequence)
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-ينسخ سمات [`VectorLayer`](../) أخرى إلى هذه.
+ينسخ السمات من [`VectorLayer`](../) إلى هذه.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
@@ -44,13 +44,13 @@ public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConvert
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | تسلسل الميزات لنسخ السمات منه. |
-| converter | IAttributesConverter | مثال من [`IAttributesConverter`](../../iattributesconverter/) المخصص الذي سيعالج السمات واحدةً تلو الأخرى. |
+| converter | IAttributesConverter | مثال على [`IAttributesConverter`](../../iattributesconverter/) مخصص سيقوم بمعالجة السمات واحدة تلو الأخرى. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الطبقة المدخلة هي `null`. |
+| ArgumentNullException | طبقة الإدخال هي `null`. |
 
 ### انظر أيضًا
 

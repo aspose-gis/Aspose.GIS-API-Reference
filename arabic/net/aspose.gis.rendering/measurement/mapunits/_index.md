@@ -1,7 +1,7 @@
 ---
 title: "Measurement.MapUnits"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة القياس. تُرجع نسخة جديدة من Measurement تمثل الطول بوحدات الإشارة المكانية للخرائط"
+description: "طريقة Measurement. تُرجِع نسخة جديدة من Measurement تمثل الطول بوحدات الإسناد المكاني للخرائط"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.rendering/measurement/mapunits/

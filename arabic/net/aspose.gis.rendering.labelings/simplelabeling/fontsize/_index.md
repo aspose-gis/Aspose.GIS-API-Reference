@@ -1,7 +1,7 @@
 ---
 title: "SimpleLabeling.FontSize"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleLabeling. حجم النص."
+description: "خاصية SimpleLabeling. حجم النص"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/fontsize/
 public Measurement FontSize { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

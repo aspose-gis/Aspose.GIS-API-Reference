@@ -1,7 +1,7 @@
 ---
-title: "الفئة XyzTilesDriver"
+title: "فئة XyzTilesDriver"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver فئة. برنامج تشغيل لخرائط الويب المتقسمة XYZ"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver فئة. برنامج تشغيل لخرائط الويب المتقطعة XYZ"
 type: docs
 weight: 2420
 url: /ar/net/aspose.gis.formats.xyztile/xyztilesdriver/
@@ -24,7 +24,7 @@ public class XyzTilesDriver : Driver
 
 | الاسم | الوصف |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | يفتح مجموعة البلاط. |
+| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | يفتح مجموعة البلاطات. |
 
 ### انظر أيضًا
 

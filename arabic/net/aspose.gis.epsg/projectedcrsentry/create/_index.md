@@ -1,7 +1,7 @@
 ---
 title: "ProjectedCrsEntry.Create"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ProjectedCrsEntry."
+description: "ProjectedCrsEntry طريقة."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.epsg/projectedcrsentry/create/

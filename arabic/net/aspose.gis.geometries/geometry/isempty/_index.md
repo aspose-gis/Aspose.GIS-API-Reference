@@ -1,7 +1,7 @@
 ---
 title: "Geometry.IsEmpty"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Geometry. تحصل على قيمة تشير إلى ما إذا كانت هذه المثيلة فارغة"
+description: "خاصية Geometry. يحصل على قيمة تشير إلى ما إذا كانت هذه الحالة فارغة"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.geometries/geometry/isempty/
@@ -16,7 +16,7 @@ public virtual bool IsEmpty { get; }
 
 ### Property Value
 
-`true` إذا كان هذا الكائن فارغًا؛ وإلا `false`.
+`true` إذا كانت هذه الحالة فارغة؛ وإلا `false`.
 
 ### انظر أيضًا
 

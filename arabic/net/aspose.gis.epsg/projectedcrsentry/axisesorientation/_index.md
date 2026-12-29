@@ -1,7 +1,7 @@
 ---
 title: "ProjectedCrsEntry.AxisesOrientation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedCrsEntry."
+description: "ProjectedCrsEntry الخاصية."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.epsg/projectedcrsentry/axisesorientation/

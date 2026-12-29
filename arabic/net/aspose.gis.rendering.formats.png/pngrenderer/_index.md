@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-عارض [`Renderer`](../../aspose.gis.rendering/renderer/) يقوم بتحويل [`Map`](../../aspose.gis.rendering/map/) إلى ملف PNG.
+‏[`Renderer`](../../aspose.gis.rendering/renderer/) يقوم بتحويل [`Map`](../../aspose.gis.rendering/map/) إلى ملف PNG.
 
 ```csharp
 public class PngRenderer : Renderer
@@ -18,8 +18,8 @@ public class PngRenderer : Renderer
 
 | الاسم | الوصف |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | يعرض الخريطة. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | يعرض الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | يرسم الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | يرسم الخريطة. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "الفئة Projection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Projections.Projection."
+description: "Aspose.Gis.Projections.Projection الفئة."
 type: docs
 weight: 3720
 url: /ar/net/aspose.gis.projections/projection/

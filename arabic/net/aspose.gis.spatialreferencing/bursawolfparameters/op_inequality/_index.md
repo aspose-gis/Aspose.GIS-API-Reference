@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة BursaWolfParameters. تنفذ المشغل"
+description: "طريقة BursaWolfParameters. تنفذ العامل"
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/
@@ -21,7 +21,7 @@ public static bool operator !=(BursaWolfParameters a, BursaWolfParameters b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

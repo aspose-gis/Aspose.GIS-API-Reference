@@ -1,7 +1,7 @@
 ---
 title: "الفئة RasterRect"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Raster.RasterRect. كتلة من خلايا الراستر"
+description: "الفئة Aspose.Gis.Raster.RasterRect. كتلة من خلايا الراستر."
 type: docs
 weight: 3850
 url: /ar/net/aspose.gis.raster/rasterrect/
@@ -18,7 +18,7 @@ public class RasterRect
 
 | الاسم | الوصف |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | إنشاء نسخة من `RasterRect`. |
+| [RasterRect](rasterrect/)(int, int, int, int) | إنشاء مثيل من `RasterRect`. |
 
 ## الخصائص
 

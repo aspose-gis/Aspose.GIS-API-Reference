@@ -1,24 +1,24 @@
 ---
 title: "Map.Padding"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Map. تحدد الحشو لإضافته إلى الامتداد"
+description: "خاصية الخريطة. تحدد الحشو لإضافته إلى الامتداد."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-يحدد الحشو لإضافته إلى الامتداد.
+يحدد الحشو لإضافته إلى النطاق.
 
 ```csharp
 public Measurement Padding { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | القيمة سالبة. |
+| ArgumentOutOfRangeException | القيمة سلبية. |
 
 ### انظر أيضًا
 

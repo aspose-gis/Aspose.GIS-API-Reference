@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-استبدل [`Feature`](../../feature/) في الفهرس المحدد.
+استبدل الـ [`Feature`](../../feature/) في الفهرس المحدد.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
@@ -16,14 +16,14 @@ public virtual void ReplaceAt(int index, Feature feature)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | فهرس الـ feature. |
-| عنصر | Feature | الميزة المراد تعيينها. |
+| الفهرس | Int32 | فهرس الميزة. |
+| feature | Feature | الميزة التي سيتم تعيينها. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | يتم إلقاؤه إذا كانت الطبقة غير قابلة للتحرير. |
+| InvalidOperationException | يُرمى إذا كانت الطبقة غير قابلة للتحرير. |
 | ArgumentOutOfRangeException | الفهرس خارج النطاق. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 

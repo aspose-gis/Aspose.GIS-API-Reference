@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.ShapeType"
+title: "GdbTableFile.نوع_الشكل"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile property."
+description: "خاصية GdbTableFile."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/shapetype/

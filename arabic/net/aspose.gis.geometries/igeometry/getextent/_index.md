@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.GetExtent"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. تحسب وتعيد نطاقًا محيطًا لهذا الشكل الهندسي"
+description: "طريقة IGeometry. تحسب وتعيد مدىً محيطًا لهذا الشكل الهندسي"
 type: docs
 weight: 240
 url: /ar/net/aspose.gis.geometries/igeometry/getextent/
@@ -16,7 +16,7 @@ public Extent GetExtent()
 
 ### قيمة الإرجاع
 
-مدى محيطي لهذا الشكل الهندسي.
+نطاق محيط لهذه الهندسة.
 
 ### انظر أيضًا
 

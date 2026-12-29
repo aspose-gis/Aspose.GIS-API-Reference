@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.WhereSmallerOrEqual"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تختار العناصر ذات قيمة السمة أصغر أو مساوية للقيمة المقدمة"
+description: "طريقة FeaturesSequence. تختار الكائنات ذات قيمة السمة أصغر أو مساوية للقيمة المقدمة."
 type: docs
 weight: 170
 url: /ar/net/aspose.gis/featuressequence/wheresmallerorequal/
 ---
 ## FeaturesSequence.WhereSmallerOrEqual&lt;T&gt; method
 
-يختار المعالم التي تكون قيمة الخاصية فيها أصغر أو مساوية للقيمة المقدمة.
+يختار الميزات التي قيمة سمةها أصغر أو تساوي القيمة المقدمة.
 
 ```csharp
 public virtual FeaturesSequence WhereSmallerOrEqual<T>(string attributeName, T value)
@@ -16,19 +16,19 @@ public virtual FeaturesSequence WhereSmallerOrEqual<T>(string attributeName, T v
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع القيمة للمقارنة ضدها. |
-| attributeName | السمة المراد التصفية بناءً عليها. |
-| القيمة | القيمة للمقارنة ضدها. |
+| T | نوع القيمة للمقارنة معها. |
+| attributeName | السمة للترشيح بناءً عليها. |
+| القيمة | القيمة للمقارنة معها. |
 
 ### قيمة الإرجاع
 
-العناصر ذات قيمة السمة أصغر أو مساوية للقيمة المقدمة.
+الكائنات ذات قيمة السمة أصغر أو مساوية للقيمة المقدمة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الكائنات هذا. |
+| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الـ features هذا. |
 
 ### انظر أيضًا
 

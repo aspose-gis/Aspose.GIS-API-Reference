@@ -1,5 +1,5 @@
 ---
-title: "فئة BoundingRectangle"
+title: "الفئة BoundingRectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Common.BoundingRectangle."
 type: docs

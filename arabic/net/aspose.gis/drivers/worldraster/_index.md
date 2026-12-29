@@ -1,7 +1,7 @@
 ---
 title: "Drivers.WorldRaster"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Drivers. برنامج تشغيل لتنسيقات raster.formats مع ملف world"
+description: "خاصية Drivers. برنامج تشغيل لتنسيقات الرستر مع ملف عالمي"
 type: docs
 weight: 250
 url: /ar/net/aspose.gis/drivers/worldraster/

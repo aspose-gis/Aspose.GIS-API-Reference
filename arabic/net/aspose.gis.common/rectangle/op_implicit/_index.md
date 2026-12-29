@@ -1,7 +1,7 @@
 ---
 title: "Rectangle.op_Implicit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Rectangle."
+description: "Rectangle طريقة."
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.common/rectangle/op_implicit/

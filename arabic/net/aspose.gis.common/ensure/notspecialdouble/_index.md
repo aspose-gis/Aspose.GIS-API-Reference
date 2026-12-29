@@ -1,7 +1,7 @@
 ---
 title: "Ensure.NotSpecialDouble"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Ensure طريقة."
+description: "طريقة Ensure."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.common/ensure/notspecialdouble/

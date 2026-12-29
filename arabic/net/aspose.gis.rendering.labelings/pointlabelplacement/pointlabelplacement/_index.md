@@ -1,7 +1,7 @@
 ---
 title: "PointLabelPlacement.PointLabelPlacement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ PointLabelPlacement. ينشئ مثلاً جديداً"
+description: "منشئ PointLabelPlacement. ينشئ مثلاً جديداً."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
@@ -32,13 +32,13 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| other | PointLabelPlacement | الـ [`PointLabelPlacement`](../) الآخر لنسخ البيانات منه. |
+| other | PointLabelPlacement | الآخر [`PointLabelPlacement`](../) لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

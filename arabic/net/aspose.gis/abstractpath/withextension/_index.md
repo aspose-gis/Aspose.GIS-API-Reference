@@ -1,14 +1,14 @@
 ---
 title: "AbstractPath.WithExtension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة AbstractPath. تُرجع AbstractPath جديدًا مع تغيير امتداد الملف إلى القيمة المحددة"
+description: "طريقة AbstractPath. تُرجِع AbstractPath جديدًا مع تغيير امتداد الملف إلى القيمة المحددة."
 type: docs
 weight: 130
 url: /ar/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-تُرجع [`AbstractPath`](../) جديدًا مع تغيير امتداد الملف إلى القيمة المحددة.
+تُرجِع [`AbstractPath`](../) جديدًا مع تغيير امتداد الملف إلى القيمة المحددة.
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
@@ -20,11 +20,11 @@ public virtual AbstractPath WithExtension(string newExtension)
 
 ### قيمة الإرجاع
 
-[`AbstractPath`](../) جديد، يشير إلى ملف في نفس الدليل، ولكن بامتداد جديد.
+مسار جديد [`AbstractPath`](../) يشير إلى ملف في نفس الدليل، ولكن بامتداد جديد.
 
 ## ملاحظات
 
-عادةً، لا ينبغي للوريث تجاوز هذه الطريقة. التنفيذ الافتراضي يستبدل الامتداد ويستدعي [`WithLocation`](../withlocation/).
+عادةً، لا يجب على الوريث أن يتجاوز هذه الطريقة. التنفيذ الافتراضي يستبدل الامتداد ويستدعي [`WithLocation`](../withlocation/).
 
 ### انظر أيضًا
 

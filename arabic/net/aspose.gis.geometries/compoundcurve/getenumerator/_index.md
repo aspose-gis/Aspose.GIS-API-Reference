@@ -1,14 +1,14 @@
 ---
 title: "CompoundCurve.GetEnumerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CompoundCurve. تُرجع عدّادًا يتكرر عبر المجموعة"
+description: "طريقة CompoundCurve. تُرجع عدّادًا يتنقل عبر المجموعة"
 type: docs
 weight: 150
 url: /ar/net/aspose.gis.geometries/compoundcurve/getenumerator/
 ---
 ## CompoundCurve.GetEnumerator method
 
-يرجع عدّادًا يتنقل عبر المجموعة.
+يعيد عدّادًا يتنقل عبر المجموعة.
 
 ```csharp
 public IEnumerator<ICurve> GetEnumerator()
@@ -16,7 +16,7 @@ public IEnumerator<ICurve> GetEnumerator()
 
 ### قيمة الإرجاع
 
-عداد يمكن استخدامه للتنقل عبر المجموعة.
+عدّاد يمكن استخدامه للتنقل عبر المجموعة.
 
 ### انظر أيضًا
 

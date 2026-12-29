@@ -1,7 +1,7 @@
 ---
 title: "MapRasterOptions.MapRasterOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MapRasterOptions. المنشئ الافتراضي"
+description: "MapRasterOptions constructor. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools.layersmap/maprasteroptions/maprasteroptions/

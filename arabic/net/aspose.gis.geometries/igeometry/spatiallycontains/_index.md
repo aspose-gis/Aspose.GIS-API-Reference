@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/igeometry/spatiallycontains/
 ---
 ## IGeometry.SpatiallyContains method
 
-يحدد ما إذا كانت هذه الهندسة تحتوي مكانيًا على هندسة محددة.
+يحدد ما إذا كانت هذه الهندسة تحتوي مكانيًا على الهندسة المحددة.
 
 ```csharp
 public bool SpatiallyContains(IGeometry other)
@@ -16,23 +16,23 @@ public bool SpatiallyContains(IGeometry other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| آخر | IGeometry | هندسة. |
+| آخر | IGeometry | شكل. |
 
 ### قيمة الإرجاع
 
-`true` إذا كان هذا الشكل الهندسي "يحتوي مكانيًا" على شكل هندسي آخر. `false` غير ذلك.
+`true` إذا كانت هذه الهندسة "تحتوي مكانيًا" على هندسة أخرى. `false` غير ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نظام إسناد مكاني موحد. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ## ملاحظات
 
-تختبر هذه الطريقة ما إذا كان شكل هندسي يحتوي على آخر وفقًا لمصفوفة تقاطع DE-9IM. هذه الطريقة تعادل:
+هذه الطريقة تختبر ما إذا كانت هندسة واحدة تحتوي على أخرى وفقًا لمصفوفة تقاطع DE-9IM. هذه الطريقة مكافئة لـ:
 
 ```csharp
 other.Within(this);

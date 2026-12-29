@@ -1,7 +1,7 @@
 ---
 title: "SimpleFill.StrokeStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleFill. تحدد كيفية رسم خطوط الرمز"
+description: "SimpleFill خاصية. يحدد كيفية رسم خطوط الرمز"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/

@@ -1,14 +1,14 @@
 ---
 title: "CircularString.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية CircularString. يحصل على عدد النقاط في CircularString"
+description: "خاصية CircularString. تحصل على عدد النقاط في CircularString"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/circularstring/count/
 ---
 ## CircularString.Count property
 
-يحصل على عدد النقاط في [`CircularString`](../).
+تحصل على عدد النقاط في [`CircularString`](../).
 
 ```csharp
 public int Count { get; }

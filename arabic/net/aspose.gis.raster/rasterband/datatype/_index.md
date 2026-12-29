@@ -1,7 +1,7 @@
 ---
 title: "RasterBand.DataType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterBand. يحصل على نوع القيم المخزنة في كل خلية"
+description: "خاصية RasterBand. تحصل على نوع القيم المخزنة في كل خلية"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.raster/rasterband/datatype/

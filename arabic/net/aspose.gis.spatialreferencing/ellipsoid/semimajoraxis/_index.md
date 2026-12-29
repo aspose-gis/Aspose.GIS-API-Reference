@@ -1,14 +1,14 @@
 ---
 title: "Ellipsoid.SemiMajorAxis"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Ellipsoid. المحور الرئيسي الأكبر للإهليلج"
+description: "خاصية الإهليلج. نصف المحور الرئيسي للإهليلج"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/
 ---
 ## Ellipsoid.SemiMajorAxis property
 
-نصف المحور الرئيسي للشكل البيضاوي.
+نصف المحور الرئيسي للإهليلج.
 
 ```csharp
 public double SemiMajorAxis { get; }

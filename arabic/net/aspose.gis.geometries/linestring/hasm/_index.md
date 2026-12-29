@@ -1,7 +1,7 @@
 ---
 title: "LineString.HasM"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LineString. تحصل على قيمة تشير إلى ما إذا كانت هذه العينة تحتوي على إحداثي M."
+description: "خاصية LineString. تحصل على قيمة تشير إلى ما إذا كانت هذه العينة تحتوي على إحداثي M"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.geometries/linestring/hasm/

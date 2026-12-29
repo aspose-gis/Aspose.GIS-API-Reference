@@ -1,7 +1,7 @@
 ---
 title: "XyzConnection.Url"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية XyzConnection. قالب URL"
+description: "خاصية XyzConnection. قالب Url"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.xyztile/xyzconnection/url/

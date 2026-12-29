@@ -1,5 +1,5 @@
 ---
-title: "فئة SystemDrawingAdapter"
+title: "الفئة SystemDrawingAdapter"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Painting.SystemDrawingAdapter فئة."
 type: docs

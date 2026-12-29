@@ -1,14 +1,14 @@
 ---
 title: "SimpleLabeling.SimpleLabeling"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ SimpleLabeling. يهيئ مثيلًا جديدًا من فئة SimpleLabeling"
+description: "منشئ SimpleLabeling. يهيئ نسخة جديدة من فئة SimpleLabeling"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-يهيئ مثيلًا جديدًا من الفئة [`SimpleLabeling`](../).
+يهيئ نسخة جديدة من الفئة [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling()
@@ -24,7 +24,7 @@ public SimpleLabeling()
 
 ## SimpleLabeling(string) {#constructor_2}
 
-يهيئ مثيلًا جديدًا من الفئة [`SimpleLabeling`](../).
+يهيئ نسخة جديدة من الفئة [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
@@ -32,7 +32,7 @@ public SimpleLabeling(string labelAttribute)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| labelAttribute | String | اسم السمة لاستخدامه كمصدر للتسميات. |
+| labelAttribute | String | اسم السمة لاستخدامه كمصدر للوسوم. |
 
 ### انظر أيضًا
 
@@ -44,7 +44,7 @@ public SimpleLabeling(string labelAttribute)
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-يهيئ مثيلًا جديدًا من الفئة [`SimpleLabeling`](../).
+يهيئ نسخة جديدة من الفئة [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
@@ -54,11 +54,11 @@ public SimpleLabeling(SimpleLabeling other)
 | --- | --- | --- |
 | other | SimpleLabeling | الـ [`SimpleLabeling`](../) الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

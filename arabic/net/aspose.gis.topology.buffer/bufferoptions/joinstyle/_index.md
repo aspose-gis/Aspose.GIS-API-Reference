@@ -1,7 +1,7 @@
 ---
 title: "BufferOptions.JoinStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BufferOptions خاصية."
+description: "خاصية BufferOptions."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.topology.buffer/bufferoptions/joinstyle/

@@ -1,7 +1,7 @@
 ---
 title: "SimpleMarker.StrokeLineJoin"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SimpleMarker. تحدد كيفية عرض الخطوط عند تقاطع مقاطع الخط"
+description: "خاصية SimpleMarker. يحدد كيفية عرض الخطوط عند تقاطع مقاطع الخط"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.rendering.symbolizers/simplemarker/strokelinejoin/

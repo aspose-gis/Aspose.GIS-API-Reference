@@ -1,14 +1,14 @@
 ---
-title: "Class BmpRenderer"
+title: "الفئة BmpRenderer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer. مُعالج يرسم الخريطة إلى ملف BMP"
+description: "الفئة Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer. أداة عرض تقوم بتحويل الخريطة إلى ملف BMP"
 type: docs
 weight: 4010
 url: /ar/net/aspose.gis.rendering.formats.bmp/bmprenderer/
 ---
 ## BmpRenderer class
 
-‏[`Renderer`](../../aspose.gis.rendering/renderer/) الذي يرسم [`Map`](../../aspose.gis.rendering/map/) إلى ملف BMP.
+أداة [`Renderer`](../../aspose.gis.rendering/renderer/) التي تقوم بتحويل [`Map`](../../aspose.gis.rendering/map/) إلى ملف BMP.
 
 ```csharp
 public class BmpRenderer : Renderer
@@ -18,8 +18,8 @@ public class BmpRenderer : Renderer
 
 | الاسم | الوصف |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | يعرض الخريطة. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | يعرض الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | يرسم الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | يرسم الخريطة. |
 
 ### انظر أيضًا
 

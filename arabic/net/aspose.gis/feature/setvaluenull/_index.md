@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/feature/setvaluenull/
 ---
 ## Feature.SetValueNull method
 
-يضبط قيمة السمة إلى `null`.
+يعيّن قيمة السمة إلى `null`.
 
 ```csharp
 public void SetValueNull(string attributeName)
@@ -18,14 +18,14 @@ public void SetValueNull(string attributeName)
 | --- | --- | --- |
 | attributeName | String | اسم السمة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | InvalidOperationException | السمة غير مقفلة. |
 | InvalidOperationException | لا يمكن أن تكون قيمة هذه السمة Null. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

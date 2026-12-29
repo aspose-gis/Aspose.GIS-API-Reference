@@ -1,7 +1,7 @@
 ---
-title: "تعداد FontStyle"
+title: "التعداد FontStyle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "تعداد Aspose.Gis.Rendering.Labelings.FontStyle. يحدد النمط الذي سيُطبق على النص"
+description: "التعداد Aspose.Gis.Rendering.Labelings.FontStyle. يحدد النمط الذي سيُطبق على النص."
 type: docs
 weight: 4050
 url: /ar/net/aspose.gis.rendering.labelings/fontstyle/

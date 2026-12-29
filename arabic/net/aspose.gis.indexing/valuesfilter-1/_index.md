@@ -1,7 +1,7 @@
 ---
 title: "بنية ValuesFilterTValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Indexing.ValuesFilter1TValue."
+description: "Aspose.Gis.Indexing.ValuesFilter1TValue بنية."
 type: docs
 weight: 3190
 url: /ar/net/aspose.gis.indexing/valuesfilter-1/

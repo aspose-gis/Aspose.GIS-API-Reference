@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geogra
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-يرمي InvalidOperationException، لأن SRS العمودي لا يحتوي على مرجع جغرافي.
+يرمي InvalidOperationException، لأن Vertical SRS لا يحتوي على datum جغرافي.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }

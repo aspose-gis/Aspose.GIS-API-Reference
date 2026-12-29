@@ -1,7 +1,7 @@
 ---
 title: "MidReader.MidReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MidReader."
+description: "MidReader منشئ."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/midreader/

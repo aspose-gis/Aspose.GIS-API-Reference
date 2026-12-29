@@ -1,14 +1,14 @@
 ---
 title: "Extent.GetTransformed"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Extent. تُرجع نطاقًا جديدًا في نظام الإسناد المكاني المحدد الذي يحتوي على هذا النطاق"
+description: "طريقة Extent. تُرجع نطاقًا جديدًا في نظام الإسناد المكاني المحدد يحتوي على هذا النطاق."
 type: docs
 weight: 150
 url: /ar/net/aspose.gis/extent/gettransformed/
 ---
 ## Extent.GetTransformed method
 
-تُرجع نطاقًا جديدًا في [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) المحدد الذي يحتوي على هذا النطاق.
+يرجع نطاقًا جديدًا في [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) المحدد يحتوي على هذا النطاق.
 
 ```csharp
 public Extent GetTransformed(SpatialReferenceSystem targetSrs)
@@ -16,20 +16,20 @@ public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) للتحويل إليه. |
+| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) للتحويل إلى. |
 
 ### قيمة الإرجاع
 
-نتيجة تحويل هذا النطاق إلى نظام الإسناد المكاني (SRS) المحدد.
+نتيجة تحويل هذا النطاق إلى SRS المحدد.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| NotSupportedException | التحويل إلى نظام الإسناد المكاني (SRS) المقدم غير مدعوم. |
+| NotSupportedException | التحويل إلى SRS المقدم غير مدعوم. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | فشل التحويل. |
-| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق هو `null`. |
+| InvalidOperationException | `[`SpatialReferenceSystem`](../spatialreferencesystem/)` لهذا النطاق هو `null`. |
 
 ### انظر أيضًا
 

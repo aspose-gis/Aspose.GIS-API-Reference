@@ -1,7 +1,7 @@
 ---
-title: "الهيكل CircularArc"
+title: "البنية CircularArc"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الهيكل Aspose.Gis.Common.CircularArc."
+description: "البنية Aspose.Gis.Common.CircularArc."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.common/circulararc/

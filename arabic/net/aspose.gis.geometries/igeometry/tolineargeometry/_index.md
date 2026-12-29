@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.ToLinearGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. تحصّل على نسخة تقريبية أو مكافئة غير منحنية من هذه الهندسة باستخدام التسامح الافتراضي"
+description: "طريقة IGeometry. يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذا الشكل باستخدام التسامح الافتراضي"
 type: docs
 weight: 350
 url: /ar/net/aspose.gis.geometries/igeometry/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية.
 
 ```csharp
 public IGeometry ToLinearGeometry()
@@ -16,13 +16,13 @@ public IGeometry ToLinearGeometry()
 
 ### قيمة الإرجاع
 
-هندسة لا تحتوي على هندسات منحنية. هذا يعادل `ToLinearGeometry` مع `tolerance` الافتراضي. يتم تعريف `tolerance` الافتراضي بواسطة [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذه الهندسة:  بالنسبة إلى نظام الإحداثيات المُسقَط (SRS) يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام الإحداثيات الجغرافي يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إحداثيات غير معروف يكون التسامح `1e-5` لمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفة `ToLinearGeometry`.
+شكل لا يحتوي على أية أشكال منحنية. هذا ما يعادل `ToLinearGeometry` مع `tolerance` الافتراضي. يتم تعريف `tolerance` الافتراضي بواسطة [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا الشكل:  بالنسبة إلى نظام الإسناد المكاني (SRS) المُسقَّط يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام الإسناد المكاني الجغرافي يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إسناد مكاني غير معروف يكون التسامح `1e-5` للحصول على مزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات `ToLinearGeometry`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 
@@ -34,7 +34,7 @@ public IGeometry ToLinearGeometry()
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة.
 
 ```csharp
 public IGeometry ToLinearGeometry(double tolerance)
@@ -42,18 +42,18 @@ public IGeometry ToLinearGeometry(double tolerance)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| التسامح | Double | قيمة `tolerance` المراد استخدامها. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الشكل المنحني، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الشكل الحد الأقصى لكل ربع حاليًا وهو يساوي 10000 نقطة. |
+| التسامح | Double | `tolerance` المطلوب استخدامه. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الشكل المنحني، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الشكل الحد الأقصى لكل ربع وهو حاليًا يساوي 10000 نقطة. |
 
 ### قيمة الإرجاع
 
-هندسة لا تحتوي على هندسات منحنية. تم تطبيق التحويلات التالية: يتم تحويل CircularStrings إلى خطية (تحويلها إلى LineStrings مع *tolerance* المحدد) يتم دمج CompoundCurves في `LineString`s يتم تحويل CurvePolygons إلى Polygons يتم تحويل MultiCurves إلى MultiLineStrings يتم تحويل MultiSurfaces إلى MultiPolygons  نتيجةً لذلك، تكون قيمة [`HasCurveGeometry`](../hascurvegeometry/) للهندسة الناتجة `false`.
+شكل لا يحتوي على أية أشكال منحنية. التحويلات التالية تُطبق: يتم تحويل CircularStrings إلى خطوط مستقيمة (تحويل إلى LineStrings مع *tolerance* المحدد) يتم دمج CompoundCurves في `LineString`s يتم تحويل CurvePolygons إلى Polygons يتم تحويل MultiCurves إلى MultiLineStrings يتم تحويل MultiSurfaces إلى MultiPolygons  نتيجة لذلك، تكون قيمة [`HasCurveGeometry`](../hascurvegeometry/) للشكل الناتج `false`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | `tolerance` أصغر من أو يساوي `0`. |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 

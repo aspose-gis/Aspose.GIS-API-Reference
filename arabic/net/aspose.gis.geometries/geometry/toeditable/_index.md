@@ -1,7 +1,7 @@
 ---
 title: "Geometry.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تُعيد نسخة قابلة للتحرير من هذه الهندسة."
+description: "طريقة Geometry. تحصل على نسخة قابلة للتحرير من هذه الهندسة."
 type: docs
 weight: 390
 url: /ar/net/aspose.gis.geometries/geometry/toeditable/
@@ -16,7 +16,7 @@ public Geometry ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 
@@ -41,9 +41,9 @@ public T ToEditable<T>()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-يعرض محتوى البلاطة كعنوان URL أو مسار إلى ملف.
+يعرض محتوى البلطة كعنوان URL أو مسار إلى ملف.
 
 ```csharp
 public abstract string AsPath()

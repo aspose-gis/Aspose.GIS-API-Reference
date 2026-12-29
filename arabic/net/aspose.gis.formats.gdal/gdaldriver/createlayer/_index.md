@@ -1,7 +1,7 @@
 ---
 title: "GdalDriver.CreateLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GdalDriver. تنشئ طبقة وتفتحها لإضافة ميزات جديدة"
+description: "طريقة GdalDriver. ينشئ طبقة ويفتحها لإضافة ميزات جديدة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.gdal/gdaldriver/createlayer/
@@ -17,20 +17,20 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
-كائن من [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+مثال على [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | InvalidOperationException | الطبقة موجودة بالفعل. |
-| NotSupportedException | نظام الإسناد المكاني غير مدعوم من قبل السائق. |
+| NotSupportedException | نظام الإحداثيات المكانية غير مدعوم من قبل السائق. |
 
 ### انظر أيضًا
 

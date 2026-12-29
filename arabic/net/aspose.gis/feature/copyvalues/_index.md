@@ -18,19 +18,19 @@ public void CopyValues(Feature inputFeature)
 | --- | --- | --- |
 | inputFeature | Feature | الميزة التي تُنسخ القيم منها. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
 | InvalidOperationException | السمة غير مقفلة. |
-| InvalidOperationException | قيمة الإدخال هي null ولا يمكن أن تكون السمة في هذه الميزة null. |
-| [GisException](../../gisexception/) | الخاصية لها نفس الاسم ولكن أنواع بيانات مختلفة في المميزات. |
+| InvalidOperationException | قيمة الإدخال هي `null` ولا يمكن أن تكون السمة في هذه الميزة `null`. |
+| [GisException](../../gisexception/) | السمة لها نفس الاسم ولكن أنواع بيانات مختلفة في الميزات. |
 
 ## ملاحظات
 
-هذه الطريقة تنسخ فقط الخصائص التي لها أسماء مطابقة.
+هذه الطريقة تنسخ فقط السمات التي لها أسماء مطابقة.
 
 ### انظر أيضًا
 

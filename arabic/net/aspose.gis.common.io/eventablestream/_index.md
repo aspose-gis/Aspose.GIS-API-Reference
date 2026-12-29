@@ -1,7 +1,7 @@
 ---
-title: "الفئة EventableStream"
+title: "فئة EventableStream"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IO.EventableStream."
+description: "Aspose.Gis.Common.IO.EventableStream فئة."
 type: docs
 weight: 1250
 url: /ar/net/aspose.gis.common.io/eventablestream/

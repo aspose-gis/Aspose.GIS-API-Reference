@@ -1,14 +1,14 @@
 ---
 title: "GeocentricSpatialReferenceSystemParameters.LinearUnit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeocentricSpatialReferenceSystemParameters. الوحدات التي ستُستخدم في هذا SRS. القيمة الافتراضية هي Meter"
+description: "خاصية GeocentricSpatialReferenceSystemParameters. الوحدات المستخدمة في هذا النظام. الافتراضي هو Meter"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/linearunit/
 ---
 ## GeocentricSpatialReferenceSystemParameters.LinearUnit property
 
-الوحدات التي ستُستخدم في هذا SRS. القيمة الافتراضية هي [`Meter`](../../unit/meter/).
+الوحدات المستخدمة في هذا النظام. الافتراضي هو [`Meter`](../../unit/meter/).
 
 ```csharp
 public Unit LinearUnit { get; set; }

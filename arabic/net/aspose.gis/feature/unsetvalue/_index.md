@@ -1,7 +1,7 @@
 ---
 title: "Feature.UnsetValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Feature. تزيل قيمة الخاصية من هذه الميزة."
+description: "طريقة Feature. تزيل قيمة السمة من هذه الميزة."
 type: docs
 weight: 130
 url: /ar/net/aspose.gis/feature/unsetvalue/
@@ -18,14 +18,14 @@ public void UnsetValue(string attributeName)
 | --- | --- | --- |
 | attributeName | String | اسم السمة. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | InvalidOperationException | السمة غير مقفلة. |
-| InvalidOperationException | لا يمكن إلغاء تعيين قيمة هذه الخاصية. |
+| InvalidOperationException | لا يمكن إلغاء تعيين قيمة هذه السمة. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

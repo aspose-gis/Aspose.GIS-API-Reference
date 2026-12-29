@@ -1,7 +1,7 @@
 ---
-title: "صنف LineGeometryUtils"
+title: "الفئة LineGeometryUtils"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.Line.LineGeometryUtils فئة."
+description: "الفئة Aspose.Gis.Labeling.Line.LineGeometryUtils."
 type: docs
 weight: 3310
 url: /ar/net/aspose.gis.labeling.line/linegeometryutils/

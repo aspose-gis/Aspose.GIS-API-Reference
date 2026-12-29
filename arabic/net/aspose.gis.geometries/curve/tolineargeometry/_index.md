@@ -1,14 +1,14 @@
 ---
 title: "Curve.ToLinearGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Curve. يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذا الشكل الهندسي باستخدام التسامح الافتراضي"
+description: "Curve method. Gets approximate or equivalent noncurve version of this geometry using the default tolerance"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.geometries/curve/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية.
 
 ```csharp
 public ILineString ToLinearGeometry()
@@ -16,13 +16,13 @@ public ILineString ToLinearGeometry()
 
 ### قيمة الإرجاع
 
-‏[`ILineString`](../../ilinestring/) تقريبي أو مكافئ لهذا المنحنى. هذا هو المكافئ لـ [`ToLinearGeometry`](../../icurve/tolineargeometry/) مع `tolerance` الافتراضي. قيمة `tolerance` الافتراضية تعتمد على [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) لهذا الشكل الهندسي:  بالنسبة إلى نظام الإحداثيات المُسقَّط (SRS) يكون التسامح 0.001 متر (بوحدات SRS)  بالنسبة إلى نظام الإحداثيات الجغرافي (SRS) يكون التسامح `1e-5` درجة (بوحدات SRS)  بالنسبة إلى نظام إحداثيات غير معروف يكون التسامح `1e-5` للمزيد من التفاصيل حول التحويلات المطبقة راجع مواصفات [`ToLinearGeometry`](../../icurve/tolineargeometry/).
+A [`ILineString`](../../ilinestring/) that approximates or equivalent to this curve. This is the equivalent of [`ToLinearGeometry`](../../icurve/tolineargeometry/) with default `tolerance`. Default `tolerance`s value is dependent on [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) of this geometry:  For projected SRS Tolerance is 0.001 meters (in SRS units)  For geographic SRS Tolerance is `1e-5` degrees (in SRS units)  For unknown SRS Tolerance is `1e-5` For more details on what transformations are applied refer to [`ToLinearGeometry`](../../icurve/tolineargeometry/) specification.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 
@@ -35,7 +35,7 @@ public ILineString ToLinearGeometry()
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد.
+يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة.
 
 ```csharp
 public ILineString ToLinearGeometry(double tolerance)
@@ -43,18 +43,18 @@ public ILineString ToLinearGeometry(double tolerance)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| التسامح | Double | قيمة `tolerance` المراد استخدامها. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الهندسة المنحنية، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الهندسة الحد الأقصى لكل ربع، وهو حاليًا يساوي 10000 نقطة. |
+| التسامح | Double | قيمة `tolerance` المستخدمة. النتيجة مضمونة أن تكون أقل من `tolerance` بعيدًا عن الهندسة المنحنية، ما لم يتجاوز عدد النقاط المطلوبة لتقويم الهندسة الحد الأقصى لكل ربع، وهو حاليًا يساوي 10000 نقطة. |
 
 ### قيمة الإرجاع
 
-‏[`ILineString`](../../ilinestring/) تقريبي أو مكافئ لهذا المنحنى:  إذا كان هذا الكائن هو [`ILineString`](../../ilinestring/) نفسه فإن النتيجة تكون مكافئة لهذا الكائن إذا كان هذا الكائن هو [`ICircularString`](../../icircularstring/) فإن النتيجة تكون السلسلة الدائرية مُخطَّطة بالتسامح المحدد *tolerance* إذا كان هذا الكائن هو [`ICompoundCurve`](../../icompoundcurve/) - يتم تخطيط جميع المنحنيات منه ثم دمجها في [`ILineString`](../../ilinestring/)
+A [`ILineString`](../../ilinestring/) that approximates or equivalent to this curve:  If this object is [`ILineString`](../../ilinestring/) itself the result is equivalent to this object If this object is [`ICircularString`](../../icircularstring/) the result is the circular string linearized with the specified *tolerance* If this object is [`ICompoundCurve`](../../icompoundcurve/) - all curves from it are linearized and then joined into [`ILineString`](../../ilinestring/)
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | `tolerance` أصغر من أو يساوي `0`. |
-| InvalidOperationException | هذه الهندسة غير صالحة بهذه الطريقة، بحيث لا يمكن إكمال العملية. |
+| InvalidOperationException | هذه الهندسة غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 

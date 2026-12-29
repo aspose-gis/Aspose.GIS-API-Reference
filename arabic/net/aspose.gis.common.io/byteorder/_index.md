@@ -1,7 +1,7 @@
 ---
-title: "التعداد ByteOrder"
+title: "تعداد ByteOrder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "التعداد Aspose.Gis.Common.IO.ByteOrder."
+description: "Aspose.Gis.Common.IO.ByteOrder تعداد."
 type: docs
 weight: 1240
 url: /ar/net/aspose.gis.common.io/byteorder/

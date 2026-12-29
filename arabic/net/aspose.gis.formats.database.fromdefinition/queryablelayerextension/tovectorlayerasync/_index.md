@@ -1,14 +1,14 @@
 ---
 title: "QueryableLayerExtension.ToVectorLayerAsync"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة QueryableLayerExtension. تبدأ مباشرة عملية الاستخراج من قاعدة البيانات. وتُعيد طبقة من البيانات يمكنك تعديلها وحفظها"
+description: "طريقة QueryableLayerExtension. تبدأ مباشرة عملية الاستخراج من قاعدة البيانات. وتُعيد طبقة من البيانات يمكنك تعديلها وحفظها."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.database.fromdefinition/queryablelayerextension/tovectorlayerasync/
 ---
 ## QueryableLayerExtension.ToVectorLayerAsync method
 
-يبدأ عملية الاستخراج من قاعدة البيانات مباشرةً. ويعيد طبقة بيانات يمكنك تعديلها وحفظها.
+تبدأ مباشرةً عملية استخراج البيانات من قاعدة البيانات. وتُعيد طبقة من البيانات يمكن تعديلها وحفظها.
 
 ```csharp
 public static Task<VectorLayer> ToVectorLayerAsync(this IQueryable<Feature> query)
@@ -16,7 +16,7 @@ public static Task<VectorLayer> ToVectorLayerAsync(this IQueryable<Feature> quer
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| query | IQueryable`1 | توسيع LINQ |
+| استعلام | IQueryable`1 | توسيع LINQ |
 
 ### قيمة الإرجاع
 

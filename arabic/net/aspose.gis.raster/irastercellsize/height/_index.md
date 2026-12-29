@@ -1,7 +1,7 @@
 ---
 title: "IRasterCellSize.Height"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IRasterCellSize. يحصل على ارتفاع الخلية أو البكسل دائمًا موجب"
+description: "خاصية IRasterCellSize. تحصل على ارتفاع الخلية أو البكسل دائمًا إيجابيًا"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.raster/irastercellsize/height/

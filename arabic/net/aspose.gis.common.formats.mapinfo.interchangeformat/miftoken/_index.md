@@ -1,7 +1,7 @@
 ---
-title: "بنية MifToken"
+title: "هيكل MifToken"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "بنية Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MifToken."
+description: "هيكل Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MifToken."
 type: docs
 weight: 760
 url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken/

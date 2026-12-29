@@ -1,7 +1,7 @@
 ---
-title: "فئة Renderer"
+title: "الفئة Renderer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.Renderer. فئة أساسية للعارضات."
+description: "الفئة Aspose.Gis.Rendering.Renderer. فئة أساسية للعارضات"
 type: docs
 weight: 4220
 url: /ar/net/aspose.gis.rendering/renderer/
@@ -18,8 +18,8 @@ public abstract class Renderer
 
 | الاسم | الوصف |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | يعرض الخريطة. |
-| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | يعرض الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | يرسم الخريطة. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | يرسم الخريطة. |
 
 ### انظر أيضًا
 

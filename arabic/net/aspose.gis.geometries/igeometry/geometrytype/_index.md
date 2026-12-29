@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IGeometry. يحصل على نوع الشكل"
+description: "خاصية IGeometry. تحصل على نوع الشكل الهندسي"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/igeometry/geometrytype/
 ---
 ## IGeometry.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
-title: "فئة DatabaseDataSourceBuilder"
+title: "الفئة DatabaseDataSourceBuilder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Formats.Database.DatabaseDataSourceBuilder. توفر القدرة على تكوين كائن مصدر بيانات قاعدة البيانات"
+description: "الفئة Aspose.Gis.Formats.Database.DatabaseDataSourceBuilder. توفر القدرة على تكوين كائن مصدر بيانات قاعدة البيانات"
 type: docs
 weight: 1730
 url: /ar/net/aspose.gis.formats.database/databasedatasourcebuilder/
@@ -25,7 +25,7 @@ public class DatabaseDataSourceBuilder
 
 | الاسم | الوصف |
 | --- | --- |
-| [FromQuery](../../aspose.gis.formats.database/databasedatasourcebuilder/fromquery/)(string) | تكوين مصدر البيانات لاستعلامات قاعدة بيانات مخصصة. |
+| [FromQuery](../../aspose.gis.formats.database/databasedatasourcebuilder/fromquery/)(string) | تكوين مصدر البيانات لاستعلامات قاعدة البيانات المخصصة. |
 
 ### انظر أيضًا
 

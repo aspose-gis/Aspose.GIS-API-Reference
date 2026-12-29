@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.GetArea"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. تحسب مساحة هذه الهندسة"
+description: "طريقة IGeometry. تحسب مساحة هذا الشكل الهندسي"
 type: docs
 weight: 190
 url: /ar/net/aspose.gis.geometries/igeometry/getarea/
@@ -16,7 +16,7 @@ public double GetArea()
 
 ### قيمة الإرجاع
 
-مساحة هذه الهندسة. مجموع مساحات عناصر هذه الهندسة إذا كانت هذه الهندسة عبارة عن [`GeometryCollection`](../../geometrycollection/).
+مساحة هذا الشكل الهندسي. مجموع مساحات عناصر هذا الشكل الهندسي إذا كان هذا الشكل الهندسي عبارة عن [`GeometryCollection`](../../geometrycollection/).
 
 ### انظر أيضًا
 

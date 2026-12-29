@@ -1,7 +1,7 @@
 ---
 title: "AbstractPath.GetExtension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة AbstractPath. تُرجع امتداد هذا الـ AbstractPath"
+description: "طريقة AbstractPath. تُرجع امتداد هذا AbstractPath"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis/abstractpath/getextension/
@@ -16,11 +16,11 @@ public string GetExtension()
 
 ### قيمة الإرجاع
 
-امتداد هذا [`AbstractPath`](../) (بما في ذلك النقطة ".") أو سلسلة فارغة إذا لم يكن للـ [`AbstractPath`](../) امتداد.
+امتداد هذا [`AbstractPath`](../) (بما في ذلك النقطة ".") أو سلسلة فارغة إذا كان [`AbstractPath`](../) لا يحتوي على امتداد.
 
 ## أمثلة
 
-بالنسبة إلى `AbstractPath` مع [`Location`](../location/) يساوي `"/directory/file.txt"` تُرجع هذه الخاصية `".txt"`.
+بالنسبة إلى `AbstractPath` مع [`Location`](../location/) يساوي `"/directory/file.txt"` تُعيد هذه الخاصية `".txt"`.
 
 ### انظر أيضًا
 

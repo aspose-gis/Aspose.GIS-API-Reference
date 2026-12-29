@@ -34,11 +34,11 @@ public LinearRing(ILineString other)
 | --- | --- | --- |
 | آخر | ILineString | الخط الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 
@@ -61,11 +61,11 @@ public LinearRing(IEnumerable<IPoint> collection)
 | --- | --- | --- |
 | مجموعة | IEnumerable`1 | مجموعة النقاط. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

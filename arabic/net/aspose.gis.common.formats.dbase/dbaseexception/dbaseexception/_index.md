@@ -1,7 +1,7 @@
 ---
 title: "DBaseException.DBaseException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ DBaseException. المنشئ الافتراضي"
+description: "DBaseException المُنشئ. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.dbase/dbaseexception/dbaseexception/

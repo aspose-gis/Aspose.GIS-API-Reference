@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.MoveToFirstAttribute"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PurifyingXmlReader."
+description: "PurifyingXmlReader طريقة."
 type: docs
 weight: 180
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/movetofirstattribute/

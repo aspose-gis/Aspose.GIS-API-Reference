@@ -1,7 +1,7 @@
 ---
-title: "الفئة BinaryDataReader"
+title: "فئة BinaryDataReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IO.BinaryDataReader."
+description: "Aspose.Gis.Common.IO.BinaryDataReader فئة."
 type: docs
 weight: 1200
 url: /ar/net/aspose.gis.common.io/binarydatareader/

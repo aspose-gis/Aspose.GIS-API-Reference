@@ -1,7 +1,7 @@
 ---
 title: "الفئة Ellipse"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Ellipse الفئة."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Ellipse."
 type: docs
 weight: 570
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/ellipse/

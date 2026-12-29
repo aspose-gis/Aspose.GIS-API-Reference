@@ -1,14 +1,14 @@
 ---
 title: "WayLayerGenerator.FindTheWay"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "WayLayerGenerator طريقة. العثور على الطريق من نقطة البداية إلى الهدف"
+description: "طريقة WayLayerGenerator. العثور على الطريق من نقطة البداية إلى الهدف"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geotools.wayanalyzer/waylayergenerator/findtheway/
 ---
 ## WayLayerGenerator.FindTheWay method
 
-إيجاد الطريق من نقطة البداية إلى الهدف
+ابحث عن الطريق من نقطة البداية إلى الهدف
 
 ```csharp
 public LineString FindTheWay(Point startPoint, Point goalPoint, double radius = 0m)
@@ -17,12 +17,12 @@ public LineString FindTheWay(Point startPoint, Point goalPoint, double radius = 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | startPoint | Point | نقطة البداية |
-| goalPoint | Point | ال goa lPoint |
-| radius | Double | نصف القطر للبحث عنه |
+| goalPoint | Point | نقطة الهدف |
+| نصف القطر | Double | نصف القطر للبحث عنه |
 
 ### قيمة الإرجاع
 
-الطريق المكتشف.
+الطريقة المكتشفة.
 
 ### انظر أيضًا
 

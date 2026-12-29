@@ -1,7 +1,7 @@
 ---
 title: "Painter.DrawText"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Painter طريقة."
+description: "طريقة Painter."
 type: docs
 weight: 170
 url: /ar/net/aspose.gis.painting/painter/drawtext/

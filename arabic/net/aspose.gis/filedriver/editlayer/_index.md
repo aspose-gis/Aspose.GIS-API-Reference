@@ -16,18 +16,18 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -52,26 +52,26 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثال على [`VectorLayer`](../../vectorlayer/).
+كائن من [`VectorLayer`](../../vectorlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في قراءة الميزة من الملف. |
-| NotSupportedException | السائق لا يمكنه تعديل الطبقات. |
+| NotSupportedException | المشغل لا يمكنه تعديل الطبقات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
 
 ## ملاحظات
 
-السائق ينشئ طبقة داخلية تحتوي على جميع الميزات. ولكن لدينا الخيار لاستخدام مساحة القرص بدلاً من الذاكرة العشوائية. هناك سائقون لاستخدام أكثر كفاءة للموارد (انظر وثائق السائق المحدد). كما يمكن للسائق تعديل طبقة إذا كان بإمكانه إنشاء وفتح الطبقات.
+المشغل ينشئ طبقة داخلية تحتوي على جميع المميزات. لكن لدينا الخيار لاستخدام مساحة القرص بدلاً من الذاكرة العشوائية. هناك مشغلات لاستخدام الموارد بشكل أكثر كفاءة (انظر توثيق المشغل المحدد). كما يمكن للمشغل تعديل طبقة إذا كان يستطيع إنشاء وفتح الطبقات.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "MultiPoint.op_Equality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MultiPoint."
+description: "MultiPoint طريقة."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/multipoint/op_equality/

@@ -16,20 +16,20 @@ public Dataset CreateDataset(string path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار مجموعة البيانات. |
+| المسار | String | المسار إلى مجموعة البيانات. |
 
 ### قيمة الإرجاع
 
 كائن من [`Dataset`](../../dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا
@@ -51,20 +51,20 @@ public Dataset CreateDataset(AbstractPath path)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
 
 ### قيمة الإرجاع
 
 كائن من [`Dataset`](../../dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا
@@ -87,22 +87,22 @@ public Dataset CreateDataset(string path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار مجموعة البيانات. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى مجموعة البيانات. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 كائن من [`Dataset`](../../dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا
@@ -125,22 +125,22 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 كائن من [`Dataset`](../../dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../gisexception/) | خطأ في إنشاء مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | مجموعة البيانات موجودة بالفعل. |
 
 ### انظر أيضًا

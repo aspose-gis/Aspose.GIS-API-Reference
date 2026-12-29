@@ -1,7 +1,7 @@
 ---
 title: "الفئة SvgTextureBrush"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.SvgTextureBrush الفئة."
+description: "فئة Aspose.Gis.Painting.SvgTextureBrush."
 type: docs
 weight: 3650
 url: /ar/net/aspose.gis.painting/svgtexturebrush/

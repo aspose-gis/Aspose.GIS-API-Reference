@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.FirstToolBlockPosition"
+title: "رأس الخريطة.موضع أول كتلة أداة"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/firsttoolblockposition/

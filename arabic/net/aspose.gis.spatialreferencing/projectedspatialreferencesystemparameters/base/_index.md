@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparame
 ---
 ## ProjectedSpatialReferenceSystemParameters.Base property
 
-نظام الإحداثيات الجغرافي الأساسي (SRS الذي يُطبق عليه الإسقاط). يجب عليك ضبط هذه الخاصية لتكون غير `null` لإنشاء SRS صالح، هذه الخاصية لا تحتوي على قيمة افتراضية.
+الـ SRS الجغرافي الأساسي (SRS الذي تُطبق عليه الإسقاط). يجب عليك تعيين هذه الخاصية إلى قيمة غير `null` لإنشاء SRS صالح، هذه الخاصية لا تحتوي على أي قيمة افتراضية.
 
 ```csharp
 public GeographicSpatialReferenceSystem Base { get; set; }

@@ -1,7 +1,7 @@
 ---
-title: "Interface IRasterCellSize"
+title: "الواجهة IRasterCellSize"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Raster.IRasterCellSize. تصف مقياس الحجم ودوران خلية الراستر على الخريطة"
+description: "الواجهة Aspose.Gis.Raster.IRasterCellSize. تصف مقياس الحجم ودوران خلية الراستر على الخريطة"
 type: docs
 weight: 3780
 url: /ar/net/aspose.gis.raster/irastercellsize/

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.topojson/topojsondriver/canopenlayers/
 ---
 ## TopoJsonDriver.CanOpenLayers property
 
-يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج تشغيل يمكنه فتح طبقات متجهية.
+يحصل على قيمة تشير إلى ما إذا كان هذا المحرك يمكنه فتح طبقات متجهية.
 
 ```csharp
 public override bool CanOpenLayers { get; }

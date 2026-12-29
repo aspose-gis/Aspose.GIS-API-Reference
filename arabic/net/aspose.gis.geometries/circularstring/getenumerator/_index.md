@@ -1,14 +1,14 @@
 ---
 title: "CircularString.GetEnumerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CircularString. تُرجع عدّادًا يتنقل عبر المجموعة"
+description: "طريقة CircularString. تُعيد عدّادًا يتنقل عبر المجموعة"
 type: docs
 weight: 150
 url: /ar/net/aspose.gis.geometries/circularstring/getenumerator/
 ---
 ## CircularString.GetEnumerator method
 
-يرجع عدّادًا يتنقل عبر المجموعة.
+يعيد عدّادًا يتنقل عبر المجموعة.
 
 ```csharp
 public IEnumerator<IPoint> GetEnumerator()
@@ -16,7 +16,7 @@ public IEnumerator<IPoint> GetEnumerator()
 
 ### قيمة الإرجاع
 
-عداد يمكن استخدامه للتنقل عبر المجموعة.
+عدّاد يمكن استخدامه للتنقل عبر المجموعة.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.CreateRow"
+title: "GdbTableFile.إنشاء_صف"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile method."
+description: "طريقة GdbTableFile."
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/createrow/

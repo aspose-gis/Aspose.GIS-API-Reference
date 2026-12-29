@@ -1,7 +1,7 @@
 ---
-title: "صنف SymbolTetragon"
+title: "الفئة SymbolTetragon"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.Line.SymbolTetragon فئة."
+description: "الفئة Aspose.Gis.Labeling.Line.SymbolTetragon."
 type: docs
 weight: 3370
 url: /ar/net/aspose.gis.labeling.line/symboltetragon/

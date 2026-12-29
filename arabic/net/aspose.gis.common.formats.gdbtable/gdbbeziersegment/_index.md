@@ -1,5 +1,5 @@
 ---
-title: "الفئة GdbBezierSegment"
+title: "فئة GdbBezierSegment"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.GdbTable.GdbBezierSegment فئة."
 type: docs

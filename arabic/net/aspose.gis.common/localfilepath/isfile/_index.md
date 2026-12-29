@@ -1,7 +1,7 @@
 ---
 title: "LocalFilePath.IsFile"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "LocalFilePath طريقة."
+description: "طريقة LocalFilePath."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.common/localfilepath/isfile/

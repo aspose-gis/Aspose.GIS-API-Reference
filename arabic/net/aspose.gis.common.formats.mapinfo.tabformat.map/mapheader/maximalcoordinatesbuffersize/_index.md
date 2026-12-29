@@ -1,7 +1,7 @@
 ---
-title: "MapHeader.MaximalCoordinatesBufferSize"
+title: "رأس الخريطة.أقصى حجم مخزن الإحداثيات"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeader خاصية."
+description: "خاصية رأس الخريطة."
 type: docs
 weight: 170
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheader/maximalcoordinatesbuffersize/

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/multilinestring/multilinestring/
 ---
 ## MultiLineString constructor
 
-يهيئ نسخة جديدة من الفئة [`MultiLineString`](../).
+يهيئ نسخة جديدة من فئة [`MultiLineString`](../).
 
 ```csharp
 public MultiLineString()

@@ -1,14 +1,14 @@
 ---
 title: "Feature.IsValueSet"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Feature. تتحقق مما إذا كانت قيمة الخاصية مضبوطة في هذه الميزة."
+description: "طريقة Feature. تتحقق مما إذا تم تعيين قيمة السمة في هذه الميزة."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-يتحقق مما إذا كانت قيمة السمة مُعينة في هذه الميزة.
+يتحقق مما إذا كانت قيمة السمة مضبوطة في هذه الميزة.
 
 ```csharp
 public bool IsValueSet(string attributeName)
@@ -20,15 +20,15 @@ public bool IsValueSet(string attributeName)
 
 ### قيمة الإرجاع
 
-`true` إذا تم ضبط قيمة الخاصية المحددة؛ وإلا `false`.
+`true` إذا تم تعيين قيمة السمة المحددة؛ وإلا `false`.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | InvalidOperationException | السمة غير مقفلة. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في هذه الطبقة. |
-| ArgumentNullException | اسم السمة هو `null`. |
+| ArgumentNullException | اسم الخاصية هو `null`. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "MapGeneratorOptions.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة MapGeneratorOptions. استنساخ الكائن إلى آخر"
+description: "MapGeneratorOptions طريقة. استنساخ الكائن إلى آخر"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/

@@ -1,7 +1,7 @@
 ---
 title: "LineString.op_Inequality"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة LineString. تنفذ العامل"
+description: "طريقة LineString. تنفّذ العملية."
 type: docs
 weight: 200
 url: /ar/net/aspose.gis.geometries/linestring/op_inequality/
@@ -21,7 +21,7 @@ public static bool operator !=(LineString a, LineString b)
 
 ### قيمة الإرجاع
 
-نتيجة العامل.
+نتيجة العملية.
 
 ### انظر أيضًا
 

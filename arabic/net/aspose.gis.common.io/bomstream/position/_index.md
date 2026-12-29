@@ -1,7 +1,7 @@
 ---
 title: "BomStream.Position"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "BomStream خاصية."
+description: "خاصية BomStream."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common.io/bomstream/position/

@@ -1,7 +1,7 @@
 ---
-title: "الفئة MidReader"
+title: "فئة MidReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MidReader."
+description: "Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MidReader فئة."
 type: docs
 weight: 740
 url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/midreader/

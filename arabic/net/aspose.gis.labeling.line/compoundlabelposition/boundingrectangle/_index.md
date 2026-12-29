@@ -1,7 +1,7 @@
 ---
 title: "CompoundLabelPosition.BoundingRectangle"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "CompoundLabelPosition خاصية."
+description: "خاصية CompoundLabelPosition."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.labeling.line/compoundlabelposition/boundingrectangle/

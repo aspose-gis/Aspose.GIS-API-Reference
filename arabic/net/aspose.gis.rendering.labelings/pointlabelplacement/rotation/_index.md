@@ -1,7 +1,7 @@
 ---
 title: "PointLabelPlacement.Rotation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PointLabelPlacement. تحدد دوران الملصق بالدرجات"
+description: "خاصية PointLabelPlacement. تحدد دوران التوسيم بالدرجات."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.rendering.labelings/pointlabelplacement/rotation/

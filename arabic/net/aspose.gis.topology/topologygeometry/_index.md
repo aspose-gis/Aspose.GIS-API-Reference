@@ -1,7 +1,7 @@
 ---
-title: "فئة TopologyGeometry"
+title: "الفئة TopologyGeometry"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.TopologyGeometry."
+description: "الفئة Aspose.Gis.Topology.TopologyGeometry."
 type: docs
 weight: 5040
 url: /ar/net/aspose.gis.topology/topologygeometry/

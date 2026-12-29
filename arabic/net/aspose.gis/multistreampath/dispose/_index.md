@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/multistreampath/dispose/
 ---
 ## MultiStreamPath.Dispose method
 
-يدمر الكائن ومحتوياته.
+دمّر الكائن ومحتوياته.
 
 ```csharp
 public void Dispose()

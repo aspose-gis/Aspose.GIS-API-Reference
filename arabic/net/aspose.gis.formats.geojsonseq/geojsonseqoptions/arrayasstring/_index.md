@@ -1,14 +1,14 @@
 ---
 title: "GeoJsonSeqOptions.ArrayAsString"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeoJsonSeqOptions. ما إذا كان يجب عرض مصفوفات JSON من السلاسل أو الأعداد الصحيحة أو الأعداد الحقيقية كقيمة نصية"
+description: "خاصية GeoJsonSeqOptions. ما إذا كان يجب عرض مصفوفات JSon من السلاسل أو الأعداد الصحيحة أو الأعداد الحقيقية كسلسلة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.geojsonseq/geojsonseqoptions/arrayasstring/
 ---
 ## GeoJsonSeqOptions.ArrayAsString property
 
-ما إذا كان يجب كشف مصفوفات JSon من السلاسل أو الأعداد الصحيحة أو العشرية كسلسلة.
+ما إذا كان يجب عرض مصفوفات JSON من السلاسل أو الأعداد الصحيحة أو العشرية كسلسلة.
 
 ```csharp
 public bool ArrayAsString { get; set; }

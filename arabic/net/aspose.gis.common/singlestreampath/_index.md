@@ -1,5 +1,5 @@
 ---
-title: "فئة SingleStreamPath"
+title: "الفئة SingleStreamPath"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Common.SingleStreamPath."
 type: docs

@@ -1,7 +1,7 @@
 ---
 title: "LabelingRule.CreateElseRule"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة LabelingRule. تنشئ قاعدة جديدة تطبق وضع العلامة على المعلم كلما لم يتطابق مع أي قاعدة تصفية"
+description: "طريقة LabelingRule. تنشئ قاعدة جديدة تطبق تسمية على العنصر كلما لم يتطابق مع أي قاعدة تصفية."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.labelings/labelingrule/createelserule/
@@ -16,7 +16,7 @@ public static LabelingRule CreateElseRule(Labeling labeling)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| وضع العلامة | وضع العلامة | وضع العلامة للتطبيق. |
+| التسمية | التسمية | التسمية للتطبيق. |
 
 ### قيمة الإرجاع
 

@@ -1,7 +1,7 @@
 ---
-title: "التعداد AutoIds"
+title: "تعداد AutoIds"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "التعداد Aspose.Gis.AutoIds. توليد تلقائي للمعرفات"
+description: "تعداد Aspose.Gis.AutoIds. إنشاء تلقائي للمعرفات"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis/autoids/

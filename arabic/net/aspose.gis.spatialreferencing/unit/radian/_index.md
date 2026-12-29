@@ -1,7 +1,7 @@
 ---
 title: "Unit.Radian"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Unit. احصل على Unit التي تمثل الراديان"
+description: "خاصية Unit. احصل على الوحدة التي تمثل الراديان"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.spatialreferencing/unit/radian/

@@ -1,7 +1,7 @@
 ---
 title: "Polygon.InteriorRings"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Polygon."
+description: "Polygon خاصية."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/polygon/interiorrings/

@@ -1,14 +1,14 @@
 ---
 title: "PostGisDriver.FromDefinition"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة PostGisDriver. يسمح ببدء عملية تكوين مصدر البيانات IFromDefinitionDataSource للعمل معه لاحقًا."
+description: "طريقة PostGisDriver. يسمح ببدء عملية تكوين مصدر البيانات IFromDefinitionDataSource لمزيد من العمل معه"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.formats.postgis/postgisdriver/fromdefinition/
 ---
 ## PostGisDriver.FromDefinition method
 
-يسمح ببدء عملية تكوين مصدر البيانات [`IFromDefinitionDataSource`](../../../aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) للعمل معه لاحقًا.
+يسمح ببدء عملية تكوين مصدر البيانات [`IFromDefinitionDataSource`](../../../aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) لمزيد من العمل معه.
 
 ```csharp
 public FromDefinitionDataSourceBuilder FromDefinition(string tableName)

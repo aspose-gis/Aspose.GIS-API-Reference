@@ -34,12 +34,12 @@ public LineString(IEnumerable<IPoint> collection)
 | --- | --- | --- |
 | مجموعة | IEnumerable`1 | مجموعة النقاط. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | أي نقطة فارغة (‏[`IsEmpty`](../../igeometry/isempty/) الخاصة بها هي `true`). |
+| ArgumentNullException | المعامل هو `null`. |
+| ArgumentException | أي نقطة فارغة (إن [`IsEmpty`](../../igeometry/isempty/) الخاص بها هو `true`). |
 
 ### انظر أيضًا
 
@@ -62,11 +62,11 @@ public LineString(ILineString other)
 | --- | --- | --- |
 | آخر | ILineString | الخط الآخر لنسخ البيانات منه. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentNullException | الوسيط هو `null`. |
+| ArgumentNullException | المعامل هو `null`. |
 
 ### انظر أيضًا
 

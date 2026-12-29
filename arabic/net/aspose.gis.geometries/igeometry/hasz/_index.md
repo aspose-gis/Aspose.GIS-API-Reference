@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.HasZ"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية IGeometry. تحصل على قيمة تشير إلى ما إذا كان هذا الكائن يحتوي على إحداثية Z"
+description: "خاصية IGeometry. تحصل على قيمة تشير إلى ما إذا كانت هذه الحالة لها إحداثية Z"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.geometries/igeometry/hasz/
@@ -16,7 +16,7 @@ public bool HasZ { get; }
 
 ### Property Value
 
-`true` إذا كان لهذا الكائن إحداثي Z؛ وإلا `false`.
+`true` إذا كان هذا الكائن يحتوي على إحداثي Z؛ وإلا `false`.
 
 ### انظر أيضًا
 

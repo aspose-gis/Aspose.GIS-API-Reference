@@ -1,5 +1,5 @@
 ---
-title: "فئة MapLayer"
+title: "الفئة MapLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Rendering.MapLayer. MapLayer هي فئة أساسية للطبقات داخل الخريطة"
 type: docs
@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-إن `MapLayer` هي فئة أساسية للطبقات داخل [`Map`](../map/).
+`MapLayer` هي فئة أساسية للطبقات داخل [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -24,7 +24,7 @@ public abstract class MapLayer : IDisposable
 
 | الاسم | الوصف |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | يقوم بتحرير الموارد. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | يفرغ الموارد. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "Extent.Height"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Extent. ارتفاع الامتداد"
+description: "خاصية Extent. ارتفاع النطاق"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/extent/height/

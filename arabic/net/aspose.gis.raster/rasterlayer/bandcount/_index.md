@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.BandCount"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterLayer. يحصل على عدد القنوات في طبقة الراستر"
+description: "خاصية RasterLayer. يحصل على عدد النطاقات في طبقة الراستر"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.raster/rasterlayer/bandcount/
 ---
 ## RasterLayer.BandCount property
 
-يسترجع عدد القنوات في طبقة الراستر.
+يحصل على عدد الحزم في طبقة الراستر.
 
 ```csharp
 public abstract int BandCount { get; }
@@ -16,7 +16,7 @@ public abstract int BandCount { get; }
 
 ## ملاحظات
 
-الراستر أحادي القناة دائمًا يُعيد القيمة '1'.
+الراستر أحادي النطاق يُعيد دائمًا القيمة '1'.
 
 ### انظر أيضًا
 

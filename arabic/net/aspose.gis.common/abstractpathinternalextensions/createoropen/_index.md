@@ -1,7 +1,7 @@
 ---
 title: "AbstractPathInternalExtensions.CreateOrOpen"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "AbstractPathInternalExtensions طريقة."
+description: "طريقة AbstractPathInternalExtensions."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common/abstractpathinternalextensions/createoropen/

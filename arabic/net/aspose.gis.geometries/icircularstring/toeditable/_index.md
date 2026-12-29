@@ -1,7 +1,7 @@
 ---
 title: "ICircularString.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ICircularString. تحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
+description: "طريقة ICircularString. تحصل على نسخة قابلة للتحرير من هذه geometry"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/icircularstring/toeditable/
@@ -16,7 +16,7 @@ public CircularString ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 

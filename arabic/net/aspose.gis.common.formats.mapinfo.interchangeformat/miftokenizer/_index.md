@@ -1,7 +1,7 @@
 ---
-title: "الفئة MifTokenizer"
+title: "فئة MifTokenizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MifTokenizer."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MifTokenizer."
 type: docs
 weight: 780
 url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokenizer/

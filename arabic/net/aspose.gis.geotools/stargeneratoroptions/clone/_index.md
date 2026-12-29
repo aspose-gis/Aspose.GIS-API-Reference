@@ -1,7 +1,7 @@
 ---
 title: "StarGeneratorOptions.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة StarGeneratorOptions. استنساخ الكائن إلى آخر"
+description: "StarGeneratorOptions طريقة. استنساخ الكائن إلى كائن آخر"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.geotools/stargeneratoroptions/clone/
@@ -16,7 +16,7 @@ public StarGeneratorOptions Clone()
 
 ### قيمة الإرجاع
 
-استنساخ الكائن إلى آخر [`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
+استنساخ الكائن إلى كائن آخر [`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
 
 ### انظر أيضًا
 

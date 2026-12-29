@@ -1,7 +1,7 @@
 ---
 title: "DatReader.Item"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية DatReader."
+description: "DatReader خاصية."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat/datreader/item/

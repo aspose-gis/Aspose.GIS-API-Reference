@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/multicurve/isclosed/
 ---
 ## MultiCurve.IsClosed property
 
-يحدد ما إذا كان هذا المنحنى مغلقًا.
+يحدد ما إذا كان هذا المنحنى مغلقاً.
 
 ```csharp
 public virtual bool IsClosed { get; }
@@ -16,7 +16,7 @@ public virtual bool IsClosed { get; }
 
 ### Property Value
 
-`true` إذا كان هذا المثيل مغلقًا؛ وإلا `false`.
+`true` إذا كان هذا الكائن مغلقًا؛ وإلا `false`.
 
 ### انظر أيضًا
 

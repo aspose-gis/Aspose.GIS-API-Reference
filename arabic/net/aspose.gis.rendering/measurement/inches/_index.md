@@ -1,7 +1,7 @@
 ---
 title: "Measurement.Inches"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة القياس. تُرجع نسخة جديدة من Measurement تمثل الطول بالبوصات"
+description: "طريقة Measurement. تُرجِع نسخة جديدة من Measurement تمثل الطول بالبوصات"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.rendering/measurement/inches/

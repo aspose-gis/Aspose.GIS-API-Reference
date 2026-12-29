@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.EqualsNoData"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IRasterValues. تتحقق مما إذا كانت القيمة تمثل الخلفية أو عدم وجود بيانات في النطاق المحدد"
+description: "طريقة IRasterValues. تتحقق مما إذا كانت القيمة تمثل خلفية أو لا بيانات في النطاق المحدد."
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.raster/irastervalues/equalsnodata/
 ---
 ## IRasterValues.EqualsNoData method
 
-يتحقق مما إذا كانت القيمة تمثل الخلفية أو 'لا بيانات' في النطاق المحدد.
+يتحقق مما إذا كانت القيمة تمثل الخلفية أو 'لا بيانات' في الشريط المحدد.
 
 ```csharp
 public bool EqualsNoData(int bandIndex = 0)
@@ -20,7 +20,7 @@ public bool EqualsNoData(int bandIndex = 0)
 
 ### قيمة الإرجاع
 
-أرجع 'true' إذا كانت تمثل الخلفية أو 'no data'.
+إرجاع 'true' إذا كانت تمثل خلفية أو 'no data'.
 
 ### انظر أيضًا
 

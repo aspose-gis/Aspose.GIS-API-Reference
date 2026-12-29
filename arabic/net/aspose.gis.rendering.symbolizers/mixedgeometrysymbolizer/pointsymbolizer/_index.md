@@ -1,14 +1,14 @@
 ---
 title: "MixedGeometrySymbolizer.PointSymbolizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MixedGeometrySymbolizer. تحدد رمزًا لاستخدامه لأشكال النقطة في الطبقة"
+description: "خاصية MixedGeometrySymbolizer. تحدد رمزًا لاستخدامه مع هندسات النقطة في الطبقة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PointSymbolizer property
 
-يحدد رمزًا لاستخدامه مع هندسات النقطة في الطبقة.
+يحدد symbolizer لاستخدامه مع هندسات النقطة في الطبقة.
 
 ```csharp
 public VectorSymbolizer PointSymbolizer { get; set; }

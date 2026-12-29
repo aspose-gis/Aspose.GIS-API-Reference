@@ -1,7 +1,7 @@
 ---
-title: "الفئة IndexingException"
+title: "فئة IndexingException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Indexing.IndexingException."
+description: "Aspose.Gis.Indexing.IndexingException فئة."
 type: docs
 weight: 3130
 url: /ar/net/aspose.gis.indexing/indexingexception/

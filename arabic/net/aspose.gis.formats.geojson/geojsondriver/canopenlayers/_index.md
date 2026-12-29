@@ -1,14 +1,14 @@
 ---
 title: "GeoJsonDriver.CanOpenLayers"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية GeoJsonDriver. تحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح طبقات المتجهات"
+description: "GeoJsonDriver خاصية. يحصل على قيمة تشير إلى ما إذا كان هذا السائق يمكنه فتح طبقات المتجهات"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.formats.geojson/geojsondriver/canopenlayers/
 ---
 ## GeoJsonDriver.CanOpenLayers property
 
-يحصل على قيمة تشير إلى ما إذا كان هذا البرنامج تشغيل يمكنه فتح طبقات متجهية.
+يحصل على قيمة تشير إلى ما إذا كان هذا المحرك يمكنه فتح طبقات متجهية.
 
 ```csharp
 public override bool CanOpenLayers { get; }

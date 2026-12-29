@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.Crosses"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IGeometry. تحدد ما إذا كان هذا الشكل وشكل محدد يتقاطعان"
+description: "طريقة IGeometry. تحدد ما إذا كان هذا الشكل الهندسي وشكل هندسي محدد يتقاطعان"
 type: docs
 weight: 160
 url: /ar/net/aspose.gis.geometries/igeometry/crosses/
 ---
 ## IGeometry.Crosses method
 
-يحدد ما إذا كانت هذه الـ geometry وهندسة محددة تتقاطع.
+يحدد ما إذا كانت هذه الهندسة وهندسة محددة تتقاطع.
 
 ```csharp
 public bool Crosses(IGeometry other)
@@ -16,23 +16,23 @@ public bool Crosses(IGeometry other)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| آخر | IGeometry | هندسة. |
+| آخر | IGeometry | شكل. |
 
 ### قيمة الإرجاع
 
-`true` إذا كانت هذه الهندسة "تتقاطع مكانيًا" مع هندسة أخرى. `false` خلاف ذلك.
+`true` إذا كانت هذه الهندسة \"تتقاطع مكانيًا\" مع هندسة أخرى. `false` خلاف ذلك.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | إحدى الهندسات غير صالحة بطريقة تجعل العملية لا يمكن إكمالها. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نظام إسناد مكاني موحد. |
+| ArgumentException | أحد الأشكال غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ## ملاحظات
 
-تختبر هذه الطريقة ما إذا كانت الهندسات تتقاطع وفقًا لمصفوفة تقاطع DE-9IM. تتقاطع هندستان إذا كان لديهما بعض نقاط الداخلية المشتركة ولكن ليس كلها، وكان بُعد التقاطع أقل من بُعد إحدى الهندسات على الأقل. أي: يتقاطع خطان من نوع [`LineString`](../../linestring/) إذا شكلا حرف "X"، ويتقاطع خط من نوع `LineString` مع [`Polygon`](../../polygon/) إذا مر الخط عبر داخل المضلع. راجع مواصفات OpenGIS Simple Features لمزيد من التفاصيل حول DE-9IM وعلاقة "التقاطع مكانيًا".
+هذه الطريقة تختبر ما إذا كانت الهندسات تتقاطع وفقًا لمصفوفة تقاطع DE-9IM. تتقاطع هندستان إذا كان لديهما بعض نقاط الداخل المشتركة ولكن ليس جميعها، وكان بُعد التقاطع أقل من بُعد إحدى الهندسات على الأقل. أي أن: اثنان من [`LineString`](../../linestring/) يتقاطعان إذا شكلا حرف \"X\"، ويتقاطع `LineString` مع [`Polygon`](../../polygon/) إذا مر `LineString` عبر داخل المضلع. راجع مواصفة OpenGIS Simple Features Specification لمزيد من التفاصيل حول DE-9IM وعلاقة \"spatially crosses\".
 
 ### انظر أيضًا
 

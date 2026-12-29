@@ -1,7 +1,7 @@
 ---
-title: "الفئة None"
+title: "فئة None"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.None الفئة."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.None."
 type: docs
 weight: 630
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/none/

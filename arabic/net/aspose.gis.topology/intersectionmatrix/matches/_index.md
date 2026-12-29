@@ -1,7 +1,7 @@
 ---
 title: "IntersectionMatrix.Matches"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "IntersectionMatrix طريقة."
+description: "طريقة IntersectionMatrix."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.topology/intersectionmatrix/matches/

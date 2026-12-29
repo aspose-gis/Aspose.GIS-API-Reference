@@ -1,7 +1,7 @@
 ---
-title: "التعداد GraphicalObjectType"
+title: "تعداد GraphicalObjectType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType التعداد."
+description: "تعداد Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.GraphicalObjectType."
 type: docs
 weight: 600
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/

@@ -1,7 +1,7 @@
 ---
 title: "التعداد ProjectionMethodIdentifier"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "التعداد Aspose.Gis.Projections.ProjectionMethodIdentifier."
+description: "Aspose.Gis.Projections.ProjectionMethodIdentifier التعداد."
 type: docs
 weight: 3740
 url: /ar/net/aspose.gis.projections/projectionmethodidentifier/

@@ -1,7 +1,7 @@
 ---
-title: "الفئة WebTiles"
+title: "فئة WebTiles"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Raster.Web.WebTiles. توفر الوصول إلى بلاطات الويب"
+description: "Aspose.Gis.Raster.Web.WebTiles فئة. توفر الوصول إلى بلاطات الويب"
 type: docs
 weight: 3890
 url: /ar/net/aspose.gis.raster.web/webtiles/
@@ -18,7 +18,7 @@ public abstract class WebTiles : IDisposable
 
 | الاسم | الوصف |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | ينفذ مهامًا محددة من قبل التطبيق مرتبطة بتحرير أو إطلاق أو إعادة تعيين الموارد غير المُدارة. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | ينفذ مهامًا محددة من قبل التطبيق مرتبطة بتحرير أو إطلاق أو إعادة ضبط الموارد غير المُدارة. |
 
 ### انظر أيضًا
 

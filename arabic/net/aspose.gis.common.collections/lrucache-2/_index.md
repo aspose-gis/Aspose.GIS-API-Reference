@@ -1,7 +1,7 @@
 ---
-title: "الفئة LruCacheTKeyTValue"
+title: "فئة LruCacheTKeyTValue"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.Collections.LruCache2TKeyTValue."
+description: "Aspose.Gis.Common.Collections.LruCache2TKeyTValue فئة."
 type: docs
 weight: 170
 url: /ar/net/aspose.gis.common.collections/lrucache-2/

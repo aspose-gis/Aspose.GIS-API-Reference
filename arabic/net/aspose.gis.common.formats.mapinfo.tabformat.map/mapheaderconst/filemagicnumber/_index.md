@@ -1,7 +1,7 @@
 ---
-title: "MapHeaderConst.FileMagicNumber"
+title: "MapHeaderConst.رقم_السحر_للملف"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MapHeaderConst حقل."
+description: "حقل MapHeaderConst."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.mapinfo.tabformat.map/mapheaderconst/filemagicnumber/

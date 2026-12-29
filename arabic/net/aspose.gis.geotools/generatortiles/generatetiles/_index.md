@@ -1,14 +1,14 @@
 ---
 title: "GeneratorTiles.GenerateTiles"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeneratorTiles. إنشاء مربعات مع التكبير إلى دليل الإخراج"
+description: "طريقة GeneratorTiles. توليد البلاطات مع مستوى التكبير إلى دليل الإخراج"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geotools/generatortiles/generatetiles/
 ---
 ## GenerateTiles(IEnumerable&lt;VectorLayer&gt;, string, int, GeneratorTilesRenderOptions) {#generatetiles_1}
 
-توليد بلاط مع التكبير إلى دليل الإخراج
+توليد البلاطات مع التكبير إلى دليل الإخراج.
 
 ```csharp
 public static void GenerateTiles(IEnumerable<VectorLayer> layers, string outDirectory, int zoom, 
@@ -19,8 +19,8 @@ public static void GenerateTiles(IEnumerable<VectorLayer> layers, string outDire
 | --- | --- | --- |
 | الطبقات | IEnumerable`1 | طبقات الإدخال |
 | outDirectory | String | دليل الإخراج |
-| تكبير | Int32 | مستوى التكبير للبلاطات |
-| options | GeneratorTilesRenderOptions | خيارات عرض البلاط |
+| التكبير | Int32 | مستوى التكبير للبلاطات |
+| الخيارات | GeneratorTilesRenderOptions | خيارات عرض البلاطات |
 
 ### انظر أيضًا
 
@@ -34,7 +34,7 @@ public static void GenerateTiles(IEnumerable<VectorLayer> layers, string outDire
 
 ## GenerateTiles(VectorLayer, string, int, GeneratorTilesRenderOptions) {#generatetiles}
 
-توليد بلاط مع التكبير إلى دليل الإخراج
+توليد البلاطات مع التكبير إلى دليل الإخراج.
 
 ```csharp
 public static void GenerateTiles(VectorLayer layer, string outDirectory, int zoom, 
@@ -43,10 +43,10 @@ public static void GenerateTiles(VectorLayer layer, string outDirectory, int zoo
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الطبقة | VectorLayer | طبقة الإدخال |
+| layer | VectorLayer | طبقة الإدخال |
 | outDirectory | String | دليل الإخراج |
-| تكبير | Int32 | مستوى التكبير للبلاطات |
-| options | GeneratorTilesRenderOptions | خيارات عرض البلاط |
+| التكبير | Int32 | مستوى التكبير للبلاطات |
+| الخيارات | GeneratorTilesRenderOptions | خيارات عرض البلاطات |
 
 ### انظر أيضًا
 

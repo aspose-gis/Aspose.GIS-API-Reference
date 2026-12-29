@@ -1,7 +1,7 @@
 ---
 title: "Geometry.GetBuffer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تحسب منطقة العازلة حول هذه الهندسة."
+description: "طريقة Geometry. تحسب منطقة العازلة حول هذه الهندسة"
 type: docs
 weight: 210
 url: /ar/net/aspose.gis.geometries/geometry/getbuffer/
@@ -16,14 +16,14 @@ public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المسافة | Double | عرض منطقة العازلة. |
-| quadrantSegments | Int32 | عدد القطاعات المستخدمة لتقريب انحناء 90 درجة. كلما زاد هذا العدد، كان تقريب المنحنيات أفضل. القيمة الافتراضية هي 30. |
+| distance | Double | عرض منطقة العازلة. |
+| quadrantSegments | Int32 | عدد القطاعات المستخدمة لتقريب انحناء بزاوية 90 درجة. كلما زاد هذا العدد، كان التقريب للمنحنيات أفضل. القيمة الافتراضية هي 30. |
 
 ### قيمة الإرجاع
 
-هندسة تمثل جميع النقاط التي تقع ضمن مسافة محددة من هذه الهندسة. نوع النتيجة إما [`Null`](../null/)، أو [`IPolygon`](../../ipolygon/)، أو [`IMultiPolygon`](../../imultipolygon/).
+هندسة تمثل جميع النقاط التي تقع ضمن مسافة محددة من هذه الهندسة. نوع النتيجة يكون إما [`Null`](../null/)، [`IPolygon`](../../ipolygon/) أو [`IMultiPolygon`](../../imultipolygon/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

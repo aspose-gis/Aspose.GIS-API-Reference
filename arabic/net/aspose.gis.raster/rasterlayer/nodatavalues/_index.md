@@ -1,14 +1,14 @@
 ---
 title: "RasterLayer.NoDataValues"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية RasterLayer. تحصل على القيم التي تمثل الخلفية أو عدم وجود بيانات للراستر"
+description: "خاصية RasterLayer. يحصل على القيم التي تمثل الخلفية أو عدم وجود بيانات للراستر"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.raster/rasterlayer/nodatavalues/
 ---
 ## RasterLayer.NoDataValues property
 
-يسترجع القيم التي تمثل الخلفية أو "لا بيانات" للراستر.
+يحصل على القيم التي تمثل الخلفية أو 'لا بيانات' للراستر.
 
 ```csharp
 public abstract IRasterValues NoDataValues { get; }

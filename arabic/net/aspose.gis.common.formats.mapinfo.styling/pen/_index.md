@@ -1,7 +1,7 @@
 ---
-title: "بنية Pen"
+title: "هيكل Pen"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.Styling.Pen بنية."
+description: "هيكل Aspose.Gis.Common.Formats.MapInfo.Styling.Pen."
 type: docs
 weight: 830
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/pen/

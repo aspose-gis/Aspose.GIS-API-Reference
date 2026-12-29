@@ -24,10 +24,10 @@ public class KmlBalloonStyle
 
 | الاسم | الوصف |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | تحدد لون الخلفية للعنصر الرسومي. القيمة الافتراضية هي White. |
-| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | تتحكم فيما إذا كان البالون معروضًا أو مخفيًا. القيمة الافتراضية هي Show |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | تحدد لون الخلفية للعنصر الرسومي. القيمة الافتراضية أبيض. |
+| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | تتحكم فيما إذا كان البالون معروضًا أو مخفيًا. القيمة الافتراضية هي إظهار |
 | [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | تحدد النص المعروض في البالون. القيمة الافتراضية هي `null`. |
-| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | تحدد لون المقدمة للنص. القيمة الافتراضية هي Black. |
+| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | تحدد لون المقدمة للنص. القيمة الافتراضية أسود. |
 
 ### انظر أيضًا
 

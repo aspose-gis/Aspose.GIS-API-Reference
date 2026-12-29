@@ -1,7 +1,7 @@
 ---
 title: "MapOptions.Layers"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MapOptions. مجموعة من الخيارات للطبقات المتجهة لتمثيلها بواسطة Aspose.Gis.GeoTools.LayersMap.MapLayerOptions"
+description: "خاصية MapOptions. مجموعة من الخيارات لطبقات المتجه لتُمثل بواسطة Aspose.Gis.GeoTools.LayersMap.MapLayerOptions"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geotools.layersmap/mapoptions/layers/

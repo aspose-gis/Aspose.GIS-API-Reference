@@ -1,7 +1,7 @@
 ---
 title: "MultiSurface.Dimension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية MultiSurface. تحصل على البُعد الطوبولوجي لهذا الشكل الهندسي"
+description: "خاصية MultiSurface. تحصل على البعد الطوبولوجي لهذا Geometry"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/multisurface/dimension/

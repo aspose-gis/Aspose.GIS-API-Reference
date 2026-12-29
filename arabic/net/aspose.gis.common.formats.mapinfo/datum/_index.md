@@ -1,5 +1,5 @@
 ---
-title: "فئة Datum"
+title: "الفئة Datum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Common.Formats.MapInfo.Datum فئة."
 type: docs

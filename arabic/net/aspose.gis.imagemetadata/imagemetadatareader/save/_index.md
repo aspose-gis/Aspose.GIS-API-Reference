@@ -1,7 +1,7 @@
 ---
 title: "ImageMetadataReader.Save"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة ImageMetadataReader. احفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات"
+description: "طريقة ImageMetadataReader. حفظ إلى ملف جديد لأن الملف الأصلي مقفل للتغييرات"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.imagemetadata/imagemetadatareader/save/
@@ -37,7 +37,7 @@ public void Save(string fileName, ImageFormat format)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fileName | String | الاسم الكامل للملف الوجهة |
-| التنسيق | ImageFormat | يحدد التنسيق للحفظ |
+| تنسيق | ImageFormat | يحدد التنسيق للحفظ |
 
 ### انظر أيضًا
 
@@ -58,7 +58,7 @@ public void Save(Stream stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تدفق | تدفق | دفق الوجهة |
+| stream | Stream | دفق الوجهة |
 
 ### انظر أيضًا
 
@@ -78,8 +78,8 @@ public void Save(Stream stream, ImageFormat format)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| تدفق | تدفق | دفق الوجهة |
-| التنسيق | ImageFormat | يحدد التنسيق للحفظ |
+| stream | Stream | دفق الوجهة |
+| تنسيق | ImageFormat | يحدد التنسيق للحفظ |
 
 ### انظر أيضًا
 

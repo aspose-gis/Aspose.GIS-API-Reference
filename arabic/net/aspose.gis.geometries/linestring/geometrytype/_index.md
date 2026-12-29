@@ -1,14 +1,14 @@
 ---
 title: "LineString.GeometryType"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LineString. تحصل على نوع الهندسة."
+description: "خاصية LineString. تحصل على نوع الشكل الهندسي"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geometries/linestring/geometrytype/
 ---
 ## LineString.GeometryType property
 
-يحصل على نوع الـ geometry.
+يحصل على نوع الهندسة.
 
 ```csharp
 public override GeometryType GeometryType { get; }
@@ -16,7 +16,7 @@ public override GeometryType GeometryType { get; }
 
 ### Property Value
 
-نوع الـ geometry.
+نوع الهندسة.
 
 ### انظر أيضًا
 

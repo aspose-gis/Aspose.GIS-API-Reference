@@ -20,14 +20,14 @@ public bool Intersects(Extent extent)
 
 ### قيمة الإرجاع
 
-قيمة تشير إلى ما إذا كان هذا النطاق يتقاطع مع الوسيط.
+القيمة، التي تشير إلى ما إذا كان هذا النطاق يتقاطع مع الوسيط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليس `null` ولا متساويين. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليسا `null` ولا يساويان بعضهما البعض. |
 
 ### انظر أيضًا
 
@@ -51,14 +51,14 @@ public bool Intersects(IGeometry geometry)
 
 ### قيمة الإرجاع
 
-قيمة تشير إلى ما إذا كان هذا النطاق يتقاطع مع الوسيط.
+القيمة، التي تشير إلى ما إذا كان هذا النطاق يتقاطع مع الوسيط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليس `null` ولا متساويين. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليسا `null` ولا يساويان بعضهما البعض. |
 
 ### انظر أيضًا
 

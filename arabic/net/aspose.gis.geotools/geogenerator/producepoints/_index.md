@@ -1,14 +1,14 @@
 ---
 title: "GeoGenerator.ProducePoints"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeoGenerator. تنشئ مصفوفة من النقاط تنتمي إلى المنطقة المحددة"
+description: "طريقة GeoGenerator. ينشئ مصفوفة من النقاط التي تنتمي إلى المنطقة المحددة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geotools/geogenerator/producepoints/
 ---
 ## GeoGenerator.ProducePoints method
 
-إنشاء مصفوفة من النقاط التي تنتمي إلى المنطقة المحددة.
+ينشئ مصفوفة من النقاط التي تنتمي إلى المنطقة المحددة.
 
 ```csharp
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
@@ -23,12 +23,12 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 
 مصفوفة من النقاط (انظر تعداد [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentOutOfRangeException | يجب أن يكون عدد النقاط أكبر من واحد. |
-| NullReferenceException | يجب أن يكون للمدى قيمة (ليس NULL). |
+| NullReferenceException | يجب أن يكون للامتداد قيمة (لا يكون NULL). |
 
 ### انظر أيضًا
 

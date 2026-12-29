@@ -1,7 +1,7 @@
 ---
 title: "CircularString.Clone"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة CircularString. تنشئ نسخة من هذا الكائن"
+description: "طريقة CircularString. تُستنسخ هذا الكائن"
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.geometries/circularstring/clone/
@@ -16,7 +16,7 @@ public override Geometry Clone()
 
 ### قيمة الإرجاع
 
-النسخة المستنسخة من هذه النسخة
+النسخة المستنسخة من هذه النسخة.
 
 ### انظر أيضًا
 

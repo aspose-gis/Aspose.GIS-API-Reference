@@ -1,7 +1,7 @@
 ---
 title: "MeasuredLineSegment.AlongLineEnd"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "MeasuredLineSegment خاصية."
+description: "خاصية MeasuredLineSegment."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.labeling.line/measuredlinesegment/alonglineend/

@@ -1,14 +1,14 @@
 ---
 title: "التعداد GeneratorPlaces"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "التعداد Aspose.Gis.GeoTools.GeneratorPlaces. يصف مواقع الكائن المستخدمة بواسطة GeoGenerator"
+description: "التعداد Aspose.Gis.GeoTools.GeneratorPlaces. يصف مواقع الكائنات المستخدمة بواسطة GeoGenerator"
 type: docs
 weight: 2450
 url: /ar/net/aspose.gis.geotools/generatorplaces/
 ---
 ## GeneratorPlaces enumeration
 
-يصف مواقع الكائن المستخدمة بواسطة [`GeoGenerator`](../geogenerator/).
+يصف مواقع الكائنات المستخدمة بواسطة [`GeoGenerator`](../geogenerator/).
 
 ```csharp
 public enum GeneratorPlaces
@@ -18,7 +18,7 @@ public enum GeneratorPlaces
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Random | `0` | المواقع عشوائيًا. |
+| Random | `0` | المواقع عشوائية. |
 | Regular | `1` | المواقع في المراكز |
 
 ### انظر أيضًا

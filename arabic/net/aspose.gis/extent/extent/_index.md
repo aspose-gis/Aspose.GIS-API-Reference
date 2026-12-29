@@ -1,7 +1,7 @@
 ---
 title: "Extent.Extent"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ Extent. ينشئ نسخة جديدة"
+description: "منشئ Extent. ينشئ نسخة جديدة."
 type: docs
 weight: 10
 url: /ar/net/aspose.gis/extent/extent/
@@ -32,7 +32,7 @@ public Extent(SpatialReferenceSystem srs)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) المرتبط بهذا النطاق. يمكن أن يكون `null` للدلالة على أن نظام الإسناد المكاني غير معروف. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) المرتبط بهذا النطاق. يمكن أن يكون `null` للدلالة على أن SRS غير معروف. |
 
 ### انظر أيضًا
 
@@ -53,11 +53,11 @@ public Extent(double xMin, double yMin, double xMax, double yMax, SpatialReferen
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| xMin | Double | القيمة الدنيا لـ X. |
-| yMin | Double | القيمة الدنيا لـ Y. |
-| xMax | Double | القيمة القصوى لـ X. |
-| yMax | Double | القيمة القصوى لـ Y. |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) المرتبط بهذا النطاق. يمكن أن يكون `null` للدلالة على أن نظام الإسناد المكاني غير معروف. |
+| xMin | Double | أقل قيمة لـ X. |
+| yMin | Double | أقل قيمة لـ Y. |
+| xMax | Double | أقصى قيمة لـ X. |
+| yMax | Double | أقصى قيمة لـ Y. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) المرتبط بهذا النطاق. يمكن أن يكون `null` للدلالة على أن SRS غير معروف. |
 
 ### انظر أيضًا
 

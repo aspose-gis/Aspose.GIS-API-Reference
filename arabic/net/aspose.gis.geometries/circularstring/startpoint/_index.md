@@ -14,7 +14,7 @@ url: /ar/net/aspose.gis.geometries/circularstring/startpoint/
 public override IPoint StartPoint { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

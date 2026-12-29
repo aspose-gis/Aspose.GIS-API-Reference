@@ -1,14 +1,14 @@
 ---
 title: "الفئة RasterStatistics"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Raster.RasterStatistics. الإحصاءات لأي طبقة رستر."
+description: "الفئة Aspose.Gis.Raster.RasterStatistics. إحصاءات أي طبقة راستر"
 type: docs
 weight: 3860
 url: /ar/net/aspose.gis.raster/rasterstatistics/
 ---
 ## RasterStatistics class
 
-الإحصائيات لأي طبقة راستر.
+الإحصاءات لأي طبقة راستر.
 
 ```csharp
 public class RasterStatistics

@@ -1,14 +1,14 @@
 ---
 title: "WarpOptions.CellWidth"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية WarpOptions. تحدد عرضًا جديدًا لخلية الراستر بوحدات الإحداثيات المستهدفة. إذا تم تعيين القيمة إلى 0 يتم حساب CellWidth تلقائيًا. القيمة الافتراضية هي 0"
+description: "خاصية WarpOptions. تحدد عرضًا جديدًا لخلية الراستر بوحدات الإحداثيات الجغرافية الهدف. إذا تم تعيين القيمة إلى 0 يتم حساب CellWidth تلقائيًا. القيمة الافتراضية هي 0."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.raster/warpoptions/cellwidth/
 ---
 ## WarpOptions.CellWidth property
 
-يحدد عرضًا جديدًا لخلية الراستر (بوحدات الإحداثيات المستهدفة). إذا تم تعيين القيمة إلى 0، يتم حساب `CellWidth` تلقائيًا. القيمة الافتراضية هي "0".
+يحدد عرضًا جديدًا لخلية الراستر (بوحدات الإحداثيات الجغرافية الهدف). إذا تم تعيين القيمة إلى 0، يتم حساب `CellWidth` تلقائيًا. القيمة الافتراضية هي \"0\".
 
 ```csharp
 public double CellWidth { get; set; }

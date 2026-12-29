@@ -1,7 +1,7 @@
 ---
 title: "DBaseOptions.DBaseOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ DBaseOptions. المنشئ الافتراضي"
+description: "DBaseOptions المُنشئ. المُنشئ الافتراضي"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.common.formats.dbase/dbaseoptions/dbaseoptions/

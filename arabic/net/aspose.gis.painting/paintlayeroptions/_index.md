@@ -1,7 +1,7 @@
 ---
-title: "فئة PaintLayerOptions"
+title: "الفئة PaintLayerOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.PaintLayerOptions فئة."
+description: "فئة Aspose.Gis.Painting.PaintLayerOptions."
 type: docs
 weight: 3500
 url: /ar/net/aspose.gis.painting/paintlayeroptions/

@@ -1,7 +1,7 @@
 ---
 title: "Geometry.CoordinateDimension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Geometry. تحصل على عدد أبعاد الإحداثيات لهذه Geometry"
+description: "خاصية Geometry. تحصل على عدد أبعاد الإحداثيات لهذه الهندسة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/geometry/coordinatedimension/

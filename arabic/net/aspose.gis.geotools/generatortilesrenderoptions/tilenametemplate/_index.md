@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geotools/generatortilesrenderoptions/tilenametemplate/
 ---
 ## GeneratorTilesRenderOptions.TileNameTemplate property
 
-قالب اسم البلاط
+قالب اسم البلاطة
 
 ```csharp
 public string TileNameTemplate { get; }

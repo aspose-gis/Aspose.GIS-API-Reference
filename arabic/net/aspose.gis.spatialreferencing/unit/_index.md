@@ -1,7 +1,7 @@
 ---
-title: "الفئة Unit"
+title: "فئة Unit"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.SpatialReferencing.Unit. تمثل وحدة قياس."
+description: "فئة Aspose.Gis.SpatialReferencing.Unit. تمثل وحدة القياس"
 type: docs
 weight: 4740
 url: /ar/net/aspose.gis.spatialreferencing/unit/
@@ -27,8 +27,8 @@ public class Unit : IdentifiableObject
 | static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | احصل على الوحدة التي تمثل الدرجات. |
 | static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | احصل على الوحدة التي تمثل الأمتار. |
 | static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | احصل على الوحدة التي تمثل الراديان. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | إذا كان معرف هذا الكائن هو معرف EPSG - أعد رمزه. وإلا - أعد -1. |
-| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | عامل التحويل إلى المتر إذا كانت هذه وحدة طول، وعامل التحويل إلى الراديان إذا كانت وحدة زاوية. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | إذا كان معرف هذا الكائن هو معرف EPSG - أرجع رمزه. وإلا - أرجع -1. |
+| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | عامل التحويل إلى المتر إذا كانت وحدة طول، وعامل التحويل إلى الراديان إذا كانت وحدة زاوية. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | معرف هذا الكائن القابل للتعريف. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | اسم هذا الكائن. |
 
@@ -36,8 +36,8 @@ public class Unit : IdentifiableObject
 
 | الاسم | الوصف |
 | --- | --- |
-| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | يقوم بتحويل الوسيط إلى الوحدة التي يصفها هذا الكائن. |
-| [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | يقوم بتحويل الوسيط من الوحدة التي يصفها هذا الكائن إلى الراديان أو الأمتار. |
+| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | يقوم بتحويل الوسيط إلى الوحدة، كما هو موصوف في هذه الحالة. |
+| [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | يقوم بتحويل الوسيط من الوحدة، كما هو موصوف في هذه الحالة، إلى راديان أو أمتار. |
 | override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | يرجع سلسلة تمثل الكائن الحالي. |
 
 ### انظر أيضًا

@@ -1,7 +1,7 @@
 ---
-title: "فئة IntersectionMatrix"
+title: "الفئة IntersectionMatrix"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.IntersectionMatrix."
+description: "الفئة Aspose.Gis.Topology.IntersectionMatrix."
 type: docs
 weight: 4980
 url: /ar/net/aspose.gis.topology/intersectionmatrix/

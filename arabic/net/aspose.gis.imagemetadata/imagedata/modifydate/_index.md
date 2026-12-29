@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.imagemetadata/imagedata/modifydate/
 ---
 ## ImageData.ModifyDate property
 
-علامة EXIF ModifyDate (DataTime)
+وسم EXIF ModifyDate (DataTime)
 
 ```csharp
 public DateTime ModifyDate { get; }

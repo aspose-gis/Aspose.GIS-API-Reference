@@ -1,7 +1,7 @@
 ---
 title: "DriverOptions.DeleteNearPoints"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية DriverOptions. تحدد ما إذا كان يتم حذف النقاط القريبة في كل شكل هندسي. القيمة الافتراضية هي false"
+description: "خاصية DriverOptions. تحدد ما إذا كان يتم حذف النقاط القريبة في كل شكل. القيمة الافتراضية هي false"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/driveroptions/deletenearpoints/
@@ -16,7 +16,7 @@ public bool DeleteNearPoints { get; set; }
 
 ## ملاحظات
 
-هذا خيار فتح - لا يؤثر على الإنشاء.
+هذا خيار افتتاحي - لا يؤثر على الإنشاء.
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.Count"
+title: "GdbTableFile.عدد"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile property."
+description: "خاصية GdbTableFile."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/count/

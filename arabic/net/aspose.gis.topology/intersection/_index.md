@@ -1,7 +1,7 @@
 ---
-title: "فئة Intersection"
+title: "الفئة Intersection"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Topology.Intersection."
+description: "الفئة Aspose.Gis.Topology.Intersection."
 type: docs
 weight: 4970
 url: /ar/net/aspose.gis.topology/intersection/

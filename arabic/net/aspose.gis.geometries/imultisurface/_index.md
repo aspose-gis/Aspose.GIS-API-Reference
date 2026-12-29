@@ -1,14 +1,14 @@
 ---
 title: "الواجهة IMultiSurface"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "واجهة Aspose.Gis.Geometries.IMultiSurface. الـ IMultiPolygon هو IGeometryCollection أحادي البعد حيث تكون عناصره ISurfaces"
+description: "واجهة Aspose.Gis.Geometries.IMultiSurface. الـ IMultiPolygon هو IGeometryCollection أحادي البعد تكون عناصره ISurfaces"
 type: docs
 weight: 2860
 url: /ar/net/aspose.gis.geometries/imultisurface/
 ---
 ## IMultiSurface interface
 
-الـ [`IMultiPolygon`](../imultipolygon/) هو [`IGeometryCollection`](../igeometrycollection/) أحادي البعد حيث تكون عناصره [`ISurface`](../isurface/)s.
+الـ [`IMultiPolygon`](../imultipolygon/) هو [`IGeometryCollection`](../igeometrycollection/) أحادي البعد تكون عناصره [`ISurface`](../isurface/)s.
 
 ```csharp
 public interface IMultiSurface : IGeometryCollection
@@ -19,8 +19,8 @@ public interface IMultiSurface : IGeometryCollection
 | الاسم | الوصف |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | يحصل على نسخة قابلة للتحرير من هذه الهندسة. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضي. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحدد. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` الافتراضية. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | يحصل على نسخة تقريبية أو مكافئة غير منحنية لهذه الهندسة باستخدام `tolerance` المحددة. |
 
 ### انظر أيضًا
 

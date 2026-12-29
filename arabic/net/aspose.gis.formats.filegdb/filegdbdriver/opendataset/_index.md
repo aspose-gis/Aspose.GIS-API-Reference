@@ -16,22 +16,22 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار مجموعة البيانات. |
-| options | FileGdbOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى مجموعة البيانات. |
+| الخيارات | FileGdbOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة الطبقة من مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### انظر أيضًا
 
@@ -53,22 +53,22 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة الطبقة من مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### انظر أيضًا
 
@@ -91,22 +91,22 @@ public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| options | FileGdbOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| الخيارات | FileGdbOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة الطبقة من مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | المشغل لا يمكنه فتح مجموعات البيانات (انظر [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### انظر أيضًا
 

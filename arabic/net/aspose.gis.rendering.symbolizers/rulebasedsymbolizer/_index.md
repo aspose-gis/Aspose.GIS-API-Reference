@@ -1,14 +1,14 @@
 ---
-title: "الفئة RuleBasedSymbolizer"
+title: "فئة RuleBasedSymbolizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer فئة. يطبق مُرمّزاً على أشكال الميزات وفقاً لقواعد معرفة من قبل المستخدم"
+description: "فئة Aspose.Gis.Rendering.Symbolizers.RuleBasedSymbolizer. يطبق مُرمّزًا على هندسات المميزات وفقًا للقواعد التي يحددها المستخدم"
 type: docs
 weight: 4380
 url: /ar/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ---
 ## RuleBasedSymbolizer class
 
-يطبق الـ symbolizer على هندسات العناصر وفقًا لقواعد معرفة من قبل المستخدم.
+يطبق مُرمّزًا على أشكال المميزات وفقًا لقواعد معرفة من قبل المستخدم.
 
 ```csharp
 public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
@@ -33,8 +33,8 @@ public class RuleBasedSymbolizer : VectorSymbolizer, IReadOnlyList<Rule>
 | --- | --- |
 | [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add)(Rule) | يضيف قاعدة. |
 | [Add](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/#add_1)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | يضيف قاعدة جديدة [`Rule`](../rule/). |
-| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | يضيف مُرمّزاً سيُطبق على الميزات التي لا تتطابق مع أي قاعدة تصفية. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | يعيد مُعددًا يتنقل عبر القواعد. |
+| [AddElseRule](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/)(VectorSymbolizer) | يضيف مُرمّزًا سيُطبق على المميزات التي لا تتطابق مع أي قاعدة تصفية. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/)() | يعيد عدّادًا يتنقل عبر القواعد. |
 
 ### انظر أيضًا
 

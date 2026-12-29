@@ -1,7 +1,7 @@
 ---
 title: "Point.Dimension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Point. تحصل على البُعد الطوبولوجي لهذه الهندسة"
+description: "خاصية Point. تحصل على البعد الطوبولوجي لهذه الهندسة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/point/dimension/

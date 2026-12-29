@@ -1,14 +1,14 @@
 ---
 title: "Dataset.RemoveLayerAt"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Dataset. تزيل طبقة المتجهات في الفهرس المحدد"
+description: "طريقة Dataset. تزيل طبقة المتجه في الفهرس المحدد"
 type: docs
 weight: 160
 url: /ar/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
 
-يزيل الطبقة المتجهة في الفهرس المحدد.
+يزيل طبقة المتجه في الفهرس المحدد.
 
 ```csharp
 public virtual void RemoveLayerAt(int index)
@@ -16,9 +16,9 @@ public virtual void RemoveLayerAt(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | فهرس الطبقة |
+| الفهرس | Int32 | فهرس الطبقة |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

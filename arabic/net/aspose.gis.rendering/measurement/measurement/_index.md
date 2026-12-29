@@ -1,7 +1,7 @@
 ---
 title: "Measurement.Measurement"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ Measurement. يُنشئ نسخة جديدة"
+description: "منشئ Measurement. ينشئ نسخة جديدة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering/measurement/measurement/

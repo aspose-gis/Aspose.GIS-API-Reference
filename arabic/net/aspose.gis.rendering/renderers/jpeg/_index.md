@@ -1,14 +1,14 @@
 ---
 title: "Renderers.Jpeg"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Renderers. عارض يقوم بالعرض بصيغة JPEG."
+description: "خاصية Renderers. معالج يُعيد العرض إلى تنسيق JPEG"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.rendering/renderers/jpeg/
 ---
 ## Renderers.Jpeg property
 
-عارض يحول إلى صيغة JPEG.
+عارض يقوم بالتحويل إلى تنسيق JPEG.
 
 ```csharp
 public static JpegRenderer Jpeg { get; }

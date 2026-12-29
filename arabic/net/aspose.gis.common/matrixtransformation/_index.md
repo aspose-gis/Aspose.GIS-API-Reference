@@ -1,7 +1,7 @@
 ---
 title: "الفئة MatrixTransformation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.MatrixTransformation."
+description: "الفئة Aspose.Gis.Common.MatrixTransformation."
 type: docs
 weight: 1320
 url: /ar/net/aspose.gis.common/matrixtransformation/

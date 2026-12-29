@@ -1,7 +1,7 @@
 ---
 title: "الفئة SldImportOptions"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Sld.SldImportOptions. خيارات استيراد ملف Styled Layer Descriptor (Sld)"
+description: "الفئة Aspose.Gis.Rendering.Sld.SldImportOptions. خيارات استيراد ملف وصف الطبقة المصممة Sld"
 type: docs
 weight: 4240
 url: /ar/net/aspose.gis.rendering.sld/sldimportoptions/
@@ -24,7 +24,7 @@ public class SldImportOptions
 
 | الاسم | الوصف |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | يحدد ما إذا كان يُسمح لـ Aspose.GIS بتحميل المصادر من الإنترنت. إذا تم تعيينه إلى `false`، فإن المخططات ذات عناوين URI المطلقة التي لا تبدأ بـ 'file://' لن يتم تحميلها. القيمة الافتراضية هي `false`. |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | يحدد ما إذا كان يُسمح لـ Aspose.GIS بتحميل المصادر من الإنترنت. إذا تم تعيينه إلى `false`، لن يتم تحميل المخططات التي تحتوي على عناوين URI مطلقة لا تبدأ بـ 'file://'. القيمة الافتراضية هي `false`. |
 
 ### انظر أيضًا
 

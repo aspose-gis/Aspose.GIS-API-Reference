@@ -1,14 +1,14 @@
 ---
 title: "الفئة LayeredSymbolizer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer. مُرمّز يقوم بتصيير عدة مُرمّزين آخرين"
+description: "الفئة Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer. مُرمّز يقوم بعرض عدة مُرمّزين آخرين"
 type: docs
 weight: 4280
 url: /ar/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ---
 ## LayeredSymbolizer class
 
-مُرمّز يقوم بعرض عدة مُرمّزين آخرين.
+مُرمّز يقوم بعرض عدة مُرمّزات أخرى.
 
 ```csharp
 public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolizer>
@@ -27,14 +27,14 @@ public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolize
 | --- | --- |
 | [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | يحصل على عدد المُرمّزين. |
 | [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | يحصل على المُرمّز عند الفهرس المحدد. |
-| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | يحدد ترتيب التصيير. ByFeatures - يصور جميع المُرمّزين للميزة، ثم ينتقل إلى الميزة التالية. ByLayers - يصور جميع الميزات بالمُرمّز، ثم ينتقل إلى المُرمّز التالي. |
+| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | يحدد ترتيب العرض. ByFeatures - يعرض جميع المُرمّزين للميزة، ثم ينتقل إلى الميزة التالية. ByLayers - يعرض جميع الميزات بالمُرمّز، ثم ينتقل إلى المُرمّز التالي. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | يضيف المُرمّز المحدد. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | يرجع عدّادًا يتنقل عبر المجموعة. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | يعيد عدّادًا يتنقل عبر المجموعة. |
 
 ### انظر أيضًا
 

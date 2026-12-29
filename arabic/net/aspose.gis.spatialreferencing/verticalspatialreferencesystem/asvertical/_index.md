@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/asvert
 ---
 ## VerticalSpatialReferenceSystem.AsVertical property
 
-يعيد هذا SRS.
+يرجع هذا SRS.
 
 ```csharp
 public override VerticalSpatialReferenceSystem AsVertical { get; }

@@ -16,9 +16,9 @@ public WayLayerGenerator(WayOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| options | WayOptions | خيارات المولد. |
+| الخيارات | WayOptions | خيارات المولد. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

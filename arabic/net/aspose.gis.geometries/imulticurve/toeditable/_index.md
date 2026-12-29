@@ -1,7 +1,7 @@
 ---
 title: "IMultiCurve.ToEditable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة IMultiCurve. يحصل على نسخة قابلة للتحرير من هذا الشكل الهندسي"
+description: "طريقة IMultiCurve. تحصل على نسخة قابلة للتحرير من هذه الهندسة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/imulticurve/toeditable/
@@ -16,7 +16,7 @@ public MultiCurve ToEditable()
 
 ### قيمة الإرجاع
 
-نسخة قابلة للتحرير من هذا geometry.
+نسخة قابلة للتحرير من هذه الهندسة.
 
 ### انظر أيضًا
 

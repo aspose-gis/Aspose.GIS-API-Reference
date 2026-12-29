@@ -1,7 +1,7 @@
 ---
 title: "Ensure.InRangeInclusive"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Ensure طريقة."
+description: "طريقة Ensure."
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.common/ensure/inrangeinclusive/

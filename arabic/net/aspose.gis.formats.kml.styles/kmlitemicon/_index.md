@@ -24,9 +24,9 @@ public class KmlItemIcon
 
 | الاسم | الوصف |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | تحدد موقع المورد كعنوان URL. القيمة الافتراضية هي `null` تعني أن href غير موجود. |
-| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | تحدد الحالة الحالية لـ NetworkLink أو Folder. القيمة الافتراضية هي None. |
-| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | تحدد الحالة الإضافية لـ NetworkLink أو Folder. القيمة الافتراضية هي None. |
+| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | يحدد موقع المورد كعنوان URL. القيمة الافتراضية هي `null` تعني أن href غير موجود. |
+| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | يحدد الحالة الحالية لـ NetworkLink أو Folder. القيمة الافتراضية هي None. |
+| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | يحدد الحالة الإضافية لـ NetworkLink أو Folder. القيمة الافتراضية هي None. |
 
 ### انظر أيضًا
 

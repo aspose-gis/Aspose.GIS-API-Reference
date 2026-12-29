@@ -1,7 +1,7 @@
 ---
 title: "Chain.SegmentAt"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Chain طريقة."
+description: "طريقة Chain."
 type: docs
 weight: 110
 url: /ar/net/aspose.gis.topology/chain/segmentat/

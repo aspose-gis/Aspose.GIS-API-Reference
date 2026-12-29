@@ -1,7 +1,7 @@
 ---
 title: "Polygon.GetInteriorRing"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Polygon. تحصل على الحلقة الداخلية بحسب فهرسها"
+description: "طريقة Polygon. تحصل على الحلقة الداخلية بحسب فهرستها"
 type: docs
 weight: 130
 url: /ar/net/aspose.gis.geometries/polygon/getinteriorring/
@@ -16,13 +16,13 @@ public ILinearRing GetInteriorRing(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | الفهرس. |
+| الفهرس | Int32 | الفهرس. |
 
 ### قيمة الإرجاع
 
 الحلقة الداخلية.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

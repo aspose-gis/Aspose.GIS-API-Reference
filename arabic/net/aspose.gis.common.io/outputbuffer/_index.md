@@ -1,7 +1,7 @@
 ---
-title: "الفئة OutputBuffer"
+title: "فئة OutputBuffer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IO.OutputBuffer."
+description: "Aspose.Gis.Common.IO.OutputBuffer فئة."
 type: docs
 weight: 1270
 url: /ar/net/aspose.gis.common.io/outputbuffer/

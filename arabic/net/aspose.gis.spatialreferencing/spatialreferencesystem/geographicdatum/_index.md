@@ -1,24 +1,24 @@
 ---
 title: "SpatialReferenceSystem.GeographicDatum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية SpatialReferenceSystem. تُعيد datum الجغرافي لهذا الـ SRS"
+description: "خاصية SpatialReferenceSystem. يعيد البيانات الجغرافية لهذا SRS"
 type: docs
 weight: 100
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/
 ---
 ## SpatialReferenceSystem.GeographicDatum property
 
-يعيد المرجع الجغرافي لهذا الـ SRS.
+يرجع المرجع الجغرافي لهذا SRS.
 
 ```csharp
 public abstract GeographicDatum GeographicDatum { get; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | هذا الـ SRS لا يحتوي على datum جغرافي. [`HasGeographicDatum`](../hasgeographicdatum/) |
+| InvalidOperationException | هذا SRS لا يحتوي على البيانات الجغرافية. [`HasGeographicDatum`](../hasgeographicdatum/) |
 
 ### انظر أيضًا
 

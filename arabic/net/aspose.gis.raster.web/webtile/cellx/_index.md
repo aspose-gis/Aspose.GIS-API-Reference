@@ -1,14 +1,14 @@
 ---
 title: "WebTile.CellX"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية WebTile. عمود XColumn للقطعة"
+description: "خاصية WebTile. العمود X لبلاطة"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.raster.web/webtile/cellx/
 ---
 ## WebTile.CellX property
 
-عمود X-Column للقطعة.
+العمود X للبلطة.
 
 ```csharp
 public abstract int CellX { get; }

@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-يهيئ نسخة جديدة من الفئة [`GisException`](../).
+يُنشئ مثلاً جديدًا من الفئة [`GisException`](../).
 
 ```csharp
 public GisException()
@@ -24,7 +24,7 @@ public GisException()
 
 ## GisException(string) {#constructor_1}
 
-يهيئ نسخة جديدة من الفئة [`GisException`](../).
+يُنشئ مثلاً جديدًا من الفئة [`GisException`](../).
 
 ```csharp
 public GisException(string message)
@@ -32,7 +32,7 @@ public GisException(string message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| message | String | الرسالة التي تصف الخطأ. |
+| رسالة | String | الرسالة التي تصف الخطأ. |
 
 ### انظر أيضًا
 
@@ -44,7 +44,7 @@ public GisException(string message)
 
 ## GisException(string, Exception) {#constructor_2}
 
-يهيئ نسخة جديدة من الفئة [`GisException`](../).
+يُنشئ مثلاً جديدًا من الفئة [`GisException`](../).
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -52,8 +52,8 @@ public GisException(string message, Exception inner)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| message | String | الرسالة التي تصف الخطأ. |
-| inner | Exception | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| رسالة | String | الرسالة التي تصف الخطأ. |
+| داخلي | استثناء | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### انظر أيضًا
 

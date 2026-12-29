@@ -1,7 +1,7 @@
 ---
-title: "الفئة Region"
+title: "فئة Region"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Region الفئة."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Region."
 type: docs
 weight: 680
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/region/

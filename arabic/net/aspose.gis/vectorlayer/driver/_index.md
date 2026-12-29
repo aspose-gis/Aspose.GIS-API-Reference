@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis/vectorlayer/driver/
 ---
 ## VectorLayer.Driver property
 
-يحصل على `Driver` الذي أنشأ هذه الطبقة.
+يحصل على الـ `Driver` الذي أنشأ هذه الطبقة.
 
 ```csharp
 public abstract Driver Driver { get; }

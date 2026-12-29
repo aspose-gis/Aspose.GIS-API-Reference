@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/
 ---
 ## KmlListStyle.BackgroundColor property
 
-تحدد لون الخلفية للعنصر الرسومي. القيمة الافتراضية هي White.
+تحدد لون الخلفية للعنصر الرسومي. القيمة الافتراضية أبيض.
 
 ```csharp
 public Color BackgroundColor { get; set; }

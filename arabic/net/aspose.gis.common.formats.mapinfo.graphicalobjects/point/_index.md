@@ -1,7 +1,7 @@
 ---
-title: "الفئة Point"
+title: "فئة Point"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Point الفئة."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.GraphicalObjects.Point."
 type: docs
 weight: 640
 url: /ar/net/aspose.gis.common.formats.mapinfo.graphicalobjects/point/

@@ -1,7 +1,7 @@
 ---
-title: "تعداد GdbTableVersion"
+title: "التعداد GdbTableVersion"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "تعداد Aspose.Gis.Common.Formats.GdbTable.GdbTableVersion."
+description: "Aspose.Gis.Common.Formats.GdbTable.GdbTableVersion تعداد."
 type: docs
 weight: 510
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtableversion/

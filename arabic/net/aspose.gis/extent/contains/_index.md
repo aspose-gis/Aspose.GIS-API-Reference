@@ -1,7 +1,7 @@
 ---
 title: "Extent.Contains"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Extent. تحدد ما إذا كان هذا الامتداد يحتوي على إحداثي محدد بالوسائط"
+description: "طريقة Extent. تحدد ما إذا كان هذا Extent يحتوي على إحداثي معرف بالمعطيات"
 type: docs
 weight: 120
 url: /ar/net/aspose.gis/extent/contains/
@@ -49,18 +49,18 @@ public bool Contains(Extent extent)
 
 ### قيمة الإرجاع
 
-قيمة تشير إلى ما إذا كان هذا الامتداد يحتوي على الوسيط.
+قيمة تشير إلى ما إذا كان هذا Extent يحتوي على الوسيط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليس `null` ولا متساويين. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليسا `null` ولا يساويان بعضهما البعض. |
 
 ## ملاحظات
 
-الإحداثيات الموجودة على حدود هذا [`Extent`](../) تُعتبر محتواة في هذا [`Extent`](../). لهذا السبب، تُعتبر الامتدادات المتساوية محتواة في بعضها البعض.
+الإحداثيات الموجودة على حدود هذا [`Extent`](../) تُعتبر محتواة في هذا [`Extent`](../). لهذا السبب، تُعتبر النطاقات المتساوية محتواة بعضها البعض.
 
 ### انظر أيضًا
 
@@ -84,14 +84,14 @@ public bool Contains(IGeometry geometry)
 
 ### قيمة الإرجاع
 
-قيمة تشير إلى ما إذا كان هذا الامتداد يحتوي على الوسيط.
+قيمة تشير إلى ما إذا كان هذا Extent يحتوي على الوسيط.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليس `null` ولا متساويين. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) لهذا النطاق والوسيط كلاهما ليسا `null` ولا يساويان بعضهما البعض. |
 
 ## ملاحظات
 

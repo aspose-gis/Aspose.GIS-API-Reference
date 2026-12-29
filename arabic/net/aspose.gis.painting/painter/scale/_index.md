@@ -1,7 +1,7 @@
 ---
 title: "Painter.Scale"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Painter طريقة."
+description: "طريقة Painter."
 type: docs
 weight: 210
 url: /ar/net/aspose.gis.painting/painter/scale/

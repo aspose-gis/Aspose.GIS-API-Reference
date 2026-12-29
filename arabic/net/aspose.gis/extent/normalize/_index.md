@@ -1,14 +1,14 @@
 ---
 title: "Extent.Normalize"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Extent. يبدل XMin مع XMax إذا كان Width سالبًا و YMin مع YMax إذا كان Height سالبًا"
+description: "طريقة Extent. تبدل XMin مع XMax إذا كان العرض سالبًا وتبدل YMin مع YMax إذا كان الارتفاع سالبًا."
 type: docs
 weight: 200
 url: /ar/net/aspose.gis/extent/normalize/
 ---
 ## Extent.Normalize method
 
-يبدل [`XMin`](../xmin/) مع [`XMax`](../xmax/) إذا كان [`Width`](../width/) سالبًا و [`YMin`](../ymin/) مع [`YMax`](../ymax/) إذا كان [`Height`](../height/) سالبًا.
+تبدل [`XMin`](../xmin/) مع [`XMax`](../xmax/) إذا كان [`Width`](../width/) سالبًا و[`YMin`](../ymin/) مع [`YMax`](../ymax/) إذا كان [`Height`](../height/) سالبًا.
 
 ```csharp
 public void Normalize()

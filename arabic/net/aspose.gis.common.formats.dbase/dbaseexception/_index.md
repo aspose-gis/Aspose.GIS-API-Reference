@@ -1,7 +1,7 @@
 ---
-title: "فئة DBaseException"
+title: "الفئة DBaseException"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Common.Formats.DBase.DBaseException فئة."
+description: "الفئة Aspose.Gis.Common.Formats.DBase.DBaseException."
 type: docs
 weight: 270
 url: /ar/net/aspose.gis.common.formats.dbase/dbaseexception/

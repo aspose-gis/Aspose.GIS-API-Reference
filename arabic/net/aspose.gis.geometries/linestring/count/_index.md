@@ -1,14 +1,14 @@
 ---
 title: "LineString.Count"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LineString. تحصل على عدد النقاط في LineString"
+description: "خاصية LineString. تُعيد عدد النقاط في LineString"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.geometries/linestring/count/
 ---
 ## LineString.Count property
 
-تحصل على عدد النقاط في [`LineString`](../).
+تُعيد عدد النقاط في [`LineString`](../).
 
 ```csharp
 public int Count { get; }

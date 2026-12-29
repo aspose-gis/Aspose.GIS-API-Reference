@@ -1,7 +1,7 @@
 ---
 title: "الفئة SystemDrawingPaintEngine"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Painting.SystemDrawingPaintEngine الفئة."
+description: "فئة Aspose.Gis.Painting.SystemDrawingPaintEngine."
 type: docs
 weight: 3670
 url: /ar/net/aspose.gis.painting/systemdrawingpaintengine/

@@ -1,7 +1,7 @@
 ---
 title: "GeometryOperations.MakeVoronoiGraph"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeometryOperations. بناء مخطط فوروينوي لمجموعة من نقاط المواقع"
+description: "طريقة GeometryOperations. بناء مخطط فورونوي لمجموعة نقاط المواقع"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.geotools/geometryoperations/makevoronoigraph/
@@ -20,7 +20,7 @@ public static List<LineString> MakeVoronoiGraph(IEnumerable<IPoint> sites)
 
 ### قيمة الإرجاع
 
-مجموعة من الحواف في مخطط فوروينوي
+مجموعة من الحواف في مخطط فورونوي
 
 ### انظر أيضًا
 

@@ -1,14 +1,14 @@
 ---
 title: "GeographicSpatialReferenceSystem.HasPrimeMeridian"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GeographicSpatialReferenceSystem خاصية. يرجع true لأن SRS الجغرافي دائمًا ما يحتوي على خط الزوال الرئيسي"
+description: "خاصية GeographicSpatialReferenceSystem. تُرجع true لأن SRS الجغرافي دائمًا ما يحتوي على خط الزوال الأصلي"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/hasprimemeridian/
 ---
 ## GeographicSpatialReferenceSystem.HasPrimeMeridian property
 
-يرجع `true`، لأن نظام الإحداثيات الجغرافي دائمًا ما يكون له خط الزوال الرئيسي.
+يعيد `true`، لأن نظام الإحداثيات الجغرافي دائمًا ما يحتوي على خط الزوال الأصلي.
 
 ```csharp
 public bool HasPrimeMeridian { get; }

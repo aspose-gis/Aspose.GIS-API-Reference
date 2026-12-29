@@ -1,7 +1,7 @@
 ---
 title: "Rectangle.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Rectangle."
+description: "Rectangle طريقة."
 type: docs
 weight: 140
 url: /ar/net/aspose.gis.common/rectangle/gethashcode/

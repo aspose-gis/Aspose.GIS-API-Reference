@@ -1,14 +1,14 @@
 ---
 title: "KmlIconStyle.Resource"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية KmlIconStyle. تحدد موقع المورد. القيمة الافتراضية هي null تعني أن الأيقونة مفقودة"
+description: "KmlIconStyle property. يحدد موقع المورد. القيمة الافتراضية هي null تعني أن الأيقونة مفقودة"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.kml.styles/kmliconstyle/resource/
 ---
 ## KmlIconStyle.Resource property
 
-تحدد موقع المورد. القيمة الافتراضية هي `null` تعني أن Icon مفقود.
+يحدد موقع المورد. القيمة الافتراضية هي `null` تعني أن الأيقونة مفقودة.
 
 ```csharp
 public KmlIconResource Resource { get; set; }

@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.UseAttributesIndex"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorLayer. يحمل فهرس السمات لتسريع التصفية حسب قيمة السمات في طرق الفلترة مثل WhereGreater. إذا لم يكن الفهرس موجودًا ينشئه أولاً. استخدم forceRebuild لإجبار إعادة إنشاء الفهرس"
+description: "طريقة VectorLayer. تقوم بتحميل فهرس السمات لتسريع التصفية حسب قيمة السمات في طرق الفلترة مثل WhereGreater. إذا لم يكن الفهرس موجودًا يتم إنشاؤه أولاً. استخدم forceRebuild لإجبار إعادة إنشاء الفهرس"
 type: docs
 weight: 200
 url: /ar/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-يحمل فهرس السمات لتسريع التصفية حسب قيمة السمات في طرق الفلترة مثل [`WhereGreater`](../../featuressequence/wheregreater/). إذا لم يكن الفهرس موجودًا ينشئه أولاً. استخدم *forceRebuild* لإجبار إعادة إنشاء الفهرس.
+يقوم بتحميل فهرس السمات لتسريع التصفية حسب قيمة السمات في طرق الفلترة مثل [`WhereGreater`](../../featuressequence/wheregreater/). إذا لم يكن الفهرس موجودًا يتم إنشاؤه أولاً. استخدم *forceRebuild* لإجبار إعادة إنشاء الفهرس.
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
@@ -20,14 +20,14 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 | attributeName | String | اسم السمة التي سيُبنى عليها الفهرس. |
 | forceRebuild | Boolean | ما إذا كان يجب إعادة إنشاء الفهرس حتى لو كان موجودًا بالفعل. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في الطبقة. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| InvalidOperationException | الفهرس للصفة المحددة محمّل بالفعل لهذه الطبقة. |
+| InvalidOperationException | الفهرس للصفة المحددة محمَّل بالفعل لهذه الطبقة. |
 | [GisException](../../gisexception/) | الملف موجود وليس ملف فهرس سمات تم إنشاؤه بواسطة Aspose.GIS. |
 
 ### انظر أيضًا
@@ -40,7 +40,7 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-يحمل فهرس السمات لتسريع التصفية حسب قيمة السمات في طرق الفلترة مثل [`WhereGreater`](../../featuressequence/wheregreater/). إذا لم يكن الفهرس موجودًا ينشئه أولاً. استخدم *forceRebuild* لإجبار إعادة إنشاء الفهرس.
+يقوم بتحميل فهرس السمات لتسريع التصفية حسب قيمة السمات في طرق الفلترة مثل [`WhereGreater`](../../featuressequence/wheregreater/). إذا لم يكن الفهرس موجودًا يتم إنشاؤه أولاً. استخدم *forceRebuild* لإجبار إعادة إنشاء الفهرس.
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
@@ -53,14 +53,14 @@ public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeN
 | attributeName | String | اسم السمة التي سيُبنى عليها الفهرس. |
 | forceRebuild | Boolean | ما إذا كان يجب إعادة إنشاء الفهرس حتى لو كان موجودًا بالفعل. |
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
 | ArgumentException | السمة بهذا الاسم غير موجودة في الطبقة. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| InvalidOperationException | الفهرس للصفة المحددة محمّل بالفعل لهذه الطبقة. |
+| InvalidOperationException | الفهرس للصفة المحددة محمَّل بالفعل لهذه الطبقة. |
 | [GisException](../../gisexception/) | الملف موجود وليس ملف فهرس سمات تم إنشاؤه بواسطة Aspose.GIS. |
 
 ### انظر أيضًا

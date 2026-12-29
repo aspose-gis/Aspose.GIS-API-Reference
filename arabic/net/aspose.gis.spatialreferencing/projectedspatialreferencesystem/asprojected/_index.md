@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.AsProjected"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية ProjectedSpatialReferenceSystem. إرجاع هذا"
+description: "ProjectedSpatialReferenceSystem property. إرجاع هذا"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/
 ---
 ## ProjectedSpatialReferenceSystem.AsProjected property
 
-إرجاع هذا.
+أرجع هذا.
 
 ```csharp
 public ProjectedSpatialReferenceSystem AsProjected { get; }

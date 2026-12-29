@@ -1,7 +1,7 @@
 ---
 title: "Brush.GetHashCode"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Brush الطريقة."
+description: "طريقة Brush."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.common.formats.mapinfo.styling/brush/gethashcode/

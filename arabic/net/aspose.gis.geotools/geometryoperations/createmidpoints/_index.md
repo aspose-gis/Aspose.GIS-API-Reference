@@ -1,14 +1,14 @@
 ---
 title: "GeometryOperations.CreateMidpoints"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeometryOperations. إنشاء نقاط وسطى بإضافة نقطة جديدة في الوسط لكل مقطع"
+description: "طريقة GeometryOperations. إنشاء نقاط وسطى بإضافة نقطة جديدة في الوسط لكل قطعة"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-إنشاء نقاط وسطية بإضافة نقطة جديدة في الوسط لكل مقطع.
+إنشاء نقاط وسطى بإضافة نقطة جديدة في الوسط لكل قطعة.
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
@@ -16,7 +16,7 @@ public static IGeometry CreateMidpoints(IGeometry geometry)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| هندسة | IGeometry | هندسة للمعالجة. |
+| هندسة | IGeometry | الهندسة للمعالجة. |
 
 ### قيمة الإرجاع
 

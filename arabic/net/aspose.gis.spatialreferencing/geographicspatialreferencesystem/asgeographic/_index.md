@@ -1,14 +1,14 @@
 ---
 title: "GeographicSpatialReferenceSystem.AsGeographic"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GeographicSpatialReferenceSystem خاصية. يرجع هذا"
+description: "خاصية GeographicSpatialReferenceSystem. تُرجع هذا"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/
 ---
 ## GeographicSpatialReferenceSystem.AsGeographic property
 
-يرجع هذا.
+يعيد هذا.
 
 ```csharp
 public GeographicSpatialReferenceSystem AsGeographic { get; }

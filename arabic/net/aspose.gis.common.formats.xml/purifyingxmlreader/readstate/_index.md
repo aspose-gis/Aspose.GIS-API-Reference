@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.ReadState"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PurifyingXmlReader."
+description: "PurifyingXmlReader خاصية."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/readstate/

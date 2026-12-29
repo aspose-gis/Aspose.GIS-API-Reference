@@ -1,7 +1,7 @@
 ---
-title: "فئة BezierCurve"
+title: "الفئة BezierCurve"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.BezierCurve."
+description: "الفئة Aspose.Gis.Common.BezierCurve."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common/beziercurve/

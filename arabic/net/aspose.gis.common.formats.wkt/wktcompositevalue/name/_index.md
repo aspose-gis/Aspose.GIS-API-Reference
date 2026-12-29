@@ -1,7 +1,7 @@
 ---
 title: "WktCompositeValue.Name"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "WktCompositeValue خاصية."
+description: "خاصية WktCompositeValue."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.common.formats.wkt/wktcompositevalue/name/

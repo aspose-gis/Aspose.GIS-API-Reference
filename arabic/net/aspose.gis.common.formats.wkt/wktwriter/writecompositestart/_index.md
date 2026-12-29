@@ -1,7 +1,7 @@
 ---
 title: "WktWriter.WriteCompositeStart"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة WktWriter."
+description: "WktWriter طريقة."
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.common.formats.wkt/wktwriter/writecompositestart/

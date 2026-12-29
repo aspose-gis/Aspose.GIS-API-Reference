@@ -16,7 +16,7 @@ public ILinearRing GetInteriorRing(int index)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| فهرس | Int32 | الفهرس. |
+| الفهرس | Int32 | الفهرس. |
 
 ### قيمة الإرجاع
 

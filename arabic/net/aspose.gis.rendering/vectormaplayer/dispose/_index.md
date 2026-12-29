@@ -1,14 +1,14 @@
 ---
 title: "VectorMapLayer.Dispose"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة VectorMapLayer. تُحرّر الموارد"
+description: "طريقة VectorMapLayer. تتخلص من الموارد"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.rendering/vectormaplayer/dispose/
 ---
 ## VectorMapLayer.Dispose method
 
-يقوم بتحرير الموارد.
+يفرغ الموارد.
 
 ```csharp
 public override void Dispose()

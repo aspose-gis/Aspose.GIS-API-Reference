@@ -1,14 +1,14 @@
 ---
 title: "الفئة RasterBand"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Raster.RasterBand. يحتوي على بيانات حول شريط Band"
+description: "الفئة Aspose.Gis.Raster.RasterBand. تحتوي على بيانات حول raster Band"
 type: docs
 weight: 3800
 url: /ar/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
 
-يحتوي على بيانات حول نطاق Band.
+يحتوي على بيانات حول نطاق الراستر.
 
 ```csharp
 public class RasterBand : IRasterBand
@@ -18,7 +18,7 @@ public class RasterBand : IRasterBand
 
 | الاسم | الوصف |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | أنشئ مثلاً من `RasterBand`. |
+| [RasterBand](rasterband/)(BandTypes) | إنشاء نسخة من `RasterBand`. |
 
 ## الخصائص
 

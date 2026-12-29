@@ -1,7 +1,7 @@
 ---
 title: "الفئة IdSequence"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Common.IdSequence."
+description: "الفئة Aspose.Gis.Common.IdSequence."
 type: docs
 weight: 1300
 url: /ar/net/aspose.gis.common/idsequence/

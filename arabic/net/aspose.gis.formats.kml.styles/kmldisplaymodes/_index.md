@@ -1,7 +1,7 @@
 ---
-title: "Enum KmlDisplayModes"
+title: "التعداد KmlDisplayModes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum. يتحكم فيما إذا كان العنصر معروضًا أم مخفيًا"
+description: "التعداد Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes. يتحكم فيما إذا كان العنصر معروضاً أم مخفياً"
 type: docs
 weight: 2100
 url: /ar/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
@@ -18,7 +18,7 @@ public enum KmlDisplayModes
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Show | `0` | يحدد إظهار العنصر (المعروف باسم 'default' في مواصفة kml). |
+| Show | `0` | يحدد إظهار العنصر (المعروف باسم 'default' في مواصفات kml). |
 | Hide | `1` | يحدد إخفاء العنصر. |
 
 ### انظر أيضًا

@@ -1,7 +1,7 @@
 ---
 title: "Curve.Dimension"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Curve. يحصل على البُعد الطوبولوجي لهذا الشكل الهندسي"
+description: "Curve property. Gets the topological dimension of this Geometry"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.geometries/curve/dimension/

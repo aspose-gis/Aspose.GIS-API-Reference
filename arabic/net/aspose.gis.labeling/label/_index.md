@@ -1,5 +1,5 @@
 ---
-title: "فئة Label"
+title: "الفئة Label"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "Aspose.Gis.Labeling.Label فئة."
 type: docs

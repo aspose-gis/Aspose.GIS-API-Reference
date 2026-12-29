@@ -1,14 +1,14 @@
 ---
 title: "VerticalSpatialReferenceSystem.VerticalDatum"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية VerticalSpatialReferenceSystem. الـ datum المستخدم في هذا SRS"
+description: "خاصية VerticalSpatialReferenceSystem. الـ Datum المستخدم في هذا SRS."
 type: docs
 weight: 80
 url: /ar/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticaldatum/
 ---
 ## VerticalSpatialReferenceSystem.VerticalDatum property
 
-المرجع الجيوديسي المستخدم في هذا SRS.
+Datum المستخدم في هذا SRS.
 
 ```csharp
 public VerticalDatum VerticalDatum { get; }

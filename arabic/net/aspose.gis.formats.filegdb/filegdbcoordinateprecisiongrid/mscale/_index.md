@@ -1,24 +1,24 @@
 ---
 title: "FileGdbCoordinatePrecisionGrid.MScale"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FileGdbCoordinatePrecisionGrid. تحصل على مقياس إحداثية M أو تعينه. إذا تم تعيينها إلى null تُستخدم القيمة الافتراضية"
+description: "FileGdbCoordinatePrecisionGrid خاصية. يحصل أو يضبط مقياس إحداثيات M. إذا تم تعيينه إلى null يتم استخدام القيمة الافتراضية"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-يحصل أو يضبط مقياس إحداثية M. إذا تم تعيينه إلى `null` تُستخدم القيمة الافتراضية.
+يحصل أو يعيّن مقياس إحداثية M. إذا تم تعيينه إلى `null` يتم استخدام القيمة الافتراضية.
 
 ```csharp
 public double? MScale { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentOutOfRangeException | المعامل ليس موجبًا. |
+| ArgumentOutOfRangeException | المعامل ليس إيجابياً. |
 
 ## ملاحظات
 

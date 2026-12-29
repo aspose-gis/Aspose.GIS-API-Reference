@@ -1,7 +1,7 @@
 ---
-title: "GdbTableFile.Open"
+title: "GdbTableFile.فتح"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "GdbTableFile method."
+description: "طريقة GdbTableFile."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common.formats.gdbtable/gdbtablefile/open/

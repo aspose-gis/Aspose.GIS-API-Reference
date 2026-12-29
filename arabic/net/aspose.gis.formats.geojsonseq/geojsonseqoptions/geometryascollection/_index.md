@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.geojsonseq/geojsonseqoptions/geometryascollectio
 ---
 ## GeoJsonSeqOptions.GeometryAsCollection property
 
-التحكم في تحويل الأشكال الهندسية: نعم - تغليف الأشكال بـ نوع GeometryCollection
+يتحكم في ترجمة الأشكال الهندسية: نعم - تغليف الأشكال بنوع GeometryCollection
 
 ```csharp
 public bool GeometryAsCollection { get; set; }

@@ -1,14 +1,14 @@
 ---
 title: "Axis.IsOtherAxis"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Axis. يكتشف ما إذا كان اتجاه هذا المحور هو آخر"
+description: "خاصية المحور. يكتشف ما إذا كان اتجاه هذا المحور آخر"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.spatialreferencing/axis/isotheraxis/
 ---
 ## Axis.IsOtherAxis property
 
-يكشف إذا كان اتجاه هذا المحور آخر.
+يكشف ما إذا كان اتجاه هذا المحور آخر.
 
 ```csharp
 public bool IsOtherAxis { get; }

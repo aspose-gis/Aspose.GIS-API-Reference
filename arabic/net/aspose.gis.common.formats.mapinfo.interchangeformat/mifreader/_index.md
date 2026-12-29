@@ -1,7 +1,7 @@
 ---
-title: "الفئة MifReader"
+title: "فئة MifReader"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MifReader."
+description: "فئة Aspose.Gis.Common.Formats.MapInfo.InterchangeFormat.MifReader."
 type: docs
 weight: 750
 url: /ar/net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreader/

@@ -1,5 +1,5 @@
 ---
-title: "فئة ReferenceEqualityComparerT"
+title: "الفئة ReferenceEqualityComparerT"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "فئة Aspose.Gis.Common.ReferenceEqualityComparer1T."
 type: docs

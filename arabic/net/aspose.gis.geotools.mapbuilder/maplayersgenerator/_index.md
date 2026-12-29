@@ -1,7 +1,7 @@
 ---
-title: "الفئة MapLayersGenerator"
+title: "فئة MapLayersGenerator"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator فئة. مولد طبقات الخريطة"
+description: "فئة Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator. مولد طبقات الخريطة"
 type: docs
 weight: 2580
 url: /ar/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/

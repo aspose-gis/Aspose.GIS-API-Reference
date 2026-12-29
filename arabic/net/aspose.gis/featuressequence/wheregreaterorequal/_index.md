@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.WhereGreaterOrEqual"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تختار العناصر ذات قيمة السمة أكبر أو مساوية للقيمة المقدمة"
+description: "طريقة FeaturesSequence. تختار الميزات ذات قيمة السمة أكبر أو مساوية للقيمة المقدمة"
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/featuressequence/wheregreaterorequal/
 ---
 ## FeaturesSequence.WhereGreaterOrEqual&lt;T&gt; method
 
-يختار المعالم التي تكون قيمة الخاصية فيها أكبر أو مساوية للقيمة المقدمة.
+يختار الميزات التي قيمة سمةها أكبر أو تساوي القيمة المقدمة.
 
 ```csharp
 public virtual FeaturesSequence WhereGreaterOrEqual<T>(string attributeName, T value)
@@ -16,19 +16,19 @@ public virtual FeaturesSequence WhereGreaterOrEqual<T>(string attributeName, T v
 
 | معامل | الوصف |
 | --- | --- |
-| T | نوع القيمة للمقارنة ضدها. |
-| attributeName | السمة المراد التصفية بناءً عليها. |
-| القيمة | القيمة للمقارنة ضدها. |
+| T | نوع القيمة للمقارنة معها. |
+| attributeName | السمة للترشيح بناءً عليها. |
+| القيمة | القيمة للمقارنة معها. |
 
 ### قيمة الإرجاع
 
-العناصر ذات قيمة السمة أكبر أو مساوية للقيمة المقدمة.
+الميزات ذات قيمة السمة أكبر أو مساوية للقيمة المقدمة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الكائنات هذا. |
+| ArgumentException | لا توجد سمة بهذا الاسم في تسلسل الـ features هذا. |
 
 ### انظر أيضًا
 

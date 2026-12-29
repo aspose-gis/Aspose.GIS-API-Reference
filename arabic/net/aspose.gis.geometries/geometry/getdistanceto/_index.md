@@ -1,14 +1,14 @@
 ---
 title: "Geometry.GetDistanceTo"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Geometry. تحسب الحد الأدنى للمسافة بين هذا الشكل الهندسي وشكل هندسي محدد"
+description: "طريقة Geometry. تحسب الحد الأدنى للمسافة بين هذا الـ Geometry وشكل هندسي محدد"
 type: docs
 weight: 240
 url: /ar/net/aspose.gis.geometries/geometry/getdistanceto/
 ---
 ## Geometry.GetDistanceTo method
 
-يحسب الحد الأدنى للمسافة بين هذه الهندسة وهندسة محددة.
+يحسب الحد الأدنى للمسافة بين هذه الهندسة والهندسة المحددة.
 
 ```csharp
 public double GetDistanceTo(IGeometry other)
@@ -20,14 +20,14 @@ public double GetDistanceTo(IGeometry other)
 
 ### قيمة الإرجاع
 
-إذا لم يكن كلا الشكلين الهندسيين [`IsEmpty`](../isempty/) - تكون المسافة بين أقرب نقطتين من الشكلين. إذا كان أحد الشكلين على الأقل فارغًا يتم إرجاع -1.
+إذا لم يكن كلا الـ Geometry غير [`IsEmpty`](../isempty/) - تكون المسافة بين أقرب نقطتين من الـ Geometry. إذا كان أحد الـ Geometry فارغًا يتم إرجاع -1.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
 | ArgumentNullException | الوسيط هو `null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للهندسات غير متكافئة. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الهندسات إلى نفس نظام الإسناد المكاني. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) للأشكال غير متكافئ. يمكنك استخدام [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) لتحويل الأشكال إلى نفس نظام الإسناد المكاني. |
 
 ### انظر أيضًا
 

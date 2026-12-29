@@ -22,7 +22,7 @@ public override Dataset OpenDataset(IDbConnection connection)
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.GetExtent"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FeaturesSequence. تحصل على امتداد مكاني لهذه الطبقة"
+description: "طريقة FeaturesSequence. يحصل على الامتداد المكاني لهذه الطبقة."
 type: docs
 weight: 40
 url: /ar/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-يسترجع النطاق المكاني لهذه الطبقة.
+يحصل على الامتداد المكاني لهذه الطبقة.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -18,7 +18,7 @@ public virtual Extent GetExtent()
 
 امتداد مكاني لهذه الطبقة.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |

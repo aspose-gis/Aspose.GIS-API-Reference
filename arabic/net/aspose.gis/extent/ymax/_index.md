@@ -1,7 +1,7 @@
 ---
 title: "Extent.YMax"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية Extent. القيمة القصوى لإحداثي Y"
+description: "خاصية Extent. أقصى قيمة لإحداثي Y."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis/extent/ymax/

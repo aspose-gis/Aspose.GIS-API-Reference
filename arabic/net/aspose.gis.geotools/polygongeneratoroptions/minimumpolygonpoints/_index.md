@@ -1,7 +1,7 @@
 ---
 title: "PolygonGeneratorOptions.MinimumPolygonPoints"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PolygonGeneratorOptions. الحد الأدنى لطول المضلع المُولد"
+description: "PolygonGeneratorOptions خاصية. الحد الأدنى لطول المضلع المُولد"
 type: docs
 weight: 40
 url: /ar/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/

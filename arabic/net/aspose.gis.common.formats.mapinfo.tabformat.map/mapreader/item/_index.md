@@ -1,5 +1,5 @@
 ---
-title: "MapReader.Item"
+title: "MapReader.عنصر"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
 description: "خاصية MapReader."
 type: docs

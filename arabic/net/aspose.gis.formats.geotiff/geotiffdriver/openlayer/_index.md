@@ -1,7 +1,7 @@
 ---
 title: "GeoTiffDriver.OpenLayer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeoTiffDriver. يفتح الطبقة للقراءة"
+description: "GeoTiffDriver طريقة. يفتح الطبقة للقراءة"
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.formats.geotiff/geotiffdriver/openlayer/
@@ -16,21 +16,21 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | RasterDriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | RasterDriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثيل لـ [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+مثال من [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
-| NotSupportedException | السائق لا يمكنه فتح طبقات الراستر (انظر [`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | المشغل لا يمكنه فتح طبقات الراستر (انظر [`CanOpenLayers`](../canopenlayers/)). |
 
 ### انظر أيضًا
 
@@ -53,12 +53,12 @@ public RasterLayer OpenLayer(string path, GeoTiffOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | المسار إلى الملف. |
-| options | GeoTiffOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى الملف. |
+| الخيارات | GeoTiffOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثيل لـ [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+مثال من [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### انظر أيضًا
 
@@ -80,12 +80,12 @@ public RasterLayer OpenLayer(AbstractPath path, GeoTiffOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | المسار إلى الملف. |
-| options | GeoTiffOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى الملف. |
+| الخيارات | GeoTiffOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
-مثيل لـ [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+مثال من [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### انظر أيضًا
 

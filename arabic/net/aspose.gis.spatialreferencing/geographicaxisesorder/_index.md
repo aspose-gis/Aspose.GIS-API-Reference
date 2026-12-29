@@ -1,14 +1,14 @@
 ---
-title: "تعداد GeographicAxisesOrder"
+title: "التعداد GeographicAxisesOrder"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "التعداد Aspose.Gis.SpatialReferencing.GeographicAxisesOrder. يمثل ترتيب المحاور في SRS الجغرافي."
+description: "التعداد Aspose.Gis.SpatialReferencing.GeographicAxisesOrder. يمثل ترتيب المحاور في SRS الجغرافي"
 type: docs
 weight: 4560
 url: /ar/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
 
-يمثل ترتيب المحاور في نظام الإحداثيات المرجعية الجغرافية.
+يمثل ترتيب المحاور في نظام الإحداثيات المرجعي الجغرافي.
 
 ```csharp
 public enum GeographicAxisesOrder

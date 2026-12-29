@@ -1,14 +1,14 @@
 ---
 title: "Unit.Apply"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة Unit. تحويل الوسيط إلى الوحدة الموصوفة بواسطة هذه النسخة"
+description: "طريقة Unit. تُحوّل الوسيط إلى الوحدة التي يصفها هذا المثيل"
 type: docs
 weight: 60
 url: /ar/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-يقوم بتحويل الوسيط إلى الوحدة التي يصفها هذا الكائن.
+يقوم بتحويل الوسيط إلى الوحدة، كما هو موصوف في هذه الحالة.
 
 ```csharp
 public double Apply(double value)

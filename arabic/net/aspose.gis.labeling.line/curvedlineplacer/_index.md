@@ -1,7 +1,7 @@
 ---
 title: "الفئة CurvedLinePlacer"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Aspose.Gis.Labeling.Line.CurvedLinePlacer فئة."
+description: "الفئة Aspose.Gis.Labeling.Line.CurvedLinePlacer."
 type: docs
 weight: 3290
 url: /ar/net/aspose.gis.labeling.line/curvedlineplacer/

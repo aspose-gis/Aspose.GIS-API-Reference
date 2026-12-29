@@ -1,14 +1,14 @@
 ---
 title: "MultiBandColor.MultiBandColor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "منشئ MultiBandColor. يهيئ مثيلًا جديدًا من الفئة MultiBandColor"
+description: "منشئ MultiBandColor. يهيئ نسخة جديدة من فئة MultiBandColor"
 type: docs
 weight: 10
 url: /ar/net/aspose.gis.rendering.colorizers/multibandcolor/multibandcolor/
 ---
 ## MultiBandColor constructor
 
-يهيئ مثيلًا جديدًا من الفئة [`MultiBandColor`](../).
+يقوم بتهيئة نسخة جديدة من الفئة [`MultiBandColor`](../).
 
 ```csharp
 public MultiBandColor()

@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.CreateGeocentric"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة SpatialReferenceSystem. إنشاء SRS مركزي من معلمات مخصصة"
+description: "طريقة SpatialReferenceSystem. إنشاء SRS جيوسنترية من معلمات مخصصة"
 type: docs
 weight: 350
 url: /ar/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentric/
 ---
 ## SpatialReferenceSystem.CreateGeocentric method
 
-إنشاء نظام إسناد جغرافي مركزي من معلمات مخصصة.
+إنشاء SRS جيوسنترية من معلمات مخصصة.
 
 ```csharp
 public static GeocentricSpatialReferenceSystem CreateGeocentric(
@@ -17,12 +17,12 @@ public static GeocentricSpatialReferenceSystem CreateGeocentric(
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلمات | GeocentricSpatialReferenceSystemParameters | المعلمات لإنشاء منها. |
-| معرّف | معرّف | المعرّف الذي سيُرفق بـ SRS. إرفاق معرّف لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان اتساق المعرف ومعلمات SRS. |
+| معلمات | GeocentricSpatialReferenceSystemParameters | معلمات لإنشاء منها. |
+| معرف | معرف | Identifier، الذي سيتم إرفاقه بـ SRS. إرفاق Identifier لن يغيّر معلمات SRS الأخرى. الأمر متروك لك لضمان توافق Identifier ومعلمات SRS. |
 
 ### قيمة الإرجاع
 
-SRS مركزي جديد.
+SRS جيوسنترية جديدة.
 
 ### انظر أيضًا
 

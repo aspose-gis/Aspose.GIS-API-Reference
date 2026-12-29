@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-يحدد ما إذا كان "filter-rule" يجب أن يطبق الرمز على الميزة. إذا أعاد `true` يتم استخدام الرمز؛ وإلا يتم تخطي الميزة.
+يحدد ما إذا كان "filter-rule" يجب أن يطبق symbolizer على الميزة. إذا أعاد `true` يتم استخدام symbolizer؛ وإلا يتم تخطي الميزة.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }

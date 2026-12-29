@@ -1,7 +1,7 @@
 ---
 title: "Label.OnLocation"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Label طريقة."
+description: "طريقة Label."
 type: docs
 weight: 30
 url: /ar/net/aspose.gis.topology.graph/label/onlocation/

@@ -1,7 +1,7 @@
 ---
-title: "فئة RasterMapResampling"
+title: "الفئة RasterMapResampling"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "فئة Aspose.Gis.Rendering.RasterMapResampling. تصف هذه الفئة كيفية إعادة أخذ عينات طبقة نقطية عند عرض خريطة."
+description: "فئة Aspose.Gis.Rendering.RasterMapResampling. تصف هذه الفئة كيفية إعادة أخذ عينات طبقة الراستر عند عرض خريطة."
 type: docs
 weight: 4210
 url: /ar/net/aspose.gis.rendering/rastermapresampling/
@@ -24,8 +24,8 @@ public class RasterMapResampling
 
 | الاسم | الوصف |
 | --- | --- |
-| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | يحدد ارتفاع النقطية على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب الارتفاع تلقائيًا. القيمة الافتراضية هي "0". |
-| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | يحدد عرض النقطية على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب العرض تلقائيًا. القيمة الافتراضية هي "0". |
+| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | يحدد ارتفاع الراستر على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب الارتفاع تلقائيًا. القيمة الافتراضية هي "0". |
+| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | يحدد عرض الراستر على الخريطة بالبكسل والأعمدة. إذا تم تعيين القيمة إلى 0، يتم حساب العرض تلقائيًا. القيمة الافتراضية هي "0". |
 
 ### انظر أيضًا
 

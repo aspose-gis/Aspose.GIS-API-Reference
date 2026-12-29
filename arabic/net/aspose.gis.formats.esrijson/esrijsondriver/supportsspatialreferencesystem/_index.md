@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.formats.esrijson/esrijsondriver/supportsspatialreference
 ---
 ## EsriJsonDriver.SupportsSpatialReferenceSystem method
 
-يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل البرنامج تشغيل.
+يحدد ما إذا كان نظام الإحداثيات المكانية المحدد مدعومًا من قبل السائق.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,7 +16,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | نظام الإسناد المكاني. |
+| spatialReferenceSystem | SpatialReferenceSystem | نظام الإحداثيات المكانية. |
 
 ### قيمة الإرجاع
 
@@ -24,7 +24,7 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 ## ملاحظات
 
-بالنسبة إلى EsriJson، نظام الإسناد المكاني الوحيد المدعوم هو WGS84.
+بالنسبة لـ EsriJson، نظام الإسناد المكاني المدعوم الوحيد هو WGS84.
 
 ### انظر أيضًا
 

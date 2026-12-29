@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.rendering/map/dispose/
 ---
 ## Map.Dispose method
 
-يقوم بتحرير الموارد.
+يفرغ الموارد.
 
 ```csharp
 public void Dispose()

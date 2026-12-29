@@ -1,7 +1,7 @@
 ---
 title: "LocalSpatialReferenceSystem.PrimeMeridian"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية LocalSpatialReferenceSystem. تُطلق InvalidOperationException لأن الـ Local SRS لا يحتوي على خط طولي رئيسي."
+description: "خاصية LocalSpatialReferenceSystem. تُثير InvalidOperationException لأن الـ Local SRS لا يحتوي على خط طولي رئيسي"
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.spatialreferencing/localspatialreferencesystem/primemeridian/

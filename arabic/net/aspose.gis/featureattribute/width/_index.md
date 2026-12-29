@@ -1,24 +1,24 @@
 ---
 title: "FeatureAttribute.Width"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية FeatureAttribute. يحصل أو يعيّن الحد الأقصى المسموح به لعرض تمثيل الأحرف للخاصية."
+description: "خاصية FeatureAttribute. تحصل أو تعيّن الحد الأقصى المسموح به لعرض تمثيل الأحرف للسمة"
 type: docs
 weight: 110
 url: /ar/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
 
-يحصل أو يضبط الحد الأقصى المسموح به لعرض تمثيل الأحرف للسمة.
+يحصل على أو يضبط الحد الأقصى للعرض المسموح لتمثيل الأحرف للسمّة.
 
 ```csharp
 public int? Width { get; set; }
 ```
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | السمة مقفلة. |
+| InvalidOperationException | الخاصية مقفلة. |
 
 ### انظر أيضًا
 

@@ -1,7 +1,7 @@
 ---
 title: "FileGdbDriver.CreateDataset"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة FileGdbDriver. ينشئ مجموعة بيانات"
+description: "طريقة FileGdbDriver. تنشئ مجموعة بيانات"
 type: docs
 weight: 50
 url: /ar/net/aspose.gis.formats.filegdb/filegdbdriver/createdataset/
@@ -16,18 +16,18 @@ public Dataset CreateDataset(string path, FileGdbOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | String | مسار مجموعة البيانات. |
-| options | FileGdbOptions | خيارات خاصة بالسائق. |
+| المسار | String | المسار إلى مجموعة البيانات. |
+| الخيارات | FileGdbOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -54,18 +54,18 @@ public override Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| options | DriverOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| الخيارات | DriverOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |
@@ -93,18 +93,18 @@ public Dataset CreateDataset(AbstractPath path, FileGdbOptions options)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| path | AbstractPath | مسار مجموعة البيانات. |
-| options | FileGdbOptions | خيارات خاصة بالسائق. |
+| المسار | AbstractPath | المسار إلى مجموعة البيانات. |
+| الخيارات | FileGdbOptions | خيارات خاصة بالمشغل. |
 
 ### قيمة الإرجاع
 
 مثال على [`Dataset`](../../../aspose.gis/dataset/).
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | كائن Options له نوع غير صحيح لهذا السائق. |
+| ArgumentException | كائن Options له نوع غير صحيح لهذا المشغل. |
 | ArgumentNullException | المسار هو `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | خطأ في قراءة مجموعة البيانات. |
 | IOException | حدث خطأ في الإدخال/الإخراج. |

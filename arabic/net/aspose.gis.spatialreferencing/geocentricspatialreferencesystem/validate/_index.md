@@ -1,14 +1,14 @@
 ---
 title: "GeocentricSpatialReferenceSystem.Validate"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "طريقة GeocentricSpatialReferenceSystem. تحديد ما إذا كان هذا SRS صالحًا. راجع Validate للحصول على وصف الصلاحية"
+description: "طريقة GeocentricSpatialReferenceSystem. تحديد ما إذا كان هذا SRS صالحًا. راجع Validate للحصول على وصف الصلاحية."
 type: docs
 weight: 120
 url: /ar/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/validate/
 ---
 ## GeocentricSpatialReferenceSystem.Validate method
 
-حدد ما إذا كان هذا SRS صالحًا. راجع [`Validate`](../../spatialreferencesystem/validate/) للحصول على وصف الصلاحية.
+تحديد ما إذا كان هذا SRS صالحًا. راجع [`Validate`](../../spatialreferencesystem/validate/) للحصول على وصف الصلاحية.
 
 ```csharp
 public override bool Validate(out string errorMessage)

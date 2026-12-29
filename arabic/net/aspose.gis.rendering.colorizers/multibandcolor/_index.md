@@ -1,14 +1,14 @@
 ---
 title: "الفئة MultiBandColor"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "الفئة Aspose.Gis.Rendering.Colorizers.MultiBandColor. يحدد مُلوّن النطاق المتعدد مكوّنات الأحمر والأخضر والأزرق للراستر"
+description: "الفئة Aspose.Gis.Rendering.Colorizers.MultiBandColor. يحدد ملون متعدد النطاقات مكونات الأحمر والأخضر والأزرق للراستر"
 type: docs
 weight: 3960
 url: /ar/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-المُلوّن متعدد النطاقات يحدد مكوّنات الأحمر والأخضر والأزرق للراستر.
+مُلوّن متعدد النطاقات يحدد مكوّنات الأحمر والأخضر والأزرق للراستر.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -18,7 +18,7 @@ public class MultiBandColor : RasterColorizer
 
 | الاسم | الوصف |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | يُهيئ نسخة جديدة من الفئة `MultiBandColor`. |
+| [MultiBandColor](multibandcolor/)() | ينشئ مثيلاً جديدًا للفئة `MultiBandColor`. |
 
 ## الخصائص
 

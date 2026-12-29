@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.Attributes"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية VectorLayer. يحصل على مجموعة السمات المخصصة للـ features في هذا VectorLayer"
+description: "خاصية VectorLayer. تحصل على مجموعة السمات المخصصة للميزات في هذه الـVectorLayer"
 type: docs
 weight: 30
 url: /ar/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-يحصل على مجموعة السمات المخصصة للـ features في هذا [`VectorLayer`](../).
+يحصل على مجموعة السمات المخصصة للميزات في هذه [`VectorLayer`](../).
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }

@@ -1,7 +1,7 @@
 ---
-title: "IdSequence.GetNext"
+title: "IdSequence.احصل_على_التالي"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "IdSequence طريقة."
+description: "طريقة IdSequence."
 type: docs
 weight: 20
 url: /ar/net/aspose.gis.common/idsequence/getnext/

@@ -1,7 +1,7 @@
 ---
 title: "PurifyingXmlReader.NameTable"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "خاصية PurifyingXmlReader."
+description: "PurifyingXmlReader خاصية."
 type: docs
 weight: 90
 url: /ar/net/aspose.gis.common.formats.xml/purifyingxmlreader/nametable/

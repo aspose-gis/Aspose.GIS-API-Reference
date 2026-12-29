@@ -1,7 +1,7 @@
 ---
-title: "Coordinate.DistanceTo"
+title: "Coordinate.المسافة_إلى"
 second_title: "مرجع API لـ Aspose.GIS لـ .NET"
-description: "Coordinate طريقة."
+description: "طريقة Coordinate."
 type: docs
 weight: 70
 url: /ar/net/aspose.gis.common/coordinate/distanceto/

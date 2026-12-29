@@ -8,7 +8,7 @@ url: /ar/net/aspose.gis.geometries/polygon/getpointonsurface/
 ---
 ## Polygon.GetPointOnSurface method
 
-يجد نقطة مضمونة أن تكون على هذا المضلع.
+يجد نقطة مضمونة أن تكون على هذا الـ Polygon.
 
 ```csharp
 public override IPoint GetPointOnSurface()
@@ -18,11 +18,11 @@ public override IPoint GetPointOnSurface()
 
 نقطة على هذا المضلع. نقطة فارغة إذا لم يكن لهذا المضلع داخل.
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| InvalidOperationException | Polygon غير صالح بطريقة لا يمكن إكمال العملية. |
+| InvalidOperationException | Polygon غير صالح بطريقة تجعل العملية لا يمكن إكمالها. |
 
 ### انظر أيضًا
 

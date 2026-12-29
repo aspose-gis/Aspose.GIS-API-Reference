@@ -16,17 +16,17 @@ public ILinearRing ExteriorRing { get; set; }
 
 ### قيمة الإرجاع
 
-الحلقة الخارجية. تُرجع [`ILinearRing`](../../ilinearring/)
+الحلقة الخارجية. تُعيد [`ILinearRing`](../../ilinearring/)
 
 ### Property Value
 
-الحلقة الخارجية. تُرجع [`ILinearRing`](../../ilinearring/)
+الحلقة الخارجية. تُعيد [`ILinearRing`](../../ilinearring/)
 
-### استثناءات
+### الاستثناءات
 
 | استثناء | شرط |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل و[`SpatialReferenceSystem`](../spatialreferencesystem/) للمعامل كلاهما ليس `null` ولا يساويان بعضهما البعض. |
+| ArgumentException | نظام الإحداثيات [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) لهذا الشكل و [`SpatialReferenceSystem`](../spatialreferencesystem/) للمعامل كلاهما ليسا `null` ولا يتساويان. |
 
 ### انظر أيضًا
 
