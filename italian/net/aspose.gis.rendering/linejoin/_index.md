@@ -1,20 +1,20 @@
 ---
-title: Enum LineJoin
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.LineJoin enum. Determina la modalità di rendering delle linee nelle intersezioni dei segmenti di linea.
+title: "Enumerazione LineJoin"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enumerazione Aspose.Gis.Rendering.LineJoin. Determina come le linee vengono renderizzate alle intersezioni dei segmenti di linea."
 type: docs
-weight: 1710
+weight: 4160
 url: /it/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-Determina la modalità di rendering delle linee nelle intersezioni dei segmenti di linea.
+Determina come le linee vengono renderizzate alle intersezioni dei segmenti di linea.
 
 ```csharp
 public enum LineJoin
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
@@ -22,9 +22,9 @@ public enum LineJoin
 | Round | `1` | Angolo arrotondato. |
 | Bevel | `2` | Angolo diagonale. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

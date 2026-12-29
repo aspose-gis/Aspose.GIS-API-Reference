@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.ImportSldFromString
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorMapLayer metodo. Importa lo stile dalla stringa del descrittore di livello con stile specificato.
+title: "VectorMapLayer.ImportSldFromString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo VectorMapLayer. Importa lo stile dalla stringa Styled Layer Descriptor specificata."
 type: docs
 weight: 70
 url: /it/net/aspose.gis.rendering/vectormaplayer/importsldfromstring/
 ---
 ## VectorMapLayer.ImportSldFromString method
 
-Importa lo stile dalla stringa del descrittore di livello con stile specificato.
+Importa lo stile dalla stringa Styled Layer Descriptor specificata.
 
 ```csharp
 public void ImportSldFromString(string sld, SldImportOptions options = null)
@@ -16,26 +16,26 @@ public void ImportSldFromString(string sld, SldImportOptions options = null)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sld | String | Descrittore di livello con stile. |
-| options | SldImportOptions | Opzioni di importazione. |
+| sld | String | Styled Layer Descriptor. |
+| opzioni | SldImportOptions | Opzioni di importazione. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 | XmlException | Si è verificato un errore durante l'analisi dell'XML. |
 | FormatException | Nessuno stile SLD è stato trovato nell'XML. |
 
-### Osservazioni
+## Osservazioni
 
-Questo metodo sovrascrive il valore di[`Symbolizer`](../symbolizer/) proprietà.
+Questo metodo sovrascrive il valore della proprietà [`Symbolizer`](../symbolizer/).
 
-### Guarda anche
+### Vedi anche
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../vectormaplayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

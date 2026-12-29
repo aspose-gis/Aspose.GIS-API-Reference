@@ -1,7 +1,7 @@
 ---
-title: Geometry.Intersects
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Determina se questa geometria interseca unestensione specificata.
+title: "Geometry.Intersects"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Determina se questa geometria interseca un'estensione specificata"
 type: docs
 weight: 280
 url: /it/net/aspose.gis.geometries/geometry/intersects/
@@ -16,25 +16,25 @@ public bool Intersects(Extent extent)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| extent | Extent | La misura. |
+| estensione | Estensione | L'estensione. |
 
 ### Valore di ritorno
 
-`true` se questa geometria interseca l'estensione;`false` altrimenti.
+`true` se questa geometria interseca l'estensione; `false` altrimenti.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,33 +48,35 @@ public bool Intersects(IGeometry other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | IGeometry | Una geometria. |
+| altro | IGeometry | Una geometria. |
 
 ### Valore di ritorno
 
-`true` se questa geometria "interseca spazialmente" un'altra geometria.`false` altrimenti.
+`true` se questa geometria "interseca spazialmente" un'altra geometria. `false` altrimenti.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | Una delle geometrie non è valida in modo tale che l'operazione non può essere completata. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) delle geometrie non sono equivalenti. Puoi usare[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziali . |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Una delle geometrie è invalida in modo tale che l'operazione non può essere completata. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) delle geometrie non sono equivalenti. È possibile utilizzare [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziale. |
 
-### Osservazioni
+## Osservazioni
 
-Questo metodo equivale a: Questa è la negazione di[`Disjoint`](../../igeometry/disjoint/) . Vedere[`Disjoint`](../../igeometry/disjoint/) per maggiori dettagli.
+Questo metodo è equivalente a:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
-### Guarda anche
+Questa è la negazione di [`Disjoint`](../../igeometry/disjoint/). Vedi [`Disjoint`](../../igeometry/disjoint/) per maggiori dettagli.
+
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

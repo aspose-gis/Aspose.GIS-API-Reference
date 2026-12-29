@@ -1,23 +1,23 @@
 ---
-title: LineString.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineString proprietà. Ottiene il numero di punti inLineString .
+title: "LineString.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà LineString. Restituisce il numero di punti nella LineString"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/linestring/count/
 ---
 ## LineString.Count property
 
-Ottiene il numero di punti in[`LineString`](../) .
+Restituisce il numero di punti nella [`LineString`](../).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

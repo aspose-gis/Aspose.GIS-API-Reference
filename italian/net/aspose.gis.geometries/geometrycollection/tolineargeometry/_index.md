@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.ToLinearGeometry
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection metodo. Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando limpostazione predefinitatolleranza .
+title: "GeometryCollection.ToLinearGeometry"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryCollection. Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la tolleranza predefinita"
 type: docs
 weight: 220
 url: /it/net/aspose.gis.geometries/geometrycollection/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'impostazione predefinita`tolleranza` .
+Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` predefinita.
 
 ```csharp
 public IGeometryCollection ToLinearGeometry()
@@ -16,26 +16,26 @@ public IGeometryCollection ToLinearGeometry()
 
 ### Valore di ritorno
 
-Una geometria che non ha geometrie curve. Questo è l'equivalente di[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) con predefinito`tolleranza` . Predefinito`tolleranza` Il valore di s dipende da[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) di questa geometria:  Per la tolleranza SRS prevista è di 0,001 metri (in unità SRS) Per la tolleranza SRS geografica è`1e-5` gradi (in unità SRS) Per Tolleranza SRS sconosciuta è`1e-5` Per maggiori dettagli su quali trasformazioni vengono applicate fare riferimento a[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) specifica.
+Una geometria che non contiene geometrie curve. Questa è l'equivalente di [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) con la `tolerance` predefinita. Il valore predefinito della `tolerance` dipende dal [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) di questa geometria:  Per SRS proiettato la tolleranza è 0,001 metri (nelle unità SRS)  Per SRS geografico la tolleranza è `1e-5` gradi (nelle unità SRS)  Per SRS sconosciuto la tolleranza è `1e-5` Per ulteriori dettagli su quali trasformazioni vengono applicate, fare riferimento alla specifica di [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Questa geometria non è valida in modo tale che l'operazione non può essere completata. |
+| InvalidOperationException | Questa geometria è invalida in modo tale che l'operazione non può essere completata. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'oggetto specificato`tolleranza` .
+Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` specificata.
 
 ```csharp
 public IGeometryCollection ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IGeometryCollection ToLinearGeometry(double tolerance)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tolerance | Double | Il`tolleranza`usare. Il risultato è garantito per essere inferiore a`tolleranza` lontano dalla geometria curva. |
+| tolleranza | Double | La `tolerance` da utilizzare. Il risultato è garantito essere inferiore a `tolerance` rispetto alla geometria curva. |
 
 ### Valore di ritorno
 
-Una geometria che non ha geometrie curve. Vengono applicate le seguenti trasformazioni: CircularString s sono linearizzati (trasformati inLineString s con specificato*tolerance* )CompoundCurve s sono uniti in`LineaStringa` SCurvePolygon s si trasformano inPolygon SMultiCurve s si trasformano inMultiCurve SMultiSurface s si trasformano inMultiPolygon S Di conseguenza,[`HasCurveGeometry`](../../igeometry/hascurvegeometry/) della geometria di output è`false` .
+Una geometria che non contiene geometrie curve. Vengono applicate le seguenti trasformazioni: i CircularStrings vengono linearizzati (trasformati in LineString con la *tolerance* specificata) i CompoundCurves vengono uniti in `LineString` i CurvePolygons vengono trasformati in Poligoni i MultiCurves vengono trasformati in MultiCurves i MultiSurfaces vengono trasformati in MultiPoligoni  Di conseguenza, [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) della geometria di output è `false`.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolleranza` è minore o uguale a`0` . |
-| InvalidOperationException | Questa geometria non è valida in modo tale che l'operazione non può essere completata. |
+| ArgumentOutOfRangeException | `tolerance` è minore o uguale a `0`. |
+| InvalidOperationException | Questa geometria è invalida in modo tale che l'operazione non può essere completata. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

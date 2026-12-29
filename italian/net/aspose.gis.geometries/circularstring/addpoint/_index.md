@@ -1,7 +1,7 @@
 ---
-title: CircularString.AddPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: CircularString metodo. Aggiunge un punto alla fine della stringa circolare.
+title: "CircularString.AddPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo CircularString. Aggiunge un punto alla fine della stringa circolare"
 type: docs
 weight: 120
 url: /it/net/aspose.gis.geometries/circularstring/addpoint/
@@ -16,22 +16,22 @@ public void AddPoint(IPoint point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | IPoint | Il punto da aggiungere. |
+| punto | IPoint | Il punto da aggiungere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | L'argomento è vuoto (its[`IsEmpty`](../../igeometry/isempty/) È`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e[`SpatialReferenceSystem`](../spatialreferencesystem/) di argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | L'argomento è vuoto (il suo [`IsEmpty`](../../igeometry/isempty/) è `true`). |
+| ArgumentException | Il [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e il [`SpatialReferenceSystem`](../spatialreferencesystem/) dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,11 +48,11 @@ public void AddPoint(double x, double y)
 | x | Double | Il valore per la coordinata X. |
 | y | Double | Il valore per la coordinata Y. |
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -70,11 +70,11 @@ public void AddPoint(double x, double y, double z)
 | y | Double | Il valore per la coordinata Y. |
 | z | Double | Il valore per la coordinata Z. |
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -93,10 +93,10 @@ public void AddPoint(double x, double y, double z, double m)
 | z | Double | Il valore per la coordinata Z. |
 | m | Double | Il valore per la coordinata M. |
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

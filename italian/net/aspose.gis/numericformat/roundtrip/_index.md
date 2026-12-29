@@ -1,27 +1,27 @@
 ---
-title: NumericFormat.RoundTrip
-second_title: Riferimento API Aspose.GIS per .NET
-description: NumericFormat proprietà. Converte e tenta di garantire che un valore numerico convertito in una stringa venga analizzato nuovamente nello stesso valore numerico.
+title: "NumericFormat.RoundTrip"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà NumericFormat. Converte e tenta di garantire che un valore numerico convertito in stringa venga analizzato nuovamente nello stesso valore numerico"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-Converte e tenta di garantire che un valore numerico convertito in una stringa venga analizzato nuovamente nello stesso valore numerico.
+Converte e tenta di garantire che un valore numerico convertito in una stringa venga nuovamente analizzato nello stesso valore numerico.
 
 ```csharp
 public static NumericFormat RoundTrip { get; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Il codice interno sta generando stringhe numeriche per WKT tramite: coordinate.ToString("R", CultureInfo.InvariantCulture) decision.
+Il codice genera internamente stringhe numeriche per WKT tramite: coordinate.ToString("R", CultureInfo.InvariantCulture) decisione.
 
-### Guarda anche
+### Vedi anche
 
 * class [NumericFormat](../)
-* spazio dei nomi [Aspose.Gis](../../numericformat/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

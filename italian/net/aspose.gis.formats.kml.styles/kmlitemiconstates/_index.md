@@ -1,9 +1,9 @@
 ---
-title: Enum KmlItemIconStates
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates enum. Specifica lo stato corrente di un kmlNetworkLink o kmlFolder.
+title: "Enum KmlItemIconStates"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates. Specifica lo stato corrente di un kmlNetworkLink o kmlFolder"
 type: docs
-weight: 510
+weight: 2150
 url: /it/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 ---
 ## KmlItemIconStates enumeration
@@ -14,21 +14,21 @@ Specifica lo stato corrente di un kml:NetworkLink o kml:Folder.
 public enum KmlItemIconStates
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | None | `0` | Non definito (nessuno). |
-| Open | `1` | Cartella aperta. |
+| Open | `1` | Apri cartella. |
 | Closed | `2` | Cartella chiusa. |
 | Error | `3` | Errore nel recupero. |
-| Fetching0 | `4` | Recupera stato 0. |
-| Fetching1 | `5` | Recupera stato 1. |
-| Fetching2 | `6` | Recupera stato 2. |
+| Fetching0 | `4` | Stato recupero 0. |
+| Fetching1 | `5` | Recupera lo stato 1. |
+| Fetching2 | `6` | Recupera lo stato 2. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

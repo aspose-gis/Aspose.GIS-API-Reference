@@ -1,9 +1,9 @@
 ---
-title: Drivers.Csv
-second_title: Riferimento API Aspose.GIS per .NET
-description: Drivers proprietà. Un driver per il formato CSV.
+title: "Drivers.Csv"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Drivers. Un driver per il formato CSV"
 type: docs
-weight: 10
+weight: 20
 url: /it/net/aspose.gis/drivers/csv/
 ---
 ## Drivers.Csv property
@@ -14,11 +14,11 @@ Un driver per il formato CSV.
 public static CsvDriver Csv { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CsvDriver](../../../aspose.gis.formats.csv/csvdriver/)
 * class [Drivers](../)
-* spazio dei nomi [Aspose.Gis](../../drivers/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

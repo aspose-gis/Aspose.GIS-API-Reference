@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeaturesSequence metodo. Seleziona le funzioni con set di attributi.
+title: "FeaturesSequence.WhereSet"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FeaturesSequence. Seleziona le feature con attributo impostato."
 type: docs
-weight: 140
+weight: 150
 url: /it/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Seleziona le funzioni con set di attributi.
+Seleziona le feature con attributo impostato.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
@@ -16,22 +16,22 @@ public virtual FeaturesSequence WhereSet(string attributeName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| attributeName | String | Attributo in base al quale filtrare. |
+| attributeName | String | Attributo da filtrare. |
 
 ### Valore di ritorno
 
-Funzionalità con valore di attributo impostato.
+Feature con valore dell'attributo impostato.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Nessun attributo con tale nome esiste in questa sequenza di caratteristiche. |
+| ArgumentException | Nessun attributo con questo nome esiste in questa sequenza di feature. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeaturesSequence](../)
-* spazio dei nomi [Aspose.Gis](../../featuressequence/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

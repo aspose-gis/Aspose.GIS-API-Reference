@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Max
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterStatistics proprietà. Valore massimo delle celle contate o valori dei pixel.
+title: "RasterStatistics.Max"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterStatistics. Valore massimo delle celle o dei pixel conteggiati"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.raster/rasterstatistics/max/
 ---
 ## RasterStatistics.Max property
 
-Valore massimo delle celle contate o valori dei pixel.
+Valore massimo delle celle o dei valori dei pixel conteggiati.
 
 ```csharp
 public double? Max { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterStatistics](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterstatistics/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

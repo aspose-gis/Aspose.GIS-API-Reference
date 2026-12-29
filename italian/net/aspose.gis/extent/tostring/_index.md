@@ -1,7 +1,7 @@
 ---
-title: Extent.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: Extent metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "Extent.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Extent. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 220
 url: /it/net/aspose.gis/extent/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

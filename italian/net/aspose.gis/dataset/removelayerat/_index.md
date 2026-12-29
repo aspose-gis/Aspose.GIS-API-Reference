@@ -1,14 +1,14 @@
 ---
-title: Dataset.RemoveLayerAt
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset metodo. Rimuove il livello vettoriale allindice specificato.
+title: "Dataset.RemoveLayerAt"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Dataset. Rimuove il layer vettoriale all'indice specificato"
 type: docs
-weight: 140
+weight: 160
 url: /it/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
 
-Rimuove il livello vettoriale all'indice specificato.
+Rimuove il layer vettoriale all'indice specificato.
 
 ```csharp
 public virtual void RemoveLayerAt(int index)
@@ -16,21 +16,21 @@ public virtual void RemoveLayerAt(int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| index | Int32 | Indice del livello |
+| indice | Int32 | Indice del layer |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
-| NotSupportedException | La rimozione dei livelli non è supportata. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
+| NotSupportedException | La rimozione del layer non è supportata. |
 | IOException | Si è verificato un errore di I/O. |
-| [GisException](../../gisexception/) | Errore durante la rimozione del livello. |
+| [GisException](../../gisexception/) | Errore durante la rimozione del layer. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

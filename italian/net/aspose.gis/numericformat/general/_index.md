@@ -1,14 +1,14 @@
 ---
-title: NumericFormat.General
-second_title: Riferimento API Aspose.GIS per .NET
-description: NumericFormat metodo. Converte un numero nella notazione scientifica oa virgola fissa più compatta a seconda del tipo di numero e della presenza di un identificatore di precisione. Consigliato da usare.
+title: "NumericFormat.General"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo NumericFormat. Converte un numero nella forma più compatta, sia essa a punto fisso o notazione scientifica, a seconda del tipo di numero e della presenza di uno specificatore di precisione. Si consiglia di utilizzare"
 type: docs
 weight: 30
 url: /it/net/aspose.gis/numericformat/general/
 ---
 ## NumericFormat.General method
 
-Converte un numero nella notazione scientifica oa virgola fissa più compatta, a seconda del tipo di numero e della presenza di un identificatore di precisione. Consigliato da usare.
+Converte un numero nella forma più compatta, a virgola fissa o scientifica, a seconda del tipo di numero e della presenza di uno specificatore di precisione. Consigliato da utilizzare.
 
 ```csharp
 public static NumericFormat General(int precision = 0)
@@ -16,26 +16,26 @@ public static NumericFormat General(int precision = 0)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| precision | Int32 | La precisione definisce il numero massimo di cifre significative che possono comparire nella stringa del risultato. Se la precisione è zero, viene utilizzato il valore "15". La massima precisione disponibile è "17". |
+| precisione | Int32 | La precisione definisce il numero massimo di cifre significative che possono apparire nella stringa di risultato. Se la precisione è zero, viene usato il valore "15". La precisione massima disponibile è "17". |
 
 ### Valore di ritorno
 
-L'identificatore di formato generale.
+Il specificatore di formato General.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | Il numero di cifre significative è minore di 0 o maggiore di 17. |
+| ArgumentOutOfRangeException | Il numero di cifre significative è inferiore a 0 o superiore a 17. |
 
-### Osservazioni
+## Osservazioni
 
-Il codice interno sta generando stringhe numeriche per WKT tramite: coordinate.ToString("G", CultureInfo.InvariantCulture).
+Il codice genera internamente stringhe numeriche per WKT tramite: coordinate.ToString("G", CultureInfo.InvariantCulture).
 
-### Guarda anche
+### Vedi anche
 
 * class [NumericFormat](../)
-* spazio dei nomi [Aspose.Gis](../../numericformat/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

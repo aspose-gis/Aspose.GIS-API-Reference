@@ -1,7 +1,7 @@
 ---
-title: KmlLineStyle.Width
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlLineStyle proprietà. Larghezza della linea in pixel. Il valore predefinito è 1.
+title: "KmlLineStyle.Width"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlLineStyle. Larghezza della linea in pixel. Il valore predefinito è 1"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmllinestyle/width/
@@ -14,10 +14,10 @@ Larghezza della linea, in pixel. Il valore predefinito è '1'.
 public double Width { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlLineStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

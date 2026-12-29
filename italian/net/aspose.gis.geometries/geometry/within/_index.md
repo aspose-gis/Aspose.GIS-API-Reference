@@ -1,14 +1,14 @@
 ---
-title: Geometry.Within
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Determina se questa geometria si trova allinterno di unestensione specificata.
+title: "Geometry.Within"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Determina se questa geometria è all'interno di un'estensione specificata"
 type: docs
-weight: 440
+weight: 450
 url: /it/net/aspose.gis.geometries/geometry/within/
 ---
 ## Within(Extent) {#within}
 
-Determina se questa geometria si trova all'interno di un'estensione specificata.
+Determina se questa geometria è contenuta in un'estensione specificata.
 
 ```csharp
 public bool Within(Extent extent)
@@ -16,31 +16,31 @@ public bool Within(Extent extent)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| extent | Extent | La misura. |
+| estensione | Estensione | L'estensione. |
 
 ### Valore di ritorno
 
-`true` se questa geometria è all'interno dell'estensione;`false` altrimenti.
+`true` se questa geometria è all'interno dell'estensione; `false` altrimenti.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * method [Contains](../../../aspose.gis/extent/contains/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Within(IGeometry) {#within_1}
 
-Determina se questa geometria si trova all'interno di una geometria specificata.
+Determina se questa geometria è contenuta in una geometria specificata.
 
 ```csharp
 public bool Within(IGeometry other)
@@ -48,35 +48,37 @@ public bool Within(IGeometry other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | IGeometry | Una geometria. |
+| altro | IGeometry | Una geometria. |
 
 ### Valore di ritorno
 
-`true` se questa geometria è "spazialmente all'interno" di un'altra geometria.`false` altrimenti.
+`true` se questa geometria è "spazialmente entro" un'altra geometria. `false` altrimenti.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | Una delle geometrie non è valida in modo tale che l'operazione non può essere completata. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) delle geometrie non sono equivalenti. Puoi usare[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziali . |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Una delle geometrie è invalida in modo tale che l'operazione non può essere completata. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) delle geometrie non sono equivalenti. È possibile utilizzare [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziale. |
 
-### Osservazioni
+## Osservazioni
 
-Questo metodo verifica se una geometria è all'interno di un'altra in termini di matrice di intersezione DE-9IM. Una geometria è all'interno di un'altra, se un'altra geometria contiene tutti i punti della geometria e gli interni delle geometrie si intersecano. Questo metodo equivale a: Vedere OpenGIS Simple Features Specification per maggiori dettagli su DE-9IM e la relazione "spazialmente all'interno".
+Questo metodo verifica se una geometria è entro un'altra in termini della matrice di intersezione DE-9IM. Una geometria è entro un'altra, se un'altra geometria contiene ogni punto della geometria e gli interni delle geometrie si intersecano. Questo metodo è equivalente a:
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
 
-### Guarda anche
+Vedi la Specifica OpenGIS Simple Features per maggiori dettagli su DE-9IM e la relazione "spazialmente entro".
+
+### Vedi anche
 
 * method [SpatiallyContains](../../igeometry/spatiallycontains/)
 * method [CoveredBy](../../igeometry/coveredby/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

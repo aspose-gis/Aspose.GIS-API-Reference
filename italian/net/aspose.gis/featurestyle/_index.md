@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.FeatureStyle classe. La classe radice astratta della gerarchia degli stili di entità geografiche.
+title: "Classe FeatureStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.FeatureStyle. La classe radice astratta della gerarchia degli stili delle feature"
 type: docs
-weight: 160
+weight: 1650
 url: /it/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-La classe radice astratta della gerarchia degli stili di entità geografiche.
+La classe radice astratta della gerarchia degli stili delle feature.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -18,12 +18,12 @@ public abstract class FeatureStyle : IFeatureStyle
 
 | Nome | Descrizione |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Ottiene un'istanza di stile null. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Ottiene un'istanza di stile nullo. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

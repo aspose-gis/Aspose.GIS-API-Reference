@@ -1,24 +1,24 @@
 ---
-title: MixedGeometrySymbolizer.PolygonSymbolizer
-second_title: Riferimento API Aspose.GIS per .NET
-description: MixedGeometrySymbolizer proprietà. Specifica un simbolo da utilizzare per le geometrie poligonali nel layer.
+title: "MixedGeometrySymbolizer.PolygonSymbolizer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MixedGeometrySymbolizer proprietà. Specifica un symbolizzatore da utilizzare per le geometrie poligonali nel layer"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PolygonSymbolizer property
 
-Specifica un simbolo da utilizzare per le geometrie poligonali nel layer.
+Specifica un simbolizzatore da utilizzare per le geometrie poligonali nel layer.
 
 ```csharp
 public VectorSymbolizer PolygonSymbolizer { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: EsriJsonDriver.CreateLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: EsriJsonDriver metodo. Crea un livello e lo apre per laggiunta di nuove funzionalità.
+title: "EsriJsonDriver.CreateLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo EsriJsonDriver. Crea un layer e lo apre per aggiungere nuove feature"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.esrijson/esrijsondriver/createlayer/
 ---
 ## CreateLayer(string, EsriJsonOptions) {#createlayer_9}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(string path, EsriJsonOptions options)
@@ -16,32 +16,32 @@ public VectorLayer CreateLayer(string path, EsriJsonOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del file. |
-| options | EsriJsonOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del file. |
+| opzioni | EsriJsonOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [EsriJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, EsriJsonOptions) {#createlayer_3}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options)
@@ -49,33 +49,33 @@ public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | EsriJsonOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | EsriJsonOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [EsriJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -84,35 +84,35 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [EsriJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, EsriJsonOptions, SpatialReferenceSystem) {#createlayer_4}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options, 
@@ -121,29 +121,29 @@ public VectorLayer CreateLayer(AbstractPath path, EsriJsonOptions options,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | EsriJsonOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | EsriJsonOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 | NotSupportedException | Il sistema di riferimento spaziale non è supportato dal driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriJsonOptions](../../esrijsonoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [EsriJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

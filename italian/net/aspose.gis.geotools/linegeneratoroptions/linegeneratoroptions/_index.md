@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.LineGeneratorOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineGeneratorOptions costruttore. Default_Costruttore
+title: "LineGeneratorOptions.LineGeneratorOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore LineGeneratorOptions. Crea un'istanza con i campi di inizializzazione predefiniti"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geotools/linegeneratoroptions/linegeneratoroptions/
 ---
 ## LineGeneratorOptions constructor
 
-Default_Costruttore
+Crea un'istanza con i campi di inizializzazione predefiniti.
 
 ```csharp
 public LineGeneratorOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [LineGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

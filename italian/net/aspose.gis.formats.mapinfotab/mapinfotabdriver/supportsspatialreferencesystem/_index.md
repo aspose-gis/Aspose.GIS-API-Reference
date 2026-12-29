@@ -1,7 +1,7 @@
 ---
-title: MapInfoTabDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapInfoTabDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "MapInfoTabDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MapInfoTabDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/supportsspatialreferencesystem/
@@ -22,11 +22,11 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoTabDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

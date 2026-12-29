@@ -1,14 +1,14 @@
 ---
-title: Class RasterDriver
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.RasterDriver classe. Un driver per uno specifico formato basato su raster.
+title: "Classe RasterDriver"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.RasterDriver. Un driver per un formato raster specifico"
 type: docs
-weight: 1460
+weight: 3900
 url: /it/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-Un driver per uno specifico formato basato su raster.
+Un driver per un formato raster specifico.
 
 ```csharp
 public abstract class RasterDriver : Driver
@@ -18,7 +18,7 @@ public abstract class RasterDriver : Driver
 
 | Nome | Descrizione |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Ottiene un valore che indica se questo driver può aprire layer raster. |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Restituisce un valore che indica se questo driver può aprire livelli raster. |
 
 ## Metodi
 
@@ -29,10 +29,10 @@ public abstract class RasterDriver : Driver
 | abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | Apre il livello per la lettura. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | Apre il livello per la lettura. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Driver](../driver/)
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

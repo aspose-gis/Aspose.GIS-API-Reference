@@ -1,27 +1,27 @@
 ---
-title: InMemoryDriver.CanCreateLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: InMemoryDriver proprietà. Ottiene un valore che indica se questo driver può creare layer vettoriali.
+title: "InMemoryDriver.CanCreateLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "InMemoryDriver proprietà. Ottiene un valore che indica se questo driver può creare livelli vettoriali"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.inmemory/inmemorydriver/cancreatelayers/
 ---
 ## InMemoryDriver.CanCreateLayers property
 
-Ottiene un valore che indica se questo driver può creare layer vettoriali.
+Restituisce un valore che indica se questo driver può creare layer vettoriali.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può creare livelli vettoriali; Altrimenti,`false` .
+`true`, se questo driver può creare layer vettoriali; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [InMemoryDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

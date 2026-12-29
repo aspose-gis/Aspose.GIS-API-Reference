@@ -1,28 +1,28 @@
 ---
-title: Point.GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: Point proprietà. Ottiene il tipo di geometria.
+title: "Point.GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Point proprietà. Ottiene il tipo della geometria"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geometries/point/geometrytype/
 ---
 ## Point.GeometryType property
 
-Ottiene il tipo di geometria.
+Ottiene il tipo della geometria.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il tipo di geometria.
+Il tipo della geometria.
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryType](../../geometrytype/)
 * class [Point](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../point/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

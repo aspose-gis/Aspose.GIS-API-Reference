@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.TryCreateFromWkt
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem metodo. Crea un nuovoSistema di riferimento spaziale basato sulla stringa WKT WellKnown Text.
+title: "SpatialReferenceSystem.TryCreateFromWkt"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo SpatialReferenceSystem. Crea un nuovo SpatialReferenceSystem basato su una stringa WKT WellKnown Text"
 type: docs
 weight: 410
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromwkt/
 ---
 ## SpatialReferenceSystem.TryCreateFromWkt method
 
-Crea un nuovo`Sistema di riferimento spaziale` basato sulla stringa WKT (Well-Known Text).
+Crea un nuovo `SpatialReferenceSystem` basato su una stringa WKT (Well-Known Text).
 
 ```csharp
 public static bool TryCreateFromWkt(string wkt, out SpatialReferenceSystem value)
@@ -16,18 +16,18 @@ public static bool TryCreateFromWkt(string wkt, out SpatialReferenceSystem value
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wkt | String | stringa WKT. |
-| value | SpatialReferenceSystem& | Quando questo metodo ritorna`true` , contiene un SRS creato da WKT; altrimenti, contiene`null` . |
+| wkt | String | Stringa WKT. |
+| valore | SpatialReferenceSystem& | Quando questo metodo restituisce `true`, contiene un SRS creato da WKT; altrimenti, contiene `null`. |
 
 ### Valore di ritorno
 
-`true` se SRS è stato creato correttamente;`false` Altrimenti.
+`true` se il SRS è stato creato con successo; `false` altrimenti.
 
-### Guarda anche
+### Vedi anche
 
 * method [CreateFromWkt](../createfromwkt/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

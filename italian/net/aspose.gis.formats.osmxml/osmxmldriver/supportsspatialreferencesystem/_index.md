@@ -1,7 +1,7 @@
 ---
-title: OsmXmlDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: OsmXmlDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "OsmXmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo OsmXmlDriver. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.osmxml/osmxmldriver/supportsspatialreferencesystem/
@@ -22,15 +22,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Osservazioni
+## Osservazioni
 
 Per OSM XML, l'unico sistema di riferimento spaziale supportato è WGS84.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [OsmXmlDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

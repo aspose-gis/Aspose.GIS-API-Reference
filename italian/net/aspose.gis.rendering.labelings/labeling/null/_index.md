@@ -1,24 +1,24 @@
 ---
-title: Labeling.Null
-second_title: Riferimento API Aspose.GIS per .NET
-description: Labeling proprietà. Ottiene unistanza diNullLabeling .
+title: "Labeling.Null"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Labeling. Ottiene un'istanza di NullLabeling"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-Ottiene un'istanza di[`NullLabeling`](../../nulllabeling/) .
+Ottiene un'istanza di [`NullLabeling`](../../nulllabeling/).
 
 ```csharp
 public static NullLabeling Null { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

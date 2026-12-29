@@ -1,30 +1,30 @@
 ---
-title: CircularString.CircularString
-second_title: Riferimento API Aspose.GIS per .NET
-description: CircularString costruttore. Inizializza una nuova istanza diCircularString classe.
+title: "CircularString.CircularString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore CircularString. Inizializza una nuova istanza della classe CircularString"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-Inizializza una nuova istanza di[`CircularString`](../) classe.
+Inizializza una nuova istanza della classe [`CircularString`](../).
 
 ```csharp
 public CircularString()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Inizializza una nuova istanza di[`CircularString`](../) classe.
+Inizializza una nuova istanza della classe [`CircularString`](../).
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
@@ -32,27 +32,27 @@ public CircularString(IEnumerable<IPoint> collection)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| collection | IEnumerable`1 | La raccolta punti. |
+| collezione | IEnumerable`1 | La collezione di punti. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| InvalidOperationException | Ogni punto è vuoto (it[`IsEmpty`](../../igeometry/isempty/) È`true`). |
+| ArgumentNullException | L'argomento è `null`. |
+| InvalidOperationException | Qualsiasi punto è vuoto (il suo [`IsEmpty`](../../igeometry/isempty/) è `true`). |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(ICircularString) {#constructor_1}
 
-Inizializza una nuova istanza di[`CircularString`](../) classe.
+Inizializza una nuova istanza della classe [`CircularString`](../).
 
 ```csharp
 public CircularString(ICircularString other)
@@ -60,19 +60,19 @@ public CircularString(ICircularString other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | ICircularString | L'altra stringa da cui copiare i dati. |
+| altro | ICircularString | L'altra stringa da cui copiare i dati. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

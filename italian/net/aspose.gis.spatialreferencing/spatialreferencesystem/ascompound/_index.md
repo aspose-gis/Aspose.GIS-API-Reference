@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsCompound
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Restituisce questo SRS convertito inCompoundSpatialReferenceSystem . UsaIsCompound per scoprire se la conversione è possibile.
+title: "SpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Restituisce questo SRS convertito in CompoundSpatialReferenceSystem. Usa IsCompound per verificare se la conversione è possibile"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/
 ---
 ## SpatialReferenceSystem.AsCompound property
 
-Restituisce questo SRS convertito in[`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/) . Usa[`IsCompound`](../iscompound/) per scoprire se la conversione è possibile.
+Restituisce questo SRS convertito in [`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/). Usa [`IsCompound`](../iscompound/) per verificare se la conversione è possibile.
 
 ```csharp
 public virtual CompoundSpatialReferenceSystem AsCompound { get; }
@@ -20,11 +20,11 @@ public virtual CompoundSpatialReferenceSystem AsCompound { get; }
 | --- | --- |
 | InvalidOperationException | La conversione non è possibile. |
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

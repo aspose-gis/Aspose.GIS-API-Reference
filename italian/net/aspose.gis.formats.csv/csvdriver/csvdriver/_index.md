@@ -1,23 +1,23 @@
 ---
-title: CsvDriver.CsvDriver
-second_title: Riferimento API Aspose.GIS per .NET
-description: CsvDriver costruttore. Default_Costruttore
+title: "CsvDriver.CsvDriver"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore CsvDriver. Il costruttore predefinito"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.csv/csvdriver/csvdriver/
 ---
 ## CsvDriver constructor
 
-Default_Costruttore
+Il costruttore predefinito.
 
 ```csharp
 public CsvDriver()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CsvDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

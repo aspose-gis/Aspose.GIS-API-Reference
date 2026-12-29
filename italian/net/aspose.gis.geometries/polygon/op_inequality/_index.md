@@ -1,7 +1,7 @@
 ---
-title: Polygon.op_Inequality
-second_title: Riferimento API Aspose.GIS per .NET
-description: Polygon metodo. Implementa loperatore .
+title: "Polygon.op_Inequality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Polygon. Implementa l'operatore"
 type: docs
 weight: 180
 url: /it/net/aspose.gis.geometries/polygon/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(Polygon a, Polygon b)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| a | Polygon | L'istanza A. |
-| b | Polygon | L'istanza B. |
+| a | Poligono | L'istanza A. |
+| b | Poligono | L'istanza B. |
 
 ### Valore di ritorno
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [Polygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../polygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

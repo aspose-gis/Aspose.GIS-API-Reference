@@ -1,14 +1,14 @@
 ---
-title: IGeometryCollection.Item
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometryCollection proprietà. Ottiene aIGeometry allindice specificato.
+title: "IGeometryCollection.Item"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà IGeometryCollection. Restituisce un IGeometry all'indice specificato."
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/igeometrycollection/item/
 ---
 ## IGeometryCollection indexer
 
-Ottiene a[`IGeometry`](../../igeometry/) all'indice specificato.
+Restituisce un [`IGeometry`](../../igeometry/) all'indice specificato.
 
 ```csharp
 public IGeometry this[int index] { get; }
@@ -16,23 +16,23 @@ public IGeometry this[int index] { get; }
 
 | Parametro | Descrizione |
 | --- | --- |
-| index | L'indice. |
+| indice | L'indice. |
 
-### Valore della proprietà
+### Property Value
 
-Il[`IGeometry`](../../igeometry/) .
+Il [`IGeometry`](../../igeometry/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * interface [IGeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

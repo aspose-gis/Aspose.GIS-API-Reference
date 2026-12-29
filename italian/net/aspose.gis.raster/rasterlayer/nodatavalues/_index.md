@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.NoDataValues
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer proprietà. Ottiene i valori che rappresentano lo sfondo o nessun dato del raster.
+title: "RasterLayer.NoDataValues"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterLayer. Ottiene i valori che rappresentano lo sfondo o l'assenza di dati del raster"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.raster/rasterlayer/nodatavalues/
 ---
 ## RasterLayer.NoDataValues property
 
-Ottiene i valori che rappresentano lo sfondo o "nessun dato" del raster.
+Restituisce i valori che rappresentano lo sfondo o 'nessun dato' del raster.
 
 ```csharp
 public abstract IRasterValues NoDataValues { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

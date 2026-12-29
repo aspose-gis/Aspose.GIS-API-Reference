@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.Place
-second_title: Riferimento API Aspose.GIS per .NET
-description: StarGeneratorOptions proprietà. Modalità di posizionamento nelle celle generate.
+title: "StarGeneratorOptions.Place"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà StarGeneratorOptions. Modalità di posizionamento nelle celle generate"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.geotools/stargeneratoroptions/place/
@@ -14,11 +14,11 @@ Modalità di posizionamento nelle celle generate.
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [StarGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

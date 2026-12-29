@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeWidth
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleFill proprietà. Specifica la larghezza della linea.
+title: "SimpleFill.StrokeWidth"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleFill. Specifica la larghezza della linea"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.rendering.symbolizers/simplefill/strokewidth/
@@ -14,11 +14,11 @@ Specifica la larghezza della linea.
 public Measurement StrokeWidth { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

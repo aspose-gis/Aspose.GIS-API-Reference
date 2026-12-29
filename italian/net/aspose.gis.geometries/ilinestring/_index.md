@@ -1,14 +1,14 @@
 ---
-title: Interface ILineString
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.ILineString interfaccia. Una curva multivertice con interpolazione lineare tra punti.
+title: "Interfaccia ILineString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Geometries.ILineString. Una curva a più vertici con interpolazione lineare tra i punti"
 type: docs
-weight: 1020
+weight: 2800
 url: /it/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
 
-Una curva multi-vertice con interpolazione lineare tra punti.
+Una curva multi-vertice con interpolazione lineare tra i punti.
 
 ```csharp
 public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IPoint>
@@ -20,11 +20,11 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Ottiene una copia modificabile di questa geometria. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

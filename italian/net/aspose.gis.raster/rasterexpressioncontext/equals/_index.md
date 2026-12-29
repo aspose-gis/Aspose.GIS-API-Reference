@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterExpressionContext metodo. Indica se loggetto corrente è uguale a un altro oggetto dello stesso tipo.
+title: "RasterExpressionContext.Equals"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterExpressionContext. Indica se l'oggetto corrente è uguale a un altro oggetto dello stesso tipo"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -16,17 +16,17 @@ public bool Equals(RasterExpressionContext other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | RasterExpressionContext | Un oggetto da confrontare con questo oggetto. |
+| altro | RasterExpressionContext | Un oggetto da confrontare con questo oggetto. |
 
 ### Valore di ritorno
 
-true se l'oggetto corrente è uguale a the*other* parametro; altrimenti, falso.
+true se l'oggetto corrente è uguale al parametro *other*; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * struct [RasterExpressionContext](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public override bool Equals(object obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | Object | Oggetto da confrontare con l'istanza corrente. |
+| obj | Oggetto | L'oggetto da confrontare con l'istanza corrente. |
 
 ### Valore di ritorno
 
-vero se*obj* e questa istanza sono dello stesso tipo e rappresentano lo stesso valore; altrimenti, falso.
+vero se *obj* e questa istanza sono dello stesso tipo e rappresentano lo stesso valore; altrimenti, falso.
 
-### Guarda anche
+### Vedi anche
 
 * struct [RasterExpressionContext](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

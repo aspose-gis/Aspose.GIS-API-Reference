@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Formats.Shapefile
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Shapefile namespace fornisce classi per lavorare con il formato Shapefile.
+title: "Aspose.Gis.Formats.Shapefile"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Il namespace Aspose.Gis.Formats.Shapefile fornisce classi per lavorare con il formato Shapefile."
 type: docs
-weight: 180
+weight: 420
 url: /it/net/aspose.gis.formats.shapefile/
 ---
 `Aspose.Gis.Formats.Shapefile` namespace fornisce classi per lavorare con il formato Shapefile.

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute proprietà. Ottiene o imposta un valore che indica se il valore per questo attributo può essere omesso.
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FeatureAttribute proprietà. Ottiene o imposta un valore che indica se il valore per questo attributo può essere omesso"
 type: docs
 weight: 30
 url: /it/net/aspose.gis/featureattribute/canbeunset/
@@ -14,9 +14,9 @@ Ottiene o imposta un valore che indica se il valore per questo attributo può es
 public bool CanBeUnset { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza può essere annullata; Altrimenti,`false` .
+`true` se questa istanza può essere annullata; altrimenti, `false`.
 
 ### Eccezioni
 
@@ -24,10 +24,10 @@ public bool CanBeUnset { get; set; }
 | --- | --- |
 | InvalidOperationException | L'attributo è bloccato. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

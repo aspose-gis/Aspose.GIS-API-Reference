@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer proprietà. Ottiene il tipo di geometria per il layer.
+title: "VectorLayer.GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "VectorLayer proprietà. Restituisce il tipo di geometria del livello."
 type: docs
 weight: 60
 url: /it/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Ottiene il tipo di geometria per il layer.
+Restituisce il tipo di geometria per il layer.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il tipo di geometria.
+Il tipo della geometria.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | viene generato se il livello è aperto in sola scrittura. |
+| InvalidOperationException | viene sollevata se il layer è aperto in sola scrittura. |
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

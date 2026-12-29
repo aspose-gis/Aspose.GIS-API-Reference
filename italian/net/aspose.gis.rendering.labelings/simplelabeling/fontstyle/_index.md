@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleLabeling proprietà. Stile da applicare al testo.
+title: "SimpleLabeling.FontStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleLabeling. Stile da applicare al testo"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
@@ -14,11 +14,11 @@ Stile da applicare al testo.
 public FontStyle FontStyle { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

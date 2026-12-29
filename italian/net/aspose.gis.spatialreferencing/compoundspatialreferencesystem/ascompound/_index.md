@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundSpatialReferenceSystem proprietà. Restituisci questo.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CompoundSpatialReferenceSystem. Restituisce questo"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
@@ -14,10 +14,10 @@ Restituisci questo.
 public override CompoundSpatialReferenceSystem AsCompound { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

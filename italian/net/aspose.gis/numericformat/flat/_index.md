@@ -1,7 +1,7 @@
 ---
-title: NumericFormat.Flat
-second_title: Riferimento API Aspose.GIS per .NET
-description: NumericFormat metodo. Converte un numero in un testo a virgola fissa senza notazione scientifica.
+title: "NumericFormat.Flat"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo NumericFormat. Converte un numero in un testo a punto fisso senza notazione scientifica"
 type: docs
 weight: 20
 url: /it/net/aspose.gis/numericformat/flat/
@@ -16,26 +16,26 @@ public static NumericFormat Flat(int significantDigits)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| significantDigits | Int32 | Numero di cifre significative. La massima precisione disponibile è "308" |
+| significantDigits | Int32 | Numero di cifre significative. La precisione massima disponibile è "308" |
 
 ### Valore di ritorno
 
-L'identificatore di precisione dell'arrotondamento.
+Il specificatore di precisione di arrotondamento.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | Il numero di cifre significative è minore di 0 o maggiore di 308. |
+| ArgumentOutOfRangeException | Il numero di cifre significative è inferiore a 0 o superiore a 308. |
 
-### Osservazioni
+## Osservazioni
 
-Il codice interno sta generando stringhe numeriche per WKT tramite: coordinate.ToString("0.##..", CultureInfo.InvariantCulture) decision.
+Il codice genera internamente stringhe numeriche per WKT tramite: coordinate.ToString("0.##..", CultureInfo.InvariantCulture) decisione.
 
-### Guarda anche
+### Vedi anche
 
 * class [NumericFormat](../)
-* spazio dei nomi [Aspose.Gis](../../numericformat/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

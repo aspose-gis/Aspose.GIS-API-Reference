@@ -1,30 +1,30 @@
 ---
-title: Enum AutoIds
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.AutoIds enum. ID generati automaticamente.
+title: "Enum AutoIds"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enum Aspose.Gis.AutoIds. Genera automaticamente gli ID"
 type: docs
 weight: 40
 url: /it/net/aspose.gis/autoids/
 ---
 ## AutoIds enumeration
 
-ID generati automaticamente.
+Genera automaticamente gli ID.
 
 ```csharp
 public enum AutoIds
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | `0` | Nascondi ID automatici. |
-| Number | `1` | ID numero di incremento. |
+| None | `0` | Nascondi Auto Ids. |
+| Number | `1` | Incrementa gli ID numerici. |
 | Guid | `2` | Genera ID Guid. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

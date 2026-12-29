@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: SavingOptions proprietà. Opzioni specifiche del driver per il livello di output.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SavingOptions. Opzioni specifiche del driver per il layer di output"
 type: docs
 weight: 40
 url: /it/net/aspose.gis/savingoptions/spatialreferencesystem/
 ---
 ## SavingOptions.SpatialReferenceSystem property
 
-Opzioni specifiche del driver per il livello di output.
+Opzioni specifiche del driver per il layer di output.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Se non specificato`SpatialReferenceSystem` della sequenza delle caratteristiche di input viene utilizzata.
+Se non specificato, viene utilizzato il `SpatialReferenceSystem` della sequenza di feature di input.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* spazio dei nomi [Aspose.Gis](../../savingoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

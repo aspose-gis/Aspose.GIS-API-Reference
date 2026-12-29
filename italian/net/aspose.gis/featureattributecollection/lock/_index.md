@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Lock
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttributeCollection metodo. Blocca questa raccolta di attributi per impedire ulteriori modifiche.
+title: "FeatureAttributeCollection.Lock"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FeatureAttributeCollection. Blocca questa raccolta di attributi per impedire ulteriori modifiche"
 type: docs
 weight: 80
 url: /it/net/aspose.gis/featureattributecollection/lock/
@@ -14,10 +14,10 @@ Blocca questa raccolta di attributi per impedire ulteriori modifiche.
 public void Lock()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttributeCollection](../)
-* spazio dei nomi [Aspose.Gis](../../featureattributecollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

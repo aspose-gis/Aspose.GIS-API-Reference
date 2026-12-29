@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileDriver proprietà. Ottiene un valore che indica se questo driver può aprire layer vettoriali.
+title: "FileDriver.CanOpenLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FileDriver. Restituisce un valore che indica se questo driver può aprire layer vettoriali."
 type: docs
 weight: 40
 url: /it/net/aspose.gis/filedriver/canopenlayers/
 ---
 ## FileDriver.CanOpenLayers property
 
-Ottiene un valore che indica se questo driver può aprire layer vettoriali.
+Restituisce un valore che indica se questo driver può aprire layer vettoriali.
 
 ```csharp
 public abstract bool CanOpenLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può aprire livelli vettoriali; Altrimenti,`false` .
+`true`, se questo driver può aprire layer vettoriali; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../)
-* spazio dei nomi [Aspose.Gis](../../filedriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

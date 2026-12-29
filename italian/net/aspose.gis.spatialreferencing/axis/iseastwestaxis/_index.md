@@ -1,7 +1,7 @@
 ---
-title: Axis.IsEastWestAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: Axis proprietà. Rileva se la direzione dellasse è Est o Ovest.
+title: "Axis.IsEastWestAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Axis. Rileva se la direzione dell'asse è Est o Ovest"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.spatialreferencing/axis/iseastwestaxis/
@@ -14,10 +14,10 @@ Rileva se la direzione dell'asse è Est o Ovest.
 public bool IsEastWestAxis { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../axis/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

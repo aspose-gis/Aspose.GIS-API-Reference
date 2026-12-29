@@ -1,36 +1,36 @@
 ---
-title: Enum AttributeDataType
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.AttributeDataType enum. Il tipo di dati di un attributo della caratteristica.
+title: "Enumerazione AttributeDataType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enumerazione Aspose.Gis.AttributeDataType. Il tipo di dato di un attributo di feature"
 type: docs
 weight: 20
 url: /it/net/aspose.gis/attributedatatype/
 ---
 ## AttributeDataType enumeration
 
-Il tipo di dati di un attributo della caratteristica.
+Il tipo di dato di un attributo della feature.
 
 ```csharp
 public enum AttributeDataType
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Integer | `0` | Numero intero a 32 bit. |
-| Long | `1` | Numero intero a 64 bit. |
+| Integer | `0` | Intero a 32 bit. |
+| Long | `1` | Intero a 64 bit. |
 | Guid | `2` | Un identificatore univoco globale (GUID). |
 | Boolean | `3` | Valore booleano (vero/falso). |
-| Double | `4` | Numero reale in doppia precisione. |
+| Double | `4` | Numero reale a doppia precisione. |
 | Date | `5` | Valore data. |
-| Time | `6` | Valore temporale. |
+| Time | `6` | Valore ora. |
 | DateTime | `7` | Valore data e ora. |
 | String | `8` | Valore stringa. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

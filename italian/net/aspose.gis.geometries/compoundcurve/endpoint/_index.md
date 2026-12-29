@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.EndPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Restituisce una copia del punto finale della curva.
+title: "CompoundCurve.EndPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CompoundCurve proprietà. Restituisce una copia del punto finale della curva"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geometries/compoundcurve/endpoint/
@@ -20,11 +20,11 @@ public override IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | La geometria è vuota. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

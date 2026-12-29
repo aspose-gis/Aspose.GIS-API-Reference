@@ -1,7 +1,7 @@
 ---
-title: KmlIconStyle.Heading
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlIconStyle proprietà. Direzione Nord Sud Est Ovest in gradi decimali. I valori vanno da 0 Nord a 360 gradi. Il valore predefinito è 0.
+title: "KmlIconStyle.Heading"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlIconStyle. Direzione Nord Sud Est Ovest in gradi decimali. I valori vanno da 0 Nord a 360 gradi. Il valore predefinito è 0"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmliconstyle/heading/
@@ -14,10 +14,10 @@ Direzione (Nord, Sud, Est, Ovest), in gradi decimali. I valori vanno da 0 (Nord)
 public double Heading { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlIconStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

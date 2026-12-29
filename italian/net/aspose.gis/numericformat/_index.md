@@ -1,14 +1,14 @@
 ---
-title: Class NumericFormat
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.NumericFormat classe. NumericFormat vengono utilizzati per formattare tipi numerici comuni nel testo.
+title: "Classe NumericFormat"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.NumericFormat class. NumericFormat sono usati per formattare i tipi numerici comuni in testo"
 type: docs
-weight: 1290
+weight: 3440
 url: /it/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
 
-`NumericFormat` vengono utilizzati per formattare tipi numerici comuni nel testo.
+`NumericFormat` è usato per formattare i tipi numerici comuni in testo.
 
 ```csharp
 public abstract class NumericFormat
@@ -18,22 +18,22 @@ public abstract class NumericFormat
 
 | Nome | Descrizione |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Converte e tenta di garantire che un valore numerico convertito in una stringa venga analizzato nuovamente nello stesso valore numerico. |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Converte e tenta di garantire che un valore numerico convertito in una stringa venga nuovamente analizzato nello stesso valore numerico. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
 | static [Flat](../../aspose.gis/numericformat/flat/)(int) | Converte un numero in un testo a virgola fissa senza notazione scientifica. |
-| static [General](../../aspose.gis/numericformat/general/)(int) | Converte un numero nella notazione scientifica oa virgola fissa più compatta, a seconda del tipo di numero e della presenza di un identificatore di precisione. Consigliato da usare. |
+| static [General](../../aspose.gis/numericformat/general/)(int) | Converte un numero nella forma più compatta, a virgola fissa o scientifica, a seconda del tipo di numero e della presenza di uno specificatore di precisione. Consigliato da utilizzare. |
 
-### Osservazioni
+## Osservazioni
 
-Ci sono tre tipi di`NumericFormat` :  Generale - notazione a virgola fissa o scientifica. Un certo numero di cifre è significativo. RoundTrip - notazione a virgola fissa o scientifica. Il numero massimo di cifre è significativo. Flat - notazione a virgola fissa. Un certo numero di cifre è significativo. A`NumericFormat` può essere impostato su[`IGeometry`](../../aspose.gis.geometries/igeometry/) attraverso[`AsText`](../../aspose.gis.geometries/igeometry/astext/) per specificare il formato numerico durante la traduzione della geometria nella sua rappresentazione Well-Known Text (WKT).
+Esistono tre tipi di `NumericFormat`: General - notazione a virgola fissa o scientifica. Un certo numero di cifre è significativo. RoundTrip - notazione a virgola fissa o scientifica. Il massimo delle cifre è significativo. Flat - notazione a virgola fissa. Un certo numero di cifre è significativo.  Un `NumericFormat` può essere impostato su [`IGeometry`](../../aspose.gis.geometries/igeometry/) tramite [`AsText`](../../aspose.gis.geometries/igeometry/astext/) per specificare il formato numerico quando si traduce la geometria nella sua rappresentazione Well-Known Text (WKT).
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

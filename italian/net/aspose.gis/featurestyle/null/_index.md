@@ -1,24 +1,24 @@
 ---
-title: FeatureStyle.Null
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureStyle proprietà. Ottiene unistanza di stile null.
+title: "FeatureStyle.Null"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FeatureStyle. Restituisce un'istanza dello stile nullo"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/featurestyle/null/
 ---
 ## FeatureStyle.Null property
 
-Ottiene un'istanza di stile null.
+Ottiene un'istanza di stile nullo.
 
 ```csharp
 public static IFeatureStyle Null { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* spazio dei nomi [Aspose.Gis](../../featurestyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

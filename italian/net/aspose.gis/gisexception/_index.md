@@ -1,14 +1,14 @@
 ---
-title: Class GisException
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.GisException classe. Leccezione generata quando si verifica un errore durante lelaborazione dei dati GIS.
+title: "Classe GisException"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.GisException class. L'eccezione che viene lanciata quando si verifica un errore durante l'elaborazione dei dati GIS"
 type: docs
-weight: 1240
+weight: 3020
 url: /it/net/aspose.gis/gisexception/
 ---
 ## GisException class
 
-L'eccezione generata quando si verifica un errore durante l'elaborazione dei dati GIS.
+L'eccezione che viene sollevata quando si verifica un errore durante l'elaborazione dei dati GIS.
 
 ```csharp
 public class GisException : Exception
@@ -18,13 +18,13 @@ public class GisException : Exception
 
 | Nome | Descrizione |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | Inizializza una nuova istanza di`GisException` classe. |
-| [GisException](gisexception/#constructor_1)(string) | Inizializza una nuova istanza di`GisException` classe. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | Inizializza una nuova istanza di`GisException` classe. |
+| [GisException](gisexception/#constructor)() | Inizializza una nuova istanza della classe `GisException`. |
+| [GisException](gisexception/#constructor_1)(string) | Inizializza una nuova istanza della classe `GisException`. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | Inizializza una nuova istanza della classe `GisException`. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

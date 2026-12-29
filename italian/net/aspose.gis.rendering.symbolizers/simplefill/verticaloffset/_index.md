@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.VerticalOffset
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleFill proprietà. Specifica loffset verticale da una posizione del poligono alla forma renderizzata.
+title: "SimpleFill.VerticalOffset"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleFill. Specifica lo spostamento verticale dalla posizione di un poligono alla forma renderizzata"
 type: docs
 weight: 120
 url: /it/net/aspose.gis.rendering.symbolizers/simplefill/verticaloffset/
 ---
 ## SimpleFill.VerticalOffset property
 
-Specifica l'offset verticale da una posizione del poligono alla forma renderizzata.
+Specifica lo spostamento verticale da una posizione del poligono alla forma renderizzata.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

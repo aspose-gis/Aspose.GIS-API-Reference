@@ -1,24 +1,24 @@
 ---
-title: ConversionOptions.SourceDriverOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: ConversionOptions proprietà. Opzioni specifiche del driver per il livello di origine.
+title: "ConversionOptions.SourceDriverOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà ConversionOptions. Opzioni specifiche del driver per il layer di origine"
 type: docs
 weight: 50
 url: /it/net/aspose.gis/conversionoptions/sourcedriveroptions/
 ---
 ## ConversionOptions.SourceDriverOptions property
 
-Opzioni specifiche del driver per il livello di origine.
+Opzioni specifiche del driver per il layer di origine
 
 ```csharp
 public DriverOptions SourceDriverOptions { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* spazio dei nomi [Aspose.Gis](../../conversionoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

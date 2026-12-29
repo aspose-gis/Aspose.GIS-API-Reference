@@ -1,0 +1,22 @@
+---
+title: "Rectangle.TopRight"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Rectangle proprietà."
+type: docs
+weight: 90
+url: /it/net/aspose.gis.common/rectangle/topright/
+---
+## Rectangle.TopRight property
+
+```csharp
+public Coordinate TopRight { get; }
+```
+
+### Vedi anche
+
+* struct [Coordinate](../../coordinate/)
+* struct [Rectangle](../)
+* namespace [Aspose.Gis.Common](../../rectangle/)
+* assembly [Aspose.GIS](../../../)
+
+

@@ -1,14 +1,14 @@
 ---
-title: Map.Padding
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. Specifica il riempimento da aggiungere allestensione.
+title: "Map.Padding"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. Specifica il padding da aggiungere all'estensione."
 type: docs
 weight: 70
 url: /it/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-Specifica il riempimento da aggiungere all'estensione.
+Specifica il padding da aggiungere all'estensione.
 
 ```csharp
 public Measurement Padding { get; set; }
@@ -20,11 +20,11 @@ public Measurement Padding { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Il valore è negativo. |
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

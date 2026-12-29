@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.Tail
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundSpatialReferenceSystem proprietà. Secondo SRS sottostante.
+title: "CompoundSpatialReferenceSystem.Tail"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CompoundSpatialReferenceSystem. Secondo SRS sottostante."
 type: docs
 weight: 110
 url: /it/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/tail/
@@ -14,11 +14,11 @@ Secondo SRS sottostante.
 public SpatialReferenceSystem Tail { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: WebTile.AsRaster
-second_title: Riferimento API Aspose.GIS per .NET
-description: WebTile metodo. Presenta il contenuto del riquadro come un livello raster.
+title: "WebTile.AsRaster"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo WebTile. Presenta il contenuto della tessera come layer raster"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.raster.web/webtile/asraster/
 ---
 ## WebTile.AsRaster method
 
-Presenta il contenuto del riquadro come un livello raster.
+Presenta il contenuto della tessera come livello raster.
 
 ```csharp
 public abstract RasterLayer AsRaster()
@@ -16,13 +16,13 @@ public abstract RasterLayer AsRaster()
 
 ### Valore di ritorno
 
-Il rastrello.
+Il Raster.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [WebTile](../)
-* spazio dei nomi [Aspose.Gis.Raster.Web](../../webtile/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

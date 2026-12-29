@@ -1,23 +1,23 @@
 ---
-title: KmlListStyle.BackgroundColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlListStyle proprietà. Specifica il colore di sfondo dellelemento grafico. Il valore predefinito èWhite .
+title: "KmlListStyle.BackgroundColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlListStyle. Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito è Bianco"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/
 ---
 ## KmlListStyle.BackgroundColor property
 
-Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito èWhite .
+Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito è Bianco.
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlListStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

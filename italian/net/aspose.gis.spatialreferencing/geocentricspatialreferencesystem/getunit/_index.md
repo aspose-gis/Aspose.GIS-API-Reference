@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.GetUnit
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystem metodo. OttieniUnitdi dimensione.
+title: "GeocentricSpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeocentricSpatialReferenceSystem metodo. Ottieni l'unità della dimensione"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/getunit/
 ---
 ## GeocentricSpatialReferenceSystem.GetUnit method
 
-Ottieni[`Unit`](../../unit/)di dimensione.
+Ottieni [`Unit`](../../unit/) della dimensione.
 
 ```csharp
 public override Unit GetUnit(int dimension)
@@ -16,23 +16,23 @@ public override Unit GetUnit(int dimension)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dimension | Int32 | Numero di dimensione. |
+| dimensione | Int32 | Numero della dimensione. |
 
 ### Valore di ritorno
 
-Unità di dimensione.
+Unità della dimensione.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* è minore di 0 o maggiore o uguale a[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* è minore di 0 o maggiore o uguale a [`DimensionsCount`](../dimensionscount/) |
 
-### Guarda anche
+### Vedi anche
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

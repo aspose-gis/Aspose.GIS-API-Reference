@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.GetUnit
-second_title: Riferimento API Aspose.GIS per .NET
-description: LocalSpatialReferenceSystem metodo. OttieniUnitdi dimensione.
+title: "LocalSpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo LocalSpatialReferenceSystem. Ottieni l'unità della dimensione"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.spatialreferencing/localspatialreferencesystem/getunit/
 ---
 ## LocalSpatialReferenceSystem.GetUnit method
 
-Ottieni[`Unit`](../unit/)di dimensione.
+Ottieni [`Unit`](../unit/) della dimensione.
 
 ```csharp
 public override Unit GetUnit(int dimension)
@@ -16,23 +16,23 @@ public override Unit GetUnit(int dimension)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dimension | Int32 | Numero di dimensione. |
+| dimensione | Int32 | Numero della dimensione. |
 
 ### Valore di ritorno
 
-Unità di dimensione.
+Unità della dimensione.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* è minore di 0 o maggiore o uguale a[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* è minore di 0 o maggiore o uguale a [`DimensionsCount`](../dimensionscount/) |
 
-### Guarda anche
+### Vedi anche
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.Precision
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute proprietà. Ottiene o imposta il numero massimo di cifre decimali da memorizzare.
+title: "FeatureAttribute.Precision"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FeatureAttribute. Ottiene o imposta il numero massimo di cifre decimali da memorizzare"
 type: docs
 weight: 90
 url: /it/net/aspose.gis/featureattribute/precision/
@@ -20,10 +20,10 @@ public int? Precision { get; set; }
 | --- | --- |
 | InvalidOperationException | L'attributo è bloccato. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IMultiPoint.ToEditable
-second_title: Riferimento API Aspose.GIS per .NET
-description: IMultiPoint metodo. Ottiene una copia modificabile di questa geometria.
+title: "IMultiPoint.ToEditable"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "IMultiPoint metodo. Restituisce una copia modificabile di questa geometria"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geometries/imultipoint/toeditable/
@@ -18,11 +18,11 @@ public MultiPoint ToEditable()
 
 Una copia modificabile di questa geometria.
 
-### Guarda anche
+### Vedi anche
 
 * class [MultiPoint](../../multipoint/)
 * interface [IMultiPoint](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../imultipoint/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

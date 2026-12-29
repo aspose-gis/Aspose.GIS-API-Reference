@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.GeometryAsCollection
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeoJsonOptions proprietà. controlla la traduzione delle geometrie sì  avvolge le geometrie con GeometryCollection type
+title: "GeoJsonOptions.GeometryAsCollection"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeoJsonOptions property. controlla la traduzione delle geometrie sì  avvolge le geometrie con il tipo GeometryCollection"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.formats.geojson/geojsonoptions/geometryascollection/
 ---
 ## GeoJsonOptions.GeometryAsCollection property
 
-controlla la traduzione delle geometrie: sì - avvolge le geometrie con GeometryCollection type
+controlla la traduzione delle geometrie: sì - avvolgi le geometrie con il tipo GeometryCollection
 
 ```csharp
 public bool GeometryAsCollection { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

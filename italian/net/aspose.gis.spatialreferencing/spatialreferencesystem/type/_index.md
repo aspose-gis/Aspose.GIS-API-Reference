@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystem.Type
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Ottiene il tipo di questo SRS vedereSpatialReferenceSystemType .
+title: "SpatialReferenceSystem.Type"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Ottiene il tipo di questo SRS, vedi SpatialReferenceSystemType"
 type: docs
 weight: 170
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/type/
 ---
 ## SpatialReferenceSystem.Type property
 
-Ottiene il tipo di questo SRS, vedere[`SpatialReferenceSystemType`](../../spatialreferencesystemtype/) .
+Ottiene il tipo di questo SRS, vedi [`SpatialReferenceSystemType`](../../spatialreferencesystemtype/).
 
 ```csharp
 public abstract SpatialReferenceSystemType Type { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

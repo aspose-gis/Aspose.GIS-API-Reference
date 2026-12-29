@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalDatum
-second_title: Riferimento API Aspose.GIS per .NET
-description: VerticalSpatialReferenceSystem proprietà. Datum utilizzato in questo SRS.
+title: "VerticalSpatialReferenceSystem.VerticalDatum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà VerticalSpatialReferenceSystem. Datum utilizzato in questo SRS"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticaldatum/
@@ -14,11 +14,11 @@ Datum utilizzato in questo SRS.
 public VerticalDatum VerticalDatum { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [VerticalDatum](../../verticaldatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

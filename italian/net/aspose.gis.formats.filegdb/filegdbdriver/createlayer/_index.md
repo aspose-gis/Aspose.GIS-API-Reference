@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.CreateLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbDriver metodo. Crea un livello e lo apre per laggiunta di nuove funzionalità.
+title: "FileGdbDriver.CreateLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FileGdbDriver. Crea un layer e lo apre per aggiungere nuove feature"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.filegdb/filegdbdriver/createlayer/
 ---
 ## CreateLayer(string, FileGdbOptions) {#createlayer_8}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(string path, FileGdbOptions options)
@@ -16,32 +16,32 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del file. |
-| options | FileGdbOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del file. |
+| opzioni | FileGdbOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, FileGdbOptions, SpatialReferenceSystem) {#createlayer_9}
 
-Crea un livello e lo apre per l'aggiunta.
+Crea un layer e lo apre per l'aggiunta.
 
 ```csharp
 public VectorLayer CreateLayer(string path, FileGdbOptions options, 
@@ -50,35 +50,35 @@ public VectorLayer CreateLayer(string path, FileGdbOptions options,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del file. |
-| options | FileGdbOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del file. |
+| opzioni | FileGdbOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 | NotSupportedException | Il sistema di riferimento spaziale non è supportato dal driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crea un livello e lo apre per l'aggiunta.
+Crea un layer e lo apre per l'aggiunta.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -87,36 +87,36 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 | NotSupportedException | Il sistema di riferimento spaziale non è supportato dal driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, FileGdbOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Crea un livello e lo apre per l'aggiunta.
+Crea un layer e lo apre per l'aggiunta.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options, 
@@ -125,29 +125,29 @@ public VectorLayer CreateLayer(AbstractPath path, FileGdbOptions options,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | FileGdbOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | FileGdbOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 | NotSupportedException | Il sistema di riferimento spaziale non è supportato dal driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

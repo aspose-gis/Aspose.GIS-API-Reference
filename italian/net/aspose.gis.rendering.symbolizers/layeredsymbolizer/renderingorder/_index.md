@@ -1,24 +1,24 @@
 ---
-title: LayeredSymbolizer.RenderingOrder
-second_title: Riferimento API Aspose.GIS per .NET
-description: LayeredSymbolizer proprietà. Determina lordine di rendering. ByFeatures  esegue il rendering di tutti i simboli per lelemento quindi passa allelemento successivo.ByLayers  renderizza tutte le feature con il simbolizzatore quindi procedi al simbolizzatore successivo.
+title: "LayeredSymbolizer.RenderingOrder"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà LayeredSymbolizer. Determina l'ordine di rendering. ByFeatures  rende tutti i simbolizzatori per la caratteristica poi procede alla caratteristica successiva. ByLayers  rende tutte le caratteristiche con il simbolizzatore poi procede al simbolizzatore successivo"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/
 ---
 ## LayeredSymbolizer.RenderingOrder property
 
-Determina l'ordine di rendering. ByFeatures - esegue il rendering di tutti i simboli per l'elemento, quindi passa all'elemento successivo.ByLayers - renderizza tutte le feature con il simbolizzatore, quindi procedi al simbolizzatore successivo.
+Determina l'ordine di rendering. ByFeatures - renderizza tutti i simbolizzatori per la feature, poi passa alla feature successiva. ByLayers - renderizza tutte le feature con il simbolizzatore, poi passa al simbolizzatore successivo.
 
 ```csharp
 public RenderingOrder RenderingOrder { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

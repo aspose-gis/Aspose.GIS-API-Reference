@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection metodo. Rimuove la geometria specificata dalla raccolta.
+title: "GeometryCollection.RemoveAt"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryCollection. Rimuove la geometria specificata dalla collezione"
 type: docs
 weight: 180
 url: /it/net/aspose.gis.geometries/geometrycollection/removeat/
 ---
 ## GeometryCollection.RemoveAt method
 
-Rimuove la geometria specificata dalla raccolta.
+Rimuove la geometria specificata dalla collezione.
 
 ```csharp
 public void RemoveAt(int index)
@@ -16,18 +16,18 @@ public void RemoveAt(int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| index | Int32 | Indice della geometria da rimuovere. |
+| indice | Int32 | Indice della geometria da rimuovere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
 
-### Guarda anche
+### Vedi anche
 
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

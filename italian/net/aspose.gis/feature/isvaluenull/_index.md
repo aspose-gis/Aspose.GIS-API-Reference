@@ -1,14 +1,14 @@
 ---
-title: Feature.IsValueNull
-second_title: Riferimento API Aspose.GIS per .NET
-description: Feature metodo. Determina se lattributo specificato è stato impostato esplicitamente sunullo valore.
+title: "Feature.IsValueNull"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Feature. Determina se l'attributo specificato è stato impostato esplicitamente a valore null"
 type: docs
 weight: 80
 url: /it/net/aspose.gis/feature/isvaluenull/
 ---
 ## Feature.IsValueNull method
 
-Determina se l'attributo specificato è stato impostato esplicitamente su`nullo` valore.
+Determina se l'attributo specificato è stato esplicitamente impostato a valore `null`.
 
 ```csharp
 public bool IsValueNull(string attributeName)
@@ -20,7 +20,7 @@ public bool IsValueNull(string attributeName)
 
 ### Valore di ritorno
 
-`true` se il valore dell'attributo è`nullo` ; Altrimenti,`false` .
+`true` se il valore dell'attributo è `null`; altrimenti, `false`.
 
 ### Eccezioni
 
@@ -28,12 +28,12 @@ public bool IsValueNull(string attributeName)
 | --- | --- |
 | InvalidOperationException | L'attributo non è bloccato. |
 | ArgumentException | L'attributo con questo nome non esiste in questo livello. |
-| ArgumentNullException | Il nome dell'attributo è`nullo`. |
+| ArgumentNullException | Il nome dell'attributo è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../)
-* spazio dei nomi [Aspose.Gis](../../feature/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

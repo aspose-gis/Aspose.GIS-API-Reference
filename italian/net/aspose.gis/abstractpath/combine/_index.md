@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Combine
-second_title: Riferimento API Aspose.GIS per .NET
-description: AbstractPath metodo. Combina questoAbstractPath con componenti di percorso specificati.
+title: "AbstractPath.Combine"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo AbstractPath. Combina questo AbstractPath con i componenti di percorso specificati"
 type: docs
 weight: 50
 url: /it/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-Combina questo[`AbstractPath`](../) con componenti di percorso specificati.
+Combina questo [`AbstractPath`](../) con i componenti di percorso specificati.
 
 ```csharp
 public virtual AbstractPath Combine(string location)
@@ -16,20 +16,20 @@ public virtual AbstractPath Combine(string location)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | String | Un componente del percorso da aggiungere a this[`AbstractPath`](../). |
+| location | String | Un componente di percorso da aggiungere a questo [`AbstractPath`](../). |
 
 ### Valore di ritorno
 
-Un nuovo[`AbstractPath`](../) indicando un[`Location`](../location/) questa è una combinazione di posizioni di questo[`AbstractPath`](../)e l'argomento.
+Un nuovo [`AbstractPath`](../) che punta a una [`Location`](../location/) risultante dalla combinazione delle location di questo [`AbstractPath`](../) e dell'argomento.
 
-### Osservazioni
+## Osservazioni
 
-Di solito questo metodo non dovrebbe essere sovrascritto da un erede. L'implementazione predefinita lo concatena[`Location`](../location/) con l'argomento e chiama the[`WithLocation`](../withlocation/) con la stringa concatenata come argomento. Il risultato della combinazione è definito nel modo seguente:  Se l'argomento inizia con il[`Separator`](../separator/), il risultato della combinazione è uguale all'argomento; Altrimenti, se[`Location`](../location/) termina con il[`Separator`](../separator/) , il risultato della combinazione è uguale a` +`; Altrimenti, il risultato è uguale a` + +`
+Di solito questo metodo non dovrebbe essere sovrascritto da un erede. L'implementazione predefinita concatena questa [`Location`](../location/) con l'argomento e chiama il metodo [`WithLocation`](../withlocation/) passando la stringa concatenata come argomento. Il risultato della combinazione è definito nel modo seguente: Se l'argomento inizia con il [`Separator`](../separator/), il risultato della combinazione è uguale all'argomento; Altrimenti, se la [`Location`](../location/) termina con il [`Separator`](../separator/), il risultato della combinazione è uguale a ` + `; Altrimenti, il risultato è uguale a ` + + `
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../)
-* spazio dei nomi [Aspose.Gis](../../abstractpath/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

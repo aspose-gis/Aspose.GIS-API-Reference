@@ -1,31 +1,31 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Riferimento API Aspose.GIS per .NET
-description: DriverOptions proprietà. Una tolleranza da utilizzare per linearizzare le geometrie delle curve.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà DriverOptions. Una tolleranza da usare per linearizzare le geometrie curve."
 type: docs
 weight: 50
 url: /it/net/aspose.gis/driveroptions/linearizationtolerance/
 ---
 ## DriverOptions.LinearizationTolerance property
 
-Una tolleranza da utilizzare per linearizzare le geometrie delle curve.
+Una tolleranza da utilizzare per linearizzare le geometrie curve.
 
 ```csharp
 public double LinearizationTolerance { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-La tolleranza a cui passare[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) prima di aggiungere geometrie.
+La tolleranza da passare a [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) prima di aggiungere le geometrie.
 
-### Osservazioni
+## Osservazioni
 
-Questa è un'opzione di creazione - non influisce sull'apertura. Se il driver non supporta le geometrie non lineari, vengono linearizzate automaticamente. Questa proprietà specifica un argomento per il[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) metodo utilizzato per la linearizzazione.
+Questa è un'opzione di creazione - non influisce sull'apertura. Se il driver non supporta geometrie non lineari, queste vengono automaticamente linearizzate. Questa proprietà specifica un argomento per il metodo [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) che viene utilizzato per la linearizzazione.
 
-### Guarda anche
+### Vedi anche
 
 * class [DriverOptions](../)
-* spazio dei nomi [Aspose.Gis](../../driveroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

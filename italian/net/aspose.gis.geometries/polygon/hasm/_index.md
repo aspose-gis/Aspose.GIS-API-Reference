@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasM
-second_title: Riferimento API Aspose.GIS per .NET
-description: Polygon proprietà. Ottiene un valore che indica se questa istanza ha coordinate M.
+title: "Polygon.HasM"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Polygon. Restituisce un valore che indica se questa istanza ha la coordinata M"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geometries/polygon/hasm/
 ---
 ## Polygon.HasM property
 
-Ottiene un valore che indica se questa istanza ha coordinate M.
+Restituisce un valore che indica se questa istanza ha la coordinata M.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza ha coordinate M; Altrimenti,`false` .
+`true` se questa istanza ha la coordinata M; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [Polygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../polygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Formats.Kml
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Kml namespace fornisce classi per lavorare con il formato KML.
+title: "Aspose.Gis.Formats.Kml"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Il namespace Aspose.Gis.Formats.Kml fornisce classi per lavorare con il formato KML."
 type: docs
-weight: 120
+weight: 350
 url: /it/net/aspose.gis.formats.kml/
 ---
 `Aspose.Gis.Formats.Kml` namespace fornisce classi per lavorare con il formato KML.
@@ -18,6 +18,6 @@ url: /it/net/aspose.gis.formats.kml/
 
 | Enumerazione | Descrizione |
 | --- | --- |
-| [AltitudeModes](./altitudemodes/) | Modalità altitudine per geometrie KML. |
+| [AltitudeModes](./altitudemodes/) | Modalità di altitudine per le geometrie KML. |
 
 

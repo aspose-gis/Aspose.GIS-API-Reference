@@ -1,14 +1,14 @@
 ---
-title: WebTile.GetExtent
-second_title: Riferimento API Aspose.GIS per .NET
-description: WebTile metodo. Presenta unestensione spaziale di questo strato.
+title: "WebTile.GetExtent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo WebTile. Presenta un'estensione spaziale di questo layer"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.raster.web/webtile/getextent/
 ---
 ## WebTile.GetExtent method
 
-Presenta un'estensione spaziale di questo strato.
+Presenta l'estensione spaziale di questo livello.
 
 ```csharp
 public abstract Extent GetExtent()
@@ -16,13 +16,13 @@ public abstract Extent GetExtent()
 
 ### Valore di ritorno
 
-Un'estensione spaziale di questo strato.
+Un'estensione spaziale di questo layer.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WebTile](../)
-* spazio dei nomi [Aspose.Gis.Raster.Web](../../webtile/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

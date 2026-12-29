@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Formats.PostGis
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.PostGis namespace fornisce classi per lavorare con il database PostGIS.
+title: "Aspose.Gis.Formats.PostGis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Il namespace Aspose.Gis.Formats.PostGis fornisce classi per lavorare con il database PostGIS."
 type: docs
-weight: 170
+weight: 410
 url: /it/net/aspose.gis.formats.postgis/
 ---
 `Aspose.Gis.Formats.PostGis` namespace fornisce classi per lavorare con il database PostGIS.

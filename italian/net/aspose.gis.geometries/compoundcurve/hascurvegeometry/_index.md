@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasCurveGeometry
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Ottiene un valore che indica se questa geometria è o contiene geometria curva non lineare.
+title: "CompoundCurve.HasCurveGeometry"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CompoundCurve proprietà. Restituisce un valore che indica se questa geometria è o contiene una curva non lineare"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.geometries/compoundcurve/hascurvegeometry/
 ---
 ## CompoundCurve.HasCurveGeometry property
 
-Ottiene un valore che indica se questa geometria è o contiene geometria curva (non lineare).
+Restituisce un valore che indica se questa geometria è o contiene geometria curva (non lineare).
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`false` se questa geometria e tutte le geometrie che contiene sono lineari; Altrimenti,`true` .
+`false` se questa geometria e tutte le geometrie che contiene sono lineari; altrimenti, `true`.
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

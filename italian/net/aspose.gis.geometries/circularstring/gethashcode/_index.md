@@ -1,14 +1,14 @@
 ---
-title: CircularString.GetHashCode
-second_title: Riferimento API Aspose.GIS per .NET
-description: CircularString metodo. Funge da funzione hash predefinita.
+title: "CircularString.GetHashCode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CircularString method. Funziona come funzione hash predefinita"
 type: docs
 weight: 160
 url: /it/net/aspose.gis.geometries/circularstring/gethashcode/
 ---
 ## CircularString.GetHashCode method
 
-Funge da funzione hash predefinita.
+Funziona come funzione hash predefinita.
 
 ```csharp
 public override int GetHashCode()
@@ -18,10 +18,10 @@ public override int GetHashCode()
 
 Un codice hash per l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

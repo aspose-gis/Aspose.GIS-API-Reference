@@ -1,14 +1,14 @@
 ---
-title: Geometry.AsText
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Traduce questa geometria nella sua rappresentazione WellKnown Text.
+title: "Geometry.AsText"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Converte questa geometria nella sua rappresentazione WellKnown Text"
 type: docs
 weight: 130
 url: /it/net/aspose.gis.geometries/geometry/astext/
 ---
 ## AsText() {#astext}
 
-Traduce questa geometria nella sua rappresentazione Well-Known Text.
+Trasforma questa geometria nella sua rappresentazione Well-Known Text.
 
 ```csharp
 public string AsText()
@@ -18,21 +18,21 @@ public string AsText()
 
 Rappresentazione Well-Known Text di questa geometria.
 
-### Osservazioni
+## Osservazioni
 
-L'output di questo metodo è presenteIso Variante WKT. Il formato numerico predefinito è[`General`](../../../aspose.gis/numericformat/general/) (con precisione "0").
+L'output di questo metodo è nella variante Iso WKT. Il formato numerico predefinito è [`General`](../../../aspose.gis/numericformat/general/) (con precisione "0").
 
-### Guarda anche
+### Vedi anche
 
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-Traduce questa geometria nella sua rappresentazione Well-Known Text.
+Trasforma questa geometria nella sua rappresentazione Well-Known Text.
 
 ```csharp
 public string AsText(WktVariant variant)
@@ -40,7 +40,7 @@ public string AsText(WktVariant variant)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| variant | WktVariant | Variante di testo noto da utilizzare. |
+| variante | WktVariant | Variante Well-Known Text da utilizzare. |
 
 ### Valore di ritorno
 
@@ -50,25 +50,25 @@ Rappresentazione Well-Known Text di questa geometria.
 
 | eccezione | condizione |
 | --- | --- |
-| NotSupportedException | La geometria non può essere rappresentata nella variante WKT richiesta. Attualmente questo accade quando [`HasCurveGeometry`](../hascurvegeometry/) della geometria è`true` e la variante WKT è SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* non è valido[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | La geometria non può essere rappresentata nella variante WKT richiesta. Attualmente ciò accade quando [`HasCurveGeometry`](../hascurvegeometry/) della geometria è `true` e la variante WKT è SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* non è un [`WktVariant`](../../wktvariant/) valido. |
 
-### Osservazioni
+## Osservazioni
 
-Il formato numerico predefinito è[`General`](../../../aspose.gis/numericformat/general/) (con precisione "0").
+Il formato numerico predefinito è [`General`](../../../aspose.gis/numericformat/general/) (con precisione "0").
 
-### Guarda anche
+### Vedi anche
 
 * enum [WktVariant](../../wktvariant/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-Traduce questa geometria nella sua rappresentazione Well-Known Text.
+Trasforma questa geometria nella sua rappresentazione Well-Known Text.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
@@ -76,8 +76,8 @@ public string AsText(WktVariant variant, NumericFormat format)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| variant | WktVariant | Variante di testo noto da utilizzare. |
-| format | NumericFormat | Formato delle coordinate per la conversione in stringa. Vedi il[`NumericFormat`](../../../aspose.gis/numericformat/) capirlo. |
+| variante | WktVariant | Variante Well-Known Text da utilizzare. |
+| format | NumericFormat | Formato delle coordinate per la conversione in stringa. Vedi il [`NumericFormat`](../../../aspose.gis/numericformat/) per ottenerlo. |
 
 ### Valore di ritorno
 
@@ -87,15 +87,15 @@ Rappresentazione Well-Known Text di questa geometria.
 
 | eccezione | condizione |
 | --- | --- |
-| NotSupportedException | La geometria non può essere rappresentata nella variante WKT richiesta. Attualmente questo accade quando [`HasCurveGeometry`](../hascurvegeometry/) della geometria è`true` e la variante WKT è SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* non è valido[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | La geometria non può essere rappresentata nella variante WKT richiesta. Attualmente ciò accade quando [`HasCurveGeometry`](../hascurvegeometry/) della geometria è `true` e la variante WKT è SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* non è un [`WktVariant`](../../wktvariant/) valido. |
 
-### Guarda anche
+### Vedi anche
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

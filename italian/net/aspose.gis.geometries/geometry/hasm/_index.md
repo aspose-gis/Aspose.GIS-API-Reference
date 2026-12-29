@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasM
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry proprietà. Ottiene un valore che indica se questa istanza ha coordinate M.
+title: "Geometry.HasM"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Geometry. Restituisce un valore che indica se questa istanza ha la coordinata M."
 type: docs
 weight: 50
 url: /it/net/aspose.gis.geometries/geometry/hasm/
 ---
 ## Geometry.HasM property
 
-Ottiene un valore che indica se questa istanza ha coordinate M.
+Restituisce un valore che indica se questa istanza ha la coordinata M.
 
 ```csharp
 public virtual bool HasM { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza ha coordinate M; Altrimenti,`false` .
+`true` se questa istanza ha la coordinata M; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

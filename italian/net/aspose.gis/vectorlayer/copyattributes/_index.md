@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer metodo. Copia gli attributi di altriVectorLayer a questo.
+title: "VectorLayer.CopyAttributes"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo VectorLayer. Copia gli attributi di un altro VectorLayer in questo"
 type: docs
 weight: 110
 url: /it/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-Copia gli attributi di altri[`VectorLayer`](../) a questo.
+Copia gli attributi di un altro [`VectorLayer`](../) in questo.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
@@ -22,20 +22,20 @@ public void CopyAttributes(FeaturesSequence featuresSequence)
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il livello di input è`null`. |
+| ArgumentNullException | Il layer di input è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-Copia gli attributi di altri[`VectorLayer`](../) a questo.
+Copia gli attributi di un altro [`VectorLayer`](../) in questo.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
@@ -44,20 +44,20 @@ public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConvert
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | La sequenza di feature da cui copiare gli attributi. |
-| converter | IAttributesConverter | Un esempio di costume[`IAttributesConverter`](../../iattributesconverter/) che elaborerà gli attributi uno per uno. |
+| converter | IAttributesConverter | Un'istanza di un [`IAttributesConverter`](../../iattributesconverter/) personalizzato che elaborerà gli attributi uno per uno. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il livello di input è`null`. |
+| ArgumentNullException | Il layer di input è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

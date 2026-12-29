@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsCompound
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Restituisce se questo SRS è composto ununione di due SRS. Le seguenti combinazioni di SRS in SRS composto sono considerate valide SRS geografico  SRS verticale in questo caso il tipo di SRS composto saràGeographic . SRS proiettato  SRS verticale in questo caso il tipo di SRS composto saràProjected . Se la combinazione di SRS è diversa il tipo di SRS composto saràUnknown .
+title: "SpatialReferenceSystem.IsCompound"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Restituisce se questo SRS è composto, un'unione di due SRS. Le seguenti combinazioni di SRS in un SRS composto sono considerate valide: Geographic SRS + Vertical SRS; in questo caso il tipo di SRS composto sarà Geographic. Projected SRS + Vertical SRS; in questo caso il tipo di SRS composto sarà Projected. Se la combinazione di SRS differisce, il tipo di SRS composto sarà Unknown."
 type: docs
 weight: 130
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/
 ---
 ## SpatialReferenceSystem.IsCompound property
 
-Restituisce se questo SRS è composto (un'unione di due SRS). Le seguenti combinazioni di SRS in SRS composto sono considerate valide: SRS geografico + SRS verticale, in questo caso il tipo di SRS composto saràGeographic . SRS proiettato + SRS verticale, in questo caso il tipo di SRS composto saràProjected . Se la combinazione di SRS è diversa, il tipo di SRS composto saràUnknown .
+Restituisce se questo SRS è composto (un'unione di due SRS). Le seguenti combinazioni di SRS in un SRS composto sono considerate valide: Geographic SRS + Vertical SRS, in tal caso il tipo di SRS composto sarà Geographic. Projected SRS + Vertical SRS, in tal caso il tipo di SRS composto sarà Projected. Se la combinazione di SRS differisce, il tipo di SRS composto sarà Unknown.
 
 ```csharp
 public virtual bool IsCompound { get; }
 ```
 
-### Osservazioni
+## Osservazioni
 
 In WKT questo è COMPD_CS.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

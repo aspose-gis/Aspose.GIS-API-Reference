@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.CreateMidpoints
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryOperations metodo. Crea punti medi aggiungendo un nuovo punto nel mezzo a ciascun segmento.
+title: "GeometryOperations.CreateMidpoints"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryOperations. Crea punti medi aggiungendo un nuovo punto al centro di ogni segmento"
 type: docs
-weight: 20
+weight: 30
 url: /it/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-Crea punti medi aggiungendo un nuovo punto nel mezzo a ciascun segmento.
+Crea punti medi aggiungendo un nuovo punto al centro di ciascun segmento.
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
@@ -16,17 +16,17 @@ public static IGeometry CreateMidpoints(IGeometry geometry)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometry | IGeometry | Geometria per la lavorazione. |
+| geometria | IGeometry | Geometria per l'elaborazione. |
 
 ### Valore di ritorno
 
 La geometria dopo l'elaborazione.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../geometryoperations/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

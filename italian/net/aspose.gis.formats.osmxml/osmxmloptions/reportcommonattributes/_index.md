@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.ReportCommonAttributes
-second_title: Riferimento API Aspose.GIS per .NET
-description: OsmXmlOptions proprietà. Riporta gli attributi OSM comuni visibile versione set di modifiche timestamp utente e uid. Gli attributi comuni verranno riportati come attributi delle caratteristiche con il prefisso osm_ ad esempio osm_user osm_timestamp ecc.
+title: "OsmXmlOptions.ReportCommonAttributes"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà OsmXmlOptions. Riporta gli attributi OSM comuni: versione visibile, changeset, timestamp, utente e uid. Gli attributi comuni saranno riportati come attributi di feature con prefisso osm_, ad es. osm_user, osm_timestamp, ecc"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.osmxml/osmxmloptions/reportcommonattributes/
 ---
 ## OsmXmlOptions.ReportCommonAttributes property
 
-Riporta gli attributi OSM comuni: visibile, versione, set di modifiche, timestamp, utente e uid. Gli attributi comuni verranno riportati come attributi delle caratteristiche con il prefisso "osm_", ad esempio osm_user, osm_timestamp, ecc.
+Riporta gli attributi OSM comuni: visible, version, changeset, timestamp, user e uid. Gli attributi comuni saranno riportati come attributi delle feature con il prefisso \"osm_\", ad es. osm_user, osm_timestamp, ecc.
 
 ```csharp
 public bool ReportCommonAttributes { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [OsmXmlOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LongitudeAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeographicSpatialReferenceSystemParameters proprietà. Asse che descrive la longitudine. Limpostazione predefinita è lasse con direzione est.
+title: "GeographicSpatialReferenceSystemParameters.LongitudeAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeographicSpatialReferenceSystemParameters proprietà. Asse che descrive la longitudine. Il valore predefinito è un asse con direzione est."
 type: docs
 weight: 60
 url: /it/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LongitudeAxis property
 
-Asse che descrive la longitudine. L'impostazione predefinita è l'asse con direzione est.
+Asse che descrive la longitudine. Il valore predefinito è l'asse con direzione est.
 
 ```csharp
 public Axis LongitudeAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis LongitudeAxis { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Lanciato dal palleggiatore se la direzione dell'asse non lo èEast OWest . |
+| ArgumentException | Generato dal setter se la direzione dell'asse non è Est o Ovest. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

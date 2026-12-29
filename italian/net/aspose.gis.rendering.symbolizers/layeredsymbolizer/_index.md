@@ -1,14 +1,14 @@
 ---
-title: Class LayeredSymbolizer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer classe. Un simbolo che rende molti altri simboli.
+title: "Classe LayeredSymbolizer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.LayeredSymbolizer. Un simbolizzatore che rende diversi altri simbolizzatori"
 type: docs
-weight: 1830
+weight: 4280
 url: /it/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/
 ---
 ## LayeredSymbolizer class
 
-Un simbolo che rende molti altri simboli.
+Un symbolizer che rende diversi altri symbolizer.
 
 ```csharp
 public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolizer>
@@ -25,21 +25,21 @@ public class LayeredSymbolizer : VectorSymbolizer, IReadOnlyList<VectorSymbolize
 
 | Nome | Descrizione |
 | --- | --- |
-| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Ottiene il numero di simboli. |
-| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Ottiene il simbolo in corrispondenza dell'indice specificato. |
-| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Determina l'ordine di rendering. ByFeatures - esegue il rendering di tutti i simboli per l'elemento, quindi passa all'elemento successivo.ByLayers - renderizza tutte le feature con il simbolizzatore, quindi procedi al simbolizzatore successivo. |
+| [Count](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/count/) { get; } | Ottiene il numero di simbolizzatori. |
+| [Item](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/item/) { get; } | Ottiene il simbolizzatore all'indice specificato. |
+| [RenderingOrder](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/renderingorder/) { get; set; } | Determina l'ordine di rendering. ByFeatures - renderizza tutti i simbolizzatori per la feature, poi passa alla feature successiva. ByLayers - renderizza tutte le feature con il simbolizzatore, poi passa al simbolizzatore successivo. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Aggiunge il simbolo specificato. |
-| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Restituisce un enumeratore che scorre la raccolta. |
+| [Add](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/add/)(VectorSymbolizer) | Aggiunge il simbolizzatore specificato. |
+| [GetEnumerator](../../aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/)() | Restituisce un enumeratore che itera attraverso la collezione. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

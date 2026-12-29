@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZScale
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbCoordinatePrecisionGrid proprietà. Ottiene o imposta la scala della coordinata Z. Se impostato sunull viene utilizzato il valore predefinito.
+title: "FileGdbCoordinatePrecisionGrid.ZScale"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà di FileGdbCoordinatePrecisionGrid. Ottiene o imposta la scala della coordinata Z. Se impostata a null viene usato il valore predefinito"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZScale property
 
-Ottiene o imposta la scala della coordinata Z. Se impostato su`null` viene utilizzato il valore predefinito.
+Ottiene o imposta la scala della coordinata Z. Se impostato a `null` viene utilizzato il valore predefinito.
 
 ```csharp
 public double? ZScale { get; set; }
@@ -18,16 +18,16 @@ public double? ZScale { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'argomentazione non è positiva. |
+| ArgumentOutOfRangeException | L'argomento non è positivo. |
 
-### Osservazioni
+## Osservazioni
 
-Il valore predefinito è`ZScale = 1 / ZTolleranza * 10` .
+Il valore predefinito è `ZScale = 1 / ZTolerance * 10`.
 
-### Guarda anche
+### Vedi anche
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

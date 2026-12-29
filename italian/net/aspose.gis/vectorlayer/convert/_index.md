@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Convert
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer metodo. Converti un livello in un formato diverso.
+title: "VectorLayer.Convert"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo VectorLayer. Converte un layer in un formato diverso."
 type: docs
-weight: 200
+weight: 220
 url: /it/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
 
-Converti un livello in un formato diverso.
+Converti un layer in un formato diverso.
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -17,29 +17,29 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourcePath | String | Percorso del livello che verrà convertito. |
-| sourceDriver | FileDriver | Il driver di formato per il livello di origine. |
-| destinationPath | String | Percorso del livello che verrà creato come risultato della conversione. |
-| destinationDriver | FileDriver | Il driver di formato per il livello di destinazione. |
+| sourcePath | String | Percorso del layer che sarà convertito. |
+| sourceDriver | FileDriver | Il driver di formato per il layer di origine. |
+| destinationPath | String | Percorso del layer che sarà creato come risultato della conversione. |
+| destinationDriver | FileDriver | Il driver di formato per il layer di destinazione. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Entrambi i percorsi lo sono`null`. |
+| ArgumentNullException | Uno dei percorsi è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver) {#convert}
 
-Converti un livello in un formato diverso.
+Converti un layer in un formato diverso.
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -48,30 +48,30 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Percorso del livello che verrà convertito. |
-| sourceDriver | FileDriver | Il driver di formato per il livello di origine. |
-| destinationPath | AbstractPath | Percorso del livello che verrà creato come risultato della conversione. |
-| destinationDriver | FileDriver | Il driver di formato per il livello di destinazione. |
+| sourcePath | AbstractPath | Percorso del layer che sarà convertito. |
+| sourceDriver | FileDriver | Il driver di formato per il layer di origine. |
+| destinationPath | AbstractPath | Percorso del layer che sarà creato come risultato della conversione. |
+| destinationDriver | FileDriver | Il driver di formato per il layer di destinazione. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Entrambi i percorsi lo sono`null`. |
+| ArgumentNullException | Uno dei percorsi è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(string, FileDriver, string, FileDriver, ConversionOptions) {#convert_3}
 
-Converti un livello in un formato diverso.
+Converti un layer in un formato diverso.
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -80,36 +80,36 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourcePath | String | Percorso del livello che verrà convertito. |
-| sourceDriver | FileDriver | Il driver di formato per il livello di origine. |
-| destinationPath | String | Percorso del livello che verrà creato come risultato della conversione. |
-| destinationDriver | FileDriver | Il driver di formato per il livello di destinazione. |
-| options | ConversionOptions | Opzioni per la procedura di conversione. |
+| sourcePath | String | Percorso del layer che sarà convertito. |
+| sourceDriver | FileDriver | Il driver di formato per il layer di origine. |
+| destinationPath | String | Percorso del layer che sarà creato come risultato della conversione. |
+| destinationDriver | FileDriver | Il driver di formato per il layer di destinazione. |
+| opzioni | ConversionOptions | Opzioni per la procedura di conversione. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Entrambi i percorsi lo sono`null`. |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| [GisException](../../gisexception/) | Errore durante la lettura o la scrittura dell'elemento nel/dal file. |
+| ArgumentNullException | Uno dei percorsi è `null`. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| [GisException](../../gisexception/) | Errore nella lettura o scrittura della feature da/al file. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Sistema di riferimento spaziale specificato in*options* non è supportato da*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La trasformazione della geometria delle feature dal sistema di riferimento spaziale di origine al sistema di riferimento spaziale di destinazione non è riuscita. |
+| NotSupportedException | Il sistema di riferimento spaziale specificato in *options* non è supportato da *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La trasformazione della geometria delle feature dal sistema di riferimento spaziale di origine a quello di destinazione è fallita. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver, ConversionOptions) {#convert_1}
 
-Converti un livello in un formato diverso.
+Converti un layer in un formato diverso.
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -118,30 +118,30 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Percorso del livello che verrà convertito. |
-| sourceDriver | FileDriver | Il driver di formato per il livello di origine. |
-| destinationPath | AbstractPath | Percorso del livello che verrà creato come risultato della conversione. |
-| destinationDriver | FileDriver | Il driver di formato per il livello di destinazione. |
-| options | ConversionOptions | Opzioni per la procedura di conversione. |
+| sourcePath | AbstractPath | Percorso del layer che sarà convertito. |
+| sourceDriver | FileDriver | Il driver di formato per il layer di origine. |
+| destinationPath | AbstractPath | Percorso del layer che sarà creato come risultato della conversione. |
+| destinationDriver | FileDriver | Il driver di formato per il layer di destinazione. |
+| opzioni | ConversionOptions | Opzioni per la procedura di conversione. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Entrambi i percorsi lo sono`null`. |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| [GisException](../../gisexception/) | Errore durante la lettura o la scrittura dell'elemento nel/dal file. |
+| ArgumentNullException | Uno dei percorsi è `null`. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| [GisException](../../gisexception/) | Errore nella lettura o scrittura della feature da/al file. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Sistema di riferimento spaziale specificato in*options* non è supportato da*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La trasformazione della geometria delle feature dal sistema di riferimento spaziale di origine al sistema di riferimento spaziale di destinazione non è riuscita. |
+| NotSupportedException | Il sistema di riferimento spaziale specificato in *options* non è supportato da *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | La trasformazione della geometria delle feature dal sistema di riferimento spaziale di origine a quello di destinazione è fallita. |
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

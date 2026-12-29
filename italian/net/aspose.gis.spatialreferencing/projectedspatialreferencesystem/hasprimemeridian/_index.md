@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.HasPrimeMeridian
-second_title: Riferimento API Aspose.GIS per .NET
-description: ProjectedSpatialReferenceSystem proprietà. Restituisce vero poiché lSRS proiettato ha sempre il primo meridiano.
+title: "ProjectedSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà ProjectedSpatialReferenceSystem. Restituisce true poiché i SRS proiettati hanno sempre il meridiano primario"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/
 ---
 ## ProjectedSpatialReferenceSystem.HasPrimeMeridian property
 
-Restituisce vero, poiché l'SRS proiettato ha sempre il primo meridiano.
+Restituisce true, poiché i SRS proiettati hanno sempre il meridiano primario.
 
 ```csharp
 public bool HasPrimeMeridian { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [ProjectedSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

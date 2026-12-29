@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Formats.MapInfoTab
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.MapInfoTab namespace fornisce classi per lavorare con il formato MapInfo Tab.
+title: "Aspose.Gis.Formats.MapInfoTab"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Il namespace Aspose.Gis.Formats.MapInfoTab fornisce classi per lavorare con il formato MapInfo Tab"
 type: docs
-weight: 150
+weight: 380
 url: /it/net/aspose.gis.formats.mapinfotab/
 ---
 `Aspose.Gis.Formats.MapInfoTab` namespace fornisce classi per lavorare con il formato MapInfo Tab.

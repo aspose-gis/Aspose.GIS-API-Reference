@@ -1,28 +1,28 @@
 ---
-title: IGeometry.GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometry proprietà. Ottiene il tipo di geometria.
+title: "IGeometry.GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà IGeometry. Restituisce il tipo della geometria"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/igeometry/geometrytype/
 ---
 ## IGeometry.GeometryType property
 
-Ottiene il tipo di geometria.
+Ottiene il tipo della geometria.
 
 ```csharp
 public GeometryType GeometryType { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il tipo di geometria.
+Il tipo della geometria.
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryType](../../geometrytype/)
 * interface [IGeometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

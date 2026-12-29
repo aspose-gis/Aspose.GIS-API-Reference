@@ -1,14 +1,14 @@
 ---
-title: ICompoundCurve.Item
-second_title: Riferimento API Aspose.GIS per .NET
-description: ICompoundCurve proprietà. Ottiene ilICurve allindice specificato.
+title: "ICompoundCurve.Item"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "ICompoundCurve proprietà. Ottiene l'ICurve all'indice specificato"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/icompoundcurve/item/
 ---
 ## ICompoundCurve indexer
 
-Ottiene il[`ICurve`](../../icurve/) all'indice specificato.
+Ottiene il [`ICurve`](../../icurve/) all'indice specificato.
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -16,17 +16,17 @@ public ICurve this[int index] { get; }
 
 | Parametro | Descrizione |
 | --- | --- |
-| index | L'indice. |
+| indice | L'indice. |
 
-### Valore della proprietà
+### Property Value
 
-Il[`ICurve`](../../icurve/) .
+Il [`ICurve`](../../icurve/).
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurve](../../icurve/)
 * interface [ICompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../icompoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

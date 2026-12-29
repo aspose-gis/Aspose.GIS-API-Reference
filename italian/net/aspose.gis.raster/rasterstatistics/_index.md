@@ -1,14 +1,14 @@
 ---
-title: Class RasterStatistics
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster.RasterStatistics classe. Le statistiche per qualsiasi layer raster.
+title: "Classe RasterStatistics"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Raster.RasterStatistics. Le statistiche per qualsiasi livello raster"
 type: docs
-weight: 1420
+weight: 3860
 url: /it/net/aspose.gis.raster/rasterstatistics/
 ---
 ## RasterStatistics class
 
-Le statistiche per qualsiasi layer raster.
+Le statistiche per qualsiasi livello raster.
 
 ```csharp
 public class RasterStatistics
@@ -18,11 +18,11 @@ public class RasterStatistics
 
 | Nome | Descrizione |
 | --- | --- |
-| [Count](../../aspose.gis.raster/rasterstatistics/count/) { get; } | Numero di celle o pixel conteggiati per le statistiche di riepilogo. |
-| [Max](../../aspose.gis.raster/rasterstatistics/max/) { get; } | Valore massimo delle celle contate o valori dei pixel. |
-| [Mean](../../aspose.gis.raster/rasterstatistics/mean/) { get; } | Media aritmetica di tutte le celle contate o valori di pixel. |
-| [Min](../../aspose.gis.raster/rasterstatistics/min/) { get; } | Valore minimo delle celle contate o dei valori dei pixel. |
-| [Sum](../../aspose.gis.raster/rasterstatistics/sum/) { get; } | Somma di tutte le celle contate o dei valori dei pixel. |
+| [Count](../../aspose.gis.raster/rasterstatistics/count/) { get; } | Numero di celle o pixel conteggiati per le statistiche riepilogative. |
+| [Max](../../aspose.gis.raster/rasterstatistics/max/) { get; } | Valore massimo delle celle o dei valori dei pixel conteggiati. |
+| [Mean](../../aspose.gis.raster/rasterstatistics/mean/) { get; } | Media aritmetica di tutte le celle o i valori dei pixel conteggiati. |
+| [Min](../../aspose.gis.raster/rasterstatistics/min/) { get; } | Valore minimo delle celle o dei valori dei pixel conteggiati. |
+| [Sum](../../aspose.gis.raster/rasterstatistics/sum/) { get; } | Somma di tutte le celle o i valori dei pixel conteggiati. |
 
 ## Metodi
 
@@ -30,9 +30,9 @@ public class RasterStatistics
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterstatistics/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

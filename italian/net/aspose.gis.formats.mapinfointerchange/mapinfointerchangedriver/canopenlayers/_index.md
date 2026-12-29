@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CanOpenLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapInfoInterchangeDriver proprietà. Ottiene un valore che indica se questo driver può aprire layer vettoriali.
+title: "MapInfoInterchangeDriver.CanOpenLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà MapInfoInterchangeDriver. Restituisce un valore che indica se questo driver può aprire layer vettoriali"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/canopenlayers/
 ---
 ## MapInfoInterchangeDriver.CanOpenLayers property
 
-Ottiene un valore che indica se questo driver può aprire layer vettoriali.
+Restituisce un valore che indica se questo driver può aprire layer vettoriali.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può aprire livelli vettoriali; Altrimenti,`false` .
+`true`, se questo driver può aprire layer vettoriali; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [MapInfoInterchangeDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

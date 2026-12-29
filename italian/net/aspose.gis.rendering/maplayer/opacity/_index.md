@@ -1,7 +1,7 @@
 ---
-title: MapLayer.Opacity
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapLayer proprietà. Opacità del livello.
+title: "MapLayer.Opacity"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà di MapLayer. Opacità del layer"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering/maplayer/opacity/
@@ -18,12 +18,12 @@ public double Opacity { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'argomento è minore di 0 o maggiore di 1. |
+| ArgumentOutOfRangeException | L'argomento è inferiore a 0 o superiore a 1. |
 
-### Guarda anche
+### Vedi anche
 
 * class [MapLayer](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../maplayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

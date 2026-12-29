@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsRounding
-second_title: Riferimento API Aspose.GIS per .NET
-description: PrecisionModel proprietà. Ottiene un valore che indica se questo modello di precisione sta arrotondando.
+title: "PrecisionModel.IsRounding"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "PrecisionModel property. Ottiene un valore che indica se questo modello di precisione è arrotondato"
 type: docs
 weight: 40
 url: /it/net/aspose.gis/precisionmodel/isrounding/
 ---
 ## PrecisionModel.IsRounding property
 
-Ottiene un valore che indica se questo modello di precisione sta arrotondando.
+Ottiene un valore che indica se questo modello di precisione è arrotondato.
 
 ```csharp
 public bool IsRounding { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questo modello di precisione sta arrotondando;`false` Altrimenti.
+`true` se questo modello di precisione è arrotondato; `false` altrimenti.
 
-### Guarda anche
+### Vedi anche
 
 * class [PrecisionModel](../)
-* spazio dei nomi [Aspose.Gis](../../precisionmodel/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.ToEditable
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon metodo. Ottiene una copia modificabile di questa geometria.
+title: "CurvePolygon.ToEditable"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo CurvePolygon. Restituisce una copia modificabile di questa geometria"
 type: docs
 weight: 170
 url: /it/net/aspose.gis.geometries/curvepolygon/toeditable/
@@ -18,10 +18,10 @@ public CurvePolygon ToEditable()
 
 Una copia modificabile di questa geometria.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.GetEnumerator
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttributeCollection metodo. Restituisce un enumeratore che scorre la raccolta.
+title: "FeatureAttributeCollection.GetEnumerator"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FeatureAttributeCollection. Restituisce un enumeratore che itera attraverso la raccolta"
 type: docs
 weight: 60
 url: /it/net/aspose.gis/featureattributecollection/getenumerator/
 ---
 ## FeatureAttributeCollection.GetEnumerator method
 
-Restituisce un enumeratore che scorre la raccolta.
+Restituisce un enumeratore che itera attraverso la collezione.
 
 ```csharp
 public IEnumerator<FeatureAttribute> GetEnumerator()
@@ -16,13 +16,13 @@ public IEnumerator<FeatureAttribute> GetEnumerator()
 
 ### Valore di ritorno
 
-Un enumeratore che può essere usato per scorrere la raccolta.
+Un enumeratore che può essere usato per iterare attraverso la collezione.
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* spazio dei nomi [Aspose.Gis](../../featureattributecollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

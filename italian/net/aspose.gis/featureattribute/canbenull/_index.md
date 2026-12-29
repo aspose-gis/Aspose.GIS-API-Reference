@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.CanBeNull
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute proprietà. Ottiene un valore che indica se questa istanza può essere nulla.
+title: "FeatureAttribute.CanBeNull"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FeatureAttribute. Restituisce un valore che indica se questa istanza può essere nulla"
 type: docs
 weight: 20
 url: /it/net/aspose.gis/featureattribute/canbenull/
@@ -14,9 +14,9 @@ Ottiene un valore che indica se questa istanza può essere nulla.
 public bool CanBeNull { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza può essere nulla; Altrimenti,`false` .
+`true` se questa istanza può essere null; altrimenti, `false`.
 
 ### Eccezioni
 
@@ -24,10 +24,10 @@ public bool CanBeNull { get; set; }
 | --- | --- |
 | InvalidOperationException | L'attributo è bloccato. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

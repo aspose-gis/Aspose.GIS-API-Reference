@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.MapLayer classe. UNLivello mappa è una classe base per i layer allinterno diMap.
+title: "Classe MapLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Rendering.MapLayer class. Un MapLayer è una classe base per i layer all'interno della Map"
 type: docs
-weight: 1730
+weight: 4180
 url: /it/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-UN`Livello mappa` è una classe base per i layer all'interno di[`Map`](../map/).
+Un `MapLayer` è una classe base per i layer all'interno del [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -24,11 +24,11 @@ public abstract class MapLayer : IDisposable
 
 | Nome | Descrizione |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Smaltisce le risorse. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Rilascia le risorse. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

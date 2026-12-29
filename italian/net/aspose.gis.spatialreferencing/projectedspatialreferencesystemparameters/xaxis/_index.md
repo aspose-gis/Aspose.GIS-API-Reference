@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: ProjectedSpatialReferenceSystemParameters proprietà. Asse che descrive la dimensione X orizzontale. Il valore predefinito è lasse con direzione est.
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "ProjectedSpatialReferenceSystemParameters property. Asse che descrive la dimensione orizzontale X. Per impostazione predefinita è l'asse con direzione est."
 type: docs
 weight: 80
 url: /it/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-Asse che descrive la dimensione X (orizzontale). Il valore predefinito è l'asse con direzione est.
+Asse che descrive la dimensione X (orizzontale). Predefinito è l'asse con direzione est.
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis XAxis { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Lanciato dal palleggiatore se la direzione dell'asse non lo èEast OWest . |
+| ArgumentException | Generato dal setter se la direzione dell'asse non è Est o Ovest. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: MapGeneratorOptions.Width
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapGeneratorOptions proprietà. Larghezza della mappa conteggio delle colonne.
+title: "MapGeneratorOptions.Width"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MapGeneratorOptions proprietà. Larghezza del conteggio delle colonne della mappa"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
 ---
 ## MapGeneratorOptions.Width property
 
-Larghezza della mappa (conteggio delle colonne).
+Larghezza della mappa (conteggio colonne).
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MapGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

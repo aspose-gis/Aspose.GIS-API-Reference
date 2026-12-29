@@ -1,14 +1,14 @@
 ---
-title: MapGeneratorOptions.Clone
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapGeneratorOptions metodo. Clona oggetto luno con laltro.
+title: "MapGeneratorOptions.Clone"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MapGeneratorOptions metodo. Clona l'oggetto in un altro"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/
 ---
 ## MapGeneratorOptions.Clone method
 
-Clona oggetto l'uno con l'altro.
+Clona l'oggetto in un altro.
 
 ```csharp
 public MapGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public MapGeneratorOptions Clone()
 
 ### Valore di ritorno
 
-Clona oggetto l'uno con l'altro[`MapGeneratorOptions`](../).
+Clona l'oggetto in un altro [`MapGeneratorOptions`](../).
 
-### Guarda anche
+### Vedi anche
 
 * class [MapGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

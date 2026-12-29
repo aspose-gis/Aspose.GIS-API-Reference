@@ -1,23 +1,23 @@
 ---
-title: CompoundCurve.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Ottiene il numero di curve nel fileICompoundCurve .
+title: "CompoundCurve.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CompoundCurve. Restituisce il numero di curve in ICompoundCurve"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/compoundcurve/count/
 ---
 ## CompoundCurve.Count property
 
-Ottiene il numero di curve nel file[`ICompoundCurve`](../../icompoundcurve/) .
+Restituisce il numero di curve in [`ICompoundCurve`](../../icompoundcurve/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

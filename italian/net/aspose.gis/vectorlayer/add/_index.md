@@ -1,41 +1,41 @@
 ---
-title: VectorLayer.Add
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer metodo. Aggiunge una nuova feature al layer se supportata daVectorLayer SDriver .
+title: "VectorLayer.Add"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo VectorLayer. Aggiunge una nuova feature al layer se supportato dal driver VectorLayers."
 type: docs
 weight: 80
 url: /it/net/aspose.gis/vectorlayer/add/
 ---
 ## Add(Feature) {#add}
 
-Aggiunge una nuova feature al layer, se supportata da[`VectorLayer`](../) S[`Driver`](../driver/) .
+Aggiunge una nuova feature al layer, se supportato dal [`VectorLayer`](../) del suo [`Driver`](../driver/).
 
 ```csharp
-public void Add(Feature feature)
+public virtual void Add(Feature feature)
 ```
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| feature | Feature | La funzionalità da aggiungere. |
+| feature | Feature | La feature da aggiungere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | viene generato se il livello è di sola lettura. |
+| InvalidOperationException | viene lanciata se il layer è in sola lettura. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(Feature, IFeatureStyle) {#add_1}
 
-Aggiunge una nuova geometria con lo stile specificato al layer, se supportato da[`VectorLayer`](../) S[`Driver`](../driver/) .
+Aggiunge una nuova feature con lo stile specificato al layer, se supportato dal [`VectorLayer`](../) del suo [`Driver`](../driver/).
 
 ```csharp
 public virtual void Add(Feature feature, IFeatureStyle style)
@@ -43,23 +43,23 @@ public virtual void Add(Feature feature, IFeatureStyle style)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| feature | Feature | La funzionalità da aggiungere. |
-| style | IFeatureStyle | Lo stile della caratteristica. Utilizzo`null` per indicare lo stile mancante. |
+| feature | Feature | La feature da aggiungere. |
+| style | IFeatureStyle | Lo stile della feature. Usa `null` per indicare lo stile mancante. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | viene generato se il livello non supporta gli stili o il livello è di sola lettura. |
-| InvalidOperationException | viene generato se i livelli modificabili non supportano gli stili. |
-| ArgumentException | viene generato se lo stile non corrisponde al tipo di driver. |
+| InvalidOperationException | viene lanciata se il layer non supporta gli stili o se è in sola lettura. |
+| InvalidOperationException | viene lanciata se i layer modificabili non supportano gli stili. |
+| ArgumentException | viene lanciata se lo stile non corrisponde al tipo di driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../feature/)
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

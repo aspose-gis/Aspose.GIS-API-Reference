@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: PolygonGeneratorOptions proprietà. Numero di poligoni da creare.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà PolygonGeneratorOptions. Numero di poligoni da creare"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geotools/polygongeneratoroptions/count/
@@ -14,10 +14,10 @@ Numero di poligoni da creare.
 public int Count { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [PolygonGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

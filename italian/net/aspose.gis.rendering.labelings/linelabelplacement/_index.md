@@ -1,14 +1,14 @@
 ---
-title: Class LineLabelPlacement
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement classe. Il posizionamento delletichetta sulla linea posiziona le etichette lungo la linea.
+title: "Classe LineLabelPlacement"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement class. Il posizionamento delle etichette lineari posiziona le etichette lungo la linea"
 type: docs
-weight: 1650
+weight: 4100
 url: /it/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-Il posizionamento dell'etichetta sulla linea posiziona le etichette lungo la linea.
+Il posizionamento delle etichette su linea posiziona le etichette lungo la linea.
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
@@ -25,9 +25,9 @@ public class LineLabelPlacement : LabelPlacement
 
 | Nome | Descrizione |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Specifica la modalità di allineamento dell'etichetta con il percorso lineare. L'impostazione predefinita èParallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Se utilizzato conCurvedimposta l'angolo massimo in gradi tra due caratteri successivi in un'etichetta curva. Il valore predefinito è 25. |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | L'offset dal percorso lineare. Valori positivi offset a sinistra della linea, negativi a destra. Il valore predefinito è 0. |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Specifica come l'etichetta è allineata al percorso lineare. Il valore predefinito è Parallel. |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Quando usato con Curved imposta l'angolo massimo in gradi tra due caratteri successivi in un'etichetta curva. Il valore predefinito è 25. |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | L'offset dal percorso lineare. I valori positivi spostano a sinistra della linea, i valori negativi a destra. Il valore predefinito è 0. |
 
 ## Metodi
 
@@ -35,10 +35,10 @@ public class LineLabelPlacement : LabelPlacement
 | --- | --- |
 | override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | Clona questa istanza. |
 
-### Guarda anche
+### Vedi anche
 
 * class [LabelPlacement](../labelplacement/)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

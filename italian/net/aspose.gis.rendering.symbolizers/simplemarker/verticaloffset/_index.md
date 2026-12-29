@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.VerticalOffset
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleMarker proprietà. Specifica loffset verticale da una posizione punto al punto di ancoraggio della forma.
+title: "SimpleMarker.VerticalOffset"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleMarker. Specifica lo spostamento verticale da una posizione puntuale al punto di ancoraggio della forma"
 type: docs
 weight: 160
 url: /it/net/aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/
 ---
 ## SimpleMarker.VerticalOffset property
 
-Specifica l'offset verticale da una posizione punto al punto di ancoraggio della forma.
+Specifica lo spostamento verticale dalla posizione del punto al punto di ancoraggio della forma.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

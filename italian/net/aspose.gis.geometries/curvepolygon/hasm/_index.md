@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasM
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon proprietà. Ottiene un valore che indica se questa istanza ha coordinate M.
+title: "CurvePolygon.HasM"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CurvePolygon. Restituisce un valore che indica se questa istanza ha la coordinata M"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.geometries/curvepolygon/hasm/
 ---
 ## CurvePolygon.HasM property
 
-Ottiene un valore che indica se questa istanza ha coordinate M.
+Restituisce un valore che indica se questa istanza ha la coordinata M.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza ha coordinate M; Altrimenti,`false` .
+`true` se questa istanza ha la coordinata M; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

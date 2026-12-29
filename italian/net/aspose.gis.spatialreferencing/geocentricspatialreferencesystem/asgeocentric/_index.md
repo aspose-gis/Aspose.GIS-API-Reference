@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.AsGeocentric
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystem proprietà. Restituisci questo.
+title: "GeocentricSpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeocentricSpatialReferenceSystem proprietà. Restituisce questo"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asgeocentric/
@@ -14,10 +14,10 @@ Restituisci questo.
 public override GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeocentricSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

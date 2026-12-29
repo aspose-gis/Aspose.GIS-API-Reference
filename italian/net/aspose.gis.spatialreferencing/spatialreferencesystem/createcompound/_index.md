@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateCompound
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem metodo. Crea composto SRS.
+title: "SpatialReferenceSystem.CreateCompound"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo SpatialReferenceSystem. Crea un SRS composto"
 type: docs
 weight: 340
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/createcompound/
 ---
 ## SpatialReferenceSystem.CreateCompound method
 
-Crea composto SRS.
+Crea un SRS composto.
 
 ```csharp
 public static CompoundSpatialReferenceSystem CreateCompound(string name, 
@@ -17,28 +17,28 @@ public static CompoundSpatialReferenceSystem CreateCompound(string name,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | Nome del nuovo SRS. |
-| head | SpatialReferenceSystem | Capo SRS del nuovo SRS. |
+| nome | String | Nome del nuovo SRS. |
+| head | SpatialReferenceSystem | SRS di testa del nuovo SRS. |
 | tail | SpatialReferenceSystem | SRS di coda del nuovo SRS. |
-| identifier | Identifier | Identificatore, che verrà allegato a SRS. Allegare un identificatore non modificherà altri parametri SRS. Spetta a te garantire la coerenza dell'identificatore e dei parametri SRS. |
+| identificatore | Identificatore | Identificatore, che verrà allegato al SRS. L'aggiunta di un Identificatore non modificherà gli altri parametri del SRS. Spetta a te garantire la coerenza dell'identificatore e dei parametri del SRS. |
 
 ### Valore di ritorno
 
-Nuova mescola SRS.
+Nuovo SRS composto.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Qualsiasi argomento tranne*identifier* È`null` . |
-| InvalidOperationException | *head* O*tail* sono composti SRS stessi. |
+| ArgumentNullException | Qualsiasi argomento diverso da *identifier* è `null`. |
+| InvalidOperationException | *head* o *tail* sono SRS composti di per sé. |
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

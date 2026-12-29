@@ -1,14 +1,14 @@
 ---
-title: IGeometry.GetCentroid
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometry metodo. Calcola il baricentro di questa geometria.
+title: "IGeometry.GetCentroid"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IGeometry. Calcola il centroide di questa geometria"
 type: docs
 weight: 210
 url: /it/net/aspose.gis.geometries/igeometry/getcentroid/
 ---
 ## IGeometry.GetCentroid method
 
-Calcola il baricentro di questa geometria.
+Calcola il centroide di questa geometria.
 
 ```csharp
 public IPoint GetCentroid()
@@ -16,13 +16,13 @@ public IPoint GetCentroid()
 
 ### Valore di ritorno
 
-Il baricentro di questa geometria. Se questa geometria è vuota, viene restituito un punto vuoto. Il baricentro è uguale al baricentro delle geometrie di dimensione più alta in questa geometria (ad es. se sia i punti che le linee sono contenuti nella geometria, solo le linee contribuiscono al centroide).
+Il centroide di questa geometria. Se questa geometria è vuota viene restituito un punto vuoto. Il centroide è uguale al centroide delle geometrie di dimensione più alta in questa geometria (ad es. se nella geometria sono contenuti sia punti sia linee, solo le linee contribuiscono al centroide).
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * interface [IGeometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

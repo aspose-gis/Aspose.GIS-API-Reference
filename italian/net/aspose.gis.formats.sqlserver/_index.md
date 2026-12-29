@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.SqlServer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.SqlServernamespace fornisce classi per lavorare con SQL Server.
+title: "Aspose.Gis.Formats.SqlServer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Il namespace Aspose.Gis.Formats.SqlServer fornisce classi per lavorare con SQL Server."
 type: docs
-weight: 190
+weight: 430
 url: /it/net/aspose.gis.formats.sqlserver/
 ---
-`Aspose.Gis.Formats.SqlServer`namespace fornisce classi per lavorare con SQL Server.
+`Aspose.Gis.Formats.SqlServer` namespace fornisce classi per lavorare con SQL Server.
 
 ## Classi
 

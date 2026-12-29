@@ -1,7 +1,7 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. SpatialReferenceSystem della mappa.
+title: "Map.SpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. SpatialReferenceSystem della mappa"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.rendering/map/spatialreferencesystem/
@@ -18,14 +18,14 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | Il valore non èProjected OGeographic . |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Il valore non è Proiettato o Geografico. |
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

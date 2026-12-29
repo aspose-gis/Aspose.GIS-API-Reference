@@ -1,23 +1,23 @@
 ---
-title: MapInfoTabOptions.MapInfoTabOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapInfoTabOptions costruttore. Crea nuova istanza.
+title: "MapInfoTabOptions.MapInfoTabOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore MapInfoTabOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
 ---
 ## MapInfoTabOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public MapInfoTabOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MapInfoTabOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

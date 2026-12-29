@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.ExteriorRing
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon proprietà. Ottiene lanello esterno.
+title: "CurvePolygon.ExteriorRing"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CurvePolygon. Restituisce l'anello esterno"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/curvepolygon/exteriorring/
 ---
 ## CurvePolygon.ExteriorRing property
 
-Ottiene l'anello esterno.
+Restituisce il contorno esterno.
 
 ```csharp
 public ICurve ExteriorRing { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-L'anello esterno.
+Il valore dell'anello esterno.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e[`SpatialReferenceSystem`](../spatialreferencesystem/) di argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e il [`SpatialReferenceSystem`](../spatialreferencesystem/) dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

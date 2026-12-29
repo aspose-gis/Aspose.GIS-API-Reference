@@ -1,9 +1,9 @@
 ---
-title: Drivers.PostGis
-second_title: Riferimento API Aspose.GIS per .NET
-description: Drivers proprietà. Un driver per il database PostGIS.
+title: "Drivers.PostGis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Drivers. Un driver per il database PostGIS"
 type: docs
-weight: 150
+weight: 200
 url: /it/net/aspose.gis/drivers/postgis/
 ---
 ## Drivers.PostGis property
@@ -14,11 +14,11 @@ Un driver per il database PostGIS.
 public static PostGisDriver PostGis { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [PostGisDriver](../../../aspose.gis.formats.postgis/postgisdriver/)
 * class [Drivers](../)
-* spazio dei nomi [Aspose.Gis](../../drivers/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

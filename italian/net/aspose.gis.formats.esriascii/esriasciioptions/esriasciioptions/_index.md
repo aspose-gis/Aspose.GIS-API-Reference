@@ -1,23 +1,23 @@
 ---
-title: EsriAsciiOptions.EsriAsciiOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: EsriAsciiOptions costruttore. Crea nuova istanza.
+title: "EsriAsciiOptions.EsriAsciiOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore di EsriAsciiOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.esriascii/esriasciioptions/esriasciioptions/
 ---
 ## EsriAsciiOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public EsriAsciiOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [EsriAsciiOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
+* assembly [Aspose.GIS](../../../)
 
 

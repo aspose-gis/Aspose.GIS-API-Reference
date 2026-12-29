@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.YAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: ProjectedSpatialReferenceSystemParameters proprietà. Asse che descrive la quota Y verticale. Limpostazione predefinita è lasse con direzione nord.
+title: "ProjectedSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "ProjectedSpatialReferenceSystemParameters property. Asse che descrive la dimensione verticale Y. Per impostazione predefinita è l'asse con direzione nord."
 type: docs
 weight: 90
 url: /it/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.YAxis property
 
-Asse che descrive la quota Y (verticale). L'impostazione predefinita è l'asse con direzione nord.
+Asse che descrive la dimensione Y (verticale). Predefinito è l'asse con direzione nord.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis YAxis { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Lanciato dal palleggiatore se la direzione dell'asse non lo èNorth OSouth . |
+| ArgumentException | Generato dal setter se la direzione dell'asse non è Nord o Sud. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

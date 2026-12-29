@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetBand
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer metodo. Ottiene una banda in base allindice specificato.
+title: "RasterLayer.GetBand"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterLayer. Ottiene una banda tramite l'indice specificato"
 type: docs
 weight: 130
 url: /it/net/aspose.gis.raster/rasterlayer/getband/
 ---
 ## RasterLayer.GetBand method
 
-Ottiene una banda in base all'indice specificato.
+Restituisce una banda tramite l'indice specificato.
 
 ```csharp
 public abstract IRasterBand GetBand(int index = 0)
@@ -16,21 +16,21 @@ public abstract IRasterBand GetBand(int index = 0)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| index | Int32 | I numeri di banda iniziano da 0 e si presume che la banda sia 0 se non specificato. |
+| indice | Int32 | I numeri delle bande iniziano da 0 e la banda è assunta 0 se non specificata. |
 
 ### Valore di ritorno
 
-Restituisce i metadati di base su una banda raster.
+Restituisce i metadati di base di una banda raster.
 
-### Osservazioni
+## Osservazioni
 
 Se il raster non contiene bande, viene generato un errore.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

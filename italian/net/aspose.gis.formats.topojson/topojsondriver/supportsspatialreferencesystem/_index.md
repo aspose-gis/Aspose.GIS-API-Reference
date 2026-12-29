@@ -1,7 +1,7 @@
 ---
-title: TopoJsonDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: TopoJsonDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "TopoJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo TopoJsonDriver. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.topojson/topojsondriver/supportsspatialreferencesystem/
@@ -22,15 +22,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Osservazioni
+## Osservazioni
 
-Per TopoJSON, l'unico sistema di riferimento spaziale supportato è 'null', poiché non è possibile archiviare informazioni sul sistema di riferimento spaziale nel file TopoJSON e la specifica TopoJSON non specifica quale è il sistema di riferimento spaziale delle geometrie nel file TopoJSON.
+Per TopoJSON, l'unico sistema di riferimento spaziale supportato è 'null', poiché non esiste un modo per memorizzare le informazioni sul sistema di riferimento spaziale in un file TopoJSON e la specifica TopoJSON non specifica quale sia il sistema di riferimento spaziale delle geometrie in un file TopoJSON.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

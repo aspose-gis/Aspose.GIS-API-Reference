@@ -1,30 +1,30 @@
 ---
-title: SimplifySegmentsOptions.SimplifySegmentsOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimplifySegmentsOptions costruttore. Crea unistanza con campi init per impostazione predefinita.
+title: "SimplifySegmentsOptions.SimplifySegmentsOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "SimplifySegmentsOptions constructor. Crea un'istanza con i campi iniziali per impostazione predefinita"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geotools/simplifysegmentsoptions/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions() {#constructor}
 
-Crea un'istanza con campi init per impostazione predefinita.
+Crea un'istanza con i campi di inizializzazione predefiniti.
 
 ```csharp
 public SimplifySegmentsOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimplifySegmentsOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimplifySegmentsOptions(SimplifySegmentsOptions) {#constructor_1}
 
-Crea una copia dell'istanza[`SimplifySegmentsOptions`](../) .
+Crea una copia dell'istanza [`SimplifySegmentsOptions`](../).
 
 ```csharp
 public SimplifySegmentsOptions(SimplifySegmentsOptions source)
@@ -32,12 +32,12 @@ public SimplifySegmentsOptions(SimplifySegmentsOptions source)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| source | SimplifySegmentsOptions | L'oggetto sorgente. |
+| origine | SimplifySegmentsOptions | L'oggetto di origine. |
 
-### Guarda anche
+### Vedi anche
 
 * class [SimplifySegmentsOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

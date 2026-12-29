@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttributeCollection metodo. Aggiunge un attributo alla raccolta.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FeatureAttributeCollection. Aggiunge un attributo alla raccolta"
 type: docs
 weight: 40
 url: /it/net/aspose.gis/featureattributecollection/add/
@@ -16,21 +16,21 @@ public void Add(FeatureAttribute attribute)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| attribute | FeatureAttribute | L'attributo da aggiungere. |
+| attributo | FeatureAttribute | L'attributo da aggiungere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'attributo è`null`. |
+| ArgumentNullException | L'attributo è `null`. |
 | InvalidOperationException | La raccolta è bloccata. |
-| ArgumentException | Nella raccolta esiste già un attributo con lo stesso nome. |
+| ArgumentException | Un attributo con lo stesso nome esiste già nella raccolta. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* spazio dei nomi [Aspose.Gis](../../featureattributecollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Datum
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeographicSpatialReferenceSystemParameters proprietà. Dato di SRS geografico. Limpostazione predefinita èWgs84 .
+title: "GeographicSpatialReferenceSystemParameters.Datum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeographicSpatialReferenceSystemParameters proprietà. Datum del SRS geografico. Il valore predefinito è Wgs84"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/
 ---
 ## GeographicSpatialReferenceSystemParameters.Datum property
 
-Dato di SRS geografico. L'impostazione predefinita è[`Wgs84`](../../geographicdatum/wgs84/) .
+Datum del SRS geografico. Il valore predefinito è [`Wgs84`](../../geographicdatum/wgs84/).
 
 ```csharp
 public GeographicDatum Datum { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

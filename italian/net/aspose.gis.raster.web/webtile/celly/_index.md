@@ -1,23 +1,23 @@
 ---
-title: WebTile.CellY
-second_title: Riferimento API Aspose.GIS per .NET
-description: WebTile proprietà. La fila Y di una tessera.
+title: "WebTile.CellY"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà WebTile. La riga Y di una tessera"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.raster.web/webtile/celly/
 ---
 ## WebTile.CellY property
 
-La fila Y di una tessera.
+La riga Y di una tessera.
 
 ```csharp
 public abstract int CellY { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [WebTile](../)
-* spazio dei nomi [Aspose.Gis.Raster.Web](../../webtile/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

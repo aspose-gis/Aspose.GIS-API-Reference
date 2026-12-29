@@ -1,7 +1,7 @@
 ---
-title: MapInfoTabOptions.BlockSize
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapInfoTabOptions proprietà. Dimensione del blocco per i file .map multipli di 512. Il valore predefinito è 16384. Valori validi da 512 a 32256.
+title: "MapInfoTabOptions.BlockSize"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà MapInfoTabOptions. Dimensione del blocco per i file .map, multipli di 512. Predefinito 16384. Valori validi da 512 a 32256"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/blocksize/
@@ -14,10 +14,10 @@ Dimensione del blocco per i file '*.map' (multipli di 512). Il valore predefinit
 public int BlockSize { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MapInfoTabOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

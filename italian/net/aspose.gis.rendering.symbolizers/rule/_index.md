@@ -1,14 +1,14 @@
 ---
-title: Class Rule
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.Rule classe. Una regola definita dallutente perRuleBasedSymbolizer .
+title: "Classe Rule"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.Rule. Una regola definita dall'utente per RuleBasedSymbolizer"
 type: docs
-weight: 1920
+weight: 4370
 url: /it/net/aspose.gis.rendering.symbolizers/rule/
 ---
 ## Rule class
 
-Una regola definita dall'utente per[`RuleBasedSymbolizer`](../rulebasedsymbolizer/) .
+Una regola definita dall'utente per [`RuleBasedSymbolizer`](../rulebasedsymbolizer/).
 
 ```csharp
 public class Rule
@@ -18,21 +18,21 @@ public class Rule
 
 | Nome | Descrizione |
 | --- | --- |
-| [Filter](../../aspose.gis.rendering.symbolizers/rule/filter/) { get; } | Determina se "filter-rule" deve applicare il simbolo all'elemento. Se restituisce`true` viene utilizzato il simbolista; in caso contrario, la funzione viene saltata. |
-| [IsElseRule](../../aspose.gis.rendering.symbolizers/rule/iselserule/) { get; } | Ottiene un valore che indica se questa regola è "altrimenti". |
-| [IsFilterRule](../../aspose.gis.rendering.symbolizers/rule/isfilterrule/) { get; } | Ottiene un valore che indica se questa regola è "filter-rule". |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/rule/symbolizer/) { get; } | Simbolo da applicare alla caratteristica. |
+| [Filter](../../aspose.gis.rendering.symbolizers/rule/filter/) { get; } | Determina se la "filter-rule" deve applicare il simbolizzatore alla feature. Se restituisce `true` il simbolizzatore viene usato; altrimenti la feature viene ignorata. |
+| [IsElseRule](../../aspose.gis.rendering.symbolizers/rule/iselserule/) { get; } | Restituisce un valore che indica se questa regola è "else-rule". |
+| [IsFilterRule](../../aspose.gis.rendering.symbolizers/rule/isfilterrule/) { get; } | Restituisce un valore che indica se questa regola è "filter-rule". |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/rule/symbolizer/) { get; } | Simbolizzatore da applicare alla feature. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| static [CreateElseRule](../../aspose.gis.rendering.symbolizers/rule/createelserule/)(VectorSymbolizer) | Crea una nuova regola che applica un simbolo all'elemento ogni volta che non corrisponde a nessuna regola di filtro. |
-| static [CreateFilterRule](../../aspose.gis.rendering.symbolizers/rule/createfilterrule/)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Crea una nuova regola che applica un simbolo all'elemento ogni volta che supera il filtro. |
+| static [CreateElseRule](../../aspose.gis.rendering.symbolizers/rule/createelserule/)(VectorSymbolizer) | Crea una nuova regola che applica un simbolizzatore alla feature ogni volta che non corrisponde a nessuna regola di filtro. |
+| static [CreateFilterRule](../../aspose.gis.rendering.symbolizers/rule/createfilterrule/)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Crea una nuova regola che applica un simbolizzatore alla feature ogni volta che supera il filtro. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

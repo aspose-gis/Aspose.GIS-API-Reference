@@ -1,28 +1,28 @@
 ---
-title: Polygon.GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: Polygon proprietà. Ottiene il tipo di geometria.
+title: "Polygon.GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Polygon. Restituisce il tipo della geometria"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geometries/polygon/geometrytype/
 ---
 ## Polygon.GeometryType property
 
-Ottiene il tipo di geometria.
+Ottiene il tipo della geometria.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il tipo di geometria.
+Il tipo della geometria.
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryType](../../geometrytype/)
 * class [Polygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../polygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

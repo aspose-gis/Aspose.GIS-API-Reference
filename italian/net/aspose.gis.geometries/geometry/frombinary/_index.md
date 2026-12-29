@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromBinary
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Crea una geometria dalla sua rappresentazione binaria ben nota.
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Crea una geometria dalla sua rappresentazione WellKnown Binary"
 type: docs
-weight: 460
+weight: 470
 url: /it/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Crea una geometria dalla sua rappresentazione binaria ben nota.
+Crea una geometria dalla sua rappresentazione Well-Known Binary.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -16,7 +16,7 @@ public static IGeometry FromBinary(byte[] wkb)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wkb | Byte[] | Ben noto Rappresentazione binaria di una geometria. |
+| wkb | Byte[] | Rappresentazione Well-Known Binary di una geometria. |
 
 ### Valore di ritorno
 
@@ -28,20 +28,20 @@ Una geometria rappresentata dall'argomento.
 | --- | --- |
 | ArgumentNullException | L'argomento è nullo. |
 | NotSupportedException | L'argomento rappresenta una geometria di tipo non supportato. |
-| FormatException | L'argomento non è un file binario noto valido. |
+| FormatException | L'argomento non è un Well-Known Binary valido. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Crea una geometria dalla sua rappresentazione binaria ben nota.
+Crea una geometria dalla sua rappresentazione Well-Known Binary.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,7 +49,7 @@ public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialRef
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wkb | Byte[] | Ben noto Rappresentazione binaria di una geometria. |
+| wkb | Byte[] | Rappresentazione Well-Known Binary di una geometria. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale da assegnare alla geometria. |
 
 ### Valore di ritorno
@@ -62,18 +62,18 @@ Una geometria rappresentata dall'argomento.
 | --- | --- |
 | ArgumentNullException | L'argomento è nullo. |
 | NotSupportedException | L'argomento rappresenta una geometria di tipo non supportato. |
-| FormatException | L'argomento non è un file binario noto valido. |
+| FormatException | L'argomento non è un Well-Known Binary valido. |
 
-### Osservazioni
+## Osservazioni
 
-Se ci sono byte extra dopo la geometria aFormatException viene generata un'eccezione.
+Se ci sono byte extra dopo la geometria viene sollevata un'eccezione FormatException.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

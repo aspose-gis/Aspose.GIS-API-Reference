@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.ZAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystemParameters proprietà. Asse di SRS geocentrico che descrive la dimensione Z asse che punta al polo nord o sud. Il valore predefinito è lasse conNorth direzione.
+title: "GeocentricSpatialReferenceSystemParameters.ZAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeocentricSpatialReferenceSystemParameters. Asse del SRS geocentrico che descrive l'asse della dimensione Z che punta al polo nord o sud. Il valore predefinito è l'asse con direzione Nord"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/zaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.ZAxis property
 
-Asse di SRS geocentrico che descrive la dimensione 'Z' (asse che punta al polo nord o sud). Il valore predefinito è l'asse conNorth direzione.
+Asse del SRS geocentrico che descrive la dimensione 'Z' (asse che punta al polo nord o sud). Predefinito è l'asse con direzione Nord.
 
 ```csharp
 public Axis ZAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis ZAxis { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | La direzione dell'asse non lo èNorth OSouth . |
+| ArgumentException | La direzione dell'asse non è Nord o Sud. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

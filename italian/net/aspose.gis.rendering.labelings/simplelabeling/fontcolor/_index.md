@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleLabeling proprietà. Determina il colore del testo.
+title: "SimpleLabeling.FontColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleLabeling. Determina il colore del testo"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.rendering.labelings/simplelabeling/fontcolor/
@@ -14,10 +14,10 @@ Determina il colore del testo.
 public Color FontColor { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleLabeling](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

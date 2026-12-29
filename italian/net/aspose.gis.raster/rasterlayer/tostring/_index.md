@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "RasterLayer.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterLayer. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 200
 url: /it/net/aspose.gis.raster/rasterlayer/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

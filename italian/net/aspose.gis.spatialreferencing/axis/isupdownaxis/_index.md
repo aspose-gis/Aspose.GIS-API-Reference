@@ -1,7 +1,7 @@
 ---
-title: Axis.IsUpDownAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: Axis proprietà. Rileva se la direzione dellasse è Su o Giù.
+title: "Axis.IsUpDownAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Axis. Rileva se la direzione dell'asse è Su o Giù"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.spatialreferencing/axis/isupdownaxis/
@@ -14,10 +14,10 @@ Rileva se la direzione dell'asse è Su o Giù.
 public bool IsUpDownAxis { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../axis/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

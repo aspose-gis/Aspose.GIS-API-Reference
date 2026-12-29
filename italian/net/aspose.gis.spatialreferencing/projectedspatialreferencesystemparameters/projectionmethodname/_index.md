@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectionMethodName
-second_title: Riferimento API Aspose.GIS per .NET
-description: ProjectedSpatialReferenceSystemParameters proprietà. Nome del metodo di proiezione. Non esiste un valore predefinito e DEVI impostare questo parametro su notnull value poiché SRS proiettato senza nome di proiezione è inutile.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectionMethodName"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "ProjectedSpatialReferenceSystemParameters property. Nome del metodo di proiezione. Non esiste un valore predefinito e è NECESSARIO impostare questo parametro a un valore non nullo poiché un SRS proiettato senza nome di proiezione è inutile."
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodName property
 
-Nome del metodo di proiezione. Non esiste un valore predefinito e DEVI impostare questo parametro su not`null` value, poiché SRS proiettato senza nome di proiezione è inutile.
+Nome del metodo di proiezione. Non esiste un valore predefinito e È NECESSARIO impostare questo parametro a un valore non `null`, poiché un SRS proiettato senza nome di proiezione è inutile.
 
 ```csharp
 public string ProjectionMethodName { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

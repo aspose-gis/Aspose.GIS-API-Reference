@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.DimensionsCount
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystem proprietà. Restituisce 3 poiché lSRS geocentrico è sempre tridimensionale.
+title: "GeocentricSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeocentricSpatialReferenceSystem proprietà. Restituisce 3 poiché il SRS geocentrico è sempre tridimensionale"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/dimensionscount/
 ---
 ## GeocentricSpatialReferenceSystem.DimensionsCount property
 
-Restituisce 3, poiché l'SRS geocentrico è sempre tridimensionale.
+Restituisce 3, poiché il Geocentric SRS è sempre tridimensionale.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeocentricSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

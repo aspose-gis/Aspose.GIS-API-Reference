@@ -1,9 +1,9 @@
 ---
-title: Class LocalDatum
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.SpatialReferencing.LocalDatum classe. Indica il metodo utilizzato per le misurazioni nel sistema di riferimento spaziale locale.
+title: "Classe LocalDatum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.SpatialReferencing.LocalDatum. Indica il metodo utilizzato per le misurazioni nel sistema di riferimento spaziale locale"
 type: docs
-weight: 2170
+weight: 4620
 url: /it/net/aspose.gis.spatialreferencing/localdatum/
 ---
 ## LocalDatum class
@@ -18,14 +18,14 @@ public class LocalDatum : IdentifiableObject
 
 | Nome | Descrizione |
 | --- | --- |
-| [LocalDatum](localdatum/)(string, int, Identifier) | Crea nuova istanza. |
+| [LocalDatum](localdatum/)(string, int, Identifier) | Crea una nuova istanza. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [DatumType](../../aspose.gis.spatialreferencing/localdatum/datumtype/) { get; } | Un numero intero, che indica il metodo di misurazione utilizzato. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Se questo identificatore di oggetti è un identificatore EPSG, restituisce il suo codice. Altrimenti - ritorna -1. |
+| [DatumType](../../aspose.gis.spatialreferencing/localdatum/datumtype/) { get; } | Un numero intero, che indica il metodo di misurazione che è stato utilizzato. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Se l'identificatore di questo oggetto è un identificatore EPSG, restituisce il suo codice. Altrimenti, restituisce -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identificatore di questo oggetto identificabile. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Nome di questo oggetto. |
 
@@ -35,10 +35,10 @@ public class LocalDatum : IdentifiableObject
 | --- | --- |
 | override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
 * class [IdentifiableObject](../identifiableobject/)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: KmlIconStyle.Scale
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlIconStyle proprietà. Specifica un fattore di scala che deve essere applicato allelemento grafico. Il valore predefinito è 1.
+title: "KmlIconStyle.Scale"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlIconStyle. Specifica un fattore di scala da applicare all'elemento grafico. Il valore predefinito è 1"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.formats.kml.styles/kmliconstyle/scale/
 ---
 ## KmlIconStyle.Scale property
 
-Specifica un fattore di scala che deve essere applicato all'elemento grafico. Il valore predefinito è '1'.
+Specifica un fattore di scala da applicare all'elemento grafico. Il valore predefinito è '1'.
 
 ```csharp
 public double Scale { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlIconStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

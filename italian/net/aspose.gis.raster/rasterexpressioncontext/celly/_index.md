@@ -1,23 +1,23 @@
 ---
-title: RasterExpressionContext.CellY
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterExpressionContext proprietà. Ottiene o imposta il valore della riga coordinata y. La numerazione parte da 0.
+title: "RasterExpressionContext.CellY"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterExpressionContext. Ottiene o imposta il valore della riga (coordinata y). La numerazione inizia da 0"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.raster/rasterexpressioncontext/celly/
 ---
 ## RasterExpressionContext.CellY property
 
-Ottiene o imposta il valore della riga (coordinata y). La numerazione parte da 0.
+Ottiene o imposta il valore della riga (coordinata y). La numerazione inizia da 0.
 
 ```csharp
 public int CellY { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * struct [RasterExpressionContext](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabDriver.CanOpenLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapInfoTabDriver proprietà. Ottiene un valore che indica se questo driver può aprire layer vettoriali.
+title: "MapInfoTabDriver.CanOpenLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MapInfoTabDriver proprietà. Restituisce un valore che indica se questo driver può aprire layer vettoriali"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/canopenlayers/
 ---
 ## MapInfoTabDriver.CanOpenLayers property
 
-Ottiene un valore che indica se questo driver può aprire layer vettoriali.
+Restituisce un valore che indica se questo driver può aprire layer vettoriali.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può aprire livelli vettoriali; Altrimenti,`false` .
+`true`, se questo driver può aprire layer vettoriali; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [MapInfoTabDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class MixedGeometrySymbolizer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer classe. Applica il simbolo corretto alla geometria di una feature in base al suo tipo di geometria.
+title: "Classe MixedGeometrySymbolizer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer. Applica il simbolizzatore corretto a una geometria di feature in base al suo tipo di geometria"
 type: docs
-weight: 1880
+weight: 4330
 url: /it/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer class
 
-Applica il simbolo corretto alla geometria di una feature in base al suo tipo di geometria.
+Applica il symbolizer corretto a una geometria di feature in base al suo tipo di geometria.
 
 ```csharp
 public class MixedGeometrySymbolizer : VectorSymbolizer
@@ -18,24 +18,24 @@ public class MixedGeometrySymbolizer : VectorSymbolizer
 
 | Nome | Descrizione |
 | --- | --- |
-| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Default_Costruttore |
+| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Crea una nuova istanza. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Specifica un simbolo da utilizzare per le geometrie delle linee nel layer. |
-| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Specifica un simbolo da utilizzare per le geometrie puntuali nel layer. |
-| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Specifica un simbolo da utilizzare per le geometrie poligonali nel layer. |
+| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Specifica un simbolizzatore da utilizzare per le geometrie lineari nel layer. |
+| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Specifica un simbolizzatore da utilizzare per le geometrie puntuali nel layer. |
+| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Specifica un simbolizzatore da utilizzare per le geometrie poligonali nel layer. |
 
-### Osservazioni
+## Osservazioni
 
-Questo è utile per i layer del tipo Geometria mista o per i layer contenenti raccolte di geometrie.
+Questo è utile per i layer di tipo geometria mista o per i layer contenenti collezioni di geometrie.
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

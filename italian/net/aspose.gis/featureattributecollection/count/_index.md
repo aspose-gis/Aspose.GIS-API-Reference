@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttributeCollection proprietà. Ottiene il numero di attributi in aFeature .
+title: "FeatureAttributeCollection.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FeatureAttributeCollection. Restituisce il numero di attributi in un Feature"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-Ottiene il numero di attributi in a[`Feature`](../../feature/) .
+Restituisce il numero di attributi in un [`Feature`](../../feature/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il numero di attributi in a[`Feature`](../../feature/) .
+Il numero di attributi in un [`Feature`](../../feature/).
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttributeCollection](../)
-* spazio dei nomi [Aspose.Gis](../../featureattributecollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

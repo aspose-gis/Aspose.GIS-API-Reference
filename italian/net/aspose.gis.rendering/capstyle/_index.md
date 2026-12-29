@@ -1,30 +1,30 @@
 ---
-title: Enum CapStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.CapStyle enum. Specifica la modalità di rendering delle linee alle estremità.
+title: "Enum CapStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Rendering.CapStyle enum. Specifica come le linee vengono renderizzate alle loro estremità"
 type: docs
-weight: 1490
+weight: 3940
 url: /it/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-Specifica la modalità di rendering delle linee alle estremità.
+Specifica come le linee vengono renderizzate alle loro estremità.
 
 ```csharp
 public enum CapStyle
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Butt | `0` | Bordo squadrato affilato. |
+| Butt | `0` | Bordo quadrato netto. |
 | Round | `1` | Bordo arrotondato. |
-| Square | `2` | Bordo squadrato leggermente allungato. |
+| Square | `2` | Bordo quadrato leggermente allungato. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetValuesDump
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer metodo. Legge i valori nel blocco specificato come un array a 1 dimensione.
+title: "RasterLayer.GetValuesDump"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterLayer. Legge i valori nel blocco specificato come un array monodimensionale"
 type: docs
 weight: 180
 url: /it/net/aspose.gis.raster/rasterlayer/getvaluesdump/
 ---
 ## RasterLayer.GetValuesDump method
 
-Legge i valori nel blocco specificato come un array a 1 dimensione.
+Legge i valori nel blocco specificato come array monodimensionale.
 
 ```csharp
 public IRasterValues[] GetValuesDump(RasterRect rect)
@@ -16,18 +16,18 @@ public IRasterValues[] GetValuesDump(RasterRect rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | RasterRect | Blocco di celle raster in cui viene letto il dump. |
+| rect | RasterRect | Blocco di celle raster da cui viene letto il dump. |
 
 ### Valore di ritorno
 
-La discarica di valori.
+Il dump dei valori.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

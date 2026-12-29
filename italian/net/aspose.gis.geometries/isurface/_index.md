@@ -1,14 +1,14 @@
 ---
-title: Interface ISurface
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.ISurface interfaccia. AISurface è un oggetto geometrico bidimensionale.
+title: "Interfaccia ISurface"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Geometries.ISurface. Una ISurface è un oggetto geometrico bidimensionale."
 type: docs
-weight: 1110
+weight: 2890
 url: /it/net/aspose.gis.geometries/isurface/
 ---
 ## ISurface interface
 
-A`ISurface` è un oggetto geometrico bidimensionale.
+Una `ISurface` è un oggetto geometrico bidimensionale.
 
 ```csharp
 public interface ISurface : IGeometry
@@ -18,15 +18,15 @@ public interface ISurface : IGeometry
 
 | Nome | Descrizione |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/isurface/getpointonsurface/)() | Trova un punto che è garantito essere su questa superficie. |
+| [GetPointOnSurface](../../aspose.gis.geometries/isurface/getpointonsurface/)() | Trova un punto garantito che si trovi su questa superficie. |
 | [ToEditable](../../aspose.gis.geometries/isurface/toeditable/)() | Ottiene una copia modificabile di questa geometria. |
-| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry)() | Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'impostazione predefinita`tolleranza` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry_1)(double) | Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'oggetto specificato`tolleranza` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry)() | Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` predefinita. |
+| [ToLinearGeometry](../../aspose.gis.geometries/isurface/tolineargeometry/#tolineargeometry_1)(double) | Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` specificata. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../igeometry/)
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: XyzTiles.Dispose
-second_title: Riferimento API Aspose.GIS per .NET
-description: XyzTiles metodo. Esegue attività definite dallapplicazione associate alla liberazione al rilascio o al ripristino delle risorse non gestite.
+title: "XyzTiles.Dispose"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo XyzTiles. Esegue attività definite dall'applicazione associate al rilascio, alla liberazione o al reset di risorse non gestite"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.xyztile/xyztiles/dispose/
 ---
 ## XyzTiles.Dispose method
 
-Esegue attività definite dall'applicazione associate alla liberazione, al rilascio o al ripristino delle risorse non gestite.
+Esegue attività definite dall'applicazione associate al rilascio, alla liberazione o al ripristino delle risorse non gestite.
 
 ```csharp
 public override void Dispose()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [XyzTiles](../)
-* spazio dei nomi [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

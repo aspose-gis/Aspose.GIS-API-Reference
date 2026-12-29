@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterCellSize metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "RasterCellSize.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterCellSize. Restituisce una stringa che rappresenta l'oggetto corrente."
 type: docs
 weight: 80
 url: /it/net/aspose.gis.raster/rastercellsize/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterCellSize](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rastercellsize/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

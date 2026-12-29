@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: IdentifiableObject metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "IdentifiableObject.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IdentifiableObject. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [IdentifiableObject](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

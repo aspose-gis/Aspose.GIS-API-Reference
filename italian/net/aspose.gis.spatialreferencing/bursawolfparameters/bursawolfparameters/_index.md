@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: Riferimento API Aspose.GIS per .NET
-description: BursaWolfParameters costruttore. Crea una nuova istanza diBursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "BursaWolfParameters costruttore. Crea una nuova istanza di BursaWolfParameters"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-Crea una nuova istanza di[`BursaWolfParameters`](../) .
+Crea una nuova istanza di [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
@@ -20,17 +20,17 @@ public BursaWolfParameters(double dx, double dy, double dz)
 | dy | Double | Dy in metri. |
 | dz | Double | Dz in metri. |
 
-### Guarda anche
+### Vedi anche
 
 * class [BursaWolfParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-Crea una nuova istanza di[`BursaWolfParameters`](../) .
+Crea una nuova istanza di [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
@@ -43,14 +43,14 @@ public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry
 | dy | Double | Dy in metri. |
 | dz | Double | Dz in metri. |
 | rx | Double | Rx in secondi. |
-| ry | Double | Ry in pochi secondi. |
+| ry | Double | Ry in secondi. |
 | rz | Double | Rz in secondi. |
-| scale | Double | Scala in parti per milione. |
+| scala | Double | Scala in parti per milione. |
 
-### Guarda anche
+### Vedi anche
 
 * class [BursaWolfParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

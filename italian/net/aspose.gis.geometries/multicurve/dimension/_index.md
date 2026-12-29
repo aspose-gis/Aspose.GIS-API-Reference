@@ -1,24 +1,24 @@
 ---
-title: MultiCurve.Dimension
-second_title: Riferimento API Aspose.GIS per .NET
-description: MultiCurve proprietà. Ottiene la dimensione topologica di thisGeometry .
+title: "MultiCurve.Dimension"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà MultiCurve. Restituisce la dimensione topologica di questa Geometria"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/multicurve/dimension/
 ---
 ## MultiCurve.Dimension property
 
-Ottiene la dimensione topologica di this[`Geometry`](../../geometry/) .
+Restituisce la dimensione topologica di questa [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../multicurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

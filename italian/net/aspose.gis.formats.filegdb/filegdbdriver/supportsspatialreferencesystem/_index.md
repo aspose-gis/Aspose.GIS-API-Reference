@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "FileGdbDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FileGdbDriver. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
-weight: 90
+weight: 100
 url: /it/net/aspose.gis.formats.filegdb/filegdbdriver/supportsspatialreferencesystem/
 ---
 ## FileGdbDriver.SupportsSpatialReferenceSystem method
@@ -22,15 +22,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Osservazioni
+## Osservazioni
 
-ESRI File Geodatabase supporta tutti i sistemi di riferimento spaziale.
+Il File Geodatabase ESRI supporta tutti i sistemi di riferimento spaziale.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

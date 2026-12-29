@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.op_Inequality
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection metodo. Implementa loperatore .
+title: "GeometryCollection.op_Inequality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryCollection. Implementa l'operatore"
 type: docs
 weight: 240
 url: /it/net/aspose.gis.geometries/geometrycollection/op_inequality/
@@ -23,10 +23,10 @@ public static bool operator !=(GeometryCollection a, GeometryCollection b)
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

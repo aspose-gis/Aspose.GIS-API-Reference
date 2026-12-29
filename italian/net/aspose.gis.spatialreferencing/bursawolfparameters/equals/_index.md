@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Equals
-second_title: Riferimento API Aspose.GIS per .NET
-description: BursaWolfParameters metodo. Determina se loggetto specificato è uguale alloggetto corrente.
+title: "BursaWolfParameters.Equals"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo BursaWolfParameters. Determina se l'oggetto specificato è uguale all'oggetto corrente"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.spatialreferencing/bursawolfparameters/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | Object | L'oggetto da confrontare con l'oggetto corrente. |
+| obj | Oggetto | L'oggetto da confrontare con l'oggetto corrente. |
 
 ### Valore di ritorno
 
-true se l'oggetto specificato è uguale all'oggetto corrente; altrimenti, falso.
+true se l'oggetto specificato è uguale all'oggetto corrente; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * class [BursaWolfParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public bool Equals(BursaWolfParameters other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | BursaWolfParameters | Un oggetto da confrontare con questo oggetto. |
+| altro | BursaWolfParameters | Un oggetto da confrontare con questo oggetto. |
 
 ### Valore di ritorno
 
-true se l'oggetto corrente è uguale a the*other* parametro; altrimenti, falso.
+true se l'oggetto corrente è uguale al parametro *other*; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * class [BursaWolfParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

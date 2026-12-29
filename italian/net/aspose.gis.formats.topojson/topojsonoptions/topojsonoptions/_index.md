@@ -1,23 +1,23 @@
 ---
-title: TopoJsonOptions.TopoJsonOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: TopoJsonOptions costruttore. Crea nuova istanza.
+title: "TopoJsonOptions.TopoJsonOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore TopoJsonOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.topojson/topojsonoptions/topojsonoptions/
 ---
 ## TopoJsonOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public TopoJsonOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [TopoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

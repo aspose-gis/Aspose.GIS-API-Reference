@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Rx
-second_title: Riferimento API Aspose.GIS per .NET
-description: BursaWolfParameters proprietà. Rx in secondi.
+title: "BursaWolfParameters.Rx"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "BursaWolfParameters proprietà. Rx in secondi"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/bursawolfparameters/rx/
@@ -14,10 +14,10 @@ Rx in secondi.
 public double Rx { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [BursaWolfParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

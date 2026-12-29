@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GeographicDatum
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Restituisce il dato geografico di questo SRS.
+title: "SpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Restituisce il datum geografico di questo SRS"
 type: docs
 weight: 100
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/
 ---
 ## SpatialReferenceSystem.GeographicDatum property
 
-Restituisce il dato geografico di questo SRS.
+Restituisce il datum geografico di questo SRS.
 
 ```csharp
 public abstract GeographicDatum GeographicDatum { get; }
@@ -18,13 +18,13 @@ public abstract GeographicDatum GeographicDatum { get; }
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Questo SRS non ha dati geografici.[`HasGeographicDatum`](../hasgeographicdatum/) |
+| InvalidOperationException | Questo SRS non ha un datum geografico. [`HasGeographicDatum`](../hasgeographicdatum/) |
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

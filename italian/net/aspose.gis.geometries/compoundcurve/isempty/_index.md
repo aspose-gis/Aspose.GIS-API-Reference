@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.IsEmpty
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Ottiene un valore che indica se questa istanza è vuota.
+title: "CompoundCurve.IsEmpty"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CompoundCurve. Restituisce un valore che indica se questa istanza è vuota"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.geometries/compoundcurve/isempty/
 ---
 ## CompoundCurve.IsEmpty property
 
-Ottiene un valore che indica se questa istanza è vuota.
+Restituisce un valore che indica se questa istanza è vuota.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza è vuota; Altrimenti,`false` .
+`true` se questa istanza è vuota; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.IPolygon interfaccia. AICurvePolygon i cui confini sono definiti da anelli lineari.
+title: "Interfaccia IPolygon"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Geometries.IPolygon. Un IPolygon i cui confini sono definiti da anelli lineari"
 type: docs
-weight: 1100
+weight: 2880
 url: /it/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/) i cui confini sono definiti da anelli lineari.
+Un `IPolygon` i cui confini sono definiti da anelli lineari.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -18,19 +18,19 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 | Nome | Descrizione |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Ottiene l'anello esterno. |
+| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Restituisce il contorno esterno. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Ottiene l'anello interno in base al suo indice. |
+| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Restituisce il contorno interno per indice. |
 | [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Ottiene una copia modificabile di questa geometria. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

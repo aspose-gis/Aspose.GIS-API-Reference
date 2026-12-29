@@ -1,14 +1,14 @@
 ---
-title: Extent.Intersects
-second_title: Riferimento API Aspose.GIS per .NET
-description: Extent metodo. Determina se questa estensione si interseca con largomento.
+title: "Extent.Intersects"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Extent. Determina se questo extent interseca l'argomento"
 type: docs
 weight: 190
 url: /it/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Determina se questa estensione si interseca con l'argomento.
+Determina se questa estensione interseca l'argomento.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,30 +16,30 @@ public bool Intersects(Extent extent)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| extent | Extent | Un'altra misura. |
+| estensione | Estensione | Un altro extent. |
 
 ### Valore di ritorno
 
-Value, che indica se questa estensione si interseca con l'argomento.
+Valore, che indica se questo extent interseca l'argomento.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) di questa portata e l'argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../spatialreferencesystem/) di questo extent e dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Determina se questa estensione si interseca con l'argomento.
+Determina se questa estensione interseca l'argomento.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
@@ -47,24 +47,24 @@ public bool Intersects(IGeometry geometry)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometry | IGeometry | Una geometria da testare per l'intersezione |
+| geometria | IGeometry | Una geometria da testare per l'intersezione |
 
 ### Valore di ritorno
 
-Value, che indica se questa estensione si interseca con l'argomento.
+Valore, che indica se questo extent interseca l'argomento.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) di questa portata e l'argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../spatialreferencesystem/) di questo extent e dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

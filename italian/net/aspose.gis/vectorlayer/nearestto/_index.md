@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer metodo. Ottiene lelemento più vicino alla coordinata fornita.
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo VectorLayer. Ottiene la feature più vicina alla coordinata fornita"
 type: docs
-weight: 150
+weight: 170
 url: /it/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Ottiene l'elemento più vicino alla coordinata fornita.
+Restituisce la feature più vicina alla coordinata fornita.
 
 ```csharp
 public Feature NearestTo(double x, double y)
@@ -21,20 +21,20 @@ public Feature NearestTo(double x, double y)
 
 ### Valore di ritorno
 
-L'elemento più vicino alla coordinata fornita.
+La feature più vicina alla coordinata fornita.
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Ottiene la feature più vicina al punto fornito.
+Restituisce la feature più vicina al punto fornito.
 
 ```csharp
 public Feature NearestTo(IPoint point)
@@ -42,25 +42,25 @@ public Feature NearestTo(IPoint point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | IPoint | Il punto. |
+| punto | IPoint | Il punto. |
 
 ### Valore di ritorno
 
-L'elemento più vicino al punto fornito.
+La feature più vicina al punto fornito.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il punto è`null`. |
+| ArgumentNullException | Il punto è `null`. |
 | ArgumentException | Il punto è vuoto o non valido. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

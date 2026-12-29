@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Contains
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttributeCollection metodo. Determina se la raccolta di attributi contiene un attributo con il nome specificato.
+title: "FeatureAttributeCollection.Contains"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FeatureAttributeCollection. Determina se la collezione di attributi contiene un attributo con il nome specificato"
 type: docs
 weight: 50
 url: /it/net/aspose.gis/featureattributecollection/contains/
@@ -16,22 +16,22 @@ public bool Contains(string name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | Nome dell'attributo. |
+| nome | String | Nome dell'attributo. |
 
 ### Valore di ritorno
 
-`true`se la raccolta di attributi contiene un attributo con il nome specificato; Altrimenti,`false` .
+`true` se la collezione di attributi contiene un attributo con il nome specificato; altrimenti, `false`.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttributeCollection](../)
-* spazio dei nomi [Aspose.Gis](../../featureattributecollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

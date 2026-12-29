@@ -1,9 +1,9 @@
 ---
-title: Drivers.Kml
-second_title: Riferimento API Aspose.GIS per .NET
-description: Drivers proprietà. Un driver per il formato KML.
+title: "Drivers.Kml"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Drivers. Un driver per il formato KML"
 type: docs
-weight: 110
+weight: 150
 url: /it/net/aspose.gis/drivers/kml/
 ---
 ## Drivers.Kml property
@@ -14,11 +14,11 @@ Un driver per il formato KML.
 public static KmlDriver Kml { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlDriver](../../../aspose.gis.formats.kml/kmldriver/)
 * class [Drivers](../)
-* spazio dei nomi [Aspose.Gis](../../drivers/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Rule.Filter
-second_title: Riferimento API Aspose.GIS per .NET
-description: Rule proprietà. Determina se filterrule deve applicare il simbolo allelemento. Se restituiscetrue viene utilizzato il simbolista in caso contrario la funzione viene saltata.
+title: "Rule.Filter"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Rule proprietà. Determina se la filterrule deve applicare il symbolizzatore alla feature. Se restituisce true il symbolizzatore è usato altrimenti la feature è ignorata"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-Determina se "filter-rule" deve applicare il simbolo all'elemento. Se restituisce`true` viene utilizzato il simbolista; in caso contrario, la funzione viene saltata.
+Determina se la "filter-rule" deve applicare il simbolizzatore alla feature. Se restituisce `true` il simbolizzatore viene usato; altrimenti la feature viene ignorata.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Rule](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

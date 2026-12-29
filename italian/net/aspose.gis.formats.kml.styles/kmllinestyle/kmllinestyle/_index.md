@@ -1,23 +1,23 @@
 ---
-title: KmlLineStyle.KmlLineStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlLineStyle costruttore. Default_Costruttore
+title: "KmlLineStyle.KmlLineStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore KmlLineStyle. Il costruttore predefinito"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.kml.styles/kmllinestyle/kmllinestyle/
 ---
 ## KmlLineStyle constructor
 
-Default_Costruttore
+Il costruttore predefinito.
 
 ```csharp
 public KmlLineStyle()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlLineStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

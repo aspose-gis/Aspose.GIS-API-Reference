@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasCurveGeometry
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection proprietà. Ottiene un valore che indica se questa geometria è o contiene geometria curva non lineare.
+title: "GeometryCollection.HasCurveGeometry"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeometryCollection. Restituisce un valore che indica se questa geometria è o contiene curve non lineari"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.geometries/geometrycollection/hascurvegeometry/
 ---
 ## GeometryCollection.HasCurveGeometry property
 
-Ottiene un valore che indica se questa geometria è o contiene geometria curva (non lineare).
+Restituisce un valore che indica se questa geometria è o contiene geometria curva (non lineare).
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`false` se questa geometria e tutte le geometrie che contiene sono lineari; Altrimenti,`true` .
+`false` se questa geometria e tutte le geometrie che contiene sono lineari; altrimenti, `true`.
 
-### Guarda anche
+### Vedi anche
 
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

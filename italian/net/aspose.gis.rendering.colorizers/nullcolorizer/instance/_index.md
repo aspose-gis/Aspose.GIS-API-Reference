@@ -1,23 +1,23 @@
 ---
-title: NullColorizer.Instance
-second_title: Riferimento API Aspose.GIS per .NET
-description: NullColorizer proprietà. Ottiene unistanza diNullColorizer .
+title: "NullColorizer.Instance"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà NullColorizer. Ottiene un'istanza di NullColorizer"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-Ottiene un'istanza di`NullColorizer` .
+Ottiene un'istanza di `NullColorizer`.
 
 ```csharp
 public static NullColorizer Instance { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [NullColorizer](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

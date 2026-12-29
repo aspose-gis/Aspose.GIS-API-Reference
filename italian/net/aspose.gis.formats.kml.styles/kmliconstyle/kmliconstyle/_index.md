@@ -1,23 +1,23 @@
 ---
-title: KmlIconStyle.KmlIconStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlIconStyle costruttore. Default_Costruttore
+title: "KmlIconStyle.KmlIconStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore KmlIconStyle. Il costruttore predefinito"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.kml.styles/kmliconstyle/kmliconstyle/
 ---
 ## KmlIconStyle constructor
 
-Default_Costruttore
+Il costruttore predefinito.
 
 ```csharp
 public KmlIconStyle()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlIconStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

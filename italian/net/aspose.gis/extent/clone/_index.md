@@ -1,7 +1,7 @@
 ---
-title: Extent.Clone
-second_title: Riferimento API Aspose.GIS per .NET
-description: Extent metodo. Clona questa istanza.
+title: "Extent.Clone"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Extent. Clona questa istanza"
 type: docs
 weight: 110
 url: /it/net/aspose.gis/extent/clone/
@@ -18,10 +18,10 @@ public Extent Clone()
 
 Clone di questa istanza.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

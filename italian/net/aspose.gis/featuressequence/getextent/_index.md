@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeaturesSequence metodo. Ottiene unestensione spaziale di questo livello.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FeaturesSequence. Ottiene un'estensione spaziale di questo layer"
 type: docs
 weight: 40
 url: /it/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-Ottiene un'estensione spaziale di questo livello.
+Restituisce l'estensione spaziale di questo layer.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,19 +16,19 @@ public virtual Extent GetExtent()
 
 ### Valore di ritorno
 
-Un'estensione spaziale di questo strato.
+Un'estensione spaziale di questo layer.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | viene generato se il livello è aperto in sola scrittura. |
+| InvalidOperationException | viene sollevata se il layer è aperto in sola scrittura. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* spazio dei nomi [Aspose.Gis](../../featuressequence/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: ShapefileDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: ShapefileDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "ShapefileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo ShapefileDriver. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
-weight: 70
+weight: 60
 url: /it/net/aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/
 ---
 ## ShapefileDriver.SupportsSpatialReferenceSystem method
@@ -22,15 +22,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Osservazioni
+## Osservazioni
 
-Per Shapefile, è supportato qualsiasi SRS. Anche Shapefile ha una modalità di modifica dei livelli più ottimale.
+Per Shapefile, qualsiasi SRS è supportato. Inoltre Shapefile ha una propria modalità di modifica dei livelli più ottimale.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ShapefileDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

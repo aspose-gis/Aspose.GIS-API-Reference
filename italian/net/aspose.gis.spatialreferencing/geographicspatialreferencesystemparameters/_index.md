@@ -1,14 +1,14 @@
 ---
-title: Class GeographicSpatialReferenceSystemParameters
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters classe. Parametri per creare SRS geografici. I parametri hanno valori predefiniti ragionevoli quindi dovrai assegnarne solo alcuni. Se assegninull a qualsiasi parametro verrà utilizzato un valore predefinito.
+title: "Classe GeographicSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.SpatialReferencing.GeographicSpatialReferenceSystemParameters. Parametri per creare un SRS geografico. I parametri hanno valori predefiniti ragionevoli quindi dovrai assegnare solo alcuni di essi. Se assegni null a qualsiasi parametro verrà usato un valore predefinito."
 type: docs
-weight: 2140
+weight: 4590
 url: /it/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/
 ---
 ## GeographicSpatialReferenceSystemParameters class
 
-Parametri per creare SRS geografici. I parametri hanno valori predefiniti ragionevoli, quindi dovrai assegnarne solo alcuni. Se assegni`null` a qualsiasi parametro, verrà utilizzato un valore predefinito.
+Parametri per creare un SRS geografico. I parametri hanno valori predefiniti ragionevoli, quindi dovrai assegnarne solo alcuni. Se assegni `null` a qualsiasi parametro, verrà utilizzato un valore predefinito.
 
 ```csharp
 public class GeographicSpatialReferenceSystemParameters
@@ -18,23 +18,23 @@ public class GeographicSpatialReferenceSystemParameters
 
 | Nome | Descrizione |
 | --- | --- |
-| [GeographicSpatialReferenceSystemParameters](geographicspatialreferencesystemparameters/)() | Default_Costruttore |
+| [GeographicSpatialReferenceSystemParameters](geographicspatialreferencesystemparameters/)() | Il costruttore predefinito. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | Unità da utilizzare in questo SRS. L'impostazione predefinita è[`Degree`](../unit/degree/) . |
-| [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | Ordine degli assi. L'impostazione predefinita èLongitudeLatitude . |
-| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | Dato di SRS geografico. L'impostazione predefinita è[`Wgs84`](../geographicdatum/wgs84/) . |
-| [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | Asse che descrive la latitudine. L'impostazione predefinita è l'asse con direzione nord. |
-| [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | Asse che descrive la longitudine. L'impostazione predefinita è l'asse con direzione est. |
-| [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | Nome dell'SRS geografico. L'impostazione predefinita è "Senza nome". |
-| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | Primo meridiano di questo SRS. L'impostazione predefinita è[`Greenwich`](../primemeridian/greenwich/) . |
+| [AngularUnit](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/) { get; set; } | Unità da utilizzare in questo SRS. Il valore predefinito è [`Degree`](../unit/degree/). |
+| [AxisesOrder](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/) { get; set; } | Ordine degli assi. Predefinito è LongitudeLatitude. |
+| [Datum](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/) { get; set; } | Datum del SRS geografico. Il valore predefinito è [`Wgs84`](../geographicdatum/wgs84/). |
+| [LatitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/) { get; set; } | Asse che descrive la latitudine. Il valore predefinito è l'asse con direzione nord. |
+| [LongitudeAxis](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/) { get; set; } | Asse che descrive la longitudine. Il valore predefinito è l'asse con direzione est. |
+| [Name](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/) { get; set; } | Nome del SRS geografico. Il valore predefinito è "Unnamed". |
+| [PrimeMeridian](../../aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/) { get; set; } | Meridiano primario di questo SRS. Il valore predefinito è [`Greenwich`](../primemeridian/greenwich/). |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

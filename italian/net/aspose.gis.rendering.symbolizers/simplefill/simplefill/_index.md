@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleFill costruttore. Crea una nuova istanza.
+title: "SimpleFill.SimpleFill"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore SimpleFill. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
@@ -14,17 +14,17 @@ Crea una nuova istanza.
 public SimpleFill()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleFill](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-Inizializza una nuova istanza di[`SimpleFill`](../) classe.
+Inizializza una nuova istanza della classe [`SimpleFill`](../).
 
 ```csharp
 public SimpleFill(SimpleFill other)
@@ -32,18 +32,18 @@ public SimpleFill(SimpleFill other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | SimpleFill | L'altro[`SimpleFill`](../) da cui copiare i dati. |
+| other | SimpleFill | L'altro [`SimpleFill`](../) da cui copiare i dati. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleFill](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

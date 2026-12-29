@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnWkt
-second_title: Riferimento API Aspose.GIS per .NET
-description: CsvOptions proprietà. Ottiene o imposta il nome di una colonna contenente testo noto per rappresentare la geometria. Il valore predefinito ènull .
+title: "CsvOptions.ColumnWkt"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CsvOptions proprietà. Ottiene o imposta il nome della colonna che contiene il WellKnown Text per rappresentare la geometria. Il valore predefinito è null"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.csv/csvoptions/columnwkt/
 ---
 ## CsvOptions.ColumnWkt property
 
-Ottiene o imposta il nome di una colonna contenente testo noto per rappresentare la geometria. Il valore predefinito è`null` .
+Ottiene o imposta il nome della colonna che contiene il Well-Known Text per rappresentare la geometria. Il valore predefinito è `null`.
 
 ```csharp
 public string ColumnWkt { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Se il valore della colonna è`null` O`empty string` non verrà creata una geometria basata su Testo noto.
+Se il valore della colonna è `null` o `empty string` una geometria basata sul Well-Known Text non verrà creata.
 
-### Guarda anche
+### Vedi anche
 
 * class [CsvOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

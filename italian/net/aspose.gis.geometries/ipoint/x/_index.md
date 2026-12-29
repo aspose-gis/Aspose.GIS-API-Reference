@@ -1,23 +1,23 @@
 ---
-title: IPoint.X
-second_title: Riferimento API Aspose.GIS per .NET
-description: IPoint proprietà. Ottiene la coordinata x.
+title: "IPoint.X"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "IPoint proprietà. Restituisce la coordinata x"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/ipoint/x/
 ---
 ## IPoint.X property
 
-Ottiene la coordinata x.
+Restituisce la coordinata x.
 
 ```csharp
 public double X { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../ipoint/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

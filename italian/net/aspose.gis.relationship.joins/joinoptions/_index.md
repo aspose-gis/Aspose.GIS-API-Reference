@@ -1,9 +1,9 @@
 ---
-title: Class JoinOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Relationship.Joins.JoinOptions classe. Opzioni per lunione dei livelli.
+title: "Classe JoinOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Relationship.Joins.JoinOptions. Opzioni per l'unione dei layer"
 type: docs
-weight: 1480
+weight: 3930
 url: /it/net/aspose.gis.relationship.joins/joinoptions/
 ---
 ## JoinOptions class
@@ -24,15 +24,15 @@ public class JoinOptions
 
 | Nome | Descrizione |
 | --- | --- |
-| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Definisce il modo in cui le caratteristiche di due livelli sono correlate in una query specificando una logica da utilizzare per confrontare i valori delle caratteristiche. |
-| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Specifica un nome di attributo del livello unito in cui verrà utilizzato il valore[`ConditionComparer`](./conditioncomparer/). |
-| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Specifica un elenco di nomi di attributi da unire. Se lo è`null` vuoto, verranno uniti tutti gli attributi del livello unito. |
-| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Specifica una stringa di prefisso per i nomi degli attributi uniti. L'impostazione predefinita è "joined_". |
-| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Specifica un nome di attributo del livello principale in cui verrà utilizzato il valore[`ConditionComparer`](./conditioncomparer/). |
+| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Definisce il modo in cui le feature di due layer sono correlate in una query specificando una logica da utilizzare nel confrontare i valori delle feature. |
+| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Specifica il nome di un attributo del layer unito il cui valore sarà utilizzato in [`ConditionComparer`](./conditioncomparer/). |
+| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Specifica un elenco di nomi di attributi da unire. Se è `null` o vuoto, tutti gli attributi del layer unito saranno uniti. |
+| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Specifica una stringa prefisso per i nomi degli attributi uniti. Il valore predefinito è "joined_". |
+| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Specifica il nome di un attributo del layer principale il cui valore sarà utilizzato in [`ConditionComparer`](./conditioncomparer/). |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
+* assembly [Aspose.GIS](../../)
 
 

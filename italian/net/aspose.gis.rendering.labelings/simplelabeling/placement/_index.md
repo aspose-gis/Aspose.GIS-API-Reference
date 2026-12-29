@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.Placement
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleLabeling proprietà. Il posizionamento delle etichette specifica come le etichette vengono posizionate in relazione alle geometrie dellelemento.
+title: "SimpleLabeling.Placement"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleLabeling. Il posizionamento dell'etichetta specifica come le etichette sono posizionate rispetto alle geometrie delle feature"
 type: docs
 weight: 130
 url: /it/net/aspose.gis.rendering.labelings/simplelabeling/placement/
 ---
 ## SimpleLabeling.Placement property
 
-Il posizionamento delle etichette specifica come le etichette vengono posizionate in relazione alle geometrie dell'elemento.
+Il posizionamento delle etichette specifica come le etichette sono posizionate rispetto alle geometrie della feature.
 
 ```csharp
 public LabelPlacement Placement { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [LabelPlacement](../../labelplacement/)
 * class [SimpleLabeling](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

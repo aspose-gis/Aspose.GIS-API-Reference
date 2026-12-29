@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPoints
-second_title: Riferimento API Aspose.GIS per .NET
-description: DriverOptions proprietà. Determina se eliminare i punti vicini in ciascuna geometria. Limpostazione predefinita èfalse .
+title: "DriverOptions.DeleteNearPoints"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà DriverOptions. Determina se eliminare i punti vicini in ogni geometria. Il valore predefinito è false"
 type: docs
 weight: 30
 url: /it/net/aspose.gis/driveroptions/deletenearpoints/
 ---
 ## DriverOptions.DeleteNearPoints property
 
-Determina se eliminare i punti vicini in ciascuna geometria. L'impostazione predefinita è`false` .
+Determina se eliminare i punti vicini in ogni geometria. Il valore predefinito è `false`.
 
 ```csharp
 public bool DeleteNearPoints { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Questa è un'opzione di apertura: non influisce sulla creazione.
+Questa è un'opzione di apertura - non influisce sulla creazione.
 
-### Guarda anche
+### Vedi anche
 
 * class [DriverOptions](../)
-* spazio dei nomi [Aspose.Gis](../../driveroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

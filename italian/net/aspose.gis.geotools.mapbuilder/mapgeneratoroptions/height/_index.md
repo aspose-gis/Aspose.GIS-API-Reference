@@ -1,23 +1,23 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapGeneratorOptions proprietà. Altezza della mappa conteggio delle righe.
+title: "MapGeneratorOptions.Height"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MapGeneratorOptions proprietà. Altezza del conteggio delle righe della mappa"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
 ---
 ## MapGeneratorOptions.Height property
 
-Altezza della mappa (conteggio delle righe).
+Altezza della mappa (conteggio righe).
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MapGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

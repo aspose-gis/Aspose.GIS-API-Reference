@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.BackgroundColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlBalloonStyle proprietà. Specifica il colore di sfondo dellelemento grafico. Il valore predefinito èWhite .
+title: "KmlBalloonStyle.BackgroundColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlBalloonStyle. Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito è Bianco"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/
 ---
 ## KmlBalloonStyle.BackgroundColor property
 
-Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito èWhite .
+Specifica il colore di sfondo dell'elemento grafico. Il valore predefinito è Bianco.
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlBalloonStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

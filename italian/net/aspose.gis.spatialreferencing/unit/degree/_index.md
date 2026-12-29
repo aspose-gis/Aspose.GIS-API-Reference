@@ -1,23 +1,23 @@
 ---
-title: Unit.Degree
-second_title: Riferimento API Aspose.GIS per .NET
-description: Unit proprietà. Ottieni lunità che rappresenta i gradi.
+title: "Unit.Degree"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Unit. Ottieni l'Unit che rappresenta i gradi"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.spatialreferencing/unit/degree/
 ---
 ## Unit.Degree property
 
-Ottieni l'unità che rappresenta i gradi.
+Ottieni l'Unità che rappresenta i gradi.
 
 ```csharp
 public static Unit Degree { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Unit](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../unit/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

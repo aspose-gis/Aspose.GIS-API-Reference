@@ -1,23 +1,23 @@
 ---
-title: MapLayer.Dispose
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapLayer metodo. Smaltisce le risorse.
+title: "MapLayer.Dispose"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo di MapLayer. Rilascia le risorse"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering/maplayer/dispose/
 ---
 ## MapLayer.Dispose method
 
-Smaltisce le risorse.
+Rilascia le risorse.
 
 ```csharp
 public abstract void Dispose()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MapLayer](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../maplayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

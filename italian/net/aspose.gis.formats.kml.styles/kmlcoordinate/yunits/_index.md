@@ -1,24 +1,24 @@
 ---
-title: KmlCoordinate.YUnits
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlCoordinate proprietà. Unità in cui è specificato il valore Y. Il valore predefinito èFraction.
+title: "KmlCoordinate.YUnits"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlCoordinate. Unità in cui è specificato il valore Y. Il valore predefinito è Fraction"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.formats.kml.styles/kmlcoordinate/yunits/
 ---
 ## KmlCoordinate.YUnits property
 
-Unità in cui è specificato il valore Y. Il valore predefinito èFraction.
+Unità in cui è specificato il valore Y. Il valore predefinito è Fraction.
 
 ```csharp
 public KmlUnits YUnits { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

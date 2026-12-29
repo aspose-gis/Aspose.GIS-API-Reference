@@ -1,27 +1,27 @@
 ---
-title: RasterDriver.CanOpenLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterDriver proprietà. Ottiene un valore che indica se questo driver può aprire layer raster.
+title: "RasterDriver.CanOpenLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterDriver. Restituisce un valore che indica se questo driver può aprire layer raster"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/rasterdriver/canopenlayers/
 ---
 ## RasterDriver.CanOpenLayers property
 
-Ottiene un valore che indica se questo driver può aprire layer raster.
+Restituisce un valore che indica se questo driver può aprire livelli raster.
 
 ```csharp
 public abstract bool CanOpenLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può aprire i livelli raster; Altrimenti,`false` .
+`true`, se questo driver può aprire layer raster; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterDriver](../)
-* spazio dei nomi [Aspose.Gis](../../rasterdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

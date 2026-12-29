@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.Equals
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon metodo. Determina se loggetto specificato è uguale alloggetto corrente.
+title: "CurvePolygon.Equals"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo CurvePolygon. Determina se l'oggetto specificato è uguale all'oggetto corrente"
 type: docs
 weight: 120
 url: /it/net/aspose.gis.geometries/curvepolygon/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | Object | L'oggetto da confrontare con l'oggetto corrente. |
+| obj | Oggetto | L'oggetto da confrontare con l'oggetto corrente. |
 
 ### Valore di ritorno
 
-true se l'oggetto specificato è uguale all'oggetto corrente; altrimenti, falso.
+true se l'oggetto specificato è uguale all'oggetto corrente; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(ICurvePolygon other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | ICurvePolygon | Un oggetto da confrontare con questo oggetto. |
+| altro | ICurvePolygon | Un oggetto da confrontare con questo oggetto. |
 
 ### Valore di ritorno
 
-true se l'oggetto corrente è uguale a the*other* parametro; altrimenti, falso.
+true se l'oggetto corrente è uguale al parametro *other*; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

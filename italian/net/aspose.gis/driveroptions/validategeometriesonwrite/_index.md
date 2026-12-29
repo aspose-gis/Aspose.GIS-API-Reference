@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.ValidateGeometriesOnWrite
-second_title: Riferimento API Aspose.GIS per .NET
-description: DriverOptions proprietà. Determina se le geometrie devono essere convalidate quando vengono aggiunte al layer. Se impostato sutrue IsValid viene chiamato per each geometria quando viene aggiunto al livello e se la convalida fallisce IsValid Èfalse GisException viene lanciato.
+title: "DriverOptions.ValidateGeometriesOnWrite"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà DriverOptions. Determina se le geometrie devono essere validate quando vengono aggiunte al livello. Se impostato su true, IsValid viene chiamato per ogni geometria quando è aggiunta al livello e se la validazione fallisce IsValid è false e viene lanciata GisException."
 type: docs
 weight: 90
 url: /it/net/aspose.gis/driveroptions/validategeometriesonwrite/
 ---
 ## DriverOptions.ValidateGeometriesOnWrite property
 
-Determina se le geometrie devono essere convalidate quando vengono aggiunte al layer. Se impostato su`true` ,[`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) viene chiamato per each geometria quando viene aggiunto al livello e se la convalida fallisce ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) È`false` ),[`GisException`](../../gisexception/) viene lanciato.
+Determina se le geometrie devono essere validate quando vengono aggiunte al livello. Se impostato su `true`, [`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) viene chiamato per ogni geometria quando è aggiunta al livello, e se la validazione fallisce ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) è `false`), viene lanciato [`GisException`](../../gisexception/).
 
 ```csharp
 public bool ValidateGeometriesOnWrite { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
 Questa è un'opzione di creazione - non influisce sull'apertura.
 
-### Guarda anche
+### Vedi anche
 
 * class [DriverOptions](../)
-* spazio dei nomi [Aspose.Gis](../../driveroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Measurement.Points
-second_title: Riferimento API Aspose.GIS per .NET
-description: Measurement metodo. Restituisce una nuova istanza diMisurazione che rappresenta la lunghezza in punti.
+title: "Measurement.Points"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Measurement. Restituisce una nuova istanza di Measurement che rappresenta la lunghezza in punti"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.rendering/measurement/points/
 ---
 ## Measurement.Points method
 
-Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in punti.
+Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in punti.
 
 ```csharp
 public static Measurement Points(double value)
@@ -16,16 +16,16 @@ public static Measurement Points(double value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | Double | Numero di punti. |
+| valore | Double | Numero di punti. |
 
 ### Valore di ritorno
 
-Nuova istanza di`Misurazione` classe.
+Nuova istanza della classe `Measurement`.
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../measurement/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

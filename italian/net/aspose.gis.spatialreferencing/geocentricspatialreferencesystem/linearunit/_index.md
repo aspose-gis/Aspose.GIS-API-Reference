@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.LinearUnit
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystem proprietà. Unità utilizzata in questo SRS.
+title: "GeocentricSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeocentricSpatialReferenceSystem proprietà. Unità utilizzata in questo SRS"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/
@@ -14,11 +14,11 @@ Unità, utilizzata in questo SRS.
 public Unit LinearUnit { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

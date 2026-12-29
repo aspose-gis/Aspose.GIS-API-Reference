@@ -1,27 +1,27 @@
 ---
-title: Map.BackgroundColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. Colore di sfondo della mappa. Limpostazione predefinita èTransparent .
+title: "Map.BackgroundColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. Colore di sfondo della mappa. Predefinito a Trasparente"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering/map/backgroundcolor/
 ---
 ## Map.BackgroundColor property
 
-Colore di sfondo della mappa. L'impostazione predefinita èTransparent .
+Colore di sfondo della mappa. Predefinito a Trasparente.
 
 ```csharp
 public Color BackgroundColor { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Se lo sfondo trasparente non è supportato dal formato di output, il colore di sfondo è impostato su bianco.
+Se lo sfondo trasparente non è supportato dal formato di output, il colore di sfondo viene impostato a bianco.
 
-### Guarda anche
+### Vedi anche
 
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

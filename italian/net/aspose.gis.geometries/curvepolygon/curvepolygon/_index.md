@@ -1,30 +1,30 @@
 ---
-title: CurvePolygon.CurvePolygon
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon costruttore. Inizializza una nuova istanza diCurvePolygon classe.
+title: "CurvePolygon.CurvePolygon"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore CurvePolygon. Inizializza una nuova istanza della classe CurvePolygon"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geometries/curvepolygon/curvepolygon/
 ---
 ## CurvePolygon() {#constructor}
 
-Inizializza una nuova istanza di[`CurvePolygon`](../) classe.
+Inizializza una nuova istanza della classe [`CurvePolygon`](../).
 
 ```csharp
 public CurvePolygon()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve) {#constructor_1}
 
-Inizializza una nuova istanza di[`CurvePolygon`](../) classe.
+Inizializza una nuova istanza della classe [`CurvePolygon`](../).
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing)
@@ -38,20 +38,20 @@ public CurvePolygon(ICurve exteriorRing)
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve, IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Inizializza una nuova istanza di[`CurvePolygon`](../) classe.
+Inizializza una nuova istanza della classe [`CurvePolygon`](../).
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
@@ -60,19 +60,19 @@ public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | exteriorRing | ICurve | L'anello esterno. |
-| interiorRings | IEnumerable`1 | Gli interni suonano. |
+| interiorRings | IEnumerable`1 | Gli anelli interni. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

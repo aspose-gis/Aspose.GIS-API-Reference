@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.Size
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleMarker proprietà. Specifica la dimensione dellindicatore.
+title: "SimpleMarker.Size"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleMarker. Specifica la dimensione del marcatore"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.rendering.symbolizers/simplemarker/size/
 ---
 ## SimpleMarker.Size property
 
-Specifica la dimensione dell'indicatore.
+Specifica la dimensione del marcatore.
 
 ```csharp
 public Measurement Size { get; set; }
@@ -18,13 +18,13 @@ public Measurement Size { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | Il valore è minore di zero. |
+| ArgumentOutOfRangeException | Il valore è inferiore a zero. |
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

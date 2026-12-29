@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "FeatureAttribute.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FeatureAttribute metodo. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
-weight: 120
+weight: 130
 url: /it/net/aspose.gis/featureattribute/tostring/
 ---
 ## FeatureAttribute.ToString method
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

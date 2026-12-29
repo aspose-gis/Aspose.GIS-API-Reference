@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem metodo. Crea SRS verticale.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "SpatialReferenceSystem metodo. Crea un SRS verticale"
 type: docs
 weight: 390
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
 ---
 ## SpatialReferenceSystem.CreateVertical method
 
-Crea SRS verticale.
+Crea un SRS verticale.
 
 ```csharp
 public static VerticalSpatialReferenceSystem CreateVertical(string name, 
@@ -18,11 +18,11 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | Nome di SRS. Se`null` . |
-| verticalDatum | VerticalDatum | Datum da utilizzare in SRS. |
-| verticalUnit | Unit | Unità da utilizzare in SRS. Se`null` ,[`Meter`](../../unit/meter/) verrà utilizzato. |
-| verticalAxis | Axis | Asse con direzione "up" o "down", da utilizzare in SRS. Se`null` , verrà utilizzato l'asse con la direzione in alto. |
-| identifier | Identifier | Identificatore, che verrà allegato a SRS. Allegare un identificatore non modificherà altri parametri SRS. Spetta a te garantire la coerenza dell'identificatore e dei parametri SRS. |
+| nome | String | Nome del SRS. Se `null`. |
+| verticalDatum | VerticalDatum | Datum da utilizzare nel SRS. |
+| verticalUnit | Unit | Unità da utilizzare nel SRS. Se `null`, verrà usata [`Meter`](../../unit/meter/). |
+| verticalAxis | Axis | Asse con direzione "up" o "down", da utilizzare nel SRS. Se `null`, verrà usato l'asse con direzione up. |
+| identificatore | Identificatore | Identificatore, che verrà allegato al SRS. L'aggiunta di un Identificatore non modificherà gli altri parametri del SRS. Spetta a te garantire la coerenza dell'identificatore e dei parametri del SRS. |
 
 ### Valore di ritorno
 
@@ -32,10 +32,10 @@ Nuovo SRS verticale.
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* la direzione non è su o giù. |
-| ArgumentNullException | Alcuni dei parametri obbligatori sono nulli. |
+| InvalidOperationException | La direzione di *verticalAxis* non è up o down. |
+| ArgumentNullException | Alcuni dei parametri richiesti sono null. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [VerticalDatum](../../verticaldatum/)
@@ -43,7 +43,7 @@ Nuovo SRS verticale.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeographic
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Restituisce questo SRS convertito inGeographicSpatialReferenceSystem . UsaType per scoprire se la conversione è possibile.
+title: "SpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Restituisce questo SRS convertito in GeographicSpatialReferenceSystem. Usa Type per verificare se la conversione è possibile"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/
 ---
 ## SpatialReferenceSystem.AsGeographic property
 
-Restituisce questo SRS convertito in[`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/) . Usa[`Type`](../type/) per scoprire se la conversione è possibile.
+Restituisce questo SRS convertito in [`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/). Usa [`Type`](../type/) per verificare se la conversione è possibile.
 
 ```csharp
 public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
@@ -20,11 +20,11 @@ public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
 | --- | --- |
 | InvalidOperationException | La conversione non è possibile. |
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

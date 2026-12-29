@@ -1,24 +1,24 @@
 ---
-title: Geometry.Dimension
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry proprietà. Ottiene la dimensione topologica di thisGeometry . Se la dimensione è sconosciuta ad es. per una GEOMETRYCOLLECTION vuotaPoint viene restituito.
+title: "Geometry.Dimension"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Geometry. Ottiene la dimensione topologica di questa Geometry. Se la dimensione è sconosciuta, ad esempio per una GEOMETRYCOLLECTION vuota, viene restituito Point."
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/geometry/dimension/
 ---
 ## Geometry.Dimension property
 
-Ottiene la dimensione topologica di this[`Geometry`](../) . Se la dimensione è sconosciuta (ad es. per una GEOMETRYCOLLECTION vuota)Point viene restituito.
+Ottiene la dimensione topologica di questo [`Geometry`](../). Se la dimensione è sconosciuta (ad esempio per una GEOMETRYCOLLECTION vuota) viene restituito Point.
 
 ```csharp
 public abstract GeometryDimension Dimension { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

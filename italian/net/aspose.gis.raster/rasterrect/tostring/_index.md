@@ -1,7 +1,7 @@
 ---
-title: RasterRect.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterRect metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "RasterRect.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterRect. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.raster/rasterrect/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterRect](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterrect/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

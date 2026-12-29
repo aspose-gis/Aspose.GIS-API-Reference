@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Riferimento API Aspose.GIS per .NET
-description: MarkerCluster costruttore. Inizializza una nuova istanza diMarkerCluster classe.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore MarkerCluster. Inizializza una nuova istanza della classe MarkerCluster"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-Inizializza una nuova istanza di[`MarkerCluster`](../) classe.
+Inizializza una nuova istanza della classe [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(Measurement distance)
@@ -16,7 +16,7 @@ public MarkerCluster(Measurement distance)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| distance | Measurement | Specifica la distanza che raccoglie i punti più vicini. |
+| distance | Misurazione | Specifica la distanza che raccoglie i punti più vicini. |
 
 ### Eccezioni
 
@@ -24,18 +24,18 @@ public MarkerCluster(Measurement distance)
 | --- | --- |
 | ArgumentOutOfRangeException | L'argomento è minore o uguale a zero. |
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-Inizializza una nuova istanza di[`MarkerCluster`](../) classe.
+Inizializza una nuova istanza della classe [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
@@ -43,18 +43,18 @@ public MarkerCluster(MarkerCluster other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | MarkerCluster | L'altro[`MarkerCluster`](../) da cui copiare i dati. |
+| other | MarkerCluster | L'altro [`MarkerCluster`](../) da cui copiare i dati. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [MarkerCluster](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class RasterRect
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster.RasterRect classe. Blocco di celle raster.
+title: "Classe RasterRect"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Raster.RasterRect. Blocco di celle raster"
 type: docs
-weight: 1410
+weight: 3850
 url: /it/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
@@ -18,16 +18,16 @@ public class RasterRect
 
 | Nome | Descrizione |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | Crea un'istanza di`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | Crea un'istanza di `RasterRect`. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Ottiene l'altezza (numero di righe). |
-| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Ottiene la larghezza (conta le colonne). |
-| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Ottiene la colonna iniziale (coordinata x). |
-| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Ottiene la riga iniziale (coordinata y). |
+| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Restituisce l'altezza (conteggio delle righe). |
+| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Restituisce la larghezza (conteggio delle colonne). |
+| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Restituisce la colonna iniziale (coordinata x). |
+| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Restituisce la riga iniziale (coordinata y). |
 
 ## Metodi
 
@@ -35,9 +35,9 @@ public class RasterRect
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

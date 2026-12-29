@@ -1,23 +1,23 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: SavingOptions costruttore. Default_Costruttore
+title: "SavingOptions.SavingOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore SavingOptions. Il costruttore predefinito"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/savingoptions/savingoptions/
 ---
 ## SavingOptions constructor
 
-Default_Costruttore
+Il costruttore predefinito.
 
 ```csharp
 public SavingOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SavingOptions](../)
-* spazio dei nomi [Aspose.Gis](../../savingoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

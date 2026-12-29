@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.Add
-second_title: Riferimento API Aspose.GIS per .NET
-description: LayeredSymbolizer metodo. Aggiunge il simbolo specificato.
+title: "LayeredSymbolizer.Add"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo LayeredSymbolizer. Aggiunge il simbolizzatore specificato"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
 ---
 ## LayeredSymbolizer.Add method
 
-Aggiunge il simbolo specificato.
+Aggiunge il simbolizzatore specificato.
 
 ```csharp
 public void Add(VectorSymbolizer symbolizer)
@@ -16,13 +16,13 @@ public void Add(VectorSymbolizer symbolizer)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Simbolo da aggiungere. |
+| symbolizer | VectorSymbolizer | Il simbolizzatore da aggiungere. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

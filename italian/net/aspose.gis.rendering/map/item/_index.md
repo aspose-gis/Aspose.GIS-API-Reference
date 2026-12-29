@@ -1,14 +1,14 @@
 ---
-title: Map.Item
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. Ottiene il livello in corrispondenza dellindice specificato.
+title: "Map.Item"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. Restituisce il layer all'indice specificato."
 type: docs
 weight: 60
 url: /it/net/aspose.gis.rendering/map/item/
 ---
 ## Map indexer
 
-Ottiene il livello in corrispondenza dell'indice specificato.
+Restituisce il livello all'indice specificato.
 
 ```csharp
 public MapLayer this[int index] { get; }
@@ -16,23 +16,23 @@ public MapLayer this[int index] { get; }
 
 | Parametro | Descrizione |
 | --- | --- |
-| index | L'indice del livello da ottenere. |
+| indice | L'indice del layer da ottenere. |
 
 ### Valore di ritorno
 
-Il livello in corrispondenza dell'indice specificato.
+Il layer all'indice specificato.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
 
-### Guarda anche
+### Vedi anche
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetValues
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer metodo. Legge i valori nella cella specificata.
+title: "RasterLayer.GetValues"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterLayer. Legge i valori nella cella specificata"
 type: docs
 weight: 170
 url: /it/net/aspose.gis.raster/rasterlayer/getvalues/
@@ -16,18 +16,18 @@ public IRasterValues GetValues(int cellX, int cellY)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cellX | Int32 | Il valore per la colonna (coordinata x). La numerazione parte da 0. |
-| cellY | Int32 | Il valore per la riga (coordinata y). La numerazione parte da 0. |
+| cellX | Int32 | Il valore per la colonna (coordinata x). La numerazione inizia da 0. |
+| cellY | Int32 | Il valore per la riga (coordinata y). La numerazione inizia da 0. |
 
 ### Valore di ritorno
 
 I valori raster.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

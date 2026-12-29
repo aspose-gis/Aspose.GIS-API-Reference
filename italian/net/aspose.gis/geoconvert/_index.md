@@ -1,14 +1,14 @@
 ---
-title: Class GeoConvert
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.GeoConvert classe. Converte le coordinate da/verso i diversi formati.
+title: "Classe GeoConvert"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.GeoConvert class. Converte le coordinate da/a diversi formati"
 type: docs
-weight: 760
+weight: 2430
 url: /it/net/aspose.gis/geoconvert/
 ---
 ## GeoConvert class
 
-Converte le coordinate da/verso i diversi formati.
+Converte le coordinate da/a diversi formati.
 
 ```csharp
 public static class GeoConvert
@@ -20,12 +20,12 @@ public static class GeoConvert
 | --- | --- |
 | static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext)(IPoint, PointFormats) | Restituisce la posizione calcolata come stringa nel formato specificato. |
 | static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext_1)(double, double, PointFormats) | Restituisce la posizione calcolata come stringa nel formato specificato. |
-| static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Converte la stringa che contiene le coordinate nell'oggetto IPoint. |
-| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Converte la stringa che contiene le coordinate nell'oggetto IPoint. Un valore restituito indica se la conversione è riuscita o meno. |
+| static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Converte la stringa che contiene coordinate in un oggetto IPoint. |
+| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Converte la stringa che contiene coordinate in un oggetto IPoint. Il valore restituito indica se la conversione è riuscita o meno. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

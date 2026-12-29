@@ -1,7 +1,7 @@
 ---
-title: LinearRing.Clone
-second_title: Riferimento API Aspose.GIS per .NET
-description: LinearRing metodo. Clona questa istanza.
+title: "LinearRing.Clone"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "LinearRing metodo. Clona questa istanza"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geometries/linearring/clone/
@@ -18,11 +18,11 @@ public override Geometry Clone()
 
 Il clone di questa istanza
 
-### Guarda anche
+### Vedi anche
 
 * class [Geometry](../../geometry/)
 * class [LinearRing](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linearring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 
