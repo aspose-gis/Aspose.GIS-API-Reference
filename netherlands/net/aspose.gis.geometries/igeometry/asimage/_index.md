@@ -1,14 +1,14 @@
 ---
-title: IGeometry.AsImage
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry methode. Exporteer deze geometrie naar een afbeelding.
+title: "IGeometry.AsImage"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry method. Exporteer deze geometrie naar een afbeeldingsrepresentatie"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.geometries/igeometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-Exporteer deze geometrie naar een afbeelding.
+Exporteer deze geometrie naar een afbeeldingsrepresentatie.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
@@ -17,20 +17,20 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| outputPath | AbstractPath | Pad naar het uitvoerbeeld. |
-| width | Measurement | Breedte van de kaart. |
-| height | Measurement | Hoogte van de kaart. |
-| renderer | Renderer | Renderer te gebruiken. |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. Als`null`, standaard symbolizer wordt gebruikt. |
+| outputPath | AbstractPath | Pad naar de uitvoerafbeelding. |
+| breedte | Meting | Breedte van de kaart. |
+| hoogte | Meting | Hoogte van de kaart. |
+| renderer | Renderer | Renderer om te gebruiken. |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk argument`null`. |
+| ArgumentNullException | Elk argument `null`. |
 | IOException | Er is een I/O-fout opgetreden. |
 | [GisException](../../../aspose.gis/gisexception/) | Een fout tijdens het verwerken of lezen van GIS-gegevens. |
-| ArgumentException | Eenheid van breedte of hoogte is!:SpatialReferencing.Unit.MapUnits . |
+| ArgumentException | Eenheid van breedte of hoogte is !:SpatialReferencing.Unit.MapUnits. |
 | ArgumentOutOfRangeException | Breedte of hoogte is negatief of nul. |
 
 ### Zie ook
@@ -40,14 +40,14 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-Exporteer deze geometrie naar een afbeelding.
+Exporteer deze geometrie naar een afbeeldingsrepresentatie.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
@@ -56,20 +56,20 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| outputPath | String | Pad naar het uitvoerbeeld. |
-| width | Measurement | Breedte van de kaart. |
-| height | Measurement | Hoogte van de kaart. |
-| renderer | Renderer | Renderer te gebruiken. |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. Als`null`, standaard symbolizer wordt gebruikt. |
+| outputPath | String | Pad naar de uitvoerafbeelding. |
+| breedte | Meting | Breedte van de kaart. |
+| hoogte | Meting | Hoogte van de kaart. |
+| renderer | Renderer | Renderer om te gebruiken. |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk argument`null`. |
+| ArgumentNullException | Elk argument `null`. |
 | IOException | Er is een I/O-fout opgetreden. |
 | [GisException](../../../aspose.gis/gisexception/) | Een fout tijdens het verwerken of lezen van GIS-gegevens. |
-| ArgumentException | Eenheid van breedte of hoogte is!:SpatialReferencing.Unit.MapUnits . |
+| ArgumentException | Eenheid van breedte of hoogte is !:SpatialReferencing.Unit.MapUnits. |
 | ArgumentOutOfRangeException | Breedte of hoogte is negatief of nul. |
 
 ### Zie ook
@@ -78,14 +78,14 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-Exporteer deze geometrie naar een afbeelding.
+Exporteer deze geometrie naar een afbeeldingsrepresentatie.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
@@ -94,23 +94,23 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| width | Measurement | Breedte van de kaart. |
-| height | Measurement | Hoogte van de kaart. |
-| renderer | Renderer | Renderer te gebruiken. |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. Als`null`, standaard symbolizer wordt gebruikt. |
+| breedte | Meting | Breedte van de kaart. |
+| hoogte | Meting | Hoogte van de kaart. |
+| renderer | Renderer | Renderer om te gebruiken. |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het beeld als stream
+De afbeelding als stream
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk argument`null`. |
+| ArgumentNullException | Elk argument `null`. |
 | IOException | Er is een I/O-fout opgetreden. |
 | [GisException](../../../aspose.gis/gisexception/) | Een fout tijdens het verwerken of lezen van GIS-gegevens. |
-| ArgumentException | Eenheid van breedte of hoogte is!:SpatialReferencing.Unit.MapUnits . |
+| ArgumentException | Eenheid van breedte of hoogte is !:SpatialReferencing.Unit.MapUnits. |
 | ArgumentOutOfRangeException | Breedte of hoogte is negatief of nul. |
 
 ### Zie ook
@@ -119,7 +119,7 @@ Het beeld als stream
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.GetHashCode
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundCurve methode. Dient als de standaard hashfunctie.
+title: "CompoundCurve.GetHashCode"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundCurve method. Dient als de standaard hash-functie"
 type: docs
 weight: 160
 url: /nl/net/aspose.gis.geometries/compoundcurve/gethashcode/
@@ -14,14 +14,14 @@ Dient als de standaard hash-functie.
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een hash-code voor het huidige object.
+Een hashcode voor het huidige object.
 
 ### Zie ook
 
 * class [CompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../compoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

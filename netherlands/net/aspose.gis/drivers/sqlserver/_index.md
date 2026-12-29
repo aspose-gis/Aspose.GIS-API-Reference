@@ -1,14 +1,14 @@
 ---
-title: Drivers.SqlServer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Drivers eigendom. Een stuurprogramma voor de SQL Serverdatabase.
+title: "Drivers.SqlServer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Drivers eigenschap. Een driver voor de SQL Server-database"
 type: docs
-weight: 170
+weight: 220
 url: /nl/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
 
-Een stuurprogramma voor de SQL Server-database.
+Een driver voor de SQL Server-database.
 
 ```csharp
 public static SqlServerDriver SqlServer { get; }
@@ -18,7 +18,7 @@ public static SqlServerDriver SqlServer { get; }
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* naamruimte [Aspose.Gis](../../drivers/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

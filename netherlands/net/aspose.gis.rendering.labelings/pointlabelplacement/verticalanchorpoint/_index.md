@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.VerticalAnchorPoint
-second_title: Aspose.GIS voor .NET API-referentie
-description: PointLabelPlacement eigendom. Specificeert welke zijde van een label verticaal wordt uitgelijnd met de puntlocatie.
+title: "PointLabelPlacement.VerticalAnchorPoint"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PointLabelPlacement eigenschap. Bepaalt welke kant van een label verticaal wordt uitgelijnd met de puntlocatie"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/
 ---
 ## PointLabelPlacement.VerticalAnchorPoint property
 
-Specificeert welke zijde van een label verticaal wordt uitgelijnd met de puntlocatie.
+Specificeert welke kant van een label verticaal wordt uitgelijnd met de puntlocatie.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../../aspose.gis.rendering.symbolizers/verticalanchor/)
 * class [PointLabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

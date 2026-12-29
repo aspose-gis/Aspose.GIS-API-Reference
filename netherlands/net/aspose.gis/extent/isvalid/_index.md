@@ -1,27 +1,27 @@
 ---
-title: Extent.IsValid
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent eigendom. Bepaalt of ditExtent is geldig.
+title: "Extent.IsValid"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-eigenschap. Bepaalt of dit Extent geldig is"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/extent/isvalid/
 ---
 ## Extent.IsValid property
 
-Bepaalt of dit[`Extent`](../) is geldig.
+Bepaalt of dit [`Extent`](../) geldig is.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Een geldig bereik is niet negatief[`Width`](../width/) En[`Height`](../height/) . Ook zijn niet alle waarden`NaN` en eindig.
+Een geldig extent heeft niet-negatieve [`Width`](../width/) en [`Height`](../height/). Bovendien zijn al zijn waarden niet `NaN` en eindig.
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

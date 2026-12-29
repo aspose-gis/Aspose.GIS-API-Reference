@@ -1,20 +1,20 @@
 ---
-title: IMultiLineString.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: IMultiLineString methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "IMultiLineString.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IMultiLineString-methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/imultilinestring/toeditable/
 ---
 ## IMultiLineString.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public MultiLineString ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
@@ -22,7 +22,7 @@ Een bewerkbare kopie van deze geometrie.
 
 * class [MultiLineString](../../multilinestring/)
 * interface [IMultiLineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../imultilinestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

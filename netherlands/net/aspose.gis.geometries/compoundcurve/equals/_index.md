@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundCurve methode. Bepaalt of het opgegeven object gelijk is aan het huidige object.
+title: "CompoundCurve.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundCurve method. Bepaalt of het opgegeven object gelijk is aan het huidige object"
 type: docs
 weight: 140
 url: /nl/net/aspose.gis.geometries/compoundcurve/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | Het object dat moet worden vergeleken met het huidige object. |
+| obj | Object | Het object om te vergelijken met het huidige object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het opgegeven object gelijk is aan het huidige object; anders, vals.
+true als het opgegeven object gelijk is aan het huidige object; anders false.
 
 ### Zie ook
 
 * class [CompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../compoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(ICompoundCurve other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | ICompoundCurve | Een object om te vergelijken met dit object. |
+| andere | ICompoundCurve | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../compoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

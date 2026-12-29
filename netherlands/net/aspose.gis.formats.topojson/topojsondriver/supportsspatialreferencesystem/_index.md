@@ -1,14 +1,14 @@
 ---
-title: TopoJsonDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: TopoJsonDriver methode. Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+title: "TopoJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TopoJsonDriver method. Bepaalt of het opgegeven ruimtelijk referentiesysteem wordt ondersteund door de driver"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.formats.topojson/topojsondriver/supportsspatialreferencesystem/
 ---
 ## TopoJsonDriver.SupportsSpatialReferenceSystem method
 
-Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -18,19 +18,19 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Booleaanse waarde, die aangeeft of het gespecificeerde ruimtelijke referentiesysteem wordt ondersteund door de driver.
+Booleaanse waarde, die aangeeft of het opgegeven ruimtelijk referentiesysteem wordt ondersteond door de driver.
 
-### Opmerkingen
+## Opmerkingen
 
-Voor TopoJSON is het enige ondersteunde ruimtelijke referentiesysteem 'null', aangezien er geen manier is om ruimtelijke referentiesysteeminformatie op te slaan in het TopoJSON-bestand en de TopoJSON-specificatie specificeert niet wat het ruimtelijke referentiesysteem van geometrieën is in het TopoJSON-bestand.
+Voor TopoJSON is het enige ondersteunde ruimtelijk referentiesysteem 'null', omdat er geen manier is om ruimtelijk referentiesysteeminformatie op te slaan in een TopoJSON‑bestand en de TopoJSON‑specificatie niet specificeert wat het ruimtelijk referentiesysteem van geometrieën in een TopoJSON‑bestand is.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* naamruimte [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

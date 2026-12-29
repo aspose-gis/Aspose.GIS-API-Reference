@@ -1,7 +1,7 @@
 ---
-title: BandColor.Min
-second_title: Aspose.GIS voor .NET API-referentie
-description: BandColor eigendom. Specificeert de minimale waarde.
+title: "BandColor.Min"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "BandColor eigenschap. Specificeert de minimale waarde"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering.colorizers/bandcolor/min/
@@ -17,7 +17,7 @@ public double Min { get; set; }
 ### Zie ook
 
 * class [BandColor](../)
-* naamruimte [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

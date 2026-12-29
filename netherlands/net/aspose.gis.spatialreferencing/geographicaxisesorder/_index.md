@@ -1,14 +1,14 @@
 ---
-title: Enum GeographicAxisesOrder
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.GeographicAxisesOrder opsomming. Vertegenwoordigt de volgorde van assen in geografische SRS.
+title: "Enum GeographicAxisesOrder"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.GeographicAxisesOrder enum. Vertegenwoordigt de volgorde van assen in een geografisch SRS"
 type: docs
-weight: 2110
+weight: 4560
 url: /nl/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
 
-Vertegenwoordigt de volgorde van assen in geografische SRS.
+Stelt de volgorde van assen in een geografisch SRS voor.
 
 ```csharp
 public enum GeographicAxisesOrder
@@ -18,13 +18,13 @@ public enum GeographicAxisesOrder
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Invalid | `-1` | Geografische SRS is ongeldig en de volgorde van de assen kan niet worden bepaald. |
-| LongitudeLatitude | `0` | Volgorde is (lengtegraad, breedtegraad). |
-| LatitudeLongitude | `1` | Volgorde is (Breedtegraad, Lengtegraad). |
+| Invalid | `-1` | Geografisch SRS is ongeldig en de volgorde van assen kan niet worden bepaald. |
+| LongitudeLatitude | `0` | Volgorde is (Longitude, Latitude). |
+| LatitudeLongitude | `1` | Volgorde is (Latitude, Longitude). |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

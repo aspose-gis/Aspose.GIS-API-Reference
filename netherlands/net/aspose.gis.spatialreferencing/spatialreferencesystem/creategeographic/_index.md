@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Maak geografische SRS van aangepaste parameters.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem method. Maak een geografische SRS aan vanuit aangepaste parameters"
 type: docs
 weight: 360
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
 ---
 ## SpatialReferenceSystem.CreateGeographic method
 
-Maak geografische SRS van aangepaste parameters.
+Maak een geografisch SRS aan op basis van aangepaste parameters.
 
 ```csharp
 public static GeographicSpatialReferenceSystem CreateGeographic(
@@ -18,9 +18,9 @@ public static GeographicSpatialReferenceSystem CreateGeographic(
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | parameters | GeographicSpatialReferenceSystemParameters | Parameters om van te maken. |
-| identifier | Identifier | Identifier, die zal worden toegevoegd aan SRS. Het toevoegen van een identifier heeft geen invloed op andere SRS-parameters. Het is aan u om te zorgen voor consistentie van identifier en SRS-parameters. |
+| identificatie | Identificatie | Identifier die aan SRS wordt gekoppeld. Het koppelen van een Identifier wijzigt geen andere SRS‑parameters. Het is aan jou om de consistentie van de identifier en SRS‑parameters te waarborgen. |
 
-### Winstwaarde
+### Retourwaarde
 
 Nieuwe geografische SRS.
 
@@ -30,7 +30,7 @@ Nieuwe geografische SRS.
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,51 @@
 ---
-title: Feature.GetValue
-second_title: Aspose.GIS voor .NET API-referentie
-description: Feature methode. Krijgt de waarde van een attribuut.
+title: "Feature.GetValue"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Feature-methode. Haalt de waarde van een attribuut op"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis/feature/getvalue/
 ---
+## GetValue(string) {#getvalue}
+
+Haalt de waarde van een attribuut op.
+
+```csharp
+public object GetValue(string attributeName)
+```
+
+| Parameter | Type | Beschrijving |
+| --- | --- | --- |
+| attributeName | String | Naam van het attribuut. |
+
+### Retourwaarde
+
+Waarde van het attribuut.
+
+### Uitzonderingen
+
+| uitzondering | conditie |
+| --- | --- |
+| ArgumentNullException | De attribuutnaam is `null`. |
+| ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
+| InvalidOperationException | Het attribuut is niet vergrendeld. |
+| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor deze feature. |
+
+## Opmerkingen
+
+Als de laag niet vereist dat zijn features waarden hebben voor alle attributen die voor de laag zijn gedefinieerd, kan deze methode falen met InvalidOperationException wanneer een ontbrekende waarde wordt opgevraagd. Bij het werken met dergelijke lagen, overweeg het gebruik van [`GetValueOrDefault`](../getvalueordefault/).
+
+### Zie ook
+
+* class [Feature](../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
 ## GetValue&lt;T&gt;(string) {#getvalue_1}
 
-Krijgt de waarde van een attribuut.
+Haalt de waarde van een attribuut op.
 
 ```csharp
 public T GetValue<T>(string attributeName)
@@ -19,68 +56,31 @@ public T GetValue<T>(string attributeName)
 | T | Gewenst type voor de waarde. |
 | attributeName | Naam van het attribuut. |
 
-### Winstwaarde
+### Retourwaarde
 
 Waarde van het attribuut.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 | ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
 | InvalidOperationException | Het attribuut is niet vergrendeld. |
-| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor dit object. |
-| InvalidCastException | Het aangevraagde type wordt niet geïmplementeerdIConvertible. |
-| InvalidCastException | Waarde van het attribuut is`null`, maar het aangevraagde type is een waardetype. |
-| FormatException | Conversie is mislukt omdat de waarde een onjuist formaat heeft. |
-| OverflowException | Conversie mislukt vanwege overflow. |
+| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor deze feature. |
+| InvalidCastException | Het aangevraagde type implementeert IConvertible niet. |
+| InvalidCastException | De waarde van het attribuut is `null`, maar het aangevraagde type is een waardetype. |
+| FormatException | Conversie mislukt omdat de waarde een onjuist formaat heeft. |
+| OverflowException | Conversie mislukt door een overflow. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode converteert de waarde automatisch naar het type dat wordt gevraagd in de generieke typeparameter.  Als de laag niet vereist dat de objecten waarden hebben voor alle attributen die voor de laag zijn gedefinieerd, kan deze methode mislukken metInvalidOperationException wanneer een ontbrekende waarde wordt aangevraagd. Overweeg het gebruik van[`GetValueOrDefault`](../getvalueordefault/) .
+Deze methode converteert de waarde automatisch naar het type dat wordt gevraagd in de generieke typeparameter.  Als de laag niet vereist dat zijn features waarden hebben voor alle attributen die voor de laag zijn gedefinieerd, kan deze methode falen met InvalidOperationException wanneer een ontbrekende waarde wordt opgevraagd. Bij het werken met dergelijke lagen, overweeg het gebruik van [`GetValueOrDefault`](../getvalueordefault/).
 
 ### Zie ook
 
 * class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
-
----
-
-## GetValue(string) {#getvalue}
-
-Krijgt de waarde van een attribuut.
-
-```csharp
-public object GetValue(string attributeName)
-```
-
-| Parameter | Type | Beschrijving |
-| --- | --- | --- |
-| attributeName | String | Naam van het attribuut. |
-
-### Winstwaarde
-
-Waarde van het attribuut.
-
-### Uitzonderingen
-
-| uitzondering | voorwaarde |
-| --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
-| ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
-| InvalidOperationException | Het attribuut is niet vergrendeld. |
-| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor dit object. |
-
-### Opmerkingen
-
-Als de laag niet vereist dat de objecten waarden hebben voor alle attributen die voor de laag zijn gedefinieerd, kan deze methode mislukken metInvalidOperationException wanneer een ontbrekende waarde wordt aangevraagd. Overweeg het gebruik van[`GetValueOrDefault`](../getvalueordefault/) .
-
-### Zie ook
-
-* class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

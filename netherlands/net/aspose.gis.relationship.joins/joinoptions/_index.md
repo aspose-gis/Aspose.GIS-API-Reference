@@ -1,9 +1,9 @@
 ---
-title: Class JoinOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Relationship.Joins.JoinOptions klas. Opties voor het samenvoegen van lagen.
+title: "Klasse JoinOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Relationship.Joins.JoinOptions klasse. Opties voor het samenvoegen van lagen"
 type: docs
-weight: 1480
+weight: 3930
 url: /nl/net/aspose.gis.relationship.joins/joinoptions/
 ---
 ## JoinOptions class
@@ -14,25 +14,25 @@ Opties voor het samenvoegen van lagen.
 public class JoinOptions
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [JoinOptions](joinoptions/)() | Maak een nieuwe instantie aan. |
+| [JoinOptions](joinoptions/)() | Maak een nieuw exemplaar. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Definieert de manier waarop de objecten van twee lagen gerelateerd zijn in een query door een logica op te geven die moet worden gebruikt bij het vergelijken van waarden van de objecten. |
-| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Specificeert een attribuutnaam van de samengevoegde laag waarin de waarde zal worden gebruikt[`ConditionComparer`](./conditioncomparer/). |
-| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Specificeert een lijst met attribuutnamen die moeten worden samengevoegd. Als dit het geval is`null`of leeg, alle attributen van de samengevoegde laag worden samengevoegd. |
-| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Specificeert een prefixtekenreeks voor de namen van de gekoppelde attributen. Standaard is "joined_". |
-| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Specificeert een attribuutnaam van de hoofdlaag waarin de waarde zal worden gebruikt[`ConditionComparer`](./conditioncomparer/). |
+| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Definieert de manier waarop de objecten van twee lagen gerelateerd zijn in een query door een logica te specificeren die wordt gebruikt bij het vergelijken van waarden van de objecten. |
+| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Specificeert een attribuutnaam van de gekoppelde laag waarvan de waarde zal worden gebruikt in [`ConditionComparer`](./conditioncomparer/). |
+| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Specificeert een lijst van attribuutnamen die moeten worden gekoppeld. Als deze `null` of leeg is, worden alle attributen van de gekoppelde laag gekoppeld. |
+| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Specificeert een voorvoegselstring voor de namen van de gekoppelde attributen. Standaard is "joined_". |
+| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Specificeert een attribuutnaam van de hoofdlaag waarvan de waarde zal worden gebruikt in [`ConditionComparer`](./conditioncomparer/). |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
+* assembly [Aspose.GIS](../../)
 
 

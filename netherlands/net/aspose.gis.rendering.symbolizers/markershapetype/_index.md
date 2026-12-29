@@ -1,14 +1,14 @@
 ---
-title: Enum MarkerShapeType
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType opsomming. Een vormtype van de markering.
+title: "Enum MarkerShapeType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerShapeType enum. Een vormtype van de marker."
 type: docs
-weight: 1870
+weight: 4320
 url: /nl/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-Een vormtype van de markering.
+Een vormtype van de marker.
 
 ```csharp
 public enum MarkerShapeType
@@ -18,16 +18,16 @@ public enum MarkerShapeType
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Circle | `0` | Cirkel vorm. |
-| Triangle | `1` | Driehoekige vorm. |
-| Square | `2` | Vierkant. |
-| Star | `3` | Ster vorm. |
-| Cross | `4` | Kruis vorm. |
+| Circle | `0` | Cirkelvorm. |
+| Triangle | `1` | Driehoekvorm. |
+| Square | `2` | Vierkantvorm. |
+| Star | `3` | Stervorm. |
+| Cross | `4` | Kruisvorm. |
 | X | `5` | 'X' lettervorm. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

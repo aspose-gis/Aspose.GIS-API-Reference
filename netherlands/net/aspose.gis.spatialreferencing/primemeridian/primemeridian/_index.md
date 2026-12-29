@@ -1,14 +1,14 @@
 ---
-title: PrimeMeridian.PrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: PrimeMeridian constructeur. Maakt een nieuwe instantie aan.
+title: "PrimeMeridian.PrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PrimeMeridian constructor. Maakt een nieuw exemplaar aan."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/primemeridian/primemeridian/
 ---
 ## PrimeMeridian constructor
 
-Maakt een nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public PrimeMeridian(string name, double longitude, Identifier identifier = null)
@@ -16,15 +16,15 @@ public PrimeMeridian(string name, double longitude, Identifier identifier = null
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van deze nulmeridiaan. |
-| longitude | Double | Lengtegraad van nulmeridiaan ten opzichte van Greenwich in graden. |
-| identifier | Identifier | Identificatie van nulmeridiaan. |
+| naam | String | Naam van deze nulmeridiaan. |
+| lengtegraad | Double | Lengtegraad van de nulmeridiaan ten opzichte van Greenwich in graden. |
+| identificatie | Identificatie | Identificatie van de nulmeridiaan. |
 
 ### Zie ook
 
 * class [Identifier](../../identifier/)
 * class [PrimeMeridian](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

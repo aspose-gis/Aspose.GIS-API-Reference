@@ -1,14 +1,14 @@
 ---
-title: Enum VerticalAnchor
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Symbolizers.VerticalAnchor opsomming. Specificeert de zijde die verticaal moet worden uitgelijnd.
+title: "Enum VerticalAnchor"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Geeft de zijde aan die verticaal moet worden uitgelijnd"
 type: docs
-weight: 1980
+weight: 4430
 url: /nl/net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 ## VerticalAnchor enumeration
 
-Specificeert de zijde die verticaal moet worden uitgelijnd.
+Specificeert de zijde die verticaal uitgelijnd moet worden.
 
 ```csharp
 public enum VerticalAnchor
@@ -18,13 +18,13 @@ public enum VerticalAnchor
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Center | `0` | Specificeert dat middelpunten worden uitgelijnd. |
-| Top | `1` | Hiermee geeft u op dat de bovenzijden worden uitgelijnd. |
-| Bottom | `2` | Specificeert dat de onderzijden worden uitgelijnd |
+| Center | `0` | Specificeert dat centra uitgelijnd zullen worden. |
+| Top | `1` | Geeft aan dat de bovenkanten worden uitgelijnd. |
+| Bottom | `2` | Geeft aan dat de onderkanten worden uitgelijnd |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

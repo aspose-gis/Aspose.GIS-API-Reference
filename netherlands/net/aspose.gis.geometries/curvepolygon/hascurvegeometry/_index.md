@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasCurveGeometry
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon eigendom. Krijgt een waarde die aangeeft of deze geometrie kromme niet lineaire geometrie is of bevat.
+title: "CurvePolygon.HasCurveGeometry"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon eigenschap. Haalt een waarde op die aangeeft of deze geometrie een curve is of een curve bevat die geen lineaire geometrie is"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/curvepolygon/hascurvegeometry/
 ---
 ## CurvePolygon.HasCurveGeometry property
 
-Krijgt een waarde die aangeeft of deze geometrie kromme (niet lineaire) geometrie is of bevat.
+Haalt een waarde op die aangeeft of deze geometrie een kromme (niet lineaire) geometrie is of bevat.
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`false` als deze geometrie en alle geometrieën die deze bevat lineair zijn; anders,`true` .
+`false` als deze geometrie en alle geometrieën die ze bevat lineair zijn; anders, `true`.
 
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

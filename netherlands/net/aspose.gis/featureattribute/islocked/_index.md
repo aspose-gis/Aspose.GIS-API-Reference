@@ -1,27 +1,27 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute eigendom. Krijgt een waarde die aangeeft of dit attribuut vergrendeld is.
+title: "FeatureAttribute.IsLocked"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute-eigenschap. Haalt een waarde op die aangeeft of dit attribuut vergrendeld is"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis/featureattribute/islocked/
 ---
 ## FeatureAttribute.IsLocked property
 
-Krijgt een waarde die aangeeft of dit attribuut vergrendeld is.
+Haalt een waarde op die aangeeft of dit attribuut vergrendeld is.
 
 ```csharp
 public bool IsLocked { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als dit attribuut is vergrendeld; anders,`false` .
+`true` als dit attribuut vergrendeld is; anders `false`.
 
 ### Zie ook
 
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

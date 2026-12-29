@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.CapStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleLine eigendom. Specificeert hoe lijnen aan hun uiteinden worden weergegeven.
+title: "SimpleLine.CapStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleLine eigenschap. Geeft aan hoe lijnen worden weergegeven aan hun uiteinden"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.rendering.symbolizers/simpleline/capstyle/
 ---
 ## SimpleLine.CapStyle property
 
-Specificeert hoe lijnen aan hun uiteinden worden weergegeven.
+Specificeert hoe lijnen aan hun uiteinden worden gerenderd.
 
 ```csharp
 public CapStyle CapStyle { get; set; }
@@ -18,7 +18,7 @@ public CapStyle CapStyle { get; set; }
 
 * enum [CapStyle](../../../aspose.gis.rendering/capstyle/)
 * class [SimpleLine](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

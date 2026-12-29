@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeaturesSequence methode. Selecteert objecten met attribuut gelijk aan null.
+title: "FeaturesSequence.WhereNull"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeaturesSequence methode. Selecteert features met een attribuut gelijk aan null."
 type: docs
-weight: 130
+weight: 140
 url: /nl/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-Selecteert objecten met attribuut gelijk aan null.
+Selecteert features met attribuut gelijk aan null.
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
@@ -16,22 +16,22 @@ public virtual FeaturesSequence WhereNull(string attributeName)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| attributeName | String | Kenmerk om op te filteren. |
+| attributeName | String | Attribuut om op te filteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-Functies met attribuutwaarde gelijk aan null.
+Features met attribuutwaarde gelijk aan null.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Er bestaat geen attribuut met een dergelijke naam in deze reeks kenmerken. |
+| ArgumentException | Er bestaat geen attribuut met die naam in deze features sequence. |
 
 ### Zie ook
 
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

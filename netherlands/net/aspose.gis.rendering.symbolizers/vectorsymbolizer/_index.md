@@ -1,14 +1,14 @@
 ---
-title: Class VectorSymbolizer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer klas. De abstracte hoofdklasse voor de symbolizers die vectorkenmerken weergeven.
+title: "Klasse VectorSymbolizer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer klasse. De abstracte basisklasse voor de symbolizers die vectorobjecten renderen"
 type: docs
-weight: 1970
+weight: 4420
 url: /nl/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/
 ---
 ## VectorSymbolizer class
 
-De abstracte hoofdklasse voor de symbolizers die vectorkenmerken weergeven.
+De abstracte basisklasse voor de symbolizers die vectorfeatures renderen.
 
 ```csharp
 public abstract class VectorSymbolizer
@@ -18,11 +18,11 @@ public abstract class VectorSymbolizer
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | De[`NullVectorSymbolizer`](../nullvectorsymbolizer/) tekent niets en slaat in feite de weergave over van een geometrie waarop deze is toegepast. |
+| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | De [`NullVectorSymbolizer`](../nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarop hij wordt toegepast over. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

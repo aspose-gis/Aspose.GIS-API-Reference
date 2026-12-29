@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GeoJson
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.GeoJson naamruimte biedt klassen voor het werken met GeoJSONindeling.
+title: "Aspose.Gis.Formats.GeoJson"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "De namespace Aspose.Gis.Formats.GeoJson biedt klassen voor het werken met het GeoJSON-formaat"
 type: docs
-weight: 70
+weight: 270
 url: /nl/net/aspose.gis.formats.geojson/
 ---
-`Aspose.Gis.Formats.GeoJson` naamruimte biedt klassen voor het werken met GeoJSON-indeling.
+`Aspose.Gis.Formats.GeoJson` namespace biedt klassen voor het werken met GeoJSON-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [GeoJsonDriver](./geojsondriver/) | Een stuurprogramma voor het GeoJSON-formaat. |
-| [GeoJsonOptions](./geojsonoptions/) | Stuurprogrammaspecifieke opties voor GeoJSON-indeling. |
+| [GeoJsonDriver](./geojsondriver/) | Een driver voor het GeoJSON-formaat. |
+| [GeoJsonOptions](./geojsonoptions/) | Driverspecifieke opties voor het GeoJSON-formaat. |
 
 

@@ -1,14 +1,14 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: Aspose.GIS voor .NET API-referentie
-description: AttributesConverterActions eigendom. setstrue om het attribuut uit te sluiten van de bestemmingslaag. De beginwaarde isfalse .
+title: "AttributesConverterActions.Exclude"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AttributesConverterActions-eigenschap. Stelt true in om het attribuut uit de bestemmingslaag uit te sluiten. De initiële waarde is false"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-sets`true` om het attribuut uit te sluiten van de bestemmingslaag. De beginwaarde is`false` .
+Stelt `true` in om het attribuut uit te sluiten van de bestemmingslaag. De initiële waarde is `false`.
 
 ```csharp
 public bool Exclude { get; set; }
@@ -17,7 +17,7 @@ public bool Exclude { get; set; }
 ### Zie ook
 
 * class [AttributesConverterActions](../)
-* naamruimte [Aspose.Gis](../../attributesconverteractions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

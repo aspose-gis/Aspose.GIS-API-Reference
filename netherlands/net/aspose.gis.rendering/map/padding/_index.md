@@ -1,14 +1,14 @@
 ---
-title: Map.Padding
-second_title: Aspose.GIS voor .NET API-referentie
-description: Map eigendom. Specificeert opvulling om toe te voegen aan het bereik.
+title: "Map.Padding"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Map-eigenschap. Specificeert de opvulling die aan de extent moet worden toegevoegd."
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-Specificeert opvulling om toe te voegen aan het bereik.
+Specificeert opvulling om toe te voegen aan de omvang.
 
 ```csharp
 public Measurement Padding { get; set; }
@@ -16,7 +16,7 @@ public Measurement Padding { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Waarde is negatief. |
 
@@ -24,7 +24,7 @@ public Measurement Padding { get; set; }
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeographicSpatialReferenceSystemParameters eigendom. Nulmeridiaan van deze SRS. Standaard isGreenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeographicSpatialReferenceSystemParameters eigenschap. Primaire meridiaan van dit SRS. Standaard is Greenwich"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-Nulmeridiaan van deze SRS. Standaard is[`Greenwich`](../../primemeridian/greenwich/) .
+Primaire meridiaan van dit SRS. Standaard is [`Greenwich`](../../primemeridian/greenwich/).
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
@@ -18,7 +18,7 @@ public PrimeMeridian PrimeMeridian { get; set; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

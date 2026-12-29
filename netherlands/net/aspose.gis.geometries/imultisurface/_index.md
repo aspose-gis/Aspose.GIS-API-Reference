@@ -1,31 +1,31 @@
 ---
-title: Interface IMultiSurface
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.IMultiSurface koppel. EENIMultiPolygon is een eendimensionaalIGeometryCollection waarvan de elementen zijnISurface s.
+title: "Interface IMultiSurface"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.IMultiSurface interface. Een IMultiPolygon is een een-dimensionale IGeometryCollection waarvan de elementen ISurfaces zijn."
 type: docs
-weight: 1080
+weight: 2860
 url: /nl/net/aspose.gis.geometries/imultisurface/
 ---
 ## IMultiSurface interface
 
-EEN[`IMultiPolygon`](../imultipolygon/) is een eendimensionaal[`IGeometryCollection`](../igeometrycollection/) waarvan de elementen zijn[`ISurface`](../isurface/) s.
+Een [`IMultiPolygon`](../imultipolygon/) is een een-dimensionale [`IGeometryCollection`](../igeometrycollection/) waarvan de elementen [`ISurface`](../isurface/)s zijn.
 
 ```csharp
 public interface IMultiSurface : IGeometryCollection
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | Krijgt een bewerkbare kopie van deze geometrie. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | Krijgt een geschatte of gelijkwaardige niet-kromme versie van deze geometrie met de standaardwaarde`tolerantie` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | Krijgt geschatte of equivalente niet-kromme versie van deze geometrie met behulp van de gespecificeerde`tolerantie` . |
+| [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | Haalt een bewerkbare kopie van deze geometrie op. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de opgegeven `tolerance`. |
 
 ### Zie ook
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

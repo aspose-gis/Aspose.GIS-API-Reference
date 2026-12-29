@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystemTransformation eigendom. Bron ruimtelijk referentiesysteem.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystemTransformation eigenschap. Bron ruimtelijk referentiesysteem"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Source { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

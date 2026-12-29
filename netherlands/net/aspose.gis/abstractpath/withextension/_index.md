@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.WithExtension
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Retourneert een nieuweAbstractPath met de bestandsextensie gewijzigd in de opgegeven waarde.
+title: "AbstractPath.WithExtension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath‑methode. Retourneert een nieuwe AbstractPath met de bestandsextensie gewijzigd naar de opgegeven waarde"
 type: docs
 weight: 130
 url: /nl/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-Retourneert een nieuwe[`AbstractPath`](../) met de bestandsextensie gewijzigd in de opgegeven waarde.
+Retourneert een nieuwe [`AbstractPath`](../) met de bestandsextensie gewijzigd naar de opgegeven waarde.
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
@@ -18,18 +18,18 @@ public virtual AbstractPath WithExtension(string newExtension)
 | --- | --- | --- |
 | newExtension | String | Een nieuwe extensie. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een nieuwe[`AbstractPath`](../) , dat verwijst naar een bestand in dezelfde map, maar met een nieuwe extensie.
+Een nieuwe [`AbstractPath`](../) die naar een bestand in dezelfde map wijst, maar met een nieuwe extensie.
 
-### Opmerkingen
+## Opmerkingen
 
-Gewoonlijk zou een erfgenaam deze methode niet moeten overschrijven. De standaardimplementatie vervangt de extensie en aanroepen[`WithLocation`](../withlocation/) .
+Meestal moet een afgeleide klasse deze methode niet overschrijven. De standaardimplementatie vervangt de extensie en roept [`WithLocation`](../withlocation/) aan.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

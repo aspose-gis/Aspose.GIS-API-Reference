@@ -1,14 +1,14 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: Aspose.GIS voor .NET API-referentie
-description: SingleBandColor constructeur. De standaard constructeur.
+title: "SingleBandColor.SingleBandColor"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SingleBandColor constructor. Initialiseert een nieuw exemplaar van de SingleBandColor-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-De standaard constructeur.
+Initialiseert een nieuw exemplaar van de [`SingleBandColor`](../) klasse.
 
 ```csharp
 public SingleBandColor()
@@ -17,7 +17,7 @@ public SingleBandColor()
 ### Zie ook
 
 * class [SingleBandColor](../)
-* naamruimte [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

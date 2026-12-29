@@ -1,14 +1,14 @@
 ---
-title: Interface IGeometryCollection
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.IGeometryCollection koppel. EENIGeometryCollection is eenIGeometry dat is een verzameling van een of meer geometrieën.
+title: "Interface IGeometryCollection"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.IGeometryCollection interface. Een IGeometryCollection is een IGeometry die een collectie is van één of meer geometrieën."
 type: docs
-weight: 1010
+weight: 2790
 url: /nl/net/aspose.gis.geometries/igeometrycollection/
 ---
 ## IGeometryCollection interface
 
-EEN`IGeometryCollection` is een[`IGeometry`](../igeometry/) dat is een verzameling van een of meer geometrieën.
+Een `IGeometryCollection` is een [`IGeometry`](../igeometry/) die een collectie is van één of meer geometrieën.
 
 ```csharp
 public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeometryCollection>, 
@@ -19,23 +19,23 @@ public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeome
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Krijgt het aantal geometrieën in deze collectie. |
-| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Krijgt een[`IGeometry`](../igeometry/) op de opgegeven index. |
+| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Haalt het aantal geometrieën in deze collectie op. |
+| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Haalt een [`IGeometry`](../igeometry/) op op de opgegeven index. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Vindt een punt dat zich gegarandeerd op een van de oppervlakken in deze verzameling bevindt. |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Krijgt polygonen weergegeven als lijnen van deze geometrie. |
-| [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Krijgt een bewerkbare kopie van deze geometrie. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Krijgt een geschatte of gelijkwaardige niet-kromme versie van deze geometrie met de standaardwaarde`tolerantie` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Krijgt geschatte of equivalente niet-kromme versie van deze geometrie met behulp van de gespecificeerde`tolerantie` . |
+| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Vindt een punt dat gegarandeerd op een van de oppervlakken in deze collectie ligt. |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Haalt polygonen op die als lijnen van deze geometrie worden weergegeven. |
+| [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Haalt een bewerkbare kopie van deze geometrie op. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de opgegeven `tolerance`. |
 
 ### Zie ook
 
 * interface [IGeometry](../igeometry/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

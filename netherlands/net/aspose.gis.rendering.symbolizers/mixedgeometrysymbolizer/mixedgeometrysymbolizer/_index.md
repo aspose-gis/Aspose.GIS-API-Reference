@@ -1,14 +1,14 @@
 ---
-title: MixedGeometrySymbolizer.MixedGeometrySymbolizer
-second_title: Aspose.GIS voor .NET API-referentie
-description: MixedGeometrySymbolizer constructeur. De standaard constructeur.
+title: "MixedGeometrySymbolizer.MixedGeometrySymbolizer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MixedGeometrySymbolizer constructor. Maakt een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer constructor
 
-De standaard constructeur.
+Maakt een nieuwe instantie.
 
 ```csharp
 public MixedGeometrySymbolizer()
@@ -17,7 +17,7 @@ public MixedGeometrySymbolizer()
 ### Zie ook
 
 * class [MixedGeometrySymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

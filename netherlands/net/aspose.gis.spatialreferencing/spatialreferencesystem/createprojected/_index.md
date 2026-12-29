@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateProjected
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Maak geprojecteerde SRS van aangepaste parameters.
+title: "SpatialReferenceSystem.CreateProjected"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem-methode. Maak een geprojecteerd SRS van aangepaste parameters"
 type: docs
 weight: 380
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-Maak geprojecteerde SRS van aangepaste parameters.
+Maak een geprojecteerd SRS aan op basis van aangepaste parameters.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(
@@ -18,17 +18,17 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | parameters | ProjectedSpatialReferenceSystemParameters | Parameters om van te maken. |
-| identifier | Identifier | Identifier, die zal worden toegevoegd aan SRS. Het toevoegen van een identifier heeft geen invloed op andere SRS-parameters. Het is aan u om te zorgen voor consistentie van identifier en SRS-parameters. |
+| identificatie | Identificatie | Identifier die aan SRS wordt gekoppeld. Het koppelen van een Identifier wijzigt geen andere SRS‑parameters. Het is aan jou om de consistentie van de identifier en SRS‑parameters te waarborgen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Nieuwe geprojecteerde SRS.
+Nieuw geprojecteerd SRS.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | Basis SRS in parameters is`null` . Projectiemethode in parameters is`null` . |
+| InvalidOperationException | Basis SRS in parameters is `null`. Projectiemethode in parameters is `null`. |
 
 ### Zie ook
 
@@ -36,7 +36,7 @@ Nieuwe geprojecteerde SRS.
 * class [ProjectedSpatialReferenceSystemParameters](../../projectedspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

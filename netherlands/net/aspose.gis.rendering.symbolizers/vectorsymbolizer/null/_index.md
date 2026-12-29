@@ -1,14 +1,14 @@
 ---
-title: VectorSymbolizer.Null
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorSymbolizer eigendom. DeNullVectorSymbolizer tekent niets en slaat in feite de weergave over van een geometrie waarop deze is toegepast.
+title: "VectorSymbolizer.Null"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorSymbolizer eigenschap. De NullVectorSymbolizer tekent niets en slaat effectief het renderen van een geometrie waarvoor het wordt toegepast over."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/null/
 ---
 ## VectorSymbolizer.Null property
 
-De[`NullVectorSymbolizer`](../../nullvectorsymbolizer/) tekent niets en slaat in feite de weergave over van een geometrie waarop deze is toegepast.
+De [`NullVectorSymbolizer`](../../nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarvoor het wordt toegepast over.
 
 ```csharp
 public static NullVectorSymbolizer Null { get; }
@@ -18,7 +18,7 @@ public static NullVectorSymbolizer Null { get; }
 
 * class [NullVectorSymbolizer](../../nullvectorsymbolizer/)
 * class [VectorSymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../vectorsymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../vectorsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

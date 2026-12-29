@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.CreateFromRectangle
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileGdbCoordinatePrecisionGrid methode. Creëert nieuweBestandGdbCoordinatePrecisionGrid zodat alle waarden binnen een rechthoek kunnen worden weergegeven.
+title: "FileGdbCoordinatePrecisionGrid.CreateFromRectangle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileGdbCoordinatePrecisionGrid method. Maakt een nieuwe FileGdbCoordinatePrecisionGrid aan zodat alle waarden binnen een rechthoek representabel zijn."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/
 ---
 ## FileGdbCoordinatePrecisionGrid.CreateFromRectangle method
 
-Creëert nieuwe`BestandGdbCoordinatePrecisionGrid` zodat alle waarden binnen een rechthoek kunnen worden weergegeven.
+Maakt een nieuwe `FileGdbCoordinatePrecisionGrid` aan zodat alle waarden binnen een rechthoek representabel zijn.
 
 ```csharp
 public static FileGdbCoordinatePrecisionGrid CreateFromRectangle(IPoint p1, IPoint p2)
@@ -17,24 +17,24 @@ public static FileGdbCoordinatePrecisionGrid CreateFromRectangle(IPoint p1, IPoi
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | p1 | IPoint | Een hoek van de rechthoek. |
-| p2 | IPoint | Tegenoverliggende hoek van de rechthoek. Moet dezelfde afmetingen hebben als*p1*. |
+| p2 | IPoint | De tegenoverliggende hoek van de rechthoek. Moet dezelfde afmetingen hebben als *p1*. |
 
-### Winstwaarde
+### Retourwaarde
 
-De`BestandGdbCoordinatePrecisionGrid`zodat alle waarden binnen een rechthoek kunnen worden weergegeven. Waarden buiten de rechthoek kunnen niet worden weergegeven, dus alle coördinaten die naar FileGDB layer worden geschreven, moeten zich binnen de rechthoek bevinden.
+De `FileGdbCoordinatePrecisionGrid` zodat alle waarden binnen een rechthoek representabel zijn. Waarden buiten de rechthoek zijn niet representabel, dus alle coördinaten die naar de FileGDB-laag worden geschreven, moeten binnen de rechthoek liggen.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null` . |
-| ArgumentException | *p1* En*p2* vormen geen geldige niet-lege rechthoek: *p1* of*p2* is leeg. HasZ' vlaggen van*p1* is niet gelijk aan 'HasZ' vlag van*p2* HasM' vlaggen van*p1* is niet gelijk aan 'HasM' vlag van*p2* X' coördinaat van*p1* is gelijk aan 'X'-coördinaat van*p2* Y'-coördinaat van*p1* is gelijk aan 'Y'-coördinaat van*p2* Z' coördinaat van*p1* is gelijk aan 'Z'-coördinaat van*p2* M' coördinaat van*p1* is gelijk aan 'M' coördinaat van*p2* Elke coördinaat isNaN of oneindig. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | *p1* en *p2* vormen geen geldige niet-lege rechthoek: *p1* of *p2* is leeg. De 'HasZ'-vlag van *p1* is niet gelijk aan de 'HasZ'-vlag van *p2*. De 'HasM'-vlag van *p1* is niet gelijk aan de 'HasM'-vlag van *p2*. De 'X'-coördinaat van *p1* is gelijk aan de 'X'-coördinaat van *p2*. De 'Y'-coördinaat van *p1* is gelijk aan de 'Y'-coördinaat van *p2*. De 'Z'-coördinaat van *p1* is gelijk aan de 'Z'-coördinaat van *p2*. De 'M'-coördinaat van *p1* is gelijk aan de 'M'-coördinaat van *p2*. Een coördinaat is NaN of oneindig. |
 
 ### Zie ook
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [FileGdbCoordinatePrecisionGrid](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

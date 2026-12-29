@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Item
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection eigendom. Krijgt eenIGeometry op de opgegeven index.
+title: "GeometryCollection.Item"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection eigenschap. Haalt een IGeometry op op de opgegeven index"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.geometries/geometrycollection/item/
 ---
 ## GeometryCollection indexer
 
-Krijgt een[`IGeometry`](../../igeometry/) op de opgegeven index.
+Haalt een [`IGeometry`](../../igeometry/) op op de opgegeven index.
 
 ```csharp
 public IGeometry this[int index] { get; }
@@ -18,21 +18,21 @@ public IGeometry this[int index] { get; }
 | --- | --- |
 | index | De index. |
 
-### Eigendoms-waarde
+### Property Value
 
-De[`IGeometry`](../../igeometry/) .
+De [`IGeometry`](../../igeometry/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Index is buiten bereik. |
+| ArgumentOutOfRangeException | Index is buiten het bereik. |
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Rule.Symbolizer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Rule eigendom. Symbolizer om toe te passen op het object.
+title: "Rule.Symbolizer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Rule eigenschap. Symbolizer die op de feature moet worden toegepast"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering.symbolizers/rule/symbolizer/
 ---
 ## Rule.Symbolizer property
 
-Symbolizer om toe te passen op het object.
+Symbolizer die op het object moet worden toegepast.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Symbolizer { get; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

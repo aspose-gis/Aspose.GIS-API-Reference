@@ -1,28 +1,28 @@
 ---
-title: RuleBasedLabeling.GetEnumerator
-second_title: Aspose.GIS voor .NET API-referentie
-description: RuleBasedLabeling methode. Retourneert een teller die regels herhaalt.
+title: "RuleBasedLabeling.GetEnumerator"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RuleBasedLabeling-methode. Retourneert een enumerator die door de regels iterereert"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/
 ---
 ## RuleBasedLabeling.GetEnumerator method
 
-Retourneert een teller die regels herhaalt.
+Retourneert een enumerator die door de regels iterereert.
 
 ```csharp
 public IEnumerator<LabelingRule> GetEnumerator()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een teller die kan worden gebruikt om regels te doorlopen.
+Een enumerator die kan worden gebruikt om door de regels te itereren.
 
 ### Zie ook
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

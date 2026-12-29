@@ -1,14 +1,14 @@
 ---
-title: Dataset.GetLayerName
-second_title: Aspose.GIS voor .NET API-referentie
-description: Dataset methode. Haalt de naam op van de laag op opgegeven index.
+title: "Dataset.GetLayerName"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Dataset-methode. Haalt de naam op van de laag op de opgegeven index"
 type: docs
-weight: 100
+weight: 110
 url: /nl/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
 
-Haalt de naam op van de laag op opgegeven index.
+Haalt de naam op van de laag op de opgegeven index.
 
 ```csharp
 public abstract string GetLayerName(int index)
@@ -18,20 +18,20 @@ public abstract string GetLayerName(int index)
 | --- | --- | --- |
 | index | Int32 | Index van de laag. |
 
-### Winstwaarde
+### Retourwaarde
 
 Naam van de laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Index is buiten bereik. |
+| ArgumentOutOfRangeException | Index is buiten het bereik. |
 
 ### Zie ook
 
 * class [Dataset](../)
-* naamruimte [Aspose.Gis](../../dataset/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

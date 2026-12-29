@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttributeCollection methode. Voegt een attribuut toe aan de collectie.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttributeCollection method. Voegt een attribuut toe aan de collectie"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/featureattributecollection/add/
@@ -16,21 +16,21 @@ public void Add(FeatureAttribute attribute)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Het attribuut dat moet worden toegevoegd. |
+| attribuut | FeatureAttribute | Het attribuut om toe te voegen. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het attribuut is`null`. |
-| InvalidOperationException | De collectie is op slot. |
-| ArgumentException | Er bestaat al een attribuut met dezelfde naam in de verzameling. |
+| ArgumentNullException | Het attribuut is `null`. |
+| InvalidOperationException | De collectie is vergrendeld. |
+| ArgumentException | Een attribuut met dezelfde naam bestaat al in de collectie. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* naamruimte [Aspose.Gis](../../featureattributecollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

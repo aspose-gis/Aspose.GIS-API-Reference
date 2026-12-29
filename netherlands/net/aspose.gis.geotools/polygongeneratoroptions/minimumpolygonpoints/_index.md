@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.MinimumPolygonPoints
-second_title: Aspose.GIS voor .NET API-referentie
-description: PolygonGeneratorOptions eigendom. De minimale lengte van de gegenereerde polygoon.
+title: "PolygonGeneratorOptions.MinimumPolygonPoints"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PolygonGeneratorOptions eigenschap. De minimale lengte van de gegenereerde veelhoek"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/
@@ -17,7 +17,7 @@ public int MinimumPolygonPoints { get; set; }
 ### Zie ook
 
 * class [PolygonGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

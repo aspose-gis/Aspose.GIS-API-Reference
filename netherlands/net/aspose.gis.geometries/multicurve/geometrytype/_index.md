@@ -1,28 +1,28 @@
 ---
-title: MultiCurve.GeometryType
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiCurve eigendom. Haalt het type geometrie op.
+title: "MultiCurve.GeometryType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiCurve eigenschap. Haalt het type van de geometrie op"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geometries/multicurve/geometrytype/
 ---
 ## MultiCurve.GeometryType property
 
-Haalt het type geometrie op.
+Haalt het type van de geometrie op.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het type geometrie.
+Het type van de geometrie.
 
 ### Zie ook
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../multicurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

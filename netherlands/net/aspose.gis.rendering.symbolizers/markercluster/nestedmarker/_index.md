@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.NestedMarker
-second_title: Aspose.GIS voor .NET API-referentie
-description: MarkerCluster eigendom. Specificeert de markeringssymboliseerder voor geneste clusterpunten. De standaardwaarde isNull.
+title: "MarkerCluster.NestedMarker"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MarkerCluster eigenschap. Bepaalt de marker-symbolizer voor geneste clustervoorpunten. Standaard is Null."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering.symbolizers/markercluster/nestedmarker/
 ---
 ## MarkerCluster.NestedMarker property
 
-Specificeert de markeringssymboliseerder voor geneste clusterpunten. De standaardwaarde is[`Null`](../../vectorsymbolizer/null/).
+Bepaalt de marker-symbolizer voor geneste clustervoorpunten. Standaard is [`Null`](../../vectorsymbolizer/null/).
 
 ```csharp
 public VectorSymbolizer NestedMarker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer NestedMarker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

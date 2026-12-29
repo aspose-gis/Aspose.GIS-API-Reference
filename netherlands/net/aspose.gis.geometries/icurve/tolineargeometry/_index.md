@@ -1,41 +1,41 @@
 ---
-title: ICurve.ToLinearGeometry
-second_title: Aspose.GIS voor .NET API-referentie
-description: ICurve methode. Krijgt een geschatte of gelijkwaardige nietkromme versie van deze geometrie met de standaardwaardetolerantie .
+title: "ICurve.ToLinearGeometry"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ICurve methode. Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met de standaardtolerantie"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/icurve/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Krijgt een geschatte of gelijkwaardige niet-kromme versie van deze geometrie met de standaardwaarde`tolerantie` .
+Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard `tolerance`.
 
 ```csharp
 public ILineString ToLinearGeometry()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`ILineString`](../../ilinestring/) die deze curve benadert of equivalent is. Dit is het equivalent van`ToLinearGeometry` met standaard`tolerantie` . Standaard`tolerantie` s waarde is afhankelijk van[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:  Voor geprojecteerde SRS-tolerantie is 0,001 meter (in SRS-eenheden) Voor geografische SRS-tolerantie is`1e-5` graden (in SRS-eenheden) Voor onbekende SRS Tolerantie is`1e-5` Raadpleeg voor meer details over welke transformaties worden toegepast`ToLinearGeometry` specificatie.
+Een [`ILineString`](../../ilinestring/) die benadert of equivalent is aan deze curve. Dit is het equivalent van `ToLinearGeometry` met de standaard `tolerance`. De waarde van de standaard `tolerance` is afhankelijk van de [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:  Voor een geprojecteerd SRS is de tolerantie 0,001 meter (in SRS-eenheden)  Voor een geografisch SRS is de tolerantie `1e-5` graden (in SRS-eenheden)  Voor een onbekend SRS is de tolerantie `1e-5`  Voor meer details over welke transformaties worden toegepast, zie de specificatie van `ToLinearGeometry`.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | Deze geometrie is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| InvalidOperationException | Deze geometrie is op een dergelijke manier ongeldig, dat de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [ILineString](../../ilinestring/)
 * interface [ICurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../icurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Krijgt geschatte of equivalente niet-kromme versie van deze geometrie met behulp van de gespecificeerde`tolerantie` .
+Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de opgegeven `tolerance`.
 
 ```csharp
 public ILineString ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public ILineString ToLinearGeometry(double tolerance)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| tolerance | Double | De`tolerantie`gebruiken. Het resultaat is gegarandeerd minder dan`tolerantie` weg van de gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het maximum per kwadrant overschrijdt, momenteel gelijk aan 10.000 punten. |
+| tolerantie | Double | De `tolerance` die moet worden gebruikt. Het resultaat is gegarandeerd minder dan `tolerance` verwijderd van de gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het per kwadrant maximum overschrijdt, momenteel gelijk aan 10000 punten. |
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`ILineString`](../../ilinestring/) die deze curve benadert of equivalent is:  Als dit object is[`ILineString`](../../ilinestring/) zelf is het resultaat gelijk aan dit object Als dit object is[`ICircularString`](../../icircularstring/) het resultaat is de circulaire string gelineariseerd met de gespecificeerde*tolerance* Als dit object is[`ICompoundCurve`](../../icompoundcurve/) - alle krommen daaruit worden gelineariseerd en vervolgens samengevoegd[`ILineString`](../../ilinestring/)
+Een [`ILineString`](../../ilinestring/) die benadert of gelijkwaardig is aan deze curve:  Als dit object zelf een [`ILineString`](../../ilinestring/) is, is het resultaat gelijk aan dit object. Als dit object een [`ICircularString`](../../icircularstring/) is, is het resultaat de cirkelstring gelineariseerd met de opgegeven *tolerance*. Als dit object een [`ICompoundCurve`](../../icompoundcurve/) is, worden alle curves ervan gelineariseerd en vervolgens samengevoegd tot een [`ILineString`](../../ilinestring/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolerantie` is kleiner dan of gelijk aan`0` . |
-| InvalidOperationException | Deze geometrie is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| ArgumentOutOfRangeException | `tolerance` is kleiner dan of gelijk aan `0`. |
+| InvalidOperationException | Deze geometrie is op een dergelijke manier ongeldig, dat de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [ILineString](../../ilinestring/)
 * interface [ICurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../icurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Precision
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute eigendom. Haalt het maximale aantal decimale cijfers op of stelt het in om op te slaan.
+title: "FeatureAttribute.Precision"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute eigenschap. Haalt op of stelt het maximale aantal decimale cijfers in om op te slaan"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis/featureattribute/precision/
 ---
 ## FeatureAttribute.Precision property
 
-Haalt het maximale aantal decimale cijfers op of stelt het in om op te slaan.
+Haalt op of stelt het maximale aantal decimale cijfers in om op te slaan.
 
 ```csharp
 public int? Precision { get; set; }
@@ -16,14 +16,14 @@ public int? Precision { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | Het attribuut is vergrendeld. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

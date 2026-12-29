@@ -1,14 +1,14 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapLayersGenerator methode. Kaart maken.
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapLayersGenerator methode. Genereert kaart"
 type: docs
-weight: 20
+weight: 30
 url: /nl/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
 
-Kaart maken.
+Genereer kaart.
 
 ```csharp
 public static Map ProduceMap(MapGeneratorOptions options)
@@ -16,9 +16,9 @@ public static Map ProduceMap(MapGeneratorOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| options | MapGeneratorOptions | Opties voor kaartgenerator. |
+| opties | MapGeneratorOptions | Kaartgeneratoropties. |
 
-### Winstwaarde
+### Retourwaarde
 
 De voltooide kaart.
 
@@ -27,7 +27,7 @@ De voltooide kaart.
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* naamruimte [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

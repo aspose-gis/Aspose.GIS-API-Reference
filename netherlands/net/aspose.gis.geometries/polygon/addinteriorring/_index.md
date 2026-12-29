@@ -1,14 +1,14 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon methode. Voegt een binnenring toe.
+title: "Polygon.AddInteriorRing"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon-methode. Voegt een binnenring toe"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.geometries/polygon/addinteriorring/
 ---
 ## Polygon.AddInteriorRing method
 
-Voegt een binnenring toe.
+Voegt een binnenste ring toe.
 
 ```csharp
 public void AddInteriorRing(ILinearRing ring)
@@ -20,16 +20,16 @@ public void AddInteriorRing(ILinearRing ring)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van deze geometrie en[`SpatialReferenceSystem`](../spatialreferencesystem/) argument zijn beide not `null` en zijn niet gelijk aan elkaar. |
+| ArgumentNullException | Het argument is `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van deze geometrie en [SpatialReferenceSystem](../spatialreferencesystem/) van argument zijn beide niet `null` en zijn niet gelijk aan elkaar. |
 
 ### Zie ook
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

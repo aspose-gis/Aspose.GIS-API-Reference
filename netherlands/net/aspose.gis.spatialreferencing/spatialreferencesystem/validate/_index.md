@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Bepaal of deze SRS geldig is.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem‑methode. Bepaal of deze SRS geldig is"
 type: docs
 weight: 240
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
 ---
 ## SpatialReferenceSystem.Validate method
 
-Bepaal of deze SRS geldig is.
+Bepaal of dit SRS geldig is.
 
 ```csharp
 public abstract bool Validate(out string errorMessage)
@@ -16,20 +16,20 @@ public abstract bool Validate(out string errorMessage)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| errorMessage | String& | Als methode retourneert`false` dan is dit een omschrijving van invaliditeit. |
+| errorMessage | String& | Als de methode `false` retourneert, is dit de beschrijving van de ongeldig‑status. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als SRS geldig is,`false` anders.
+`true` als SRS geldig is, `false` anders.
 
-### Opmerkingen
+## Opmerkingen
 
-Geldige SRS moet een geldige ellipsoïde hebben. - Geografische SRS moet exact één oost/west-as, exact één noord/zuid-as en optionele omhoog/omlaag-as hebben (optionele as is aanwezig wanneer geografische SRS een samenstelling is van 2D geografische SRS en verticale SRS). - Geprojecteerde SRS moet exact één oost/west-as, exact één noord/zuid-as en optionele omhoog/omlaag-as hebben (optionele as is aanwezig wanneer geprojecteerde SRS een samenstelling is van 2D geografische SRS en verticale SRS). - Geocentrische SRS moet exact één oost/west-as, exact één noord/zuidas en exact één andere as hebben. - Verticale SRS moet exact één omhoog/omlaag-as hebben. - Lokale SRS moet minimaal één as hebben. De richtingen van de assen tellen niet. - Samengestelde SRS moet een combinatie zijn van een geldige geografische/geprojecteerde en een geldige verticale SRS.
+Een geldige SRS moet een geldig ellipsoïde hebben. - Geographic SRS moet precies één East/West-as, precies één North/South-as en een optionele Up/Down-as hebben (de optionele as is aanwezig wanneer de geographic SRS een samengestelde van een 2D geographic SRS en een vertical SRS is). - Projected SRS moet precies één East/West-as, precies één North/South-as en een optionele Up/Down-as hebben (de optionele as is aanwezig wanneer de projected SRS een samengestelde van een 2D geographic SRS en een vertical SRS is). - Geocentric SRS moet precies één East/West-as, precies één North/South-as en precies één Other-as hebben. - Vertical SRS moet precies één Up/Down-as hebben. - Local SRS moet minstens één as hebben. Asrichtingen meten niet. - Compound SRS moet een combinatie zijn van een geldige Geographic/Projected en een geldige Vertical SRS.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

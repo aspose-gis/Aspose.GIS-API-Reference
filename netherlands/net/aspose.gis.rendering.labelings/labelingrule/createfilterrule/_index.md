@@ -1,14 +1,14 @@
 ---
-title: LabelingRule.CreateFilterRule
-second_title: Aspose.GIS voor .NET API-referentie
-description: LabelingRule methode. Creëert een nieuwe regel die een label toepast op een object wanneer het filter passeert.
+title: "LabelingRule.CreateFilterRule"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LabelingRule methode. Maakt een nieuwe regel die labeling toepast op een object wanneer het de filter doorstaat"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.rendering.labelings/labelingrule/createfilterrule/
 ---
 ## LabelingRule.CreateFilterRule method
 
-Creëert een nieuwe regel die een label toepast op een object wanneer het filter passeert.
+Maakt een nieuwe regel die een labeling op een object toepast wanneer het door het filter komt.
 
 ```csharp
 public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling labeling)
@@ -17,24 +17,24 @@ public static LabelingRule CreateFilterRule(Func<Feature, bool> filter, Labeling
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | filter | Func`2 | Bepaalt wanneer labeling moet worden gebruikt. |
-| labeling | Labeling | Etikettering om toe te passen. |
+| labeling | Labeling | Te gebruiken labeling. |
 
-### Winstwaarde
+### Retourwaarde
 
 Nieuw LabelingRule-object.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Filteren is`null`. |
+| ArgumentNullException | Filter is `null`. |
 
 ### Zie ook
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: Aspose.GIS voor .NET API-referentie
-description: PolygonGeneratorOptions eigendom. Aantal polygonen om te maken.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PolygonGeneratorOptions eigenschap. Aantal veelhoeken om te maken"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geotools/polygongeneratoroptions/count/
@@ -17,7 +17,7 @@ public int Count { get; set; }
 ### Zie ook
 
 * class [PolygonGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

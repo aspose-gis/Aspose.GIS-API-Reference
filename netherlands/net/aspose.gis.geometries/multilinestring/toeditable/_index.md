@@ -1,27 +1,27 @@
 ---
-title: MultiLineString.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiLineString methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "MultiLineString.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiLineString-methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/multilinestring/toeditable/
 ---
 ## MultiLineString.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public MultiLineString ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
 ### Zie ook
 
 * class [MultiLineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../multilinestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

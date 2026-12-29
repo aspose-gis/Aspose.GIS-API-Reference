@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Retourneert paden die zich hierin bevindenAbstractPath  als het een map is.
+title: "AbstractPath.ListDirectory"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath‑methode. Retourneert paden die zich binnen deze AbstractPath bevinden als het een map is"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-Retourneert paden die zich hierin bevinden`AbstractPath` , als het een map is.
+Retourneert paden die zich binnen dit `AbstractPath` bevinden, als het een map is.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Paden die zich hierin bevinden`AbstractPath` .
+Paden die zich binnen dit `AbstractPath` bevinden.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

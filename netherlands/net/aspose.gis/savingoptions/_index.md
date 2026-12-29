@@ -1,36 +1,36 @@
 ---
-title: Class SavingOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SavingOptions klas. Opties voor opslaanFeaturesSequence naar bestand.
+title: "Klasse SavingOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SavingOptions klasse. Opties voor het opslaan van FeaturesSequence naar een bestand"
 type: docs
-weight: 2010
+weight: 4460
 url: /nl/net/aspose.gis/savingoptions/
 ---
 ## SavingOptions class
 
-Opties voor opslaan[`FeaturesSequence`](../featuressequence/) naar bestand.
+Opties voor het opslaan van [`FeaturesSequence`](../featuressequence/) naar een bestand.
 
 ```csharp
 public class SavingOptions
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SavingOptions](savingoptions/)() | De standaard constructeur. |
+| [SavingOptions](savingoptions/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Een aangepaste converter voor attributen. Zo niet`null` , wordt het aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat het indien nodig wordt gewijzigd. |
-| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Driverspecifieke opties voor de uitvoerlaag. |
-| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Driverspecifieke opties voor de uitvoerlaag. |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Een aangepaste converter voor attributen. Indien niet `null`, wordt deze aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat deze indien nodig wordt aangepast. |
+| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Driver-specifieke opties voor de uitvoerlaag. |
+| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Driver-specifieke opties voor de uitvoerlaag. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

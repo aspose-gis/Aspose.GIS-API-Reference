@@ -1,14 +1,14 @@
 ---
-title: KmlAbstractColorStyle.KmlAbstractColorStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: KmlAbstractColorStyle constructeur. De standaard constructeur.
+title: "KmlAbstractColorStyle.KmlAbstractColorStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "KmlAbstractColorStyle constructor. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public KmlAbstractColorStyle()
@@ -17,7 +17,7 @@ public KmlAbstractColorStyle()
 ### Zie ook
 
 * class [KmlAbstractColorStyle](../)
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

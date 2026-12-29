@@ -1,44 +1,44 @@
 ---
-title: Struct RasterExpressionContext
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Raster.RasterExpressionContext structuur. Deze klasse beschrijft de waardecontext wanneer het raster een band leest.
+title: "Struct RasterExpressionContext"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Raster.RasterExpressionContext struct. Deze struct beschrijft de waardecontext wanneer een rasterband wordt gelezen."
 type: docs
-weight: 1380
+weight: 3820
 url: /nl/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
 
-Deze klasse beschrijft de waardecontext wanneer het raster een band leest.
+Deze klasse beschrijft de waardecontekst wanneer deze een rasterband leest.
 
 ```csharp
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Maak een instantie van`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Maak een instantie van `RasterExpressionContext` |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Hiermee wordt kolomwaarde opgehaald of ingesteld (x-coördinaat). De nummering begint bij 0. |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Haalt rijwaarde op of stelt deze in (y-coördinaat). De nummering begint bij 0. |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Krijgt of stelt kolomwaarde (x-coördinaat) in. Nummering begint bij 0. |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Krijgt of stelt rijwaarde (y-coördinaat) in. Nummering begint bij 0. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
 | override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Geeft aan of deze instantie en een opgegeven object gelijk zijn. |
 | [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Geeft aan of het huidige object gelijk is aan een ander object van hetzelfde type. |
-| override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Retourneert de hash-code voor deze instantie. |
-| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Retourneert de volledig gekwalificeerde typenaam van deze instantie. |
+| override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Retourneert de hashcode voor deze instantie. |
+| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Retourneert de volledig gekwalificeerde type-naam van deze instantie. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,36 +1,36 @@
 ---
-title: Class KmlItemIcon
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIcon klas. Specificeert een pictogramresourcelocatie in een lijst.
+title: "Klasse KmlItemIcon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIcon klasse. Specificeert een icoon‑bronlocatie in een lijst."
 type: docs
-weight: 500
+weight: 2140
 url: /nl/net/aspose.gis.formats.kml.styles/kmlitemicon/
 ---
 ## KmlItemIcon class
 
-Specificeert een pictogramresourcelocatie in een lijst.
+Specificeert een pictogrambronlocatie in een lijst.
 
 ```csharp
 public class KmlItemIcon
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [KmlItemIcon](kmlitemicon/)() | De standaard constructeur. |
+| [KmlItemIcon](kmlitemicon/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | Specificeert de bronlocatie als een URL. Standaardwaarde is`null` betekent dat de href geen is. |
-| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | Specificeert de huidige status van de NetworkLink of Folder. Standaardwaarde isNone . |
-| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | Specificeert de aanvullende status van de NetworkLink of Folder. Standaardwaarde isNone . |
+| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | Specificeert de bronlocatie als een URL. Standaardwaarde is `null` betekent dat de href er niet is. |
+| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | Specificeert de huidige status van de NetworkLink of map. Standaardwaarde is None. |
+| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | Specificeert de aanvullende status van de NetworkLink of map. Standaardwaarde is None. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

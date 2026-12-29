@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.StartPoint
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundCurve eigendom. Retourneert een kopie van het beginpunt van de curve.
+title: "CompoundCurve.StartPoint"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundCurve property. Retourneert een kopie van het startpunt van de curve"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.geometries/compoundcurve/startpoint/
 ---
 ## CompoundCurve.StartPoint property
 
-Retourneert een kopie van het beginpunt van de curve.
+Retourneert een kopie van het startpunt van de curve.
 
 ```csharp
 public override IPoint StartPoint { get; }
@@ -16,7 +16,7 @@ public override IPoint StartPoint { get; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De geometrie is leeg. |
 
@@ -24,7 +24,7 @@ public override IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../compoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

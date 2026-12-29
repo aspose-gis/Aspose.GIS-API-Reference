@@ -1,68 +1,68 @@
 ---
-title: Class Extent
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Extent klas. Een tweedimensionaal ruimtelijk begrenzingskader.
+title: "Klasse Extent"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Extent klasse. Een tweedimensionale ruimtelijke begrenzingsbox"
 type: docs
-weight: 120
+weight: 1610
 url: /nl/net/aspose.gis/extent/
 ---
 ## Extent class
 
-Een tweedimensionaal ruimtelijk begrenzingskader.
+Een tweedimensionale ruimtelijke begrenzingsvak.
 
 ```csharp
 public class Extent : IEquatable<Extent>
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Extent](extent/#constructor)() | Maakt nieuwe instantie aan. |
-| [Extent](extent/#constructor_1)(SpatialReferenceSystem) | Maakt nieuwe instantie aan. |
-| [Extent](extent/#constructor_2)(double, double, double, double, SpatialReferenceSystem) | Maakt nieuwe instantie aan. |
+| [Extent](extent/#constructor)() | Maakt een nieuwe instantie. |
+| [Extent](extent/#constructor_1)(SpatialReferenceSystem) | Maakt een nieuwe instantie. |
+| [Extent](extent/#constructor_2)(double, double, double, double, SpatialReferenceSystem) | Maakt een nieuwe instantie. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Center](../../aspose.gis/extent/center/) { get; } | Centrum van de omvang. |
-| [Height](../../aspose.gis/extent/height/) { get; } | Hoogte van de omvang. |
-| [IsValid](../../aspose.gis/extent/isvalid/) { get; } | Bepaalt of dit`Extent` is geldig. |
-| [SpatialReferenceSystem](../../aspose.gis/extent/spatialreferencesystem/) { get; set; } | [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) geassocieerd met dit bereik. Kan zijn`null` als[`SpatialReferenceSystem`](./spatialreferencesystem/) is onbekend. Gebruik[`GetTransformed`](./gettransformed/) om de omvang tussen verschillende ruimtelijke referentiesystemen te transformeren. |
-| [Width](../../aspose.gis/extent/width/) { get; } | Breedte van de omvang. |
-| [XMax](../../aspose.gis/extent/xmax/) { get; set; } | Maximale waarde van de X-coördinaat. |
-| [XMin](../../aspose.gis/extent/xmin/) { get; set; } | Minimale waarde van de X-coördinaat. |
-| [YMax](../../aspose.gis/extent/ymax/) { get; set; } | Maximale waarde van de Y-coördinaat. |
-| [YMin](../../aspose.gis/extent/ymin/) { get; set; } | Minimale waarde van de Y-coördinaat. |
+| [Center](../../aspose.gis/extent/center/) { get; } | Middelpunt van de extent. |
+| [Height](../../aspose.gis/extent/height/) { get; } | Hoogte van de extent. |
+| [IsValid](../../aspose.gis/extent/isvalid/) { get; } | Bepaalt of deze `Extent` geldig is. |
+| [SpatialReferenceSystem](../../aspose.gis/extent/spatialreferencesystem/) { get; set; } | [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) geassocieerd met deze extent. Kan `null` zijn als [`SpatialReferenceSystem`](./spatialreferencesystem/) onbekend is. Gebruik [`GetTransformed`](./gettransformed/) om de extent te transformeren tussen verschillende ruimtelijke referentiesystemen. |
+| [Width](../../aspose.gis/extent/width/) { get; } | Breedte van de extent. |
+| [XMax](../../aspose.gis/extent/xmax/) { get; set; } | Maximumwaarde van de X-coördinaat. |
+| [XMin](../../aspose.gis/extent/xmin/) { get; set; } | Minimumwaarde van de X-coördinaat. |
+| [YMax](../../aspose.gis/extent/ymax/) { get; set; } | Maximumwaarde van de Y-coördinaat. |
+| [YMin](../../aspose.gis/extent/ymin/) { get; set; } | Minimumwaarde van de Y-coördinaat. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
 | [Clone](../../aspose.gis/extent/clone/)() | Kloont deze instantie. |
-| [Contains](../../aspose.gis/extent/contains/#contains)(Extent) | Bepaalt of dit bereik het argument bevat. |
-| [Contains](../../aspose.gis/extent/contains/#contains_1)(IGeometry) | Bepaalt of dit bereik het argument bevat. |
-| [Contains](../../aspose.gis/extent/contains/#contains_2)(double, double) | Bepaalt of dit bereik een coördinaat bevat dat is gedefinieerd door de argumenten. |
+| [Contains](../../aspose.gis/extent/contains/#contains)(Extent) | Bepaalt of deze extent het argument bevat. |
+| [Contains](../../aspose.gis/extent/contains/#contains_1)(IGeometry) | Bepaalt of deze extent het argument bevat. |
+| [Contains](../../aspose.gis/extent/contains/#contains_2)(double, double) | Bepaalt of deze extent een coördinaat bevat dat door de argumenten is gedefinieerd. |
 | [Equals](../../aspose.gis/extent/equals/#equals)(Extent) | Geeft aan of het huidige object gelijk is aan een ander object van hetzelfde type. |
 | override [Equals](../../aspose.gis/extent/equals/#equals_1)(object) | Bepaalt of het opgegeven object gelijk is aan het huidige object. |
 | override [GetHashCode](../../aspose.gis/extent/gethashcode/)() | Dient als de standaard hash-functie. |
-| [GetTransformed](../../aspose.gis/extent/gettransformed/)(SpatialReferenceSystem) | Retourneert nieuw bereik in gespecificeerd[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) die deze omvang bevat. |
-| [Grow](../../aspose.gis/extent/grow/#grow)(Extent) | Groeit zo, dus het bevat het argument. |
-| [Grow](../../aspose.gis/extent/grow/#grow_1)(double, double) | Groeit zo ver zodat het het gespecificeerde punt bevat. |
-| [GrowX](../../aspose.gis/extent/growx/)(double) | Groeit zo lang langs de X-as zodat het de opgegeven waarde bevat. |
-| [GrowY](../../aspose.gis/extent/growy/)(double) | Groeit zo lang langs de Y-as zodat het de opgegeven waarde bevat. |
-| [Intersects](../../aspose.gis/extent/intersects/#intersects)(Extent) | Bepaalt of dit bereik het argument kruist. |
-| [Intersects](../../aspose.gis/extent/intersects/#intersects_1)(IGeometry) | Bepaalt of dit bereik het argument kruist. |
-| [Normalize](../../aspose.gis/extent/normalize/)() | Wissels[`XMin`](./xmin/) met[`XMax`](./xmax/) als[`Width`](./width/) is negatief and [`YMin`](./ymin/) met[`YMax`](./ymax/) als[`Height`](./height/) is negatief. |
-| [ToPolygon](../../aspose.gis/extent/topolygon/)() | Converteert dit bereik naar een rechthoekige polygoon die het vertegenwoordigt. |
-| override [ToString](../../aspose.gis/extent/tostring/)() | Retourneert een tekenreeks die het huidige object vertegenwoordigt. |
-| [operator ==](../../aspose.gis/extent/op_equality/) | Implementeert de operator '=='. |
+| [GetTransformed](../../aspose.gis/extent/gettransformed/)(SpatialReferenceSystem) | Retourneert een nieuwe extent in het opgegeven [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) die deze extent bevat. |
+| [Grow](../../aspose.gis/extent/grow/#grow)(Extent) | Vergroot deze extent zodat het argument wordt opgenomen. |
+| [Grow](../../aspose.gis/extent/grow/#grow_1)(double, double) | Vergroot deze extent zodat het opgegeven punt wordt opgenomen. |
+| [GrowX](../../aspose.gis/extent/growx/)(double) | Vergroot deze extent langs de X-as zodat de opgegeven waarde wordt opgenomen. |
+| [GrowY](../../aspose.gis/extent/growy/)(double) | Vergroot deze extent langs de Y-as zodat de opgegeven waarde wordt opgenomen. |
+| [Intersects](../../aspose.gis/extent/intersects/#intersects)(Extent) | Bepaalt of deze extent snijdt met het argument. |
+| [Intersects](../../aspose.gis/extent/intersects/#intersects_1)(IGeometry) | Bepaalt of deze extent snijdt met het argument. |
+| [Normalize](../../aspose.gis/extent/normalize/)() | Wisselt [`XMin`](./xmin/) met [`XMax`](./xmax/) als [`Width`](./width/) negatief is en [`YMin`](./ymin/) met [`YMax`](./ymax/) als [`Height`](./height/) negatief is. |
+| [ToPolygon](../../aspose.gis/extent/topolygon/)() | Converteert deze extent naar een rechthoekig polygoon dat het representeert. |
+| override [ToString](../../aspose.gis/extent/tostring/)() | Retourneert een string die het huidige object vertegenwoordigt. |
+| [operator ==](../../aspose.gis/extent/op_equality/) | Implementeert de '==' operator. |
 | [operator !=](../../aspose.gis/extent/op_inequality/) | Implementeert de '!=' operator. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

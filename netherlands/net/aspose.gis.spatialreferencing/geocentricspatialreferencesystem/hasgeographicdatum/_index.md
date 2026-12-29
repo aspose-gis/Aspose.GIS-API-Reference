@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeocentricSpatialReferenceSystem eigendom. Terugtrue  aangezien geocentrische SRS altijd een geografische datum hebben.
+title: "GeocentricSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeocentricSpatialReferenceSystem eigenschap. Retourneert true aangezien geocentrisch SRS altijd een geografisch datum heeft"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasgeographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.HasGeographicDatum property
 
-Terug`true` , aangezien geocentrische SRS altijd een geografische datum hebben.
+Retourneer `true`, aangezien een geocentrisch SRS altijd een geografische datum heeft.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
@@ -17,7 +17,7 @@ public override bool HasGeographicDatum { get; }
 ### Zie ook
 
 * class [GeocentricSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

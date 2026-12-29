@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeographicSpatialReferenceSystemParameters eigendom. Naam van geografische SRS. Standaard is Naamloos.
+title: "GeographicSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeographicSpatialReferenceSystemParameters eigenschap. Naam van geografisch SRS. Standaard is Unnamed"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/
 ---
 ## GeographicSpatialReferenceSystemParameters.Name property
 
-Naam van geografische SRS. Standaard is "Naamloos".
+Naam van geografisch SRS. Standaard is "Unnamed".
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Zie ook
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

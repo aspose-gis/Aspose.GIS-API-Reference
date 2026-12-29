@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.YTranslate
-second_title: Aspose.GIS voor .NET API-referentie
-description: TopoJsonTransform eigendom. Vertalen om toe te passen op Ycoördinaat.
+title: "TopoJsonTransform.YTranslate"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TopoJsonTransform property. Vertaling om toe te passen op Y-coördinaat"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.formats.topojson/topojsontransform/ytranslate/
 ---
 ## TopoJsonTransform.YTranslate property
 
-Vertalen om toe te passen op Y-coördinaat.
+Translatie toe te passen op de Y-coördinaat.
 
 ```csharp
 public double YTranslate { get; set; }
@@ -17,7 +17,7 @@ public double YTranslate { get; set; }
 ### Zie ook
 
 * class [TopoJsonTransform](../)
-* naamruimte [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

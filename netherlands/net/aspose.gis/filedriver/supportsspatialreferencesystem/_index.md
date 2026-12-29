@@ -1,14 +1,14 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileDriver methode. Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileDriver-methode. Bepaalt of het opgegeven ruimtelijk referentiesysteem wordt ondersteund door de driver"
 type: docs
 weight: 100
 url: /nl/net/aspose.gis/filedriver/supportsspatialreferencesystem/
 ---
 ## FileDriver.SupportsSpatialReferenceSystem method
 
-Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund.
 
 ```csharp
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -18,19 +18,19 @@ public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Booleaanse waarde, die aangeeft of het gespecificeerde ruimtelijke referentiesysteem wordt ondersteund door de driver. `null` wordt beschouwd als ondersteund door elke driver.
+Booleaanse waarde die aangeeft of het opgegeven ruimtelijk referentiesysteem wordt ondersteund door de driver. `null` wordt beschouwd als ondersteund door elke driver.
 
-### Opmerkingen
+## Opmerkingen
 
-Als ruimtelijk referentiesysteem niet wordt ondersteund, en u geeft het door aan[`CreateLayer`](../createlayer/) methode, eenNotSupportedException zal worden gegooid.
+Als het ruimtelijk referentiesysteem niet wordt ondersteund en je het doorgeeft aan de [`CreateLayer`](../createlayer/) methode, wordt een NotSupportedException gegooid.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* naamruimte [Aspose.Gis](../../filedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

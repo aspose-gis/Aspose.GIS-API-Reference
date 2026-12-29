@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasM
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon eigendom. Krijgt een waarde die aangeeft of deze instantie Mcoördinaat heeft.
+title: "CurvePolygon.HasM"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon eigenschap. Haalt een waarde op die aangeeft of deze instantie een M-coördinaat heeft"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/curvepolygon/hasm/
 ---
 ## CurvePolygon.HasM property
 
-Krijgt een waarde die aangeeft of deze instantie M-coördinaat heeft.
+Haalt een waarde op die aangeeft of deze instantie een M-coördinaat heeft.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie een M-coördinaat heeft; anders,`false` .
+`true` als deze instantie een M-coördinaat heeft; anders `false`.
 
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

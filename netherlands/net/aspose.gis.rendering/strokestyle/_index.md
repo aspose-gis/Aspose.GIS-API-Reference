@@ -1,14 +1,14 @@
 ---
-title: Enum StrokeStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.StrokeStyle opsomming. Specificeert een streekstijl.
+title: "Enum StrokeStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.StrokeStyle enum. Specificeert een lijnstijl"
 type: docs
-weight: 1800
+weight: 4250
 url: /nl/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
 
-Specificeert een streekstijl.
+Specificeert een lijnstijl.
 
 ```csharp
 public enum StrokeStyle
@@ -18,17 +18,17 @@ public enum StrokeStyle
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Solid | `0` | Specificeert een gewone lijn. |
-| None | `1` | Geeft aan dat er geen lijn moet worden getrokken. |
+| Solid | `0` | Specificeert een rechte lijn. |
+| None | `1` | Specificeert dat er geen lijn getekend moet worden. |
 | Dash | `2` | Specificeert een streepjeslijn. |
-| Dot | `3` | Specificeert een stippellijn. |
-| DashDot | `4` | Specificeert afwisselende punten en streepjes. |
-| DashDotDot | `5` | Specificeert een streep-punt-stiplijn. |
+| Dot | `3` | Specificeert een gestippelde lijn. |
+| DashDot | `4` | Specificeert afwisselend punten en streepjes. |
+| DashDotDot | `5` | Specificeert een streep-punt-puntlijn. |
 | Custom | `6` | Aangepaste streepjespatroonlijn. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

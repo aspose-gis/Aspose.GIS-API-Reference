@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.Bounds
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterLayer eigendom. Haalt de rastergrenzen op.
+title: "RasterLayer.Bounds"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterLayer eigenschap. Haalt de rastergrenzen op"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.raster/rasterlayer/bounds/
@@ -14,7 +14,7 @@ Haalt de rastergrenzen op.
 public RasterRect Bounds { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 De rastergrenzen.
 
@@ -22,7 +22,7 @@ De rastergrenzen.
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* naamruimte [Aspose.Gis.Raster](../../rasterlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

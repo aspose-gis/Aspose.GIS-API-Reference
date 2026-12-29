@@ -1,14 +1,14 @@
 ---
-title: MapLayersGenerator.MapLayersGenerator
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapLayersGenerator constructeur. De standaard constructeur.
+title: "MapLayersGenerator.MapLayersGenerator"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapLayersGenerator constructor. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerator/
 ---
 ## MapLayersGenerator constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public MapLayersGenerator()
@@ -17,7 +17,7 @@ public MapLayersGenerator()
 ### Zie ook
 
 * class [MapLayersGenerator](../)
-* naamruimte [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

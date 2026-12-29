@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Intersection
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry methode. Bouwt een snijpunt tussen deze geometrie en een gespecificeerde geometrie.
+title: "IGeometry.Intersection"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry methode. Bouwt een intersectie tussen deze geometrie en een opgegeven geometrie"
 type: docs
 weight: 260
 url: /nl/net/aspose.gis.geometries/igeometry/intersection/
 ---
 ## IGeometry.Intersection method
 
-Bouwt een snijpunt tussen deze geometrie en een gespecificeerde geometrie.
+Bouwt een intersectie tussen deze geometrie en een opgegeven geometrie.
 
 ```csharp
 public IGeometry Intersection(IGeometry other)
@@ -16,24 +16,24 @@ public IGeometry Intersection(IGeometry other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie om snijpunt mee te berekenen. |
+| andere | IGeometry | Een geometrie om intersectie mee te berekenen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie die een snijpunt vertegenwoordigt van deze geometrie en een argument. De resulterende geometrie bevat puntenset die aanwezig is in zowel deze geometrie als een argument.
+Een geometrie die een intersectie van deze geometrie en een argument weergeeft. De resulterende geometrie bevat een puntenset die aanwezig is in zowel deze geometrie als het argument.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | *other* is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | *other* is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
 ### Zie ook
 
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

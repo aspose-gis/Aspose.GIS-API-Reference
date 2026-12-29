@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Add
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection methode. Voegt de opgegeven geometrie toe aan de collectie.
+title: "GeometryCollection.Add"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection-methode. Voegt de opgegeven geometrie toe aan de collectie"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.geometries/geometrycollection/add/
@@ -16,21 +16,21 @@ public void Add(IGeometry geometry)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| geometry | IGeometry | De geometrie die moet worden toegevoegd. |
+| geometrie | IGeometry | De geometrie om toe te voegen. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 | ArgumentException | De collectie accepteert geen geometrieën van dit type. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van deze geometrie en[`SpatialReferenceSystem`](../spatialreferencesystem/) argument zijn beide not `null` en zijn niet gelijk aan elkaar. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van deze geometrie en [SpatialReferenceSystem](../spatialreferencesystem/) van argument zijn beide niet `null` en zijn niet gelijk aan elkaar. |
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

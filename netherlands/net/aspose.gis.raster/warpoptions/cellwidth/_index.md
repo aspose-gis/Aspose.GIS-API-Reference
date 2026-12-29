@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.CellWidth
-second_title: Aspose.GIS voor .NET API-referentie
-description: WarpOptions eigendom. Specificeert een nieuwe breedte van de rastercel in eenheden met geoverwijzingen. Als de waarde is ingesteld op 0 wordt deCellWidth wordt automatisch berekend. De standaardwaarde is 0.
+title: "WarpOptions.CellWidth"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "WarpOptions-eigenschap. Specificeert een nieuwe breedte van de rastercel in doel-georeferentie-eenheden. Als de waarde op 0 is ingesteld, wordt de CellWidth automatisch berekend. De standaardwaarde is 0."
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.raster/warpoptions/cellwidth/
 ---
 ## WarpOptions.CellWidth property
 
-Specificeert een nieuwe breedte van de rastercel (in eenheden met geoverwijzingen). Als de waarde is ingesteld op 0, wordt de`CellWidth` wordt automatisch berekend. De standaardwaarde is "0".
+Specificeert een nieuwe breedte van de rastercel (in doel-georeferentie-eenheden). Als de waarde op 0 is ingesteld, wordt de `CellWidth` automatisch berekend. De standaardwaarde is "0".
 
 ```csharp
 public double CellWidth { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Als de celbreedte is ingesteld op 0, wordt de waarde overgenomen van de oorspronkelijke celbreedte of berekend op basis van[`Width`](../width/) . Merk op dat`CellWidth` kan niet mee gebruikt worden[`Width`](../width/) .
+Als de celbreedte op 0 is ingesteld, wordt de waarde genomen van de oorspronkelijke celbreedte of berekend uit [`Width`](../width/). Merk op dat `CellWidth` niet kan worden gebruikt met [`Width`](../width/).
 
 ### Zie ook
 
 * class [WarpOptions](../)
-* naamruimte [Aspose.Gis.Raster](../../warpoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

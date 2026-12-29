@@ -1,31 +1,31 @@
 ---
-title: Class Metered
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Metered klas. Biedt methoden om gemeten sleutel in te stellen.
+title: "Klasse Metered"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Metered klasse. Biedt methoden om de metered‑sleutel in te stellen"
 type: docs
-weight: 1280
+weight: 3420
 url: /nl/net/aspose.gis/metered/
 ---
 ## Metered class
 
-Biedt methoden om gemeten sleutel in te stellen.
+Biedt methoden om een meter‑sleutel in te stellen.
 
 ```csharp
 public class Metered
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Krijgt consumptietegoed |
-| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Krijgt verbruiksbestandsgrootte |
+| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Haalt verbruikskrediet op |
+| static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Haalt bestandsgrootte van verbruik op |
 | static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Verwijdert eerder ingestelde licentie |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Stelt gemeten publieke en private sleutel in |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Stelt metered publieke en private sleutel in |
 
-### Voorbeelden
+## Voorbeelden
 
-In dit voorbeeld wordt geprobeerd een gemeten openbare en privésleutel in te stellen
+In dit voorbeeld wordt geprobeerd de metered publieke en private sleutel in te stellen
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
+het component‑jar‑bestand:
+
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Labeling.Null
-second_title: Aspose.GIS voor .NET API-referentie
-description: Labeling eigendom. Krijgt een instantie vanNullLabeling .
+title: "Labeling.Null"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Labeling eigenschap. Haalt een exemplaar op van NullLabeling"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-Krijgt een instantie van[`NullLabeling`](../../nulllabeling/) .
+Haalt een exemplaar op van [`NullLabeling`](../../nulllabeling/).
 
 ```csharp
 public static NullLabeling Null { get; }
@@ -18,7 +18,7 @@ public static NullLabeling Null { get; }
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

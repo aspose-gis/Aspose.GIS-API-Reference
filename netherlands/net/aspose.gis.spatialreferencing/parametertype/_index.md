@@ -1,14 +1,14 @@
 ---
-title: Enum ParameterType
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.ParameterType opsomming. Bepaalt type parameter inProjection .
+title: "Enum ParameterType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.ParameterType enum. Bepaalt het type parameter in Projectie"
 type: docs
-weight: 2190
+weight: 4640
 url: /nl/net/aspose.gis.spatialreferencing/parametertype/
 ---
 ## ParameterType enumeration
 
-Bepaalt type parameter in[`Projection`](../projection/) .
+Bepaalt het type van de parameter in [`Projection`](../projection/).
 
 ```csharp
 public enum ParameterType
@@ -18,13 +18,13 @@ public enum ParameterType
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Other | `0` | Type parameter is onbekend of geen van onderstaande. |
-| Linear | `1` | Type parameter is lineair (bijvoorbeeld "false_easting"). |
-| Angular | `2` | Type parameter is hoekig (bijvoorbeeld "longitude_of_origin"). |
+| Other | `0` | Het type van de parameter is onbekend of geen van de onderstaande. |
+| Linear | `1` | Het type van de parameter is lineair (bijvoorbeeld "false_easting"). |
+| Angular | `2` | Het type van de parameter is hoekmatig (bijvoorbeeld "longitude_of_origin"). |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

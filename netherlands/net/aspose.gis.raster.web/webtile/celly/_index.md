@@ -1,7 +1,7 @@
 ---
-title: WebTile.CellY
-second_title: Aspose.GIS voor .NET API-referentie
-description: WebTile eigendom. De Yrij van een tegel.
+title: "WebTile.CellY"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "WebTile eigenschap. De YRij van een tegel"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.raster.web/webtile/celly/
@@ -17,7 +17,7 @@ public abstract int CellY { get; }
 ### Zie ook
 
 * class [WebTile](../)
-* naamruimte [Aspose.Gis.Raster.Web](../../webtile/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

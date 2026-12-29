@@ -1,38 +1,38 @@
 ---
-title: IGeometry.AsText
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry methode. Vertaalt deze geometrie naar zijn welbekende tekstweergave.
+title: "IGeometry.AsText"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry-methode. Zet deze geometrie om naar zijn WellKnown Text-representatie"
 type: docs
 weight: 120
 url: /nl/net/aspose.gis.geometries/igeometry/astext/
 ---
 ## AsText() {#astext}
 
-Vertaalt deze geometrie naar zijn welbekende tekstweergave.
+Zet deze geometrie om naar zijn Well-Known Text-representatie.
 
 ```csharp
 public string AsText()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Bekende tekstweergave van deze geometrie.
+Well-Known Text-representatie van deze geometrie.
 
-### Opmerkingen
+## Opmerkingen
 
-De output van deze methode is binnenIso WKT-variant.
+De uitvoer van deze methode is in de Iso WKT-variant.
 
 ### Zie ook
 
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-Vertaalt deze geometrie naar zijn welbekende tekstweergave.
+Zet deze geometrie om naar zijn Well-Known Text-representatie.
 
 ```csharp
 public string AsText(WktVariant variant)
@@ -40,31 +40,31 @@ public string AsText(WktVariant variant)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| variant | WktVariant | Bekende tekstvariant om te gebruiken. |
+| variant | WktVariant | Well-Known Text-variant om te gebruiken. |
 
-### Winstwaarde
+### Retourwaarde
 
-Bekende tekstweergave van deze geometrie.
+Well-Known Text-representatie van deze geometrie.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| NotSupportedException | De geometrie wordt niet ondersteund door de aangevraagde WKT-variant. De volgende geometrieën worden alleen ondersteund doorIsoWKT-variant: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Alle andere geometrieën worden ondersteund door elke WKT-variant. |
-| ArgumentOutOfRangeException | *variant* is geen geldige[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | De geometrie wordt niet ondersteund door de gevraagde WKT-variant. De volgende geometrieën worden alleen ondersteund door de Iso WKT-variant: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Alle andere geometrieën worden door elke WKT-variant ondersteund. |
+| ArgumentOutOfRangeException | *variant* is geen geldige [`WktVariant`](../../wktvariant/). |
 
 ### Zie ook
 
 * enum [WktVariant](../../wktvariant/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-Vertaalt deze geometrie naar zijn welbekende tekstweergave.
+Zet deze geometrie om naar zijn Well-Known Text-representatie.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
@@ -72,26 +72,26 @@ public string AsText(WktVariant variant, NumericFormat format)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| variant | WktVariant | Bekende tekstvariant om te gebruiken. |
-| format | NumericFormat | Coördinatenformaat voor conversie naar tekenreeks. Zie de[`NumericFormat`](../../../aspose.gis/numericformat/) het begrijpen. |
+| variant | WktVariant | Well-Known Text-variant om te gebruiken. |
+| format | NumericFormat | Coördinaatformaat voor conversie naar string. Zie de [`NumericFormat`](../../../aspose.gis/numericformat/) om deze te verkrijgen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Bekende tekstweergave van deze geometrie.
+Well-Known Text-representatie van deze geometrie.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| NotSupportedException | Geometrie kan niet worden weergegeven in de aangevraagde WKT-variant. Momenteel gebeurt dit when [`HasCurveGeometry`](../hascurvegeometry/) geometrie is`true` en WKT-variant is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* is geen geldige[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Geometrie kan niet worden weergegeven in de gevraagde WKT-variant. Dit gebeurt momenteel wanneer [`HasCurveGeometry`](../hascurvegeometry/) van de geometrie `true` is en de WKT-variant SimpleFeatureAccessOutdated is. |
+| ArgumentOutOfRangeException | *variant* is geen geldige [`WktVariant`](../../wktvariant/). |
 
 ### Zie ook
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

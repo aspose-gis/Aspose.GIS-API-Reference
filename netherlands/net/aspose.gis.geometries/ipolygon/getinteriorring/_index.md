@@ -1,14 +1,14 @@
 ---
-title: IPolygon.GetInteriorRing
-second_title: Aspose.GIS voor .NET API-referentie
-description: IPolygon methode. Krijgt de binnenring door zijn index.
+title: "IPolygon.GetInteriorRing"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IPolygon methode. Geeft de binnenring op basis van zijn index terug"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/ipolygon/getinteriorring/
 ---
 ## IPolygon.GetInteriorRing method
 
-Krijgt de binnenring door zijn index.
+Haalt de binnenste ring op op basis van zijn index.
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
@@ -18,7 +18,7 @@ public ILinearRing GetInteriorRing(int index)
 | --- | --- | --- |
 | index | Int32 | De index. |
 
-### Winstwaarde
+### Retourwaarde
 
 De binnenring.
 
@@ -26,7 +26,7 @@ De binnenring.
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../ipolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

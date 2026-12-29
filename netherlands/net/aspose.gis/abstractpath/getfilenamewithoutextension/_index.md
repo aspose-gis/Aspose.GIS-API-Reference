@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileNameWithoutExtension
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Geeft de bestandsnaam hiervan terugAbstractPath zonder de extensie.
+title: "AbstractPath.GetFileNameWithoutExtension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath-methode. Retourneert de bestandsnaam van deze AbstractPath zonder extensie"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis/abstractpath/getfilenamewithoutextension/
 ---
 ## AbstractPath.GetFileNameWithoutExtension method
 
-Geeft de bestandsnaam hiervan terug[`AbstractPath`](../) zonder de extensie.
+Retourneert de bestandsnaam van deze [`AbstractPath`](../) zonder extensie.
 
 ```csharp
 public string GetFileNameWithoutExtension()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De tekenreeks die wordt geretourneerd door[`GetFileName`](../getfilename/) minus de laatste punt en alle tekens die erop volgen.
+De string die wordt geretourneerd door [`GetFileName`](../getfilename/) min de laatste punt en alle daaropvolgende tekens.
 
-### Voorbeelden
+## Voorbeelden
 
-Voor een`AbstractPath` met[`Location`](../location/) gelijk aan`"/map/bestand.txt"` en[`Separator`](../separator/) gelijk aan`/'` , retourneert deze methode`"bestand"` .
+Voor een `AbstractPath` met [`Location`](../location/) gelijk aan `"/directory/file.txt"` en [`Separator`](../separator/) gelijk aan `'/'`, retourneert deze methode `"file"`.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

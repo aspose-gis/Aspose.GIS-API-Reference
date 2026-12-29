@@ -1,27 +1,27 @@
 ---
-title: RasterCellSize.ToString
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterCellSize methode. Retourneert een tekenreeks die het huidige object vertegenwoordigt.
+title: "RasterCellSize.ToString"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterCellSize methode. Retourneert een string die het huidige object vertegenwoordigt."
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.raster/rastercellsize/tostring/
 ---
 ## RasterCellSize.ToString method
 
-Retourneert een tekenreeks die het huidige object vertegenwoordigt.
+Retourneert een string die het huidige object vertegenwoordigt.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een tekenreeks die het huidige object vertegenwoordigt.
+Een string die het huidige object vertegenwoordigt.
 
 ### Zie ook
 
 * class [RasterCellSize](../)
-* naamruimte [Aspose.Gis.Raster](../../rastercellsize/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

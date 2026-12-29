@@ -1,14 +1,14 @@
 ---
-title: Map.Add
-second_title: Aspose.GIS voor .NET API-referentie
-description: Map methode. Creëert eenVectorMapLayer met standaard symbolizer en voegt deze toe aan de kaart. Lagen worden in aanvullende volgorde weergegeven.
+title: "Map.Add"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Map-methode. Maakt een VectorMapLayer met standaard symbolizer en voegt deze toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-Creëert een[`VectorMapLayer`](../../vectormaplayer/) met standaard symbolizer en voegt deze toe aan de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Maakt een [`VectorMapLayer`](../../vectormaplayer/) met standaard symbolizer en voegt deze toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
@@ -16,27 +16,27 @@ public void Add(VectorLayer layer, bool keepOpen = false)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| layer | VectorLayer | Een vectorlaag om mee weer te geven[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` om de vectorlaag open te laten na de[`Map`](../) object is weggegooid; `false` om de laag te verwijderen. |
+| layer | VectorLayer | Een vectorlaag die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
+| keepOpen | Boolean | `true` om de vectorlaag open te laten nadat het [`Map`](../) object is vrijgegeven; `false` om de laag vrij te geven. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Laag is`null`. |
+| ArgumentNullException | Laag is `null`. |
 
 ### Zie ook
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-Creëert en voegt een[`VectorMapLayer`](../../vectormaplayer/) naar de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Maakt en voegt een [`VectorMapLayer`](../../vectormaplayer/) toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
@@ -44,29 +44,29 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = 
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| layer | VectorLayer | Een vectorlaag om mee weer te geven[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. Als`null`, standaard symbolizer wordt gebruikt. |
-| keepOpen | Boolean | `true` om de vectorlaag open te laten na de[`Map`](../) object is weggegooid; `false` om de laag te verwijderen. |
+| layer | VectorLayer | Een vectorlaag die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
+| keepOpen | Boolean | `true` om de vectorlaag open te laten nadat het [`Map`](../) object is vrijgegeven; `false` om de laag vrij te geven. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Laag is`null`. |
+| ArgumentNullException | Laag is `null`. |
 
 ### Zie ook
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-Creëert en voegt een[`VectorMapLayer`](../../vectormaplayer/) naar de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Maakt en voegt een [`VectorMapLayer`](../../vectormaplayer/) toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
@@ -75,16 +75,16 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| layer | VectorLayer | Een vectorlaag om mee weer te geven[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. Als`null`, standaard symbolizer wordt gebruikt. |
-| labeling | Labeling | Labeling om objecten in laag te labelen. Als`null` , standaard[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) zal worden gebruikt. |
-| keepOpen | Boolean | `true` om de laag open te laten na de[`Map`](../) object is verwijderd; anders,`false` . |
+| layer | VectorLayer | Een vectorlaag die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
+| labeling | Labeling | Labeling die wordt gebruikt om kenmerken in de laag te labelen. Als `null`, wordt de standaard [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) gebruikt. |
+| keepOpen | Boolean | `true` om de laag open te laten nadat het [`Map`](../) object is vrijgegeven; anders `false`. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Laag is`null`. |
+| ArgumentNullException | Laag is `null`. |
 
 ### Zie ook
 
@@ -92,14 +92,49 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+Maakt en voegt een [`VectorMapLayer`](../../vectormaplayer/) toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| Parameter | Type | Beschrijving |
+| --- | --- | --- |
+| layer | VectorLayer | Een vectorlaag die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
+| labeling | Labeling | Labeling die wordt gebruikt om kenmerken in de laag te labelen. Als `null`, wordt de standaard [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) gebruikt. |
+| defaultReferenceSystem | SpatialReferenceSystem | Specificeert een waarde voor een bron ruimtelijke referentie (layer\sequence) als deze ontbreekt. Standaard **null** wordt gebruikt. |
+| keepOpen | Boolean | `true` om de laag open te laten nadat het [`Map`](../) object is vrijgegeven; anders `false`. |
+
+### Uitzonderingen
+
+| uitzondering | conditie |
+| --- | --- |
+| ArgumentNullException | Laag is `null`. |
+
+### Zie ook
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-Creëert en voegt een[`VectorMapLayer`](../../vectormaplayer/) naar de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Maakt en voegt een [`VectorMapLayer`](../../vectormaplayer/) toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
@@ -107,26 +142,26 @@ public void Add(FeaturesSequence featuresSequence)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Een reeks kenmerken om door weer te geven[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | Een kenmerkenreeks die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Functievolgorde is`null`. |
+| ArgumentNullException | Kenmerkenreeks is `null`. |
 
 ### Zie ook
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-Creëert en voegt een[`VectorMapLayer`](../../vectormaplayer/) naar de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Maakt en voegt een [`VectorMapLayer`](../../vectormaplayer/) toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
@@ -134,28 +169,28 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Een reeks kenmerken om door weer te geven[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. Als`null`, standaard symbolizer wordt gebruikt. |
+| featuresSequence | FeaturesSequence | Een kenmerkenreeks die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor het renderen. Als `null`, wordt de standaard symbolizer gebruikt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Functievolgorde is`null`. |
+| ArgumentNullException | Kenmerkenreeks is `null`. |
 
 ### Zie ook
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-Creëert en voegt een[`VectorMapLayer`](../../vectormaplayer/) naar de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Maakt en voegt een [`VectorMapLayer`](../../vectormaplayer/) toe aan de kaart. Lagen worden gerenderd in de volgorde van toevoegen.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
@@ -163,15 +198,15 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Een reeks kenmerken om door weer te geven[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Een symbolizer om te gebruiken voor weergave. |
-| labeling | Labeling | Labeling om objecten in laag te labelen. Als`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) zal worden gebruikt. |
+| featuresSequence | FeaturesSequence | Een kenmerkenreeks die wordt weergegeven door [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Een symbolizer die wordt gebruikt voor weergave. |
+| labeling | Labeling | Labeling die wordt gebruikt om kenmerken in de laag te labelen. Als `null`, wordt [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) gebruikt. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Functievolgorde is`null`. |
+| ArgumentNullException | Kenmerkenreeks is `null`. |
 
 ### Zie ook
 
@@ -179,14 +214,14 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-Voegt een laag toe aan de kaart. Lagen worden in aanvullende volgorde weergegeven.
+Voegt een laag toe aan de kaart. Lagen worden gerenderd in toevoegvolgorde.
 
 ```csharp
 public void Add(MapLayer mapLayer)
@@ -198,22 +233,22 @@ public void Add(MapLayer mapLayer)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
+| ArgumentNullException | Argument is `null`. |
 
 ### Zie ook
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-Creëert een[`RasterMapLayer`](../../rastermaplayer/) met standaardkleurmaker en voegt deze toe aan de kaart.
+Maakt een [`RasterMapLayer`](../../rastermaplayer/) met standaard colorizer en voegt deze toe aan de kaart.
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
@@ -221,22 +256,22 @@ public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOp
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| layer | RasterLayer | Een vectorlaag om mee weer te geven[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | Een colorizer om te gebruiken voor weergave. Als`null`, wordt de standaardkleurmaker gebruikt. |
-| keepOpen | Boolean | `true` om de rasterlaag open te laten na de[`Map`](../) object is weggegooid; `false` om de laag te verwijderen. |
+| layer | RasterLayer | Een vectorlaag die wordt weergegeven door [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
+| colorizer | RasterColorizer | Een colorizer die wordt gebruikt voor weergave. Als `null`, wordt de standaard colorizer gebruikt. |
+| keepOpen | Boolean | `true` om de rasterlaag open te laten nadat het [`Map`](../) object is vrijgegeven; `false` om de laag vrij te geven. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Laag is`null`. |
+| ArgumentNullException | Laag is `null`. |
 
 ### Zie ook
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

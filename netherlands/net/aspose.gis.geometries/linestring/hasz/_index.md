@@ -1,27 +1,27 @@
 ---
-title: LineString.HasZ
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineString eigendom. Krijgt een waarde die aangeeft of deze instantie een Zcoördinaat heeft.
+title: "LineString.HasZ"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineString-eigenschap. Haalt een waarde op die aangeeft of deze instantie een Z-coördinaat heeft"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.geometries/linestring/hasz/
 ---
 ## LineString.HasZ property
 
-Krijgt een waarde die aangeeft of deze instantie een Z-coördinaat heeft.
+Haalt een waarde op die aangeeft of deze instantie een Z-coördinaat heeft.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie een Z-coördinaat heeft; anders,`false` .
+`true` als deze instantie een Z-coördinaat heeft; anders `false`.
 
 ### Zie ook
 
 * class [LineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../linestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

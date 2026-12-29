@@ -1,14 +1,14 @@
 ---
-title: GmlDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: GmlDriver methode. Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+title: "GmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GmlDriver method. Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.formats.gml/gmldriver/supportsspatialreferencesystem/
 ---
 ## GmlDriver.SupportsSpatialReferenceSystem method
 
-Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -18,15 +18,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Booleaanse waarde, die aangeeft of het gespecificeerde ruimtelijke referentiesysteem wordt ondersteund door de driver.
+Booleaanse waarde, die aangeeft of het opgegeven ruimtelijk referentiesysteem wordt ondersteond door de driver.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GmlDriver](../)
-* naamruimte [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

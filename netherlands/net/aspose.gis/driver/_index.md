@@ -1,14 +1,14 @@
 ---
-title: Class Driver
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Driver klas. Een basisklasse voor stuurprogrammas voor GISgegevens.
+title: "Klasse Driver"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Driver klasse. Een basisklasse voor drivers voor GIS-gegevens"
 type: docs
-weight: 90
+weight: 1440
 url: /nl/net/aspose.gis/driver/
 ---
 ## Driver class
 
-Een basisklasse voor stuurprogramma's voor GIS-gegevens.
+Een basisklasse voor drivers voor GIS-gegevens.
 
 ```csharp
 public abstract class Driver
@@ -16,7 +16,7 @@ public abstract class Driver
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

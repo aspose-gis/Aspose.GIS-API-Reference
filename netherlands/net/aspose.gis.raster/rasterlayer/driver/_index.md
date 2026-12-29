@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Driver
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterLayer eigendom. Krijgt deDriver die deze laag heeft geïnstantieerd.
+title: "RasterLayer.Driver"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterLayer eigenschap. Haalt de Driver op die deze laag heeft geïnstantiëerd"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-Krijgt de`Driver` die deze laag heeft geïnstantieerd.
+Haalt de `Driver` op die deze laag heeft geïnstantiëerd.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../../aspose.gis/driver/)
 * class [RasterLayer](../)
-* naamruimte [Aspose.Gis.Raster](../../rasterlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

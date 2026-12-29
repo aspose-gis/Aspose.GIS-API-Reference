@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundSpatialReferenceSystem eigendom. Geef dit terug.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundSpatialReferenceSystem eigenschap. Retourneer dit"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
 ---
 ## CompoundSpatialReferenceSystem.AsCompound property
 
-Geef dit terug.
+Retourneer dit.
 
 ```csharp
 public override CompoundSpatialReferenceSystem AsCompound { get; }
@@ -17,7 +17,7 @@ public override CompoundSpatialReferenceSystem AsCompound { get; }
 ### Zie ook
 
 * class [CompoundSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

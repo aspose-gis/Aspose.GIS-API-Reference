@@ -1,14 +1,14 @@
 ---
-title: Extent.Contains
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent methode. Bepaalt of dit bereik een coördinaat bevat dat is gedefinieerd door de argumenten.
+title: "Extent.Contains"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-methode. Bepaalt of dit extent een coördinaat bevat die door de argumenten is gedefinieerd."
 type: docs
 weight: 120
 url: /nl/net/aspose.gis/extent/contains/
 ---
 ## Contains(double, double) {#contains_2}
 
-Bepaalt of dit bereik een coördinaat bevat dat is gedefinieerd door de argumenten.
+Bepaalt of deze extent een coördinaat bevat dat door de argumenten is gedefinieerd.
 
 ```csharp
 public bool Contains(double x, double y)
@@ -19,25 +19,25 @@ public bool Contains(double x, double y)
 | x | Double | X van de coördinaat. |
 | y | Double | Y van de coördinaat. |
 
-### Winstwaarde
+### Retourwaarde
 
-Waarde, die aangeeft of de coördinaat zich binnen het begrenzingsvak bevindt.
+Waarde, die aangeeft of de coördinaat zich binnen de begrenzingsdoos bevindt.
 
-### Opmerkingen
+## Opmerkingen
 
-Coördinaten op de grens hiervan[`Extent`](../) are wordt geacht hierdoor te zijn ingeperkt[`Extent`](../) .
+Coördinaten die zich op de grenzen van deze [`Extent`](../) bevinden, worden beschouwd als inbegrepen door deze [`Extent`](../).
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(Extent) {#contains}
 
-Bepaalt of dit bereik het argument bevat.
+Bepaalt of deze extent het argument bevat.
 
 ```csharp
 public bool Contains(Extent extent)
@@ -45,34 +45,34 @@ public bool Contains(Extent extent)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| extent | Extent | Een andere mate. |
+| extent | Extent | Een ander extent. |
 
-### Winstwaarde
+### Retourwaarde
 
-Waarde, die aangeeft of dit bereik het argument bevat.
+Waarde, die aangeeft of dit gebied het argument bevat.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van deze omvang en het argument zijn beide niet`null` en niet gelijk aan elkaar. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van dit extent en het argument zijn beide niet `null` en niet gelijk aan elkaar. |
 
-### Opmerkingen
+## Opmerkingen
 
-Coördinaten op de grens hiervan[`Extent`](../) are wordt geacht hierdoor te zijn ingeperkt[`Extent`](../) . Om deze reden wordt aangenomen dat gelijke delen elkaar bevatten.
+Coördinaten die zich op de grenzen van deze [`Extent`](../) bevinden, worden beschouwd als inbegrepen door deze [`Extent`](../). Om deze reden worden gelijke gebieden beschouwd als elkaar te bevatten.
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(IGeometry) {#contains_1}
 
-Bepaalt of dit bereik het argument bevat.
+Bepaalt of deze extent het argument bevat.
 
 ```csharp
 public bool Contains(IGeometry geometry)
@@ -80,28 +80,28 @@ public bool Contains(IGeometry geometry)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| geometry | IGeometry | Een geometrie om te testen op insluiting. |
+| geometrie | IGeometry | Een geometrie om te testen op insluiting. |
 
-### Winstwaarde
+### Retourwaarde
 
-Waarde, die aangeeft of dit bereik het argument bevat.
+Waarde, die aangeeft of dit gebied het argument bevat.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van deze omvang en het argument zijn beide niet`null` en niet gelijk aan elkaar. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van dit extent en het argument zijn beide niet `null` en niet gelijk aan elkaar. |
 
-### Opmerkingen
+## Opmerkingen
 
-Coördinaten op de grens hiervan[`Extent`](../) are wordt geacht hierdoor te zijn ingeperkt[`Extent`](../) .
+Coördinaten die zich op de grenzen van deze [`Extent`](../) bevinden, worden beschouwd als inbegrepen door deze [`Extent`](../).
 
 ### Zie ook
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

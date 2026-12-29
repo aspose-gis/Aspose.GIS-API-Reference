@@ -1,14 +1,14 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: NearPointsCleanerOptions constructeur. Maak een instantie met standaard initvelden.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "NearPointsCleanerOptions-constructeur. Maak een instantie met standaard initiële velden aan"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-Maak een instantie met standaard init-velden.
+Maak een instantie met initiële velden standaard aan.
 
 ```csharp
 public NearPointsCleanerOptions()
@@ -17,14 +17,14 @@ public NearPointsCleanerOptions()
 ### Zie ook
 
 * class [NearPointsCleanerOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-Maak een kopie van de instantie[`NearPointsCleanerOptions`](../) .
+Maak een kopie van instantie [`NearPointsCleanerOptions`](../).
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
@@ -32,12 +32,12 @@ public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | Het bronobject. |
+| bron | NearPointsCleanerOptions | Het bronobject. |
 
 ### Zie ook
 
 * class [NearPointsCleanerOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

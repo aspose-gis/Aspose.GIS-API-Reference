@@ -1,34 +1,38 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon eigendom. Krijgt de buitenste ring.
+title: "Polygon.ExteriorRing"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon-eigenschap. Haalt de buitenring op."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/polygon/exteriorring/
 ---
 ## Polygon.ExteriorRing property
 
-Krijgt de buitenste ring.
+Haalt de buitenste ring op.
 
 ```csharp
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### Eigendoms-waarde
+### Retourwaarde
 
-De buitenste ring.
+De buitenring. Het retourneert [`ILinearRing`](../../ilinearring/).
+
+### Property Value
+
+De buitenring. Het retourneert [`ILinearRing`](../../ilinearring/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van deze geometrie en[`SpatialReferenceSystem`](../spatialreferencesystem/) van argument zijn beide niet`null` en zijn niet gelijk aan elkaar. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van deze geometrie en [SpatialReferenceSystem](../spatialreferencesystem/) van argument zijn beide niet `null` en zijn niet gelijk aan elkaar. |
 
 ### Zie ook
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

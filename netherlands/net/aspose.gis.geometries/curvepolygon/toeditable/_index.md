@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "CurvePolygon.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 170
 url: /nl/net/aspose.gis.geometries/curvepolygon/toeditable/
 ---
 ## CurvePolygon.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public CurvePolygon ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

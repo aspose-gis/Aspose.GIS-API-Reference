@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoGenerator methode. Creëert een reeks punten die tot het gespecificeerde gebied behoren.
+title: "GeoGenerator.ProducePoints"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoGenerator methode. Maakt een array van punten die behoren tot het gespecificeerde gebied"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geotools/geogenerator/producepoints/
 ---
 ## GeoGenerator.ProducePoints method
 
-Creëert een reeks punten die tot het gespecificeerde gebied behoren.
+Maakt een array van punten die behoren tot het opgegeven gebied.
 
 ```csharp
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
@@ -16,19 +16,19 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Extent | Gespecificeerd gebied (zie[`Omvang`](../../../aspose.gis/extent/)). |
-| options | PointGeneratorOptions | Opties voor het maken van punten (zie[`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
+| rect | Extent | Gespecificeerd gebied (zie [`Extent`](../../../aspose.gis/extent/)). |
+| options | PointGeneratorOptions | Punt-aanmaakopties (zie [`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
 
-### Winstwaarde
+### Retourwaarde
 
-Reeks punten (zie opsomming van[`IGeometrie`](../../../aspose.gis.geometries/igeometry/)).
+Array van punten (zie enumeratie van [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Het aantal punten moet groter zijn dan één. |
-| NullReferenceException | Omvang moet een waarde hebben (niet NULL zijn). |
+| ArgumentOutOfRangeException | Aantal punten moet groter dan één zijn. |
+| NullReferenceException | Extent moet een waarde hebben (mag niet NULL zijn). |
 
 ### Zie ook
 
@@ -36,7 +36,7 @@ Reeks punten (zie opsomming van[`IGeometrie`](../../../aspose.gis.geometries/ige
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* naamruimte [Aspose.Gis.GeoTools](../../geogenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

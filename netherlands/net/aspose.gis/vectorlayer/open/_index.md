@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Open
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer methode. Open de laag om te lezen.
+title: "VectorLayer.Open"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer-methode. Open de laag voor lezen"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/vectorlayer/open/
 ---
 ## Open(string, FileDriver) {#open_2}
 
-Open de laag om te lezen.
+Open de laag voor lezen.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver)
@@ -16,34 +16,34 @@ public static VectorLayer Open(string path, FileDriver driver)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar het bestand. |
-| driver | FileDriver | Bestuurder te gebruiken. |
+| pad | String | Pad naar het bestand. |
+| stuurprogramma | FileDriver | Stuurprogramma om te gebruiken. |
 
-### Winstwaarde
+### Retourwaarde
 
 Een alleen-lezen laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
-| [GisException](../../gisexception/) | Fout bij het lezen van de functie uit het bestand. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-Open de laag om te lezen.
+Open de laag voor lezen.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver)
@@ -51,20 +51,20 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar het bestand. |
-| driver | FileDriver | Bestuurder te gebruiken. |
+| pad | AbstractPath | Pad naar het bestand. |
+| stuurprogramma | FileDriver | Stuurprogramma om te gebruiken. |
 
-### Winstwaarde
+### Retourwaarde
 
 Een alleen-lezen laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
-| [GisException](../../gisexception/) | Fout bij het lezen van de functie uit het bestand. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
@@ -72,14 +72,14 @@ Een alleen-lezen laag.
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_3}
 
-Open de laag om te lezen.
+Open de laag voor lezen.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver, DriverOptions options)
@@ -87,21 +87,21 @@ public static VectorLayer Open(string path, FileDriver driver, DriverOptions opt
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar het bestand. |
-| driver | FileDriver | Bestuurder te gebruiken. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | String | Pad naar het bestand. |
+| stuurprogramma | FileDriver | Stuurprogramma om te gebruiken. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
 Een alleen-lezen laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
-| [GisException](../../gisexception/) | Fout bij het lezen van de functie uit het bestand. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
@@ -109,14 +109,14 @@ Een alleen-lezen laag.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-Open de laag om te lezen.
+Open de laag voor lezen.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -124,21 +124,21 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptio
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar het bestand. |
-| driver | FileDriver | Bestuurder te gebruiken. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar het bestand. |
+| stuurprogramma | FileDriver | Stuurprogramma om te gebruiken. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
 Een alleen-lezen laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
-| [GisException](../../gisexception/) | Fout bij het lezen van de functie uit het bestand. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
@@ -147,7 +147,7 @@ Een alleen-lezen laag.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

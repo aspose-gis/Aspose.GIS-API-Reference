@@ -1,28 +1,28 @@
 ---
-title: Extent.ToPolygon
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent methode. Converteert dit bereik naar een rechthoekige polygoon die het vertegenwoordigt.
+title: "Extent.ToPolygon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-methode. Converteert dit extent naar een rechthoekige polygoon die het representeert."
 type: docs
 weight: 210
 url: /nl/net/aspose.gis/extent/topolygon/
 ---
 ## Extent.ToPolygon method
 
-Converteert dit bereik naar een rechthoekige polygoon die het vertegenwoordigt.
+Converteert deze extent naar een rechthoekig polygoon dat het representeert.
 
 ```csharp
 public Polygon ToPolygon()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een rechthoekig[`Polygon`](../../../aspose.gis.geometries/polygon/)dat vertegenwoordigt deze omvang. Voor ongeldige extents wordt een lege polygoon geretourneerd.
+Een rechthoekige [`Polygon`](../../../aspose.gis.geometries/polygon/) die dit extent representeert. Voor ongeldige extents wordt een lege polygoon geretourneerd.
 
 ### Zie ook
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

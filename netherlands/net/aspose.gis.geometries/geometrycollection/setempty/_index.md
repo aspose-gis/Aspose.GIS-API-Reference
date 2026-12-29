@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.SetEmpty
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection methode. Maakt ditGeometry leeg.
+title: "GeometryCollection.SetEmpty"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection methode. Maakt deze geometrie leeg"
 type: docs
 weight: 200
 url: /nl/net/aspose.gis.geometries/geometrycollection/setempty/
 ---
 ## GeometryCollection.SetEmpty method
 
-Maakt dit[`Geometry`](../../geometry/) leeg.
+Maakt deze [`Geometry`](../../geometry/) leeg.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Zie ook
 
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

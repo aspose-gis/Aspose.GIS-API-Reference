@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.Add
-second_title: Aspose.GIS voor .NET API-referentie
-description: RuleBasedSymbolizer methode. Voegt nieuwe toeRule .
+title: "RuleBasedSymbolizer.Add"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RuleBasedSymbolizer methode. Voegt een nieuwe Rule toe"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, VectorSymbolizer) {#add_1}
 
-Voegt nieuwe toe[`Rule`](../../rule/) .
+Voegt een nieuwe [`Rule`](../../rule/) toe.
 
 ```csharp
 public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
@@ -16,16 +16,16 @@ public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| filter | Func`2 | Bepaalt wanneer symbolizer moet worden toegepast op een object. |
-| symbolizer | VectorSymbolizer | Symbolizer om toe te passen op een functie wanneer*filter* retourneert waar. |
+| filter | Func`2 | Bepaalt wanneer de symbolizer moet worden toegepast op een feature. |
+| symbolizer | VectorSymbolizer | Symbolizer die moet worden toegepast op een feature wanneer *filter* true retourneert. |
 
 ### Zie ook
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,19 +39,19 @@ public void Add(Rule rule)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rule | Rule | Regel om toe te voegen. |
+| regel | Rule | Regel om toe te voegen. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
+| ArgumentNullException | Argument is `null`. |
 
 ### Zie ook
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

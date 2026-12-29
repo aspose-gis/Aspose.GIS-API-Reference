@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath eigendom. Krijgt een scheidingsteken dat wordt gebruikt om mapniveaus van deLocation snaar.
+title: "AbstractPath.Separator"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath-eigenschap. Haalt een scheidingsteken op dat wordt gebruikt om directory‑niveaus van de Location‑string te scheiden"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-Krijgt een scheidingsteken dat wordt gebruikt om mapniveaus van de[`Location`](../location/) snaar.
+Haalt een scheidingsteken op dat wordt gebruikt om directory‑niveaus van de [`Location`](../location/) string te scheiden.
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Een scheidingsteken dat wordt gebruikt om mapniveaus van de[`Location`](../location/) snaar.
+Een scheidingsteken dat wordt gebruikt om directory‑niveaus van de [`Location`](../location/)‑string te scheiden.
 
-### Opmerkingen
+## Opmerkingen
 
-Meestal is dit gelijk aan voorwaartse '/' of achterwaartse schuine streep '\\'.
+Meestal is dit gelijk aan een schuine streep '/' of een backslash '\\'.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Geometry.Relate
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry methode. Bepaalt of DE9IM intersectiematrix van deze geometrie en een gespecificeerde geometrie overeenkomt met het verstrekte patroon.
+title: "Geometry.Relate"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-methode. Bepaalt of de DE9IM-intersectiematrix van deze geometrie en een opgegeven geometrie overeenkomt met het opgegeven patroon."
 type: docs
 weight: 300
 url: /nl/net/aspose.gis.geometries/geometry/relate/
 ---
 ## Geometry.Relate method
 
-Bepaalt of DE-9IM intersectiematrix van deze geometrie en een gespecificeerde geometrie overeenkomt met het verstrekte patroon.
+Bepaalt of de DE-9IM-intersectiematrix van deze geometrie en een opgegeven geometrie overeenkomt met het opgegeven patroon.
 
 ```csharp
 public bool Relate(IGeometry other, string intersectionPatternMatrix)
@@ -16,38 +16,40 @@ public bool Relate(IGeometry other, string intersectionPatternMatrix)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie. |
-| intersectionPatternMatrix | String | Een patroon om mee te matchen. Dit moet een tekenreeks zijn met een lengte gelijk aan 9. Elk teken van de tekenreeks vertegenwoordigt de verwachte dimensie van een intersectie: karakter 0 - tussen interieurs van de geometrieën.karakter 1 - tussen het interieur van deze geometrie en de grens van een andere geometrie.karakter 2 - tussen binnenkant van deze geometrie en buitenkant van een andere geometrie.karakter 3 - tussen de grens van deze geometrie en het interieur van een andere geometrie.karakter 4 - tussen de grenzen van de geometrieën.karakter 5 - tussen de grens van deze geometrie en de buitenkant van een andere geometrie.karakter 6 - tussen buitenkant van deze geometrie en binnenkant van een andere geometrie.karakter 7 - tussen de buitenkant van deze geometrie en de grens van een andere geometrie.karakter 8 - tussen buitenkanten van de geometrieën. Mogelijke waarden van elk teken zijn: * - elke waarde;F - geen kruising;T - elk kruispunt;0 - puntsnijpunt (bijv. gedeeld punt);1 - lijnkruising (bijv. gedeeld lijnstuk);2 - gebiedskruising (bijv. gedeeld deel van polygoon); Een intersectiepatroon "F0**********" betekent bijvoorbeeld dat er geen intersectie mag zijn tussen geometrie-binnenkanten en intersectie tussen geometriegrenzen moet een punt zijn. Zie OpenGIS Simple Features Specification voor meer details over intersectiematrix patroon. |
+| andere | IGeometry | Een geometrie. |
+| intersectionPatternMatrix | String | Een patroon om mee te vergelijken. Dit moet een string zijn met een lengte van 9. Elk teken van de string vertegenwoordigt de verwachte dimensie van een intersectie: teken 0 - tussen de interieurs van de geometrieën. teken 1 - tussen het interieur van deze geometrie en de grens van een andere geometrie. teken 2 - tussen het interieur van deze geometrie en het exterieur van een andere geometrie. teken 3 - tussen de grens van deze geometrie en het interieur van een andere geometrie. teken 4 - tussen de grenzen van de geometrieën. teken 5 - tussen de grens van deze geometrie en het exterieur van een andere geometrie. teken 6 - tussen het exterieur van deze geometrie en het interieur van een andere geometrie. teken 7 - tussen het exterieur van deze geometrie en de grens van een andere geometrie. teken 8 - tussen de exterieurs van de geometrieën. Mogelijke waarden voor elk teken zijn: * - elke waarde;F - geen intersectie;T - enige intersectie;0 - puntintersectie (bijv. gedeeld punt);1 - lijnintersectie (bijv. gedeeld lijnsegment);2 - gebiedsintersectie (bijv. gedeeld deel van een polygoon); Bijvoorbeeld, een intersectiepatroon \"F0*******\" betekent dat er geen intersectie mag zijn tussen de interieurs van de geometrieën en dat intersectie tussen de grenzen van de geometrieën een punt moet zijn. Zie de OpenGIS Simple Features Specification voor meer details over het intersectiematrixpatroon. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als deze intersectiematrix overeenkomt met patroon;`false` anders.
+`true` als deze intersectiematrix overeenkomt met het patroon; `false` anders.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | *other* is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | *other* is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van geometrieën is niet gelijk. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode bouwt DE-9IM intersectiematrix en matcht deze met het patroon Zie OpenGIS Simple Features Specification voor meer details over DE-9IM intersectiematrix.
+Deze methode bouwt een DE-9IM intersectiematrix en vergelijkt deze met het patroon. Zie de OpenGIS Simple Features Specification voor meer details over de DE-9IM intersectiematrix.
 
-### Voorbeelden
+## Voorbeelden
 
-De volgende code:  zal detecteren of geometrieën ruimtelijk gelijk zijn.
+De volgende code:
 
 ```csharp
 geometry.Relate(other, "T*F**FFF*");
 ```
 
+zal detecteren of geometrieën ruimtelijk gelijk zijn.
+
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

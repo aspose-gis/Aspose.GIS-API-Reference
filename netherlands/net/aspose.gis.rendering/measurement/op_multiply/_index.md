@@ -1,14 +1,14 @@
 ---
-title: Measurement.op_Multiply
-second_title: Aspose.GIS voor .NET API-referentie
-description: Measurement methode. Vermenigvuldigt de meting met een factor.
+title: "Measurement.op_Multiply"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Measurement methode. Vermenigvuldigt de meting met een factor"
 type: docs
 weight: 140
 url: /nl/net/aspose.gis.rendering/measurement/op_multiply/
 ---
 ## Measurement Multiply operator
 
-Vermenigvuldigt de meting met een factor.
+Vermenigvuldig de meting met een factor.
 
 ```csharp
 public static Measurement operator *(Measurement measurement, double factor)
@@ -16,17 +16,17 @@ public static Measurement operator *(Measurement measurement, double factor)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| measurement | Measurement | Meting om te vermenigvuldigen. |
-| factor | Double | Factor om op te delen. |
+| measurement | Meting | Measurement om te vermenigvuldigen. |
+| factor | Double | factor om op te delen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een meting met[`Value`](../value/) factor vermenigvuldigd.
+Een meting met [`Value`](../value/) vermenigvuldigd met factor.
 
 ### Zie ook
 
 * struct [Measurement](../)
-* naamruimte [Aspose.Gis.Rendering](../../measurement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

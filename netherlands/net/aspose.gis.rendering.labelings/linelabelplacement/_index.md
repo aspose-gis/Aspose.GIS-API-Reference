@@ -1,35 +1,35 @@
 ---
-title: Class LineLabelPlacement
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement klas. Lijnlabelplaatsing plaatst labels langs lijn.
+title: "Klasse LineLabelPlacement"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement klasse. Plaatsing van lijnlabels plaatst labels langs de lijn"
 type: docs
-weight: 1650
+weight: 4100
 url: /nl/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-Lijnlabelplaatsing plaatst labels langs lijn.
+Lijnlabelplaatsing plaatst labels langs een lijn.
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LineLabelPlacement](linelabelplacement/#constructor)() | Maakt een nieuwe instantie aan. |
-| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Maakt een nieuwe instantie aan. |
+| [LineLabelPlacement](linelabelplacement/#constructor)() | Maakt een nieuwe instantie. |
+| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Maakt een nieuwe instantie. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Geeft aan hoe het label wordt uitgelijnd met het lineaire pad. Standaard isParallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Bij gebruik metCurvedstelt de maximale hoek in graden in tussen twee opeenvolgende tekens in een gebogen label. Standaard is 25. |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | De offset van het lineaire pad. Positieve waarden offset naar links van de lijn, negatief naar rechts. Standaard is 0. |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Specificeert hoe het label wordt uitgelijnd met het lineaire pad. Standaard is Parallel. |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Wanneer gebruikt met Curved, stelt het de maximale hoek in graden tussen twee opeenvolgende tekens in een gebogen label in. Standaard is 25. |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | De offset vanaf het lineaire pad. Positieve waarden verschuiven naar links van de lijn, negatieve naar rechts. Standaard is 0. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
@@ -38,7 +38,7 @@ public class LineLabelPlacement : LabelPlacement
 ### Zie ook
 
 * class [LabelPlacement](../labelplacement/)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: XyzConnection.Url
-second_title: Aspose.GIS voor .NET API-referentie
-description: XyzConnection eigendom. URLsjabloon.
+title: "XyzConnection.Url"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "XyzConnection eigenschap. Url-sjabloon"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.xyztile/xyzconnection/url/
@@ -17,7 +17,7 @@ public string Url { get; }
 ### Zie ook
 
 * class [XyzConnection](../)
-* naamruimte [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

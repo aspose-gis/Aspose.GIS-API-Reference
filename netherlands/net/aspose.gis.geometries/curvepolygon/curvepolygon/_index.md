@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.CurvePolygon
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon constructeur. Initialiseert een nieuw exemplaar van hetCurvePolygon klasse.
+title: "CurvePolygon.CurvePolygon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon constructor. Initialiseert een nieuwe instantie van de CurvePolygon-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/curvepolygon/curvepolygon/
 ---
 ## CurvePolygon() {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`CurvePolygon`](../) klasse.
+Initialiseert een nieuwe instantie van de [`CurvePolygon`](../) klasse.
 
 ```csharp
 public CurvePolygon()
@@ -17,14 +17,14 @@ public CurvePolygon()
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`CurvePolygon`](../) klasse.
+Initialiseert een nieuwe instantie van de [`CurvePolygon`](../) klasse.
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing)
@@ -36,22 +36,22 @@ public CurvePolygon(ICurve exteriorRing)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CurvePolygon(ICurve, IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`CurvePolygon`](../) klasse.
+Initialiseert een nieuwe instantie van de [`CurvePolygon`](../) klasse.
 
 ```csharp
 public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
@@ -64,15 +64,15 @@ public CurvePolygon(ICurve exteriorRing, IEnumerable<ICurve> interiorRings)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: WebTile.AsRaster
-second_title: Aspose.GIS voor .NET API-referentie
-description: WebTile methode. Presenteert de tegelinhoud als een rasterlaag.
+title: "WebTile.AsRaster"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "WebTile methode. Presenteert de tegelinhoud als een Rasterlaag"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.raster.web/webtile/asraster/
@@ -14,15 +14,15 @@ Presenteert de tegelinhoud als een rasterlaag.
 public abstract RasterLayer AsRaster()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Het raster.
+De Raster.
 
 ### Zie ook
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [WebTile](../)
-* naamruimte [Aspose.Gis.Raster.Web](../../webtile/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

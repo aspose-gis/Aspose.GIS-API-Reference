@@ -1,14 +1,14 @@
 ---
-title: Drivers.Gpx
-second_title: Aspose.GIS voor .NET API-referentie
-description: Drivers eigendom. Een stuurprogramma voor het GPXformaat.
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Drivers-eigenschap. Een driver voor het GPX-formaat"
 type: docs
-weight: 90
+weight: 110
 url: /nl/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
 
-Een stuurprogramma voor het GPX-formaat.
+Een driver voor het GPX-formaat.
 
 ```csharp
 public static GpxDriver Gpx { get; }
@@ -18,7 +18,7 @@ public static GpxDriver Gpx { get; }
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* naamruimte [Aspose.Gis](../../drivers/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

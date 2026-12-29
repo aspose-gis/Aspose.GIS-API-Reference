@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.SignificantDigits
-second_title: Aspose.GIS voor .NET API-referentie
-description: PrecisionModel eigendom. Krijgt een aantal significante cijfers in een precisiemodel als het afrondt.
+title: "PrecisionModel.SignificantDigits"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PrecisionModel eigenschap. Haalt een aantal significante cijfers op in een precisiemodel als het afrondt."
 type: docs
 weight: 50
 url: /nl/net/aspose.gis/precisionmodel/significantdigits/
 ---
 ## PrecisionModel.SignificantDigits property
 
-Krijgt een aantal significante cijfers in een precisiemodel als het afrondt.
+Haalt een aantal significante cijfers op in een precisiemodel als het afrondend is.
 
 ```csharp
 public abstract int SignificantDigits { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Aantal significante cijfers als dit een model met afgeronde precisie is. -1 als dit een exact precisiemodel is.
+Aantal significante cijfers als dit een afgerond precisiemodel is. -1 als dit een exact precisiemodel is.
 
 ### Zie ook
 
 * class [PrecisionModel](../)
-* naamruimte [Aspose.Gis](../../precisionmodel/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

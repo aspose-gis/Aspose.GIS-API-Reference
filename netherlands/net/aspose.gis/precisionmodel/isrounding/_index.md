@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsRounding
-second_title: Aspose.GIS voor .NET API-referentie
-description: PrecisionModel eigendom. Krijgt een waarde die aangeeft of dit precisiemodel afrondt.
+title: "PrecisionModel.IsRounding"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PrecisionModel eigenschap. Haalt een waarde op die aangeeft of dit precisiemodel afrondt."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/precisionmodel/isrounding/
 ---
 ## PrecisionModel.IsRounding property
 
-Krijgt een waarde die aangeeft of dit precisiemodel afrondt.
+Haalt een waarde op die aangeeft of dit precisiemodel afrondend is.
 
 ```csharp
 public bool IsRounding { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als dit precisiemodel afrondt;`false` anders.
+`true` als dit precisiemodel afrondt; `false` anders.
 
 ### Zie ook
 
 * class [PrecisionModel](../)
-* naamruimte [Aspose.Gis](../../precisionmodel/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

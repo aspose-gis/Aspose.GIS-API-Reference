@@ -1,7 +1,7 @@
 ---
-title: Feature.SetValue
-second_title: Aspose.GIS voor .NET API-referentie
-description: Feature methode. Stelt een nieuwe waarde van een attribuut in.
+title: "Feature.SetValue"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Feature-methode. Stelt een nieuwe waarde van een attribuut in."
 type: docs
 weight: 100
 url: /nl/net/aspose.gis/feature/setvalue/
@@ -18,27 +18,27 @@ public void SetValue<T>(string attributeName, T value)
 | --- | --- |
 | T | Het type van de waarde. |
 | attributeName | De naam van het attribuut. |
-| value | De waarde van het attribuut. |
+| waarde | De waarde van het attribuut. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 | ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
 | InvalidOperationException | Het attribuut is niet vergrendeld. |
-| InvalidCastException | Het type waarde wordt niet geïmplementeerdIConvertible. |
-| FormatException | Conversie is mislukt omdat de waarde een onjuist formaat heeft. |
-| OverflowException | Conversie mislukt vanwege overflow. |
+| InvalidCastException | Het type van de waarde implementeert IConvertible niet. |
+| FormatException | Conversie mislukt omdat de waarde een onjuist formaat heeft. |
+| OverflowException | Conversie mislukt door een overflow. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode converteert de waarde automatisch naar het type attribuut.
+Deze methode converteert de waarde automatisch naar het type van het attribuut.
 
 ### Zie ook
 
 * class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

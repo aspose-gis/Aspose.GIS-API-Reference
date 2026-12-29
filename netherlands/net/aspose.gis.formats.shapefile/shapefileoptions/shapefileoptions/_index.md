@@ -1,14 +1,14 @@
 ---
-title: ShapefileOptions.ShapefileOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: ShapefileOptions constructeur. Nieuwe instantie maken.
+title: "ShapefileOptions.ShapefileOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ShapefileOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.shapefile/shapefileoptions/shapefileoptions/
 ---
 ## ShapefileOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public ShapefileOptions()
@@ -17,7 +17,7 @@ public ShapefileOptions()
 ### Zie ook
 
 * class [ShapefileOptions](../)
-* naamruimte [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

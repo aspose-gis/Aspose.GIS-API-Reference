@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Aspose.GIS voor .NET API-referentie
-description: PointLabelPlacement constructeur. Maakt een nieuwe instantie aan.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PointLabelPlacement constructor. Maakt een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
 ---
 ## PointLabelPlacement() {#constructor}
 
-Maakt een nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public PointLabelPlacement()
@@ -17,14 +17,14 @@ public PointLabelPlacement()
 ### Zie ook
 
 * class [PointLabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## PointLabelPlacement(PointLabelPlacement) {#constructor_1}
 
-Maakt een nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public PointLabelPlacement(PointLabelPlacement other)
@@ -32,18 +32,18 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | PointLabelPlacement | De andere[`PointLabelPlacement`](../) om gegevens van te kopiëren. |
+| other | PointLabelPlacement | De andere [`PointLabelPlacement`](../) om gegevens van te kopiëren. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * class [PointLabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CircularString.HasCurveGeometry
-second_title: Aspose.GIS voor .NET API-referentie
-description: CircularString eigendom. Krijgt een waarde die aangeeft of deze geometrie kromme niet lineaire geometrie is of bevat.
+title: "CircularString.HasCurveGeometry"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CircularString eigenschap. Haalt een waarde op die aangeeft of deze geometrie een curve bevat of geen lineaire geometrie is"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/circularstring/hascurvegeometry/
 ---
 ## CircularString.HasCurveGeometry property
 
-Krijgt een waarde die aangeeft of deze geometrie kromme (niet lineaire) geometrie is of bevat.
+Haalt een waarde op die aangeeft of deze geometrie een kromme (niet lineaire) geometrie is of bevat.
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`false` als deze geometrie en alle geometrieën die deze bevat lineair zijn; anders,`true` .
+`false` als deze geometrie en alle geometrieën die ze bevat lineair zijn; anders, `true`.
 
 ### Zie ook
 
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

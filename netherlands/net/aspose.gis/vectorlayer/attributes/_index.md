@@ -1,28 +1,28 @@
 ---
-title: VectorLayer.Attributes
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer eigendom. Haalt de verzameling aangepaste attributen op voor objecten hierinVectorLayer .
+title: "VectorLayer.Attributes"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer-eigenschap. Haalt de collectie van aangepaste attributen op voor features in deze VectorLayer"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-Haalt de verzameling aangepaste attributen op voor objecten hierin[`VectorLayer`](../) .
+Haalt de collectie van aangepaste attributen op voor features in deze [`VectorLayer`](../).
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-De verzameling attributen.
+De collectie van attributen.
 
 ### Zie ook
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

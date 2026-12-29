@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoGenerator methode. Creëert een reeks sterren allemaal binnen een bepaald bereik.
+title: "GeoGenerator.ProduceStars"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoGenerator methode. Maakt een array van sterren, allemaal binnen een gegeven extent"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Creëert een reeks sterren, allemaal binnen een bepaald bereik.
+Maakt een array van sterren, allemaal binnen een opgegeven extent.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
@@ -16,21 +16,21 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Extent | Gespecificeerd gebied (zie[`Omvang`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Opties voor het maken van veelhoeken (zie[`StarGeneratorOptions`](../../stargeneratoroptions/)) |
+| rect | Extent | Gespecificeerd gebied (zie [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Polygon-aanmaakopties (zie [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
-### Winstwaarde
+### Retourwaarde
 
-Reeks sterren (zie opsomming van[`IPolygoon`](../../../aspose.gis.geometries/ipolygon/))
+Array van sterren (zie enumeratie van [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Het aantal sterren moet groter zijn dan één. |
-| NullReferenceException | Omvang moet een waarde hebben (niet NULL zijn) |
-| ArgumentException | De minimale en maximale lengtes moeten ongelijk zijn en groter dan 3 |
-| ArgumentException | De maximale lengte moet groter zijn dan de minimale |
+| ArgumentOutOfRangeException | Aantal sterren moet groter dan één zijn. |
+| NullReferenceException | Extent moet een waarde hebben (mag niet NULL zijn) |
+| ArgumentException | De minimum- en maximumlengtes moeten ongelijk zijn en groter dan 3 |
+| ArgumentException | De maximumlengte moet groter zijn dan de minimum |
 
 ### Zie ook
 
@@ -38,7 +38,7 @@ Reeks sterren (zie opsomming van[`IPolygoon`](../../../aspose.gis.geometries/ipo
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* naamruimte [Aspose.Gis.GeoTools](../../geogenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

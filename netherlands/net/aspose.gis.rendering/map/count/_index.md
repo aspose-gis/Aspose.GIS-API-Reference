@@ -1,27 +1,27 @@
 ---
-title: Map.Count
-second_title: Aspose.GIS voor .NET API-referentie
-description: Map eigendom. Krijgt het aantal lagen op de kaart.
+title: "Map.Count"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Map-eigenschap. Haalt het aantal lagen in de kaart op"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.rendering/map/count/
 ---
 ## Map.Count property
 
-Krijgt het aantal lagen op de kaart.
+Haalt het aantal lagen op in de kaart.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Het aantal lagen op de kaart.
+Het aantal lagen in de kaart.
 
 ### Zie ook
 
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Extent.Intersects
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent methode. Bepaalt of dit bereik het argument kruist.
+title: "Extent.Intersects"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-methode. Bepaalt of dit extent intersecteert met het argument"
 type: docs
 weight: 190
 url: /nl/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Bepaalt of dit bereik het argument kruist.
+Bepaalt of deze extent snijdt met het argument.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,30 +16,30 @@ public bool Intersects(Extent extent)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| extent | Extent | Een andere mate. |
+| extent | Extent | Een ander extent. |
 
-### Winstwaarde
+### Retourwaarde
 
-Waarde, die aangeeft of deze mate het argument kruist.
+Waarde, die aangeeft of dit extent intersecteert met het argument.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van deze omvang en het argument zijn beide niet`null` en niet gelijk aan elkaar. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van dit extent en het argument zijn beide niet `null` en niet gelijk aan elkaar. |
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Bepaalt of dit bereik het argument kruist.
+Bepaalt of deze extent snijdt met het argument.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
@@ -47,24 +47,24 @@ public bool Intersects(IGeometry geometry)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| geometry | IGeometry | Een geometrie om te testen op intersectie |
+| geometrie | IGeometry | Een geometrie om te testen op intersectie |
 
-### Winstwaarde
+### Retourwaarde
 
-Waarde, die aangeeft of deze mate het argument kruist.
+Waarde, die aangeeft of dit extent intersecteert met het argument.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van deze omvang en het argument zijn beide niet`null` en niet gelijk aan elkaar. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van dit extent en het argument zijn beide niet `null` en niet gelijk aan elkaar. |
 
 ### Zie ook
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

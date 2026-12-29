@@ -1,14 +1,14 @@
 ---
-title: ICurve.EndPoint
-second_title: Aspose.GIS voor .NET API-referentie
-description: ICurve eigendom. Geeft een kopie van het eindpunt van de curve.
+title: "ICurve.EndPoint"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ICurve eigenschap. Retourneert een kopie van het eindpunt van de curve"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/icurve/endpoint/
 ---
 ## ICurve.EndPoint property
 
-Geeft een kopie van het eindpunt van de curve.
+Retourneert een kopie van het eindpunt van de curve.
 
 ```csharp
 public IPoint EndPoint { get; }
@@ -16,7 +16,7 @@ public IPoint EndPoint { get; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De geometrie is leeg. |
 
@@ -24,7 +24,7 @@ public IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../icurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

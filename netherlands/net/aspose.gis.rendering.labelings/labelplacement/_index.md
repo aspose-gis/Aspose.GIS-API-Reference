@@ -1,20 +1,20 @@
 ---
-title: Class LabelPlacement
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Labelings.LabelPlacement klas. Labelplaatsing geeft aan hoe labels worden geplaatst ten opzichte van de geometrie van het object.
+title: "Class LabelPlacement"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Labelings.LabelPlacement class. Labelplaatsing specificeert hoe labels relatief ten opzichte van de geometrie van objecten worden geplaatst"
 type: docs
-weight: 1610
+weight: 4060
 url: /nl/net/aspose.gis.rendering.labelings/labelplacement/
 ---
 ## LabelPlacement class
 
-Labelplaatsing geeft aan hoe labels worden geplaatst ten opzichte van de geometrie van het object.
+Labelplaatsing geeft aan hoe labels relatief ten opzichte van de geometrie van een feature worden geplaatst.
 
 ```csharp
 public abstract class LabelPlacement
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
@@ -22,7 +22,7 @@ public abstract class LabelPlacement
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

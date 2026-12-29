@@ -1,24 +1,24 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions klas. Opties voor het produceren van geometrieën op oppervlak of gebied.
+title: "Klasse MapGeneratorOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions klasse. Opties om geometrieën te produceren op oppervlak of gebied"
 type: docs
-weight: 810
+weight: 2570
 url: /nl/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Opties voor het produceren van geometrieën op oppervlak of gebied.
+Opties om geometrieën te produceren op oppervlak of gebied.
 
 ```csharp
 public class MapGeneratorOptions
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | De standaard constructeur. |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Maak een instantie met standaardopties. |
 
 ## Eigenschappen
 
@@ -27,15 +27,15 @@ public class MapGeneratorOptions
 | [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Hoogte van de kaart (aantal rijen). |
 | [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Breedte van de kaart (aantal kolommen). |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Kloon objecten naar elkaar. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Kloon object naar een ander. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

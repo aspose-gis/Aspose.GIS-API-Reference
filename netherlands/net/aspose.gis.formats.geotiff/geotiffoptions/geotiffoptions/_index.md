@@ -1,14 +1,14 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoTiffOptions constructeur. Nieuwe instantie maken.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoTiffOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
 ---
 ## GeoTiffOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public GeoTiffOptions()
@@ -17,7 +17,7 @@ public GeoTiffOptions()
 ### Zie ook
 
 * class [GeoTiffOptions](../)
-* naamruimte [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Point.M
-second_title: Aspose.GIS voor .NET API-referentie
-description: Point eigendom. Haalt of stelt een waarde in voor de mcoördinaat.
+title: "Point.M"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Point eigenschap. Haalt een waarde op of stelt een waarde in voor de m-coördinaat"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.geometries/point/m/
 ---
 ## Point.M property
 
-Haalt of stelt een waarde in voor de m-coördinaat.
+Haalt een waarde op of stelt deze in voor de m-coördinaat.
 
 ```csharp
 public double M { get; set; }
@@ -16,14 +16,14 @@ public double M { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De geometrie heeft geen M-coördinaat. |
 
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

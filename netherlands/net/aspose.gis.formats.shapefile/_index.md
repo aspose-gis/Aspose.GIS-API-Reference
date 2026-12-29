@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Shapefile
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Shapefile naamruimte biedt klassen voor het werken met Shapefileindeling.
+title: "Aspose.Gis.Formats.Shapefile"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Shapefile namespace biedt klassen voor het werken met Shapefile-formaat"
 type: docs
-weight: 180
+weight: 420
 url: /nl/net/aspose.gis.formats.shapefile/
 ---
-`Aspose.Gis.Formats.Shapefile` naamruimte biedt klassen voor het werken met Shapefile-indeling.
+`Aspose.Gis.Formats.Shapefile` namespace biedt klassen voor het werken met het Shapefile-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [ShapefileDriver](./shapefiledriver/) | Een stuurprogramma voor het Shapefile-formaat. |
-| [ShapefileOptions](./shapefileoptions/) | Driverspecifieke opties voor Shapefile-indeling. Op dit moment biedt de driver geen aanpasbare opties. |
+| [ShapefileDriver](./shapefiledriver/) | Een driver voor het Shapefile-formaat. |
+| [ShapefileOptions](./shapefileoptions/) | Driverspecifieke opties voor Shapefile-formaat. Op dit moment biedt de driver geen aanpasbare opties. |
 
 

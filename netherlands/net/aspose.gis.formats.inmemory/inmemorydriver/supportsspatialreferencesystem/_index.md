@@ -1,14 +1,14 @@
 ---
-title: InMemoryDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: InMemoryDriver methode. Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+title: "InMemoryDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "InMemoryDriver-methode. Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.formats.inmemory/inmemorydriver/supportsspatialreferencesystem/
 ---
 ## InMemoryDriver.SupportsSpatialReferenceSystem method
 
-Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -18,19 +18,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Booleaanse waarde, die aangeeft of het gespecificeerde ruimtelijke referentiesysteem wordt ondersteund door de driver.
-
-### Opmerkingen
-
-Voor EsriJson is WGS84. het enige ondersteunde ruimtelijke referentiesysteem
+Booleaanse waarde, die aangeeft of het opgegeven ruimtelijk referentiesysteem wordt ondersteond door de driver.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* naamruimte [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

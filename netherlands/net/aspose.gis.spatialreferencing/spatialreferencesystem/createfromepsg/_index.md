@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Maak een ruimtelijk referentiesysteem op basis van de opgegeven EPSGcode.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem‑methode. Maak een ruimtelijk referentiesysteem op basis van de opgegeven EPSG‑code"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
 ---
 ## SpatialReferenceSystem.CreateFromEpsg method
 
-Maak een ruimtelijk referentiesysteem op basis van de opgegeven EPSG-code.
+Maak een ruimtelijk referentiesysteem aan op basis van de opgegeven EPSG-code.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
@@ -16,24 +16,24 @@ public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| epsg | Int32 | EPSG-code van het ruimtelijke referentiesysteem. |
+| epsg | Int32 | EPSG‑code van het ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een nieuw ruimtelijk referentiesysteem met de gespecificeerde EPSG-code.
+Een nieuw ruimtelijk referentiesysteem met de opgegeven EPSG‑code.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Argument is niet positief. |
-| NotSupportedException | De opgegeven EPSG-code is onbekend. |
+| NotSupportedException | De opgegeven EPSG‑code is onbekend. |
 
 ### Zie ook
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.StrokeStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleFill eigendom. Specificeert hoe de symboollijnen moeten worden getekend.
+title: "SimpleFill.StrokeStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleFill eigenschap. Specificeert hoe de symboollijnen getekend moeten worden"
 type: docs
 weight: 100
 url: /nl/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/
 ---
 ## SimpleFill.StrokeStyle property
 
-Specificeert hoe de symboollijnen moeten worden getekend.
+Specificeert hoe de symboollijnen getekend moeten worden.
 
 ```csharp
 public StrokeStyle StrokeStyle { get; set; }
@@ -18,7 +18,7 @@ public StrokeStyle StrokeStyle { get; set; }
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

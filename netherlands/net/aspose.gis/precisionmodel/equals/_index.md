@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: PrecisionModel methode. Geeft aan of het huidige object gelijk is aan een ander object van hetzelfde type.
+title: "PrecisionModel.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PrecisionModel methode. Geeft aan of het huidige object gelijk is aan een ander object van hetzelfde type."
 type: docs
 weight: 60
 url: /nl/net/aspose.gis/precisionmodel/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | Object | Een object om te vergelijken met dit object. |
+| andere | Object | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * class [PrecisionModel](../)
-* naamruimte [Aspose.Gis](../../precisionmodel/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public bool Equals(PrecisionModel other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | PrecisionModel | Een object om te vergelijken met dit object. |
+| andere | PrecisionModel | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * class [PrecisionModel](../)
-* naamruimte [Aspose.Gis](../../precisionmodel/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

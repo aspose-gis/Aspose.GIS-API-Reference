@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Place
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineGeneratorOptions eigendom. Modus plaatsen in gegenereerde cellen.
+title: "LineGeneratorOptions.Place"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineGeneratorOptions eigenschap. Plaatsingsmodus in gegenereerde cellen"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geotools/linegeneratoroptions/place/
 ---
 ## LineGeneratorOptions.Place property
 
-Modus plaatsen in gegenereerde cellen.
+Plaatsingsmodus in gegenereerde cellen.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [LineGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

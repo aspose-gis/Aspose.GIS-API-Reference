@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.Width
-second_title: Aspose.GIS voor .NET API-referentie
-description: WarpOptions eigendom. Specificeert uitvoerrasterbreedte in pixels en kolommen. Als de waarde is ingesteld op 0 wordt de breedte automatisch berekend. De standaardwaarde is 0.
+title: "WarpOptions.Width"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "WarpOptions-eigenschap. Specificeert de uitvoerrasterbreedte in pixels en kolommen. Als de waarde op 0 is ingesteld, wordt de breedte automatisch berekend. De standaardwaarde is 0."
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.raster/warpoptions/width/
 ---
 ## WarpOptions.Width property
 
-Specificeert uitvoerrasterbreedte in pixels en kolommen. Als de waarde is ingesteld op 0, wordt de breedte automatisch berekend. De standaardwaarde is "0".
+Specificeert de breedte van het uitvoerraster in pixels en kolommen. Als de waarde is ingesteld op 0, wordt de breedte automatisch berekend. De standaardwaarde is "0".
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Als de breedte is ingesteld op 0, wordt de waarde overgenomen van de oorspronkelijke breedte of berekend op basis van[`CellWidth`](../cellwidth/) . Merk op dat`Width` kan niet mee gebruikt worden[`CellWidth`](../cellwidth/) .
+Als de breedte op 0 is ingesteld, wordt de waarde genomen van de oorspronkelijke breedte of berekend uit [`CellWidth`](../cellwidth/). Merk op dat `Width` niet kan worden gebruikt met [`CellWidth`](../cellwidth/).
 
 ### Zie ook
 
 * class [WarpOptions](../)
-* naamruimte [Aspose.Gis.Raster](../../warpoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

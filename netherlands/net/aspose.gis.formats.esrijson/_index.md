@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriJson
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.EsriJson naamruimte biedt klassen voor het werken met EsriJsonindeling.
+title: "Aspose.Gis.Formats.EsriJson"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "De Aspose.Gis.Formats.EsriJson namespace biedt klassen voor het werken met het EsriJson-formaat."
 type: docs
-weight: 40
+weight: 240
 url: /nl/net/aspose.gis.formats.esrijson/
 ---
-`Aspose.Gis.Formats.EsriJson` naamruimte biedt klassen voor het werken met EsriJson-indeling.
+`Aspose.Gis.Formats.EsriJson` namespace biedt klassen voor het werken met het EsriJson-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [EsriJsonDriver](./esrijsondriver/) | Een stuurprogramma voor het EsriJson-formaat. |
-| [EsriJsonOptions](./esrijsonoptions/) | Driverspecifieke opties voor EsriJson-indeling. |
+| [EsriJsonDriver](./esrijsondriver/) | Een driver voor het EsriJson-formaat. |
+| [EsriJsonOptions](./esrijsonoptions/) | Driverspecifieke opties voor het EsriJson-formaat. |
 
 

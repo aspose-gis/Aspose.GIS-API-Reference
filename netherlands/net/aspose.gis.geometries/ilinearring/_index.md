@@ -1,30 +1,30 @@
 ---
-title: Interface ILinearRing
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.ILinearRing koppel. Een ring met meerdere hoekpunten.
+title: "Interface ILinearRing"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.ILinearRing interface. Een multivertex-ring"
 type: docs
-weight: 1030
+weight: 2810
 url: /nl/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
 
-Een ring met meerdere hoekpunten.
+Een multi-vertex ring.
 
 ```csharp
 public interface ILinearRing : ILineString
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Bepaalt of de ring met de klok mee opgewonden is |
-| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Krijgt een bewerkbare kopie van deze geometrie. |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Bepaalt of de ring een klokwijzer winding heeft |
+| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Haalt een bewerkbare kopie van deze geometrie op. |
 
 ### Zie ook
 
 * interface [ILineString](../ilinestring/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

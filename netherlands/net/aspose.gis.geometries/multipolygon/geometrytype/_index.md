@@ -1,28 +1,28 @@
 ---
-title: MultiPolygon.GeometryType
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiPolygon eigendom. Haalt het type geometrie op.
+title: "MultiPolygon.GeometryType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiPolygon eigenschap. Geeft het type van de geometrie terug"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/multipolygon/geometrytype/
 ---
 ## MultiPolygon.GeometryType property
 
-Haalt het type geometrie op.
+Haalt het type van de geometrie op.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het type geometrie.
+Het type van de geometrie.
 
 ### Zie ook
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../multipolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.Tail
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundSpatialReferenceSystem eigendom. Tweede onderliggende SRS.
+title: "CompoundSpatialReferenceSystem.Tail"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundSpatialReferenceSystem eigenschap. Tweede onderliggende SRS"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/tail/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Tail { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Delegate RasterReadExpression
-second_title: Aspose.GIS voor .NET API-referentie
-description: Vertegenwoordigt een afgevaardigde die uitdrukking leest.
+title: "Delegate RasterReadExpression"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Stelt een delegate voor die een expressie leest"
 type: docs
-weight: 1400
+weight: 3840
 url: /nl/net/aspose.gis.raster/rasterreadexpression/
 ---
 ## RasterReadExpression delegate
 
-Vertegenwoordigt een afgevaardigde, die uitdrukking leest.
+Stelt een delegate voor, die een expressie leest.
 
 ```csharp
 public delegate void RasterReadExpression(RasterExpressionContext context, 
@@ -17,14 +17,14 @@ public delegate void RasterReadExpression(RasterExpressionContext context,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| context | RasterExpressionContext | De waardecontext. |
+| context | RasterExpressionContext | De waardekontekst. |
 | rasterValues | IRasterValues | De gelezen waarden. |
 
 ### Zie ook
 
 * struct [RasterExpressionContext](../rasterexpressioncontext/)
 * interface [IRasterValues](../irastervalues/)
-* naamruimte [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

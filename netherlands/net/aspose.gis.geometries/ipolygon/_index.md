@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.IPolygon koppel. EENICurvePolygon waarvan de grenzen worden bepaald door lineaire ringen.
+title: "Interface IPolygon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.IPolygon interface. Een IPolygon waarvan de grenzen worden gedefinieerd door lineaire ringen"
 type: docs
-weight: 1100
+weight: 2880
 url: /nl/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-EEN[`ICurvePolygon`](../icurvepolygon/) waarvan de grenzen worden bepaald door lineaire ringen.
+Een `IPolygon` waarvan de grenzen worden gedefinieerd door lineaire ringen.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -18,19 +18,19 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Krijgt de buitenste ring. |
+| [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | Haalt de buitenste ring op. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Krijgt de binnenring door zijn index. |
-| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Krijgt een bewerkbare kopie van deze geometrie. |
+| [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | Haalt de binnenste ring op op basis van zijn index. |
+| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | Haalt een bewerkbare kopie van deze geometrie op. |
 
 ### Zie ook
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

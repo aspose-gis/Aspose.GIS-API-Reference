@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.VerticalOffset
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleMarker eigendom. Specificeert de verticale offset vanaf een puntlocatie naar het vormankerpunt.
+title: "SimpleMarker.VerticalOffset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleMarker-eigenschap. Specificeert de verticale offset van een puntlocatie naar het ankerpunt van de vorm"
 type: docs
 weight: 160
 url: /nl/net/aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/
 ---
 ## SimpleMarker.VerticalOffset property
 
-Specificeert de verticale offset vanaf een puntlocatie naar het vormankerpunt.
+Specificeert verticale offset van een puntlocatie naar het ankerpunt van de vorm.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

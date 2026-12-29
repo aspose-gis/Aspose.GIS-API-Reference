@@ -1,14 +1,14 @@
 ---
-title: Enum MultipartMode
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Labelings.MultipartMode opsomming. Specificeert hoe labels worden gerenderd voor objecten die meerdelige geometrieën bevatten.
+title: "Enum MultipartMode"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Labelings.MultipartMode enum. Specificeert hoe labels worden gerenderd voor objecten die multipart-geometrieën bevatten"
 type: docs
-weight: 1660
+weight: 4110
 url: /nl/net/aspose.gis.rendering.labelings/multipartmode/
 ---
 ## MultipartMode enumeration
 
-Specificeert hoe labels worden gerenderd voor objecten die meerdelige geometrieën bevatten.
+Specificeert hoe labels worden gerenderd voor features die multipart-geometrieën bevatten.
 
 ```csharp
 public enum MultipartMode
@@ -18,13 +18,13 @@ public enum MultipartMode
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| All | `0` | Plaatst een label in de buurt van elk onderdeel van de geometrie zolang er ruimte is in de buurt van het onderdeel. |
-| Any | `1` | Plaatst één label voor de hele geometrie. |
+| All | `0` | Plaatst een label dicht bij elk deel van de geometrie zolang er ruimte bij het deel is. |
+| Any | `1` | Plaatst één label voor de gehele geometrie. |
 | Largest | `2` | Plaatst een label voor het grootste deel van de geometrie zolang er ruimte is voor het label. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

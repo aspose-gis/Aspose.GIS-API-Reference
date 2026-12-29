@@ -1,14 +1,14 @@
 ---
-title: Enum AttributeDataType
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.AttributeDataType opsomming. Het gegevenstype van een kenmerkattribuut.
+title: "Enumeratie AttributeDataType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.AttributeDataType enumeratie. Het gegevenstype van een feature‑attribuut"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/attributedatatype/
 ---
 ## AttributeDataType enumeration
 
-Het gegevenstype van een kenmerkattribuut.
+Het gegevenstype van een feature‑attribuut.
 
 ```csharp
 public enum AttributeDataType
@@ -18,19 +18,19 @@ public enum AttributeDataType
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Integer | `0` | 32-bits geheel getal. |
-| Long | `1` | 64-bits geheel getal. |
+| Integer | `0` | 32‑bit geheel getal. |
+| Long | `1` | 64‑bit geheel getal. |
 | Guid | `2` | Een wereldwijd unieke identifier (GUID). |
-| Boolean | `3` | Booleaanse waarde (waar/onwaar). |
-| Double | `4` | Reëel getal met dubbele precisie. |
+| Boolean | `3` | Booleaanse (waar/onwaar) waarde. |
+| Double | `4` | Dubbele‑precisie reëel getal. |
 | Date | `5` | Datumwaarde. |
-| Time | `6` | Tijdswaarde. |
-| DateTime | `7` | Datum- en tijdwaarde. |
-| String | `8` | Tekenreekswaarde. |
+| Time | `6` | Tijdwaarde. |
+| DateTime | `7` | Datum‑ en tijdwaarde. |
+| String | `8` | String‑waarde. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Svg
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Svg naamruimte biedt klassen voor het werken met SVGindeling.
+title: "Aspose.Gis.Rendering.Formats.Svg"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Svg namespace biedt klassen voor het werken met SVG-formaat."
 type: docs
-weight: 330
+weight: 710
 url: /nl/net/aspose.gis.rendering.formats.svg/
 ---
-`Aspose.Gis.Formats.Svg` naamruimte biedt klassen voor het werken met SVG-indeling.
+`Aspose.Gis.Formats.Svg` namespace biedt klassen voor het werken met SVG-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [SvgRenderer](./svgrenderer/) | EEN[`Renderer`](../aspose.gis.rendering/renderer/) dat geeft weer[`Map`](../aspose.gis.rendering/map/) in SVG-bestand. |
+| [SvgRenderer](./svgrenderer/) | Een [`Renderer`](../aspose.gis.rendering/renderer/) die een [`Map`](../aspose.gis.rendering/map/) rendert naar een SVG-bestand. |
 
 

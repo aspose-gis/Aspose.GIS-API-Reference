@@ -1,27 +1,27 @@
 ---
-title: LineString.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineString methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "LineString.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineString-methode. Geeft een bewerkbare kopie van deze geometrie terug"
 type: docs
 weight: 180
 url: /nl/net/aspose.gis.geometries/linestring/toeditable/
 ---
 ## LineString.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public LineString ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
 ### Zie ook
 
 * class [LineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../linestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

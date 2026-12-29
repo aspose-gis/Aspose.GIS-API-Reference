@@ -1,14 +1,14 @@
 ---
-title: Interface ICompoundCurve
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.ICompoundCurve koppel. Een kromme die een opeenvolging van aaneengesloten krommen vertegenwoordigt zodat aangrenzende krommen bij hun eindpunten worden samengevoegd.
+title: "Interface ICompoundCurve"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.ICompoundCurve interface. Een curve die een reeks aaneengesloten curven vertegenwoordigt zodat aangrenzende curven aan hun eindpunten zijn verbonden"
 type: docs
-weight: 970
+weight: 2750
 url: /nl/net/aspose.gis.geometries/icompoundcurve/
 ---
 ## ICompoundCurve interface
 
-Een kromme die een opeenvolging van aaneengesloten krommen vertegenwoordigt, zodat aangrenzende krommen bij hun eindpunten worden samengevoegd.
+Een curve die een reeks aaneengesloten curven weergeeft, waarbij aangrenzende curven bij hun eindpunten zijn verbonden.
 
 ```csharp
 public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompoundCurve>
@@ -18,19 +18,19 @@ public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompo
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Krijgt het aantal curven in de`ICompoundCurve` . |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Krijgt de[`ICurve`](../icurve/) op de opgegeven index. |
+| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Haalt het aantal curven op in de `ICompoundCurve`. |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Haalt de [`ICurve`](../icurve/) op op de opgegeven index. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Krijgt een bewerkbare kopie van deze geometrie. |
+| [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Haalt een bewerkbare kopie van deze geometrie op. |
 
 ### Zie ook
 
 * interface [ICurve](../icurve/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

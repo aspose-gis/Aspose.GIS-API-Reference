@@ -1,14 +1,14 @@
 ---
-title: MapInfoInterchangeDriver.OpenLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapInfoInterchangeDriver methode. Opent een laag om te lezen.
+title: "MapInfoInterchangeDriver.OpenLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapInfoInterchangeDriver methode. Opent een laag voor lezen"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/openlayer/
 ---
 ## OpenLayer(string, MapInfoInterchangeOptions) {#openlayer_5}
 
-Opent een laag om te lezen.
+Opent een laag voor lezen.
 
 ```csharp
 public VectorLayer OpenLayer(string path, MapInfoInterchangeOptions options)
@@ -16,26 +16,26 @@ public VectorLayer OpenLayer(string path, MapInfoInterchangeOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar het bestand. |
-| options | MapInfoInterchangeOptions | Bestuurderspecifieke opties. |
+| pad | String | Pad naar het bestand. |
+| opties | MapInfoInterchangeOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Zie ook
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* naamruimte [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Opent een laag om te lezen.
+Opent een laag voor lezen.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar het bestand. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar het bestand. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Zie ook
 
@@ -56,14 +56,14 @@ Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [MapInfoInterchangeDriver](../)
-* naamruimte [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, MapInfoInterchangeOptions) {#openlayer_2}
 
-Opent een laag om te lezen.
+Opent een laag voor lezen.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, MapInfoInterchangeOptions options)
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, MapInfoInterchangeOptions option
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar het bestand. |
-| options | MapInfoInterchangeOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar het bestand. |
+| opties | MapInfoInterchangeOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Zie ook
 
@@ -84,7 +84,7 @@ Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* naamruimte [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

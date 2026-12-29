@@ -1,14 +1,14 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: Aspose.GIS voor .NET API-referentie
-description: TopoJsonOptions eigendom. Specificeert het kwantiseringsnummer dat moet worden gebruikt om coördinaten en deltacoderingsbogen te kwantiseren in uitvoer TopoJSON.
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TopoJsonOptions eigenschap. Specificeert het kwantisatienummer dat moet worden gebruikt om coördinaten te kwantiseren en arcs te delta‑encoderen in de uitvoer‑TopoJSON"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-Specificeert het kwantiseringsnummer dat moet worden gebruikt om coördinaten en delta-coderingsbogen te kwantiseren in uitvoer TopoJSON.
+Specificeert het kwantisatienummer dat gebruikt wordt om coördinaten te kwantiseren en boogsegmenten delta‑gecodeerd in de uitvoer‑TopoJSON.
 
 ```csharp
 public int? QuantizationNumber { get; set; }
@@ -16,18 +16,18 @@ public int? QuantizationNumber { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Argument is minder dan twee. |
+| ArgumentOutOfRangeException | Argument is kleiner dan twee. |
 
-### Opmerkingen
+## Opmerkingen
 
-Dit is een schrijfoptie - het heeft geen invloed op het lezen. Deze optie sluit elkaar uit met[`Transform`](../transform/) - slechts een van deze twee opties kan dat niet zijn`null` . Als dit niet het geval is`null` - uitvoer TopoJSON-coördinaten worden gekwantiseerd en bogen zijn delta-gecodeerd met het gespecificeerde kwantiseringsnummer. Kwantiseringsgetal bepaalt het maximale aantal uitdrukbare waarden per dimensie in de resulterende gekwantiseerde coördinaten; meestal wordt een macht van tien gekozen. Standaard ingesteld op`null` .
+Dit is een schrijfoptie - het heeft geen invloed op het lezen. Deze optie is onderling exclusief met [`Transform`](../transform/) - slechts één van deze twee opties mag niet `null` zijn. Als dit niet `null` is - worden de uitvoer‑TopoJSON‑coördinaten gekwantiseerd en worden arcs delta‑gecodeerd met het opgegeven kwantisatienummer. Het kwantisatienummer bepaalt het maximale aantal uitdrukbare waarden per dimensie in de resulterende gekwantiseerde coördinaten; doorgaans wordt een macht van tien gekozen. Standaard is `null`.
 
 ### Zie ook
 
 * class [TopoJsonOptions](../)
-* naamruimte [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

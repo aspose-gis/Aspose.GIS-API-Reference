@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. GetAxis dat beschrijft dimensie.
+title: "SpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem methode. Haalt de as op die de dimensie beschrijft"
 type: docs
 weight: 200
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/
 ---
 ## SpatialReferenceSystem.GetAxis method
 
-Get[`Axis`](../../axis/) dat beschrijft dimensie.
+Haal [`Axis`](../../axis/) op die de dimensie beschrijft.
 
 ```csharp
 public abstract Axis GetAxis(int dimension)
@@ -16,23 +16,23 @@ public abstract Axis GetAxis(int dimension)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dimension | Int32 | Aantal dimensies. |
+| dimensie | Int32 | Aantal dimensies. |
 
-### Winstwaarde
+### Retourwaarde
 
-As die dimensie beschrijft.
+Axis die de dimensie beschrijft.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* is kleiner dan 0 of groter of gelijk aan[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensie* is kleiner dan 0 of groter dan of gelijk aan [`DimensionsCount`](../dimensionscount/) |
 
 ### Zie ook
 
 * class [Axis](../../axis/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

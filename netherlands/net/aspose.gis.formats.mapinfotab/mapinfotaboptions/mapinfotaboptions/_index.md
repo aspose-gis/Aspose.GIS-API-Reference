@@ -1,14 +1,14 @@
 ---
-title: MapInfoTabOptions.MapInfoTabOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapInfoTabOptions constructeur. Nieuwe instantie maken.
+title: "MapInfoTabOptions.MapInfoTabOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapInfoTabOptions-constructeur. Maak een nieuw exemplaar."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
 ---
 ## MapInfoTabOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public MapInfoTabOptions()
@@ -17,7 +17,7 @@ public MapInfoTabOptions()
 ### Zie ook
 
 * class [MapInfoTabOptions](../)
-* naamruimte [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

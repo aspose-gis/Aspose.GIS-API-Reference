@@ -1,14 +1,14 @@
 ---
-title: XyzTiles.XyzTiles
-second_title: Aspose.GIS voor .NET API-referentie
-description: XyzTiles constructeur. Maak een instantie vanXyzTiles .
+title: "XyzTiles.XyzTiles"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "XyzTiles constructor. Maak een instantie van XyzTiles"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.xyztile/xyztiles/xyztiles/
 ---
 ## XyzTiles constructor
 
-Maak een instantie van[`XyzTiles`](../) .
+Maak een instantie van [`XyzTiles`](../).
 
 ```csharp
 public XyzTiles(XyzConnection connection)
@@ -16,13 +16,13 @@ public XyzTiles(XyzConnection connection)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| connection | XyzConnection | Een verbinding met webopties. |
+| verbinding | XyzConnection | Een verbinding met webopties. |
 
 ### Zie ook
 
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTiles](../)
-* naamruimte [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

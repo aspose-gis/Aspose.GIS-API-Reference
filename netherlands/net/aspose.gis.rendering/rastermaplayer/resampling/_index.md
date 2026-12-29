@@ -1,7 +1,7 @@
 ---
-title: RasterMapLayer.Resampling
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterMapLayer eigendom. Specificeert warpopties van de laag op een kaart.
+title: "RasterMapLayer.Resampling"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterMapLayer-eigenschap. Specificeert warp-opties van de laag op een kaart"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.rendering/rastermaplayer/resampling/
@@ -18,7 +18,7 @@ public RasterMapResampling Resampling { get; set; }
 
 * class [RasterMapResampling](../../rastermapresampling/)
 * class [RasterMapLayer](../)
-* naamruimte [Aspose.Gis.Rendering](../../rastermaplayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

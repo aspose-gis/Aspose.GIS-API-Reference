@@ -1,9 +1,9 @@
 ---
-title: Class PrecisionModel
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.PrecisionModel klas. PrecisionModel specificeert een aantal significante cijfers in een coördinaat.
+title: "Klasse PrecisionModel"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.PrecisionModel klasse. PrecisionModel specificeert een aantal significante cijfers in een coördinaat"
 type: docs
-weight: 1310
+weight: 3700
 url: /nl/net/aspose.gis/precisionmodel/
 ---
 ## PrecisionModel class
@@ -18,32 +18,32 @@ public abstract class PrecisionModel : IEquatable<PrecisionModel>
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Exact](../../aspose.gis/precisionmodel/exact/) { get; } | Geeft een exact precisiemodel terug. Volgens het exacte precisiemodel zijn alle cijfers in een dubbele waarde significant. |
-| [IsExact](../../aspose.gis/precisionmodel/isexact/) { get; } | Krijgt een waarde die aangeeft of dit precisiemodel exact is. |
-| [IsRounding](../../aspose.gis/precisionmodel/isrounding/) { get; } | Krijgt een waarde die aangeeft of dit precisiemodel afrondt. |
-| abstract [SignificantDigits](../../aspose.gis/precisionmodel/significantdigits/) { get; } | Krijgt een aantal significante cijfers in een precisiemodel als het afrondt. |
+| static [Exact](../../aspose.gis/precisionmodel/exact/) { get; } | Retourneert een exact precisiemodel. Volgens het exacte precisiemodel zijn alle cijfers in een double-waarde significant. |
+| [IsExact](../../aspose.gis/precisionmodel/isexact/) { get; } | Haalt een waarde op die aangeeft of dit precisiemodel exact is. |
+| [IsRounding](../../aspose.gis/precisionmodel/isrounding/) { get; } | Haalt een waarde op die aangeeft of dit precisiemodel afrondend is. |
+| abstract [SignificantDigits](../../aspose.gis/precisionmodel/significantdigits/) { get; } | Haalt een aantal significante cijfers op in een precisiemodel als het afrondend is. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | Geeft als resultaat een afrondingsprecisiemodel. Volgens het afrondingsprecisiemodel is slechts een beperkt aantal cijfers significant. |
+| static [Rounding](../../aspose.gis/precisionmodel/rounding/)(int) | Retourneert een afrondend precisiemodel. Volgens het afrondende precisiemodel zijn slechts een beperkt aantal cijfers significant. |
 | override [Equals](../../aspose.gis/precisionmodel/equals/#equals_1)(object) | Geeft aan of het huidige object gelijk is aan een ander object van hetzelfde type. |
 | [Equals](../../aspose.gis/precisionmodel/equals/#equals)(PrecisionModel) | Geeft aan of het huidige object gelijk is aan een ander object van hetzelfde type. |
 | override [GetHashCode](../../aspose.gis/precisionmodel/gethashcode/)() | Dient als de standaard hash-functie. |
 | [operator ==](../../aspose.gis/precisionmodel/op_equality/) | Implementeert de operator ==. |
 | [operator !=](../../aspose.gis/precisionmodel/op_inequality/) | Implementeert de operator !=. |
 
-### Opmerkingen
+## Opmerkingen
 
-Er zijn twee soorten PrecisionModel:  Exact`PrecisionModel` (alle cijfers zijn significant); afgerond`PrecisionModel` (een aantal cijfers is significant). EEN`PrecisionModel` kan worden ingesteld[`VectorLayer`](../vectorlayer/) via[`DriverOptions`](../driveroptions/) om coördinaten af te ronden bij het schrijven of lezen van geometrieën.
+Er zijn twee typen PrecisionModel: Exacte `PrecisionModel` (alle cijfers zijn significant); afgeronde `PrecisionModel` (een aantal cijfers zijn significant). Een `PrecisionModel` kan worden ingesteld op [`VectorLayer`](../vectorlayer/) via [`DriverOptions`](../driveroptions/) om coördinaten af te ronden bij het schrijven of lezen van geometrieën.
 
 ### Zie ook
 
 * property [XYPrecisionModel](../driveroptions/xyprecisionmodel/)
 * property [ZPrecisionModel](../driveroptions/zprecisionmodel/)
 * property [MPrecisionModel](../driveroptions/mprecisionmodel/)
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

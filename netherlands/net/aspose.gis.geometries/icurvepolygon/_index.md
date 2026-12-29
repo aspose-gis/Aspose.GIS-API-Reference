@@ -1,14 +1,14 @@
 ---
-title: Interface ICurvePolygon
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.ICurvePolygon koppel. Een vlak oppervlak gedefinieerd door 1 buitengrens en 0 of meer binnengrenzen.
+title: "Interface ICurvePolygon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.ICurvePolygon interface. Een vlak oppervlak gedefinieerd door 1 buitenste grens en 0 of meer binnenste grenzen"
 type: docs
-weight: 990
+weight: 2770
 url: /nl/net/aspose.gis.geometries/icurvepolygon/
 ---
 ## ICurvePolygon interface
 
-Een vlak oppervlak, gedefinieerd door 1 buitengrens en 0 of meer binnengrenzen.
+Een vlak oppervlak, gedefinieerd door 1 buitenste rand en 0 of meer binnenste randen.
 
 ```csharp
 public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
@@ -18,19 +18,19 @@ public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/icurvepolygon/exteriorring/) { get; } | Krijgt de buitenste ring. |
-| [InteriorRingsCount](../../aspose.gis.geometries/icurvepolygon/interiorringscount/) { get; } | Krijgt het aantal binnenringen. |
+| [ExteriorRing](../../aspose.gis.geometries/icurvepolygon/exteriorring/) { get; } | Haalt de buitenste ring op. |
+| [InteriorRingsCount](../../aspose.gis.geometries/icurvepolygon/interiorringscount/) { get; } | Haalt het aantal binnenste ringen op. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/icurvepolygon/getinteriorring/)(int) | Krijgt de binnenring door zijn index. |
+| [GetInteriorRing](../../aspose.gis.geometries/icurvepolygon/getinteriorring/)(int) | Haalt de binnenste ring op op basis van zijn index. |
 
 ### Zie ook
 
 * interface [ISurface](../isurface/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

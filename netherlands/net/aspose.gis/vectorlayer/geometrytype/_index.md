@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer eigendom. Haalt het type geometrie voor de laag op.
+title: "VectorLayer.GeometryType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer eigenschap. Haalt het type van de geometrie voor de laag op."
 type: docs
 weight: 60
 url: /nl/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Haalt het type geometrie voor de laag op.
+Haalt het type van de geometrie voor de laag op.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het type geometrie.
+Het type van de geometrie.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | wordt gegenereerd als de laag alleen-schrijven wordt geopend. |
+| InvalidOperationException | wordt gegooid als de laag alleen-wegschrijven is geopend. |
 
 ### Zie ook
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

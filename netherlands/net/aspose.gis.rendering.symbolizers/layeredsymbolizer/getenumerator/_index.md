@@ -1,28 +1,28 @@
 ---
-title: LayeredSymbolizer.GetEnumerator
-second_title: Aspose.GIS voor .NET API-referentie
-description: LayeredSymbolizer methode. Retourneert een enumerator die de verzameling doorloopt.
+title: "LayeredSymbolizer.GetEnumerator"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LayeredSymbolizer methode. Retourneert een enumerator die door de collectie iterereert"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/
 ---
 ## LayeredSymbolizer.GetEnumerator method
 
-Retourneert een enumerator die de verzameling doorloopt.
+Retourneert een enumerator die door de collectie iterereert.
 
 ```csharp
 public IEnumerator<VectorSymbolizer> GetEnumerator()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een enumerator die kan worden gebruikt om door de verzameling te itereren.
+Een enumerator die kan worden gebruikt om door de collectie te itereren.
 
 ### Zie ook
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

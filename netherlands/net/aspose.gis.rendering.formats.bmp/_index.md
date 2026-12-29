@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Bmp
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Bmp naamruimte biedt klassen voor het werken met BMPindeling.
+title: "Aspose.Gis.Rendering.Formats.Bmp"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Bmp namespace biedt klassen voor het werken met BMP-formaat"
 type: docs
-weight: 300
+weight: 680
 url: /nl/net/aspose.gis.rendering.formats.bmp/
 ---
-`Aspose.Gis.Formats.Bmp` naamruimte biedt klassen voor het werken met BMP-indeling.
+`Aspose.Gis.Formats.Bmp` namespace biedt klassen voor het werken met BMP-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [BmpRenderer](./bmprenderer/) | EEN[`Renderer`](../aspose.gis.rendering/renderer/) dat geeft weer[`Map`](../aspose.gis.rendering/map/) in BMP-bestand. |
+| [BmpRenderer](./bmprenderer/) | Een [`Renderer`](../aspose.gis.rendering/renderer/) die een [`Map`](../aspose.gis.rendering/map/) rendert naar een BMP-bestand. |
 
 

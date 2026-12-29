@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.GeographicDatum
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeographicDatum constructeur. Maakt nieuwe instantie aan.
+title: "GeographicDatum.GeographicDatum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeographicDatum constructor. Maakt een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/geographicdatum/geographicdatum/
 ---
 ## GeographicDatum constructor
 
-Maakt nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public GeographicDatum(string name, Ellipsoid ellipsoid, 
@@ -17,16 +17,16 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van dit gegeven. |
-| ellipsoid | Ellipsoid | Ellipsoïde van dit gegeven. Kan niet nul zijn. |
-| toWgs84Parameters | BursaWolfParameters | Parameters, die kunnen worden gegeven aan bursa wolf-formule, om coördinaten in dit gegeven om te zetten in coördinaten in WGS84-datum. Als dit datum dicht bij WGS84 ligt en er geen transformatie nodig is, geef bursa wolf-parameters door met alle waarden ingesteld op 0. If null, ToWgs84 wordt ingesteld op[`IsNull`](../../bursawolfparameters/isnull/) parameters. |
-| identifier | Identifier | Identificatie van dit gegeven. |
+| naam | String | Naam van dit datum. |
+| ellipsoid | Ellipsoid | Ellipsoid van dit datum. Kan niet null zijn. |
+| toWgs84Parameters | BursaWolfParameters | Parameters die kunnen worden gegeven aan de bursa wolf-formule om coördinaten in dit datum te converteren naar coördinaten in WGS84 datum. Als dit datum dicht bij WGS84 ligt en er geen transformatie nodig is, geef bursa wolf-parameters door met alle waarden ingesteld op 0. Als null, zal ToWgs84 worden ingesteld op [`IsNull`](../../bursawolfparameters/isnull/) parameters. |
+| identificatie | Identificatie | Identifier van dit datum. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | ellipsoid is niets. |
+| ArgumentNullException | ellipsoid is null. |
 
 ### Zie ook
 
@@ -34,7 +34,7 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [Identifier](../../identifier/)
 * class [GeographicDatum](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

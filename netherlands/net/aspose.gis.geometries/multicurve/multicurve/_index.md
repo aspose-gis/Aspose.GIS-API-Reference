@@ -1,14 +1,14 @@
 ---
-title: MultiCurve.MultiCurve
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiCurve constructeur. Initialiseert een nieuw exemplaar van hetMultiCurve klasse.
+title: "MultiCurve.MultiCurve"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiCurve constructor. Initialiseert een nieuw exemplaar van de MultiCurve-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/multicurve/multicurve/
 ---
 ## MultiCurve constructor
 
-Initialiseert een nieuw exemplaar van het[`MultiCurve`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`MultiCurve`](../) klasse.
 
 ```csharp
 public MultiCurve()
@@ -17,7 +17,7 @@ public MultiCurve()
 ### Zie ook
 
 * class [MultiCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../multicurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

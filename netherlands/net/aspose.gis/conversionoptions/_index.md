@@ -1,37 +1,37 @@
 ---
-title: Class ConversionOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.ConversionOptions klas. Opties voor het converteren van gegevens tussen indelingen.
+title: "Klasse ConversionOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.ConversionOptions klasse. Opties voor het converteren van gegevens tussen formaten"
 type: docs
-weight: 50
+weight: 1400
 url: /nl/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
 
-Opties voor het converteren van gegevens tussen indelingen.
+Opties voor het converteren van gegevens tussen formaten.
 
 ```csharp
 public class ConversionOptions
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ConversionOptions](conversionoptions/)() | De standaard constructeur. |
+| [ConversionOptions](conversionoptions/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Een aangepaste converter voor attributen. Hiermee kunnen we bestemmingskenmerken hernoemen of uitsluiten. Zo niet`null` wordt het aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat het indien nodig wordt gewijzigd. |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Stuurprogrammaspecifieke opties voor de bestemmingslaag. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Ruimtelijk referentiesysteem om toe te wijzen aan bestemmingslaag. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Stuurprogrammaspecifieke opties voor de bronlaag. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Aangepaste converter voor attributen. Het stelt ons in staat om bestemmingsattributen te hernoemen of uit te sluiten. Als het niet `null` is, wordt het voor elk attribuut van de bronlaag aangeroepen en wordt verwacht dat het indien nodig wijzigt. |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Driver-specifieke opties voor de bestemmingslaag. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Spatial reference system toe te wijzen aan de bestemmingslaag. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Driver-specifieke opties voor de bronlaag. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

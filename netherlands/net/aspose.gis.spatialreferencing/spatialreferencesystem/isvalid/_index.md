@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsValid
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem eigendom. Zelfde alsValidate  maar geef geen foutbericht terug.
+title: "SpatialReferenceSystem.IsValid"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem‑eigenschap. Hetzelfde als Validate maar retourneert geen foutmelding."
 type: docs
 weight: 150
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/
 ---
 ## SpatialReferenceSystem.IsValid property
 
-Zelfde als[`Validate`](../validate/) , maar geef geen foutbericht terug.
+Hetzelfde als [`Validate`](../validate/), maar retourneert geen foutmelding.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als SRS geldig is,`false` anders.
+`true` als SRS geldig is, `false` anders.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

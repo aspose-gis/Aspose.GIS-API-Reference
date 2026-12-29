@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.op_Inequality
-second_title: Aspose.GIS voor .NET API-referentie
-description: PrecisionModel methode. Implementeert de operator .
+title: "PrecisionModel.op_Inequality"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PrecisionModel-methode. Implementeert de operator"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis/precisionmodel/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(PrecisionModel a, PrecisionModel b)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| a | PrecisionModel | De A-instantie. |
-| b | PrecisionModel | De B-instantie. |
+| a | PrecisionModel | De A‑instantie. |
+| b | PrecisionModel | De B‑instantie. |
 
-### Winstwaarde
+### Retourwaarde
 
 Het resultaat van de operator.
 
 ### Zie ook
 
 * class [PrecisionModel](../)
-* naamruimte [Aspose.Gis](../../precisionmodel/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

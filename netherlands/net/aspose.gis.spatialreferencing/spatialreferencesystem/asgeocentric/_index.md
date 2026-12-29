@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeocentric
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem eigendom. Retourneert deze SRS geconverteerd naarGeocentricSpatialReferenceSystem . GebruikType om erachter te komen of conversie mogelijk is.
+title: "SpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem eigenschap. Retourneert deze SRS geconverteerd naar GeocentricSpatialReferenceSystem. Gebruik Type om te bepalen of conversie mogelijk is"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/
 ---
 ## SpatialReferenceSystem.AsGeocentric property
 
-Retourneert deze SRS geconverteerd naar[`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/) . Gebruik[`Type`](../type/) om erachter te komen of conversie mogelijk is.
+Retourneert deze SRS geconverteerd naar [`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/). Gebruik [`Type`](../type/) om te bepalen of conversie mogelijk is.
 
 ```csharp
 public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
@@ -16,7 +16,7 @@ public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | Conversie is niet mogelijk. |
 
@@ -24,7 +24,7 @@ public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

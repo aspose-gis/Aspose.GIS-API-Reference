@@ -1,14 +1,14 @@
 ---
-title: EsriJsonOptions.EsriJsonOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: EsriJsonOptions constructeur. Nieuwe instantie maken.
+title: "EsriJsonOptions.EsriJsonOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "EsriJsonOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.esrijson/esrijsonoptions/esrijsonoptions/
 ---
 ## EsriJsonOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public EsriJsonOptions()
@@ -17,7 +17,7 @@ public EsriJsonOptions()
 ### Zie ook
 
 * class [EsriJsonOptions](../)
-* naamruimte [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

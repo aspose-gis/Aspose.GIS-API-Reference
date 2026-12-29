@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Creëert hieruit een transformatieRuimtelijk ReferentieSysteem naar een anderRuimtelijk ReferentieSysteem .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem-methode. Maakt een transformatie van dit SpatialReferenceSystem naar een ander SpatialReferenceSystem."
 type: docs
 weight: 180
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-Creëert hieruit een transformatie`Ruimtelijk ReferentieSysteem` naar een ander`Ruimtelijk ReferentieSysteem` .
+Maakt transformatie van dit `SpatialReferenceSystem` naar een ander `SpatialReferenceSystem`.
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
@@ -16,25 +16,25 @@ public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialRefere
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Een andere`Ruimtelijk ReferentieSysteem`. |
+| targetSrs | SpatialReferenceSystem | Een andere `SpatialReferenceSystem`. |
 
-### Winstwaarde
+### Retourwaarde
 
-Transformatie hiervan`Ruimtelijk ReferentieSysteem` naar een ander`Ruimtelijk ReferentieSysteem`.
+Transformatie van dit `SpatialReferenceSystem` naar een ander `SpatialReferenceSystem`.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| NotSupportedException | Transformatie tussen dit`Ruimtelijk ReferentieSysteem` en argument wordt niet ondersteund. Dit kan gebeuren omdat een van de projecties niet wordt ondersteund, of een van de systemen is[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) of [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | Transformatie kan niet worden gemaakt vanwege verkeerde parameters binnenin`Ruimtelijk ReferentieSysteem` . |
+| NotSupportedException | Transformatie tussen dit `SpatialReferenceSystem` en het argument wordt niet ondersteund. Dit kan gebeuren omdat een van de projecties niet wordt ondersteund, of een van de systemen [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) of [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) is. |
+| [TransformationException](../../transformationexception/) | Transformatie kon niet worden aangemaakt vanwege onjuiste parameters binnen `SpatialReferenceSystem`. |
 
 ### Zie ook
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ICurve.StartPoint
-second_title: Aspose.GIS voor .NET API-referentie
-description: ICurve eigendom. Retourneert een kopie van het beginpunt van de curve.
+title: "ICurve.StartPoint"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ICurve eigenschap. Retourneert een kopie van het startpunt van de curve"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geometries/icurve/startpoint/
 ---
 ## ICurve.StartPoint property
 
-Retourneert een kopie van het beginpunt van de curve.
+Retourneert een kopie van het startpunt van de curve.
 
 ```csharp
 public IPoint StartPoint { get; }
@@ -16,7 +16,7 @@ public IPoint StartPoint { get; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De geometrie is leeg. |
 
@@ -24,7 +24,7 @@ public IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../icurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

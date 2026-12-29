@@ -1,14 +1,14 @@
 ---
-title: VerticalDatum.VerticalDatum
-second_title: Aspose.GIS voor .NET API-referentie
-description: VerticalDatum constructeur. Nieuwe instantie maken.
+title: "VerticalDatum.VerticalDatum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VerticalDatum constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/verticaldatum/verticaldatum/
 ---
 ## VerticalDatum constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public VerticalDatum(string name, int datumType, Identifier identifier = null)
@@ -16,15 +16,15 @@ public VerticalDatum(string name, int datumType, Identifier identifier = null)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | naam van het gegeven. |
+| naam | String | naam van datum. |
 | datumType | Int32 | geheel getal, dat het type datum vertegenwoordigt. |
-| identifier | Identifier | identificatie van gegeven. |
+| identificatie | Identificatie | identificatie van datum. |
 
 ### Zie ook
 
 * class [Identifier](../../identifier/)
 * class [VerticalDatum](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

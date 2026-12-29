@@ -1,7 +1,7 @@
 ---
-title: AbstractPath.Delete
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Verwijdert een bestand waarnaar dit pad verwijst.
+title: "AbstractPath.Delete"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath‑methode. Verwijdert een bestand waar dit pad naar verwijst"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis/abstractpath/delete/
@@ -16,18 +16,18 @@ public abstract void Delete()
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | Het argument verwijst naar een map in plaats van een bestand. |
+| InvalidOperationException | Het argument wijst naar een map in plaats van een bestand. |
 
-### Opmerkingen
+## Opmerkingen
 
-Er wordt geen uitzondering gegenereerd als het bestand niet bestaat.
+Er wordt geen uitzondering gegooid als het bestand niet bestaat.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

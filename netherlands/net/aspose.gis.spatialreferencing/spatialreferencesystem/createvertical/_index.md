@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Creëer verticale SRS.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem methode. Maak een verticale SRS"
 type: docs
 weight: 390
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
 ---
 ## SpatialReferenceSystem.CreateVertical method
 
-Creëer verticale SRS.
+Maak een verticaal SRS aan.
 
 ```csharp
 public static VerticalSpatialReferenceSystem CreateVertical(string name, 
@@ -18,21 +18,21 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam SRS. Als`null` . |
-| verticalDatum | VerticalDatum | Datum te gebruiken in SRS. |
-| verticalUnit | Unit | Eenheid voor gebruik in SRS. Als`null` ,[`Meter`](../../unit/meter/) zal worden gebruikt. |
-| verticalAxis | Axis | As met "omhoog" of "omlaag" richting, te gebruiken in SRS. Als`null` , as met opwaartse richting wordt gebruikt. |
-| identifier | Identifier | Identifier, die zal worden toegevoegd aan SRS. Het toevoegen van een identifier heeft geen invloed op andere SRS-parameters. Het is aan u om te zorgen voor consistentie van identifier en SRS-parameters. |
+| naam | String | Naam van SRS. Indien `null`. |
+| verticalDatum | VerticalDatum | Datum die gebruikt wordt in SRS. |
+| verticalUnit | Unit | Eenheid die gebruikt wordt in SRS. Als `null`, wordt [`Meter`](../../unit/meter/) gebruikt. |
+| verticalAxis | As | As met de richting "up" of "down", die gebruikt wordt in SRS. Als `null`, wordt een as met omhoogrichting gebruikt. |
+| identificatie | Identificatie | Identifier die aan SRS wordt gekoppeld. Het koppelen van een Identifier wijzigt geen andere SRS‑parameters. Het is aan jou om de consistentie van de identifier en SRS‑parameters te waarborgen. |
 
-### Winstwaarde
+### Retourwaarde
 
 Nieuwe verticale SRS.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* richting is niet omhoog of omlaag. |
+| InvalidOperationException | *verticalAxis* richting is niet up of down. |
 | ArgumentNullException | Sommige vereiste parameters zijn null. |
 
 ### Zie ook
@@ -43,7 +43,7 @@ Nieuwe verticale SRS.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

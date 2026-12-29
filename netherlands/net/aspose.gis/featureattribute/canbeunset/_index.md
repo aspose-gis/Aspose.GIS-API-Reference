@@ -1,33 +1,33 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute eigendom. Hiermee wordt een waarde opgehaald of ingesteld die aangeeft of de waarde voor dit kenmerk kan worden weggelaten.
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute-eigenschap. Haalt een waarde op of stelt deze in die aangeeft of de waarde voor dit attribuut kan worden weggelaten"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis/featureattribute/canbeunset/
 ---
 ## FeatureAttribute.CanBeUnset property
 
-Hiermee wordt een waarde opgehaald of ingesteld die aangeeft of de waarde voor dit kenmerk kan worden weggelaten.
+Haalt op of stelt een waarde in die aangeeft of de waarde voor dit attribuut kan worden weggelaten.
 
 ```csharp
 public bool CanBeUnset { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` of deze instantie kan worden uitgeschakeld; anders,`false` .
+`true` als deze instantie kan worden teruggezet; anders `false`.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | Het attribuut is vergrendeld. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

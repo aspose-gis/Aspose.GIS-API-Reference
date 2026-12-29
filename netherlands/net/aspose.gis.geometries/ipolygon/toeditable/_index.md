@@ -1,20 +1,20 @@
 ---
-title: IPolygon.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: IPolygon methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "IPolygon.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IPolygon methode. Geeft een bewerkbare kopie van deze geometrie terug"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geometries/ipolygon/toeditable/
 ---
 ## IPolygon.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public Polygon ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
@@ -22,7 +22,7 @@ Een bewerkbare kopie van deze geometrie.
 
 * class [Polygon](../../polygon/)
 * interface [IPolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../ipolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

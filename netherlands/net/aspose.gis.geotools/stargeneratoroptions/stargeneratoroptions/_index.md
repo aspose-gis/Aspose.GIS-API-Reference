@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.StarGeneratorOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: StarGeneratorOptions constructeur. De standaard constructeur.
+title: "StarGeneratorOptions.StarGeneratorOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "StarGeneratorOptions-constructor. Maak een instantie met standaard initiële velden"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-De standaard constructeur.
+Maak een instantie met initiële velden standaard aan.
 
 ```csharp
 public StarGeneratorOptions()
@@ -17,7 +17,7 @@ public StarGeneratorOptions()
 ### Zie ook
 
 * class [StarGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

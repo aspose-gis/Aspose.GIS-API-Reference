@@ -1,37 +1,37 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering naamruimte biedt klassen voor het weergeven van kaarten.
+title: "Aspose.Gis.Rendering"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering namespace biedt klassen voor het renderen van kaarten"
 type: docs
-weight: 280
+weight: 660
 url: /nl/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Rendering` naamruimte biedt klassen voor het weergeven van kaarten.
+`Aspose.Gis.Rendering` namespace biedt klassen voor het renderen van kaarten.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [Map](./map/) | Map is een verzameling van lagen die over elkaar kunnen worden weergegeven via[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | A`Kaartlaag` is een basisklasse voor lagen binnen de[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | Een laag binnen[`Map`](../aspose.gis.rendering/map/) dat vertegenwoordigt een rasterlaag data. |
-| [RasterMapResampling](./rastermapresampling/) | Deze klasse beschrijft hoe een rasterlaag opnieuw moet worden bemonsterd bij het renderen van een kaart. |
+| [Map](./map/) | Kaart is een verzameling lagen die bovenop elkaar kunnen worden gerenderd via [`Renderer`](../aspose.gis.rendering/renderer/). |
+| [MapLayer](./maplayer/) | Een `MapLayer` is een basisklasse voor lagen binnen de [`Map`](../aspose.gis.rendering/map/). |
+| [RasterMapLayer](./rastermaplayer/) | Een laag binnen de [`Map`](../aspose.gis.rendering/map/) die rasterlaaggegevens vertegenwoordigt. |
+| [RasterMapResampling](./rastermapresampling/) | Deze klasse beschrijft hoe een rasterlaag moet worden geresampled bij het renderen van een kaart. |
 | [Renderer](./renderer/) | Een basisklasse voor renderers. |
 | [Renderers](./renderers/) | Renderers voor alle ondersteunde formaten. |
-| [VectorMapLayer](./vectormaplayer/) | Een laag binnen[`Map`](../aspose.gis.rendering/map/) dat vertegenwoordigt gegevens van een vectorlaag. |
-## Structuren
+| [VectorMapLayer](./vectormaplayer/) | Een laag binnen de [`Map`](../aspose.gis.rendering/map/) die vectorlaaggegevens vertegenwoordigt. |
+## Structures
 
 | Structuur | Beschrijving |
 | --- | --- |
 | [Measurement](./measurement/) | Een getal dat een rendermeting aangeeft. |
-## Opsomming
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
-| [CapStyle](./capstyle/) | Specificeert hoe lijnen aan hun uiteinden worden weergegeven. |
+| [CapStyle](./capstyle/) | Specificeert hoe lijnen aan hun uiteinden worden gerenderd. |
 | [FillStyle](./fillstyle/) | Specificeert een vulpatroon. |
-| [LineJoin](./linejoin/) | Bepaalt hoe lijnen worden weergegeven op snijpunten van lijnsegmenten. |
-| [StrokeStyle](./strokestyle/) | Specificeert een streekstijl. |
+| [LineJoin](./linejoin/) | Bepaalt hoe lijnen worden weergegeven op kruispunten van lijnsegmenten. |
+| [StrokeStyle](./strokestyle/) | Specificeert een lijnstijl. |
 | [Unit](./unit/) | Een meeteenheid. |
 
 

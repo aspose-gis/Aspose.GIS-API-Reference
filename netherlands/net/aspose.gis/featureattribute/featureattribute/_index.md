@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.FeatureAttribute
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute constructeur. Initialiseert een nieuw exemplaar van hetFeatureAttribute klasse.
+title: "FeatureAttribute.FeatureAttribute"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute-constructeur. Initialiseert een nieuw exemplaar van de FeatureAttribute-klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis/featureattribute/featureattribute/
 ---
 ## FeatureAttribute(string, AttributeDataType) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`FeatureAttribute`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`FeatureAttribute`](../)-klasse.
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType)
@@ -16,21 +16,21 @@ public FeatureAttribute(string name, AttributeDataType dataType)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | De naam van het attribuut. |
+| naam | String | De naam van het attribuut. |
 | dataType | AttributeDataType | Het gegevenstype van het attribuut. |
 
 ### Zie ook
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttribute(string, AttributeDataType, bool) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`FeatureAttribute`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`FeatureAttribute`](../)-klasse.
 
 ```csharp
 public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
@@ -38,21 +38,21 @@ public FeatureAttribute(string name, AttributeDataType dataType, bool canBeNull)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | De naam van het attribuut. |
+| naam | String | De naam van het attribuut. |
 | dataType | AttributeDataType | Het gegevenstype van het attribuut. |
-| canBeNull | Boolean | `true` als deze instantie null kan zijn; anders,`false`. |
+| canBeNull | Boolean | `true` als deze instantie null kan zijn; anders `false`. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 
 ### Zie ook
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

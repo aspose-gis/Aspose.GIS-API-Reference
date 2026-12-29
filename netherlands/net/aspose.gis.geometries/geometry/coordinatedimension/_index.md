@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry eigendom. Krijgt het aantal coördinaatdimensies hiervoorGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-eigenschap. Haalt het aantal coördinaatdimensies op voor deze Geometry"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-Krijgt het aantal coördinaatdimensies hiervoor[`Geometry`](../) .
+Haalt het aantal coördinaatdimensies op voor deze [`Geometry`](../).
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal coördinaatafmetingen.
+Het aantal coördinaatdimensies.
 
 ### Zie ook
 
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

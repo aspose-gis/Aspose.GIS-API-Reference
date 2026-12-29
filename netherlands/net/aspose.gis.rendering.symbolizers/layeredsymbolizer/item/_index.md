@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Aspose.GIS voor .NET API-referentie
-description: LayeredSymbolizer eigendom. Haalt de symbolizer op bij de opgegeven index.
+title: "LayeredSymbolizer.Item"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LayeredSymbolizer eigenschap. Haalt de symbolizer op op de opgegeven index"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
 ---
 ## LayeredSymbolizer indexer
 
-Haalt de symbolizer op bij de opgegeven index.
+Haalt de symbolizer op op de opgegeven index.
 
 ```csharp
 public VectorSymbolizer this[int index] { get; }
@@ -16,17 +16,17 @@ public VectorSymbolizer this[int index] { get; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| index | De op nul gebaseerde index van de symbolizer die moet worden opgehaald. |
+| index | De nulgebaseerde index van de op te halen symbolizer. |
 
-### Winstwaarde
+### Retourwaarde
 
-De symbolizer bij de opgegeven index.
+De symbolizer op de opgegeven index.
 
 ### Zie ook
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Intersects
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry methode. Bepaalt of deze geometrie een gespecificeerd bereik snijdt.
+title: "IGeometry.Intersects"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry method. Bepaalt of deze geometrie een opgegeven extent kruist"
 type: docs
 weight: 270
 url: /nl/net/aspose.gis.geometries/igeometry/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Bepaalt of deze geometrie een gespecificeerd bereik snijdt.
+Bepaalt of deze geometrie een opgegeven extent intersecteert.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,31 +16,31 @@ public bool Intersects(Extent extent)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| extent | Extent | De omvang. |
+| extent | Extent | De extent. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als deze geometrie de omvang doorsnijdt;`false` anders.
+`true` als deze geometrie het extent kruist; `false` anders.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
+| ArgumentNullException | Argument is `null`. |
 
 ### Zie ook
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Bepaalt of deze geometrie en een opgegeven geometrie elkaar snijden.
+Bepaalt of deze geometrie en een opgegeven geometrie intersecteren.
 
 ```csharp
 public bool Intersects(IGeometry other)
@@ -48,32 +48,34 @@ public bool Intersects(IGeometry other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie. |
+| andere | IGeometry | Een geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als deze geometrie een andere geometrie "ruimtelijk snijdt".`false` anders.
+`true` als deze geometrie "ruimtelijk snijdt" met een andere geometrie. `false` anders.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode is gelijk aan: Dit is de ontkenning van[`Disjoint`](../disjoint/) . Zien[`Disjoint`](../disjoint/) voor meer details.
+Deze methode is equivalent aan:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
+Dit is de negatie van [`Disjoint`](../disjoint/). Zie [`Disjoint`](../disjoint/) voor meer details.
+
 ### Zie ook
 
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

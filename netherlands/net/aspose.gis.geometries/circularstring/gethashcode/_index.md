@@ -1,7 +1,7 @@
 ---
-title: CircularString.GetHashCode
-second_title: Aspose.GIS voor .NET API-referentie
-description: CircularString methode. Dient als de standaard hashfunctie.
+title: "CircularString.GetHashCode"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CircularString methode. Dient als de standaard hash-functie"
 type: docs
 weight: 160
 url: /nl/net/aspose.gis.geometries/circularstring/gethashcode/
@@ -14,14 +14,14 @@ Dient als de standaard hash-functie.
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een hash-code voor het huidige object.
+Een hashcode voor het huidige object.
 
 ### Zie ook
 
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

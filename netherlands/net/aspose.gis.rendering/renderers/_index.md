@@ -1,9 +1,9 @@
 ---
-title: Class Renderers
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Renderers klas. Renderers voor alle ondersteunde formaten.
+title: "Klasse Renderers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Renderers klasse. Renderers voor alle ondersteunde formaten"
 type: docs
-weight: 1780
+weight: 4230
 url: /nl/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
@@ -18,14 +18,14 @@ public static class Renderers
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Een renderer die wordt weergegeven in het BMP-formaat. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Een renderer die wordt weergegeven in het JPEG-formaat. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Een renderer die wordt weergegeven in het PNG-formaat. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Een renderer die wordt weergegeven in het SVG-formaat. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Een renderer die rendert naar het BMP-formaat. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Een renderer die rendert naar het JPEG-formaat. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Een renderer die rendert naar het PNG-formaat. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Een renderer die rendert naar het SVG-formaat. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

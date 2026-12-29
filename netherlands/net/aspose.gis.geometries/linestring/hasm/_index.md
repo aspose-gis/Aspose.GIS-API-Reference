@@ -1,27 +1,27 @@
 ---
-title: LineString.HasM
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineString eigendom. Krijgt een waarde die aangeeft of deze instantie Mcoördinaat heeft.
+title: "LineString.HasM"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineString-eigenschap. Geeft een waarde terug die aangeeft of deze instantie een M-coördinaat heeft"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/linestring/hasm/
 ---
 ## LineString.HasM property
 
-Krijgt een waarde die aangeeft of deze instantie M-coördinaat heeft.
+Haalt een waarde op die aangeeft of deze instantie een M-coördinaat heeft.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie een M-coördinaat heeft; anders,`false` .
+`true` als deze instantie een M-coördinaat heeft; anders `false`.
 
 ### Zie ook
 
 * class [LineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../linestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

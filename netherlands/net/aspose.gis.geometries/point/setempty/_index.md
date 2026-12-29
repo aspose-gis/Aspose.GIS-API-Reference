@@ -1,14 +1,14 @@
 ---
-title: Point.SetEmpty
-second_title: Aspose.GIS voor .NET API-referentie
-description: Point methode. Maakt ditGeometry leeg.
+title: "Point.SetEmpty"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Point methode. Maakt deze geometrie leeg"
 type: docs
 weight: 140
 url: /nl/net/aspose.gis.geometries/point/setempty/
 ---
 ## Point.SetEmpty method
 
-Maakt dit[`Geometry`](../../geometry/) leeg.
+Maakt deze [`Geometry`](../../geometry/) leeg.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,33 +1,33 @@
 ---
-title: VectorLayer.Count
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer eigendom. Krijgt het aantal objecten in deze laag.
+title: "VectorLayer.Count"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer-eigenschap. Haalt het aantal features op in deze laag"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-Krijgt het aantal objecten in deze laag.
+Haalt het aantal objecten in deze laag op.
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal objecten in deze laag.
+Het aantal features in deze laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | wordt gegenereerd als de laag alleen-schrijven wordt geopend. |
+| InvalidOperationException | wordt gegooid als de laag alleen-wegschrijven is geopend. |
 
 ### Zie ook
 
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

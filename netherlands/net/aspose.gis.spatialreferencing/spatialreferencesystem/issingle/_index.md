@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsSingle
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem eigendom. Retourneert of deze SRS enkelvoudig is geen unie van twee SRS.
+title: "SpatialReferenceSystem.IsSingle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem eigenschap. Retourneert of deze SRS enkelvoudig is en geen unie van twee SRS."
 type: docs
 weight: 140
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/issingle/
 ---
 ## SpatialReferenceSystem.IsSingle property
 
-Retourneert of deze SRS enkelvoudig is (geen unie van twee SRS).
+Retourneert of dit SRS enkelvoudig is (geen vereniging van twee SRS).
 
 ```csharp
 public bool IsSingle { get; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
 In WKT is dit elk coördinatensysteem, behalve COMPD_CS.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

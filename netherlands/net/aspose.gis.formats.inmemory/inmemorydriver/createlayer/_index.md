@@ -1,14 +1,14 @@
 ---
-title: InMemoryDriver.CreateLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: InMemoryDriver methode. Maakt een laag en opent deze om nieuwe objecten toe te voegen.
+title: "InMemoryDriver.CreateLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "InMemoryDriver-methode. Maakt een laag aan en opent deze voor het toevoegen van nieuwe features"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
 ---
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Maakt een laag en opent deze om nieuwe objecten toe te voegen.
+Maakt een laag aan en opent deze voor het toevoegen van nieuwe objecten.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -17,17 +17,17 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar het bestand. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar het bestand. |
+| opties | DriverOptions | Driver-specifieke opties. |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De laag bestaat al. |
 
@@ -38,28 +38,80 @@ Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* naamruimte [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(FeaturesSequence) {#createlayer_5}
+
+Maakt een laag aan vanuit een reeks features en opent deze voor het toevoegen van nieuwe features.
+
+```csharp
+public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
+```
+
+| Parameter | Type | Beschrijving |
+| --- | --- | --- |
+| featuresSequence | FeaturesSequence | Features-reeks. |
+
+### Retourwaarde
+
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Zie ook
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [FeaturesSequence](../../../aspose.gis/featuressequence/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(SpatialReferenceSystem) {#createlayer_6}
+
+Maakt een laag aan en opent deze voor het toevoegen van nieuwe objecten.
+
+```csharp
+public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Parameter | Type | Beschrijving |
+| --- | --- | --- |
+| spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
+
+### Retourwaarde
+
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### Zie ook
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer() {#createlayer}
 
-Maakt een laag en opent deze om nieuwe objecten toe te voegen.
+Maakt een laag aan en opent deze voor het toevoegen van nieuwe objecten.
 
 ```csharp
 public VectorLayer CreateLayer()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Zie ook
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [InMemoryDriver](../)
-* naamruimte [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

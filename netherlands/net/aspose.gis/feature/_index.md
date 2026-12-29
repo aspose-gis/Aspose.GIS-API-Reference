@@ -1,14 +1,14 @@
 ---
-title: Class Feature
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Feature klas. Een geografisch kenmerk dat bestaat uit een geometrie en door de gebruiker gedefinieerde attributen.
+title: "Klasse Feature"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Feature klasse. Een geografisch kenmerk samengesteld uit een geometrie en door de gebruiker gedefinieerde attributen"
 type: docs
-weight: 130
+weight: 1620
 url: /nl/net/aspose.gis/feature/
 ---
 ## Feature class
 
-Een geografisch kenmerk dat bestaat uit een geometrie en door de gebruiker gedefinieerde attributen.
+Een geografisch object samengesteld uit een geometrie en door de gebruiker gedefinieerde attributen.
 
 ```csharp
 public class Feature
@@ -18,31 +18,31 @@ public class Feature
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Geometry](../../aspose.gis/feature/geometry/) { get; set; } | Haalt of stelt de geometrie van het object in. Kan niet`null` , gebruik[`Null`](../../aspose.gis.geometries/geometry/null/) om ontbrekende geometrie aan te geven. |
+| [Geometry](../../aspose.gis/feature/geometry/) { get; set; } | Haalt de geometrie van het kenmerk op of stelt deze in. Mag niet `null` zijn, gebruik [`Null`](../../aspose.gis.geometries/geometry/null/) om ontbrekende geometrie aan te geven. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CopyValues](../../aspose.gis/feature/copyvalues/)(Feature) | Kopieert waarden van attributen van een ander object. |
-| [GetValue](../../aspose.gis/feature/getvalue/#getvalue)(string) | Krijgt de waarde van een attribuut. |
-| [GetValue&lt;T&gt;](../../aspose.gis/feature/getvalue/#getvalue_1)(string) | Krijgt de waarde van een attribuut. |
-| [GetValueOrDefault](../../aspose.gis/feature/getvalueordefault/#getvalueordefault)(string, object) | Krijgt de waarde van een attribuut, of[`DefaultValue`](../featureattribute/defaultvalue/) als de waarde niet is ingesteld of`nul` . |
-| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_1)(string) | Krijgt de waarde van een attribuut, of[`DefaultValue`](../featureattribute/defaultvalue/) als de waarde niet is ingesteld of`nul` . |
-| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_2)(string, object) | Krijgt de waarde van een attribuut, of[`DefaultValue`](../featureattribute/defaultvalue/) als de waarde niet is ingesteld of`nul` . |
+| [CopyValues](../../aspose.gis/feature/copyvalues/)(Feature) | Kopieert waarden van attributen van een ander kenmerk. |
+| [GetValue](../../aspose.gis/feature/getvalue/#getvalue)(string) | Haalt de waarde van een attribuut op. |
+| [GetValue&lt;T&gt;](../../aspose.gis/feature/getvalue/#getvalue_1)(string) | Haalt de waarde van een attribuut op. |
+| [GetValueOrDefault](../../aspose.gis/feature/getvalueordefault/#getvalueordefault)(string, object) | Haalt de waarde van een attribuut op, of [`DefaultValue`](../featureattribute/defaultvalue/) als de waarde niet is ingesteld of `null` is. |
+| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_1)(string) | Haalt de waarde van een attribuut op, of [`DefaultValue`](../featureattribute/defaultvalue/) als de waarde niet is ingesteld of `null` is. |
+| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_2)(string, object) | Haalt de waarde van een attribuut op, of [`DefaultValue`](../featureattribute/defaultvalue/) als de waarde niet is ingesteld of `null` is. |
 | [GetValues](../../aspose.gis/feature/getvalues/)(object[], object) | Retourneert de waarden voor alle attributen in een array. |
-| [GetValuesDump](../../aspose.gis/feature/getvaluesdump/)(object) | Retourneert de waarden voor alle attributen in een array. Overweeg om te gebruiken[`GetValues`](./getvalues/) methode om extra geheugentoewijzing te vermijden. |
-| [GetValuesList&lt;T&gt;](../../aspose.gis/feature/getvalueslist/)(string, string) | Haalt de waarden van een attributenreeks op als een lijst. |
-| [IsValueNull](../../aspose.gis/feature/isvaluenull/)(string) | Bepaalt of het opgegeven kenmerk expliciet is ingesteld op`nul` waarde. |
-| [IsValueSet](../../aspose.gis/feature/isvalueset/)(string) | Controleert of de attribuutwaarde is ingesteld in deze feature. |
+| [GetValuesDump](../../aspose.gis/feature/getvaluesdump/)(object) | Retourneert de waarden voor alle attributen in een array. Overweeg om de [`GetValues`](./getvalues/) methode te gebruiken om extra geheugenallocatie te vermijden. |
+| [GetValuesList&lt;T&gt;](../../aspose.gis/feature/getvalueslist/)(string, string, int) | Haalt de waarden van een attribuutreeks op als een lijst. |
+| [IsValueNull](../../aspose.gis/feature/isvaluenull/)(string) | Bepaalt of het opgegeven attribuut expliciet is ingesteld op `null`. |
+| [IsValueSet](../../aspose.gis/feature/isvalueset/)(string) | Controleert of de attribuutwaarde is ingesteld in dit kenmerk. |
 | [SetValue&lt;T&gt;](../../aspose.gis/feature/setvalue/)(string, T) | Stelt een nieuwe waarde van een attribuut in. |
-| [SetValueNull](../../aspose.gis/feature/setvaluenull/)(string) | Stelt de waarde van het attribuut in op`nul` . |
-| [SetValues](../../aspose.gis/feature/setvalues/)(object[]) | Stelt nieuwe waarden in voor alle attributen. Overweeg ook om[`CopyValues`](./copyvalues/) methode om instellingswaarden in één oproep te stroomlijnen. |
-| [UnsetValue](../../aspose.gis/feature/unsetvalue/)(string) | Verwijdert de attribuutwaarde van dit object. |
+| [SetValueNull](../../aspose.gis/feature/setvaluenull/)(string) | Stelt de waarde van het attribuut in op `null`. |
+| [SetValues](../../aspose.gis/feature/setvalues/)(object[]) | Stelt nieuwe waarden in voor alle attributen. Overweeg ook om de [`CopyValues`](./copyvalues/) methode te gebruiken om het instellen van waarden in één oproep te stroomlijnen. |
+| [UnsetValue](../../aspose.gis/feature/unsetvalue/)(string) | Verwijdert de attribuutwaarde uit dit kenmerk. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

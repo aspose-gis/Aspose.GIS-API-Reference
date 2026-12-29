@@ -1,14 +1,14 @@
 ---
-title: PolygonGeneratorOptions.Place
-second_title: Aspose.GIS voor .NET API-referentie
-description: PolygonGeneratorOptions eigendom. Modus plaatsen in gegenereerde cellen.
+title: "PolygonGeneratorOptions.Place"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PolygonGeneratorOptions eigenschap. Plaatsingsmodus in gegenereerde cellen"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geotools/polygongeneratoroptions/place/
 ---
 ## PolygonGeneratorOptions.Place property
 
-Modus plaatsen in gegenereerde cellen.
+Plaatsingsmodus in gegenereerde cellen.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PolygonGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

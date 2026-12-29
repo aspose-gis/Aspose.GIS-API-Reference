@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.RasterMapLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterMapLayer constructeur. Maakt nieuwe instantie aan.
+title: "RasterMapLayer.RasterMapLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterMapLayer-constructor. Maakt een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering/rastermaplayer/rastermaplayer/
 ---
 ## RasterMapLayer constructor
 
-Maakt nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
@@ -16,22 +16,22 @@ public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool 
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| layer | RasterLayer | Rasterlaag. |
-| colorizer | RasterColorizer | Symbolizer om te gebruiken om laag weer te geven. Als`null`, wordt de standaardkleurmaker gebruikt. |
-| keepOpen | Boolean | `true` om de laag open te laten na de[`VectorMapLayer`](../../vectormaplayer/) object is verwijderd; anders,`false` . |
+| laag | RasterLayer | Rasterlaag. |
+| colorizer | RasterColorizer | Symbolizer om te gebruiken bij het renderen van de laag. Als `null`, wordt de standaardkleurmaker gebruikt. |
+| keepOpen | Boolean | `true` om de laag open te laten nadat het [`VectorMapLayer`](../../vectormaplayer/) object is vrijgegeven; anders `false`. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Laag is`null`. |
+| ArgumentNullException | Laag is `null`. |
 
 ### Zie ook
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* naamruimte [Aspose.Gis.Rendering](../../rastermaplayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

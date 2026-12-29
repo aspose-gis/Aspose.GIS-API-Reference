@@ -1,14 +1,14 @@
 ---
-title: Drivers.Gml
-second_title: Aspose.GIS voor .NET API-referentie
-description: Drivers eigendom. Een stuurprogramma voor het GMLformaat.
+title: "Drivers.Gml"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Drivers eigenschap. Een driver voor het GML-formaat"
 type: docs
-weight: 80
+weight: 100
 url: /nl/net/aspose.gis/drivers/gml/
 ---
 ## Drivers.Gml property
 
-Een stuurprogramma voor het GML-formaat.
+Een driver voor het GML-formaat.
 
 ```csharp
 public static GmlDriver Gml { get; }
@@ -18,7 +18,7 @@ public static GmlDriver Gml { get; }
 
 * class [GmlDriver](../../../aspose.gis.formats.gml/gmldriver/)
 * class [Drivers](../)
-* naamruimte [Aspose.Gis](../../drivers/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

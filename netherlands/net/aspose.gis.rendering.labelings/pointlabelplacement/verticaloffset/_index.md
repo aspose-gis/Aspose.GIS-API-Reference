@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.VerticalOffset
-second_title: Aspose.GIS voor .NET API-referentie
-description: PointLabelPlacement eigendom. Specificeert de verticale offset vanaf een puntlocatie naar het ankerpunt van het label.
+title: "PointLabelPlacement.VerticalOffset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PointLabelPlacement eigenschap. Bepaalt de verticale offset van een puntlocatie naar het ankerpunt van het label"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/
 ---
 ## PointLabelPlacement.VerticalOffset property
 
-Specificeert de verticale offset vanaf een puntlocatie naar het ankerpunt van het label.
+Specificeert de verticale offset van een puntlocatie naar het ankerpunt van het label.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

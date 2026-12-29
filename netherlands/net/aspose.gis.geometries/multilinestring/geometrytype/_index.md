@@ -1,28 +1,28 @@
 ---
-title: MultiLineString.GeometryType
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiLineString eigendom. Haalt het type geometrie op.
+title: "MultiLineString.GeometryType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiLineString-eigenschap. Haalt het type van de geometrie op"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/multilinestring/geometrytype/
 ---
 ## MultiLineString.GeometryType property
 
-Haalt het type geometrie op.
+Haalt het type van de geometrie op.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het type geometrie.
+Het type van de geometrie.
 
 ### Zie ook
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiLineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../multilinestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

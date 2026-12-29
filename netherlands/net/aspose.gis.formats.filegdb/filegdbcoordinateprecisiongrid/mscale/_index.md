@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MScale
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileGdbCoordinatePrecisionGrid eigendom. Haalt of stelt de schaal van Mcoördinaat in. Indien ingesteld opnull de standaard wordt gebruikt.
+title: "FileGdbCoordinatePrecisionGrid.MScale"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileGdbCoordinatePrecisionGrid eigenschap. Haalt de schaal van de M-coördinaat op of stelt deze in. Als deze op null wordt gezet, wordt de standaardwaarde gebruikt"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-Haalt of stelt de schaal van M-coördinaat in. Indien ingesteld op`null` de standaard wordt gebruikt.
+Geeft de schaal van de M‑coördinaat terug of stelt deze in. Als deze op `null` wordt gezet, wordt de standaardwaarde gebruikt.
 
 ```csharp
 public double? MScale { get; set; }
@@ -16,18 +16,18 @@ public double? MScale { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Argument is niet positief. |
 
-### Opmerkingen
+## Opmerkingen
 
-Standaardwaarde is`MSchaal = 1 / MTolerantie * 10` .
+Standaardwaarde is `MScale = 1 / MTolerance * 10`.
 
 ### Zie ook
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

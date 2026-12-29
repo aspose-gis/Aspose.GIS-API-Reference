@@ -1,14 +1,14 @@
 ---
-title: Extent.Grow
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent methode. Groeit zo dus het bevat het argument.
+title: "Extent.Grow"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-methode. Vergroot dit extent zodat het het argument omvat."
 type: docs
 weight: 160
 url: /nl/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Groeit zo, dus het bevat het argument.
+Vergroot deze extent zodat het argument wordt opgenomen.
 
 ```csharp
 public void Grow(Extent extent)
@@ -16,30 +16,30 @@ public void Grow(Extent extent)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| extent | Extent | Andere mate. |
+| extent | Extent | Andere extent. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van deze omvang en het argument zijn beide niet`null` en niet gelijk aan elkaar. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van dit extent en het argument zijn beide niet `null` en niet gelijk aan elkaar. |
 
-### Opmerkingen
+## Opmerkingen
 
-Als[`SpatialReferenceSystem`](../spatialreferencesystem/) van deze SRS is`null` dan wordt het bijgewerkt met SRS van het argument.
+Als [`SpatialReferenceSystem`](../spatialreferencesystem/) van deze SRS `null` is, wordt deze bijgewerkt met de SRS van het argument.
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Groeit zo ver zodat het het gespecificeerde punt bevat.
+Vergroot deze extent zodat het opgegeven punt wordt opgenomen.
 
 ```csharp
 public void Grow(double x, double y)
@@ -53,7 +53,7 @@ public void Grow(double x, double y)
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

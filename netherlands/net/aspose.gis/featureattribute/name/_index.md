@@ -1,34 +1,34 @@
 ---
-title: FeatureAttribute.Name
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute eigendom. Krijgt de naam van het attribuut.
+title: "FeatureAttribute.Name"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute-eigenschap. Haalt de naam van het attribuut op"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis/featureattribute/name/
 ---
 ## FeatureAttribute.Name property
 
-Krijgt de naam van het attribuut.
+Haalt de naam van het attribuut op.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
 De naam van het attribuut.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 | InvalidOperationException | Het attribuut is vergrendeld. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

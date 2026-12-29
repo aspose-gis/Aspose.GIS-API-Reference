@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Height
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterImageMarker eigendom. Specificeert de hoogte van de markering.
+title: "RasterImageMarker.Height"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterImageMarker eigenschap. Specificeert de hoogte van de marker."
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
 ---
 ## RasterImageMarker.Height property
 
-Specificeert de hoogte van de markering.
+Specificeert de hoogte van de marker.
 
 ```csharp
 public Measurement Height { get; set; }
@@ -16,7 +16,7 @@ public Measurement Height { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Waarde is kleiner dan nul. |
 
@@ -24,7 +24,7 @@ public Measurement Height { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

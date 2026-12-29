@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.IsEmpty
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection eigendom. Krijgt een waarde die aangeeft of deze instantie leeg is.
+title: "GeometryCollection.IsEmpty"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection-eigenschap. Geeft een waarde terug die aangeeft of deze instantie leeg is"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.geometries/geometrycollection/isempty/
 ---
 ## GeometryCollection.IsEmpty property
 
-Krijgt een waarde die aangeeft of deze instantie leeg is.
+Haalt een waarde op die aangeeft of deze instantie leeg is.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie leeg is; anders,`false` .
+`true` als deze instantie leeg is; anders `false`.
 
 ### Zie ook
 
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

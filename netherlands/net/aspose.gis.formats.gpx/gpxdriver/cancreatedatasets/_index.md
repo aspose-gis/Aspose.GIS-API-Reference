@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanCreateDatasets
-second_title: Aspose.GIS voor .NET API-referentie
-description: GpxDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma gegevenssets kan maken.
+title: "GpxDriver.CanCreateDatasets"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GpxDriver-eigenschap. Haalt een waarde op die aangeeft of deze driver datasets kan maken"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.gpx/gpxdriver/cancreatedatasets/
 ---
 ## GpxDriver.CanCreateDatasets property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma gegevenssets kan maken.
+Haalt een waarde op die aangeeft of deze driver datasets kan maken.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma gegevenssets kan maken; anders,`false` .
+`true`, als deze driver datasets kan maken; anders `false`.
 
 ### Zie ook
 
 * class [GpxDriver](../)
-* naamruimte [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

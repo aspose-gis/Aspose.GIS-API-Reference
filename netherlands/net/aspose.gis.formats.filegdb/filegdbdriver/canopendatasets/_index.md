@@ -1,27 +1,27 @@
 ---
-title: FileGdbDriver.CanOpenDatasets
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileGdbDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma datasets kan openen.
+title: "FileGdbDriver.CanOpenDatasets"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileGdbDriver eigenschap. Geeft een waarde terug die aangeeft of deze driver datasets kan openen"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.formats.filegdb/filegdbdriver/canopendatasets/
 ---
 ## FileGdbDriver.CanOpenDatasets property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma datasets kan openen.
+Haalt een waarde op die aangeeft of deze driver datasets kan openen.
 
 ```csharp
 public override bool CanOpenDatasets { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als deze driver datasets kan openen; anders,`false` .
+`true` als deze driver datasets kan openen; anders `false`.
 
 ### Zie ook
 
 * class [FileGdbDriver](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

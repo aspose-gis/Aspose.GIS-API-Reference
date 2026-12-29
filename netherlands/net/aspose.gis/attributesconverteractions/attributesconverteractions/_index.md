@@ -1,14 +1,14 @@
 ---
-title: AttributesConverterActions.AttributesConverterActions
-second_title: Aspose.GIS voor .NET API-referentie
-description: AttributesConverterActions constructeur. De standaard constructeur.
+title: "AttributesConverterActions.AttributesConverterActions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AttributesConverterActions-constructor. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis/attributesconverteractions/attributesconverteractions/
 ---
 ## AttributesConverterActions constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public AttributesConverterActions()
@@ -17,7 +17,7 @@ public AttributesConverterActions()
 ### Zie ook
 
 * class [AttributesConverterActions](../)
-* naamruimte [Aspose.Gis](../../attributesconverteractions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

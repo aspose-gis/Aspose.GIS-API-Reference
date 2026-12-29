@@ -1,14 +1,14 @@
 ---
-title: NullColorizer.Instance
-second_title: Aspose.GIS voor .NET API-referentie
-description: NullColorizer eigendom. Krijgt een instantie vanNullColorizer .
+title: "NullColorizer.Instance"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "NullColorizer eigenschap. Haalt een instantie van NullColorizer op"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-Krijgt een instantie van`NullColorizer` .
+Haalt een instantie van `NullColorizer` op.
 
 ```csharp
 public static NullColorizer Instance { get; }
@@ -17,7 +17,7 @@ public static NullColorizer Instance { get; }
 ### Zie ook
 
 * class [NullColorizer](../)
-* naamruimte [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

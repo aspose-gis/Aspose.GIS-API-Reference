@@ -1,14 +1,14 @@
 ---
-title: Enum PointFormats
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.PointFormats opsomming. PointFormats worden gebruikt om coördinaten in tekst om te zetten.
+title: "Enum PointFormats"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.PointFormats enum. PointFormats worden gebruikt om coördinaten in tekst te converteren"
 type: docs
-weight: 1300
+weight: 3690
 url: /nl/net/aspose.gis/pointformats/
 ---
 ## PointFormats enumeration
 
-`PointFormats` worden gebruikt om coördinaten in tekst om te zetten.
+`PointFormats` worden gebruikt om coördinaten in tekst te converteren.
 
 ```csharp
 public enum PointFormats
@@ -18,16 +18,20 @@ public enum PointFormats
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| DecimalDegrees | `0` | Decimale Graden (DD) formaat. |
-| DegreeMinutesSeconds | `1` | Graad Minuten Seconden (DMS) formaat. |
-| DegreeDecimalMinutes | `2` | Degree Decimal Minutes (DDM) formaat. |
-| GeoRef | `3` | Wereld geografisch referentiesysteem. |
-| Mgrs | `4` | Militair rasterreferentiesysteem met WGS 84-datum. |
-| Usng | `5` | United States National Grid met WGS 84 datum. |
+| DecimalDegrees | `0` | Decimale graden (DD) formaat. |
+| DegreeMinutesSeconds | `1` | Graden Minuten Seconden (DMS) formaat. |
+| DegreeDecimalMinutes | `2` | Graden Decimale Minuten (DDM) formaat. |
+| GeoRef | `3` | Wereldwijd Geografisch Referentiesysteem. |
+| Mgrs | `4` | Militair Raster Referentiesysteem met WGS 84 datum. |
+| Usng | `5` | Nationaal Raster van de Verenigde Staten met WGS 84 datum. |
+| Gars | `6` | Globaal Gebied Referentiesysteem |
+| PlusCode | `7` | De Open Location Code (OLC) of Plus Code |
+| Maidenhead | `8` | Het Maidenhead Locator System (ook bekend als QTH Locator en IARU Locator) |
+| Utm | `9` | Universele Transversale Mercator |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

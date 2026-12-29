@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: Aspose.GIS voor .NET API-referentie
-description: TopoJsonTransform constructeur. Maak een nieuwe instantie vanTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TopoJsonTransform constructor. Maak een nieuw exemplaar van TopoJsonTransform"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-Maak een nieuwe instantie van[`TopoJsonTransform`](../) .
+Maak een nieuw exemplaar van [`TopoJsonTransform`](../).
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
@@ -16,21 +16,21 @@ public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, do
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| xTranslate | Double | Vertalen om toe te passen op X-coördinaat. |
-| yTranslate | Double | Vertalen om toe te passen op Y-coördinaat. |
-| xScale | Double | Schaal om toe te passen op X-coördinaat. |
-| yScale | Double | Schaal om toe te passen op Y-coördinaat. |
+| xTranslate | Double | Translatie toe te passen op de X-coördinaat. |
+| yTranslate | Double | Translatie toe te passen op de Y-coördinaat. |
+| xScale | Double | Schaal toe te passen op de X-coördinaat. |
+| yScale | Double | Schaal toe te passen op de Y-coördinaat. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentException | Een van de schalen is gelijk aan 0. |
 
 ### Zie ook
 
 * class [TopoJsonTransform](../)
-* naamruimte [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

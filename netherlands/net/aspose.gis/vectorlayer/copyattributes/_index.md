@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer methode. Kopieert attributen van andereVectorLayer naar deze.
+title: "VectorLayer.CopyAttributes"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer methode. Kopieert attributen van een andere VectorLayer naar deze"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-Kopieert attributen van andere[`VectorLayer`](../) naar deze.
+Kopieert attributen van een andere [`VectorLayer`](../) naar deze.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
@@ -16,26 +16,26 @@ public void CopyAttributes(FeaturesSequence featuresSequence)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | De reeks kenmerken waarvan attributen moeten worden gekopieerd. |
+| featuresSequence | FeaturesSequence | De features-reeks om attributen van te kopiëren. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De invoerlaag is`null`. |
+| ArgumentNullException | De invoerlaag is `null`. |
 
 ### Zie ook
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-Kopieert attributen van andere[`VectorLayer`](../) naar deze.
+Kopieert attributen van een andere [`VectorLayer`](../) naar deze.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
@@ -43,21 +43,21 @@ public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConvert
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | De reeks kenmerken waarvan attributen moeten worden gekopieerd. |
-| converter | IAttributesConverter | Een voorbeeld van maatwerk[`IAttributesConverter`](../../iattributesconverter/) dat zal de attributen een voor een verwerken. |
+| featuresSequence | FeaturesSequence | De features-reeks om attributen van te kopiëren. |
+| converter | IAttributesConverter | Een instantie van een aangepaste [`IAttributesConverter`](../../iattributesconverter/) die de attributen één voor één zal verwerken. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De invoerlaag is`null`. |
+| ArgumentNullException | De invoerlaag is `null`. |
 
 ### Zie ook
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

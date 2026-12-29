@@ -1,31 +1,31 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Aspose.GIS voor .NET API-referentie
-description: LinearRing methode. Bepaalt of de ring rechtsom is opgewonden.
+title: "LinearRing.IsClockwise"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LinearRing methode. Bepaalt of de ring een klokwijzer winding heeft"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Bepaalt of de ring rechtsom is opgewonden.
+Bepaalt of de ring een klokwijzer winding heeft.
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-`true` indien met de klok mee; anders`false`.
+`true` als klokwijzer; anders `false`.
 
-### Opmerkingen
+## Opmerkingen
 
-Als de lineaire ring niet geldig is (hij snijdt bijvoorbeeld zichzelf), dan is het resultaat van de functie ongedefinieerd.
+Als de lineaire ring niet geldig is (bijvoorbeeld omdat hij zichzelf kruist), dan is het resultaat van de functie ongedefinieerd.
 
 ### Zie ook
 
 * class [LinearRing](../)
-* naamruimte [Aspose.Gis.Geometries](../../linearring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.FillStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleFill eigendom. Specificeert de vulstijl.
+title: "SimpleFill.FillStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleFill eigenschap. Specificeert de opvulstijl"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering.symbolizers/simplefill/fillstyle/
@@ -18,7 +18,7 @@ public FillStyle FillStyle { get; set; }
 
 * enum [FillStyle](../../../aspose.gis.rendering/fillstyle/)
 * class [SimpleFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

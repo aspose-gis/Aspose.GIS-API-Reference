@@ -1,14 +1,14 @@
 ---
-title: KmlBalloonStyle.TextColor
-second_title: Aspose.GIS voor .NET API-referentie
-description: KmlBalloonStyle eigendom. Specificeert de voorgrondkleur van de tekst. Standaardwaarde isBlack .
+title: "KmlBalloonStyle.TextColor"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "KmlBalloonStyle eigenschap. Specificeert de voorgrondkleur van de tekst. Standaardwaarde is Zwart"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/
 ---
 ## KmlBalloonStyle.TextColor property
 
-Specificeert de voorgrondkleur van de tekst. Standaardwaarde isBlack .
+Specificeert de voorgrondkleur van de tekst. Standaardwaarde is Black.
 
 ```csharp
 public Color TextColor { get; set; }
@@ -17,7 +17,7 @@ public Color TextColor { get; set; }
 ### Zie ook
 
 * class [KmlBalloonStyle](../)
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

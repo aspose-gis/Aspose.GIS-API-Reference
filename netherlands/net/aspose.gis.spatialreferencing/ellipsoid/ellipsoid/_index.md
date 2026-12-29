@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.Ellipsoid
-second_title: Aspose.GIS voor .NET API-referentie
-description: Ellipsoid constructeur. Creëert nieuwe ellipsoïde.
+title: "Ellipsoid.Ellipsoid"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Ellipsoid-constructor. Maakt een nieuwe Ellipsoid aan"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/ellipsoid/ellipsoid/
 ---
 ## Ellipsoid constructor
 
-Creëert nieuwe ellipsoïde.
+Maakt een nieuwe Ellipsoid aan.
 
 ```csharp
 public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening, 
@@ -17,16 +17,16 @@ public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van de ellipsoïde. |
-| semiMajorAxis | Double | Halve hoofdas van ellipsoïde. |
-| inverseFlattening | Double | Inverse afvlakking van ellipsoïde. Moet 0 zijn om een sferoïde te maken. |
-| identifier | Identifier | Identificatie van de ellipsoïde. |
+| naam | String | Naam van de ellipsoïde. |
+| semiMajorAxis | Double | Halve grote as van de ellipsoïde. |
+| inverseFlattening | Double | Inverse flattening van de ellipsoïde. Moet 0 zijn om een sferoïde te creëren. |
+| identificatie | Identificatie | Identificatie van de ellipsoïde. |
 
 ### Zie ook
 
 * class [Identifier](../../identifier/)
 * class [Ellipsoid](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

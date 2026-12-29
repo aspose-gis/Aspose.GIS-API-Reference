@@ -1,33 +1,33 @@
 ---
-title: IGeometryCollection.ReplacePolygonsByLines
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometryCollection methode. Krijgt polygonen weergegeven als lijnen van deze geometrie.
+title: "IGeometryCollection.ReplacePolygonsByLines"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometryCollection-methode. Geeft polygonen terug die als lijnen van deze geometrie worden weergegeven."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/
 ---
 ## IGeometryCollection.ReplacePolygonsByLines method
 
-Krijgt polygonen weergegeven als lijnen van deze geometrie.
+Haalt polygonen op die als lijnen van deze geometrie worden weergegeven.
 
 ```csharp
 public IGeometryCollection ReplacePolygonsByLines()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie die geen polygoongeometrieën heeft. De volgende transformaties worden toegepast: Polygon s zijn linearized (getransformeerd inLineStringS)MultiPolygon s worden samengevoegdMultiLineStringS
+Een geometrie die geen polygongeometrieën bevat. De volgende transformaties worden toegepast: Polygonen worden gelineariseerd (omgezet in LineStrings). MultiPolygonen worden samengevoegd tot MultiLineStrings.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
 ### Zie ook
 
 * interface [IGeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

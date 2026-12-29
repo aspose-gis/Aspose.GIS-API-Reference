@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnX
-second_title: Aspose.GIS voor .NET API-referentie
-description: CsvOptions eigendom. Haalt of stelt een kolomnaam in die Xcoördinaatwaarde bevat. Standaard isnull .
+title: "CsvOptions.ColumnX"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CsvOptions eigenschap. Haalt op of stelt een naam van kolom in die X-coördinaatwaarde bevat. Standaard is null"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.formats.csv/csvoptions/columnx/
 ---
 ## CsvOptions.ColumnX property
 
-Haalt of stelt een kolomnaam in die X-coördinaatwaarde bevat. Standaard is`null` .
+Haalt of stelt een kolomnaam in die een X-coördinaatwaarde bevat. Standaard is `null`.
 
 ```csharp
 public string ColumnX { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Als kolomwaarde is`null` of`empty string` er wordt geen puntgeometrie gemaakt.
+Als kolomwaarde `null` of `empty string` is, wordt er geen Point-geometrie gemaakt.
 
 ### Zie ook
 
 * class [CsvOptions](../)
-* naamruimte [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

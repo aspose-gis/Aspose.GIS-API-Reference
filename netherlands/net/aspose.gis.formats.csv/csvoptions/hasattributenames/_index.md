@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.HasAttributeNames
-second_title: Aspose.GIS voor .NET API-referentie
-description: CsvOptions eigendom. Bepaalt of er een veldnamenrij met attribuutnamen bestaat. Standaard istrue .
+title: "CsvOptions.HasAttributeNames"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CsvOptions eigenschap. Bepaalt of een koprij met attribuutnamen bestaat. Standaard is true"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.formats.csv/csvoptions/hasattributenames/
 ---
 ## CsvOptions.HasAttributeNames property
 
-Bepaalt of er een veldnamenrij met attribuutnamen bestaat. Standaard is`true` .
+Bepaalt of er een koprij met attribuutnamen bestaat. Standaard is `true`.
 
 ```csharp
 public bool HasAttributeNames { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-In het geval van`true` A[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) krijgt een naam volgens de koprij. Anders krijgt het een naam als:`veld_1, veld_2, enz.`
+In het geval van `true` zal een [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) worden genoemd volgens de koprij. Anders zal deze worden genoemd als: `field_1, field_2, etc.`
 
 ### Zie ook
 
 * class [CsvOptions](../)
-* naamruimte [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

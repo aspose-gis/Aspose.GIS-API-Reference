@@ -1,14 +1,14 @@
 ---
-title: Interface IFeatureStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.IFeatureStyle koppel. De interfacehoofdklasse van de functiestijlhiërarchie.
+title: "Interface IFeatureStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.IFeatureStyle interface. De interface‑basisklasse van de hiërarchie van feature‑stijlen"
 type: docs
-weight: 1260
+weight: 3040
 url: /nl/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-De interface-hoofdklasse van de functiestijlhiërarchie.
+De interface‑basisklasse van de hiërarchie van feature‑stijlen.
 
 ```csharp
 public interface IFeatureStyle
@@ -16,7 +16,7 @@ public interface IFeatureStyle
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

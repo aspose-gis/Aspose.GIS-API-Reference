@@ -1,14 +1,14 @@
 ---
-title: MarkerLine.Marker
-second_title: Aspose.GIS voor .NET API-referentie
-description: MarkerLine eigendom. Specificeert de markeringssymbolizer langs de lijn.
+title: "MarkerLine.Marker"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MarkerLine eigenschap. Bepaalt de marker-symbolizer langs de lijn"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering.symbolizers/markerline/marker/
 ---
 ## MarkerLine.Marker property
 
-Specificeert de markeringssymbolizer langs de lijn.
+Specificeert de marker‑symbolizer langs de lijn.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerLine](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

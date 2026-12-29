@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateGeocentric
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Creëer geocentrische SRS op basis van aangepaste parameters.
+title: "SpatialReferenceSystem.CreateGeocentric"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem methode. Maak een geocentrische SRS aan vanuit aangepaste parameters."
 type: docs
 weight: 350
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentric/
 ---
 ## SpatialReferenceSystem.CreateGeocentric method
 
-Creëer geocentrische SRS op basis van aangepaste parameters.
+Maak een geocentrisch SRS aan op basis van aangepaste parameters.
 
 ```csharp
 public static GeocentricSpatialReferenceSystem CreateGeocentric(
@@ -18,9 +18,9 @@ public static GeocentricSpatialReferenceSystem CreateGeocentric(
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | parameters | GeocentricSpatialReferenceSystemParameters | Parameters om van te maken. |
-| identifier | Identifier | Identifier, die zal worden toegevoegd aan SRS. Het toevoegen van een identifier heeft geen invloed op andere SRS-parameters. Het is aan u om te zorgen voor consistentie van identifier en SRS-parameters. |
+| identificatie | Identificatie | Identifier die aan SRS wordt gekoppeld. Het koppelen van een Identifier wijzigt geen andere SRS‑parameters. Het is aan jou om de consistentie van de identifier en SRS‑parameters te waarborgen. |
 
-### Winstwaarde
+### Retourwaarde
 
 Nieuwe geocentrische SRS.
 
@@ -30,7 +30,7 @@ Nieuwe geocentrische SRS.
 * class [GeocentricSpatialReferenceSystemParameters](../../geocentricspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

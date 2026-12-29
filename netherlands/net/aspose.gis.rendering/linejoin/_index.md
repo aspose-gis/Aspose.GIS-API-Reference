@@ -1,14 +1,14 @@
 ---
-title: Enum LineJoin
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.LineJoin opsomming. Bepaalt hoe lijnen worden weergegeven op snijpunten van lijnsegmenten.
+title: "Enum LineJoin"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.LineJoin enum. Bepaalt hoe lijnen worden gerenderd bij kruisingen van lijnsegmenten"
 type: docs
-weight: 1710
+weight: 4160
 url: /nl/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-Bepaalt hoe lijnen worden weergegeven op snijpunten van lijnsegmenten.
+Bepaalt hoe lijnen worden weergegeven op kruispunten van lijnsegmenten.
 
 ```csharp
 public enum LineJoin
@@ -24,7 +24,7 @@ public enum LineJoin
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

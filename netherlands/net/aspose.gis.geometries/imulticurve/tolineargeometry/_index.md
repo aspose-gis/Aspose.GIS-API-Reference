@@ -1,41 +1,41 @@
 ---
-title: IMultiCurve.ToLinearGeometry
-second_title: Aspose.GIS voor .NET API-referentie
-description: IMultiCurve methode. Krijgt een geschatte of gelijkwaardige nietkromme versie van deze geometrie met de standaardwaardetolerantie .
+title: "IMultiCurve.ToLinearGeometry"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IMultiCurve-methode. Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard tolerantie"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/imulticurve/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Krijgt een geschatte of gelijkwaardige niet-kromme versie van deze geometrie met de standaardwaarde`tolerantie` .
+Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard `tolerance`.
 
 ```csharp
 public IMultiLineString ToLinearGeometry()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`IMultiLineString`](../../imultilinestring/) die dit benadert of gelijkwaardig is[`IMultiCurve`](../). Dit is het equivalent van`ToLinearGeometry` met standaard`tolerantie` . Standaard`tolerantie` s waarde is afhankelijk van[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:  Voor geprojecteerde SRS-tolerantie is 0,001 meter (in SRS-eenheden) Voor geografische SRS-tolerantie is`1e-5` graden (in SRS-eenheden) Voor onbekende SRS Tolerantie is`1e-5` Raadpleeg voor meer details over welke transformaties worden toegepast`ToLinearGeometry` specificatie.
+Een [`IMultiLineString`](../../imultilinestring/) die benadert of equivalent is aan deze [`IMultiCurve`](../). Dit is het equivalent van `ToLinearGeometry` met de standaard `tolerance`. De standaardwaarde van `tolerance` is afhankelijk van de [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:  Voor een geprojecteerd SRS is de tolerantie 0.001 meter (in SRS-eenheden)  Voor een geografisch SRS is de tolerantie `1e-5` graden (in SRS-eenheden)  Voor een onbekend SRS is de tolerantie `1e-5`  Voor meer details over welke transformaties worden toegepast, zie de specificatie van `ToLinearGeometry`.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | Deze geometrie is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| InvalidOperationException | Deze geometrie is op een dergelijke manier ongeldig, dat de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [IMultiLineString](../../imultilinestring/)
 * interface [IMultiCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../imulticurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Krijgt geschatte of equivalente niet-kromme versie van deze geometrie met behulp van de gespecificeerde`tolerantie` .
+Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de opgegeven `tolerance`.
 
 ```csharp
 public IMultiLineString ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IMultiLineString ToLinearGeometry(double tolerance)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| tolerance | Double | De`tolerantie`gebruiken. Het resultaat is gegarandeerd minder dan`tolerantie` weg van de gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het maximum per kwadrant overschrijdt, momenteel gelijk aan 10.000 punten. |
+| tolerantie | Double | De `tolerance` die moet worden gebruikt. Het resultaat is gegarandeerd minder dan `tolerance` verwijderd van de gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het per kwadrant maximum overschrijdt, momenteel gelijk aan 10000 punten. |
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`IMultiLineString`](../../imultilinestring/) die dit benadert of gelijkwaardig is[`IMultiCurve`](../) :  Als dit object is[`IMultiLineString`](../../imultilinestring/) zelf is het resultaat gelijk aan dit object Als dit object dat niet is[`IMultiLineString`](../../imultilinestring/) - alle curven zijn gelineariseerd en nieuw`IMultiLineString` is gemaakt
+Een [`IMultiLineString`](../../imultilinestring/) die benaderd of gelijkwaardig is aan deze [`IMultiCurve`](../):  Als dit object zelf een [`IMultiLineString`](../../imultilinestring/) is, is het resultaat gelijk aan dit object. Als dit object geen [`IMultiLineString`](../../imultilinestring/) is - worden alle curven gelineariseerd en wordt een nieuw `IMultiLineString` aangemaakt
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolerantie` is kleiner dan of gelijk aan`0` . |
-| InvalidOperationException | Deze geometrie is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| ArgumentOutOfRangeException | `tolerance` is kleiner dan of gelijk aan `0`. |
+| InvalidOperationException | Deze geometrie is op een dergelijke manier ongeldig, dat de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [IMultiLineString](../../imultilinestring/)
 * interface [IMultiCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../imulticurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Dataset.Driver
-second_title: Aspose.GIS voor .NET API-referentie
-description: Dataset eigendom. Krijgt deDriver die deze dataset heeft geïnstantieerd.
+title: "Dataset.Driver"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Dataset-eigenschap. Haalt de Driver op die deze dataset heeft geïnstantiëerd."
 type: docs
 weight: 50
 url: /nl/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-Krijgt de`Driver` die deze dataset heeft geïnstantieerd.
+Haalt de `Driver` op die deze dataset heeft geïnstantiëerd.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* naamruimte [Aspose.Gis](../../dataset/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

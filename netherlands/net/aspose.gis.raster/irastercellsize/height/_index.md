@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.Height
-second_title: Aspose.GIS voor .NET API-referentie
-description: IRasterCellSize eigendom. Krijgt de cel of pixelhoogte altijd positief.
+title: "IRasterCellSize.Height"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IRasterCellSize eigenschap. Haalt de cel- of pixelhoogte op, altijd positief"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.raster/irastercellsize/height/
 ---
 ## IRasterCellSize.Height property
 
-Krijgt de cel- of pixelhoogte, altijd positief.
+Haalt de cel- of pixelhoogte op, altijd positief.
 
 ```csharp
 public double Height { get; }
@@ -17,7 +17,7 @@ public double Height { get; }
 ### Zie ook
 
 * interface [IRasterCellSize](../)
-* naamruimte [Aspose.Gis.Raster](../../irastercellsize/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

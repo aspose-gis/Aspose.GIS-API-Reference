@@ -1,14 +1,14 @@
 ---
-title: KmlCoordinate.XUnits
-second_title: Aspose.GIS voor .NET API-referentie
-description: KmlCoordinate eigendom. Eenheden waarin de Xwaarde is gespecificeerd. Standaardwaarde isFraction .
+title: "KmlCoordinate.XUnits"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "KmlCoordinate property. Eenheden waarin de X‑waarde wordt gespecificeerd. Standaardwaarde is Fraction"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.formats.kml.styles/kmlcoordinate/xunits/
 ---
 ## KmlCoordinate.XUnits property
 
-Eenheden waarin de X-waarde is gespecificeerd. Standaardwaarde isFraction .
+Eenheden waarin de X‑waarde wordt gespecificeerd. Standaardwaarde is Fraction.
 
 ```csharp
 public KmlUnits XUnits { get; set; }
@@ -18,7 +18,7 @@ public KmlUnits XUnits { get; set; }
 
 * enum [KmlUnits](../../kmlunits/)
 * class [KmlCoordinate](../)
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

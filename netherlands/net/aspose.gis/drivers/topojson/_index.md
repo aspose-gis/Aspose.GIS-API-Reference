@@ -1,14 +1,14 @@
 ---
-title: Drivers.TopoJson
-second_title: Aspose.GIS voor .NET API-referentie
-description: Drivers eigendom. Een stuurprogramma voor het TopoJSONformaat.
+title: "Drivers.TopoJson"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Drivers eigenschap. Een driver voor het TopoJSON-formaat"
 type: docs
-weight: 180
+weight: 240
 url: /nl/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
 
-Een stuurprogramma voor het TopoJSON-formaat.
+Een driver voor het TopoJSON-formaat.
 
 ```csharp
 public static TopoJsonDriver TopoJson { get; }
@@ -18,7 +18,7 @@ public static TopoJsonDriver TopoJson { get; }
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* naamruimte [Aspose.Gis](../../drivers/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

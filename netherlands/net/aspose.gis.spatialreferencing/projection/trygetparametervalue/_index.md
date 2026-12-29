@@ -1,14 +1,14 @@
 ---
-title: Projection.TryGetParameterValue
-second_title: Aspose.GIS voor .NET API-referentie
-description: Projection methode. Haalt de parameter op met de opgegeven naam van deze projectie. Als er geen dergelijke parameter is  retourneertnull .
+title: "Projection.TryGetParameterValue"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Projection methode. Haalt parameter met opgegeven naam van deze projectie op. Als er geen dergelijke parameter bestaat, retourneert null"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.spatialreferencing/projection/trygetparametervalue/
 ---
 ## Projection.TryGetParameterValue method
 
-Haalt de parameter op met de opgegeven naam van deze projectie. Als er geen dergelijke parameter is - retourneert`null` .
+Haalt parameter met opgegeven naam van deze projectie op. Als er geen dergelijke parameter bestaat - retourneert `null`.
 
 ```csharp
 public double? TryGetParameterValue(string name, ParameterType type = ParameterType.Other)
@@ -16,24 +16,24 @@ public double? TryGetParameterValue(string name, ParameterType type = ParameterT
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van parameter. |
-| type | ParameterType | Type parameter. Definieert eenheidsfactor die niet meer wordt toegepast: als type isLinear Dan[`LinearParametersUnit`](../linearparametersunit/) wordt niet toegepast en het resultaat is in meters. als type isAngular Dan[`AngularParametersUnit`](../angularparametersunit/) wordt niet meer toegepast en het resultaat is in radialen. als type isOtherparameterwaarde wordt geretourneerd 'zoals het is'. |
+| naam | String | Naam van parameter. |
+| type | ParameterType | Type van parameter. Definieert een eenheidsfactor die wordt verwijderd: als type Linear is, dan wordt [`LinearParametersUnit`](../linearparametersunit/) verwijderd en zal het resultaat in meters zijn. als type Angular is, dan wordt [`AngularParametersUnit`](../angularparametersunit/) verwijderd en zal het resultaat in radialen zijn. als type Other is, wordt de parameterwaarde 'as is' geretourneerd. |
 
-### Winstwaarde
+### Retourwaarde
 
-Parameter met opgegeven naam of`null` als deze niet aanwezig is.
+Parameter met opgegeven naam of `null` als deze niet aanwezig is.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
+| ArgumentNullException | Argument is null. |
 
 ### Zie ook
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

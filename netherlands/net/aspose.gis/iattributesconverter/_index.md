@@ -1,28 +1,28 @@
 ---
-title: Interface IAttributesConverter
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.IAttributesConverter koppel. Een aangepaste converter voor laagattributen.
+title: "Interface IAttributesConverter"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.IAttributesConverter interface. Een aangepaste converter voor laagattributen"
 type: docs
-weight: 1250
+weight: 3030
 url: /nl/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-Een aangepaste converter voor laagattributen.
+Een aangepaste converter voor laag‑attributen.
 
 ```csharp
 public interface IAttributesConverter
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Past een[`FeatureAttribute`](../featureattribute/) zoals nodig voor de doellaag. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Past een [`FeatureAttribute`](../featureattribute/) aan indien nodig voor de doel-laag. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

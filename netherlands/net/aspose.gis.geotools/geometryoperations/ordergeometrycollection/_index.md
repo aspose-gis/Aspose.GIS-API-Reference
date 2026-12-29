@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.OrderGeometryCollection
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryOperations methode. Bestel geometrieverzameling op type tot vier verzamelingen punt lijn polygoon en ander type
+title: "GeometryOperations.OrderGeometryCollection"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryOperations-methode. Orden de geometrische collectie op type in vier collecties: punt, lijn, polygoon en ander type"
 type: docs
-weight: 40
+weight: 80
 url: /nl/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-Bestel geometrieverzameling op type tot vier verzamelingen (punt, lijn, polygoon en ander type)
+Orden geometrieverzameling op type naar vier collecties (punt, lijn, polygoon en ander type)
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)
@@ -16,9 +16,9 @@ public static IGeometry OrderGeometryCollection(IGeometry geometry)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| geometry | IGeometry | Geometry-collectie voor bestelling |
+| geometrie | IGeometry | Geometrische collectie voor ordening |
 
-### Winstwaarde
+### Retourwaarde
 
 De collectie bevat vier collecties (punt, lijn, polygoon en ander type)
 
@@ -26,7 +26,7 @@ De collectie bevat vier collecties (punt, lijn, polygoon en ander type)
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* naamruimte [Aspose.Gis.GeoTools](../../geometryoperations/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

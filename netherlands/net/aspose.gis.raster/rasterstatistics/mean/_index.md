@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Mean
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterStatistics eigendom. Rekenkundig gemiddelde van alle getelde cellen of pixelwaarden.
+title: "RasterStatistics.Mean"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterStatistics eigenschap. Aritmetisch gemiddelde van alle getelde cellen of pixelwaarden"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.raster/rasterstatistics/mean/
@@ -17,7 +17,7 @@ public double? Mean { get; }
 ### Zie ook
 
 * class [RasterStatistics](../)
-* naamruimte [Aspose.Gis.Raster](../../rasterstatistics/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

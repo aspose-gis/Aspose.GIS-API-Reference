@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeocentricSpatialReferenceSystem eigendom. Retour nulmeridiaan van deze SRS.
+title: "GeocentricSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeocentricSpatialReferenceSystem eigenschap. Retourneert de primaire meridiaan van dit SRS"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/primemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.PrimeMeridian property
 
-Retour nulmeridiaan van deze SRS.
+Retourneer de nulmeridiaan van dit SRS.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeocentricSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

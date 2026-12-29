@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GetHashCode
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection methode. Dient als de standaard hashfunctie.
+title: "GeometryCollection.GetHashCode"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection methode. Dient als de standaard hash-functie"
 type: docs
 weight: 160
 url: /nl/net/aspose.gis.geometries/geometrycollection/gethashcode/
@@ -14,14 +14,14 @@ Dient als de standaard hash-functie.
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een hash-code voor het huidige object.
+Een hashcode voor het huidige object.
 
 ### Zie ook
 
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

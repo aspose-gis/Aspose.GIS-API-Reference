@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetInteriorRing
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon methode. Krijgt de binnenring door zijn index.
+title: "CurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon methode. Haalt de binnenste ring op op basis van zijn index"
 type: docs
 weight: 140
 url: /nl/net/aspose.gis.geometries/curvepolygon/getinteriorring/
 ---
 ## CurvePolygon.GetInteriorRing method
 
-Krijgt de binnenring door zijn index.
+Haalt de binnenste ring op op basis van zijn index.
 
 ```csharp
 public ICurve GetInteriorRing(int index)
@@ -18,21 +18,21 @@ public ICurve GetInteriorRing(int index)
 | --- | --- | --- |
 | index | Int32 | De index. |
 
-### Winstwaarde
+### Retourwaarde
 
 De binnenring.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | De index is buiten bereik. |
+| ArgumentOutOfRangeException | De index valt buiten het bereik. |
 
 ### Zie ook
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

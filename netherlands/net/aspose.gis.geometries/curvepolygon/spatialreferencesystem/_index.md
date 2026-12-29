@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.SpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon eigendom. Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kannull  is SpatialReferenceSystem onbekend. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren alleen de referentie zal veranderen.
+title: "CurvePolygon.SpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon eigenschap. Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan null zijn als SpatialReferenceSystem onbekend is. Het toewijzen van een nieuwe SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie zal veranderen"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.geometries/curvepolygon/spatialreferencesystem/
 ---
 ## CurvePolygon.SpatialReferenceSystem property
 
-Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan`null` , is SpatialReferenceSystem onbekend. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie zal veranderen.
+Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan `null` zijn, of als SpatialReferenceSystem onbekend is. Het toewijzen van een nieuwe SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie wijzigen.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

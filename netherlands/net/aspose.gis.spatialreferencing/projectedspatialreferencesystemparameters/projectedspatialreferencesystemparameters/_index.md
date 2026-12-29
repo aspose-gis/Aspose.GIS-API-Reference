@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters
-second_title: Aspose.GIS voor .NET API-referentie
-description: ProjectedSpatialReferenceSystemParameters constructeur. De standaard constructeur.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectedSpatialReferenceSystemParameters"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ProjectedSpatialReferenceSystemParameters constructor. Creëert een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectedspatialreferencesystemparameters/
 ---
 ## ProjectedSpatialReferenceSystemParameters constructor
 
-De standaard constructeur.
+Maakt een nieuwe instantie.
 
 ```csharp
 public ProjectedSpatialReferenceSystemParameters()
@@ -17,7 +17,7 @@ public ProjectedSpatialReferenceSystemParameters()
 ### Zie ook
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

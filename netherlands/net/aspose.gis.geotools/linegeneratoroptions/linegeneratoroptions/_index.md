@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.LineGeneratorOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineGeneratorOptions constructeur. De standaard constructeur.
+title: "LineGeneratorOptions.LineGeneratorOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineGeneratorOptions constructor. Maak een instantie met init-velden standaard"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geotools/linegeneratoroptions/linegeneratoroptions/
 ---
 ## LineGeneratorOptions constructor
 
-De standaard constructeur.
+Maak een instantie met initiële velden standaard aan.
 
 ```csharp
 public LineGeneratorOptions()
@@ -17,7 +17,7 @@ public LineGeneratorOptions()
 ### Zie ook
 
 * class [LineGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

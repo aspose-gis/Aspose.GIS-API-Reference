@@ -1,27 +1,27 @@
 ---
-title: IGeometryCollection.Count
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometryCollection eigendom. Krijgt het aantal geometrieën in deze collectie.
+title: "IGeometryCollection.Count"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometryCollection-eigenschap. Geeft het aantal geometrieën in deze collectie terug."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/igeometrycollection/count/
 ---
 ## IGeometryCollection.Count property
 
-Krijgt het aantal geometrieën in deze collectie.
+Haalt het aantal geometrieën in deze collectie op.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
 Het aantal geometrieën.
 
 ### Zie ook
 
 * interface [IGeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 
