@@ -1,9 +1,9 @@
 ---
-title: Class MapLayersGenerator
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator klas. KartenebenenGenerator
+title: "Klasse MapLayersGenerator"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator Klasse. Generator für Kartenebenen."
 type: docs
-weight: 820
+weight: 2580
 url: /de/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ---
 ## MapLayersGenerator class
@@ -14,21 +14,22 @@ Kartenebenen-Generator
 public class MapLayersGenerator
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [MapLayersGenerator](maplayersgenerator/)() | Default_Constructor |
+| [MapLayersGenerator](maplayersgenerator/)() | Der Standardkonstruktor. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Karte produzieren. |
+| static [GetListOfLayers](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/)(MapGeneratorOptions) | Liste der Ebenen abrufen: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Karte erzeugen. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

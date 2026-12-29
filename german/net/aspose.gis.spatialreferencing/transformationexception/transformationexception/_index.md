@@ -1,7 +1,7 @@
 ---
-title: TransformationException.TransformationException
-second_title: Aspose.GIS für .NET-API-Referenz
-description: TransformationException constructeur. Neue Instanz erstellen.
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "TransformationException-Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
@@ -17,8 +17,8 @@ public TransformationException()
 ### Siehe auch
 
 * class [TransformationException](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,8 +37,8 @@ public TransformationException(string message)
 ### Siehe auch
 
 * class [TransformationException](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -58,7 +58,7 @@ public TransformationException(string message, Exception inner)
 ### Siehe auch
 
 * class [TransformationException](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

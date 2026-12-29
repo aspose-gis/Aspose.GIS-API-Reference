@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.WriteBoundingBoxes
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeoJsonOptions eigendom. Legt fest ob GeoJSONObjekte Informationen zum Koordinatenbereich für ihre Geometrien enthalten sollen. Wenn festgelegt auftrue  ein Element bbox wird für jede Geometrie nicht null generiert wenn sie der Ebene hinzugefügt wird. Der Standardwert istfalse .
+title: "GeoJsonOptions.WriteBoundingBoxes"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeoJsonOptions-Eigenschaft. Bestimmt, ob GeoJSON‑Objekte Informationen über den Koordinatenbereich ihrer Geometrien enthalten sollen. Wenn auf true gesetzt, wird für jede nicht‑null Geometrie, die dem Layer hinzugefügt wird, ein Mitglied bbox erzeugt. Standardwert ist false."
 type: docs
 weight: 110
 url: /de/net/aspose.gis.formats.geojson/geojsonoptions/writeboundingboxes/
 ---
 ## GeoJsonOptions.WriteBoundingBoxes property
 
-Legt fest, ob GeoJSON-Objekte Informationen zum Koordinatenbereich für ihre Geometrien enthalten sollen. Wenn festgelegt auf`true` , ein Element "bbox" wird für jede Geometrie (nicht null) generiert, wenn sie der Ebene hinzugefügt wird. Der Standardwert ist`false` .
+Bestimmt, ob GeoJSON‑Objekte Informationen über den Koordinatenbereich ihrer Geometrien enthalten sollen. Wenn auf `true` gesetzt, wird für jede Geometrie (nicht null), die zur Ebene hinzugefügt wird, ein Mitglied "bbox" erzeugt. Der Standardwert ist `false`.
 
 ```csharp
 public bool WriteBoundingBoxes { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
 Dies ist eine Erstellungsoption – sie wirkt sich nicht auf das Öffnen aus.
 
 ### Siehe auch
 
 * class [GeoJsonOptions](../)
-* namensraum [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Map.Resolution
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Map eigendom. Auflösung die zum Rendern dieser Karte und zum Konvertieren zwischen ihnen verwendet werden sollMeasurement . Standardmäßig 96.
+title: "Map.Resolution"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Map‑Eigenschaft. Auflösung, die zum Rendern dieser Karte und zur Umrechnung zwischen Measurement verwendet wird. Standardwert ist 96."
 type: docs
 weight: 80
 url: /de/net/aspose.gis.rendering/map/resolution/
 ---
 ## Map.Resolution property
 
-Auflösung, die zum Rendern dieser Karte und zum Konvertieren zwischen ihnen verwendet werden soll[`Measurement`](../../measurement/) . Standardmäßig 96.
+Auflösung, die zum Rendern dieser Karte und zur Umrechnung zwischen [`Measurement`](../../measurement/) verwendet wird. Standardwert ist 96.
 
 ```csharp
 public double Resolution { get; set; }
@@ -23,7 +23,7 @@ public double Resolution { get; set; }
 ### Siehe auch
 
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CircularString.SpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CircularString eigendom. Ruft SpatialReferenceSystem dieser Instanz ab. Diese Eigenschaft kann seinnull  wenn SpatialReferenceSystem nicht gesetzt ist. Bei der Zuweisung eines neuen SpatialReferenceSystem wird keine Koordinatentransformation durchgeführt nur die Referenz ändert sich.
+title: "CircularString.SpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CircularString-Eigenschaft. Gibt das SpatialReferenceSystem dieser Instanz zurück. Diese Eigenschaft kann null sein, wenn das SpatialReferenceSystem nicht gesetzt ist. Das Zuweisen eines neuen SpatialReferenceSystem führt keine Koordinatentransformation durch, nur die Referenz wird geändert."
 type: docs
 weight: 100
 url: /de/net/aspose.gis.geometries/circularstring/spatialreferencesystem/
 ---
 ## CircularString.SpatialReferenceSystem property
 
-Ruft SpatialReferenceSystem dieser Instanz ab. Diese Eigenschaft kann sein`null` , wenn SpatialReferenceSystem nicht gesetzt ist. Bei der Zuweisung eines neuen SpatialReferenceSystem wird keine Koordinatentransformation durchgeführt, nur die Referenz ändert sich.
+Ermittelt das SpatialReferenceSystem dieser Instanz. Diese Eigenschaft kann `null` sein, wenn das SpatialReferenceSystem nicht gesetzt ist. Das Zuweisen eines neuen SpatialReferenceSystem führt keine Koordinatentransformation durch, sondern ändert nur die Referenz.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CircularString](../)
-* namensraum [Aspose.Gis.Geometries](../../circularstring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LineGeneratorOptions.Place
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineGeneratorOptions eigendom. Platzierungsmodus in generierten Zellen.
+title: "LineGeneratorOptions.Place"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineGeneratorOptions Eigenschaft. Platzierungsmodus in generierten Zellen"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.geotools/linegeneratoroptions/place/
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [LineGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

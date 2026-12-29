@@ -1,14 +1,14 @@
 ---
-title: WebTiles.Dispose
-second_title: Aspose.GIS für .NET-API-Referenz
-description: WebTiles methode. Führt anwendungsdefinierte Aufgaben im Zusammenhang mit dem Freigeben Freigeben oder Zurücksetzen nicht verwalteter Ressourcen aus.
+title: "WebTiles.Dispose"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "WebTiles-Methode. Führt anwendungsdefinierte Aufgaben aus, die mit dem Freigeben, Freisetzen oder Zurücksetzen nicht verwalteter Ressourcen verbunden sind"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.raster.web/webtiles/dispose/
 ---
 ## WebTiles.Dispose method
 
-Führt anwendungsdefinierte Aufgaben im Zusammenhang mit dem Freigeben, Freigeben oder Zurücksetzen nicht verwalteter Ressourcen aus.
+Führt anwendungsspezifische Aufgaben aus, die mit dem Freigeben, Freisetzen oder Zurücksetzen nicht verwalteter Ressourcen verbunden sind.
 
 ```csharp
 public abstract void Dispose()
@@ -17,7 +17,7 @@ public abstract void Dispose()
 ### Siehe auch
 
 * class [WebTiles](../)
-* namensraum [Aspose.Gis.Raster.Web](../../webtiles/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtiles/)
+* assembly [Aspose.GIS](../../../)
 
 

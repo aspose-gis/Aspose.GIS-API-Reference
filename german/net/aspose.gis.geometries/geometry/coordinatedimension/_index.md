@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry eigendom. Liefert die Anzahl der Koordinatendimensionen dafürGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Eigenschaft. Gibt die Anzahl der Koordinatendimensionen für diese Geometry zurück"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-Liefert die Anzahl der Koordinatendimensionen dafür[`Geometry`](../) .
+Gibt die Anzahl der Koordinatendimensionen für diese [`Geometry`](../) zurück.
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
 Die Anzahl der Koordinatendimensionen.
 
 ### Siehe auch
 
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

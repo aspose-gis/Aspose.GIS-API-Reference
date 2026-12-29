@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanCreateLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset eigendom. Ruft einen Wert ab der angibt ob dieser Datensatz Vektorebenen erstellen kann.
+title: "Dataset.CanCreateLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Datensatz Vektorebenen erstellen kann"
 type: docs
 weight: 30
 url: /de/net/aspose.gis/dataset/cancreatelayers/
 ---
 ## Dataset.CanCreateLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Datensatz Vektorebenen erstellen kann.
+Ermittelt einen Wert, der angibt, ob dieser Datensatz Vektorlayer erstellen kann.
 
 ```csharp
 public virtual bool CanCreateLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Datensatz Vektorebenen erstellen kann; ansonsten,`false` .
+`true`, wenn dieser Datensatz Vektorebenen erstellen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

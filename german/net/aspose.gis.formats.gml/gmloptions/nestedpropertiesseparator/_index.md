@@ -1,14 +1,14 @@
 ---
-title: GmlOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GmlOptions eigendom. Ruft eine Zeichenfolge ab oder legt sie fest die verwendet wird um Komponenten von verschachtelten Attributen zu trennen. Standard ist _.
+title: "GmlOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GmlOptions property. Gets or sets a string that is used to separate components of nested attributes. Default is _"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.formats.gml/gmloptions/nestedpropertiesseparator/
 ---
 ## GmlOptions.NestedPropertiesSeparator property
 
-Ruft eine Zeichenfolge ab oder legt sie fest, die verwendet wird, um Komponenten von verschachtelten Attributen zu trennen. Standard ist "_".
+Liest oder setzt eine Zeichenkette, die zum Trennen von Komponenten verschachtelter Attribute verwendet wird. Standard ist "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
@@ -17,7 +17,7 @@ public string NestedPropertiesSeparator { get; set; }
 ### Siehe auch
 
 * class [GmlOptions](../)
-* namensraum [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

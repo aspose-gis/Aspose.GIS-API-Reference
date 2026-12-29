@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ProjectedSpatialReferenceSystem eigendom. Gib das zurück.
+title: "ProjectedSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ProjectedSpatialReferenceSystem-Eigenschaft. Gibt dieses zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/
 ---
 ## ProjectedSpatialReferenceSystem.AsProjected property
 
-Gib das zurück.
+Gib dies zurück.
 
 ```csharp
 public ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -17,7 +17,7 @@ public ProjectedSpatialReferenceSystem AsProjected { get; }
 ### Siehe auch
 
 * class [ProjectedSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsVertical
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. Gibt dieses SRS konvertiert zurückVerticalSpatialReferenceSystem . verwendenType um herauszufinden ob eine Konvertierung möglich ist.
+title: "SpatialReferenceSystem.AsVertical"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem Eigenschaft. Gibt dieses SRS zurück, konvertiert zu VerticalSpatialReferenceSystem. Verwenden Sie Type, um herauszufinden, ob die Konvertierung möglich ist."
 type: docs
 weight: 80
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/asvertical/
 ---
 ## SpatialReferenceSystem.AsVertical property
 
-Gibt dieses SRS konvertiert zurück[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) . verwenden[`Type`](../type/) um herauszufinden, ob eine Konvertierung möglich ist.
+Gibt dieses SRS zurück, konvertiert zu [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/). Verwenden Sie [`Type`](../type/), um herauszufinden, ob die Konvertierung möglich ist.
 
 ```csharp
 public virtual VerticalSpatialReferenceSystem AsVertical { get; }
@@ -24,7 +24,7 @@ public virtual VerticalSpatialReferenceSystem AsVertical { get; }
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

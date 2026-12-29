@@ -1,9 +1,9 @@
 ---
-title: Enum StrokeStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.StrokeStyle opsomming. Gibt einen Strichstil an.
+title: "Enum StrokeStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.StrokeStyle Enum. Gibt einen Strichstil an."
 type: docs
-weight: 1800
+weight: 4250
 url: /de/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
@@ -20,15 +20,15 @@ public enum StrokeStyle
 | --- | --- | --- |
 | Solid | `0` | Gibt eine einfache Linie an. |
 | None | `1` | Gibt an, dass keine Linie gezeichnet werden soll. |
-| Dash | `2` | Gibt eine gestrichelte Linie an. |
+| Dash | `2` | Gibt eine Strichlinie an. |
 | Dot | `3` | Gibt eine gepunktete Linie an. |
-| DashDot | `4` | Gibt abwechselnd Punkte und Striche an. |
+| DashDot | `4` | Gibt abwechselnde Punkte und Striche an. |
 | DashDotDot | `5` | Gibt eine Strich-Punkt-Punkt-Linie an. |
 | Custom | `6` | Benutzerdefinierte Strichmusterlinie. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

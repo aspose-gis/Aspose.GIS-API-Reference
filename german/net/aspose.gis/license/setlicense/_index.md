@@ -1,7 +1,7 @@
 ---
-title: License.SetLicense
-second_title: Aspose.GIS für .NET-API-Referenz
-description: License methode. Lizenziert die Komponente.
+title: "License.SetLicense"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "License-Methode. Lizenziert die Komponente"
 type: docs
 weight: 20
 url: /de/net/aspose.gis/license/setlicense/
@@ -14,29 +14,33 @@ Lizenziert die Komponente.
 public void SetLicense(string licenseName)
 ```
 
-### Bemerkungen
+## Bemerkungen
 
 Versucht, die Lizenz an den folgenden Orten zu finden:
 
-1. Explizite Pfad.
+1. Expliziter Pfad.
 
-2. Der Ordner, der die Aspose-Komponentenbaugruppe enthält.
+2. Der Ordner, der die Aspose-Komponentenassembly enthält.
 
 3. Der Ordner, der die aufrufende Assembly des Clients enthält.
 
-4. Der Ordner, der den Eintrag (Startup) Assembly enthält.
+4. Der Ordner, der die Einstieg (Start‑)Assembly enthält.
 
 5. Eine eingebettete Ressource in der aufrufenden Assembly des Clients.
 
-**Notiz:**Versucht in .NET Compact Framework, die Lizenz nur an diesen Speicherorten zu finden:
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
-1. Explizite Pfad.
+1. Expliziter Pfad.
 
 2. Eine eingebettete Ressource in der aufrufenden Assembly des Clients.
 
-### Beispiele
+2. Der Ordner, der die Aspose-Komponenten‑JAR‑Datei enthält.
 
-In diesem Beispiel wird versucht, eine Lizenzdatei mit dem Namen MyLicense.lic in dem Ordner zu finden, der die Komponente enthält, in dem Ordner, der die aufrufende Assembly enthält, im Ordner des Eintrags Assembly und dann in die eingebetteten Ressourcen der aufrufenden Assembly. Kann ein vollständiger oder kurzer Dateiname oder Name einer eingebetteten Ressource sein. Verwenden Sie eine leere Zeichenfolge, um in den Evaluierungsmodus zu wechseln.
+3. Der Ordner, der die aufrufende JAR‑Datei des Clients enthält.
+
+## Beispiele
+
+In diesem Beispiel wird versucht, eine Lizenzdatei namens MyLicense.lic im Ordner zu finden, der die Komponente enthält, im Ordner, der die aufrufende Assembly enthält, im Ordner der Einstieg-Assembly und anschließend in den eingebetteten Ressourcen der aufrufenden Assembly.
 
 ```csharp
 [C#]
@@ -51,11 +55,20 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
+die Komponenten‑Jar‑Datei:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+Kann ein voller oder kurzer Dateiname oder der Name einer eingebetteten Ressource sein. Verwenden Sie eine leere Zeichenkette, um in den Evaluierungsmodus zu wechseln.
+
 ### Siehe auch
 
 * class [License](../)
-* namensraum [Aspose.Gis](../../license/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,11 +84,11 @@ public void SetLicense(Stream stream)
 | --- | --- | --- |
 | stream | Stream | Ein Stream, der die Lizenz enthält. |
 
-### Bemerkungen
+## Bemerkungen
 
 Verwenden Sie diese Methode, um eine Lizenz aus einem Stream zu laden.
 
-### Beispiele
+## Beispiele
 
 ```csharp
 [C#]
@@ -88,12 +101,15 @@ license.SetLicense(myStream);
 
 Dim license as License = new License
 license.SetLicense(myStream)
+
+License license = new License();
+license.setLicense(myStream);
 ```
 
 ### Siehe auch
 
 * class [License](../)
-* namensraum [Aspose.Gis](../../license/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.IsSphere
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Ellipsoid eigendom. Erkennt ob dieses Ellipsoid eine Kugel ist.
+title: "Ellipsoid.IsSphere"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Ellipsoid-Eigenschaft. Erkennt, ob dieses Ellipsoid eine Kugel ist"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.spatialreferencing/ellipsoid/issphere/
@@ -17,7 +17,7 @@ public bool IsSphere { get; }
 ### Siehe auch
 
 * class [Ellipsoid](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

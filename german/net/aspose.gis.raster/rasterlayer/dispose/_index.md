@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Dispose
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer methode. Gibt die von der verwendeten Ressourcen freiRasterLayer .
+title: "RasterLayer.Dispose"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Methode. Gibt die von der RasterLayer genutzten Ressourcen frei"
 type: docs
 weight: 120
 url: /de/net/aspose.gis.raster/rasterlayer/dispose/
 ---
 ## RasterLayer.Dispose method
 
-Gibt die von der verwendeten Ressourcen frei[`RasterLayer`](../) .
+Gibt die von der [`RasterLayer`](../) genutzten Ressourcen frei.
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Siehe auch
 
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

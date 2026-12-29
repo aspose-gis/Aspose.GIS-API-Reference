@@ -1,14 +1,14 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LinearRing methode. Bestimmt ob der Ring im Uhrzeigersinn gewickelt ist.
+title: "LinearRing.IsClockwise"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LinearRing-Methode. Bestimmt, ob der Ring im Uhrzeigersinn verläuft"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Bestimmt, ob der Ring im Uhrzeigersinn gewickelt ist.
+Bestimmt, ob der Ring im Uhrzeigersinn verläuft.
 
 ```csharp
 public bool IsClockwise()
@@ -16,16 +16,16 @@ public bool IsClockwise()
 
 ### Rückgabewert
 
-`true` wenn im Uhrzeigersinn; ansonsten`false`.
+`true`, wenn im Uhrzeigersinn; andernfalls `false`.
 
-### Bemerkungen
+## Bemerkungen
 
-Wenn der lineare Ring nicht gültig ist (z. B. sich selbst schneidet), ist das Ergebnis der Funktion nicht definiert.
+Wenn der LinearRing nicht gültig ist (z. B. weil er sich selbst schneidet), ist das Funktionsresultat undefiniert.
 
 ### Siehe auch
 
 * class [LinearRing](../)
-* namensraum [Aspose.Gis.Geometries](../../linearring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

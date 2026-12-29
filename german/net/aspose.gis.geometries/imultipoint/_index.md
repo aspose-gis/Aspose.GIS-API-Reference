@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Geometries.IMultiPoint koppel. AIMultiPoint ist eindimensionalIGeometryCollection dessen Elemente sindIPoint s.
+title: "Schnittstelle IMultiPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Geometries.IMultiPoint Schnittstelle. Ein IMultiPoint ist eine eindimensionale IGeometryCollection, deren Elemente IPoints sind."
 type: docs
-weight: 1060
+weight: 2840
 url: /de/net/aspose.gis.geometries/imultipoint/
 ---
 ## IMultiPoint interface
 
-A`IMultiPoint` ist eindimensional[`IGeometryCollection`](../igeometrycollection/) dessen Elemente sind[`IPoint`](../ipoint/) s.
+Ein `IMultiPoint` ist eine eindimensionale [`IGeometryCollection`](../igeometrycollection/), deren Elemente [`IPoint`](../ipoint/)s sind.
 
 ```csharp
 public interface IMultiPoint : IGeometryCollection
@@ -18,12 +18,12 @@ public interface IMultiPoint : IGeometryCollection
 
 | Name | Beschreibung |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | Ruft eine bearbeitbare Kopie dieser Geometrie ab. |
+| [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | Liefert eine editierbare Kopie dieser Geometrie. |
 
 ### Siehe auch
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* namensraum [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

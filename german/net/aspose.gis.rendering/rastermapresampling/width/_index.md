@@ -1,7 +1,7 @@
 ---
-title: RasterMapResampling.Width
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterMapResampling eigendom. Gibt die Rasterbreite auf einer Karte in Pixeln und Spalten an. Wenn der Wert auf 0 gesetzt ist wird die Breite automatisch berechnet. Der Standardwert ist 0.
+title: "RasterMapResampling.Width"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterMapResampling-Eigenschaft. Gibt die Rasterbreite auf einer Karte in Pixeln und Spalten an. Wenn der Wert auf 0 gesetzt ist, wird die Breite automatisch berechnet. Der Standardwert ist 0"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering/rastermapresampling/width/
@@ -17,7 +17,7 @@ public int Width { get; set; }
 ### Siehe auch
 
 * class [RasterMapResampling](../)
-* namensraum [Aspose.Gis.Rendering](../../rastermapresampling/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermapresampling/)
+* assembly [Aspose.GIS](../../../)
 
 

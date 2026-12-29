@@ -1,37 +1,37 @@
 ---
-title: Class KmlLabelStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle klas. Gibt an wie die Beschriftung in der geografischen Ansicht gezeichnet wird.
+title: "Klasse KmlLabelStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle Klasse. Gibt an, wie das Etikett in der geografischen Ansicht gezeichnet wird."
 type: docs
-weight: 530
+weight: 2170
 url: /de/net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ---
 ## KmlLabelStyle class
 
-Gibt an, wie die Beschriftung in der geografischen Ansicht gezeichnet wird.
+Gibt an, wie das Etikett in der geografischen Ansicht dargestellt wird.
 
 ```csharp
 public class KmlLabelStyle : KmlAbstractColorStyle
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [KmlLabelStyle](kmllabelstyle/)() | Default_Constructor |
+| [KmlLabelStyle](kmllabelstyle/)() | Der Standardkonstruktor. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Gibt die Farbe des Grafikelements an. StandardwertWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Gibt den Farbmodus des Grafikelements an. Standardwert: normal. |
-| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Gibt einen Skalierungsfaktor an, der auf die Beschriftung angewendet werden soll. Der Standardwert ist '1'. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Gibt die Farbe des grafischen Elements an. Standardwert Weiß. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Gibt den Farbmodus des grafischen Elements an. Standardwert: normal. |
+| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Gibt einen Skalierungsfaktor an, der auf das Etikett angewendet wird. Standardwert ist '1'. |
 
 ### Siehe auch
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

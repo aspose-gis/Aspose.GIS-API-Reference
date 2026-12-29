@@ -1,12 +1,12 @@
 ---
-title: Aspose.Gis.Formats.TopoJson
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.TopoJson Namespace stellt Klassen für die Arbeit mit dem TopoJSONFormat bereit.
+title: "Aspose.Gis.Formats.TopoJson"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Der Aspose.Gis.Formats.TopoJson-Namespace stellt Klassen zum Arbeiten mit dem TopoJSON-Format bereit."
 type: docs
-weight: 200
+weight: 450
 url: /de/net/aspose.gis.formats.topojson/
 ---
-`Aspose.Gis.Formats.TopoJson` Namespace stellt Klassen für die Arbeit mit dem TopoJSON-Format bereit.
+`Aspose.Gis.Formats.TopoJson` Namespace stellt Klassen zum Arbeiten mit dem TopoJSON-Format bereit.
 
 ## Klassen
 

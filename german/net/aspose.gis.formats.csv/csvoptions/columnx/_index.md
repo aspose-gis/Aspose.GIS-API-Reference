@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnX
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CsvOptions eigendom. Ermittelt oder legt einen Namen der Spalte fest die den XKoordinatenwert enthält. Standard istnull .
+title: "CsvOptions.ColumnX"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CsvOptions-Eigenschaft. Gibt den Namen einer Spalte zurück oder legt ihn fest, die den X‑Koordinatenwert enthält. Standard ist null"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.formats.csv/csvoptions/columnx/
 ---
 ## CsvOptions.ColumnX property
 
-Ermittelt oder legt einen Namen der Spalte fest, die den X-Koordinatenwert enthält. Standard ist`null` .
+Liest oder setzt den Namen einer Spalte, die den X-Koordinatenwert enthält. Standard ist `null`.
 
 ```csharp
 public string ColumnX { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Wenn Spaltenwert ist`null` oder`empty string` Eine Punktgeometrie wird nicht erstellt.
+Wenn der Spaltenwert `null` oder `empty string` ist, wird keine Punktgeometrie erstellt.
 
 ### Siehe auch
 
 * class [CsvOptions](../)
-* namensraum [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.GetHashCode
-second_title: Aspose.GIS für .NET-API-Referenz
-description: BursaWolfParameters methode. Dient als StandardHashFunktion.
+title: "BursaWolfParameters.GetHashCode"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "BursaWolfParameters-Methode. Dient als Standard-Hashfunktion"
 type: docs
 weight: 120
 url: /de/net/aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/
 ---
 ## BursaWolfParameters.GetHashCode method
 
-Dient als Standard-Hash-Funktion.
+Dient als Standard-Hashfunktion.
 
 ```csharp
 public override int GetHashCode()
@@ -18,14 +18,14 @@ public override int GetHashCode()
 
 Ein Hashcode für das aktuelle Objekt.
 
-### Bemerkungen
+## Bemerkungen
 
-Da Equals dieser Klasse den Vergleich von Doubles mit Delta verwendet, kann nichts Besseres als eine Konstante für diese Methode verwendet werden. Sie werden ermutigt, Objekte dieser Klasse nicht als Schlüssel in Hash-Tabellen zu verwenden, um Leistungsverluste zu vermeidenidentifier2s.
+Da Equals dieser Klasse den Vergleich von Double-Werten mit einem Delta verwendet, kann für diese Methode nichts Besseres als eine Konstante verwendet werden. Es wird empfohlen, Objekte dieser Klasse nicht als Schlüssel in einer Hashtabelle zu verwenden, um Leistungs­verluste zu vermeiden.
 
 ### Siehe auch
 
 * class [BursaWolfParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

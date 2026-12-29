@@ -1,14 +1,14 @@
 ---
-title: Feature.SetValueNull
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Feature methode. Setzt den Wert des Attributs aufNull .
+title: "Feature.SetValueNull"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Feature-Methode. Setzt den Wert des Attributs auf null"
 type: docs
 weight: 110
 url: /de/net/aspose.gis/feature/setvaluenull/
 ---
 ## Feature.SetValueNull method
 
-Setzt den Wert des Attributs auf`Null` .
+Setzt den Wert des Attributs auf `null`.
 
 ```csharp
 public void SetValueNull(string attributeName)
@@ -24,13 +24,13 @@ public void SetValueNull(string attributeName)
 | --- | --- |
 | InvalidOperationException | Das Attribut ist nicht gesperrt. |
 | InvalidOperationException | Der Wert dieses Attributs darf nicht Null sein. |
-| ArgumentException | Das Attribut mit diesem Namen ist in dieser Ebene nicht vorhanden. |
-| ArgumentNullException | Der Attributname ist`null`. |
+| ArgumentException | Das Attribut mit diesem Namen existiert in dieser Ebene nicht. |
+| ArgumentNullException | Der Attributname ist `null`. |
 
 ### Siehe auch
 
 * class [Feature](../)
-* namensraum [Aspose.Gis](../../feature/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

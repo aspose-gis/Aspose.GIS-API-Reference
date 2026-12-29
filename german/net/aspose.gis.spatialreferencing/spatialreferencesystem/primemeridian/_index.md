@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. Gibt Nullmeridian dieser SRS zurück.
+title: "SpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem-Eigenschaft. Gibt den Primärmeridian dieses SRS zurück"
 type: docs
 weight: 160
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
 ---
 ## SpatialReferenceSystem.PrimeMeridian property
 
-Gibt Nullmeridian dieser SRS zurück.
+Gibt den Prime-Meridian dieses SRS zurück.
 
 ```csharp
 public abstract PrimeMeridian PrimeMeridian { get; }
@@ -18,13 +18,13 @@ public abstract PrimeMeridian PrimeMeridian { get; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Diese SRS hat keinen Nullmeridian.[`HasPrimeMeridian`](../hasprimemeridian/) |
+| InvalidOperationException | Dieses SRS hat keinen Primärmeridian. [`HasPrimeMeridian`](../hasprimemeridian/) |
 
 ### Siehe auch
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

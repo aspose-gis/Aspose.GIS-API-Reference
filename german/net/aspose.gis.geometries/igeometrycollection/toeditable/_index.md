@@ -1,14 +1,14 @@
 ---
-title: IGeometryCollection.ToEditable
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometryCollection methode. Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+title: "IGeometryCollection.ToEditable"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometryCollection Methode. Gibt eine editierbare Kopie dieser Geometrie zurück"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.geometries/igeometrycollection/toeditable/
 ---
 ## IGeometryCollection.ToEditable method
 
-Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+Liefert eine editierbare Kopie dieser Geometrie.
 
 ```csharp
 public GeometryCollection ToEditable()
@@ -16,13 +16,13 @@ public GeometryCollection ToEditable()
 
 ### Rückgabewert
 
-Eine bearbeitbare Kopie dieser Geometrie.
+Eine editierbare Kopie dieser Geometrie.
 
 ### Siehe auch
 
 * class [GeometryCollection](../../geometrycollection/)
 * interface [IGeometryCollection](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometrycollection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

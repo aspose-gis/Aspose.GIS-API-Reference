@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Count
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineGeneratorOptions eigendom. Anzahl der zu erstellenden Zeilen.
+title: "LineGeneratorOptions.Count"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineGeneratorOptions Eigenschaft. Anzahl der zu erstellenden Zeilen"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geotools/linegeneratoroptions/count/
 ---
 ## LineGeneratorOptions.Count property
 
-Anzahl der zu erstellenden Zeilen.
+Anzahl der zu erstellenden Linien.
 
 ```csharp
 public int Count { get; set; }
@@ -17,7 +17,7 @@ public int Count { get; set; }
 ### Siehe auch
 
 * class [LineGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

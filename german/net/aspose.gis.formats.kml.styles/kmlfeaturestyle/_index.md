@@ -1,40 +1,40 @@
 ---
-title: Class KmlFeatureStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle klas. Stile wirken sich darauf aus wie Geometrie dargestellt wird. Diese Stile sind im Dokumentabschnitt kodiert und haben eine eindeutige Kennung für jeden Stil. Diese werden in der kmlSpezifikation als gemeinsame Stile bezeichnet.
+title: "Klasse KmlFeatureStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle Klasse. Stile beeinflussen, wie Geometrie dargestellt wird. Diese Stile werden im Dokumentabschnitt kodiert und haben für jeden Stil eine eindeutige Kennung. Sie sind als gemeinsam genutzte Stile in der kml-Spezifikation bekannt."
 type: docs
-weight: 470
+weight: 2110
 url: /de/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle class
 
-Stile wirken sich darauf aus, wie Geometrie dargestellt wird. Diese Stile sind im Dokumentabschnitt kodiert und haben eine eindeutige Kennung für jeden Stil. Diese werden in der kml-Spezifikation als „gemeinsame Stile“ bezeichnet.
+Stile beeinflussen, wie Geometrie dargestellt wird. Diese Stile werden im Dokumentabschnitt kodiert und haben für jeden Stil einen eindeutigen Bezeichner. Sie sind in der KML-Spezifikation als 'gemeinsame Stile' bekannt.
 
 ```csharp
 public class KmlFeatureStyle : FeatureStyle
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [KmlFeatureStyle](kmlfeaturestyle/)() | Default_Constructor |
+| [KmlFeatureStyle](kmlfeaturestyle/)() | Neue Instanz erstellen. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | Gibt an, wie die Beschreibungssprechblase für Ortsmarken gezeichnet wird. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` . |
-| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | Gibt an, wie Symbole für Punkt-Ortsmarken gezeichnet werden. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` . |
-| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | Gibt an, wie Beschriftungen eines Features gezeichnet werden. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` . |
-| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | Gibt den Zeichenstil (Farbe, Farbmodus und Linienbreite) für die gesamte Liniengeometrie an. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` . |
-| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | Gibt an, wie ein Feature in der Listenansicht angezeigt wird. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` . |
-| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | Gibt den Zeichnungsstil für alle Polygone an, einschließlich Polygonextrusionen und Linienextrusionen. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` . |
+| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | Gibt an, wie der Beschreibungsballon für Platzmarkierungen gezeichnet wird. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Standardwert ist `null`. |
+| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | Gibt an, wie Symbole für Punkt-Platzmarkierungen gezeichnet werden. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Standardwert ist `null`. |
+| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | Gibt an, wie die Beschriftungen eines Features gezeichnet werden. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Der Standardwert ist `null`. |
+| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | Gibt den Zeichenstil (Farbe, Farbmodus und Linienbreite) für alle Liniengeometrien an. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Der Standardwert ist `null`. |
+| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | Gibt an, wie ein Feature in der Listenansicht angezeigt wird. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Der Standardwert ist `null`. |
+| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | Gibt den Zeichenstil für alle Polygone, einschließlich Polygonextrusionen und Linienextrusionen, an. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Der Standardwert ist `null`. |
 
 ### Siehe auch
 
 * class [FeatureStyle](../../aspose.gis/featurestyle/)
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

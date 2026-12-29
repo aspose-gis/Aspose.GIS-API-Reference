@@ -1,14 +1,14 @@
 ---
-title: Enum LineLabelAlignment
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Labelings.LineLabelAlignment opsomming. Gibt an wie die Beschriftung an der Linie ausgerichtet wird.
+title: "Enum LineLabelAlignment"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelAlignment enum. Gibt an, wie die Beschriftung mit der Linie ausgerichtet wird."
 type: docs
-weight: 1640
+weight: 4090
 url: /de/net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 ## LineLabelAlignment enumeration
 
-Gibt an, wie die Beschriftung an der Linie ausgerichtet wird.
+Gibt an, wie das Label mit der Linie ausgerichtet wird.
 
 ```csharp
 public enum LineLabelAlignment
@@ -18,13 +18,13 @@ public enum LineLabelAlignment
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Horizontal | `0` | Keine Ausrichtung. Das Etikett ist horizontal. |
-| Parallel | `1` | Das Etikett ist parallel zur Linie. |
-| Curved | `2` | Das Etikett folgt der Form der Linie. |
+| Horizontal | `0` | Keine Ausrichtung. Die Beschriftung ist horizontal. |
+| Parallel | `1` | Die Beschriftung ist parallel zur Linie. |
+| Curved | `2` | Die Beschriftung folgt der Form der Linie. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Osgb36BritishNationalGrid
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. OSGB 36 / British National Grid EPSG27700 Raumbezugssystem.
+title: "SpatialReferenceSystem.Osgb36BritishNationalGrid"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem Eigenschaft. OSGB 36 / British National Grid EPSG27700 räumliches Referenzsystem"
 type: docs
 weight: 300
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36britishnationalgrid/
 ---
 ## SpatialReferenceSystem.Osgb36BritishNationalGrid property
 
-OSGB 36 / British National Grid (EPSG:27700) Raumbezugssystem.
+OSGB 36 / British National Grid (EPSG:27700) räumliches Referenzsystem.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
@@ -18,7 +18,7 @@ public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

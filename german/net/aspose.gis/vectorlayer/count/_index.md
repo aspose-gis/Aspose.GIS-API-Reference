@@ -1,22 +1,22 @@
 ---
-title: VectorLayer.Count
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer eigendom. Ruft die Anzahl der Features in diesem Layer ab.
+title: "VectorLayer.Count"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Eigenschaft. Gibt die Anzahl der Features in dieser Ebene zurück."
 type: docs
 weight: 40
 url: /de/net/aspose.gis/vectorlayer/count/
 ---
 ## VectorLayer.Count property
 
-Ruft die Anzahl der Features in diesem Layer ab.
+Liefert die Anzahl der Features in dieser Ebene.
 
 ```csharp
 public virtual int Count { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-Die Anzahl der Features in diesem Layer.
+Die Anzahl der Features in dieser Ebene.
 
 ### Ausnahmen
 
@@ -27,7 +27,7 @@ Die Anzahl der Features in diesem Layer.
 ### Siehe auch
 
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

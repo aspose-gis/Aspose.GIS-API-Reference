@@ -1,14 +1,14 @@
 ---
-title: JoinOptions.JoinAttributeName
-second_title: Aspose.GIS für .NET-API-Referenz
-description: JoinOptions eigendom. Gibt einen Attributnamen des verbundenen Layers an in dem der Wert verwendet wirdConditionComparer.
+title: "JoinOptions.JoinAttributeName"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "JoinOptions Eigenschaft. Gibt einen Attributnamen der zusammengeführten Ebene an, dessen Wert im ConditionComparer verwendet wird."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.relationship.joins/joinoptions/joinattributename/
 ---
 ## JoinOptions.JoinAttributeName property
 
-Gibt einen Attributnamen des verbundenen Layers an, in dem der Wert verwendet wird[`ConditionComparer`](../conditioncomparer/).
+Gibt einen Attributnamen der zusammengeführten Ebene an, dessen Wert im [`ConditionComparer`](../conditioncomparer/) verwendet wird.
 
 ```csharp
 public string JoinAttributeName { get; set; }
@@ -17,7 +17,7 @@ public string JoinAttributeName { get; set; }
 ### Siehe auch
 
 * class [JoinOptions](../)
-* namensraum [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

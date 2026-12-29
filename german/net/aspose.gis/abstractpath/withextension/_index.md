@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.WithExtension
-second_title: Aspose.GIS für .NET-API-Referenz
-description: AbstractPath methode. Gibt eine neue zurückAbstractPath mit der Dateierweiterung auf den angegebenen Wert geändert.
+title: "AbstractPath.WithExtension"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "AbstractPath-Methode. Gibt ein neues AbstractPath zurück, bei dem die Dateierweiterung auf den angegebenen Wert geändert wurde."
 type: docs
 weight: 130
 url: /de/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-Gibt eine neue zurück[`AbstractPath`](../) mit der Dateierweiterung auf den angegebenen Wert geändert.
+Gibt ein neues [`AbstractPath`](../) zurück, bei dem die Dateierweiterung auf den angegebenen Wert geändert wurde.
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
@@ -20,16 +20,16 @@ public virtual AbstractPath WithExtension(string newExtension)
 
 ### Rückgabewert
 
-Ein neues[`AbstractPath`](../) , die auf eine Datei im selben Verzeichnis verweist, aber mit einer neuen Erweiterung.
+Ein neues [`AbstractPath`](../), das auf eine Datei im selben Verzeichnis zeigt, aber mit einer neuen Erweiterung.
 
-### Bemerkungen
+## Bemerkungen
 
-Normalerweise sollte ein Erbe diese Methode nicht überschreiben. Die Standardimplementierung ersetzt die Erweiterung und ruft an[`WithLocation`](../withlocation/) .
+Normalerweise sollte ein Erben diese Methode nicht überschreiben. Die Standardimplementierung ersetzt die Erweiterung und ruft [`WithLocation`](../withlocation/) auf.
 
 ### Siehe auch
 
 * class [AbstractPath](../)
-* namensraum [Aspose.Gis](../../abstractpath/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

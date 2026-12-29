@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Opacity
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterImageMarker eigendom. Deckkraft der Ebene. Der Standardwert ist 10.
+title: "RasterImageMarker.Opacity"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterImageMarker-Eigenschaft. Deckkraft der Ebene. Standardwert ist 1,0"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
 ---
 ## RasterImageMarker.Opacity property
 
-Deckkraft der Ebene. Der Standardwert ist 1,0.
+Deckkraft der Ebene. Standardwert ist 1,0.
 
 ```csharp
 public double Opacity { get; set; }
@@ -23,7 +23,7 @@ public double Opacity { get; set; }
 ### Siehe auch
 
 * class [RasterImageMarker](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

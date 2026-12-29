@@ -1,9 +1,9 @@
 ---
-title: Drivers.EsriAscii
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für das Esri AscIIRasterformat.
+title: "Drivers.EsriAscii"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für das Esri-ASCII-Rasterformat"
 type: docs
-weight: 20
+weight: 30
 url: /de/net/aspose.gis/drivers/esriascii/
 ---
 ## Drivers.EsriAscii property
@@ -18,7 +18,7 @@ public static EsriAsciiDriver EsriAscii { get; }
 
 * class [EsriAsciiDriver](../../../aspose.gis.formats.esriascii/esriasciidriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

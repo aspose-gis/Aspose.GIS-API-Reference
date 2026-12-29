@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttributeCollection methode. Entfernt das Attribut aus der Sammlung.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttributeCollection-Methode. Entfernt das Attribut aus der Sammlung"
 type: docs
 weight: 90
 url: /de/net/aspose.gis/featureattributecollection/remove/
@@ -16,20 +16,20 @@ public void Remove(string name)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name des Attributs. |
+| Name | String | Name des Attributs. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
+| ArgumentNullException | Das Argument ist `null`. |
 | InvalidOperationException | Die Sammlung ist gesperrt. |
 
 ### Siehe auch
 
 * class [FeatureAttributeCollection](../)
-* namensraum [Aspose.Gis](../../featureattributecollection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,19 +43,19 @@ public void Remove(int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| index | Int32 | Index des Attributs. |
+| Index | Int32 | Index des Attributs. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
 | InvalidOperationException | Die Sammlung ist gesperrt. |
-| ArgumentOutOfRangeException | Der Index liegt außerhalb des zulässigen Bereichs. |
+| ArgumentOutOfRangeException | Der Index liegt außerhalb des gültigen Bereichs. |
 
 ### Siehe auch
 
 * class [FeatureAttributeCollection](../)
-* namensraum [Aspose.Gis](../../featureattributecollection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

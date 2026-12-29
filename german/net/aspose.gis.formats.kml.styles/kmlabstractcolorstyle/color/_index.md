@@ -1,14 +1,14 @@
 ---
-title: KmlAbstractColorStyle.Color
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlAbstractColorStyle eigendom. Gibt die Farbe des Grafikelements an. StandardwertWhite .
+title: "KmlAbstractColorStyle.Color"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlAbstractColorStyle Eigenschaft. Gibt die Farbe des grafischen Elements an. Standardwert Weiß"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/
 ---
 ## KmlAbstractColorStyle.Color property
 
-Gibt die Farbe des Grafikelements an. StandardwertWhite .
+Gibt die Farbe des grafischen Elements an. Standardwert Weiß.
 
 ```csharp
 public Color Color { get; set; }
@@ -17,7 +17,7 @@ public Color Color { get; set; }
 ### Siehe auch
 
 * class [KmlAbstractColorStyle](../)
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

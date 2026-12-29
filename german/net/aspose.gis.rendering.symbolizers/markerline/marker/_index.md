@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.Marker
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MarkerLine eigendom. Gibt den Markersymbolisierer entlang der Linie an.
+title: "MarkerLine.Marker"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MarkerLine-Eigenschaft. Gibt den Markersymbolisierer entlang der Linie an."
 type: docs
 weight: 40
 url: /de/net/aspose.gis.rendering.symbolizers/markerline/marker/
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerLine](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

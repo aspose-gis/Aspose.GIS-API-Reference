@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.YAxis
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ProjectedSpatialReferenceSystemParameters eigendom. Achse die die YDimension vertikal beschreibt. Standardmäßig Achse mit Nordrichtung.
+title: "ProjectedSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ProjectedSpatialReferenceSystemParameters Eigenschaft. Achse, die die vertikale Y-Dimension beschreibt. Standardmäßig Achse mit Nordrichtung"
 type: docs
 weight: 90
 url: /de/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.YAxis property
 
-Achse, die die Y-Dimension (vertikal) beschreibt. Standardmäßig Achse mit Nordrichtung.
+Achse, die die Y‑ (vertikale) Dimension beschreibt. Standard ist die Achse mit Nord‑Richtung.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis YAxis { get; set; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Wird vom Setter geworfen, wenn die Achsenrichtung nicht stimmtNorth oderSouth . |
+| ArgumentException | Wird vom Setter ausgelöst, wenn die Achsenrichtung nicht Nord oder Süd ist. |
 
 ### Siehe auch
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: TopoJsonOptions.TopoJsonOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: TopoJsonOptions constructeur. Neue Instanz erstellen.
+title: "TopoJsonOptions.TopoJsonOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "TopoJsonOptions-Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.formats.topojson/topojsonoptions/topojsonoptions/
@@ -17,7 +17,7 @@ public TopoJsonOptions()
 ### Siehe auch
 
 * class [TopoJsonOptions](../)
-* namensraum [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

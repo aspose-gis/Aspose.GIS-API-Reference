@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Height
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer eigendom. Ruft die Höhe des Rasters in Pixel ab. Es ist auch als Zeilenanzahl bekannt.
+title: "RasterLayer.Height"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Eigenschaft. Gibt die Höhe des Rasters in Pixeln zurück. Auch bekannt als Zeilenanzahl."
 type: docs
 weight: 50
 url: /de/net/aspose.gis.raster/rasterlayer/height/
 ---
 ## RasterLayer.Height property
 
-Ruft die Höhe des Rasters in Pixel ab. Es ist auch als Zeilenanzahl bekannt.
+Liefert die Höhe des Rasters in Pixeln. Auch bekannt als Zeilenanzahl.
 
 ```csharp
 public abstract int Height { get; }
@@ -17,7 +17,7 @@ public abstract int Height { get; }
 ### Siehe auch
 
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

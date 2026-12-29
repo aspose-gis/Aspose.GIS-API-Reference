@@ -1,7 +1,7 @@
 ---
-title: LineString.op_Inequality
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineString methode. Implementiert den Operator .
+title: "LineString.op_Inequality"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineString-Methode. Implementiert den Operator."
 type: docs
 weight: 200
 url: /de/net/aspose.gis.geometries/linestring/op_inequality/
@@ -16,8 +16,8 @@ public static bool operator !=(LineString a, LineString b)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| a | LineString | Die A-Instanz. |
-| b | LineString | Die B-Instanz. |
+| a | LineString | Die A‑Instanz. |
+| b | LineString | Die B‑Instanz. |
 
 ### Rückgabewert
 
@@ -26,7 +26,7 @@ Das Ergebnis des Operators.
 ### Siehe auch
 
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Interface ILinearRing
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Geometries.ILinearRing koppel. Ein Ring mit mehreren Scheitelpunkten.
+title: "Schnittstelle ILinearRing"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Geometries.ILinearRing Schnittstelle. Ein Ring mit mehreren Scheitelpunkten"
 type: docs
-weight: 1030
+weight: 2810
 url: /de/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
@@ -18,13 +18,13 @@ public interface ILinearRing : ILineString
 
 | Name | Beschreibung |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Bestimmt, ob der Ring im Uhrzeigersinn gewickelt ist |
-| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Ruft eine bearbeitbare Kopie dieser Geometrie ab. |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Bestimmt, ob der Ring im Uhrzeigersinn windet |
+| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Liefert eine editierbare Kopie dieser Geometrie. |
 
 ### Siehe auch
 
 * interface [ILineString](../ilinestring/)
-* namensraum [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

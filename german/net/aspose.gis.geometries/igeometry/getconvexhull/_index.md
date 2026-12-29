@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetConvexHull
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometry methode. Berechnet die konvexe Hülle dieser Geometrie.
+title: "IGeometry.GetConvexHull"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometry-Methode. Berechnet die konvexe Hülle dieser Geometrie"
 type: docs
 weight: 220
 url: /de/net/aspose.gis.geometries/igeometry/getconvexhull/
@@ -16,12 +16,12 @@ public IGeometry GetConvexHull()
 
 ### Rückgabewert
 
-Eine Geometrie, die eine konvexe Hülle dieser Geometrie darstellt. Wenn diese Geometrie keine Punkte hat, dann ist das Ergebnis[`Null`](../../geometry/null/) . Wenn diese Geometrie nur einen Punkt hat, dann ist das Ergebnis dieser Punkt. Wenn diese Geometrie nur zwei Punkte hat, dann ist das Ergebnis[`ILineString`](../../ilinestring/) mit den Punkten. Wenn diese Geometrie drei oder mehr Punkte hat, dann ist das Ergebnis[`ILinearRing`](../../ilinearring/) das stellt eine konvexe Hülle um alle Geometriepunkte dar.
+Eine Geometrie, die die konvexe Hülle dieser Geometrie darstellt. Hat diese Geometrie keine Punkte, ist das Ergebnis [`Null`](../../geometry/null/). Hat sie nur einen Punkt, ist das Ergebnis dieser Punkt. Hat sie nur zwei Punkte, ist das Ergebnis ein [`ILineString`](../../ilinestring/) mit den Punkten. Hat sie drei oder mehr Punkte, ist das Ergebnis ein [`ILinearRing`](../../ilinearring/), das eine konvexe Hülle um alle Punkte der Geometrie darstellt.
 
 ### Siehe auch
 
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

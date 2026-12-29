@@ -1,7 +1,7 @@
 ---
-title: FileGdbDriver.CreateDataset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbDriver methode. Erstellt einen Datensatz.
+title: "FileGdbDriver.CreateDataset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbDriver-Methode. Erstellt einen Datensatz"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.formats.filegdb/filegdbdriver/createdataset/
@@ -16,31 +16,31 @@ public Dataset CreateDataset(string path, FileGdbOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zum Datensatz. |
-| options | FileGdbOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zum Datensatz. |
+| Optionen | FileGdbOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../../aspose.gis/dataset/).
+Eine Instanz von [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -54,23 +54,23 @@ public override Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zum Datensatz. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zum Datensatz. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../../aspose.gis/dataset/).
+Eine Instanz von [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
@@ -78,8 +78,8 @@ Eine Instanz von[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -93,23 +93,23 @@ public Dataset CreateDataset(AbstractPath path, FileGdbOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zum Datensatz. |
-| options | FileGdbOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zum Datensatz. |
+| Optionen | FileGdbOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../../aspose.gis/dataset/).
+Eine Instanz von [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../../../aspose.gis/filedriver/canopendatasets/)). |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
@@ -117,7 +117,7 @@ Eine Instanz von[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

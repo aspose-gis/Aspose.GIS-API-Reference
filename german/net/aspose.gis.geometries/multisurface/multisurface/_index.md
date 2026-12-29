@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MultiSurface constructeur. Initialisiert eine neue Instanz vonMultiSurface Klasse.
+title: "MultiSurface.MultiSurface"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MultiSurface Konstruktor. Initialisiert eine neue Instanz der MultiSurface-Klasse"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-Initialisiert eine neue Instanz von[`MultiSurface`](../) Klasse.
+Initialisiert eine neue Instanz der [`MultiSurface`](../)-Klasse.
 
 ```csharp
 public MultiSurface()
@@ -17,7 +17,7 @@ public MultiSurface()
 ### Siehe auch
 
 * class [MultiSurface](../)
-* namensraum [Aspose.Gis.Geometries](../../multisurface/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

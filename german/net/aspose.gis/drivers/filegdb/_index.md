@@ -1,14 +1,14 @@
 ---
-title: Drivers.FileGdb
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für das ESRI File GeodatabaseFormat.
+title: "Drivers.FileGdb"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für das ESRI File Geodatabase-Format"
 type: docs
-weight: 40
+weight: 50
 url: /de/net/aspose.gis/drivers/filegdb/
 ---
 ## Drivers.FileGdb property
 
-Ein Treiber für das ESRI File Geodatabase-Format.
+Ein Treiber für das ESRI File Geodatabase‑Format.
 
 ```csharp
 public static FileGdbDriver FileGdb { get; }
@@ -18,7 +18,7 @@ public static FileGdbDriver FileGdb { get; }
 
 * class [FileGdbDriver](../../../aspose.gis.formats.filegdb/filegdbdriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.ZTolerance
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbOptions eigendom. ZFangtoleranz.
+title: "FileGdbOptions.ZTolerance"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbOptions Eigenschaft. Z‑Einrasttoleranz"
 type: docs
-weight: 80
+weight: 110
 url: /de/net/aspose.gis.formats.filegdb/filegdboptions/ztolerance/
 ---
 ## FileGdbOptions.ZTolerance property
 
-Z-Fangtoleranz.
+Z‑Einrast‑Toleranz.
 
 ```csharp
 public double? ZTolerance { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Dies ist eine Erstellungsoption und wirkt sich nicht auf das Lesen aus. Dieser Parameter steuert eine Fangtoleranz, die für erweiterte ArcGIS-Features verwendet wird. Er wirkt sich nicht auf das Verhalten von Aspose.GIS aus, kann aber von ArcGIS verwendet werden. Die Einheit des Parameters ist die Einheit des Raumbezugssystems. Wenn eingestellt auf`null` , der Standardwert wird verwendet. Wenn das Raumbezugssystem unknown ist oder weniger als drei Dimensionen hat, ist der Standardwert 0,001. Wenn das Raumbezugssystem drei Dimensionen hat , ist der Standardwert 0,001 Meter, konvertiert in die Einheit der dritten Dimension.
+Dies ist eine Erstellungsoption und beeinflusst das Lesen und Bearbeiten nicht. Dieser Parameter steuert eine Einrasttoleranz, die für erweiterte ArcGIS‑Funktionen verwendet wird. Er beeinflusst das Verhalten von Aspose.GIS nicht, kann aber von ArcGIS genutzt werden. Die Einheit des Parameters ist die Einheit des räumlichen Referenzsystems. Wenn er auf `null` gesetzt ist, wird der Standardwert verwendet. Wenn das räumliche Referenzsystem unbekannt ist oder weniger als drei Dimensionen hat, beträgt der Standardwert 0,001. Hat das räumliche Referenzsystem drei Dimensionen, beträgt der Standardwert 0,001 Meter, umgerechnet in die Einheit der dritten Dimension.
 
 ### Siehe auch
 
 * class [FileGdbOptions](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

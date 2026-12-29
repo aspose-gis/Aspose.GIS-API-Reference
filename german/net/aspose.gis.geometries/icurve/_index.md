@@ -1,14 +1,14 @@
 ---
-title: Interface ICurve
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Geometries.ICurve koppel. AICurve ist eine Folge von Punkten.
+title: "Schnittstelle ICurve"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Geometries.ICurve Schnittstelle. Eine Schnittstelle für den ICurve-Typ ICurve ist eine Sequenz von Punkten"
 type: docs
-weight: 980
+weight: 2760
 url: /de/net/aspose.gis.geometries/icurve/
 ---
 ## ICurve interface
 
-A`ICurve` ist eine Folge von Punkten.
+Eine Schnittstelle für den ICurve-Typ `ICurve` ist eine Sequenz von Punkten.
 
 ```csharp
 public interface ICurve : IGeometry
@@ -19,21 +19,21 @@ public interface ICurve : IGeometry
 | Name | Beschreibung |
 | --- | --- |
 | [EndPoint](../../aspose.gis.geometries/icurve/endpoint/) { get; } | Gibt eine Kopie des Endpunkts der Kurve zurück. |
-| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Ruft einen Wert ab, der angibt, ob eine Kurve geschlossen ist. Eine Kurve ist geschlossen, wenn ihr Startpunkt gleich ihrem Endpunkt ist. |
+| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Ermittelt einen Wert, der angibt, ob eine Kurve geschlossen ist. Eine Kurve ist geschlossen, wenn ihr Startpunkt dem Endpunkt entspricht. |
 | [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Gibt eine Kopie des Startpunkts der Kurve zurück. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Ruft eine bearbeitbare Kopie dieser Geometrie ab. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der Vorgabe ab`Toleranz` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der angegebenen ab`Toleranz` . |
+| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Liefert eine editierbare Kopie dieser Geometrie. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der Standard‑`tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der angegebenen `tolerance`. |
 
 ### Siehe auch
 
 * interface [IGeometry](../igeometry/)
-* namensraum [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

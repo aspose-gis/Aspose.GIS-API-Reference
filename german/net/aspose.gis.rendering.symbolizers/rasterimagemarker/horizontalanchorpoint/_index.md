@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.HorizontalAnchorPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterImageMarker eigendom. gibt an welche Seite einer Markierungsform horizontal an der Punktposition ausgerichtet wird.
+title: "RasterImageMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterImageMarker-Eigenschaft. Gibt an, welche Seite einer Markierungsform horizontal mit dem Punktstandort ausgerichtet wird."
 type: docs
 weight: 40
 url: /de/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/
 ---
 ## RasterImageMarker.HorizontalAnchorPoint property
 
-gibt an, welche Seite einer Markierungsform horizontal an der Punktposition ausgerichtet wird.
+gibt an, welche Seite einer Markierungsform horizontal mit dem Punktstandort ausgerichtet wird.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [RasterImageMarker](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

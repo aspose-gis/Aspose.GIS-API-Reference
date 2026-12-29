@@ -1,14 +1,14 @@
 ---
-title: Enum SpatialReferenceSystemMode
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.SpatialReferenceSystemMode opsomming. Gibt einen Modus des Spatial Reference System SRS an der in Datenbank schreibt wenn es sich um ein unbekanntes SRS handelt.
+title: "Enum SpatialReferenceSystemMode"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.SpatialReferenceSystemMode-Enum. Gibt einen Modus für das Schreiben des Spatial Reference System (SRS) in die Datenbank an, wenn es ein unbekanntes SRS ist."
 type: docs
-weight: 2020
+weight: 4470
 url: /de/net/aspose.gis/spatialreferencesystemmode/
 ---
 ## SpatialReferenceSystemMode enumeration
 
-Gibt einen Modus des Spatial Reference System (SRS) an, der in Datenbank schreibt, wenn es sich um ein unbekanntes SRS handelt.
+Gibt einen Modus für das Schreiben des Spatial Reference System (SRS) in der Datenbank an, wenn es ein unbekanntes SRS ist.
 
 ```csharp
 public enum SpatialReferenceSystemMode
@@ -18,13 +18,13 @@ public enum SpatialReferenceSystemMode
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| ThrowException | `0` | Ausnahmen auslösen, wenn es sich um einen unbekannten SRS für die Datenbank handelt. |
-| WriteInSystemTable | `1` | Schreiben Sie SRS-Informationen in die Systemtabelle, wenn es sich um eine unbekannte SRS für die Datenbank handelt. |
-| SetupToZero | `2` | Stellen Sie die SRID einer Geometrie auf „Null“ ein, wenn es sich um eine unbekannte SRS für die Datenbank handelt. |
+| ThrowException | `0` | Wirft Ausnahmen, wenn es ein unbekanntes SRS für die Datenbank ist. |
+| WriteInSystemTable | `1` | Schreibt SRS-Informationen in die Systemtabelle, wenn es ein unbekanntes SRS für die Datenbank ist. |
+| SetupToZero | `2` | Setzt die SRID einer Geometrie auf 'zero', wenn es ein unbekanntes SRS für die Datenbank ist. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

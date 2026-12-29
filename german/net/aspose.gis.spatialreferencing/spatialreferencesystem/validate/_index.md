@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem methode. Stellen Sie fest ob diese SRS gültig ist.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem‑Methode. Bestimmt, ob dieses SRS gültig ist."
 type: docs
 weight: 240
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
 ---
 ## SpatialReferenceSystem.Validate method
 
-Stellen Sie fest, ob diese SRS gültig ist.
+Bestimmen Sie, ob dieses SRS gültig ist.
 
 ```csharp
 public abstract bool Validate(out string errorMessage)
@@ -16,20 +16,20 @@ public abstract bool Validate(out string errorMessage)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| errorMessage | String& | Wenn die Methode zurückkehrt`false` dann ist dies eine Beschreibung der Ungültigkeit. |
+| errorMessage | String& | Wenn die Methode `false` zurückgibt, ist dies die Beschreibung der Ungültigkeit. |
 
 ### Rückgabewert
 
-`true` wenn SRS gültig ist,`false` ansonsten.
+`true`, wenn das SRS gültig ist, sonst `false`.
 
-### Bemerkungen
+## Bemerkungen
 
-Ein gültiges SRS muss ein gültiges Ellipsoid haben. - Das geografische SRS muss genau eine Ost/West-Achse, genau eine Nord/Süd-Achse und eine optionale Aufwärts-/Abwärtsachse haben (optionale Achse ist vorhanden, wenn das geografische SRS eine Verbindung aus dem geografischen 2D-SRS und vertikales SRS). - Das projizierte SRS muss genau eine Ost/West-Achse, genau eine Nord/Süd-Achse und eine optionale Aufwärts-/Abwärtsachse haben (optionale Achse ist vorhanden, wenn das projizierte SRS eine Verbindung aus dem geografischen 2D-SRS und dem vertikalen SRS ist). - Geozentrische SRS muss genau eine Ost/West-Achse, genau eine Nord/Süd-Achse und genau eine andere Achse haben. - Vertikale SRS muss genau eine Auf-/Ab-Achse haben. - Lokale SRS muss mindestens eine Achse haben. Achsenrichtungen werden nicht gemessen. - Verbund-SRS muss eine Kombination aus einem gültigen geografischen/projizierten und einem gültigen vertikalen SRS sein.
+Gültiges SRS muss einen gültigen Ellipsoid besitzen. - Geographic SRS muss genau eine East/West‑Achse, genau eine North/South‑Achse und optional eine Up/Down‑Achse haben (die optionale Achse ist vorhanden, wenn das Geographic SRS ein Compound aus einem 2D Geographic SRS und einem vertical SRS ist). - Projected SRS muss genau eine East/West‑Achse, genau eine North/South‑Achse und optional eine Up/Down‑Achse haben (die optionale Achse ist vorhanden, wenn das Projected SRS ein Compound aus einem 2D Geographic SRS und einem vertical SRS ist). - Geocentric SRS muss genau eine East/West‑Achse, genau eine North/South‑Achse und genau eine Other‑Achse haben. - Vertical SRS muss genau eine Up/Down‑Achse haben. - Local SRS muss mindestens eine Achse haben. Die Achsenrichtungen sind nicht maßgeblich. - Compound SRS muss eine Kombination aus einem gültigen Geographic/Projected und einem gültigen Vertical SRS sein.
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

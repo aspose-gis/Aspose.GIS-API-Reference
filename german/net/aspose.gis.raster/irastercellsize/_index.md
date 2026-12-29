@@ -1,14 +1,14 @@
 ---
-title: Interface IRasterCellSize
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Raster.IRasterCellSize koppel. Beschreibt die Größe den Maßstab und die Rotation einer Rasterzelle auf einer Karte.
+title: "Schnittstelle IRasterCellSize"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Raster.IRasterCellSize Schnittstelle. Beschreibt die Größenskala und Drehung einer Rasterzelle auf einer Karte."
 type: docs
-weight: 1340
+weight: 3780
 url: /de/net/aspose.gis.raster/irastercellsize/
 ---
 ## IRasterCellSize interface
 
-Beschreibt die Größe, den Maßstab und die Rotation einer Rasterzelle auf einer Karte.
+Beschreibt die Größe, den Maßstab und die Drehung einer Rasterzelle auf einer Karte.
 
 ```csharp
 public interface IRasterCellSize
@@ -18,16 +18,16 @@ public interface IRasterCellSize
 
 | Name | Beschreibung |
 | --- | --- |
-| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Ruft die Zellen- oder Pixelhöhe ab, immer positiv. |
-| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Ruft die x-Komponente der Zelle oder Pixelbreite (x-Skalierung) ab. |
-| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Ruft die y-Komponente der Zelle oder Pixelhöhe (y-Skala) ab, normalerweise negativ. |
-| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Ruft die x-Komponente der Zelle oder Pixelhöhe (x-Schrägstellung) ab. |
-| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Ruft die y-Komponente der Zellen- oder Pixelbreite (y-Schrägstellung) ab. |
-| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Ruft die Zellen- oder Pixelbreite ab, immer positiv. |
+| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Gibt die Höhe der Zelle oder des Pixels zurück, immer positiv. |
+| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Gibt die x‑Komponente der Zellen‑ oder Pixelbreite zurück (x‑Skala). |
+| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Gibt die y‑Komponente der Zellen‑ oder Pixelhöhe zurück (y‑Skala), typischerweise negativ. |
+| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Gibt die x‑Komponente der Zellen‑ oder Pixelhöhe zurück (x‑Schrägstellung). |
+| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Gibt die y‑Komponente der Zellen‑ oder Pixelbreite zurück (y‑Schrägstellung). |
+| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Gibt die Breite der Zelle oder des Pixels zurück, immer positiv. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

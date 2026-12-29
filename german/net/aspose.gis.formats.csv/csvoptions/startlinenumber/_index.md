@@ -1,14 +1,14 @@
 ---
-title: CsvOptions.StartLineNumber
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CsvOptions eigendom. Ruft eine nullbasierte Zeilennummer ab oder legt sie fest die beim Lesen der Daten an erster Stelle steht. Standard ist 0.
+title: "CsvOptions.StartLineNumber"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CsvOptions-Eigenschaft. Gibt eine nullbasierte Zeilennummer zurück oder setzt sie, die beim Lesen der Daten als erste verwendet wird. Standard ist 0."
 type: docs
 weight: 100
 url: /de/net/aspose.gis.formats.csv/csvoptions/startlinenumber/
 ---
 ## CsvOptions.StartLineNumber property
 
-Ruft eine nullbasierte Zeilennummer ab oder legt sie fest, die beim Lesen der Daten an erster Stelle steht. Standard ist 0.
+Liest oder setzt die nullbasierte Zeilennummer, die beim Lesen der Daten zuerst verwendet wird. Standard ist 0.
 
 ```csharp
 public int StartLineNumber { get; set; }
@@ -17,7 +17,7 @@ public int StartLineNumber { get; set; }
 ### Siehe auch
 
 * class [CsvOptions](../)
-* namensraum [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

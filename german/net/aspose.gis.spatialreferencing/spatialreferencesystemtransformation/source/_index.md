@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystemTransformation eigendom. Räumliches Bezugssystem der Quelle.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystemTransformation Eigenschaft. Quell-Referenzsystem"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
 ---
 ## SpatialReferenceSystemTransformation.Source property
 
-Räumliches Bezugssystem der Quelle.
+Quell‑Räumliches Referenzsystem.
 
 ```csharp
 public SpatialReferenceSystem Source { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Source { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

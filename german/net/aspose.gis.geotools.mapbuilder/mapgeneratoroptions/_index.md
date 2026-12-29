@@ -1,41 +1,41 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions klas. Optionen aus Geometrien auf Fläche oder Fläche erzeugen.
+title: "Klasse MapGeneratorOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions Klasse. Optionen zum Erzeugen von Geometrien auf Oberfläche oder Fläche."
 type: docs
-weight: 810
+weight: 2570
 url: /de/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Optionen aus Geometrien auf Fläche oder Fläche erzeugen.
+Optionen zum Erzeugen von Geometrien auf Oberfläche oder Fläche.
 
 ```csharp
 public class MapGeneratorOptions
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Default_Constructor |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Instanz mit Standardoptionen erstellen. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Höhe der Karte (Zeilenanzahl). |
-| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Breite der Karte (Spaltenanzahl). |
+| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Höhe der Karte (Anzahl der Zeilen). |
+| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Breite der Karte (Anzahl der Spalten). |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Objekte untereinander klonen. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Objekt zueinander klonen. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

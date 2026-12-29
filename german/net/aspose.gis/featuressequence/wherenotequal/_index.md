@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNotEqual
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Wählt Features aus deren Attributwert nicht dem angegebenen Wert entspricht.
+title: "FeaturesSequence.WhereNotEqual"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Wählt Features aus, deren Attributwert nicht dem angegebenen Wert entspricht."
 type: docs
-weight: 110
+weight: 120
 url: /de/net/aspose.gis/featuressequence/wherenotequal/
 ---
 ## FeaturesSequence.WhereNotEqual&lt;T&gt; method
 
-Wählt Features aus, deren Attributwert nicht dem angegebenen Wert entspricht.
+Wählt Features mit Attributwert, der nicht dem angegebenen Wert entspricht, aus.
 
 ```csharp
 public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ des Werts, mit dem verglichen werden soll. |
+| T | Typ des zu vergleichenden Wertes. |
 | attributeName | Attribut, nach dem gefiltert werden soll. |
-| value | Vergleichswert. |
+| Wert | Wert, mit dem verglichen wird. |
 
 ### Rückgabewert
 
-Features mit einem Attributwert, der nicht dem angegebenen Wert entspricht.
+Features mit Attributwert, der nicht dem angegebenen Wert entspricht.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | In dieser Feature-Sequenz ist kein Attribut mit einem solchen Namen vorhanden. |
+| ArgumentException | Kein Attribut mit diesem Namen existiert in dieser Feature-Sequenz. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

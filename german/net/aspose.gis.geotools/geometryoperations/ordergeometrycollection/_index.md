@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.OrderGeometryCollection
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeometryOperations methode. Geometriesammlung nach Typ in vier Sammlungen ordnen Punkt Linie Polygon und andere Typen
+title: "GeometryOperations.OrderGeometryCollection"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeometryOperations-Methode. Ordne die Geometriesammlung nach Typ in vier Sammlungen: Punkt, Linie, Polygon und anderer Typ"
 type: docs
-weight: 40
+weight: 80
 url: /de/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-Geometriesammlung nach Typ in vier Sammlungen ordnen (Punkt, Linie, Polygon und andere Typen)
+Ordne Geometriesammlung nach Typ in vier Sammlungen (Punkt, Linie, Polygon und anderer Typ)
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)
@@ -16,17 +16,17 @@ public static IGeometry OrderGeometryCollection(IGeometry geometry)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| geometry | IGeometry | Geometriesammlung zur Bestellung |
+| Geometrie | IGeometry | Geometriesammlung zur Sortierung |
 
 ### Rückgabewert
 
-Die Sammlung enthält vier Sammlungen (Punkt, Linie, Polygon und andere Typen)
+Die Sammlung enthält vier Sammlungen (Punkt, Linie, Polygon und anderer Typ)
 
 ### Siehe auch
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* namensraum [Aspose.Gis.GeoTools](../../geometryoperations/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

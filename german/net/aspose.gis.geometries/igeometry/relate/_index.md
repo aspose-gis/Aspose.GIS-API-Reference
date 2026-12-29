@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Relate
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometry methode. Bestimmt ob die DE9IMSchnittpunktmatrix dieser Geometrie und einer bestimmten Geometrie mit dem bereitgestellten Muster übereinstimmt.
+title: "IGeometry.Relate"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometry-Methode. Bestimmt, ob die DE9IM-Intersect-Matrix dieser Geometrie und einer angegebenen Geometrie dem bereitgestellten Muster entspricht."
 type: docs
 weight: 290
 url: /de/net/aspose.gis.geometries/igeometry/relate/
 ---
 ## IGeometry.Relate method
 
-Bestimmt, ob die DE-9IM-Schnittpunktmatrix dieser Geometrie und einer bestimmten Geometrie mit dem bereitgestellten Muster übereinstimmt.
+Bestimmt, ob die DE-9IM-Schnittmatrix dieser Geometrie und einer angegebenen Geometrie dem bereitgestellten Muster entspricht.
 
 ```csharp
 public bool Relate(IGeometry other, string intersectionPatternMatrix)
@@ -16,37 +16,39 @@ public bool Relate(IGeometry other, string intersectionPatternMatrix)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | IGeometry | Eine Geometrie. |
-| intersectionPatternMatrix | String | Ein Muster zum Abgleichen. Dies sollte eine Zeichenfolge mit einer Länge von 9 sein. Jedes Zeichen der Zeichenfolge repräsentiert die erwartete Abmessung einer Kreuzung: Zeichen 0 - zwischen Innenräumen der Geometrien.Buchstabe 1 - zwischen dem Inneren dieser Geometrie und der Grenze einer anderen Geometrie.Zeichen 2 - zwischen dem Inneren dieser Geometrie und dem Äußeren einer anderen Geometrie.Buchstabe 3 - zwischen der Grenze dieser Geometrie und dem Inneren einer anderen Geometrie.Zeichen 4 - zwischen Grenzen der Geometrien.Buchstabe 5 - zwischen der Grenze dieser Geometrie und dem Äußeren einer anderen Geometrie.Zeichen 6 - zwischen dem Äußeren dieser Geometrie und dem Inneren einer anderen Geometrie.Zeichen 7 - zwischen dem Äußeren dieser Geometrie und der Grenze einer anderen Geometrie.Zeichen 8 - zwischen den Außenseiten der Geometrien. Mögliche Werte für jedes Zeichen sind: * - beliebiger Wert;F - keine Kreuzung;T - jede Kreuzung;0 - Punktschnittpunkt (z. B. gemeinsamer Punkt);1 - Linienkreuzung (z. B. gemeinsames Liniensegment);2 - Gebietsschnittpunkt (z. B. gemeinsamer Teil eines Polygons); Zum Beispiel bedeutet ein Schnittpunktmuster "F0*******", dass es keinen Schnittpunkt zwischen den Geometrien geben sollte. Innenräume und der Schnittpunkt zwischen den Geometriegrenzen muss ein Punkt sein. Siehe OpenGIS Simple Features Specification für weitere Details zur Schnittpunktmatrix Muster. |
+| andere | IGeometry | Eine Geometrie. |
+| intersectionPatternMatrix | String | Ein Muster zum Abgleichen. Dies sollte ein String mit einer Länge von 9 sein. Jeder Charakter des Strings stellt die erwartete Dimension einer Schnittstelle dar: Zeichen 0 – zwischen den Innenräumen der Geometrien. Zeichen 1 – zwischen dem Innenraum dieser Geometrie und der Grenze einer anderen Geometrie. Zeichen 2 – zwischen dem Innenraum dieser Geometrie und dem Äußeren einer anderen Geometrie. Zeichen 3 – zwischen der Grenze dieser Geometrie und dem Innenraum einer anderen Geometrie. Zeichen 4 – zwischen den Grenzen der Geometrien. Zeichen 5 – zwischen der Grenze dieser Geometrie und dem Äußeren einer anderen Geometrie. Zeichen 6 – zwischen dem Äußeren dieser Geometrie und dem Innenraum einer anderen Geometrie. Zeichen 7 – zwischen dem Äußeren dieser Geometrie und der Grenze einer anderen Geometrie. Zeichen 8 – zwischen den Äußeren der Geometrien. Mögliche Werte jedes Zeichens sind: * – beliebiger Wert; F – keine Schnittmenge; T – irgendeine Schnittmenge; 0 – Punkt‑Schnitt (z. B. gemeinsamer Punkt); 1 – Linien‑Schnitt (z. B. gemeinsames Liniensegment); 2 – Flächen‑Schnitt (z. B. gemeinsamer Teil eines Polygons). Zum Beispiel bedeutet das Schnittmuster "F0*******", dass es keine Schnittmenge zwischen den Innenräumen der Geometrien geben darf und die Schnittmenge zwischen den Grenzen der Geometrien ein Punkt sein muss. Siehe OpenGIS Simple Features Specification für weitere Details zum Schnittmatrix‑Muster. |
 
 ### Rückgabewert
 
-`true` wenn diese Schnittpunktmatrix mit dem Muster übereinstimmt;`false` andernfalls.
+`true` wenn diese Schnittmatrix dem Muster entspricht; `false` sonst.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | *other* Ist`null`. |
-| ArgumentException | Eine der Geometrien ist ungültig, sodass der Vorgang nicht abgeschlossen werden kann. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) von Geometrien sind nicht gleichwertig. Sie können verwenden[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) um Geometrien in dasselbe räumliche Bezugssystem umzuwandeln. |
+| ArgumentNullException | *other* ist `null`. |
+| ArgumentException | Eine der Geometrien ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) der Geometrien sind nicht äquivalent. Sie können [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) verwenden, um Geometrien in dasselbe räumliche Referenzsystem zu konvertieren. |
 
-### Bemerkungen
+## Bemerkungen
 
-Diese Methode erstellt die DE-9IM-Schnittpunktmatrix und gleicht sie mit dem Muster ab Siehe OpenGIS Simple Features Specification für weitere Details zur DE-9IM-Schnittpunktmatrix.
+Diese Methode erstellt die DE-9IM-Schnittmatrix und vergleicht sie mit dem Muster. Siehe OpenGIS Simple Features Specification für weitere Details zur DE-9IM-Schnittmatrix.
 
-### Beispiele
+## Beispiele
 
-Der folgende Code:  erkennt, ob Geometrien räumlich gleich sind.
+Der folgende Code:
 
 ```csharp
 geometry.Relate(other, "T*F**FFF*");
 ```
 
+erkennt, ob Geometrien räumlich gleich sind.
+
 ### Siehe auch
 
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

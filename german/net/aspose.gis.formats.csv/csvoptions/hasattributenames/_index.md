@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.HasAttributeNames
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CsvOptions eigendom. Bestimmt ob eine Kopfzeile mit Attributnamen vorhanden ist. Standard isttrue .
+title: "CsvOptions.HasAttributeNames"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CsvOptions-Eigenschaft. Bestimmt, ob eine Kopfzeile mit Attributnamen vorhanden ist. Standard ist true"
 type: docs
 weight: 90
 url: /de/net/aspose.gis.formats.csv/csvoptions/hasattributenames/
 ---
 ## CsvOptions.HasAttributeNames property
 
-Bestimmt, ob eine Kopfzeile mit Attributnamen vorhanden ist. Standard ist`true` .
+Bestimmt, ob eine Kopfzeile mit Attributnamen vorhanden ist. Standard ist `true`.
 
 ```csharp
 public bool HasAttributeNames { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Im Falle von`true` A[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) wird entsprechend der Kopfzeile benannt. Sonst wird es wie folgt benannt:`Feld_1, Feld_2 usw.`
+Im Falle von `true` wird ein [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) gemäß der Kopfzeile benannt. Andernfalls wird es benannt als: `field_1, field_2, etc.`
 
 ### Siehe auch
 
 * class [CsvOptions](../)
-* namensraum [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

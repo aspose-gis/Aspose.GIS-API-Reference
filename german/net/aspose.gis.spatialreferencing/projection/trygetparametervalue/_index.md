@@ -1,14 +1,14 @@
 ---
-title: Projection.TryGetParameterValue
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Projection methode. Ruft Parameter mit dem angegebenen Namen dieser Projektion ab. Wenn es keinen solchen Parameter gibt  kehrt zurücknull .
+title: "Projection.TryGetParameterValue"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Projection-Methode. Gibt den Parameter mit dem angegebenen Namen dieser Projektion zurück. Wenn ein solcher Parameter nicht existiert, wird null zurückgegeben."
 type: docs
 weight: 60
 url: /de/net/aspose.gis.spatialreferencing/projection/trygetparametervalue/
 ---
 ## Projection.TryGetParameterValue method
 
-Ruft Parameter mit dem angegebenen Namen dieser Projektion ab. Wenn es keinen solchen Parameter gibt - kehrt zurück`null` .
+Liefert den Parameter mit dem angegebenen Namen dieser Projektion. Wenn ein solcher Parameter nicht existiert, wird `null` zurückgegeben.
 
 ```csharp
 public double? TryGetParameterValue(string name, ParameterType type = ParameterType.Other)
@@ -16,24 +16,24 @@ public double? TryGetParameterValue(string name, ParameterType type = ParameterT
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name des Parameters. |
-| type | ParameterType | Typ des Parameters. Definiert den Einheitenfaktor, der aufgehoben wird: wenn Typ istLinear Dann[`LinearParametersUnit`](../linearparametersunit/) wird aufgehoben und das Ergebnis wird in Metern angezeigt. wenn Typ istAngular Dann[`AngularParametersUnit`](../angularparametersunit/) wird aufgehoben und das Ergebnis wird in Radianten angegeben. wenn der Typ istOtherDer Parameterwert wird unverändert zurückgegeben. |
+| Name | String | Name des Parameters. |
+| type | ParameterType | Typ des Parameters. Definiert den Einheitfaktor, der entfernt wird: wenn der Typ Linear ist, wird [`LinearParametersUnit`](../linearparametersunit/) entfernt und das Ergebnis ist in Metern. wenn der Typ Angular ist, wird [`AngularParametersUnit`](../angularparametersunit/) entfernt und das Ergebnis ist in Radianten. wenn der Typ Other ist, wird der Parameterwert unverändert zurückgegeben. |
 
 ### Rückgabewert
 
-Parameter mit angegebenem Namen oder`null` wenn es nicht vorhanden ist.
+Parameter mit angegebenem Namen oder `null`, wenn er nicht vorhanden ist.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist null. |
+| ArgumentNullException | Argument ist null. |
 
 ### Siehe auch
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

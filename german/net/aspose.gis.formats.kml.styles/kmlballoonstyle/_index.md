@@ -1,37 +1,37 @@
 ---
-title: Class KmlBalloonStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle klas. Gibt an wie die Beschreibungssprechblase gezeichnet wird.
+title: "Klasse KmlBalloonStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle Klasse. Gibt an, wie der Beschreibungsballon gezeichnet wird"
 type: docs
-weight: 430
+weight: 2070
 url: /de/net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ---
 ## KmlBalloonStyle class
 
-Gibt an, wie die Beschreibungssprechblase gezeichnet wird.
+Gibt an, wie das Beschreibungs-Ballon gezeichnet wird.
 
 ```csharp
 public class KmlBalloonStyle
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [KmlBalloonStyle](kmlballoonstyle/)() | Default_Constructor |
+| [KmlBalloonStyle](kmlballoonstyle/)() | Der Standardkonstruktor. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Gibt die Hintergrundfarbe des Grafikelements an. Standardwert istWhite . |
-| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Steuert, ob die Sprechblase angezeigt oder ausgeblendet wird. Standardwert istShow |
-| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Gibt den in der Sprechblase angezeigten Text an. Standardwert ist`null` . |
-| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Gibt die Vordergrundfarbe des Textes an. Standardwert istBlack . |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Gibt die Hintergrundfarbe des grafischen Elements an. Standardwert ist Weiß. |
+| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Steuert, ob der Ballon angezeigt oder ausgeblendet wird. Standardwert ist Anzeigen |
+| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Gibt den im Ballon angezeigten Text an. Standardwert ist `null`. |
+| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Gibt die Vordergrundfarbe des Textes an. Standardwert ist Schwarz. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

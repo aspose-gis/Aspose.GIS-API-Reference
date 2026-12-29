@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.GetEnumerator
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CompoundCurve methode. Gibt einen Enumerator zurück der die Auflistung durchläuft.
+title: "CompoundCurve.GetEnumerator"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CompoundCurve-Methode. Gibt einen Enumerator zurück, der die Sammlung durchläuft."
 type: docs
 weight: 150
 url: /de/net/aspose.gis.geometries/compoundcurve/getenumerator/
 ---
 ## CompoundCurve.GetEnumerator method
 
-Gibt einen Enumerator zurück, der die Auflistung durchläuft.
+Gibt einen Enumerator zurück, der die Sammlung durchläuft.
 
 ```csharp
 public IEnumerator<ICurve> GetEnumerator()
@@ -16,13 +16,13 @@ public IEnumerator<ICurve> GetEnumerator()
 
 ### Rückgabewert
 
-Ein Enumerator, der zum Durchlaufen der Auflistung verwendet werden kann.
+Ein Enumerator, der verwendet werden kann, um die Sammlung zu durchlaufen.
 
 ### Siehe auch
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* namensraum [Aspose.Gis.Geometries](../../compoundcurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Dataset.Driver
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset eigendom. Ruft die abDriver die dieses Dataset instanziiert hat.
+title: "Dataset.Driver"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Eigenschaft. Gibt den Treiber zurück, der diesen Datensatz instanziiert hat"
 type: docs
 weight: 50
 url: /de/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-Ruft die ab`Driver` die dieses Dataset instanziiert hat.
+Gibt den `Driver` zurück, der diesen Datensatz instanziiert hat.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

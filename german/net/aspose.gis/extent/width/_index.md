@@ -1,14 +1,14 @@
 ---
-title: Extent.Width
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent eigendom. Breite der Ausdehnung.
+title: "Extent.Width"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Eigenschaft. Breite des Extents"
 type: docs
 weight: 60
 url: /de/net/aspose.gis/extent/width/
 ---
 ## Extent.Width property
 
-Breite der Ausdehnung.
+Breite des Ausdehnungsbereichs.
 
 ```csharp
 public double Width { get; }
@@ -17,7 +17,7 @@ public double Width { get; }
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

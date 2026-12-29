@@ -1,9 +1,9 @@
 ---
-title: Interface IAttributesConverter
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.IAttributesConverter koppel. Ein benutzerdefinierter Konverter für Ebenenattribute.
+title: "Schnittstelle IAttributesConverter"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.IAttributesConverter Schnittstelle. Ein benutzerdefinierter Konverter für Ebenenattribute"
 type: docs
-weight: 1250
+weight: 3030
 url: /de/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
@@ -18,11 +18,11 @@ public interface IAttributesConverter
 
 | Name | Beschreibung |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Passt a[`FeatureAttribute`](../featureattribute/) wie für die Zielebene erforderlich. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Passt ein [`FeatureAttribute`](../featureattribute/) nach Bedarf für die Ziel‑Ebene an. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

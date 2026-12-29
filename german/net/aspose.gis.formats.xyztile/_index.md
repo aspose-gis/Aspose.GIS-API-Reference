@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.XyzTile
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.XyzTile Namespace bietet Klassen für die Arbeit mit dem XyzTileFormat.
+title: "Aspose.Gis.Formats.XyzTile"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Der Aspose.Gis.Formats.XyzTile-Namespace stellt Klassen zum Arbeiten mit dem XyzTile-Format bereit."
 type: docs
-weight: 210
+weight: 470
 url: /de/net/aspose.gis.formats.xyztile/
 ---
-`Aspose.Gis.Formats.XyzTile` Namespace bietet Klassen für die Arbeit mit dem XyzTile-Format.
+`Aspose.Gis.Formats.XyzTile` Namespace stellt Klassen zum Arbeiten mit dem XyzTile-Format bereit.
 
 ## Klassen
 
 | Klasse | Beschreibung |
 | --- | --- |
 | [XyzConnection](./xyzconnection/) | Eine Verbindung für das XyzTiles-Format. |
-| [XyzTiles](./xyztiles/) | A XyzTiles bieten Zugriff aufXyzTile Objekte. |
-| [XyzTilesDriver](./xyztilesdriver/) | Ein Treiber für die gekachelten XYZ-Webkarten. |
+| [XyzTiles](./xyztiles/) | Ein XyzTiles bietet Zugriff auf XyzTile-Objekte. |
+| [XyzTilesDriver](./xyztilesdriver/) | Ein Treiber für die XYZ-geteilten Webkarten. |
 
 

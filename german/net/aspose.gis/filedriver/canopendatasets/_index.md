@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenDatasets
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Datensätze öffnen kann.
+title: "FileDriver.CanOpenDatasets"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileDriver-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Datensätze öffnen kann"
 type: docs
 weight: 30
 url: /de/net/aspose.gis/filedriver/canopendatasets/
 ---
 ## FileDriver.CanOpenDatasets property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Datensätze öffnen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Datensätze öffnen kann.
 
 ```csharp
 public virtual bool CanOpenDatasets { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Datensätze öffnen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Datensätze öffnen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [FileDriver](../)
-* namensraum [Aspose.Gis](../../filedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

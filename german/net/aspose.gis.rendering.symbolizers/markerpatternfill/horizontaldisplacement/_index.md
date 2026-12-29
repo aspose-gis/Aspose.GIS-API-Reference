@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.HorizontalDisplacement
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MarkerPatternFill eigendom. Gibt den horizontalen Versatz für Markierungen in einer geraden horizontalen Linie an.
+title: "MarkerPatternFill.HorizontalDisplacement"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MarkerPatternFill-Eigenschaft. Gibt den horizontalen Versatz für Marker in geraden horizontalen Zeilen an."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontaldisplacement/
 ---
 ## MarkerPatternFill.HorizontalDisplacement property
 
-Gibt den horizontalen Versatz für Markierungen in einer geraden horizontalen Linie an.
+Gibt den horizontalen Versatz für Marker in geraden horizontalen Linien an.
 
 ```csharp
 public Measurement HorizontalDisplacement { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalDisplacement { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

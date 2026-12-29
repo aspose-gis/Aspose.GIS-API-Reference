@@ -1,9 +1,9 @@
 ---
-title: Class EsriAsciiDriver
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver klas. Ein Treiber für das Esri ASCII Grid.
+title: "Klasse EsriAsciiDriver"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver Klasse. Ein Treiber für das Esri ASCII‑Raster"
 type: docs
-weight: 210
+weight: 1800
 url: /de/net/aspose.gis.formats.esriascii/esriasciidriver/
 ---
 ## EsriAsciiDriver class
@@ -18,7 +18,7 @@ public class EsriAsciiDriver : RasterDriver
 
 | Name | Beschreibung |
 | --- | --- |
-| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Ruft einen Wert ab, der angibt, ob dieser Treiber Rasterebenen öffnen kann. |
+| override [CanOpenLayers](../../aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/) { get; } | Gibt einen Wert zurück, der angibt, ob dieser Treiber Rasterebenen öffnen kann. |
 
 ## Methoden
 
@@ -34,7 +34,7 @@ public class EsriAsciiDriver : RasterDriver
 ### Siehe auch
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* namensraum [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
+* assembly [Aspose.GIS](../../)
 
 

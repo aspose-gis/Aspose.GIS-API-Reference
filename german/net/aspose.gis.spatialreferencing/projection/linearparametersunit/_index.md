@@ -1,7 +1,7 @@
 ---
-title: Projection.LinearParametersUnit
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Projection eigendom. Einheit die für lineare Parameter verwendet wird.
+title: "Projection.LinearParametersUnit"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Projection-Eigenschaft. Einheit, die für lineare Parameter verwendet wird."
 type: docs
 weight: 20
 url: /de/net/aspose.gis.spatialreferencing/projection/linearparametersunit/
@@ -18,7 +18,7 @@ public Unit LinearParametersUnit { get; }
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

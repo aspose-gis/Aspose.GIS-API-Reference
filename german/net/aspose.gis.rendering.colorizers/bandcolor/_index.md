@@ -1,24 +1,24 @@
 ---
-title: Class BandColor
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Colorizers.BandColor klas. Assoziiert Bandwerte und eine Farbkomponente für den angegebenen Bandindex. Bandwerte zwischen Min und Max werden linear interpoliert.
+title: "Klasse BandColor"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Colorizers.BandColor Klasse. Verknüpft Bandwerte und eine Farbkomponente für den angegebenen Bandindex. Bandwerte zwischen Minimum und Maximum werden linear interpoliert."
 type: docs
-weight: 1500
+weight: 3950
 url: /de/net/aspose.gis.rendering.colorizers/bandcolor/
 ---
 ## BandColor class
 
-Assoziiert Bandwerte und eine Farbkomponente für den angegebenen Bandindex. Bandwerte zwischen Min und Max werden linear interpoliert.
+Ordnet Bandwerte und eine Farbkomponente für den angegebenen Bandindex zu. Bandwerte zwischen Minimum und Maximum werden linear interpoliert.
 
 ```csharp
 public class BandColor
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [BandColor](bandcolor/)() | Default_Constructor |
+| [BandColor](bandcolor/)() | Initialisiert eine neue Instanz der `BandColor` Klasse. |
 
 ## Eigenschaften
 
@@ -26,11 +26,11 @@ public class BandColor
 | --- | --- |
 | [BandIndex](../../aspose.gis.rendering.colorizers/bandcolor/bandindex/) { get; set; } | Gibt den Index des Bands an. Die Nummerierung beginnt bei 0. |
 | [Max](../../aspose.gis.rendering.colorizers/bandcolor/max/) { get; set; } | Gibt den Maximalwert an. |
-| [Min](../../aspose.gis.rendering.colorizers/bandcolor/min/) { get; set; } | Gibt den Mindestwert an. |
+| [Min](../../aspose.gis.rendering.colorizers/bandcolor/min/) { get; set; } | Gibt den minimalen Wert an. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

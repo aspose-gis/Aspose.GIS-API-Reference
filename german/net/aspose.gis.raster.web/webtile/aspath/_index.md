@@ -1,7 +1,7 @@
 ---
-title: WebTile.AsPath
-second_title: Aspose.GIS für .NET-API-Referenz
-description: WebTile methode. Stellt den Kachelinhalt als URL oder Pfad zu einer Datei dar.
+title: "WebTile.AsPath"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "WebTile-Methode. Präsentiert den Kachelinhalt als Url oder Pfad zu einer Datei"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.raster.web/webtile/aspath/
@@ -16,12 +16,12 @@ public abstract string AsPath()
 
 ### Rückgabewert
 
-URL oder Pfad zu einer Datei
+Url oder Pfad zu einer Datei
 
 ### Siehe auch
 
 * class [WebTile](../)
-* namensraum [Aspose.Gis.Raster.Web](../../webtile/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

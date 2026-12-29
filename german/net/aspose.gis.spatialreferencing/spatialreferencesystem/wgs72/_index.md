@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Wgs72
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. WGS 72 EPSG4322 Raumbezugssystem.
+title: "SpatialReferenceSystem.Wgs72"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem-Eigenschaft. WGS 72 EPSG4322 räumliches Bezugssystem"
 type: docs
 weight: 320
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs72/
 ---
 ## SpatialReferenceSystem.Wgs72 property
 
-WGS 72 (EPSG:4322) Raumbezugssystem.
+WGS 72 (EPSG:4322) räumliches Referenzsystem.
 
 ```csharp
 public static GeographicSpatialReferenceSystem Wgs72 { get; }
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Wgs72 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

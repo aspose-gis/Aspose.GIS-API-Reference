@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePolygons
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeoGenerator methode. Erstellt einen neuen IPolygonEnumerator mit einer bestimmten Anzahl zufälliger Elemente die alle innerhalb einer bestimmten Ausdehnung liegen.
+title: "GeoGenerator.ProducePolygons"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeoGenerator-Methode. Erstellt einen neuen IPolygon-Enumerator mit einer angegebenen Anzahl zufälliger Elemente, die alle innerhalb eines angegebenen Ausdehnungsbereichs liegen."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.geotools/geogenerator/producepolygons/
 ---
 ## GeoGenerator.ProducePolygons method
 
-Erstellt einen neuen IPolygon-Enumerator mit einer bestimmten Anzahl zufälliger Elemente, die alle innerhalb einer bestimmten Ausdehnung liegen.
+Erstellt einen neuen IPolygon Enumerator mit einer angegebenen Anzahl zufälliger Elemente, die alle innerhalb eines angegebenen Ausdehnungsbereichs liegen.
 
 ```csharp
 public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGeneratorOptions options)
@@ -16,21 +16,21 @@ public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGenerato
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | Extent | Angegebener Bereich (vgl[`Ausmaß`](../../../aspose.gis/extent/)) |
-| options | PolygonGeneratorOptions | Optionen zum Erstellen von Polygonen (siehe[`PolygonGeneratorOptionen`](../../polygongeneratoroptions/)) |
+| rect | Extent | Angegebener Bereich (siehe [`Extent`](../../../aspose.gis/extent/)) |
+| options | PolygonGeneratorOptions | Optionen zur Polygonerstellung (siehe [`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
 
 ### Rückgabewert
 
-Array von Polygonen (siehe Aufzählung von[`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
+Array von Polygonen (siehe Aufzählung von [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
 | ArgumentOutOfRangeException | Die Anzahl der Polygone muss größer als eins sein. |
-| NullReferenceException | Extent muss einen Wert haben (nicht NULL sein) |
-| ArgumentException | Die minimale und maximale Länge müssen ungleich und größer als 0 sein |
-| ArgumentException | Die maximale Länge muss größer sein als die minimale |
+| NullReferenceException | Extent muss einen Wert haben (darf nicht NULL sein) |
+| ArgumentException | Die minimale und maximale Länge müssen ungleich und größer als 0 sein. |
+| ArgumentException | Die maximale Länge muss größer als die minimale sein. |
 
 ### Siehe auch
 
@@ -38,7 +38,7 @@ Array von Polygonen (siehe Aufzählung von[`IPolygon`](../../../aspose.gis.geome
 * class [Extent](../../../aspose.gis/extent/)
 * class [PolygonGeneratorOptions](../../polygongeneratoroptions/)
 * class [GeoGenerator](../)
-* namensraum [Aspose.Gis.GeoTools](../../geogenerator/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

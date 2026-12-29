@@ -1,27 +1,27 @@
 ---
-title: Geometry.IsEmpty
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry eigendom. Ruft einen Wert ab der angibt ob diese Instanz leer ist.
+title: "Geometry.IsEmpty"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Eigenschaft. Gibt einen Wert zurück, der angibt, ob diese Instanz leer ist."
 type: docs
 weight: 70
 url: /de/net/aspose.gis.geometries/geometry/isempty/
 ---
 ## Geometry.IsEmpty property
 
-Ruft einen Wert ab, der angibt, ob diese Instanz leer ist.
+Ermittelt einen Wert, der angibt, ob diese Instanz leer ist.
 
 ```csharp
 public virtual bool IsEmpty { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` wenn diese Instanz leer ist; ansonsten,`false` .
+`true`, wenn diese Instanz leer ist; andernfalls `false`.
 
 ### Siehe auch
 
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

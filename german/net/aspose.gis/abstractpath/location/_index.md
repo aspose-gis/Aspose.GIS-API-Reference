@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.Location
-second_title: Aspose.GIS für .NET-API-Referenz
-description: AbstractPath eigendom. Ruft eine Zeichenfolgendarstellung des Speicherorts davon abAbstrakterPfad .
+title: "AbstractPath.Location"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "AbstractPath-Eigenschaft. Gibt eine String-Darstellung des Speicherorts dieses AbstractPath zurück."
 type: docs
 weight: 30
 url: /de/net/aspose.gis/abstractpath/location/
 ---
 ## AbstractPath.Location property
 
-Ruft eine Zeichenfolgendarstellung des Speicherorts davon ab`AbstrakterPfad` .
+Liest eine Zeichenkettenrepräsentation des Speicherorts dieses `AbstractPath`.
 
 ```csharp
 public abstract string Location { get; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Alle zwei[`AbstractPath`](../) ist das gleich`Location` zeigen auf dieselbe Datei oder dasselbe Verzeichnis. Die Zeichenfolgendarstellung muss verwendet werden[`Separator`](../separator/) Verzeichnisebenen zu trennen. Beispielsweise ist ein Speicherort für das lokale Dateisystem ein Dateisystempfad, für Azure-Blobs kann es ein Pfad zum Blob innerhalb eines Blob-Containers sein.
+Alle zwei [`AbstractPath`](../)-Instanzen, deren `Location`s gleich sind, verweisen auf dieselbe Datei oder dasselbe Verzeichnis. Die String-Darstellung muss [`Separator`](../separator/) verwenden, um Verzeichnisebenen zu trennen. Als Beispiel ist für das lokale Dateisystem ein Speicherort ein Dateisystempfad, für Azure-Blobs kann er ein Pfad zum Blob innerhalb eines Blob-Containers sein.
 
 ### Siehe auch
 
 * class [AbstractPath](../)
-* namensraum [Aspose.Gis](../../abstractpath/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

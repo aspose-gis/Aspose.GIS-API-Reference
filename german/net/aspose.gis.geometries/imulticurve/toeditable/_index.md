@@ -1,14 +1,14 @@
 ---
-title: IMultiCurve.ToEditable
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IMultiCurve methode. Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+title: "IMultiCurve.ToEditable"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IMultiCurve-Methode. Gibt eine editierbare Kopie dieser Geometrie zurück."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.geometries/imulticurve/toeditable/
 ---
 ## IMultiCurve.ToEditable method
 
-Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+Liefert eine editierbare Kopie dieser Geometrie.
 
 ```csharp
 public MultiCurve ToEditable()
@@ -16,13 +16,13 @@ public MultiCurve ToEditable()
 
 ### Rückgabewert
 
-Eine bearbeitbare Kopie dieser Geometrie.
+Eine editierbare Kopie dieser Geometrie.
 
 ### Siehe auch
 
 * class [MultiCurve](../../multicurve/)
 * interface [IMultiCurve](../)
-* namensraum [Aspose.Gis.Geometries](../../imulticurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 

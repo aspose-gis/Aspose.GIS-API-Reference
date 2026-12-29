@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Max
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterStatistics eigendom. Maximalwert der gezählten Zellen oder Pixelwerte.
+title: "RasterStatistics.Max"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterStatistics Eigenschaft. Maximalwert der gezählten Zellen oder Pixelwerte"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.raster/rasterstatistics/max/
@@ -17,7 +17,7 @@ public double? Max { get; }
 ### Siehe auch
 
 * class [RasterStatistics](../)
-* namensraum [Aspose.Gis.Raster](../../rasterstatistics/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

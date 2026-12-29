@@ -1,9 +1,9 @@
 ---
-title: Drivers.Shapefile
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für das ShapefileFormat.
+title: "Drivers.Shapefile"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für das Shapefile-Format"
 type: docs
-weight: 160
+weight: 210
 url: /de/net/aspose.gis/drivers/shapefile/
 ---
 ## Drivers.Shapefile property
@@ -18,7 +18,7 @@ public static ShapefileDriver Shapefile { get; }
 
 * class [ShapefileDriver](../../../aspose.gis.formats.shapefile/shapefiledriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.XTranslate
-second_title: Aspose.GIS für .NET-API-Referenz
-description: TopoJsonTransform eigendom. Übersetzen um auf XKoordinate anzuwenden.
+title: "TopoJsonTransform.XTranslate"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "TopoJsonTransform-Eigenschaft. Verschiebung, die auf die X-Koordinate angewendet wird"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.formats.topojson/topojsontransform/xtranslate/
 ---
 ## TopoJsonTransform.XTranslate property
 
-Übersetzen, um auf X-Koordinate anzuwenden.
+Verschiebung, die auf die X‑Koordinate angewendet wird.
 
 ```csharp
 public double XTranslate { get; set; }
@@ -17,7 +17,7 @@ public double XTranslate { get; set; }
 ### Siehe auch
 
 * class [TopoJsonTransform](../)
-* namensraum [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

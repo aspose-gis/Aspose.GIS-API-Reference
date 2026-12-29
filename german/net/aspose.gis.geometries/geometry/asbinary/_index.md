@@ -1,14 +1,14 @@
 ---
-title: Geometry.AsBinary
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry methode. Übersetzt diese Geometrie in ihre bekannte binäre Darstellung.
+title: "Geometry.AsBinary"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Methode. Übersetzt diese Geometrie in ihre WellKnown Binary-Darstellung."
 type: docs
 weight: 110
 url: /de/net/aspose.gis.geometries/geometry/asbinary/
 ---
 ## AsBinary() {#asbinary}
 
-Übersetzt diese Geometrie in ihre bekannte binäre Darstellung.
+Übersetzt diese Geometrie in ihre Well‑Known‑Binary‑Darstellung.
 
 ```csharp
 public byte[] AsBinary()
@@ -16,23 +16,23 @@ public byte[] AsBinary()
 
 ### Rückgabewert
 
-Bekannte binäre Darstellung dieser Geometrie.
+Well-Known Binary-Darstellung dieser Geometrie.
 
-### Bemerkungen
+## Bemerkungen
 
-Die Ausgabe dieser Methode ist inIso WKB-Variante.
+Die Ausgabe dieser Methode ist in der Iso WKB-Variante.
 
 ### Siehe auch
 
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsBinary(WkbVariant) {#asbinary_1}
 
-Übersetzt diese Geometrie in ihre bekannte binäre Darstellung.
+Übersetzt diese Geometrie in ihre Well‑Known‑Binary‑Darstellung.
 
 ```csharp
 public byte[] AsBinary(WkbVariant variant)
@@ -40,24 +40,24 @@ public byte[] AsBinary(WkbVariant variant)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| variant | WkbVariant | Zu verwendende bekannte binäre Variante. |
+| Variante | WkbVariant | Zu verwendende Well-Known Binary-Variante. |
 
 ### Rückgabewert
 
-Bekannte binäre Darstellung dieser Geometrie.
+Well-Known Binary-Darstellung dieser Geometrie.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| NotSupportedException | Geometrie kann in gewünschter WKB-Variante nicht dargestellt werden. Derzeit passiert dies when [`HasCurveGeometry`](../hascurvegeometry/) der Geometrie ist`true` und WKB-Variante is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* ist nicht gültig[`WkbVariant`](../../wkbvariant/). |
+| NotSupportedException | Geometry kann nicht in der angeforderten WKB-Variante dargestellt werden. Derzeit tritt dies auf, wenn [`HasCurveGeometry`](../hascurvegeometry/) der Geometrie `true` ist und die WKB-Variante SimpleFeatureAccessOutdated ist. |
+| ArgumentOutOfRangeException | *variant* ist kein gültiger [`WkbVariant`](../../wkbvariant/). |
 
 ### Siehe auch
 
 * enum [WkbVariant](../../wkbvariant/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

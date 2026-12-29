@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.ScaleX
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterCellSize eigendom. Ruft die xKomponente der Pixelbreite xSkalierung ab oder legt sie fest.
+title: "RasterCellSize.ScaleX"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterCellSize Eigenschaft. Liest oder setzt die x-Komponente der Pixelbreite xscale"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.raster/rastercellsize/scalex/
 ---
 ## RasterCellSize.ScaleX property
 
-Ruft die x-Komponente der Pixelbreite (x-Skalierung) ab oder legt sie fest.
+Liest oder setzt die x-Komponente der Pixelbreite (x-Skala).
 
 ```csharp
 public double ScaleX { get; set; }
@@ -17,7 +17,7 @@ public double ScaleX { get; set; }
 ### Siehe auch
 
 * class [RasterCellSize](../)
-* namensraum [Aspose.Gis.Raster](../../rastercellsize/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

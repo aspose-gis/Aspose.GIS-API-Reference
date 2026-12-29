@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationDriverOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ConversionOptions eigendom. Treiberspezifische Optionen für die Zielebene.
+title: "ConversionOptions.DestinationDriverOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ConversionOptions-Eigenschaft. Treiberspezifische Optionen für die Ziel‑Ebene"
 type: docs
 weight: 30
 url: /de/net/aspose.gis/conversionoptions/destinationdriveroptions/
 ---
 ## ConversionOptions.DestinationDriverOptions property
 
-Treiberspezifische Optionen für die Zielebene.
+Treiberabhängige Optionen für die Zielschicht.
 
 ```csharp
 public DriverOptions DestinationDriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions DestinationDriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* namensraum [Aspose.Gis](../../conversionoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

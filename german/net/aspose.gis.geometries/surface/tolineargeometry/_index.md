@@ -1,14 +1,14 @@
 ---
-title: Surface.ToLinearGeometry
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Surface methode. Ruft eine ungefähre oder äquivalente NichtKurvenVersion dieser Geometrie unter Verwendung der Vorgabe abToleranz .
+title: "Surface.ToLinearGeometry"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Surface-Methode. Gibt eine approximative oder äquivalente nicht-krümmende Version dieser Geometrie zurück, die die Standardtoleranz verwendet."
 type: docs
 weight: 40
 url: /de/net/aspose.gis.geometries/surface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der Vorgabe ab`Toleranz` .
+Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der Standard‑`tolerance`.
 
 ```csharp
 public IPolygon ToLinearGeometry()
@@ -16,26 +16,26 @@ public IPolygon ToLinearGeometry()
 
 ### Rückgabewert
 
-A[`IPolygon`](../../ipolygon/) die ungefähr oder gleichwertig ist`IOberfläche`. Dies ist das Äquivalent zu[`ToLinearGeometry`](../../isurface/tolineargeometry/) with default`Toleranz` . Standard`Toleranz` s Wert ist abhängig von[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dieser Geometrie:  Für prognostizierte SRS beträgt die Toleranz 0,001 Meter (in SRS-Einheiten) Für die geografische SRS-Toleranz gilt`1e-5` Grad (in SRS-Einheiten) Für unbekannte SRS-Toleranz ist`1e-5` Weitere Einzelheiten darüber, welche Transformationen angewendet werden, finden Sie unter[`ToLinearGeometry`](../../isurface/tolineargeometry/) Spezifikation.
+Ein [`IPolygon`](../../ipolygon/), das diesem `ISurface` approximiert oder äquivalent ist. Dies ist das Äquivalent zu [`ToLinearGeometry`](../../isurface/tolineargeometry/) mit der Standard-`tolerance`. Der Wert der Standard-`tolerance` hängt vom [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dieser Geometrie ab:  Für projizierte SRS beträgt die Toleranz 0,001 Meter (in SRS-Einheiten)  Für geografische SRS beträgt die Toleranz `1e-5` Grad (in SRS-Einheiten)  Für unbekannte SRS beträgt die Toleranz `1e-5`  Weitere Details zu den angewendeten Transformationen finden Sie in der Spezifikation von [`ToLinearGeometry`](../../isurface/tolineargeometry/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Diese Geometrie ist so ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| InvalidOperationException | Diese Geometrie ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
 
 ### Siehe auch
 
 * interface [IPolygon](../../ipolygon/)
 * class [Surface](../)
-* namensraum [Aspose.Gis.Geometries](../../surface/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der angegebenen ab`Toleranz` .
+Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der angegebenen `tolerance`.
 
 ```csharp
 public IPolygon ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IPolygon ToLinearGeometry(double tolerance)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| tolerance | Double | Die`Toleranz`benutzen. Das Ergebnis ist garantiert kleiner als`Toleranz` weg von der gekrümmten Geometrie, es sei denn, die Anzahl der Punkte, die zum Linearisieren der Geometrie benötigt wird, überschreitet das Maximum pro Quadrant, entspricht derzeit 10000 Punkten. |
+| Toleranz | Double | Die zu verwendende `tolerance`. Das Ergebnis ist garantiert weniger als `tolerance` von der gekrümmten Geometrie entfernt, es sei denn, die Anzahl der Punkte, die zur Lineariserung der Geometrie benötigt werden, überschreitet das pro Quadrant maximal zulässige Limit, das derzeit 10000 Punkte beträgt. |
 
 ### Rückgabewert
 
-A[`IPolygon`](../../ipolygon/) die ungefähr oder gleichwertig ist`IOberfläche` :  Wenn dieses Objekt ist[`IPolygon`](../../ipolygon/) selbst ist das Ergebnis äquivalent zu diesem Objekt Wenn dieses Objekt es nicht ist[`IPolygon`](../../ipolygon/) es ist linearisiert und[`IPolygon`](../../ipolygon/) wird erstellt
+Ein [`IPolygon`](../../ipolygon/), das diesem `ISurface` approximiert oder äquivalent ist:  Wenn dieses Objekt selbst ein [`IPolygon`](../../ipolygon/) ist, ist das Ergebnis diesem Objekt gleich. Wenn dieses Objekt kein [`IPolygon`](../../ipolygon/) ist, wird es linearisiert und ein [`IPolygon`](../../ipolygon/) wird erstellt.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentOutOfRangeException | `Toleranz` kleiner oder gleich ist`0` . |
-| InvalidOperationException | Diese Geometrie ist so ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentOutOfRangeException | `tolerance` ist kleiner oder gleich `0`. |
+| InvalidOperationException | Diese Geometrie ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
 
 ### Siehe auch
 
 * interface [IPolygon](../../ipolygon/)
 * class [Surface](../)
-* namensraum [Aspose.Gis.Geometries](../../surface/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetExtent
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer methode. Berechnet eine räumliche Ausdehnung dieses Layers.
+title: "RasterLayer.GetExtent"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Methode. Berechnet den räumlichen Umfang dieser Ebene"
 type: docs
 weight: 140
 url: /de/net/aspose.gis.raster/rasterlayer/getextent/
 ---
 ## RasterLayer.GetExtent method
 
-Berechnet eine räumliche Ausdehnung dieses Layers.
+Berechnet den räumlichen Umfang dieser Ebene.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,13 +16,13 @@ public virtual Extent GetExtent()
 
 ### Rückgabewert
 
-Eine räumliche Ausdehnung dieses Layers.
+Ein räumlicher Umfang dieser Ebene.
 
 ### Siehe auch
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

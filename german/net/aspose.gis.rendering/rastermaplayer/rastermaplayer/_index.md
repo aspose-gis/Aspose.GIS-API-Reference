@@ -1,7 +1,7 @@
 ---
-title: RasterMapLayer.RasterMapLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterMapLayer constructeur. Erstellt eine neue Instanz.
+title: "RasterMapLayer.RasterMapLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterMapLayer-Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering/rastermaplayer/rastermaplayer/
@@ -16,22 +16,22 @@ public RasterMapLayer(RasterLayer layer, RasterColorizer colorizer = null, bool 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| layer | RasterLayer | Rasterebene. |
-| colorizer | RasterColorizer | Symbolisierer zum Rendern von Layern. Wenn`null`, wird der Standardcolorizer verwendet. |
-| keepOpen | Boolean | `true` um die Ebene nach dem offen zu lassen[`VectorMapLayer`](../../vectormaplayer/) Objekt wird entsorgt; ansonsten,`false` . |
+| Ebene | RasterLayer | Raster-Layer. |
+| colorizer | RasterColorizer | Symbolizer, der zum Rendern der Ebene verwendet wird. Wenn `null`, wird der Standard-Colorizer verwendet. |
+| keepOpen | Boolean | `true`, um die Ebene nach der Entsorgung des [`VectorMapLayer`](../../vectormaplayer/)‑Objekts geöffnet zu lassen; andernfalls `false`. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Schicht ist`null`. |
+| ArgumentNullException | Ebene ist `null`. |
 
 ### Siehe auch
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* namensraum [Aspose.Gis.Rendering](../../rastermaplayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

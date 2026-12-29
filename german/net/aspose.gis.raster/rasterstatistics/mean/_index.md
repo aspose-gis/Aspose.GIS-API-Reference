@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.Mean
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterStatistics eigendom. Arithmetisches Mittel aller gezählten Zellen oder Pixelwerte.
+title: "RasterStatistics.Mean"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterStatistics Eigenschaft. Arithmetisches Mittel aller gezählten Zellen oder Pixelwerte"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.raster/rasterstatistics/mean/
@@ -17,7 +17,7 @@ public double? Mean { get; }
 ### Siehe auch
 
 * class [RasterStatistics](../)
-* namensraum [Aspose.Gis.Raster](../../rasterstatistics/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

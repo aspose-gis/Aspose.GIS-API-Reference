@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabOptions.TextStringAttribute
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MapInfoTabOptions eigendom. Gibt den Namen des Attributs an das den Text des grafischen Objekts Text darstellt.
+title: "MapInfoTabOptions.TextStringAttribute"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MapInfoTabOptions-Eigenschaft. Gibt den Namen des Attributs an, das den Text des grafischen Objekts 'Text' darstellt."
 type: docs
-weight: 30
+weight: 40
 url: /de/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/textstringattribute/
 ---
 ## MapInfoTabOptions.TextStringAttribute property
 
-Gibt den Namen des Attributs an, das den Text des grafischen Objekts „Text“ darstellt.
+Gibt den Namen des Attributs an, das den Text des grafischen Objekts 'Text' darstellt.
 
 ```csharp
 public string TextStringAttribute { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-MapInfo Tab Format gibt ein grafisches Objekt des Typs „Text“ an. Das grafische Objekt „Text“ repräsentiert eine Beschriftung auf einer Karte. Wir exportieren 'Text'-Grafikobjekte als a[`Feature`](../../../aspose.gis/feature/) mit[`Polygon`](../../../aspose.gis.geometries/polygon/) Geometrie, die das Label begrenzt. Der Text des Labels wird exportiert als[`FeatureAttribute`](../../../aspose.gis/featureattribute/) . Diese Eigenschaft gibt den Namen des Attributs an, das verwendet wird, um den Text des Etiketts zu exportieren. Der Standardwert ist`"Textzeichenfolge"` .
+Das MapInfo-Tab-Format definiert ein grafisches Objekt vom Typ 'Text'. Das grafische Objekt 'Text' stellt ein Etikett auf einer Karte dar. Wir exportieren 'Text'-grafische Objekte als ein [`Feature`](../../../aspose.gis/feature/) mit einer [`Polygon`](../../../aspose.gis.geometries/polygon/) Geometrie, die das Etikett begrenzt. Der Text des Etiketts wird als [`FeatureAttribute`](../../../aspose.gis/featureattribute/) exportiert. Diese Eigenschaft gibt den Namen des Attributs an, das zum Exportieren des Textes des Etiketts verwendet wird. Der Standardwert ist `"textstring"`.
 
 ### Siehe auch
 
 * class [MapInfoTabOptions](../)
-* namensraum [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

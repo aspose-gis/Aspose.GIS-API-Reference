@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.VerticalAnchorPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleMarker eigendom. Gibt an welche Seite einer Markierungsform vertikal an der Punktposition ausgerichtet wird.
+title: "SimpleMarker.VerticalAnchorPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleMarker-Eigenschaft. Gibt an, welche Seite einer Markerform vertikal mit dem Punktstandort ausgerichtet wird"
 type: docs
 weight: 150
 url: /de/net/aspose.gis.rendering.symbolizers/simplemarker/verticalanchorpoint/
 ---
 ## SimpleMarker.VerticalAnchorPoint property
 
-Gibt an, welche Seite einer Markierungsform vertikal an der Punktposition ausgerichtet wird.
+Gibt an, welche Seite einer Markierungsform vertikal mit dem Punktstandort ausgerichtet wird.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public VerticalAnchor VerticalAnchorPoint { get; set; }
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [SimpleMarker](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

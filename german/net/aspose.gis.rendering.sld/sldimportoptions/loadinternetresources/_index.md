@@ -1,14 +1,14 @@
 ---
-title: SldImportOptions.LoadInternetResources
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SldImportOptions eigendom. Legt fest ob Aspose.GIS Quellen aus dem Internet laden darf. Wenn gesetztfalse Schemas mit absoluten URIs die nicht mit file// beginnen würden nicht geladen. Standard istfalse .
+title: "SldImportOptions.LoadInternetResources"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SldImportOptions Eigenschaft. Bestimmt, ob Aspose.GIS das Laden von Quellen aus dem Internet erlauben darf. Wenn auf false gesetzt, werden Schemas mit absoluten URIs, die nicht mit file// beginnen, nicht geladen. Standard ist false"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/
 ---
 ## SldImportOptions.LoadInternetResources property
 
-Legt fest, ob Aspose.GIS Quellen aus dem Internet laden darf. Wenn gesetzt`false` Schemas mit absoluten URIs, die nicht mit „file://“ beginnen, würden nicht geladen. Standard ist`false` .
+Bestimmt, ob Aspose.GIS das Laden von Quellen aus dem Internet erlaubt. Wenn auf `false` gesetzt, werden Schemas mit absoluten URIs, die nicht mit 'file://' beginnen, nicht geladen. Standard ist `false`.
 
 ```csharp
 public bool LoadInternetResources { get; set; }
@@ -17,7 +17,7 @@ public bool LoadInternetResources { get; set; }
 ### Siehe auch
 
 * class [SldImportOptions](../)
-* namensraum [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: Aspose.GIS für .NET-API-Referenz
-description: BursaWolfParameters constructeur. Erstellt eine neue Instanz vonBursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "BursaWolfParameters Konstruktor. Erstellt eine neue Instanz von BursaWolfParameters"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-Erstellt eine neue Instanz von[`BursaWolfParameters`](../) .
+Erstellt eine neue Instanz von [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
@@ -23,14 +23,14 @@ public BursaWolfParameters(double dx, double dy, double dz)
 ### Siehe auch
 
 * class [BursaWolfParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-Erstellt eine neue Instanz von[`BursaWolfParameters`](../) .
+Erstellt eine neue Instanz von [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
@@ -50,7 +50,7 @@ public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry
 ### Siehe auch
 
 * class [BursaWolfParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

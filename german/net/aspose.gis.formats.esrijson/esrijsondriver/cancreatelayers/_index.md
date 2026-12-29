@@ -1,27 +1,27 @@
 ---
-title: EsriJsonDriver.CanCreateLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: EsriJsonDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Vektorebenen erstellen kann.
+title: "EsriJsonDriver.CanCreateLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "EsriJsonDriver-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorlayer erstellen kann"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.formats.esrijson/esrijsondriver/cancreatelayers/
 ---
 ## EsriJsonDriver.CanCreateLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Vektorebenen erstellen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorebenen erstellen kann.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Vektorebenen erstellen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Vektorebenen erstellen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [EsriJsonDriver](../)
-* namensraum [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

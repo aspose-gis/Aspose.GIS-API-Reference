@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Ruft eine räumliche Ausdehnung dieser Ebene ab.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Ermittelt den räumlichen Umfang dieser Ebene."
 type: docs
 weight: 40
 url: /de/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-Ruft eine räumliche Ausdehnung dieser Ebene ab.
+Liefert den räumlichen Umfang dieser Ebene.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,7 +16,7 @@ public virtual Extent GetExtent()
 
 ### Rückgabewert
 
-Eine räumliche Ausdehnung dieses Layers.
+Ein räumlicher Umfang dieser Ebene.
 
 ### Ausnahmen
 
@@ -28,7 +28,7 @@ Eine räumliche Ausdehnung dieses Layers.
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

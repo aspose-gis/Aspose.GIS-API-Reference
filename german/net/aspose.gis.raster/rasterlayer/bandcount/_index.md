@@ -1,27 +1,27 @@
 ---
-title: RasterLayer.BandCount
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer eigendom. Ruft die Anzahl der Bänder in der Rasterebene ab.
+title: "RasterLayer.BandCount"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Eigenschaft. Gibt die Anzahl der Bänder im Rasterlayer zurück."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.raster/rasterlayer/bandcount/
 ---
 ## RasterLayer.BandCount property
 
-Ruft die Anzahl der Bänder in der Rasterebene ab.
+Liefert die Anzahl der Bänder in der Rasterebene.
 
 ```csharp
 public abstract int BandCount { get; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Ein Einzelband-Raster gibt immer den Wert „1“ zurück.
+Ein einbandiges Raster gibt immer den Wert '1' zurück.
 
 ### Siehe auch
 
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

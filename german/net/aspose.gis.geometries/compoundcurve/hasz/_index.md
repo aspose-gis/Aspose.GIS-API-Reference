@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasZ
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CompoundCurve eigendom. Ruft einen Wert ab der angibt ob diese Instanz eine ZKoordinate hat.
+title: "CompoundCurve.HasZ"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CompoundCurve-Eigenschaft. Gibt einen Wert zurück, der angibt, ob diese Instanz eine Z-Koordinate hat."
 type: docs
 weight: 70
 url: /de/net/aspose.gis.geometries/compoundcurve/hasz/
 ---
 ## CompoundCurve.HasZ property
 
-Ruft einen Wert ab, der angibt, ob diese Instanz eine Z-Koordinate hat.
+Ermittelt einen Wert, der angibt, ob diese Instanz Z‑Koordinate hat.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` wenn diese Instanz eine Z-Koordinate hat; ansonsten,`false` .
+`true`, wenn diese Instanz eine Z‑Koordinate hat; andernfalls `false`.
 
 ### Siehe auch
 
 * class [CompoundCurve](../)
-* namensraum [Aspose.Gis.Geometries](../../compoundcurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

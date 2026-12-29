@@ -1,14 +1,14 @@
 ---
-title: Class PngRenderer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer klas. ARenderer das machtMap in PNGDatei.
+title: "Klasse PngRenderer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Formats.Png.PngRenderer Klasse. Ein Renderer, der eine Karte in eine PNG-Datei rendert."
 type: docs
-weight: 1580
+weight: 4030
 url: /de/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) das macht[`Map`](../../aspose.gis.rendering/map/) in PNG-Datei.
+Ein [`Renderer`](../../aspose.gis.rendering/renderer/), der eine [`Map`](../../aspose.gis.rendering/map/) in eine PNG-Datei rendert.
 
 ```csharp
 public class PngRenderer : Renderer
@@ -24,7 +24,7 @@ public class PngRenderer : Renderer
 ### Siehe auch
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* namensraum [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

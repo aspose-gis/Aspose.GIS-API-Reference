@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.AsLocal
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LocalSpatialReferenceSystem eigendom. Gib das zurück.
+title: "LocalSpatialReferenceSystem.AsLocal"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LocalSpatialReferenceSystem-Eigenschaft. Gibt dieses zurück."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
 ---
 ## LocalSpatialReferenceSystem.AsLocal property
 
-Gib das zurück.
+Gib dies zurück.
 
 ```csharp
 public override LocalSpatialReferenceSystem AsLocal { get; }
@@ -17,7 +17,7 @@ public override LocalSpatialReferenceSystem AsLocal { get; }
 ### Siehe auch
 
 * class [LocalSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

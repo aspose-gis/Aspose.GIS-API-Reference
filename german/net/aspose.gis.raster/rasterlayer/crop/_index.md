@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Crop
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer methode. Beschneidet die Rasterebene mithilfe einer Form und einer Bandmaske.
+title: "RasterLayer.Crop"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Methode. Beschneidet das Rasterlayer mithilfe einer Form und einer Bandmaske"
 type: docs
 weight: 110
 url: /de/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-Beschneidet die Rasterebene mithilfe einer Form (und einer Bandmaske).
+Schneidet die Rasterebene mit einer Form (und Bandmaske) zu.
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
@@ -16,34 +16,34 @@ public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| geometry | IGeometry | Geometrie stellte die Formform dar. |
-| masks | Double[] | Maske für Ernteebene |
+| Geometrie | IGeometry | Geometrie stellt die Form dar. |
+| Masken | Double[] | Maske für das Crop‑Layer |
 
 ### Rückgabewert
 
-Die zugeschnittene Rasterebene. Wenn keine Schnittpunkte gefunden werden, kehrt zurück`null`.
+Das zugeschnittene Rasterlayer. Wenn keine Schnittpunkte gefunden werden, wird `null` zurückgegeben.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument darf nicht null sein. Parametername: Geometrie. |
-| NotSupportedException | Das Argument darf sich nicht von Polygon oder Oberfläche unterscheiden. Parametername: Geometrie. |
-| InvalidOperationException | Die ursprüngliche Ebene kann keine andere CropRasterLayer sein. |
+| ArgumentNullException | Argument darf nicht null sein. Parametername: geometry. |
+| NotSupportedException | Argument darf nicht von Polygon oder Oberfläche abweichen. Parametername: geometry. |
+| InvalidOperationException | Das Originallayer darf kein weiteres CropRasterLayer sein. |
 | [GisException](../../../aspose.gis/gisexception/) | Fehler beim Zuschneiden der Ebene. |
 
 ### Siehe auch
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Crop(double[]) {#crop_1}
 
-Beschneidet die Rasterebene mit einer Bandmaske).
+Schneidet die Rasterebene mit einer Bandmaske zu).
 
 ```csharp
 public RasterLayer Crop(double[] masks)
@@ -51,11 +51,11 @@ public RasterLayer Crop(double[] masks)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| masks | Double[] | Maske für Ernteebene |
+| Masken | Double[] | Maske für das Crop‑Layer |
 
 ### Rückgabewert
 
-Die zugeschnittene Rasterebene. Wenn keine Schnittpunkte gefunden werden, kehrt zurück`null`.
+Das zugeschnittene Rasterlayer. Wenn keine Schnittpunkte gefunden werden, wird `null` zurückgegeben.
 
 ### Ausnahmen
 
@@ -66,7 +66,7 @@ Die zugeschnittene Rasterebene. Wenn keine Schnittpunkte gefunden werden, kehrt 
 ### Siehe auch
 
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Struct RasterExpressionContext
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Raster.RasterExpressionContext structuur. Diese Klasse beschreibt den Wertkontext wenn sie ein Rasterband liest.
+title: "Struktur RasterExpressionContext"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Raster.RasterExpressionContext struct. Diese Klasse beschreibt den Werte-Kontext, wenn ein Rasterband gelesen wird"
 type: docs
-weight: 1380
+weight: 3820
 url: /de/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
@@ -14,31 +14,31 @@ Diese Klasse beschreibt den Wertkontext, wenn sie ein Rasterband liest.
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Erstellen Sie eine Instanz von`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Erstelle eine Instanz von `RasterExpressionContext` |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Ruft den Spaltenwert (x-Koordinate) ab oder legt ihn fest. Die Nummerierung beginnt bei 0. |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Ruft den Zeilenwert (y-Koordinate) ab oder legt ihn fest. Die Nummerierung beginnt bei 0. |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Liest oder setzt den Spaltenwert (x-Koordinate). Die Nummerierung beginnt bei 0. |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Liest oder setzt den Zeilenwert (y-Koordinate). Die Nummerierung beginnt bei 0. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
 | override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Gibt an, ob diese Instanz und ein angegebenes Objekt gleich sind. |
-| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Gibt an, ob das aktuelle Objekt gleich einem anderen Objekt desselben Typs ist. |
+| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Gibt an, ob das aktuelle Objekt einem anderen Objekt desselben Typs gleich ist. |
 | override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Gibt den Hashcode für diese Instanz zurück. |
 | override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Gibt den vollqualifizierten Typnamen dieser Instanz zurück. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

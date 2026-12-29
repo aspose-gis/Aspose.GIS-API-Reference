@@ -1,9 +1,9 @@
 ---
-title: FileGdbOptions.GeometryFieldName
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbOptions eigendom. Name des Geometriefeldes.
+title: "FileGdbOptions.GeometryFieldName"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbOptions Eigenschaft. Name des Geometriefelds"
 type: docs
-weight: 40
+weight: 50
 url: /de/net/aspose.gis.formats.filegdb/filegdboptions/geometryfieldname/
 ---
 ## FileGdbOptions.GeometryFieldName property
@@ -18,16 +18,16 @@ public string GeometryFieldName { get; set; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Wert ist kein gültiger Feldname. Ein gültiger Feldname muss:  Sei nicht`null` und nicht leerBeginnen Sie mit einem lateinischen Buchstaben oder UnterstrichNur lateinische Buchstaben, Ziffern oder Unterstriche enthalten |
+| ArgumentException | Der Wert ist kein gültiger Feldname. Ein gültiger Feldname muss: Nicht `null` sein und nicht leer sein, mit einem lateinischen Buchstaben oder Unterstrich beginnen und nur lateinische Buchstaben, Ziffern oder Unterstriche enthalten. |
 
-### Bemerkungen
+## Bemerkungen
 
-Dies ist eine Erstellungsoption und wirkt sich nicht auf das Lesen aus. Definiert den Namen des Geometriefelds (Spalte). Standardmäßig „SHAPE“. Wenn ein Attribut vorhanden ist[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) hat name gleich dem Wert dieser Eigenschaft, dann wird dieses Attribut umbenannt.
+Dies ist eine Erstellungsoption und beeinflusst das Lesen und Bearbeiten nicht. Definiert den Namen des Geometriefelds (Spalte). Standard ist "SHAPE". Wenn ein Attribut in [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) denselben Namen wie der Wert dieser Eigenschaft hat, wird dieses Attribut umbenannt.
 
 ### Siehe auch
 
 * class [FileGdbOptions](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

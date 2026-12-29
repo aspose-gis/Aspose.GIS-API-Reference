@@ -1,14 +1,14 @@
 ---
-title: Geometry.Null
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry eigendom. Ruft eine Instanz von Nullgeometrie ab.
+title: "Geometry.Null"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Eigenschaft. Gibt eine Instanz einer Null-Geometrie zurück"
 type: docs
-weight: 450
+weight: 460
 url: /de/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
 
-Ruft eine Instanz von Nullgeometrie ab.
+Ruft eine Instanz einer Null-Geometrie ab.
 
 ```csharp
 public static IGeometry Null { get; }
@@ -18,7 +18,7 @@ public static IGeometry Null { get; }
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

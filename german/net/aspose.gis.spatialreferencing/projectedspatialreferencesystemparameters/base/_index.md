@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Base
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ProjectedSpatialReferenceSystemParameters eigendom. Geografische SRSBasis SRS auf die die Projektion angewendet wird. Sie MÜSSEN diese Eigenschaft auf nicht setzennull Wert um gültige SRS zu erstellen diese Eigenschaft hat keinen Standardwert.
+title: "ProjectedSpatialReferenceSystemParameters.Base"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ProjectedSpatialReferenceSystemParameters-Eigenschaft. Basis-geografisches SRS, auf das die Projektion angewendet wird. Sie MÜSSEN diese Eigenschaft auf einen Nicht-Null-Wert setzen, um ein gültiges SRS zu erstellen; diese Eigenschaft hat keinen Standardwert."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Base property
 
-Geografische SRS-Basis (SRS, auf die die Projektion angewendet wird). Sie MÜSSEN diese Eigenschaft auf „nicht“ setzen`null` Wert, um gültige SRS zu erstellen, diese Eigenschaft hat keinen Standardwert.
+Basis‑geografisches SRS (SRS, auf das die Projektion angewendet wird). Sie MÜSSEN diese Eigenschaft auf einen nicht `null` Wert setzen, um ein gültiges SRS zu erstellen; diese Eigenschaft hat keinen Standardwert.
 
 ```csharp
 public GeographicSpatialReferenceSystem Base { get; set; }
@@ -18,7 +18,7 @@ public GeographicSpatialReferenceSystem Base { get; set; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

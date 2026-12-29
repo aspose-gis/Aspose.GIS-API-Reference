@@ -1,14 +1,14 @@
 ---
-title: Geometry.Within
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry methode. Bestimmt ob sich diese Geometrie innerhalb einer bestimmten Ausdehnung befindet.
+title: "Geometry.Within"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Methode. Bestimmt, ob diese Geometrie innerhalb eines angegebenen Ausdehnungsbereichs liegt."
 type: docs
-weight: 440
+weight: 450
 url: /de/net/aspose.gis.geometries/geometry/within/
 ---
 ## Within(Extent) {#within}
 
-Bestimmt, ob sich diese Geometrie innerhalb einer bestimmten Ausdehnung befindet.
+Bestimmt, ob diese Geometrie innerhalb einer angegebenen Ausdehnung liegt.
 
 ```csharp
 public bool Within(Extent extent)
@@ -16,25 +16,25 @@ public bool Within(Extent extent)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| extent | Extent | Das Ausmaß. |
+| Ausdehnung | Ausdehnung | Die Ausdehnung. |
 
 ### Rückgabewert
 
-`true` wenn diese Geometrie innerhalb der Ausdehnung liegt;`false` andernfalls.
+`true`, wenn diese Geometrie innerhalb des Ausdehnungsbereichs liegt; `false` sonst.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
+| ArgumentNullException | Argument ist `null`. |
 
 ### Siehe auch
 
 * method [Contains](../../../aspose.gis/extent/contains/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,27 +48,29 @@ public bool Within(IGeometry other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | IGeometry | Eine Geometrie. |
+| andere | IGeometry | Eine Geometrie. |
 
 ### Rückgabewert
 
-`true` wenn diese Geometrie "räumlich innerhalb" einer anderen Geometrie ist.`false` andernfalls.
+`true`, wenn diese Geometrie "räumlich innerhalb" einer anderen Geometrie liegt. `false` sonst.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | Eine der Geometrien ist ungültig, sodass der Vorgang nicht abgeschlossen werden kann. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) von Geometrien sind nicht gleichwertig. Sie können verwenden[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) um Geometrien in dasselbe räumliche Bezugssystem umzuwandeln. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | Eine der Geometrien ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) der Geometrien sind nicht äquivalent. Sie können [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) verwenden, um die Geometrien in dasselbe räumliche Referenzsystem zu konvertieren. |
 
-### Bemerkungen
+## Bemerkungen
 
-Diese Methode testet, ob eine Geometrie in Bezug auf die DE-9IM-Schnittmatrix in einer anderen liegt. Eine Geometrie liegt in einer anderen, wenn eine andere Geometrie jeden Punkt der Geometrie enthält und Geometrien Innenräume schneiden. Diese Methode entspricht: Siehe OpenGIS Simple Features Specification für weitere Einzelheiten über DE-9IM und die „räumlich innerhalb“-Beziehung.
+Diese Methode prüft, ob eine Geometrie innerhalb einer anderen liegt, basierend auf der DE-9IM-Schnittmatrix. Eine Geometrie liegt innerhalb einer anderen, wenn die andere Geometrie jeden Punkt der Geometrie enthält und die Innenräume der Geometrien sich überschneiden. Diese Methode ist äquivalent zu:
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
+
+Siehe die OpenGIS Simple Features Specification für weitere Details zu DE-9IM und der "räumlich innerhalb"-Relation.
 
 ### Siehe auch
 
@@ -76,7 +78,7 @@ this.Relate(other, "T*F**F***");
 * method [CoveredBy](../../igeometry/coveredby/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Class PolygonGeneratorOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.GeoTools.PolygonGeneratorOptions klas. Optionen aus Produktionslinien auf Oberfläche oder Fläche.
+title: "Klasse PolygonGeneratorOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.GeoTools.PolygonGeneratorOptions Klasse. Optionen zum Erzeugen von Linien auf Oberfläche oder Fläche"
 type: docs
-weight: 850
+weight: 2610
 url: /de/net/aspose.gis.geotools/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions class
 
-Optionen aus Produktionslinien auf Oberfläche oder Fläche.
+Optionen zum Erzeugen von Linien auf Oberflächen oder Flächen.
 
 ```csharp
 public class PolygonGeneratorOptions
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Default_Constructor |
+| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Erstelle standardmäßig eine Instanz mit initialen Feldern. |
 
 ## Eigenschaften
 
@@ -26,20 +26,20 @@ public class PolygonGeneratorOptions
 | --- | --- |
 | [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | Anzahl der zu erstellenden Polygone. |
 | [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | Die maximale Länge des generierten Polygons. |
-| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Die Mindestlänge des generierten Polygons. |
+| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Die minimale Länge des generierten Polygons. |
 | [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | Platzierungsmodus in generierten Zellen. |
-| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Eine Zahl, die verwendet wird, um den Startwert für eine Folge von Pseudozufallszahlen zu berechnen. |
+| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Eine Zahl, die verwendet wird, um den Seed-Wert für eine Sequenz von Pseudozufallszahlen zu berechnen. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Objekte untereinander klonen. |
-| override [ToString](../../aspose.gis.geotools/polygongeneratoroptions/tostring/)() | Gibt eine Zeichenfolge zurück, die das aktuelle Objekt darstellt. |
+| [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Objekt zueinander klonen. |
+| override [ToString](../../aspose.gis.geotools/polygongeneratoroptions/tostring/)() | Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

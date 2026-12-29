@@ -1,27 +1,27 @@
 ---
-title: CsvDriver.CanOpenLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CsvDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Vektorebenen öffnen kann.
+title: "CsvDriver.CanOpenLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CsvDriver-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektor‑Ebenen öffnen kann"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.formats.csv/csvdriver/canopenlayers/
 ---
 ## CsvDriver.CanOpenLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Vektorebenen öffnen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorebenen öffnen kann.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Vektorebenen öffnen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Vektorlayer öffnen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [CsvDriver](../)
-* namensraum [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

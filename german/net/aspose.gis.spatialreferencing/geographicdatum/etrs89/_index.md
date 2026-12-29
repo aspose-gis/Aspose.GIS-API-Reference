@@ -1,7 +1,7 @@
 ---
-title: GeographicDatum.Etrs89
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicDatum eigendom. ETRS 89 Datum.
+title: "GeographicDatum.Etrs89"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicDatum Eigenschaft. ETRS‑89‑Datum"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.spatialreferencing/geographicdatum/etrs89/
@@ -17,7 +17,7 @@ public static GeographicDatum Etrs89 { get; }
 ### Siehe auch
 
 * class [GeographicDatum](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Geometry.Covers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry methode. Bestimmt ob diese Geometrie eine bestimmte Geometrie abdeckt.
+title: "Geometry.Covers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry‑Methode. Bestimmt, ob diese Geometrie eine angegebene Geometrie abdeckt"
 type: docs
 weight: 160
 url: /de/net/aspose.gis.geometries/geometry/covers/
 ---
 ## Geometry.Covers method
 
-Bestimmt, ob diese Geometrie eine bestimmte Geometrie abdeckt.
+Bestimmt, ob diese Geometrie eine angegebene Geometrie überdeckt.
 
 ```csharp
 public bool Covers(IGeometry other)
@@ -16,23 +16,23 @@ public bool Covers(IGeometry other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | IGeometry | Eine Geometrie. |
+| andere | IGeometry | Eine Geometrie. |
 
 ### Rückgabewert
 
-`true` wenn diese Geometrie eine andere Geometrie "räumlich überdeckt".`false` andernfalls.
+`true`, wenn diese Geometrie eine andere Geometrie "räumlich abdeckt". `false` sonst.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | Eine der Geometrien ist ungültig, sodass der Vorgang nicht abgeschlossen werden kann. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) von Geometrien sind nicht gleichwertig. Sie können verwenden[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) um Geometrien in dasselbe räumliche Bezugssystem umzuwandeln. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | Eine der Geometrien ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) der Geometrien sind nicht äquivalent. Sie können [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) verwenden, um die Geometrien in dasselbe räumliche Referenzsystem zu konvertieren. |
 
-### Bemerkungen
+## Bemerkungen
 
-Diese Methode testet, ob eine Geometrie eine andere in Bezug auf die DE-9IM-Schnittmatrix überdeckt. Eine Geometrie überdeckt eine andere, wenn die Geometrie jeden Punkt einer anderen Geometrie enthält. Diese Methode ähnelt[`SpatiallyContains`](../../igeometry/spatiallycontains/) , kehrt aber zurück`true` häufiger, , da es nicht zwischen inneren und Grenzpunkten unterscheidet. Wenn also Geometrie A auf der Grenze von Geometrie B liegt,[`SpatiallyContains`](../../igeometry/spatiallycontains/) kehrt zurück`false` , während diese Methode zurückkehrt`true`. Diese Methode entspricht:
+Diese Methode prüft, ob eine Geometrie eine andere im Sinne der DE-9IM‑Schnittmatrix abdeckt. Eine Geometrie deckt eine andere ab, wenn sie jeden Punkt der anderen Geometrie enthält. Diese Methode ist ähnlich zu [`SpatiallyContains`](../../igeometry/spatiallycontains/), gibt jedoch häufiger `true` zurück, da sie nicht zwischen Innen- und Randpunkten unterscheidet. Wenn also Geometrie A auf dem Rand von Geometrie B liegt, gibt [`SpatiallyContains`](../../igeometry/spatiallycontains/) `false` zurück, während diese Methode `true` liefert. Diese Methode ist äquivalent zu:
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
@@ -44,7 +44,7 @@ this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relat
 * method [CoveredBy](../../igeometry/coveredby/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

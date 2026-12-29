@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.Validate
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LocalSpatialReferenceSystem methode. Stellen Sie fest ob diese SRS gültig ist. SehenValidate für Gültigkeitsbeschreibung.
+title: "LocalSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LocalSpatialReferenceSystem-Methode. Bestimmt, ob dieses SRS gültig ist. Siehe Validate für die Gültigkeitsbeschreibung."
 type: docs
 weight: 130
 url: /de/net/aspose.gis.spatialreferencing/localspatialreferencesystem/validate/
 ---
 ## LocalSpatialReferenceSystem.Validate method
 
-Stellen Sie fest, ob diese SRS gültig ist. Sehen[`Validate`](../../spatialreferencesystem/validate/) für Gültigkeitsbeschreibung.
+Bestimmen, ob dieses SRS gültig ist. Siehe [`Validate`](../../spatialreferencesystem/validate/) für die Gültigkeitsbeschreibung.
 
 ```csharp
 public override bool Validate(out string errorMessage)
@@ -16,16 +16,16 @@ public override bool Validate(out string errorMessage)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| errorMessage | String& | Beschreibung der Ungültigkeit (wenn Ergebnis ist`false`) |
+| errorMessage | String& | Beschreibung der Ungültigkeit (wenn das Ergebnis `false` ist) |
 
 ### Rückgabewert
 
-Wenn diese SRS gültig ist -`true` , ansonsten -`false`.
+Wenn dieses SRS gültig ist - `true`, andernfalls - `false`.
 
 ### Siehe auch
 
 * class [LocalSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

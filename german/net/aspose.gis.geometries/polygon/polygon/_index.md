@@ -1,14 +1,14 @@
 ---
-title: Polygon.Polygon
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Polygon constructeur. Initialisiert eine neue Instanz vonPolygon Klasse.
+title: "Polygon.Polygon"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Polygon-Konstruktor. Initialisiert eine neue Instanz der Polygon-Klasse."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-Initialisiert eine neue Instanz von[`Polygon`](../) Klasse.
+Initialisiert eine neue Instanz der [`Polygon`](../)-Klasse.
 
 ```csharp
 public Polygon()
@@ -17,14 +17,14 @@ public Polygon()
 ### Siehe auch
 
 * class [Polygon](../)
-* namensraum [Aspose.Gis.Geometries](../../polygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-Initialisiert eine neue Instanz von[`Polygon`](../) Klasse.
+Initialisiert eine neue Instanz der [`Polygon`](../)-Klasse.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
@@ -38,20 +38,20 @@ public Polygon(ILinearRing exteriorRing)
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
+| ArgumentNullException | Das Argument ist `null`. |
 
 ### Siehe auch
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* namensraum [Aspose.Gis.Geometries](../../polygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-Initialisiert eine neue Instanz von[`Polygon`](../) Klasse.
+Initialisiert eine neue Instanz der [`Polygon`](../)-Klasse.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
@@ -60,19 +60,19 @@ public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | exteriorRing | ILinearRing | Der Außenring. |
-| interiorRings | IEnumerable`1 | Das Innere klingelt. |
+| interiorRings | IEnumerable`1 | Die Innenringe. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
+| ArgumentNullException | Das Argument ist `null`. |
 
 ### Siehe auch
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* namensraum [Aspose.Gis.Geometries](../../polygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

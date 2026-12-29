@@ -1,14 +1,14 @@
 ---
-title: Geometry.ToEditable
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry methode. Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+title: "Geometry.ToEditable"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Methode. Gibt eine editierbare Kopie dieser Geometrie zurück"
 type: docs
 weight: 390
 url: /de/net/aspose.gis.geometries/geometry/toeditable/
 ---
 ## ToEditable() {#toeditable}
 
-Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+Liefert eine editierbare Kopie dieser Geometrie.
 
 ```csharp
 public Geometry ToEditable()
@@ -16,19 +16,19 @@ public Geometry ToEditable()
 
 ### Rückgabewert
 
-Eine bearbeitbare Kopie dieser Geometrie.
+Eine editierbare Kopie dieser Geometrie.
 
 ### Siehe auch
 
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToEditable&lt;T&gt;() {#toeditable_1}
 
-Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+Liefert eine editierbare Kopie dieser Geometrie.
 
 ```csharp
 public T ToEditable<T>()
@@ -37,22 +37,22 @@ public T ToEditable<T>()
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ der abzurufenden Geometrie. Muss ein Erbe von sein[`Geometry`](../) Klasse. |
+| T | Typ der zu erhaltenden Geometrie. Muss ein Erbe der Klasse [`Geometry`](../) sein. |
 
 ### Rückgabewert
 
-Eine bearbeitbare Kopie dieser Geometrie.
+Eine editierbare Kopie dieser Geometrie.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidCastException | Eine bearbeitbare Kopie dieser Geometrie kann nicht in Typ umgewandelt werden*T* . |
+| InvalidCastException | Kann die editierbare Kopie dieser Geometrie nicht in den Typ *T* umwandeln. |
 
 ### Siehe auch
 
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

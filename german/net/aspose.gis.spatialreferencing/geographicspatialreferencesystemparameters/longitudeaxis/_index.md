@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LongitudeAxis
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicSpatialReferenceSystemParameters eigendom. Achse die den Längengrad beschreibt. Standard ist Achse mit Ostrichtung.
+title: "GeographicSpatialReferenceSystemParameters.LongitudeAxis"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicSpatialReferenceSystemParameters-Eigenschaft. Achse, die die Länge beschreibt. Standard ist eine Achse mit Ostrichtung."
 type: docs
 weight: 60
 url: /de/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LongitudeAxis property
 
-Achse, die den Längengrad beschreibt. Standard ist Achse mit Ostrichtung.
+Achse, die die Länge beschreibt. Standard ist eine Achse mit Ostrichtung.
 
 ```csharp
 public Axis LongitudeAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis LongitudeAxis { get; set; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Wird vom Setter geworfen, wenn die Achsenrichtung nicht stimmtEast oderWest . |
+| ArgumentException | Wird vom Setter ausgelöst, wenn die Achsenrichtung nicht Ost oder West ist. |
 
 ### Siehe auch
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

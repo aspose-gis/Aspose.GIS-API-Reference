@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNotNull
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Wählt Features mit Attribut ungleich null aus.
+title: "FeaturesSequence.WhereNotNull"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Wählt Features aus, deren Attribut nicht null ist."
 type: docs
-weight: 120
+weight: 130
 url: /de/net/aspose.gis/featuressequence/wherenotnull/
 ---
 ## FeaturesSequence.WhereNotNull method
 
-Wählt Features mit Attribut ungleich null aus.
+Wählt Features mit Attribut, das nicht null ist, aus.
 
 ```csharp
 public virtual FeaturesSequence WhereNotNull(string attributeName)
@@ -20,18 +20,18 @@ public virtual FeaturesSequence WhereNotNull(string attributeName)
 
 ### Rückgabewert
 
-Features mit Attributwert ungleich null.
+Features mit Attributwert, der nicht null ist.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | In dieser Feature-Sequenz ist kein Attribut mit einem solchen Namen vorhanden. |
+| ArgumentException | Kein Attribut mit diesem Namen existiert in dieser Feature-Sequenz. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

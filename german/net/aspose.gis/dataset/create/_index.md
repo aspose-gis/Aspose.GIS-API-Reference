@@ -1,7 +1,7 @@
 ---
-title: Dataset.Create
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset methode. Erstellt einen Datensatz.
+title: "Dataset.Create"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Methode. Erstellt einen Datensatz."
 type: docs
 weight: 10
 url: /de/net/aspose.gis/dataset/create/
@@ -16,30 +16,30 @@ public static Dataset Create(string path, FileDriver driver)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zum Datensatz. |
-| driver | FileDriver | Treiber zu verwenden. |
+| Pfad | String | Pfad zum Datensatz. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../).
+Eine Instanz von [`Dataset`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | NotSupportedException | Treiber kann Datensätze nicht öffnen. |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,31 +53,31 @@ public static Dataset Create(AbstractPath path, FileDriver driver)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zum Datensatz. |
-| driver | FileDriver | Treiber zu verwenden. |
+| Pfad | AbstractPath | Pfad zum Datensatz. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../).
+Eine Instanz von [`Dataset`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | NotSupportedException | Treiber kann Datensätze nicht öffnen. |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -91,32 +91,32 @@ public static Dataset Create(string path, FileDriver driver, DriverOptions optio
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zum Datensatz. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zum Datensatz. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../).
+Eine Instanz von [`Dataset`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | NotSupportedException | Treiber kann Datensätze nicht öffnen. |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -130,24 +130,24 @@ public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zum Datensatz. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zum Datensatz. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../).
+Eine Instanz von [`Dataset`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | NotSupportedException | Treiber kann Datensätze nicht öffnen. |
-| InvalidOperationException | Datensatz ist bereits vorhanden. |
+| InvalidOperationException | Datensatz existiert bereits. |
 
 ### Siehe auch
 
@@ -155,7 +155,7 @@ Eine Instanz von[`Dataset`](../).
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

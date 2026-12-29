@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.SaveTo
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Speichert die FeatureSequenz im Layer.
+title: "FeaturesSequence.SaveTo"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Speichert die Feature-Sequenz in einer Ebene"
 type: docs
 weight: 50
 url: /de/net/aspose.gis/featuressequence/saveto/
 ---
 ## SaveTo(string, FileDriver) {#saveto_2}
 
-Speichert die Feature-Sequenz im Layer.
+Speichert die Feature‑Sequenz in der Ebene.
 
 ```csharp
 public void SaveTo(string destinationPath, FileDriver destinationDriver)
@@ -23,23 +23,23 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver)
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Jedes Argument ist`null`. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation der Feature-Geometrie vom Raumbezugssystem der Quelle zum Raumbezugssystem des Ziels fehlgeschlagen. |
+| ArgumentNullException | Ein Argument ist `null`. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Die Transformation der Geometrie von Features vom Quell-Räumlichen Bezugssystem zum Ziel-Räumlichen Bezugssystem ist fehlgeschlagen. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SaveTo(AbstractPath, FileDriver) {#saveto}
 
-Speichert die Feature-Sequenz im Layer.
+Speichert die Feature‑Sequenz in der Ebene.
 
 ```csharp
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
@@ -54,23 +54,23 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation der Feature-Geometrie vom Raumbezugssystem der Quelle zum Raumbezugssystem des Ziels fehlgeschlagen. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Die Transformation der Geometrie von Features vom Quell-Räumlichen Bezugssystem zum Ziel-Räumlichen Bezugssystem ist fehlgeschlagen. |
 
 ### Siehe auch
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SaveTo(string, FileDriver, SavingOptions) {#saveto_3}
 
-Speichert die Feature-Sequenz im Layer.
+Speichert die Feature‑Sequenz in der Ebene.
 
 ```csharp
 public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingOptions options)
@@ -80,30 +80,30 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingO
 | --- | --- | --- |
 | destinationPath | String | Pfad zur Ausgabeschicht. |
 | destinationDriver | FileDriver | Der Formattreiber für die Ausgabeschicht. |
-| options | SavingOptions | Optionen für den Speichervorgang. |
+| Optionen | SavingOptions | Optionen für den Speicherungsprozess. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation der Feature-Geometrie vom Raumbezugssystem der Quelle zum Raumbezugssystem des Ziels fehlgeschlagen. |
-| NotSupportedException | Räumliches Bezugssystem angegeben in*options* wird nicht unterstützt von*destinationDriver* . |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Die Transformation der Geometrie von Features vom Quell-Räumlichen Bezugssystem zum Ziel-Räumlichen Bezugssystem ist fehlgeschlagen. |
+| NotSupportedException | Das im *options* angegebene räumliche Bezugssystem wird von *destinationDriver* nicht unterstützt. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SaveTo(AbstractPath, FileDriver, SavingOptions) {#saveto_1}
 
-Speichert die Feature-Sequenz im Layer.
+Speichert die Feature‑Sequenz in der Ebene.
 
 ```csharp
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver, 
@@ -114,16 +114,16 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 | --- | --- | --- |
 | destinationPath | AbstractPath | Pfad zur Ausgabeschicht. |
 | destinationDriver | FileDriver | Der Formattreiber für die Ausgabeschicht. |
-| options | SavingOptions | Optionen für den Speichervorgang. |
+| Optionen | SavingOptions | Optionen für den Speicherungsprozess. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation der Feature-Geometrie vom Raumbezugssystem der Quelle zum Raumbezugssystem des Ziels fehlgeschlagen. |
-| NotSupportedException | Räumliches Bezugssystem angegeben in*options* wird nicht unterstützt von*destinationDriver* . |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Die Transformation der Geometrie von Features vom Quell-Räumlichen Bezugssystem zum Ziel-Räumlichen Bezugssystem ist fehlgeschlagen. |
+| NotSupportedException | Das im *options* angegebene räumliche Bezugssystem wird von *destinationDriver* nicht unterstützt. |
 
 ### Siehe auch
 
@@ -131,7 +131,7 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

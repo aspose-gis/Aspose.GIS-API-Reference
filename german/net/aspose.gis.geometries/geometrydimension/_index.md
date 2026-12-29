@@ -1,14 +1,14 @@
 ---
-title: Enum GeometryDimension
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Geometries.GeometryDimension opsomming. Topologische Dimension von aGeometry .
+title: "Aufzählung GeometryDimension"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Geometries.GeometryDimension Aufzählung. Topologische Dimension einer Geometrie."
 type: docs
-weight: 940
+weight: 2720
 url: /de/net/aspose.gis.geometries/geometrydimension/
 ---
 ## GeometryDimension enumeration
 
-Topologische Dimension von a[`Geometry`](../geometry/) .
+Topologische Dimension einer [`Geometry`](../geometry/).
 
 ```csharp
 public enum GeometryDimension
@@ -24,7 +24,7 @@ public enum GeometryDimension
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

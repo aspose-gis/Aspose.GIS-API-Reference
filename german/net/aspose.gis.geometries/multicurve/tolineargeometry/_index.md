@@ -1,14 +1,14 @@
 ---
-title: MultiCurve.ToLinearGeometry
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MultiCurve methode. Ruft eine ungefähre oder äquivalente NichtKurvenVersion dieser Geometrie unter Verwendung der angegebenen abToleranz .
+title: "MultiCurve.ToLinearGeometry"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MultiCurve-Methode. Gibt eine approximative oder äquivalente nichtkurvige Version dieser Geometrie zurück, die die angegebene Toleranz verwendet"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.geometries/multicurve/tolineargeometry/
 ---
 ## ToLinearGeometry(double) {#tolineargeometry_5}
 
-Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der angegebenen ab`Toleranz` .
+Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der angegebenen `tolerance`.
 
 ```csharp
 public IMultiLineString ToLinearGeometry(double tolerance)
@@ -16,31 +16,31 @@ public IMultiLineString ToLinearGeometry(double tolerance)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| tolerance | Double | Die`Toleranz`benutzen. Das Ergebnis ist garantiert kleiner als`Toleranz` weg von der gekrümmten Geometrie, es sei denn, die Anzahl der Punkte, die zum Linearisieren der Geometrie benötigt wird, überschreitet das Maximum pro Quadrant, entspricht derzeit 10000 Punkten. |
+| Toleranz | Double | Die zu verwendende `tolerance`. Das Ergebnis ist garantiert weniger als `tolerance` von der gekrümmten Geometrie entfernt, es sei denn, die Anzahl der Punkte, die zur Lineariserung der Geometrie benötigt werden, überschreitet das pro Quadrant maximal zulässige Limit, das derzeit 10000 Punkte beträgt. |
 
 ### Rückgabewert
 
-A[`IMultiLineString`](../../imultilinestring/) die ungefähr oder gleichwertig ist[`IMultiCurve`](../../imulticurve/) :  Wenn dieses Objekt ist[`IMultiLineString`](../../imultilinestring/) selbst ist das Ergebnis äquivalent zu diesem Objekt Wenn dieses Objekt es nicht ist[`IMultiLineString`](../../imultilinestring/) - alle Kurven sind linearisiert und neu`IMultiLineString` wird erstellt
+Ein [`IMultiLineString`](../../imultilinestring/), das diesem [`IMultiCurve`](../../imulticurve/) approximiert oder äquivalent ist: Wenn dieses Objekt selbst ein [`IMultiLineString`](../../imultilinestring/) ist, ist das Ergebnis diesem Objekt äquivalent. Wenn dieses Objekt kein [`IMultiLineString`](../../imultilinestring/) ist – alle Kurven werden linearisiert und ein neues `IMultiLineString` wird erstellt
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentOutOfRangeException | `Toleranz` kleiner oder gleich ist`0` . |
-| InvalidOperationException | Diese Geometrie ist so ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentOutOfRangeException | `tolerance` ist kleiner oder gleich `0`. |
+| InvalidOperationException | Diese Geometrie ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
 
 ### Siehe auch
 
 * interface [IMultiLineString](../../imultilinestring/)
 * class [MultiCurve](../)
-* namensraum [Aspose.Gis.Geometries](../../multicurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry() {#tolineargeometry_4}
 
-Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der Vorgabe ab`Toleranz` .
+Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der Standard‑`tolerance`.
 
 ```csharp
 public IMultiLineString ToLinearGeometry()
@@ -48,19 +48,19 @@ public IMultiLineString ToLinearGeometry()
 
 ### Rückgabewert
 
-A[`IMultiLineString`](../../imultilinestring/) die ungefähr oder gleichwertig ist[`IMultiCurve`](../../imulticurve/). Dies ist das Äquivalent zu[`ToLinearGeometry`](../../imulticurve/tolineargeometry/) with default`Toleranz` . Standard`Toleranz` s Wert ist abhängig von[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dieser Geometrie:  Für prognostizierte SRS beträgt die Toleranz 0,001 Meter (in SRS-Einheiten) Für die geografische SRS-Toleranz gilt`1e-5` Grad (in SRS-Einheiten) Für unbekannte SRS-Toleranz ist`1e-5` Weitere Einzelheiten darüber, welche Transformationen angewendet werden, finden Sie unter[`ToLinearGeometry`](../../imulticurve/tolineargeometry/) Spezifikation.
+Ein [`IMultiLineString`](../../imultilinestring/), das diesem [`IMultiCurve`](../../imulticurve/) approximiert oder äquivalent ist. Dies ist das Äquivalent zu [`ToLinearGeometry`](../../imulticurve/tolineargeometry/) mit der Standard-`tolerance`. Der Standardwert von `tolerance` hängt vom [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dieser Geometrie ab: Für projizierte SRS beträgt die Toleranz 0,001 Meter (in SRS-Einheiten) Für geografische SRS beträgt die Toleranz `1e-5` Grad (in SRS-Einheiten) Für unbekannte SRS beträgt die Toleranz `1e-5` Weitere Details zu den angewendeten Transformationen finden Sie in der Spezifikation von [`ToLinearGeometry`](../../imulticurve/tolineargeometry/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Diese Geometrie ist so ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| InvalidOperationException | Diese Geometrie ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
 
 ### Siehe auch
 
 * interface [IMultiLineString](../../imultilinestring/)
 * class [MultiCurve](../)
-* namensraum [Aspose.Gis.Geometries](../../multicurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

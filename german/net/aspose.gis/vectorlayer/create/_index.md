@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Create
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Erstellt den Layer und öffnet ihn zum Hinzufügen neuer Features.
+title: "VectorLayer.Create"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Erstellt die Ebene und öffnet sie zum Hinzufügen neuer Features."
 type: docs
 weight: 10
 url: /de/net/aspose.gis/vectorlayer/create/
 ---
 ## Create(string, FileDriver) {#create_4}
 
-Erstellt den Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt die Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver)
@@ -16,34 +16,34 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
+| Pfad | String | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
 
 ### Rückgabewert
 
-Eine Nur-Schreib-Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
 | [GisException](../../gisexception/) | Fehler beim Schreiben des Features in die Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions) {#create_5}
 
-Erstellt den Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt die Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
@@ -51,36 +51,36 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Nur-Schreib-Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
 | [GisException](../../gisexception/) | Fehler beim Schreiben des Features in die Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-Erstellt den Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt die Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
@@ -88,35 +88,35 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
 
 ### Rückgabewert
 
-Eine Nur-Schreib-Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
 | [GisException](../../gisexception/) | Fehler beim Schreiben des Features in die Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-Erstellt den Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt die Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -124,22 +124,22 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Nur-Schreib-Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
 | [GisException](../../gisexception/) | Fehler beim Schreiben des Features in die Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
@@ -147,8 +147,8 @@ Eine Nur-Schreib-Schicht.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -163,30 +163,30 @@ public static VectorLayer Create(string path, FileDriver driver,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | String | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../).
+Eine Instanz von [`VectorLayer`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Raumbezugssystem wird vom Treiber nicht unterstützt. Verwendung[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) um zu prüfen, ob das Raumbezugssystem unterstützt wird. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Das räumliche Bezugssystem wird vom Treiber nicht unterstützt. Verwenden Sie [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), um zu prüfen, ob das räumliche Bezugssystem unterstützt wird. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -201,22 +201,22 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../).
+Eine Instanz von [`VectorLayer`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Raumbezugssystem wird vom Treiber nicht unterstützt. Verwendung[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) um zu prüfen, ob das Raumbezugssystem unterstützt wird. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Das räumliche Bezugssystem wird vom Treiber nicht unterstützt. Verwenden Sie [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), um zu prüfen, ob das räumliche Bezugssystem unterstützt wird. |
 
 ### Siehe auch
 
@@ -224,8 +224,8 @@ Eine Instanz von[`VectorLayer`](../).
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -240,24 +240,24 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | String | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../).
+Eine Instanz von [`VectorLayer`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Raumbezugssystem wird vom Treiber nicht unterstützt. Verwendung[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) um zu prüfen, ob das Raumbezugssystem unterstützt wird. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Das räumliche Bezugssystem wird vom Treiber nicht unterstützt. Verwenden Sie [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), um zu prüfen, ob das räumliche Bezugssystem unterstützt wird. |
 
 ### Siehe auch
 
@@ -265,8 +265,8 @@ Eine Instanz von[`VectorLayer`](../).
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -281,24 +281,24 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../).
+Eine Instanz von [`VectorLayer`](../).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Raumbezugssystem wird vom Treiber nicht unterstützt. Verwendung[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) um zu prüfen, ob das Raumbezugssystem unterstützt wird. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Das räumliche Bezugssystem wird vom Treiber nicht unterstützt. Verwenden Sie [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), um zu prüfen, ob das räumliche Bezugssystem unterstützt wird. |
 
 ### Siehe auch
 
@@ -307,7 +307,7 @@ Eine Instanz von[`VectorLayer`](../).
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

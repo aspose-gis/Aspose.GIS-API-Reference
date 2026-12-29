@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.EndPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CompoundCurve eigendom. Gibt eine Kopie des Endpunkts der Kurve zurück.
+title: "CompoundCurve.EndPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CompoundCurve-Eigenschaft. Gibt eine Kopie des Endpunkts der Kurve zurück"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.geometries/compoundcurve/endpoint/
@@ -18,13 +18,13 @@ public override IPoint EndPoint { get; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Die Geometrie ist leer. |
+| InvalidOperationException | Die Geometry ist leer. |
 
 ### Siehe auch
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* namensraum [Aspose.Gis.Geometries](../../compoundcurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

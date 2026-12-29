@@ -1,27 +1,27 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ICurvePolygon eigendom. Ruft die Anzahl der Innenringe ab.
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ICurvePolygon-Eigenschaft. Gibt die Anzahl der Innenringe zurück."
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
 ---
 ## ICurvePolygon.InteriorRingsCount property
 
-Ruft die Anzahl der Innenringe ab.
+Gibt die Anzahl der inneren Ringe zurück.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
 Die Anzahl der Innenringe.
 
 ### Siehe auch
 
 * interface [ICurvePolygon](../)
-* namensraum [Aspose.Gis.Geometries](../../icurvepolygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

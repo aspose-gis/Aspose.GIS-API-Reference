@@ -1,9 +1,9 @@
 ---
-title: Drivers.EsriJson
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für das EsriJsonFormat.
+title: "Drivers.EsriJson"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für das EsriJson-Format"
 type: docs
-weight: 30
+weight: 40
 url: /de/net/aspose.gis/drivers/esrijson/
 ---
 ## Drivers.EsriJson property
@@ -18,7 +18,7 @@ public static EsriJsonDriver EsriJson { get; }
 
 * class [EsriJsonDriver](../../../aspose.gis.formats.esrijson/esrijsondriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

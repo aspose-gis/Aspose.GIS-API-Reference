@@ -1,14 +1,14 @@
 ---
-title: Extent.ToString
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. Gibt eine Zeichenfolge zurück die das aktuelle Objekt darstellt.
+title: "Extent.ToString"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt."
 type: docs
 weight: 220
 url: /de/net/aspose.gis/extent/tostring/
 ---
 ## Extent.ToString method
 
-Gibt eine Zeichenfolge zurück, die das aktuelle Objekt darstellt.
+Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt.
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### Rückgabewert
 
-Eine Zeichenfolge, die das aktuelle Objekt darstellt.
+Eine Zeichenkette, die das aktuelle Objekt darstellt.
 
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

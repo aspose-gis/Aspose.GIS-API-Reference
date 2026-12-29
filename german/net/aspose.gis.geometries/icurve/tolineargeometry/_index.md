@@ -1,14 +1,14 @@
 ---
-title: ICurve.ToLinearGeometry
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ICurve methode. Ruft eine ungefähre oder äquivalente NichtKurvenVersion dieser Geometrie unter Verwendung der Vorgabe abToleranz .
+title: "ICurve.ToLinearGeometry"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ICurve-Methode. Gibt eine approximative oder äquivalente nichtkurvige Version dieser Geometrie zurück, die die Standardtoleranz verwendet."
 type: docs
 weight: 50
 url: /de/net/aspose.gis.geometries/icurve/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der Vorgabe ab`Toleranz` .
+Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der Standard‑`tolerance`.
 
 ```csharp
 public ILineString ToLinearGeometry()
@@ -16,26 +16,26 @@ public ILineString ToLinearGeometry()
 
 ### Rückgabewert
 
-A[`ILineString`](../../ilinestring/) die dieser Kurve entspricht oder ihr entspricht. Dies ist das Äquivalent von`ToLinearGeometry` with default`Toleranz` . Standard`Toleranz` s Wert ist abhängig von[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dieser Geometrie:  Für prognostizierte SRS beträgt die Toleranz 0,001 Meter (in SRS-Einheiten) Für die geografische SRS-Toleranz gilt`1e-5` Grad (in SRS-Einheiten) Für unbekannte SRS-Toleranz ist`1e-5` Weitere Einzelheiten darüber, welche Transformationen angewendet werden, finden Sie unter`ToLinearGeometry` Spezifikation.
+Ein [`ILineString`](../../ilinestring/), das diese Kurve annähert oder ihr äquivalent ist. Dies ist das Äquivalent zu `ToLinearGeometry` mit der Standard-`tolerance`. Der Wert der Standard-`tolerance` hängt vom [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) dieser Geometrie ab:  Für projizierte SRS beträgt die Toleranz 0,001 Meter (in SRS‑Einheiten)  Für geografische SRS beträgt die Toleranz `1e-5` Grad (in SRS‑Einheiten)  Für unbekannte SRS beträgt die Toleranz `1e-5`  Weitere Details zu den angewendeten Transformationen finden Sie in der Spezifikation von `ToLinearGeometry`.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Diese Geometrie ist so ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| InvalidOperationException | Diese Geometrie ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
 
 ### Siehe auch
 
 * interface [ILineString](../../ilinestring/)
 * interface [ICurve](../)
-* namensraum [Aspose.Gis.Geometries](../../icurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der angegebenen ab`Toleranz` .
+Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der angegebenen `tolerance`.
 
 ```csharp
 public ILineString ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public ILineString ToLinearGeometry(double tolerance)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| tolerance | Double | Die`Toleranz`benutzen. Das Ergebnis ist garantiert kleiner als`Toleranz` weg von der gekrümmten Geometrie, es sei denn, die Anzahl der Punkte, die zum Linearisieren der Geometrie benötigt wird, überschreitet das Maximum pro Quadrant, entspricht derzeit 10000 Punkten. |
+| Toleranz | Double | Die zu verwendende `tolerance`. Das Ergebnis ist garantiert weniger als `tolerance` von der gekrümmten Geometrie entfernt, es sei denn, die Anzahl der Punkte, die zur Lineariserung der Geometrie benötigt werden, überschreitet das pro Quadrant maximal zulässige Limit, das derzeit 10000 Punkte beträgt. |
 
 ### Rückgabewert
 
-A[`ILineString`](../../ilinestring/) die diese Kurve annähert oder ihr entspricht:  Wenn dieses Objekt ist[`ILineString`](../../ilinestring/) selbst das Ergebnis ist äquivalent zu diesem Objekt Wenn dieses Objekt ist[`ICircularString`](../../icircularstring/) das ergebnis ist die mit dem angegebenen linearisierte kreisförmige folge*tolerance* Wenn dieses Objekt ist[`ICompoundCurve`](../../icompoundcurve/) - Alle Kurven daraus werden linearisiert und dann zusammengefügt[`ILineString`](../../ilinestring/)
+Ein [`ILineString`](../../ilinestring/), das diese Kurve annähert oder ihr äquivalent ist:  Wenn dieses Objekt selbst ein [`ILineString`](../../ilinestring/) ist, ist das Ergebnis diesem Objekt äquivalent. Wenn dieses Objekt ein [`ICircularString`](../../icircularstring/) ist, ist das Ergebnis die mit der angegebenen *tolerance* linearisierte Kreislinie. Wenn dieses Objekt ein [`ICompoundCurve`](../../icompoundcurve/) ist – werden alle Kurven daraus linearisiert und anschließend zu einem [`ILineString`](../../ilinestring/) zusammengeführt.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentOutOfRangeException | `Toleranz` kleiner oder gleich ist`0` . |
-| InvalidOperationException | Diese Geometrie ist so ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentOutOfRangeException | `tolerance` ist kleiner oder gleich `0`. |
+| InvalidOperationException | Diese Geometrie ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
 
 ### Siehe auch
 
 * interface [ILineString](../../ilinestring/)
 * interface [ICurve](../)
-* namensraum [Aspose.Gis.Geometries](../../icurve/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

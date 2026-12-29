@@ -1,27 +1,27 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttribute eigendom. Ruft einen Wert ab der angibt ob dieses Attribut gesperrt ist.
+title: "FeatureAttribute.IsLocked"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttribute-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieses Attribut gesperrt ist."
 type: docs
 weight: 70
 url: /de/net/aspose.gis/featureattribute/islocked/
 ---
 ## FeatureAttribute.IsLocked property
 
-Ruft einen Wert ab, der angibt, ob dieses Attribut gesperrt ist.
+Gibt einen Wert zurück, der angibt, ob dieses Attribut gesperrt ist.
 
 ```csharp
 public bool IsLocked { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` wenn dieses Attribut gesperrt ist; ansonsten,`false` .
+`true`, wenn dieses Attribut gesperrt ist; andernfalls `false`.
 
 ### Siehe auch
 
 * class [FeatureAttribute](../)
-* namensraum [Aspose.Gis](../../featureattribute/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

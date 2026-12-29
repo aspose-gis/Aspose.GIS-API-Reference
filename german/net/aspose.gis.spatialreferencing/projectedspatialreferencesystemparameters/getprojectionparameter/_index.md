@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ProjectedSpatialReferenceSystemParameters methode. Ruft Projektionsparameter mit dem angegebenen Namen ab.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ProjectedSpatialReferenceSystemParameters-Methode. Holt den Projektionsparameter mit dem angegebenen Namen"
 type: docs
 weight: 110
 url: /de/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-Ruft Projektionsparameter mit dem angegebenen Namen ab.
+Liefert den Projektionsparameter mit dem angegebenen Namen.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
@@ -32,7 +32,7 @@ Wert des Projektionsparameters.
 ### Siehe auch
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

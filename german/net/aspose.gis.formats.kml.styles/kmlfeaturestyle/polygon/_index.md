@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.Polygon
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlFeatureStyle eigendom. Gibt den Zeichnungsstil für alle Polygone an einschließlich Polygonextrusionen und Linienextrusionen. Verwendungnull um einen fehlenden Stil anzuzeigen. Standardwert istnull .
+title: "KmlFeatureStyle.Polygon"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlFeatureStyle Eigenschaft. Gibt den Zeichenstil für alle Polygone einschließlich Polygonextrusionen und Linienextrusionen an. Verwenden Sie null, um einen fehlenden Stil anzuzeigen. Standardwert ist null"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/
 ---
 ## KmlFeatureStyle.Polygon property
 
-Gibt den Zeichnungsstil für alle Polygone an, einschließlich Polygonextrusionen und Linienextrusionen. Verwendung`null` um einen fehlenden Stil anzuzeigen. Standardwert ist`null` .
+Gibt den Zeichenstil für alle Polygone, einschließlich Polygonextrusionen und Linienextrusionen, an. Verwenden Sie `null`, um einen fehlenden Stil anzuzeigen. Der Standardwert ist `null`.
 
 ```csharp
 public KmlPolygonStyle Polygon { get; set; }
@@ -18,7 +18,7 @@ public KmlPolygonStyle Polygon { get; set; }
 
 * class [KmlPolygonStyle](../../kmlpolygonstyle/)
 * class [KmlFeatureStyle](../)
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

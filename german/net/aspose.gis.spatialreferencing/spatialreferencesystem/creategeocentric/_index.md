@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateGeocentric
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem methode. Geozentrisches SRS aus benutzerdefinierten Parametern erstellen.
+title: "SpatialReferenceSystem.CreateGeocentric"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem Methode. Erstellt ein geozentrisches SRS aus benutzerdefinierten Parametern"
 type: docs
 weight: 350
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentric/
 ---
 ## SpatialReferenceSystem.CreateGeocentric method
 
-Geozentrisches SRS aus benutzerdefinierten Parametern erstellen.
+Erstellt ein geozentrisches SRS aus benutzerdefinierten Parametern.
 
 ```csharp
 public static GeocentricSpatialReferenceSystem CreateGeocentric(
@@ -17,8 +17,8 @@ public static GeocentricSpatialReferenceSystem CreateGeocentric(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| parameters | GeocentricSpatialReferenceSystemParameters | Parameter, aus denen erstellt werden soll. |
-| identifier | Identifier | Kennung, die an SRS angehängt wird. Durch das Anhängen einer Kennung werden andere SRS-Parameter nicht geändert. Es liegt an Ihnen, die Konsistenz von Kennung und SRS-Parametern sicherzustellen. |
+| Parameter | GeocentricSpatialReferenceSystemParameters | Parameter zum Erstellen. |
+| Bezeichner | Bezeichner | Bezeichner, der dem SRS angehängt wird. Das Anhängen eines Bezeichners ändert keine anderen SRS‑Parameter. Es liegt an Ihnen, die Konsistenz von Bezeichner und SRS‑Parametern sicherzustellen. |
 
 ### Rückgabewert
 
@@ -30,7 +30,7 @@ Neues geozentrisches SRS.
 * class [GeocentricSpatialReferenceSystemParameters](../../geocentricspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

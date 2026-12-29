@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeWidth
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleMarker eigendom. Gibt die Breite der Linie an.
+title: "SimpleMarker.StrokeWidth"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleMarker-Eigenschaft. Gibt die Breite der Linie an."
 type: docs
 weight: 140
 url: /de/net/aspose.gis.rendering.symbolizers/simplemarker/strokewidth/
@@ -18,13 +18,13 @@ public Measurement StrokeWidth { get; set; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentOutOfRangeException | Der Wert ist kleiner als Null. |
+| ArgumentOutOfRangeException | Wert ist kleiner als Null. |
 
 ### Siehe auch
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

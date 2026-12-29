@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.Offset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineLabelPlacement eigendom. Der Versatz vom linearen Pfad. Positive Werte werden nach links von der Linie versetzt negative nach rechts. Standard ist 0.
+title: "LineLabelPlacement.Offset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineLabelPlacement-Eigenschaft. Der Versatz vom linearen Pfad. Positive Werte verschieben nach links von der Linie, negative nach rechts. Standard ist 0"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.rendering.labelings/linelabelplacement/offset/
 ---
 ## LineLabelPlacement.Offset property
 
-Der Versatz vom linearen Pfad. Positive Werte werden nach links von der Linie versetzt, negative nach rechts. Standard ist 0.
+Der Versatz vom linearen Pfad. Positive Werte verschieben nach links von der Linie, negative nach rechts. Standard ist 0.
 
 ```csharp
 public Measurement Offset { get; set; }
@@ -18,7 +18,7 @@ public Measurement Offset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [LineLabelPlacement](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

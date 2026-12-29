@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.SkewX
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterCellSize eigendom. Ruft die xKomponente der Pixelhöhe xskew ab oder legt sie fest.
+title: "RasterCellSize.SkewX"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterCellSize Eigenschaft. Liest oder setzt die x-Komponente der Pixelhöhe xskew"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.raster/rastercellsize/skewx/
 ---
 ## RasterCellSize.SkewX property
 
-Ruft die x-Komponente der Pixelhöhe (x-skew) ab oder legt sie fest.
+Liest oder setzt die x-Komponente der Pixelhöhe (x-Verzerrung).
 
 ```csharp
 public double SkewX { get; set; }
@@ -17,7 +17,7 @@ public double SkewX { get; set; }
 ### Siehe auch
 
 * class [RasterCellSize](../)
-* namensraum [Aspose.Gis.Raster](../../rastercellsize/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

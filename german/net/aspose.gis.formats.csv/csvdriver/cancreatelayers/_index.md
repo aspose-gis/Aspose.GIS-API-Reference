@@ -1,27 +1,27 @@
 ---
-title: CsvDriver.CanCreateLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CsvDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Vektorebenen erstellen kann.
+title: "CsvDriver.CanCreateLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CsvDriver-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektor‑Ebenen erstellen kann"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.formats.csv/csvdriver/cancreatelayers/
 ---
 ## CsvDriver.CanCreateLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Vektorebenen erstellen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorebenen erstellen kann.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Vektorebenen erstellen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Vektorebenen erstellen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [CsvDriver](../)
-* namensraum [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class RasterDriver
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.RasterDriver klas. Ein Treiber für ein bestimmtes rasterbasiertes Format.
+title: "Klasse RasterDriver"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.RasterDriver-Klasse. Ein Treiber für ein bestimmtes rasterbasiertes Format"
 type: docs
-weight: 1460
+weight: 3900
 url: /de/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-Ein Treiber für ein bestimmtes rasterbasiertes Format.
+Ein Treiber für ein spezifisches rasterbasiertes Format.
 
 ```csharp
 public abstract class RasterDriver : Driver
@@ -18,7 +18,7 @@ public abstract class RasterDriver : Driver
 
 | Name | Beschreibung |
 | --- | --- |
-| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Ruft einen Wert ab, der angibt, ob dieser Treiber Rasterebenen öffnen kann. |
+| abstract [CanOpenLayers](../../aspose.gis/rasterdriver/canopenlayers/) { get; } | Gibt einen Wert zurück, der angibt, ob dieser Treiber Rasterebenen öffnen kann. |
 
 ## Methoden
 
@@ -32,7 +32,7 @@ public abstract class RasterDriver : Driver
 ### Siehe auch
 
 * class [Driver](../driver/)
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

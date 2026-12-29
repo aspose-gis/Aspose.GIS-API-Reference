@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateFromWkt
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem methode. Erstellt eine neueSpatialReferenceSystem basierend auf WKT WellKnown TextString.
+title: "SpatialReferenceSystem.CreateFromWkt"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem‑Methode. Erstellt ein neues SpatialReferenceSystem basierend auf einem WKT‑WellKnown‑Text‑String."
 type: docs
 weight: 20
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromwkt/
 ---
 ## SpatialReferenceSystem.CreateFromWkt method
 
-Erstellt eine neue`SpatialReferenceSystem` basierend auf WKT (Well-Known Text)-String.
+Erstellt ein neues `SpatialReferenceSystem` basierend auf einem WKT (Well‑Known Text)-String.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromWkt(string wkt)
@@ -16,25 +16,25 @@ public static SpatialReferenceSystem CreateFromWkt(string wkt)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| wkt | String | WKT-String. |
+| wkt | String | WKT‑String. |
 
 ### Rückgabewert
 
-Neu`SpatialReferenceSystem` .
+Neues `SpatialReferenceSystem`.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null` . |
-| FormatException | Die Hierarchie der wkt-Werte, ihre Reihenfolge oder Typen ist falsch. |
-| NotSupportedException | WKT-Wurzelelement wird nicht unterstützt (z. B. FITTED_CS). |
+| ArgumentNullException | Argument ist `null`. |
+| FormatException | Hierarchie der wkt-Werte, ihre Reihenfolge oder Typen, ist falsch. |
+| NotSupportedException | WKT-Stammelement wird nicht unterstützt (zum Beispiel ist es FITTED_CS). |
 
 ### Siehe auch
 
 * method [TryCreateFromWkt](../trycreatefromwkt/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

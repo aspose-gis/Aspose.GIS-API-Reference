@@ -1,14 +1,14 @@
 ---
-title: IGeometry.ReplacePolygonsByLines
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometry methode. Ruft Polygone ab die als Linien dieser Geometrie dargestellt werden.
+title: "IGeometry.ReplacePolygonsByLines"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometry Methode. Gibt Polygone zurück, die als Linien dieser Geometrie dargestellt werden"
 type: docs
 weight: 300
 url: /de/net/aspose.gis.geometries/igeometry/replacepolygonsbylines/
 ---
 ## IGeometry.ReplacePolygonsByLines method
 
-Ruft Polygone ab, die als Linien dieser Geometrie dargestellt werden.
+Liefert Polygone, die als Linien dieser Geometrie dargestellt werden.
 
 ```csharp
 public IGeometry ReplacePolygonsByLines()
@@ -16,7 +16,7 @@ public IGeometry ReplacePolygonsByLines()
 
 ### Rückgabewert
 
-Eine Geometrie, die keine Polygongeometrien hat. Die folgenden Transformationen werden angewendet: Polygon s werden linearisiert (transformiert inLineStringS)MultiPolygon s werden beigetretenMultiLineStringS
+Eine Geometrie, die keine Polygongeometrien enthält. Die folgenden Transformationen werden angewendet: Polygone werden linearisiert (in LineStrings umgewandelt) MultiPolygons werden zu MultiLineStrings zusammengeführt.
 
 ### Ausnahmen
 
@@ -27,7 +27,7 @@ Eine Geometrie, die keine Polygongeometrien hat. Die folgenden Transformationen 
 ### Siehe auch
 
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

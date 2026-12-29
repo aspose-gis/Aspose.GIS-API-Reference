@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileDriver methode. Öffnet den Datensatz.
+title: "FileDriver.OpenDataset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileDriver-Methode. Öffnet den Datensatz"
 type: docs
 weight: 80
 url: /de/net/aspose.gis/filedriver/opendataset/
@@ -16,27 +16,27 @@ public Dataset OpenDataset(string path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zum Datensatz. |
+| Pfad | String | Pfad zum Datensatz. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../dataset/).
+Eine Instanz von [`Dataset`](../../dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Siehe auch
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* namensraum [Aspose.Gis](../../filedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public Dataset OpenDataset(AbstractPath path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zum Datensatz. |
+| Pfad | AbstractPath | Pfad zum Datensatz. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../dataset/).
+Eine Instanz von [`Dataset`](../../dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Siehe auch
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* namensraum [Aspose.Gis](../../filedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public Dataset OpenDataset(string path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zum Datensatz. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zum Datensatz. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../dataset/).
+Eine Instanz von [`Dataset`](../../dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Siehe auch
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namensraum [Aspose.Gis](../../filedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,22 +122,22 @@ public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zum Datensatz. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zum Datensatz. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../dataset/).
+Eine Instanz von [`Dataset`](../../dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Datensätze nicht öffnen (siehe[`CanOpenDatasets`](../canopendatasets/)). |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann keine Datensätze öffnen (siehe [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Siehe auch
 
@@ -145,7 +145,7 @@ Eine Instanz von[`Dataset`](../../dataset/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* namensraum [Aspose.Gis](../../filedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

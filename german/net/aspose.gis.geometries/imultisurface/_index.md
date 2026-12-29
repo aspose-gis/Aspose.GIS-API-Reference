@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiSurface
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Geometries.IMultiSurface koppel. AIMultiPolygon ist eindimensionalIGeometryCollection deren Elemente sindISurface s.
+title: "Schnittstelle IMultiSurface"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Geometries.IMultiSurface Schnittstelle. Ein IMultiPolygon ist eine eindimensionale IGeometryCollection, deren Elemente ISurfaces sind."
 type: docs
-weight: 1080
+weight: 2860
 url: /de/net/aspose.gis.geometries/imultisurface/
 ---
 ## IMultiSurface interface
 
-A[`IMultiPolygon`](../imultipolygon/) ist eindimensional[`IGeometryCollection`](../igeometrycollection/) deren Elemente sind[`ISurface`](../isurface/) s.
+Ein [`IMultiPolygon`](../imultipolygon/) ist eine eindimensionale [`IGeometryCollection`](../igeometrycollection/), deren Elemente [`ISurface`](../isurface/)s sind.
 
 ```csharp
 public interface IMultiSurface : IGeometryCollection
@@ -18,14 +18,14 @@ public interface IMultiSurface : IGeometryCollection
 
 | Name | Beschreibung |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | Ruft eine bearbeitbare Kopie dieser Geometrie ab. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der Vorgabe ab`Toleranz` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der angegebenen ab`Toleranz` . |
+| [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | Liefert eine editierbare Kopie dieser Geometrie. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der Standard‑`tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der angegebenen `tolerance`. |
 
 ### Siehe auch
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* namensraum [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: CircularString.HasM
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CircularString eigendom. Ruft einen Wert ab der angibt ob diese Instanz eine MKoordinate hat.
+title: "CircularString.HasM"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CircularString-Eigenschaft. Ruft einen Wert ab, der angibt, ob diese Instanz eine M-Koordinate hat"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.geometries/circularstring/hasm/
 ---
 ## CircularString.HasM property
 
-Ruft einen Wert ab, der angibt, ob diese Instanz eine M-Koordinate hat.
+Ermittelt einen Wert, der angibt, ob diese Instanz M‑Koordinate hat.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` wenn diese Instanz eine M-Koordinate hat; ansonsten,`false` .
+`true`, wenn diese Instanz eine M-Koordinate hat; andernfalls `false`.
 
 ### Siehe auch
 
 * class [CircularString](../)
-* namensraum [Aspose.Gis.Geometries](../../circularstring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Wählt Features aus deren Attributwert kleiner als der angegebene Wert ist.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Wählt Features mit Attributwert kleiner als den angegebenen Wert aus."
 type: docs
-weight: 150
+weight: 160
 url: /de/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
 
-Wählt Features aus, deren Attributwert kleiner als der angegebene Wert ist.
+Wählt Features mit Attributwert, der kleiner als der angegebene Wert ist, aus.
 
 ```csharp
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ des Werts, mit dem verglichen werden soll. |
+| T | Typ des zu vergleichenden Wertes. |
 | attributeName | Attribut, nach dem gefiltert werden soll. |
-| value | Vergleichswert. |
+| Wert | Wert, mit dem verglichen wird. |
 
 ### Rückgabewert
 
-Features mit einem Attributwert, der kleiner als der angegebene Wert ist.
+Features mit Attributwert kleiner als den angegebenen Wert.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | In dieser Feature-Sequenz ist kein Attribut mit einem solchen Namen vorhanden. |
+| ArgumentException | Kein Attribut mit diesem Namen existiert in dieser Feature-Sequenz. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

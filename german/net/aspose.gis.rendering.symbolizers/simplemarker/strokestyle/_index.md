@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.StrokeStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleMarker eigendom. Gibt an wie die Symbollinien gezeichnet werden sollen.
+title: "SimpleMarker.StrokeStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleMarker-Eigenschaft. Gibt an, wie die Symbollinien gezeichnet werden sollen."
 type: docs
 weight: 130
 url: /de/net/aspose.gis.rendering.symbolizers/simplemarker/strokestyle/
@@ -18,7 +18,7 @@ public StrokeStyle StrokeStyle { get; set; }
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleMarker](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

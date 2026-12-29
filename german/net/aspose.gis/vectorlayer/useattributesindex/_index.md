@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.UseAttributesIndex
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Lädt den Attributindex um das Filtern nach Attributwerten in Filtermethoden wie zWhereGreater. Wenn der Index nicht existiert wird er zuerst erstellt. VerwendenforceRebuild um die Neuerstellung des Index zu erzwingen.
+title: "VectorLayer.UseAttributesIndex"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Lädt den Attribut-Index, um das Filtern nach Attributwerten in Filtermethoden wie WhereGreater zu beschleunigen. Wenn der Index nicht existiert, wird er zuerst erstellt. Verwenden Sie forceRebuild, um die Index-Neuerstellung zu erzwingen."
 type: docs
-weight: 180
+weight: 200
 url: /de/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-Lädt den Attributindex, um das Filtern nach Attributwerten in Filtermethoden wie z[`WhereGreater`](../../featuressequence/wheregreater/). Wenn der Index nicht existiert, wird er zuerst erstellt. Verwenden*forceRebuild* um die Neuerstellung des Index zu erzwingen.
+Lädt den Attribut-Index, um das Filtern nach Attributwerten in Filtermethoden wie [`WhereGreater`](../../featuressequence/wheregreater/) zu beschleunigen. Wenn der Index nicht existiert, wird er zuerst erstellt. Verwenden Sie *forceRebuild*, um die Index-Neuerstellung zu erzwingen.
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
@@ -18,29 +18,29 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 | --- | --- | --- |
 | indexPath | String | Pfad zur Indexdatei. |
 | attributeName | String | Name des Attributs, für das der Index erstellt werden soll. |
-| forceRebuild | Boolean | Ob der Index neu erstellt werden soll, auch wenn er bereits vorhanden ist. |
+| forceRebuild | Boolean | Ob der Index erneut erstellt werden soll, selbst wenn er bereits existiert. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | Attribut mit diesem Namen existiert nicht in der Ebene. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| InvalidOperationException | Index für das angegebene Attribut, das für diesen Layer bereits geladen ist. |
-| [GisException](../../gisexception/) | Die Datei ist vorhanden und es handelt sich nicht um eine von Aspose.GIS erstellte Attributindexdatei. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | Ein Attribut mit diesem Namen existiert nicht im Layer. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| InvalidOperationException | Der Index für das angegebene Attribut ist bereits für diesen Layer geladen. |
+| [GisException](../../gisexception/) | Die Datei existiert und ist keine von Aspose.GIS erstellte Attribut-Indexdatei. |
 
 ### Siehe auch
 
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-Lädt den Attributindex, um das Filtern nach Attributwerten in Filtermethoden wie z[`WhereGreater`](../../featuressequence/wheregreater/). Wenn der Index nicht existiert, wird er zuerst erstellt. Verwenden*forceRebuild* um die Neuerstellung des Index zu erzwingen.
+Lädt den Attribut-Index, um das Filtern nach Attributwerten in Filtermethoden wie [`WhereGreater`](../../featuressequence/wheregreater/) zu beschleunigen. Wenn der Index nicht existiert, wird er zuerst erstellt. Verwenden Sie *forceRebuild*, um die Index-Neuerstellung zu erzwingen.
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
@@ -51,23 +51,23 @@ public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeN
 | --- | --- | --- |
 | indexPath | AbstractPath | Pfad zur Indexdatei. |
 | attributeName | String | Name des Attributs, für das der Index erstellt werden soll. |
-| forceRebuild | Boolean | Ob der Index neu erstellt werden soll, auch wenn er bereits vorhanden ist. |
+| forceRebuild | Boolean | Ob der Index erneut erstellt werden soll, selbst wenn er bereits existiert. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | Attribut mit diesem Namen existiert nicht in der Ebene. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| InvalidOperationException | Index für das angegebene Attribut, das für diesen Layer bereits geladen ist. |
-| [GisException](../../gisexception/) | Die Datei ist vorhanden und es handelt sich nicht um eine von Aspose.GIS erstellte Attributindexdatei. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | Ein Attribut mit diesem Namen existiert nicht im Layer. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| InvalidOperationException | Der Index für das angegebene Attribut ist bereits für diesen Layer geladen. |
+| [GisException](../../gisexception/) | Die Datei existiert und ist keine von Aspose.GIS erstellte Attribut-Indexdatei. |
 
 ### Siehe auch
 
 * class [AbstractPath](../../abstractpath/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

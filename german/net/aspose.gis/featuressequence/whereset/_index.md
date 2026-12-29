@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Wählt Features mit festgelegtem Attribut aus.
+title: "FeaturesSequence.WhereSet"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Wählt Features mit gesetztem Attribut aus."
 type: docs
-weight: 140
+weight: 150
 url: /de/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Wählt Features mit festgelegtem Attribut aus.
+Wählt Features mit gesetztem Attribut aus.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
@@ -20,18 +20,18 @@ public virtual FeaturesSequence WhereSet(string attributeName)
 
 ### Rückgabewert
 
-Features mit festgelegtem Attributwert.
+Features mit gesetztem Attributwert.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | In dieser Feature-Sequenz ist kein Attribut mit einem solchen Namen vorhanden. |
+| ArgumentException | Kein Attribut mit diesem Namen existiert in dieser Feature-Sequenz. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

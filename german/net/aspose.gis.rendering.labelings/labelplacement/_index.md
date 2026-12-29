@@ -1,14 +1,14 @@
 ---
-title: Class LabelPlacement
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Labelings.LabelPlacement klas. Beschriftungsplatzierung gibt an wie Beschriftungen relativ zur Geometrie des Features platziert werden.
+title: "Klasse LabelPlacement"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Labelings.LabelPlacement Klasse. Die Platzierung von Beschriftungen gibt an, wie Beschriftungen relativ zur Geometrie von Features platziert werden."
 type: docs
-weight: 1610
+weight: 4060
 url: /de/net/aspose.gis.rendering.labelings/labelplacement/
 ---
 ## LabelPlacement class
 
-Beschriftungsplatzierung gibt an, wie Beschriftungen relativ zur Geometrie des Features platziert werden.
+Die Beschriftungsplatzierung gibt an, wie Beschriftungen relativ zur Geometrie eines Features platziert werden.
 
 ```csharp
 public abstract class LabelPlacement
@@ -18,11 +18,11 @@ public abstract class LabelPlacement
 
 | Name | Beschreibung |
 | --- | --- |
-| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Klont diese Instanz. |
+| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Erstellt eine Kopie dieser Instanz. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Extent.Center
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent eigendom. Zentrum der Ausdehnung.
+title: "Extent.Center"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Eigenschaft. Zentrum des Extents"
 type: docs
 weight: 20
 url: /de/net/aspose.gis/extent/center/
 ---
 ## Extent.Center property
 
-Zentrum der Ausdehnung.
+Mitte des Extents.
 
 ```csharp
 public IPoint Center { get; }
@@ -18,7 +18,7 @@ public IPoint Center { get; }
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

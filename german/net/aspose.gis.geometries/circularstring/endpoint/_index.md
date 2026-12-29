@@ -1,7 +1,7 @@
 ---
-title: CircularString.EndPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CircularString eigendom. Gibt eine Kopie des Endpunkts der Kurve zurück.
+title: "CircularString.EndPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CircularString-Eigenschaft. Gibt eine Kopie des Endpunkts der Kurve zurück"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.geometries/circularstring/endpoint/
@@ -18,13 +18,13 @@ public override IPoint EndPoint { get; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Die Geometrie ist leer. |
+| InvalidOperationException | Die Geometry ist leer. |
 
 ### Siehe auch
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* namensraum [Aspose.Gis.Geometries](../../circularstring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

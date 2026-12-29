@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.Validate
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeocentricSpatialReferenceSystem methode. Stellen Sie fest ob diese SRS gültig ist. SehenValidate für Gültigkeitsbeschreibung.
+title: "GeocentricSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeocentricSpatialReferenceSystem-Methode. Bestimmt, ob dieses SRS gültig ist. Siehe Validate für die Gültigkeitsbeschreibung."
 type: docs
 weight: 120
 url: /de/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/validate/
 ---
 ## GeocentricSpatialReferenceSystem.Validate method
 
-Stellen Sie fest, ob diese SRS gültig ist. Sehen[`Validate`](../../spatialreferencesystem/validate/) für Gültigkeitsbeschreibung.
+Bestimmen, ob dieses SRS gültig ist. Siehe [`Validate`](../../spatialreferencesystem/validate/) für die Gültigkeitsbeschreibung.
 
 ```csharp
 public override bool Validate(out string errorMessage)
@@ -16,16 +16,16 @@ public override bool Validate(out string errorMessage)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| errorMessage | String& | Beschreibung der Ungültigkeit (wenn Ergebnis ist`false`) |
+| errorMessage | String& | Beschreibung der Ungültigkeit (wenn das Ergebnis `false` ist) |
 
 ### Rückgabewert
 
-Wenn diese SRS gültig ist -`true` , ansonsten -`false`.
+Wenn dieses SRS gültig ist - `true`, andernfalls - `false`.
 
 ### Siehe auch
 
 * class [GeocentricSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

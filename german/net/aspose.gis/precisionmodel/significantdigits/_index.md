@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.SignificantDigits
-second_title: Aspose.GIS für .NET-API-Referenz
-description: PrecisionModel eigendom. Ruft eine Anzahl signifikanter Ziffern in einem Präzisionsmodell ab wenn es gerundet wird.
+title: "PrecisionModel.SignificantDigits"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "PrecisionModel Eigenschaft. Gibt die Anzahl signifikanter Ziffern in einem Präzisionsmodell zurück, wenn es rundet"
 type: docs
 weight: 50
 url: /de/net/aspose.gis/precisionmodel/significantdigits/
 ---
 ## PrecisionModel.SignificantDigits property
 
-Ruft eine Anzahl signifikanter Ziffern in einem Präzisionsmodell ab, wenn es gerundet wird.
+Ruft die Anzahl signifikanter Stellen in einem Präzisionsmodell ab, falls es rundet.
 
 ```csharp
 public abstract int SignificantDigits { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-Anzahl signifikanter Stellen, wenn es sich um ein Modell mit gerundeter Genauigkeit handelt. -1, wenn es sich um ein exaktes Präzisionsmodell handelt.
+Anzahl signifikanter Ziffern, wenn dies ein gerundetes Präzisionsmodell ist. -1, wenn dies ein exaktes Präzisionsmodell ist.
 
 ### Siehe auch
 
 * class [PrecisionModel](../)
-* namensraum [Aspose.Gis](../../precisionmodel/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

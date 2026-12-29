@@ -1,14 +1,14 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IAttributesConverter methode. Passt aFeatureAttribute wie für die Zielebene erforderlich.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IAttributesConverter-Methode. Passt ein FeatureAttribute nach Bedarf für die Zielschicht an"
 type: docs
 weight: 10
 url: /de/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-Passt a[`FeatureAttribute`](../../featureattribute/) wie für die Zielebene erforderlich.
+Passt ein [`FeatureAttribute`](../../featureattribute/) nach Bedarf für die Zielschicht an.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
@@ -16,15 +16,15 @@ public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActio
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Eine Kopie eines Attributs des Quell-Layers. |
-| actions | AttributesConverterActions | Gibt optionale Aktionen mit Attributen der Zielebene an. Ermöglicht uns beispielsweise, unser Attribut auszuschließen. |
+| Attribut | FeatureAttribute | Eine Kopie eines Attributs der Quellschicht. |
+| Aktionen | AttributesConverterActions | Gibt optionale Aktionen für Attribute der Zielschicht an. Zum Beispiel ermöglicht es, unser Attribut auszuschließen. |
 
 ### Siehe auch
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* namensraum [Aspose.Gis](../../iattributesconverter/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

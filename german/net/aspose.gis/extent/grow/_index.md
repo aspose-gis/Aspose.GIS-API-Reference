@@ -1,14 +1,14 @@
 ---
-title: Extent.Grow
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. Erhöht diese Ausdehnung sodass es das Argument enthält.
+title: "Extent.Grow"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Vergrößert dieses Extent, sodass es das Argument einschließt."
 type: docs
 weight: 160
 url: /de/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Erhöht diese Ausdehnung, sodass es das Argument enthält.
+Erweitert diesen Ausdehnungsbereich, sodass er das Argument einschließt.
 
 ```csharp
 public void Grow(Extent extent)
@@ -16,30 +16,30 @@ public void Grow(Extent extent)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| extent | Extent | Anderes Ausmaß. |
+| Ausdehnung | Ausdehnung | Anderes Extent. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) in diesem Umfang und das Argument sind beide nicht`null` und nicht gleich. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dieses Extents und des Arguments sind beide nicht `null` und nicht gleich. |
 
-### Bemerkungen
+## Bemerkungen
 
-Wenn[`SpatialReferenceSystem`](../spatialreferencesystem/) dieser SRS ist`null` dann wird es mit SRS des Arguments aktualisiert.
+Wenn das [`SpatialReferenceSystem`](../spatialreferencesystem/) dieses SRS `null` ist, wird es mit dem SRS des Arguments aktualisiert.
 
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Vergrößert diese Ausdehnung, sodass sie den angegebenen Punkt enthält.
+Erweitert diesen Ausdehnungsbereich, sodass er den angegebenen Punkt einschließt.
 
 ```csharp
 public void Grow(double x, double y)
@@ -47,13 +47,13 @@ public void Grow(double x, double y)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | Double | Einzuschließende X-Koordinate. |
-| y | Double | Einzuschließende Y-Koordinate. |
+| x | Double | X-Koordinate, die eingeschlossen werden soll. |
+| y | Double | Y-Koordinate, die eingeschlossen werden soll. |
 
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

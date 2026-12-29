@@ -1,14 +1,14 @@
 ---
-title: Identifier.GetEpsgCode
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Identifier methode. Wenn dieses Objekt eine gültige EPSGKennung darstellt z. B.  der Autoritätsname ist EPSG und die eindeutige Autoritätskennung ist eine ganze Zahl  gibt es zurück. Andernfalls  gib 1. zurück
+title: "Identifier.GetEpsgCode"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Identifier-Methode. Wenn dieses Objekt einen gültigen EPSG‑Identifier darstellt, z. B. der Behördenname ist EPSG und die eindeutige Behördenkennung eine ganze Zahl ist, gibt es zurück. Andernfalls gibt es 1 zurück."
 type: docs
 weight: 60
 url: /de/net/aspose.gis.spatialreferencing/identifier/getepsgcode/
 ---
 ## Identifier.GetEpsgCode method
 
-Wenn dieses Objekt eine gültige EPSG-Kennung darstellt (z. B. - der Autoritätsname ist "EPSG" und die eindeutige Autoritätskennung ist eine ganze Zahl), - gibt es zurück. Andernfalls - gib -1. zurück
+Wenn dieses Objekt einen gültigen EPSG‑Identifier darstellt (z. B. - Autoritätsname ist "EPSG" und die eindeutige Autoritäts‑Kennung ist eine ganze Zahl) – gib ihn zurück. Andernfalls – gib -1 zurück.
 
 ```csharp
 public int GetEpsgCode()
@@ -16,12 +16,12 @@ public int GetEpsgCode()
 
 ### Rückgabewert
 
-EPSG-Kennung, die von diesem Objekt repräsentiert wird. Wenn dieses Objekt keine EPSG-Kennung darstellt, geben Sie -1. zurück
+EPSG‑Identifier, der von diesem Objekt dargestellt wird. Wenn dieses Objekt keinen EPSG‑Identifier darstellt, wird -1 zurückgegeben.
 
 ### Siehe auch
 
 * class [Identifier](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../identifier/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

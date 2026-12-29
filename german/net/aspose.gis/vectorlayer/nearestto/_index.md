@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Ruft das Feature ab das der angegebenen Koordinate am nächsten liegt.
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Gibt das dem angegebenen Koordinatenwert nächstgelegene Feature zurück"
 type: docs
-weight: 150
+weight: 170
 url: /de/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Ruft das Feature ab, das der angegebenen Koordinate am nächsten liegt.
+Ermittelt das nächstgelegene Feature zu den angegebenen Koordinaten.
 
 ```csharp
 public Feature NearestTo(double x, double y)
@@ -21,20 +21,20 @@ public Feature NearestTo(double x, double y)
 
 ### Rückgabewert
 
-Das Feature, das der angegebenen Koordinate am nächsten liegt.
+Das dem angegebenen Koordinatenwert nächstgelegene Feature.
 
 ### Siehe auch
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Ruft das Feature ab, das dem angegebenen Punkt am nächsten liegt.
+Ermittelt das nächstgelegene Feature zum angegebenen Punkt.
 
 ```csharp
 public Feature NearestTo(IPoint point)
@@ -46,13 +46,13 @@ public Feature NearestTo(IPoint point)
 
 ### Rückgabewert
 
-Das Feature, das dem angegebenen Punkt am nächsten liegt.
+Das dem angegebenen Punkt nächstgelegene Feature.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Fakt ist`null`. |
+| ArgumentNullException | Punkt ist `null`. |
 | ArgumentException | Punkt ist leer oder ungültig. |
 
 ### Siehe auch
@@ -60,7 +60,7 @@ Das Feature, das dem angegebenen Punkt am nächsten liegt.
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.MultipartMode
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleLabeling eigendom. Gibt das RenderingVerhalten für MultipartGeometrien an. Standard istAll .
+title: "SimpleLabeling.MultipartMode"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleLabeling Eigenschaft. Gibt das Renderverhalten für mehrteilige Geometrien an. Standard ist All."
 type: docs
 weight: 120
 url: /de/net/aspose.gis.rendering.labelings/simplelabeling/multipartmode/
 ---
 ## SimpleLabeling.MultipartMode property
 
-Gibt das Rendering-Verhalten für Multipart-Geometrien an. Standard istAll .
+Gibt das Renderverhalten für mehrteilige Geometrien an. Standard ist Alle.
 
 ```csharp
 public MultipartMode MultipartMode { get; set; }
@@ -18,7 +18,7 @@ public MultipartMode MultipartMode { get; set; }
 
 * enum [MultipartMode](../../multipartmode/)
 * class [SimpleLabeling](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

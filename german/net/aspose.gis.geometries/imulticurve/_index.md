@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiCurve
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Geometries.IMultiCurve koppel. AMultiCurve ist eindimensionalGeometryCollection dessen Elemente sindCurve s.
+title: "Schnittstelle IMultiCurve"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Geometries.IMultiCurve Schnittstelle. Ein MultiCurve ist eine eindimensionale GeometryCollection, deren Elemente Kurven sind."
 type: docs
-weight: 1040
+weight: 2820
 url: /de/net/aspose.gis.geometries/imulticurve/
 ---
 ## IMultiCurve interface
 
-A[`MultiCurve`](../multicurve/) ist eindimensional[`GeometryCollection`](../geometrycollection/) dessen Elemente sind[`Curve`](../curve/) s.
+Ein [`MultiCurve`](../multicurve/) ist eine eindimensionale [`GeometryCollection`](../geometrycollection/), deren Elemente [`Curve`](../curve/)s sind.
 
 ```csharp
 public interface IMultiCurve : IGeometryCollection
@@ -18,14 +18,14 @@ public interface IMultiCurve : IGeometryCollection
 
 | Name | Beschreibung |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | Ruft eine bearbeitbare Kopie dieser Geometrie ab. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der Vorgabe ab`Toleranz` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | Ruft eine ungefähre oder äquivalente Nicht-Kurven-Version dieser Geometrie unter Verwendung der angegebenen ab`Toleranz` . |
+| [ToEditable](../../aspose.gis.geometries/imulticurve/toeditable/)() | Liefert eine editierbare Kopie dieser Geometrie. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry)() | Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der Standard‑`tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imulticurve/tolineargeometry/#tolineargeometry_1)(double) | Ermittelt die approximative oder äquivalente nicht‑kurvige Version dieser Geometrie unter Verwendung der angegebenen `tolerance`. |
 
 ### Siehe auch
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* namensraum [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

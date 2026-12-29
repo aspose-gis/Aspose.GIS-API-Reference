@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Precision
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttribute eigendom. Ruft die maximale Anzahl der zu speichernden Dezimalstellen ab oder legt sie fest.
+title: "FeatureAttribute.Precision"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttribute-Eigenschaft. Ruft die maximale Anzahl der zu speichernden Dezimalstellen ab oder legt sie fest"
 type: docs
 weight: 90
 url: /de/net/aspose.gis/featureattribute/precision/
 ---
 ## FeatureAttribute.Precision property
 
-Ruft die maximale Anzahl der zu speichernden Dezimalstellen ab oder legt sie fest.
+Liest oder setzt die maximale Anzahl zu speichernder Dezimalstellen.
 
 ```csharp
 public int? Precision { get; set; }
@@ -23,7 +23,7 @@ public int? Precision { get; set; }
 ### Siehe auch
 
 * class [FeatureAttribute](../)
-* namensraum [Aspose.Gis](../../featureattribute/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

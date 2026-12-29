@@ -1,7 +1,7 @@
 ---
-title: Measurement.Unit
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Measurement eigendom. Eine Maßeinheit.
+title: "Measurement.Unit"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Measurement-Eigenschaft. Eine Einheit der Messung"
 type: docs
 weight: 90
 url: /de/net/aspose.gis.rendering/measurement/unit/
@@ -18,7 +18,7 @@ public Unit Unit { get; }
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* namensraum [Aspose.Gis.Rendering](../../measurement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Map.Count
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Map eigendom. Ruft die Anzahl der Ebenen in der Karte ab.
+title: "Map.Count"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Map-Eigenschaft. Gibt die Anzahl der Ebenen in der Karte zurück"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering/map/count/
 ---
 ## Map.Count property
 
-Ruft die Anzahl der Ebenen in der Karte ab.
+Gibt die Anzahl der Ebenen in der Karte zurück.
 
 ```csharp
 public int Count { get; }
@@ -21,7 +21,7 @@ Die Anzahl der Ebenen in der Karte.
 ### Siehe auch
 
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

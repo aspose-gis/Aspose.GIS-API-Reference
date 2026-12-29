@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.Width
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IRasterCellSize eigendom. Ruft die Zellen oder Pixelbreite ab immer positiv.
+title: "IRasterCellSize.Width"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IRasterCellSize-Eigenschaft. Gibt die Zellen- oder Pixelbreite zurück, immer positiv"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.raster/irastercellsize/width/
 ---
 ## IRasterCellSize.Width property
 
-Ruft die Zellen- oder Pixelbreite ab, immer positiv.
+Gibt die Breite der Zelle oder des Pixels zurück, immer positiv.
 
 ```csharp
 public double Width { get; }
@@ -17,7 +17,7 @@ public double Width { get; }
 ### Siehe auch
 
 * interface [IRasterCellSize](../)
-* namensraum [Aspose.Gis.Raster](../../irastercellsize/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

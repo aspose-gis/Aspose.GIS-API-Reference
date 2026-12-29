@@ -1,14 +1,14 @@
 ---
-title: KmlBalloonStyle.KmlBalloonStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlBalloonStyle constructeur. Default_Constructor
+title: "KmlBalloonStyle.KmlBalloonStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlBalloonStyle-Konstruktor. Der Standardkonstruktor"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
 ---
 ## KmlBalloonStyle constructor
 
-Default_Constructor
+Der Standardkonstruktor.
 
 ```csharp
 public KmlBalloonStyle()
@@ -17,7 +17,7 @@ public KmlBalloonStyle()
 ### Siehe auch
 
 * class [KmlBalloonStyle](../)
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

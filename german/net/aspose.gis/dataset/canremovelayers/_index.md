@@ -1,27 +1,27 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset eigendom. Ruft einen Wert ab der angibt ob dieser Datensatz Vektorebenen entfernen kann.
+title: "Dataset.CanRemoveLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Datensatz Vektorebenen entfernen kann"
 type: docs
 weight: 40
 url: /de/net/aspose.gis/dataset/canremovelayers/
 ---
 ## Dataset.CanRemoveLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Datensatz Vektorebenen entfernen kann.
+Ermittelt einen Wert, der angibt, ob dieser Datensatz Vektorlayer entfernen kann.
 
 ```csharp
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Datensatz Vektorebenen entfernen kann; ansonsten,`false` .
+`true`, wenn dieser Datensatz Vektorebenen entfernen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

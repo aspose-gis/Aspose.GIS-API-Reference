@@ -1,14 +1,14 @@
 ---
-title: KmlOptions.AutoId
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlOptions eigendom. IDs automatisch generieren
+title: "KmlOptions.AutoId"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlOptions Eigenschaft. IDs automatisch generieren"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.formats.kml/kmloptions/autoid/
 ---
 ## KmlOptions.AutoId property
 
-IDs automatisch generieren
+IDs automatisch erzeugen
 
 ```csharp
 public AutoIds AutoId { get; set; }
@@ -18,7 +18,7 @@ public AutoIds AutoId { get; set; }
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [KmlOptions](../)
-* namensraum [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

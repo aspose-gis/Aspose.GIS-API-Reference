@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Osgb36
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. OSGB 36 EPSG4277 Raumbezugssystem.
+title: "SpatialReferenceSystem.Osgb36"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem‑Eigenschaft. OSGB 36 EPSG4277 räumliches Referenzsystem"
 type: docs
 weight: 290
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36/
 ---
 ## SpatialReferenceSystem.Osgb36 property
 
-OSGB 36 (EPSG:4277) Raumbezugssystem.
+OSGB 36 (EPSG:4277) räumliches Referenzsystem.
 
 ```csharp
 public static GeographicSpatialReferenceSystem Osgb36 { get; }
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Osgb36 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

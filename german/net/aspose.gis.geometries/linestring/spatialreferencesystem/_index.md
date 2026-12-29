@@ -1,14 +1,14 @@
 ---
-title: LineString.SpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineString eigendom. Ruft SpatialReferenceSystem dieser Instanz ab. Diese Eigenschaft kann seinnull  wenn SpatialReferenceSystem nicht gesetzt ist. Bei der Zuweisung eines neuen SpatialReferenceSystem wird keine Koordinatentransformation durchgeführt nur die Referenz ändert sich.
+title: "LineString.SpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineString-Eigenschaft. Gibt das SpatialReferenceSystem dieser Instanz zurück. Diese Eigenschaft kann null sein, wenn das SpatialReferenceSystem nicht gesetzt ist. Das Zuweisen eines neuen SpatialReferenceSystem führt keine Koordinatentransformation durch, sondern ändert nur die Referenz."
 type: docs
 weight: 90
 url: /de/net/aspose.gis.geometries/linestring/spatialreferencesystem/
 ---
 ## LineString.SpatialReferenceSystem property
 
-Ruft SpatialReferenceSystem dieser Instanz ab. Diese Eigenschaft kann sein`null` , wenn SpatialReferenceSystem nicht gesetzt ist. Bei der Zuweisung eines neuen SpatialReferenceSystem wird keine Koordinatentransformation durchgeführt, nur die Referenz ändert sich.
+Ermittelt das SpatialReferenceSystem dieser Instanz. Diese Eigenschaft kann `null` sein, wenn das SpatialReferenceSystem nicht gesetzt ist. Das Zuweisen eines neuen SpatialReferenceSystem führt keine Koordinatentransformation durch, sondern ändert nur die Referenz.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

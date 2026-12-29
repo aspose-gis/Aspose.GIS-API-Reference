@@ -1,14 +1,14 @@
 ---
-title: GisException.GisException
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GisException constructeur. Initialisiert eine neue Instanz vonGisException Klasse.
+title: "GisException.GisException"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GisException-Konstruktor. Initialisiert eine neue Instanz der GisException-Klasse."
 type: docs
 weight: 10
 url: /de/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Initialisiert eine neue Instanz von[`GisException`](../) Klasse.
+Initialisiert eine neue Instanz der [`GisException`](../)-Klasse.
 
 ```csharp
 public GisException()
@@ -17,14 +17,14 @@ public GisException()
 ### Siehe auch
 
 * class [GisException](../)
-* namensraum [Aspose.Gis](../../gisexception/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Initialisiert eine neue Instanz von[`GisException`](../) Klasse.
+Initialisiert eine neue Instanz der [`GisException`](../)-Klasse.
 
 ```csharp
 public GisException(string message)
@@ -32,19 +32,19 @@ public GisException(string message)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| message | String | Die Nachricht, die den Fehler beschreibt. |
+| message | String | Die Meldung, die den Fehler beschreibt. |
 
 ### Siehe auch
 
 * class [GisException](../)
-* namensraum [Aspose.Gis](../../gisexception/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Initialisiert eine neue Instanz von[`GisException`](../) Klasse.
+Initialisiert eine neue Instanz der [`GisException`](../)-Klasse.
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -52,13 +52,13 @@ public GisException(string message, Exception inner)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| message | String | Die Nachricht, die den Fehler beschreibt. |
-| inner | Exception | Die Ausnahme, die die Ursache der aktuellen Ausnahme ist. |
+| message | String | Die Meldung, die den Fehler beschreibt. |
+| inner | Exception | Die Ausnahme, die die aktuelle Ausnahme verursacht. |
 
 ### Siehe auch
 
 * class [GisException](../)
-* namensraum [Aspose.Gis](../../gisexception/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

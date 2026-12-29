@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MapInfoInterchangeOptions constructeur. Neue Instanz erstellen.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MapInfoInterchangeOptions Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
@@ -17,7 +17,7 @@ public MapInfoInterchangeOptions()
 ### Siehe auch
 
 * class [MapInfoInterchangeOptions](../)
-* namensraum [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

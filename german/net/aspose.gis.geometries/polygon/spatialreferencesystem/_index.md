@@ -1,14 +1,14 @@
 ---
-title: Polygon.SpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Polygon eigendom. Ruft SpatialReferenceSystem dieser Instanz ab. Diese Eigenschaft kann seinnull  ist SpatialReferenceSystem ist unbekannt. Beim Zuweisen eines neuen SpatialReferenceSystem wird keine Koordinatentransformation durchgeführt nur die Referenz ändert sich.
+title: "Polygon.SpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Polygon-Eigenschaft. Liefert das SpatialReferenceSystem dieser Instanz. Diese Eigenschaft kann null sein, wenn das SpatialReferenceSystem unbekannt ist. Das Zuweisen eines neuen SpatialReferenceSystem führt zu keiner Koordinatentransformation; nur die Referenz wird geändert."
 type: docs
 weight: 80
 url: /de/net/aspose.gis.geometries/polygon/spatialreferencesystem/
 ---
 ## Polygon.SpatialReferenceSystem property
 
-Ruft SpatialReferenceSystem dieser Instanz ab. Diese Eigenschaft kann sein`null` , ist SpatialReferenceSystem ist unbekannt. Beim Zuweisen eines neuen SpatialReferenceSystem wird keine Koordinatentransformation durchgeführt, nur die Referenz ändert sich.
+Ermittelt das SpatialReferenceSystem dieser Instanz. Diese Eigenschaft kann `null` sein, wenn das SpatialReferenceSystem unbekannt ist. Das Zuweisen eines neuen SpatialReferenceSystem führt keine Koordinatentransformation durch, sondern ändert nur die Referenz.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Polygon](../)
-* namensraum [Aspose.Gis.Geometries](../../polygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

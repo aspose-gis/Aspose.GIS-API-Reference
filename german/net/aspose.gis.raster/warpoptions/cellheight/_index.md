@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.CellHeight
-second_title: Aspose.GIS für .NET-API-Referenz
-description: WarpOptions eigendom. Gibt eine neue Höhe der Rasterzelle an in georeferenzierten Einheiten des Ziels. Wenn der Wert auf 0 gesetzt ist wird dieCellHeight wird automatisch berechnet. Der Standardwert ist 0.
+title: "WarpOptions.CellHeight"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "WarpOptions-Eigenschaft. Gibt eine neue Höhe der Rasterzelle in den Ziel-Georeferenzierungseinheiten an. Wenn der Wert auf 0 gesetzt ist, wird die CellHeight automatisch berechnet. Der Standardwert ist 0."
 type: docs
 weight: 20
 url: /de/net/aspose.gis.raster/warpoptions/cellheight/
 ---
 ## WarpOptions.CellHeight property
 
-Gibt eine neue Höhe der Rasterzelle an (in georeferenzierten Einheiten des Ziels). Wenn der Wert auf 0 gesetzt ist, wird die`CellHeight` wird automatisch berechnet. Der Standardwert ist "0".
+Gibt eine neue Höhe der Rasterzelle (in den Ziel-Georeferenzierungseinheiten) an. Wenn der Wert auf 0 gesetzt ist, wird die `CellHeight` automatisch berechnet. Der Standardwert ist \"0\".
 
 ```csharp
 public double CellHeight { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Wenn die Zellenhöhe auf 0 gesetzt ist, wird der Wert von der ursprünglichen Zellenhöhe genommen oder berechnet[`Height`](../height/) . Beachten Sie das`CellHeight` kann nicht mit verwendet werden[`Height`](../height/) .
+Wenn die Zellenhöhe auf 0 gesetzt ist, wird der Wert aus der ursprünglichen Zellenhöhe übernommen oder aus [`Height`](../height/) berechnet. Hinweis: `CellHeight` kann nicht zusammen mit [`Height`](../height/) verwendet werden.
 
 ### Siehe auch
 
 * class [WarpOptions](../)
-* namensraum [Aspose.Gis.Raster](../../warpoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

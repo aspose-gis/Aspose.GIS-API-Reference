@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.Place
-second_title: Aspose.GIS für .NET-API-Referenz
-description: StarGeneratorOptions eigendom. Platzierungsmodus in generierten Zellen.
+title: "StarGeneratorOptions.Place"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "StarGeneratorOptions Eigenschaft. Platzierungsmodus in generierten Zellen"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.geotools/stargeneratoroptions/place/
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [StarGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

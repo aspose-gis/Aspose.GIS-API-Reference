@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Shapefile
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.Shapefile Namespace bietet Klassen für die Arbeit mit dem ShapefileFormat.
+title: "Aspose.Gis.Formats.Shapefile"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Der Namespace Aspose.Gis.Formats.Shapefile stellt Klassen für die Arbeit mit dem Shapefile-Format bereit."
 type: docs
-weight: 180
+weight: 420
 url: /de/net/aspose.gis.formats.shapefile/
 ---
-`Aspose.Gis.Formats.Shapefile` Namespace bietet Klassen für die Arbeit mit dem Shapefile-Format.
+`Aspose.Gis.Formats.Shapefile` Namespace stellt Klassen zum Arbeiten mit dem Shapefile-Format bereit.
 
 ## Klassen
 
 | Klasse | Beschreibung |
 | --- | --- |
 | [ShapefileDriver](./shapefiledriver/) | Ein Treiber für das Shapefile-Format. |
-| [ShapefileOptions](./shapefileoptions/) | Treiberspezifische Optionen für das Shapefile-Format. Im Moment bietet der Treiber keine anpassbaren Optionen. |
+| [ShapefileOptions](./shapefileoptions/) | Treiber-spezifische Optionen für das Shapefile-Format. Derzeit bietet der Treiber keine anpassbaren Optionen. |
 
 

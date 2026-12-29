@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.StrokeDashOffset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleFill eigendom. Gibt den Abstand vom Anfang einer Linie zum Anfang eines Strichmusters an.
+title: "SimpleFill.StrokeDashOffset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleFill-Eigenschaft. Gibt den Abstand vom Start einer Linie bis zum Beginn eines Strichmusters an"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/
 ---
 ## SimpleFill.StrokeDashOffset property
 
-Gibt den Abstand vom Anfang einer Linie zum Anfang eines Strichmusters an.
+Gibt den Abstand vom Anfang einer Linie bis zum Beginn eines Strichmusters an.
 
 ```csharp
 public Measurement StrokeDashOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement StrokeDashOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 
