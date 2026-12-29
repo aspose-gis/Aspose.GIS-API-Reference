@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Width
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer eigendom. Ruft die Breite des Rasters in Pixel ab. Es ist auch als Spaltenanzahl bekannt.
+title: "RasterLayer.Width"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Eigenschaft. Gibt die Breite des Rasters in Pixeln zurück. Auch bekannt als Spaltenanzahl"
 type: docs
 weight: 100
 url: /de/net/aspose.gis.raster/rasterlayer/width/
 ---
 ## RasterLayer.Width property
 
-Ruft die Breite des Rasters in Pixel ab. Es ist auch als Spaltenanzahl bekannt.
+Liefert die Breite des Rasters in Pixeln. Auch bekannt als Spaltenanzahl.
 
 ```csharp
 public abstract int Width { get; }
@@ -17,7 +17,7 @@ public abstract int Width { get; }
 ### Siehe auch
 
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

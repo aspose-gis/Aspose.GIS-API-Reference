@@ -1,14 +1,14 @@
 ---
-title: ShapefileDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ShapefileDriver methode. Bestimmt ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+title: "ShapefileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ShapefileDriver-Methode. Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird"
 type: docs
-weight: 70
+weight: 60
 url: /de/net/aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/
 ---
 ## ShapefileDriver.SupportsSpatialReferenceSystem method
 
-Bestimmt, ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Boolescher Wert, der angibt, ob das angegebene räumliche Bezugssystem vom Treiber unterstützt wird.
+Boolescher Wert, der angibt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
-### Bemerkungen
+## Bemerkungen
 
-Für Shapefile wird jedes SRS unterstützt. Auch Shapefile hat einen eigenen, optimalen Layer-Bearbeitungsmodus.
+Für Shapefile wird jedes SRS unterstützt. Außerdem verfügt Shapefile über einen eigenen, optimierteren Ebenen-Bearbeitungsmodus.
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

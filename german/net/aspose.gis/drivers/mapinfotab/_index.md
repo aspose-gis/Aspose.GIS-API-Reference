@@ -1,9 +1,9 @@
 ---
-title: Drivers.MapInfoTab
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für das MapInfo TabFormat.
+title: "Drivers.MapInfoTab"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für das MapInfo-Tab-Format"
 type: docs
-weight: 130
+weight: 170
 url: /de/net/aspose.gis/drivers/mapinfotab/
 ---
 ## Drivers.MapInfoTab property
@@ -18,7 +18,7 @@ public static MapInfoTabDriver MapInfoTab { get; }
 
 * class [MapInfoTabDriver](../../../aspose.gis.formats.mapinfotab/mapinfotabdriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

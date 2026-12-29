@@ -1,7 +1,7 @@
 ---
-title: GeographicSpatialReferenceSystem.AsGeographic
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicSpatialReferenceSystem eigendom. Gibt dies zurück.
+title: "GeographicSpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicSpatialReferenceSystem-Eigenschaft. Gibt dieses zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/
@@ -17,7 +17,7 @@ public GeographicSpatialReferenceSystem AsGeographic { get; }
 ### Siehe auch
 
 * class [GeographicSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SqlServerDriver.OpenDataset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SqlServerDriver methode. Öffnet den Datensatz.
+title: "SqlServerDriver.OpenDataset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SqlServerDriver-Methode. Öffnet den Datensatz."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
@@ -16,25 +16,25 @@ public override Dataset OpenDataset(IDbConnection connection)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| connection | IDbConnection | Geöffnete Verbindung zur Datenbank. |
+| Verbindung | IDbConnection | Verbindung zur Datenbank geöffnet. |
 
 ### Rückgabewert
 
-Eine Instanz von[`Dataset`](../../../aspose.gis/dataset/).
+Eine Instanz von [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Die Verbindung ist`null`. |
+| ArgumentNullException | Die Verbindung ist `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fehler beim Lesen des Datensatzes. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [SqlServerDriver](../)
-* namensraum [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

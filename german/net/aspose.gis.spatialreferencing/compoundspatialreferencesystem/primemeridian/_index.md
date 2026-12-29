@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CompoundSpatialReferenceSystem eigendom. Nullmeridian dieser SRS zurückgeben. Wenn beidesHead UndTail Nullmeridian haben  Nullmeridian des Kopfes zurückgeben.
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CompoundSpatialReferenceSystem property. Gibt den Nullmeridian dieses SRS zurück. Wenn sowohl Head als auch Tail einen Nullmeridian haben, wird der Nullmeridian von Head zurückgegeben."
 type: docs
 weight: 100
 url: /de/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-Nullmeridian dieser SRS zurückgeben. Wenn beides[`Head`](../head/) Und[`Tail`](../tail/) Nullmeridian haben - Nullmeridian des Kopfes zurückgeben.
+Gibt den Nullmeridian dieses SRS zurück. Wenn sowohl [`Head`](../head/) als auch [`Tail`](../tail/) einen Nullmeridian haben – wird der Nullmeridian von Head zurückgegeben.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Convert
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Konvertieren Sie eine Ebene in ein anderes Format.
+title: "VectorLayer.Convert"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Konvertiert einen Layer in ein anderes Format."
 type: docs
-weight: 200
+weight: 220
 url: /de/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
 
-Konvertieren Sie eine Ebene in ein anderes Format.
+Konvertiert eine Ebene in ein anderes Format.
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -17,29 +17,29 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sourcePath | String | Pfad zur Ebene, die konvertiert wird. |
-| sourceDriver | FileDriver | Der Formattreiber für die Quellebene. |
-| destinationPath | String | Pfad zu der Ebene, die als Ergebnis der Konvertierung erstellt wird. |
-| destinationDriver | FileDriver | Der Formattreiber für die Zielebene. |
+| sourcePath | String | Pfad zu dem Layer, der konvertiert wird. |
+| sourceDriver | FileDriver | Der Format-Treiber für den Quell-Layer. |
+| destinationPath | String | Pfad zu dem Layer, der als Ergebnis der Konvertierung erstellt wird. |
+| destinationDriver | FileDriver | Der Format-Treiber für den Ziel-Layer. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Einer der Wege ist`null`. |
+| ArgumentNullException | Einer der Pfade ist `null`. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver) {#convert}
 
-Konvertieren Sie eine Ebene in ein anderes Format.
+Konvertiert eine Ebene in ein anderes Format.
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -48,30 +48,30 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Pfad zur Ebene, die konvertiert wird. |
-| sourceDriver | FileDriver | Der Formattreiber für die Quellebene. |
-| destinationPath | AbstractPath | Pfad zu der Ebene, die als Ergebnis der Konvertierung erstellt wird. |
-| destinationDriver | FileDriver | Der Formattreiber für die Zielebene. |
+| sourcePath | AbstractPath | Pfad zu dem Layer, der konvertiert wird. |
+| sourceDriver | FileDriver | Der Format-Treiber für den Quell-Layer. |
+| destinationPath | AbstractPath | Pfad zu dem Layer, der als Ergebnis der Konvertierung erstellt wird. |
+| destinationDriver | FileDriver | Der Format-Treiber für den Ziel-Layer. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Einer der Wege ist`null`. |
+| ArgumentNullException | Einer der Pfade ist `null`. |
 
 ### Siehe auch
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(string, FileDriver, string, FileDriver, ConversionOptions) {#convert_3}
 
-Konvertieren Sie eine Ebene in ein anderes Format.
+Konvertiert eine Ebene in ein anderes Format.
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -80,36 +80,36 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sourcePath | String | Pfad zur Ebene, die konvertiert wird. |
-| sourceDriver | FileDriver | Der Formattreiber für die Quellebene. |
-| destinationPath | String | Pfad zu der Ebene, die als Ergebnis der Konvertierung erstellt wird. |
-| destinationDriver | FileDriver | Der Formattreiber für die Zielebene. |
-| options | ConversionOptions | Optionen für das Konvertierungsverfahren. |
+| sourcePath | String | Pfad zu dem Layer, der konvertiert wird. |
+| sourceDriver | FileDriver | Der Format-Treiber für den Quell-Layer. |
+| destinationPath | String | Pfad zu dem Layer, der als Ergebnis der Konvertierung erstellt wird. |
+| destinationDriver | FileDriver | Der Format-Treiber für den Ziel-Layer. |
+| Optionen | ConversionOptions | Optionen für das Konvertierungsverfahren. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Einer der Wege ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Räumliches Bezugssystem angegeben in*options* wird nicht unterstützt von*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation der Feature-Geometrie vom Raumbezugssystem der Quelle zum Raumbezugssystem des Ziels fehlgeschlagen. |
+| ArgumentNullException | Einer der Pfade ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Das im *options* angegebene räumliche Bezugssystem wird von *destinationDriver* nicht unterstützt. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Die Transformation der Geometrie von Features vom Quell-Räumlichen Bezugssystem zum Ziel-Räumlichen Bezugssystem ist fehlgeschlagen. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver, ConversionOptions) {#convert_1}
 
-Konvertieren Sie eine Ebene in ein anderes Format.
+Konvertiert eine Ebene in ein anderes Format.
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -118,22 +118,22 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Pfad zur Ebene, die konvertiert wird. |
-| sourceDriver | FileDriver | Der Formattreiber für die Quellebene. |
-| destinationPath | AbstractPath | Pfad zu der Ebene, die als Ergebnis der Konvertierung erstellt wird. |
-| destinationDriver | FileDriver | Der Formattreiber für die Zielebene. |
-| options | ConversionOptions | Optionen für das Konvertierungsverfahren. |
+| sourcePath | AbstractPath | Pfad zu dem Layer, der konvertiert wird. |
+| sourceDriver | FileDriver | Der Format-Treiber für den Quell-Layer. |
+| destinationPath | AbstractPath | Pfad zu dem Layer, der als Ergebnis der Konvertierung erstellt wird. |
+| destinationDriver | FileDriver | Der Format-Treiber für den Ziel-Layer. |
+| Optionen | ConversionOptions | Optionen für das Konvertierungsverfahren. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Einer der Wege ist`null`. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features in/aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Räumliches Bezugssystem angegeben in*options* wird nicht unterstützt von*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformation der Feature-Geometrie vom Raumbezugssystem der Quelle zum Raumbezugssystem des Ziels fehlgeschlagen. |
+| ArgumentNullException | Einer der Pfade ist `null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| [GisException](../../gisexception/) | Fehler beim Lesen oder Schreiben des Features aus/in die Datei. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Das im *options* angegebene räumliche Bezugssystem wird von *destinationDriver* nicht unterstützt. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Die Transformation der Geometrie von Features vom Quell-Räumlichen Bezugssystem zum Ziel-Räumlichen Bezugssystem ist fehlgeschlagen. |
 
 ### Siehe auch
 
@@ -141,7 +141,7 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

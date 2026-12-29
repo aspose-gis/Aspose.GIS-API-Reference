@@ -1,9 +1,9 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions klas. Optionen zum Löschen von Punkten die zu nahe beieinander liegen.
+title: "Klasse NearPointsCleanerOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.GeoTools.NearPointsCleanerOptions Klasse. Optionen zum Löschen von Punkten, die zu nahe beieinander liegen"
 type: docs
-weight: 830
+weight: 2590
 url: /de/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
@@ -14,28 +14,28 @@ Optionen zum Löschen von Punkten, die zu nahe beieinander liegen.
 public class NearPointsCleanerOptions
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Erstellen Sie standardmäßig eine Instanz mit Initialisierungsfeldern. |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Kopie der Instanz erstellen`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Erstelle standardmäßig eine Instanz mit initialen Feldern. |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Erstelle eine Kopie der Instanz `NearPointsCleanerOptions`. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Parameter für die Prüfung ist Punkt in der Nähe eines anderen Punktes. Der Standardwert ist 0. |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Parameter zur Prüfung, ob ein Punkt in der Nähe eines anderen Punktes liegt. Standardwert ist 0. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Kopie des Objekts erstellen. |
+| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Erstelle eine Kopie des Objekts. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

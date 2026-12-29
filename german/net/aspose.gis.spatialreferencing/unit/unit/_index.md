@@ -1,7 +1,7 @@
 ---
-title: Unit.Unit
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Unit constructeur. Neue Instanz erstellen.
+title: "Unit.Unit"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Unit-Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/unit/unit/
@@ -16,15 +16,15 @@ public Unit(string name, double factor, Identifier identifier = null)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name der Einheit. |
-| factor | Double | Faktor in Meter, wenn es sich um eine Längeneinheit handelt, oder in Bogenmaß, wenn es sich um eine Winkeleinheit handelt. |
-| identifier | Identifier | Kennung der Einheit. |
+| Name | String | Name der Einheit. |
+| Faktor | Double | Faktor zu Meter, wenn dies eine Längeneinheit ist, oder zu Radiant, wenn dies eine Winkeleinheit ist. |
+| Bezeichner | Bezeichner | Bezeichner der Einheit. |
 
 ### Siehe auch
 
 * class [Identifier](../../identifier/)
 * class [Unit](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../unit/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Enum FontStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Labelings.FontStyle opsomming. Gibt den auf den Text anzuwendenden Stil an.
+title: "Enum FontStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Labelings.FontStyle enum. Gibt den Stil an, der auf Text angewendet werden soll."
 type: docs
-weight: 1600
+weight: 4050
 url: /de/net/aspose.gis.rendering.labelings/fontstyle/
 ---
 ## FontStyle enumeration
 
-Gibt den auf den Text anzuwendenden Stil an.
+Gibt den Stil an, der auf Text angewendet wird.
 
 ```csharp
 [Flags]
@@ -23,11 +23,11 @@ public enum FontStyle
 | Bold | `1` | Fetter Text. |
 | Italic | `2` | Kursiver Text. |
 | Underline | `4` | Unterstrichener Text. |
-| Strikeout | `8` | Text mit einem Strich durch die Mitte. |
+| Strikeout | `8` | Text mit einer durchgestrichenen Linie. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

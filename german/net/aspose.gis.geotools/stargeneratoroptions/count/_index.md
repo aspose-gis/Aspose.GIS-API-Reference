@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.Count
-second_title: Aspose.GIS für .NET-API-Referenz
-description: StarGeneratorOptions eigendom. Anzahl der zu erstellenden Polygone.
+title: "StarGeneratorOptions.Count"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "StarGeneratorOptions Eigenschaft. Anzahl der zu erstellenden Polygone"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geotools/stargeneratoroptions/count/
@@ -17,7 +17,7 @@ public int Count { get; set; }
 ### Siehe auch
 
 * class [StarGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

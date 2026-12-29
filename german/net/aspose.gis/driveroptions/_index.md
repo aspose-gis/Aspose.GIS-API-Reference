@@ -1,14 +1,14 @@
 ---
-title: Class DriverOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.DriverOptions klas. Optionen für aDriver .
+title: "Klasse DriverOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.DriverOptions Klasse. Optionen für einen Treiber"
 type: docs
-weight: 100
+weight: 1450
 url: /de/net/aspose.gis/driveroptions/
 ---
 ## DriverOptions class
 
-Optionen für a[`Driver`](../driver/) .
+Optionen für einen [`Driver`](../driver/).
 
 ```csharp
 public abstract class DriverOptions
@@ -18,22 +18,22 @@ public abstract class DriverOptions
 
 | Name | Beschreibung |
 | --- | --- |
-| [CloseLinearRing](../../aspose.gis/driveroptions/closelinearring/) { get; set; } | Bestimmt, ob ein nicht geschlossener geschlossen wirdLinearRing in jeder Geometrie. Standardmäßig auf`false` . |
-| [CreateMidpoints](../../aspose.gis/driveroptions/createmidpoints/) { get; set; } | Legt fest, ob jedem Segment der Geometrie ein neuer Punkt in der Mitte hinzugefügt wird. Standardmäßig auf`false` . |
-| [DeleteNearPoints](../../aspose.gis/driveroptions/deletenearpoints/) { get; set; } | Legt fest, ob nahe Punkte in jeder Geometrie gelöscht werden. Standardmäßig auf`false` . |
-| [DeleteNearPointsDistance](../../aspose.gis/driveroptions/deletenearpointsdistance/) { get; set; } | Bestimmt Entfernung für[`DeleteNearPoints`](./deletenearpoints/) . Standardmäßig auf`0` . |
-| [LinearizationTolerance](../../aspose.gis/driveroptions/linearizationtolerance/) { get; set; } | Eine Toleranz zum Linearisieren von Kurvengeometrien. |
-| [MPrecisionModel](../../aspose.gis/driveroptions/mprecisionmodel/) { get; set; } | A[`PrecisionModel`](../precisionmodel/) die auf M-Koordinate angewendet wird, wenn Geometrien hinzugefügt werden[`VectorLayer`](../vectorlayer/) oder wenn sie aus dem gelesen werden[`VectorLayer`](../vectorlayer/) . Der Standardwert ist[`Exact`](../precisionmodel/exact/) . |
-| [SimplifySegments](../../aspose.gis/driveroptions/simplifysegments/) { get; set; } | Bestimmt, ob Punkte gelöscht werden, die in jeder Geometrie auf demselben Segment liegen. Standardmäßig auf`false` . |
-| [SimplifySegmentsDistance](../../aspose.gis/driveroptions/simplifysegmentsdistance/) { get; set; } | Bestimmt Entfernung für[`SimplifySegments`](./simplifysegments/) . Standardmäßig auf`0` . |
-| [ValidateGeometriesOnWrite](../../aspose.gis/driveroptions/validategeometriesonwrite/) { get; set; } | Legt fest, ob Geometrien validiert werden sollen, wenn sie der Ebene hinzugefügt werden. Wenn festgelegt auf`true` ,[`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) wird für each -Geometrie aufgerufen, wenn sie der Ebene hinzugefügt wird und wenn die Validierung fehlschlägt ([`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) Ist`false` ),[`GisException`](../gisexception/) wird geworfen. |
-| [WritePolygonsAsLines](../../aspose.gis/driveroptions/writepolygonsaslines/) { get; set; } | Legt fest, ob die Umwandlung eines Polygons oder Multipolygons in einen Linienzug zulässig ist. Standardmäßig auf`false` . |
-| [XYPrecisionModel](../../aspose.gis/driveroptions/xyprecisionmodel/) { get; set; } | A[`PrecisionModel`](../precisionmodel/) die auf X- und Y-Koordinaten angewendet werden, wenn Geometrien hinzugefügt werden[`VectorLayer`](../vectorlayer/) oder wenn sie aus dem gelesen werden[`VectorLayer`](../vectorlayer/) . Der Standardwert ist[`Exact`](../precisionmodel/exact/) . |
-| [ZPrecisionModel](../../aspose.gis/driveroptions/zprecisionmodel/) { get; set; } | A[`PrecisionModel`](../precisionmodel/) die auf Z-Koordinate angewendet wird, wenn Geometrien hinzugefügt werden[`VectorLayer`](../vectorlayer/) oder wenn sie aus dem gelesen werden[`VectorLayer`](../vectorlayer/) . Der Standardwert ist[`Exact`](../precisionmodel/exact/) . |
+| [CloseLinearRing](../../aspose.gis/driveroptions/closelinearring/) { get; set; } | Bestimmt, ob ein nicht geschlossener LinearRing in jeder Geometrie geschlossen wird. Standardwert ist `false`. |
+| [CreateMidpoints](../../aspose.gis/driveroptions/createmidpoints/) { get; set; } | Bestimmt, ob ein neuer Punkt in der Mitte jedes Segments der Geometrie hinzugefügt wird. Standardwert ist `false`. |
+| [DeleteNearPoints](../../aspose.gis/driveroptions/deletenearpoints/) { get; set; } | Bestimmt, ob nahe Punkte in jeder Geometrie gelöscht werden. Standardwert ist `false`. |
+| [DeleteNearPointsDistance](../../aspose.gis/driveroptions/deletenearpointsdistance/) { get; set; } | Bestimmt den Abstand für [`DeleteNearPoints`](./deletenearpoints/). Standardwert ist `0`. |
+| [LinearizationTolerance](../../aspose.gis/driveroptions/linearizationtolerance/) { get; set; } | Ein Toleranzwert, der zur Lineariserung von Kurvengeometrien verwendet wird. |
+| [MPrecisionModel](../../aspose.gis/driveroptions/mprecisionmodel/) { get; set; } | Ein [`PrecisionModel`](../precisionmodel/), das auf die M‑Koordinate angewendet wird, wenn Geometrien zum [`VectorLayer`](../vectorlayer/) hinzugefügt werden oder wenn sie aus dem [`VectorLayer`](../vectorlayer/) gelesen werden. Der Standardwert ist [`Exact`](../precisionmodel/exact/). |
+| [SimplifySegments](../../aspose.gis/driveroptions/simplifysegments/) { get; set; } | Bestimmt, ob Punkte, die auf demselben Segment jeder Geometrie liegen, gelöscht werden. Standardwert ist `false`. |
+| [SimplifySegmentsDistance](../../aspose.gis/driveroptions/simplifysegmentsdistance/) { get; set; } | Bestimmt den Abstand für [`SimplifySegments`](./simplifysegments/). Standardwert ist `0`. |
+| [ValidateGeometriesOnWrite](../../aspose.gis/driveroptions/validategeometriesonwrite/) { get; set; } | Bestimmt, ob Geometrien validiert werden sollen, wenn sie zur Ebene hinzugefügt werden. Wenn auf `true` gesetzt, wird für jede Geometrie [`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) aufgerufen, wenn sie zur Ebene hinzugefügt wird, und wenn die Validierung fehlschlägt ([`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) ist `false`), wird [`GisException`](../gisexception/) ausgelöst. |
+| [WritePolygonsAsLines](../../aspose.gis/driveroptions/writepolygonsaslines/) { get; set; } | Bestimmt, ob die Umwandlung von Polygon oder Multipolygon in einen Linestring erlaubt ist. Standardwert ist `false`. |
+| [XYPrecisionModel](../../aspose.gis/driveroptions/xyprecisionmodel/) { get; set; } | Ein [`PrecisionModel`](../precisionmodel/), das auf X‑ und Y‑Koordinaten angewendet wird, wenn Geometrien zum [`VectorLayer`](../vectorlayer/) hinzugefügt werden oder wenn sie aus dem [`VectorLayer`](../vectorlayer/) gelesen werden. Der Standardwert ist [`Exact`](../precisionmodel/exact/). |
+| [ZPrecisionModel](../../aspose.gis/driveroptions/zprecisionmodel/) { get; set; } | Ein [`PrecisionModel`](../precisionmodel/), das auf die Z‑Koordinate angewendet wird, wenn Geometrien zum [`VectorLayer`](../vectorlayer/) hinzugefügt werden oder wenn sie aus dem [`VectorLayer`](../vectorlayer/) gelesen werden. Der Standardwert ist [`Exact`](../precisionmodel/exact/). |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

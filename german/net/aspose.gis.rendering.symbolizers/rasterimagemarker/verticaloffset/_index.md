@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.VerticalOffset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterImageMarker eigendom. Gibt den vertikalen Versatz von einer Punktposition zum Ankerpunkt der Form an.
+title: "RasterImageMarker.VerticalOffset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterImageMarker-Eigenschaft. Gibt den vertikalen Versatz von einem Punktstandort zum Ankerpunkt der Form an"
 type: docs
 weight: 90
 url: /de/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/
 ---
 ## RasterImageMarker.VerticalOffset property
 
-Gibt den vertikalen Versatz von einer Punktposition zum Ankerpunkt der Form an.
+Gibt den vertikalen Versatz von einem Punktstandort zum Ankerpunkt der Form an.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

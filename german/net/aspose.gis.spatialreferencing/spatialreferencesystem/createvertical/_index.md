@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem methode. Vertikale SRS erstellen.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem Methode. Erstellt ein vertikales SRS"
 type: docs
 weight: 390
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
 ---
 ## SpatialReferenceSystem.CreateVertical method
 
-Vertikale SRS erstellen.
+Erstellt ein vertikales SRS.
 
 ```csharp
 public static VerticalSpatialReferenceSystem CreateVertical(string name, 
@@ -18,11 +18,11 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name des SRS. Wenn`null` . |
-| verticalDatum | VerticalDatum | In SRS zu verwendendes Datum. |
-| verticalUnit | Unit | In SRS zu verwendende Einheit. Wenn`null` ,[`Meter`](../../unit/meter/) wird verwendet. |
-| verticalAxis | Axis | Achse mit "Auf"- oder "Ab"-Richtung, zur Verwendung in SRS. Wenn`null` , Achse mit Aufwärtsrichtung wird verwendet. |
-| identifier | Identifier | Kennung, die an SRS angehängt wird. Durch das Anhängen einer Kennung werden andere SRS-Parameter nicht geändert. Es liegt an Ihnen, die Konsistenz von Kennung und SRS-Parametern sicherzustellen. |
+| Name | String | Name des SRS. Wenn `null`. |
+| verticalDatum | VerticalDatum | Datum, das im SRS verwendet wird. |
+| verticalUnit | Unit | Einheit, die im SRS verwendet wird. Wenn `null`, wird [`Meter`](../../unit/meter/) verwendet. |
+| verticalAxis | Achse | Achse mit "up" oder "down" Richtung, die im SRS verwendet werden soll. Wenn `null`, wird eine Achse mit up‑Richtung verwendet. |
+| Bezeichner | Bezeichner | Bezeichner, der dem SRS angehängt wird. Das Anhängen eines Bezeichners ändert keine anderen SRS‑Parameter. Es liegt an Ihnen, die Konsistenz von Bezeichner und SRS‑Parametern sicherzustellen. |
 
 ### Rückgabewert
 
@@ -32,7 +32,7 @@ Neues vertikales SRS.
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* Richtung ist nicht oben oder unten. |
+| InvalidOperationException | *verticalAxis* Richtung ist nicht up oder down. |
 | ArgumentNullException | Einige der erforderlichen Parameter sind null. |
 
 ### Siehe auch
@@ -43,7 +43,7 @@ Neues vertikales SRS.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

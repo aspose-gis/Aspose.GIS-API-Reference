@@ -1,14 +1,14 @@
 ---
-title: Class NullColorizer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Colorizers.NullColorizer klas. DieNullColorizer zeichnet nichts und überspringt effektiv das Rendern einer Rasterzelle auf die es angewendet wird.
+title: "Klasse NullColorizer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Colorizers.NullColorizer Klasse. Der NullColorizer zeichnet nichts und überspringt effektiv das Rendern einer Rasterzelle, auf die er angewendet wird"
 type: docs
-weight: 1520
+weight: 3970
 url: /de/net/aspose.gis.rendering.colorizers/nullcolorizer/
 ---
 ## NullColorizer class
 
-Die`NullColorizer` zeichnet nichts und überspringt effektiv das Rendern einer Rasterzelle, auf die es angewendet wird.
+Der `NullColorizer` zeichnet nichts und überspringt effektiv das Rendern einer Rasterzelle, auf die er angewendet wird.
 
 ```csharp
 public class NullColorizer : RasterColorizer
@@ -18,12 +18,12 @@ public class NullColorizer : RasterColorizer
 
 | Name | Beschreibung |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | Ruft eine Instanz von ab`NullColorizer` . |
+| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | Gibt eine Instanz von `NullColorizer` zurück. |
 
 ### Siehe auch
 
 * class [RasterColorizer](../rastercolorizer/)
-* namensraum [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

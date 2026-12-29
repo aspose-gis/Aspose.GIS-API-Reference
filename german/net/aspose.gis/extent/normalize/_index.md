@@ -1,14 +1,14 @@
 ---
-title: Extent.Normalize
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. TauschtXMin mitXMax WennWidth ist negativ und YMin mitYMax WennHeight ist negativ.
+title: "Extent.Normalize"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Tauscht XMin mit XMax, wenn Width negativ ist, und YMin mit YMax, wenn Height negativ ist."
 type: docs
 weight: 200
 url: /de/net/aspose.gis/extent/normalize/
 ---
 ## Extent.Normalize method
 
-Tauscht[`XMin`](../xmin/) mit[`XMax`](../xmax/) Wenn[`Width`](../width/) ist negativ und [`YMin`](../ymin/) mit[`YMax`](../ymax/) Wenn[`Height`](../height/) ist negativ.
+Tauscht [`XMin`](../xmin/) mit [`XMax`](../xmax/) wenn [`Width`](../width/) negativ ist und [`YMin`](../ymin/) mit [`YMax`](../ymax/) wenn [`Height`](../height/) negativ ist.
 
 ```csharp
 public void Normalize()
@@ -17,7 +17,7 @@ public void Normalize()
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

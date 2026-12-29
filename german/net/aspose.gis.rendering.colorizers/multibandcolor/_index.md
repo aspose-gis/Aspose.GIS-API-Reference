@@ -1,24 +1,24 @@
 ---
-title: Class MultiBandColor
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor klas. MultibandColorizer spezifiziert rote grüne und blaue Komponenten für ein Raster.
+title: "Klasse MultiBandColor"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Colorizers.MultiBandColor Klasse. Der Multiband-Colorizer gibt die Rot-, Grün- und Blaukomponenten für ein Raster an."
 type: docs
-weight: 1510
+weight: 3960
 url: /de/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Multiband-Colorizer spezifiziert rote, grüne und blaue Komponenten für ein Raster.
+Der Multiband‑Colorizer gibt rote, grüne und blaue Komponenten für ein Raster an.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Default_Constructor |
+| [MultiBandColor](multibandcolor/)() | Initialisiert eine neue Instanz der `MultiBandColor` Klasse. |
 
 ## Eigenschaften
 
@@ -32,7 +32,7 @@ public class MultiBandColor : RasterColorizer
 ### Siehe auch
 
 * class [RasterColorizer](../rastercolorizer/)
-* namensraum [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

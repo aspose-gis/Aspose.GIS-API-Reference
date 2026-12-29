@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromText
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Geometry methode. Erstellt eine Geometrie aus ihrer bekannten Textdarstellung.
+title: "Geometry.FromText"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Geometry-Methode. Erstellt eine Geometrie aus ihrer WellKnown-Text-Darstellung."
 type: docs
-weight: 470
+weight: 480
 url: /de/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-Erstellt eine Geometrie aus ihrer bekannten Textdarstellung.
+Erstellt eine Geometrie aus ihrer Well-Known-Text-Darstellung.
 
 ```csharp
 public static IGeometry FromText(string wkt)
@@ -16,32 +16,32 @@ public static IGeometry FromText(string wkt)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| wkt | String | Bekannte Textdarstellung einer Geometrie. |
+| wkt | String | Well-Known-Text-Darstellung einer Geometrie. |
 
 ### Rückgabewert
 
-Eine durch das Argument dargestellte Geometrie.
+Eine Geometrie, die durch das Argument dargestellt wird.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist null. |
-| NotSupportedException | Das Argument stellt eine Geometrie eines nicht unterstützten Typs dar. |
-| FormatException | Argument ist kein gültiger bekannter Text. |
+| ArgumentNullException | Argument ist null. |
+| NotSupportedException | Argument stellt eine Geometrie eines nicht unterstützten Typs dar. |
+| FormatException | Argument ist kein gültiger Well-Known Text. |
 
 ### Siehe auch
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-Erstellt eine Geometrie aus ihrer bekannten Textdarstellung.
+Erstellt eine Geometrie aus ihrer Well-Known-Text-Darstellung.
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,27 +49,27 @@ public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialRefer
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| wkt | String | Bekannte Textdarstellung einer Geometrie. |
-| spatialReferenceSystem | SpatialReferenceSystem | Der Geometrie zuzuordnendes Raumbezugssystem. |
+| wkt | String | Well-Known-Text-Darstellung einer Geometrie. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial Reference System, das der Geometrie zugewiesen werden soll. |
 
 ### Rückgabewert
 
-Eine durch das Argument dargestellte Geometrie.
+Eine Geometrie, die durch das Argument dargestellt wird.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist null. |
-| NotSupportedException | Das Argument stellt eine Geometrie eines nicht unterstützten Typs dar. |
-| FormatException | Argument ist kein gültiger bekannter Text. |
+| ArgumentNullException | Argument ist null. |
+| NotSupportedException | Argument stellt eine Geometrie eines nicht unterstützten Typs dar. |
+| FormatException | Argument ist kein gültiger Well-Known Text. |
 
 ### Siehe auch
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* namensraum [Aspose.Gis.Geometries](../../geometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

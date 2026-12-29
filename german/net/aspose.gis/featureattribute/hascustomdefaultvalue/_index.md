@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttribute eigendom. Ruft einen Wert ab der angibt ob der vordefinierte Standardwert für dieses Attribut mit einem benutzerdefinierten Wert überschrieben wurde.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttribute-Eigenschaft. Gibt einen Wert zurück, der angibt, ob der vordefinierte Standardwert für dieses Attribut durch einen benutzerdefinierten Wert überschrieben wurde"
 type: docs
 weight: 60
 url: /de/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Ruft einen Wert ab, der angibt, ob der vordefinierte Standardwert für dieses Attribut mit einem benutzerdefinierten Wert überschrieben wurde.
+Gibt einen Wert zurück, der angibt, ob der vordefinierte Standardwert für dieses Attribut durch einen benutzerdefinierten Wert überschrieben wurde.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`WAHR` wenn diese Instanz einen benutzerdefinierten Standardwert hat; ansonsten,`FALSCH` .
+`true`, wenn diese Instanz einen benutzerdefinierten Standardwert hat; andernfalls `false`.
 
-### Bemerkungen
+## Bemerkungen
 
-Es sei dennObject) genannt wurde, ist der Wert dieser Eigenschaft`FALSCH` .
+Falls Object) nicht aufgerufen wurde, ist der Wert dieser Eigenschaft `false`.
 
 ### Siehe auch
 
 * class [FeatureAttribute](../)
-* namensraum [Aspose.Gis](../../featureattribute/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

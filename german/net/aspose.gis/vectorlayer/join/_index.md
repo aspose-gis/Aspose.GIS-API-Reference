@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Join
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Verbindet eine Ebene mit der aktuellen Ebene.
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Fügt eine Ebene zur aktuellen Ebene hinzu."
 type: docs
-weight: 140
+weight: 150
 url: /de/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Verbindet eine Ebene mit der aktuellen Ebene.
+Fügt eine Ebene zur aktuellen Ebene hinzu.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
@@ -16,24 +16,24 @@ public VectorLayer Join(VectorLayer layer, JoinOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| layer | VectorLayer | Eine Ebene zum Verbinden. |
-| options | JoinOptions | Join-Parameter. |
+| Ebene | VectorLayer | Eine Ebene zum Verbinden. |
+| Optionen | JoinOptions | Join-Parameter. |
 
 ### Rückgabewert
 
-Eine neue Ebene als Ergebnis der Verbindung zweier Ebenen.
+Eine neue Ebene als Ergebnis des Zusammenfügens zweier Ebenen.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist null. |
+| ArgumentNullException | Argument ist null. |
 
 ### Siehe auch
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

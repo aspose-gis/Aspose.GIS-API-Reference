@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegmentsDistance
-second_title: Aspose.GIS für .NET-API-Referenz
-description: DriverOptions eigendom. Bestimmt Entfernung fürSimplifySegments . Standardmäßig auf0 .
+title: "DriverOptions.SimplifySegmentsDistance"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "DriverOptions-Eigenschaft. Bestimmt den Abstand für SimplifySegments. Standardwert ist 0."
 type: docs
 weight: 80
 url: /de/net/aspose.gis/driveroptions/simplifysegmentsdistance/
 ---
 ## DriverOptions.SimplifySegmentsDistance property
 
-Bestimmt Entfernung für[`SimplifySegments`](../simplifysegments/) . Standardmäßig auf`0` .
+Bestimmt den Abstand für [`SimplifySegments`](../simplifysegments/). Standardwert ist `0`.
 
 ```csharp
 public double SimplifySegmentsDistance { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Es wirkt sich nicht aus, wenn[`SimplifySegments`](../simplifysegments/) ist falsch.
+Es hat keinen Einfluss, wenn [`SimplifySegments`](../simplifysegments/) false ist.
 
 ### Siehe auch
 
 * class [DriverOptions](../)
-* namensraum [Aspose.Gis](../../driveroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

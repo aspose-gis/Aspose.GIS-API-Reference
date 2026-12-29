@@ -1,7 +1,7 @@
 ---
-title: GeographicDatum.GeographicDatum
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicDatum constructeur. Erstellt eine neue Instanz.
+title: "GeographicDatum.GeographicDatum"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicDatum Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/geographicdatum/geographicdatum/
@@ -17,16 +17,16 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name dieses Datums. |
-| ellipsoid | Ellipsoid | Ellipsoid dieses Datums. Kann nicht null sein. |
-| toWgs84Parameters | BursaWolfParameters | Parameter, die an die Bursa-Wolf-Formel gegeben werden können, um Koordinaten in diesem Datum in Koordinaten im WGS84-Datum umzuwandeln. Wenn dieses Datum nahe an WGS84 liegt und keine Transformation erforderlich ist, übergeben Sie Bursa-Wolf-Parameter mit allen auf 0 gesetzten Werten. Wenn null, ToWgs84 wird auf gesetzt[`IsNull`](../../bursawolfparameters/isnull/) Parameter. |
-| identifier | Identifier | Kennung dieses Datums. |
+| Name | String | Name dieses Datums. |
+| ellipsoid | Ellipsoid | Ellipsoid dieses Datums. Darf nicht null sein. |
+| toWgs84Parameters | BursaWolfParameters | Parameter, die der bursa wolf‑Formel übergeben werden können, um Koordinaten in diesem Datum in Koordinaten im WGS84‑Datum zu konvertieren. Wenn dieses Datum nahe an WGS84 liegt und keine Transformation erforderlich ist, übergeben Sie bursa wolf‑Parameter mit allen Werten auf 0 gesetzt. Ist null, wird ToWgs84 auf die Parameter [`IsNull`](../../bursawolfparameters/isnull/) gesetzt. |
+| Bezeichner | Bezeichner | Bezeichner dieses Datums. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | ellipsoid ist Null. |
+| ArgumentNullException | ellipsoid ist null. |
 
 ### Siehe auch
 
@@ -34,7 +34,7 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [Identifier](../../identifier/)
 * class [GeographicDatum](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

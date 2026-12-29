@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MarkerCluster constructeur. Initialisiert eine neue Instanz vonMarkerCluster Klasse.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MarkerCluster-Konstruktor. Erstellt eine neue Instanz der MarkerCluster-Klasse."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-Initialisiert eine neue Instanz von[`MarkerCluster`](../) Klasse.
+Erstellt eine neue Instanz der [`MarkerCluster`](../)-Klasse.
 
 ```csharp
 public MarkerCluster(Measurement distance)
@@ -16,7 +16,7 @@ public MarkerCluster(Measurement distance)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| distance | Measurement | Gibt die Entfernung an, die die nächsten Punkte erfasst. |
+| distance | Messung | Gibt den Abstand an, der die nächsten Punkte sammelt. |
 
 ### Ausnahmen
 
@@ -28,14 +28,14 @@ public MarkerCluster(Measurement distance)
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-Initialisiert eine neue Instanz von[`MarkerCluster`](../) Klasse.
+Erstellt eine neue Instanz der [`MarkerCluster`](../)-Klasse.
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
@@ -43,18 +43,18 @@ public MarkerCluster(MarkerCluster other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | MarkerCluster | Das andere[`MarkerCluster`](../) um Daten zu kopieren. |
+| other | MarkerCluster | Das andere [`MarkerCluster`](../), von dem Daten kopiert werden sollen. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
+| ArgumentNullException | Das Argument ist `null`. |
 
 ### Siehe auch
 
 * class [MarkerCluster](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

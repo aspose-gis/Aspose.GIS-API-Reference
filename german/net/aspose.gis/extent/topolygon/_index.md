@@ -1,14 +1,14 @@
 ---
-title: Extent.ToPolygon
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. Konvertiert diese Ausdehnung in ein rechteckiges Polygon das sie darstellt.
+title: "Extent.ToPolygon"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Konvertiert dieses Extent in ein rechteckiges Polygon, das es darstellt."
 type: docs
 weight: 210
 url: /de/net/aspose.gis/extent/topolygon/
 ---
 ## Extent.ToPolygon method
 
-Konvertiert diese Ausdehnung in ein rechteckiges Polygon, das sie darstellt.
+Konvertiert diesen Ausdehnungsbereich in ein rechteckiges Polygon, das ihn darstellt.
 
 ```csharp
 public Polygon ToPolygon()
@@ -16,13 +16,13 @@ public Polygon ToPolygon()
 
 ### Rückgabewert
 
-Ein Rechteck[`Polygon`](../../../aspose.gis.geometries/polygon/)das repräsentiert dieses Ausmaß. Für ungültige Extents wird ein leeres Polygon zurückgegeben.
+Ein rechteckiges [`Polygon`](../../../aspose.gis.geometries/polygon/), das dieses Extent darstellt. Für ungültige Extents wird ein leeres Polygon zurückgegeben.
 
 ### Siehe auch
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

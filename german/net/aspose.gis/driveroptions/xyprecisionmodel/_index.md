@@ -1,14 +1,14 @@
 ---
-title: DriverOptions.XYPrecisionModel
-second_title: Aspose.GIS für .NET-API-Referenz
-description: DriverOptions eigendom. APrecisionModel die auf X und YKoordinaten angewendet werden wenn Geometrien hinzugefügt werdenVectorLayer oder wenn sie aus dem gelesen werdenVectorLayer . Der Standardwert istExact .
+title: "DriverOptions.XYPrecisionModel"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "DriverOptions-Eigenschaft. Ein PrecisionModel, das auf die X- und Y-Koordinaten angewendet wird, wenn Geometrien zum VectorLayer hinzugefügt werden oder wenn sie aus dem VectorLayer gelesen werden. Der Standardwert ist Exact."
 type: docs
 weight: 110
 url: /de/net/aspose.gis/driveroptions/xyprecisionmodel/
 ---
 ## DriverOptions.XYPrecisionModel property
 
-A[`PrecisionModel`](../../precisionmodel/) die auf X- und Y-Koordinaten angewendet werden, wenn Geometrien hinzugefügt werden[`VectorLayer`](../../vectorlayer/) oder wenn sie aus dem gelesen werden[`VectorLayer`](../../vectorlayer/) . Der Standardwert ist[`Exact`](../../precisionmodel/exact/) .
+Ein [`PrecisionModel`](../../precisionmodel/), das auf X‑ und Y‑Koordinaten angewendet wird, wenn Geometrien zum [`VectorLayer`](../../vectorlayer/) hinzugefügt werden oder wenn sie aus dem [`VectorLayer`](../../vectorlayer/) gelesen werden. Der Standardwert ist [`Exact`](../../precisionmodel/exact/).
 
 ```csharp
 public PrecisionModel XYPrecisionModel { get; set; }
@@ -18,7 +18,7 @@ public PrecisionModel XYPrecisionModel { get; set; }
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* namensraum [Aspose.Gis](../../driveroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

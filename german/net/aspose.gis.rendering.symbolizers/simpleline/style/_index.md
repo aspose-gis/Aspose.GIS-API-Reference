@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Style
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleLine eigendom. Gibt an wie die Symbollinien gezeichnet werden sollen.
+title: "SimpleLine.Style"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleLine-Eigenschaft. Gibt an, wie die Symbollinien gezeichnet werden sollen"
 type: docs
 weight: 90
 url: /de/net/aspose.gis.rendering.symbolizers/simpleline/style/
@@ -18,7 +18,7 @@ public StrokeStyle Style { get; set; }
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleLine](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

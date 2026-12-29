@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.OpenLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbDriver methode. Öffnet eine Ebene zum Lesen.
+title: "FileGdbDriver.OpenLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbDriver-Methode. Öffnet eine Ebene zum Lesen"
 type: docs
-weight: 80
+weight: 90
 url: /de/net/aspose.gis.formats.filegdb/filegdbdriver/openlayer/
 ---
 ## OpenLayer(string, FileGdbOptions) {#openlayer_5}
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, FileGdbOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | FileGdbOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | FileGdbOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -56,8 +56,8 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | FileGdbOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | FileGdbOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -84,7 +84,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

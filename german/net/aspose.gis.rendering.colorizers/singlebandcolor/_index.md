@@ -1,24 +1,24 @@
 ---
-title: Class SingleBandColor
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Colorizers.SingleBandColor klas. EinbandColorizer gibt eine Graukomponente für ein Raster an.
+title: "Klasse SingleBandColor"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Colorizers.SingleBandColor Klasse. Der Single-Band-Colorizer gibt eine Graukomponente für ein Raster an"
 type: docs
-weight: 1540
+weight: 3990
 url: /de/net/aspose.gis.rendering.colorizers/singlebandcolor/
 ---
 ## SingleBandColor class
 
-Einband-Colorizer gibt eine Graukomponente für ein Raster an.
+Der Single‑Band‑Colorizer gibt eine graue Komponente für ein Raster an.
 
 ```csharp
 public class SingleBandColor : RasterColorizer
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [SingleBandColor](singlebandcolor/)() | Default_Constructor |
+| [SingleBandColor](singlebandcolor/)() | Initialisiert eine neue Instanz der `SingleBandColor` Klasse. |
 
 ## Eigenschaften
 
@@ -29,7 +29,7 @@ public class SingleBandColor : RasterColorizer
 ### Siehe auch
 
 * class [RasterColorizer](../rastercolorizer/)
-* namensraum [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

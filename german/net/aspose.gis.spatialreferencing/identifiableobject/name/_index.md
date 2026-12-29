@@ -1,7 +1,7 @@
 ---
-title: IdentifiableObject.Name
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IdentifiableObject eigendom. Name dieses Objekts.
+title: "IdentifiableObject.Name"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IdentifiableObject-Eigenschaft. Name dieses Objekts."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.spatialreferencing/identifiableobject/name/
@@ -17,7 +17,7 @@ public string Name { get; }
 ### Siehe auch
 
 * class [IdentifiableObject](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

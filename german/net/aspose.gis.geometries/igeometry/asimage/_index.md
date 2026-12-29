@@ -1,14 +1,14 @@
 ---
-title: IGeometry.AsImage
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometry methode. Exportieren Sie diese Geometrie in eine Bilddarstellung.
+title: "IGeometry.AsImage"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometry-Methode. Exportiert diese Geometrie in eine Bilddarstellung"
 type: docs
 weight: 110
 url: /de/net/aspose.gis.geometries/igeometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-Exportieren Sie diese Geometrie in eine Bilddarstellung.
+Exportiert diese Geometrie in eine Bilddarstellung.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
@@ -18,20 +18,20 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | outputPath | AbstractPath | Pfad zum Ausgabebild. |
-| width | Measurement | Breite der Karte. |
-| height | Measurement | Höhe der Karte. |
+| width | Messung | Breite der Karte. |
+| height | Messung | Höhe der Karte. |
 | renderer | Renderer | Zu verwendender Renderer. |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. Wenn`null`, wird der Standardsymbolisierer verwendet. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Irgendein Argument`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentNullException | Jedes Argument `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../../aspose.gis/gisexception/) | Ein Fehler beim Verarbeiten oder Lesen von GIS-Daten. |
-| ArgumentException | Einheit der Breite oder Höhe ist!:SpatialReferencing.Unit.MapUnits . |
-| ArgumentOutOfRangeException | Breite oder Höhe ist negativ oder Null. |
+| ArgumentException | Einheit von Breite oder Höhe ist !:SpatialReferencing.Unit.MapUnits. |
+| ArgumentOutOfRangeException | Breite oder Höhe ist negativ oder null. |
 
 ### Siehe auch
 
@@ -40,14 +40,14 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-Exportieren Sie diese Geometrie in eine Bilddarstellung.
+Exportiert diese Geometrie in eine Bilddarstellung.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
@@ -57,20 +57,20 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | outputPath | String | Pfad zum Ausgabebild. |
-| width | Measurement | Breite der Karte. |
-| height | Measurement | Höhe der Karte. |
+| width | Messung | Breite der Karte. |
+| height | Messung | Höhe der Karte. |
 | renderer | Renderer | Zu verwendender Renderer. |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. Wenn`null`, wird der Standardsymbolisierer verwendet. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Irgendein Argument`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentNullException | Jedes Argument `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../../aspose.gis/gisexception/) | Ein Fehler beim Verarbeiten oder Lesen von GIS-Daten. |
-| ArgumentException | Einheit der Breite oder Höhe ist!:SpatialReferencing.Unit.MapUnits . |
-| ArgumentOutOfRangeException | Breite oder Höhe ist negativ oder Null. |
+| ArgumentException | Einheit von Breite oder Höhe ist !:SpatialReferencing.Unit.MapUnits. |
+| ArgumentOutOfRangeException | Breite oder Höhe ist negativ oder null. |
 
 ### Siehe auch
 
@@ -78,14 +78,14 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-Exportieren Sie diese Geometrie in eine Bilddarstellung.
+Exportiert diese Geometrie in eine Bilddarstellung.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
@@ -94,10 +94,10 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| width | Measurement | Breite der Karte. |
-| height | Measurement | Höhe der Karte. |
+| width | Messung | Breite der Karte. |
+| height | Messung | Höhe der Karte. |
 | renderer | Renderer | Zu verwendender Renderer. |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. Wenn`null`, wird der Standardsymbolisierer verwendet. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
 
 ### Rückgabewert
 
@@ -107,11 +107,11 @@ Das Bild als Stream
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Irgendein Argument`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentNullException | Jedes Argument `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../../aspose.gis/gisexception/) | Ein Fehler beim Verarbeiten oder Lesen von GIS-Daten. |
-| ArgumentException | Einheit der Breite oder Höhe ist!:SpatialReferencing.Unit.MapUnits . |
-| ArgumentOutOfRangeException | Breite oder Höhe ist negativ oder Null. |
+| ArgumentException | Einheit von Breite oder Höhe ist !:SpatialReferencing.Unit.MapUnits. |
+| ArgumentOutOfRangeException | Breite oder Höhe ist negativ oder null. |
 
 ### Siehe auch
 
@@ -119,7 +119,7 @@ Das Bild als Stream
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

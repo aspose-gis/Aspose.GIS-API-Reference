@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.Ellipsoid
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicDatum eigendom. Ellipsoid in diesem Datum verwendet um sich der Erde anzunähern.
+title: "GeographicDatum.Ellipsoid"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicDatum Eigenschaft. Ellipsoid, das in diesem Datum verwendet wird, um die Erde zu approximieren"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.spatialreferencing/geographicdatum/ellipsoid/
 ---
 ## GeographicDatum.Ellipsoid property
 
-Ellipsoid, in diesem Datum verwendet, um sich der Erde anzunähern.
+Ellipsoid, das in diesem Datum verwendet wird, um die Erde zu approximieren.
 
 ```csharp
 public Ellipsoid Ellipsoid { get; }
@@ -18,7 +18,7 @@ public Ellipsoid Ellipsoid { get; }
 
 * class [Ellipsoid](../../ellipsoid/)
 * class [GeographicDatum](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

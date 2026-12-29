@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Lock
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttribute methode. Sperrt dieses Attribut.
+title: "FeatureAttribute.Lock"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttribute-Methode. Sperrt dieses Attribut"
 type: docs
-weight: 110
+weight: 120
 url: /de/net/aspose.gis/featureattribute/lock/
 ---
 ## FeatureAttribute.Lock method
@@ -17,7 +17,7 @@ public void Lock()
 ### Siehe auch
 
 * class [FeatureAttribute](../)
-* namensraum [Aspose.Gis](../../featureattribute/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

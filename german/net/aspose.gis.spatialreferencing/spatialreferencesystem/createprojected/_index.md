@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateProjected
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem methode. Projizierte SRS aus benutzerdefinierten Parametern erstellen.
+title: "SpatialReferenceSystem.CreateProjected"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem-Methode. Erstellt ein projiziertes SRS aus benutzerdefinierten Parametern"
 type: docs
 weight: 380
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-Projizierte SRS aus benutzerdefinierten Parametern erstellen.
+Erstellt ein projiziertes SRS aus benutzerdefinierten Parametern.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(
@@ -17,18 +17,18 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| parameters | ProjectedSpatialReferenceSystemParameters | Parameter, aus denen erstellt werden soll. |
-| identifier | Identifier | Kennung, die an SRS angehängt wird. Durch das Anhängen einer Kennung werden andere SRS-Parameter nicht geändert. Es liegt an Ihnen, die Konsistenz von Kennung und SRS-Parametern sicherzustellen. |
+| Parameter | ProjectedSpatialReferenceSystemParameters | Parameter zum Erstellen. |
+| Bezeichner | Bezeichner | Bezeichner, der dem SRS angehängt wird. Das Anhängen eines Bezeichners ändert keine anderen SRS‑Parameter. Es liegt an Ihnen, die Konsistenz von Bezeichner und SRS‑Parametern sicherzustellen. |
 
 ### Rückgabewert
 
-Neues geplantes SRS.
+Neues projiziertes SRS.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Base SRS in Parametern ist`null` . Projektionsmethode in Parametern ist`null` . |
+| InvalidOperationException | Basis‑SRS in den Parametern ist `null`. Projektionsmethode in den Parametern ist `null`. |
 
 ### Siehe auch
 
@@ -36,7 +36,7 @@ Neues geplantes SRS.
 * class [ProjectedSpatialReferenceSystemParameters](../../projectedspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

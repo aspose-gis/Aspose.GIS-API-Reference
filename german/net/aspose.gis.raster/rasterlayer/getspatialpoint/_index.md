@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetSpatialPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer methode. Konvertiert die angegebene Spalte und Zeile in die räumliche Koordinate.
+title: "RasterLayer.GetSpatialPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Methode. Wandelt die angegebene Spalte und Zeile in die räumliche Koordinate um"
 type: docs
 weight: 150
 url: /de/net/aspose.gis.raster/rasterlayer/getspatialpoint/
@@ -17,21 +17,21 @@ public IPoint GetSpatialPoint(int cellX, int cellY)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | cellX | Int32 | Der Wert für die Spalte (x-Koordinate). Die Nummerierung beginnt bei 0. |
-| cellY | Int32 | Der Wert für Zeile (y-Koordinate). Die Nummerierung beginnt bei 0. |
+| cellY | Int32 | Der Wert für die Zeile (y-Koordinate). Die Nummerierung beginnt bei 0. |
 
 ### Rückgabewert
 
-Gibt die x-Koordinate der oberen linken Ecke einer gegebenen Spalte und Zeile zurück.
+Gibt die x‑Koordinate der oberen linken Ecke zurück, basierend auf einer Spalte und Zeile.
 
-### Bemerkungen
+## Bemerkungen
 
-Wenn einer der Parameter außerhalb des Bereichs der jeweiligen Dimension des Rasters übergeben wird, werden Koordinaten außerhalb des Rasters zurückgegeben, vorausgesetzt, das Raster des Rasters gilt außerhalb der Grenzen des Rasters.
+Wenn einer der Parameter außerhalb des gültigen Bereichs der jeweiligen Rasterdimension liegt, gibt die Methode Koordinaten außerhalb des Rasters zurück, vorausgesetzt, das Rastergitter ist auch außerhalb der Rastergrenzen anwendbar.
 
 ### Siehe auch
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

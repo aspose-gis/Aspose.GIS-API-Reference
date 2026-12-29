@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Bounds
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer eigendom. Ruft die Rastergrenzen ab.
+title: "RasterLayer.Bounds"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Eigenschaft. Gibt die Rastergrenzen zurück."
 type: docs
 weight: 20
 url: /de/net/aspose.gis.raster/rasterlayer/bounds/
 ---
 ## RasterLayer.Bounds property
 
-Ruft die Rastergrenzen ab.
+Liefert die Rastergrenzen.
 
 ```csharp
 public RasterRect Bounds { get; }
@@ -22,7 +22,7 @@ Die Rastergrenzen.
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

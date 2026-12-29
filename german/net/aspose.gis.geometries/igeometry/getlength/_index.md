@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetLength
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometry methode. Berechnet die Länge dieser Geometrie.
+title: "IGeometry.GetLength"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometry Methode. Berechnet die Länge dieser Geometrie"
 type: docs
 weight: 250
 url: /de/net/aspose.gis.geometries/igeometry/getlength/
@@ -16,12 +16,12 @@ public double GetLength()
 
 ### Rückgabewert
 
-Die Länge dieser Geometrie. Umfang, wenn dies a ist[`Polygon`](../../polygon/) . Summe der Längen von Elementen dieser Geometrie, wenn diese Geometrie a ist[`GeometryCollection`](../../geometrycollection/) .
+Die Länge dieser Geometrie. Umfang, wenn dies ein [`Polygon`](../../polygon/) ist. Summe der Längen der Elemente dieser Geometrie, wenn diese Geometrie eine [`GeometryCollection`](../../geometrycollection/) ist.
 
 ### Siehe auch
 
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

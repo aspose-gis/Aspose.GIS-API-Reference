@@ -1,14 +1,14 @@
 ---
-title: IMultiSurface.ToEditable
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IMultiSurface methode. Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+title: "IMultiSurface.ToEditable"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IMultiSurface-Methode. Gibt eine editierbare Kopie dieser Geometrie zurück"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.geometries/imultisurface/toeditable/
 ---
 ## IMultiSurface.ToEditable method
 
-Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+Liefert eine editierbare Kopie dieser Geometrie.
 
 ```csharp
 public MultiSurface ToEditable()
@@ -16,13 +16,13 @@ public MultiSurface ToEditable()
 
 ### Rückgabewert
 
-Eine bearbeitbare Kopie dieser Geometrie.
+Eine editierbare Kopie dieser Geometrie.
 
 ### Siehe auch
 
 * class [MultiSurface](../../multisurface/)
 * interface [IMultiSurface](../)
-* namensraum [Aspose.Gis.Geometries](../../imultisurface/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imultisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicSpatialReferenceSystem eigendom. Einheit verwendet für Winkelmaße in dieser SRS.
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicSpatialReferenceSystem-Eigenschaft. Einheit, die für Winkel­dimensionen in diesem SRS verwendet wird"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-Einheit, verwendet für Winkelmaße, in dieser SRS.
+Einheit, verwendet für Winkelmaße, in diesem SRS.
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

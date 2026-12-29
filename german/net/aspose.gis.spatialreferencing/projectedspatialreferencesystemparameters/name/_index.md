@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Name
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ProjectedSpatialReferenceSystemParameters eigendom. Name des geplanten SRS. Standard ist Unbenannt.
+title: "ProjectedSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ProjectedSpatialReferenceSystemParameters Eigenschaft. Name des projizierten SRS. Standard ist Unnamed"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Name property
 
-Name des geplanten SRS. Standard ist "Unbenannt".
+Name des projizierten SRS. Standard ist "Unnamed".
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Siehe auch
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

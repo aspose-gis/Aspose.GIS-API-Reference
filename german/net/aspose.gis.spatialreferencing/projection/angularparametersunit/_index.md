@@ -1,7 +1,7 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Projection eigendom. Einheit die für Winkelparameter verwendet wird.
+title: "Projection.AngularParametersUnit"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Projection-Eigenschaft. Einheit, die für Winkelparameter verwendet wird."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
@@ -18,7 +18,7 @@ public Unit AngularParametersUnit { get; }
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

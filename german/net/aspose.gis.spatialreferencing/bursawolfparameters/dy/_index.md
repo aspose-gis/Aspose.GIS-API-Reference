@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Dy
-second_title: Aspose.GIS für .NET-API-Referenz
-description: BursaWolfParameters eigendom. Dy in Metern.
+title: "BursaWolfParameters.Dy"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "BursaWolfParameters-Eigenschaft. Dy in Metern"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.spatialreferencing/bursawolfparameters/dy/
@@ -17,7 +17,7 @@ public double Dy { get; }
 ### Siehe auch
 
 * class [BursaWolfParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Etrs89LambertAzimuthalEqualArea
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. ETRS 89 / ETRS Lambert Azimutal Equal Area EPSG3035 Raumbezugssystem.
+title: "SpatialReferenceSystem.Etrs89LambertAzimuthalEqualArea"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem-Eigenschaft. ETRS 89 / ETRS Lambert Azimuthal Equal Area EPSG3035 räumliches Bezugssystem"
 type: docs
 weight: 260
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/etrs89lambertazimuthalequalarea/
 ---
 ## SpatialReferenceSystem.Etrs89LambertAzimuthalEqualArea property
 
-ETRS 89 / ETRS Lambert Azimutal Equal Area (EPSG:3035) Raumbezugssystem.
+ETRS 89 / ETRS Lambert Azimutal Equal Area (EPSG:3035) räumliches Referenzsystem.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem Etrs89LambertAzimuthalEqualArea { get; }
@@ -18,7 +18,7 @@ public static ProjectedSpatialReferenceSystem Etrs89LambertAzimuthalEqualArea { 
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GdalDriver.OpenLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GdalDriver methode. Öffnet eine Ebene zum Lesen.
+title: "GdalDriver.OpenLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GdalDriver-Methode. Öffnet ein Layer zum Lesen"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.formats.gdal/gdaldriver/openlayer/
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, GdalOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | GdalOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | GdalOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GdalOptions](../../gdaloptions/)
 * class [GdalDriver](../)
-* namensraum [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -56,7 +56,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GdalDriver](../)
-* namensraum [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

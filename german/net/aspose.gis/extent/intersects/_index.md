@@ -1,14 +1,14 @@
 ---
-title: Extent.Intersects
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. Bestimmt ob sich diese Ausdehnung mit dem Argument schneidet.
+title: "Extent.Intersects"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Bestimmt, ob dieser Extent mit dem Argument schneidet."
 type: docs
 weight: 190
 url: /de/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Bestimmt, ob sich diese Ausdehnung mit dem Argument schneidet.
+Bestimmt, ob dieser Ausdehnungsbereich mit dem Argument schneidet.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,30 +16,30 @@ public bool Intersects(Extent extent)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| extent | Extent | Anderes Ausmaß. |
+| Ausdehnung | Ausdehnung | Ein anderer Extent. |
 
 ### Rückgabewert
 
-Wert, der angibt, ob sich diese Ausdehnung mit dem Argument überschneidet.
+Wert, der angibt, ob dieser Extent mit dem Argument schneidet.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) in diesem Umfang und das Argument sind beide nicht`null` und nicht gleich. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dieses Extents und des Arguments sind beide nicht `null` und nicht gleich. |
 
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Bestimmt, ob sich diese Ausdehnung mit dem Argument schneidet.
+Bestimmt, ob dieser Ausdehnungsbereich mit dem Argument schneidet.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
@@ -47,24 +47,24 @@ public bool Intersects(IGeometry geometry)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| geometry | IGeometry | Eine Geometrie, die auf Schnittpunkte getestet werden soll |
+| Geometrie | IGeometry | Eine Geometrie zum Testen auf Schnitt |
 
 ### Rückgabewert
 
-Wert, der angibt, ob sich diese Ausdehnung mit dem Argument überschneidet.
+Wert, der angibt, ob dieser Extent mit dem Argument schneidet.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) in diesem Umfang und das Argument sind beide nicht`null` und nicht gleich. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) dieses Extents und des Arguments sind beide nicht `null` und nicht gleich. |
 
 ### Siehe auch
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,20 +1,20 @@
 ---
-title: Class PointLabelPlacement
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Labelings.PointLabelPlacement klas. Platzierung von Punktbeschriftungen platziert Beschriftungen in der Nähe von Geometriezentren.
+title: "Klasse PointLabelPlacement"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Labelings.PointLabelPlacement Klasse. Die Punktbeschriftungsplatzierung positioniert Beschriftungen in der Nähe der Geometriezentren."
 type: docs
-weight: 1680
+weight: 4130
 url: /de/net/aspose.gis.rendering.labelings/pointlabelplacement/
 ---
 ## PointLabelPlacement class
 
-Platzierung von Punktbeschriftungen platziert Beschriftungen in der Nähe von Geometriezentren.
+Die Punktbeschriftungsplatzierung platziert Beschriftungen in der Nähe der Mittelpunkte von Geometrien.
 
 ```csharp
 public class PointLabelPlacement : LabelPlacement
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
@@ -25,22 +25,22 @@ public class PointLabelPlacement : LabelPlacement
 
 | Name | Beschreibung |
 | --- | --- |
-| [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Gibt an, welche Seite einer Beschriftung horizontal an der Punktposition ausgerichtet wird. |
-| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Gibt den horizontalen Versatz von einer Punktposition zum Ankerpunkt der Beschriftung an. |
+| [HorizontalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontalanchorpoint/) { get; set; } | Gibt an, welche Seite einer Beschriftung horizontal mit dem Punktstandort ausgerichtet wird. |
+| [HorizontalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/) { get; set; } | Gibt den horizontalen Versatz vom Punktstandort zum Ankerpunkt der Beschriftung an. |
 | [Rotation](../../aspose.gis.rendering.labelings/pointlabelplacement/rotation/) { get; set; } | Gibt die Drehung der Beschriftung in Grad an. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Gibt an, welche Seite einer Beschriftung vertikal an der Punktposition ausgerichtet wird. |
-| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Gibt den vertikalen Versatz von einer Punktposition zum Ankerpunkt der Beschriftung an. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/) { get; set; } | Gibt an, welche Seite einer Beschriftung vertikal mit dem Punktstandort ausgerichtet wird. |
+| [VerticalOffset](../../aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/) { get; set; } | Gibt den vertikalen Versatz vom Punktstandort zum Ankerpunkt der Beschriftung an. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Klont diese Instanz. |
+| override [Clone](../../aspose.gis.rendering.labelings/pointlabelplacement/clone/)() | Erstellt eine Kopie dieser Instanz. |
 
 ### Siehe auch
 
 * class [LabelPlacement](../labelplacement/)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

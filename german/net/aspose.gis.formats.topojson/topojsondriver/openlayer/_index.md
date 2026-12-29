@@ -1,7 +1,7 @@
 ---
-title: TopoJsonDriver.OpenLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: TopoJsonDriver methode. Öffnet eine Ebene zum Lesen.
+title: "TopoJsonDriver.OpenLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "TopoJsonDriver-Methode. Öffnet eine Ebene zum Lesen"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.formats.topojson/topojsondriver/openlayer/
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, TopoJsonOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | TopoJsonOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | TopoJsonOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [TopoJsonOptions](../../topojsonoptions/)
 * class [TopoJsonDriver](../)
-* namensraum [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -56,8 +56,8 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [TopoJsonDriver](../)
-* namensraum [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, TopoJsonOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | TopoJsonOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | TopoJsonOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -84,7 +84,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [TopoJsonOptions](../../topojsonoptions/)
 * class [TopoJsonDriver](../)
-* namensraum [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

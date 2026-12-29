@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Driver
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterLayer eigendom. Ruft die abDriver die diese Ebene instanziiert hat.
+title: "RasterLayer.Driver"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterLayer-Eigenschaft. Gibt den Treiber zurück, der diese Ebene erstellt hat."
 type: docs
 weight: 40
 url: /de/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-Ruft die ab`Driver` die diese Ebene instanziiert hat.
+Gibt den `Driver` zurück, der diesen Layer erstellt hat.
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../../aspose.gis/driver/)
 * class [RasterLayer](../)
-* namensraum [Aspose.Gis.Raster](../../rasterlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

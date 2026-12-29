@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.YOrigin
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbCoordinatePrecisionGrid eigendom. Holt oder setzt den Ursprung der YKoordinate. Wenn eingestelltnull der Standardwert wird verwendet.
+title: "FileGdbCoordinatePrecisionGrid.YOrigin"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbCoordinatePrecisionGrid property. Gibt den Ursprung der Y‑Koordinate zurück oder legt ihn fest. Wenn auf null gesetzt, wird der Standardwert verwendet."
 type: docs
 weight: 70
 url: /de/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/yorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.YOrigin property
 
-Holt oder setzt den Ursprung der Y-Koordinate. Wenn eingestellt`null` der Standardwert wird verwendet.
+Liest oder setzt den Ursprung der Y‑Koordinate. Wenn auf `null` gesetzt, wird der Standardwert verwendet.
 
 ```csharp
 public double? YOrigin { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Der Standardwert ist -400 für[`VectorLayer`](../../../aspose.gis/vectorlayer/)mit geografischen[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) und -2147483647 für[`VectorLayer`](../../../aspose.gis/vectorlayer/) mit projiziert[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+Standardwert ist -400 für [`VectorLayer`](../../../aspose.gis/vectorlayer/) mit geografischem [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) und -2147483647 für [`VectorLayer`](../../../aspose.gis/vectorlayer/) mit projiziertem [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/).
 
 ### Siehe auch
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

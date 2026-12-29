@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Aspose.GIS für .NET-API-Referenz
-description: PointLabelPlacement constructeur. Erstellt eine neue Instanz.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "PointLabelPlacement Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
@@ -17,8 +17,8 @@ public PointLabelPlacement()
 ### Siehe auch
 
 * class [PointLabelPlacement](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,18 +32,18 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | PointLabelPlacement | Das andere[`PointLabelPlacement`](../) um Daten zu kopieren. |
+| other | PointLabelPlacement | Das andere [`PointLabelPlacement`](../), aus dem Daten kopiert werden. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
+| ArgumentNullException | Das Argument ist `null`. |
 
 ### Siehe auch
 
 * class [PointLabelPlacement](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

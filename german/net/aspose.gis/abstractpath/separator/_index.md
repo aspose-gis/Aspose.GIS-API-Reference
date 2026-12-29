@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.Separator
-second_title: Aspose.GIS für .NET-API-Referenz
-description: AbstractPath eigendom. Ruft ein Trennzeichen ab das verwendet wird um Verzeichnisebenen der zu trennenLocation Schnur.
+title: "AbstractPath.Separator"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "AbstractPath-Eigenschaft. Gibt ein Trennzeichen zurück, das zum Trennen von Verzeichnisebenen der Location-Zeichenkette verwendet wird."
 type: docs
 weight: 40
 url: /de/net/aspose.gis/abstractpath/separator/
 ---
 ## AbstractPath.Separator property
 
-Ruft ein Trennzeichen ab, das verwendet wird, um Verzeichnisebenen der zu trennen[`Location`](../location/) Schnur.
+Gibt ein Trennzeichen zurück, das verwendet wird, um Verzeichnisebenen des [`Location`](../location/)-Strings zu trennen.
 
 ```csharp
 public abstract char Separator { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-Ein Trennzeichen zum Trennen von Verzeichnisebenen der[`Location`](../location/) Schnur.
+Ein Trennzeichen, das verwendet wird, um Verzeichnisebenen der [`Location`](../location/) Zeichenkette zu trennen.
 
-### Bemerkungen
+## Bemerkungen
 
-Normalerweise ist dies gleichbedeutend mit dem Schrägstrich „\“ oder dem Schrägstrich „\\“.
+Normalerweise entspricht dies dem Vorwärtsschrägstrich '/' oder dem Rückwärtsschrägstrich '\\'.
 
 ### Siehe auch
 
 * class [AbstractPath](../)
-* namensraum [Aspose.Gis](../../abstractpath/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

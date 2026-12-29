@@ -1,36 +1,36 @@
 ---
-title: Class GeometryGenerator
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Symbolizers.GeometryGenerator klas. Dekorieren Sie einen Symbolisierer um die Geometrie des Features vor dem Rendern zu ändern.
+title: "Klasse GeometryGenerator"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Symbolizers.GeometryGenerator Klasse. Dekorieren Sie einen Symbolisierer, um die Geometrie von Features vor dem Rendern zu ändern."
 type: docs
-weight: 1810
+weight: 4260
 url: /de/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-Dekorieren Sie einen Symbolisierer, um die Geometrie des Features vor dem Rendern zu ändern.
+Dekoriert einen Symbolizer, um die Geometrie eines Features vor der Darstellung zu ändern.
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [GeometryGenerator](geometrygenerator/)() | Default_Constructor |
+| [GeometryGenerator](geometrygenerator/)() | Der Standardkonstruktor. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Bietet eine Möglichkeit, die Feature-Geometrie durch eine für einen Symbolisierer modifizierte zu ersetzen. Standard ist`null` (Feature-Geometrie unverändert verwenden). |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Gibt einen Symbolisierer an, der auf die geänderte Geometrie angewendet werden soll. Standard ist`NullVectorSymbolizer` . |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Bietet eine Möglichkeit, die Feature-Geometrie durch eine für einen Symbolizer modifizierte zu ersetzen. Standard ist `null` (verwende die Feature-Geometrie unverändert). |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Gibt einen Symbolizer an, der auf die modifizierte Geometrie angewendet wird. Standard ist `NullVectorSymbolizer`. |
 
 ### Siehe auch
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

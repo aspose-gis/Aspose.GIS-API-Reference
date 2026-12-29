@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttributeCollection methode. Fügt der Sammlung ein Attribut hinzu.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttributeCollection-Methode. Fügt ein Attribut zur Sammlung hinzu."
 type: docs
 weight: 40
 url: /de/net/aspose.gis/featureattributecollection/add/
 ---
 ## FeatureAttributeCollection.Add method
 
-Fügt der Sammlung ein Attribut hinzu.
+Fügt ein Attribut zur Sammlung hinzu.
 
 ```csharp
 public void Add(FeatureAttribute attribute)
@@ -16,21 +16,21 @@ public void Add(FeatureAttribute attribute)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Das hinzuzufügende Attribut. |
+| Attribut | FeatureAttribute | Das hinzuzufügende Attribut. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Attribut ist`null`. |
+| ArgumentNullException | Das Attribut ist `null`. |
 | InvalidOperationException | Die Sammlung ist gesperrt. |
-| ArgumentException | In der Sammlung ist bereits ein Attribut mit demselben Namen vorhanden. |
+| ArgumentException | Ein Attribut mit demselben Namen existiert bereits in der Sammlung. |
 
 ### Siehe auch
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* namensraum [Aspose.Gis](../../featureattributecollection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

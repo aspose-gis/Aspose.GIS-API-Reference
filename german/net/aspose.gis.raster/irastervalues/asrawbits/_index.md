@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsRawBits
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IRasterValues methode. Erhalten Sie rohe Bits aller Bandwerte.
+title: "IRasterValues.AsRawBits"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IRasterValues-Methode. Gibt die Rohbits aller Bandwerte zurück"
 type: docs
 weight: 80
 url: /de/net/aspose.gis.raster/irastervalues/asrawbits/
 ---
 ## IRasterValues.AsRawBits method
 
-Erhalten Sie rohe Bits aller Bandwerte.
+Ruft die Rohbits aller Bandwerte ab.
 
 ```csharp
 public BitArray AsRawBits()
@@ -16,12 +16,12 @@ public BitArray AsRawBits()
 
 ### Rückgabewert
 
-Die rohen Stücke.
+Die Rohbits.
 
 ### Siehe auch
 
 * interface [IRasterValues](../)
-* namensraum [Aspose.Gis.Raster](../../irastervalues/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

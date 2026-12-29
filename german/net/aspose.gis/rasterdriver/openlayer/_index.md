@@ -1,7 +1,7 @@
 ---
-title: RasterDriver.OpenLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterDriver methode. Öffnet die Ebene zum Lesen.
+title: "RasterDriver.OpenLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterDriver-Methode. Öffnet die Ebene zum Lesen"
 type: docs
 weight: 20
 url: /de/net/aspose.gis/rasterdriver/openlayer/
@@ -16,21 +16,21 @@ public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | RasterDriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | RasterDriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Eine Instanz von [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Siehe auch
 
@@ -38,8 +38,8 @@ Eine Instanz von[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* namensraum [Aspose.Gis](../../rasterdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,26 +53,26 @@ public RasterLayer OpenLayer(string path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
+| Pfad | String | Pfad zur Datei. |
 
 ### Rückgabewert
 
-Eine Instanz von[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Eine Instanz von [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Der Pfad ist `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Siehe auch
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriver](../)
-* namensraum [Aspose.Gis](../../rasterdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -86,27 +86,27 @@ public RasterLayer OpenLayer(AbstractPath path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
+| Pfad | AbstractPath | Pfad zur Datei. |
 
 ### Rückgabewert
 
-Eine Instanz von[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Eine Instanz von [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Der Weg ist`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentNullException | Der Pfad ist `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Siehe auch
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [RasterDriver](../)
-* namensraum [Aspose.Gis](../../rasterdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,28 +120,28 @@ public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | RasterDriverOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | RasterDriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Eine Instanz von [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
-| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe[`CanOpenLayers`](../canopenlayers/)). |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
+| NotSupportedException | Treiber kann Rasterebenen nicht öffnen (siehe [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Siehe auch
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterDriverOptions](../../rasterdriveroptions/)
 * class [RasterDriver](../)
-* namensraum [Aspose.Gis](../../rasterdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

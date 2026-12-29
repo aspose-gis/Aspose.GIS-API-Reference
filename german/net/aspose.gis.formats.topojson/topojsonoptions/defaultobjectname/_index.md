@@ -1,7 +1,7 @@
 ---
-title: TopoJsonOptions.DefaultObjectName
-second_title: Aspose.GIS für .NET-API-Referenz
-description: TopoJsonOptions eigendom. Name des Objekts in das Features standardmäßig eingefügt werden.
+title: "TopoJsonOptions.DefaultObjectName"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "TopoJsonOptions-Eigenschaft. Name des Objekts, in das Features standardmäßig eingefügt werden"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.formats.topojson/topojsonoptions/defaultobjectname/
@@ -14,14 +14,14 @@ Name des Objekts, in das Features standardmäßig eingefügt werden.
 public string DefaultObjectName { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Dies ist eine Schreiboption – sie wirkt sich nicht auf das Lesen aus. TopoJSON kann eine beliebige Anzahl von benannten Objekten enthalten. Jedes dieser Objekte kann mehrere Merkmale enthalten. Um anzugeben, in welches Objekt Ihr Feature eingefügt werden soll, verwenden Sie [`ObjectNameAttribute`](../objectnameattribute/) property. If-Attribut mit Namen[`ObjectNameAttribute`](../objectnameattribute/) Ist`null`oder für einige Funktionen nicht gesetzt, diese Funktion wird dem Objekt mit dem Namen hinzugefügt`DefaultObjectName` . If-Attribut mit Namen[`ObjectNameAttribute`](../objectnameattribute/) ist nicht dabei[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) -Sammlung, alle Features werden in ein Objekt mit Namen gestellt[`ObjectNameAttribute`](../objectnameattribute/) . Standardwert ist "unbenannt".
+Dies ist eine Schreiboption – sie wirkt sich nicht auf das Lesen aus. TopoJSON kann beliebig viele benannte Objekte enthalten. Jedes dieser Objekte kann mehrere Features enthalten. Um anzugeben, in welches Objekt Ihr Feature eingefügt werden soll, verwenden Sie die Eigenschaft [`ObjectNameAttribute`](../objectnameattribute/). Wenn das Attribut mit dem Namen [`ObjectNameAttribute`](../objectnameattribute/) `null` ist oder für ein Feature nicht gesetzt wurde, wird dieses Feature zu dem Objekt mit dem Namen `DefaultObjectName` hinzugefügt. Wenn das Attribut mit dem Namen [`ObjectNameAttribute`](../objectnameattribute/) nicht in der [`Attributes`](../../../aspose.gis/vectorlayer/attributes/)-Sammlung vorhanden ist, werden alle Features in das Objekt mit dem Namen [`ObjectNameAttribute`](../objectnameattribute/) eingefügt. Der Standardwert ist "unnamed".
 
 ### Siehe auch
 
 * class [TopoJsonOptions](../)
-* namensraum [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,20 +1,20 @@
 ---
-title: Class TransformationException
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.SpatialReferencing.TransformationException klas. Transformationsausnahme wird ausgelöst wenn während der Transformation von Koordinaten oder während der Transformationserstellung ein Fehler auftritt.
+title: "Klasse TransformationException"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.SpatialReferencing.TransformationException Klasse. Eine Transformationsausnahme wird ausgelöst, wenn ein Fehler bei der Transformation einer Koordinate oder bei der Erstellung einer Transformation auftritt."
 type: docs
-weight: 2280
+weight: 4730
 url: /de/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
 
-Transformationsausnahme wird ausgelöst, wenn während der Transformation von Koordinaten oder während der Transformationserstellung ein Fehler auftritt.
+Eine Transformationsausnahme wird ausgelöst, wenn ein Fehler während der Transformation einer Koordinate oder während der Erstellung der Transformation auftritt.
 
 ```csharp
 public class TransformationException : Exception
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
@@ -24,7 +24,7 @@ public class TransformationException : Exception
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Measurement.Inches
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Measurement methode. Gibt eine neue Instanz von zurückMessung das entspricht der Länge in Zoll.
+title: "Measurement.Inches"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Measurement-Methode. Gibt eine neue Instanz von Measurement zurück, die die Länge in Zoll darstellt."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering/measurement/inches/
 ---
 ## Measurement.Inches method
 
-Gibt eine neue Instanz von zurück`Messung` das entspricht der Länge in Zoll.
+Gibt eine neue Instanz von `Measurement` zurück, die die Länge in Zoll darstellt.
 
 ```csharp
 public static Measurement Inches(double value)
@@ -16,16 +16,16 @@ public static Measurement Inches(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | Double | Anzahl Zoll. |
+| Wert | Double | Anzahl der Zoll. |
 
 ### Rückgabewert
 
-Neue Instanz von`Messung` Klasse.
+Neue Instanz der Klasse `Measurement`.
 
 ### Siehe auch
 
 * struct [Measurement](../)
-* namensraum [Aspose.Gis.Rendering](../../measurement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: KmlDriver.CanOpenLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Vektorebenen öffnen kann.
+title: "KmlDriver.CanOpenLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlDriver Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektor-Layer öffnen kann"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.formats.kml/kmldriver/canopenlayers/
 ---
 ## KmlDriver.CanOpenLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Vektorebenen öffnen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorebenen öffnen kann.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Vektorebenen öffnen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Vektorlayer öffnen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [KmlDriver](../)
-* namensraum [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

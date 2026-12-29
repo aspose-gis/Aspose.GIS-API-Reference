@@ -1,7 +1,7 @@
 ---
-title: Extent.Extent
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent constructeur. Erstellt eine neue Instanz.
+title: "Extent.Extent"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis/extent/extent/
@@ -17,8 +17,8 @@ public Extent()
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,14 +32,14 @@ public Extent(SpatialReferenceSystem srs)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) mit diesem Umfang verbunden. Kann sein`null` um anzuzeigen, dass SRS unbekannt ist. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) mit diesem Extent verknüpft. Kann `null` sein, um anzuzeigen, dass das SRS unbekannt ist. |
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -57,13 +57,13 @@ public Extent(double xMin, double yMin, double xMax, double yMax, SpatialReferen
 | yMin | Double | Minimaler Y-Wert. |
 | xMax | Double | Maximaler X-Wert. |
 | yMax | Double | Maximaler Y-Wert. |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) mit diesem Umfang verbunden. Kann sein`null` um anzuzeigen, dass SRS unbekannt ist. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) mit diesem Extent verknüpft. Kann `null` sein, um anzuzeigen, dass das SRS unbekannt ist. |
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

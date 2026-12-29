@@ -1,28 +1,28 @@
 ---
-title: SimpleLine.FeatureBasedConfiguration
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleLine eigendom. Ein Rückruf der verwendet wird um diesen Symbolisierer zu konfigurieren bevor ein Feature gerendert wird.
+title: "SimpleLine.FeatureBasedConfiguration"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleLine-Eigenschaft. Ein Rückruf, der verwendet wird, um diesen Symbolisierer vor dem Rendern eines Features zu konfigurieren"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/
 ---
 ## SimpleLine.FeatureBasedConfiguration property
 
-Ein Rückruf, der verwendet wird, um diesen Symbolisierer zu konfigurieren, bevor ein Feature gerendert wird.
+Ein Rückruf, der verwendet wird, um diesen Symbolisierer vor dem Rendern eines Features zu konfigurieren.
 
 ```csharp
 public Action<Feature, SimpleLine> FeatureBasedConfiguration { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Dieser Callback wird aufgerufen, bevor jedes Feature gerendert wird. Es akzeptiert ein Feature, das gerade gerendert wird, und einen Klon dieses Symbolisierers. Durch Ändern der Eigenschaften des Klons ist es möglich, das Verhalten des Symbolisierers basierend auf den Attributen des Features zu aktualisieren.
+Dieser Rückruf wird vor dem Rendern jedes Features aufgerufen. Er akzeptiert ein Feature, das gerade gerendert werden soll, und eine Kopie dieses Symbolisierers. Durch Ändern der Eigenschaften der Kopie ist es möglich, das Verhalten des Symbolisierers basierend auf den Attributen des Features zu aktualisieren.
 
 ### Siehe auch
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLine](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

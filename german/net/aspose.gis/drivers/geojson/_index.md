@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoJson
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für das GeoJSONFormat.
+title: "Drivers.GeoJson"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für das GeoJSON-Format"
 type: docs
-weight: 60
+weight: 70
 url: /de/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
@@ -18,7 +18,7 @@ public static GeoJsonDriver GeoJson { get; }
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

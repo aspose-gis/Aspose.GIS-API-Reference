@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Target
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystemTransformation eigendom. Räumliches Zielbezugssystem.
+title: "SpatialReferenceSystemTransformation.Target"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystemTransformation Eigenschaft. Ziel-Referenzsystem"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/
 ---
 ## SpatialReferenceSystemTransformation.Target property
 
-Räumliches Zielbezugssystem.
+Ziel‑Räumliches Referenzsystem.
 
 ```csharp
 public SpatialReferenceSystem Target { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Target { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

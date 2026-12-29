@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.WritePolygonsAsLines
-second_title: Aspose.GIS für .NET-API-Referenz
-description: DriverOptions eigendom. Legt fest ob die Umwandlung eines Polygons oder Multipolygons in einen Linienzug zulässig ist. Standardmäßig auffalse .
+title: "DriverOptions.WritePolygonsAsLines"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "DriverOptions-Eigenschaft. Bestimmt, ob die Umwandlung von Polygon oder Multipolygon in einen Linestring erlaubt ist. Standardwert ist false."
 type: docs
 weight: 100
 url: /de/net/aspose.gis/driveroptions/writepolygonsaslines/
 ---
 ## DriverOptions.WritePolygonsAsLines property
 
-Legt fest, ob die Umwandlung eines Polygons oder Multipolygons in einen Linienzug zulässig ist. Standardmäßig auf`false` .
+Bestimmt, ob die Umwandlung von Polygon oder Multipolygon in einen Linestring erlaubt ist. Standardwert ist `false`.
 
 ```csharp
 public bool WritePolygonsAsLines { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
 Dies ist eine Erstellungsoption – sie wirkt sich nicht auf das Öffnen aus.
 
 ### Siehe auch
 
 * class [DriverOptions](../)
-* namensraum [Aspose.Gis](../../driveroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

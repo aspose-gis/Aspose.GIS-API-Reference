@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ProjectedSpatialReferenceSystem eigendom. Einheit die für Winkelwerte in diesem SRS und für Winkelparameter von verwendet wirdProjection . Entspricht der Winkeleinheit vonBase .
+title: "ProjectedSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ProjectedSpatialReferenceSystem-Eigenschaft. Einheit, die für Winkelwerte in diesem SRS und für Winkelparameter der Projection verwendet wird. Entspricht der Winkel­einheit von Base."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/
 ---
 ## ProjectedSpatialReferenceSystem.AngularUnit property
 
-Einheit, die für Winkelwerte in diesem SRS und für Winkelparameter von verwendet wird[`Projection`](../projection/) . Entspricht der Winkeleinheit von[`Base`](../base/) .
+Einheit, die für Winkelwerte in diesem SRS und für Winkelparameter von [`Projection`](../projection/) verwendet wird. Entspricht der Winkel­einheit von [`Base`](../base/).
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

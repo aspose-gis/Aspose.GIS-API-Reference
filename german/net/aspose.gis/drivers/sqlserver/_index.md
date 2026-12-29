@@ -1,9 +1,9 @@
 ---
-title: Drivers.SqlServer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für die SQL ServerDatenbank.
+title: "Drivers.SqlServer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für die SQL Server-Datenbank"
 type: docs
-weight: 170
+weight: 220
 url: /de/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
@@ -18,7 +18,7 @@ public static SqlServerDriver SqlServer { get; }
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

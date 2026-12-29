@@ -1,14 +1,14 @@
 ---
-title: Unit.Apply
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Unit methode. Konvertiert Argument in Einheit beschrieben durch diese Instanz.
+title: "Unit.Apply"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Unit-Methode. Konvertiert das Argument in die Einheit, die von dieser Instanz beschrieben wird"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-Konvertiert Argument in Einheit, beschrieben durch diese Instanz.
+Konvertiert das Argument in die Einheit, die durch diese Instanz beschrieben wird.
 
 ```csharp
 public double Apply(double value)
@@ -16,16 +16,16 @@ public double Apply(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | Double | Umzuwandelnder Wert. Muss in Radianten oder Metern angegeben werden. |
+| Wert | Double | Wert zum Konvertieren. Muss in Radianten oder Metern vorliegen. |
 
 ### Rückgabewert
 
-Wert, umgerechnet in diese Einheit.
+Wert, konvertiert in diese Einheit.
 
 ### Siehe auch
 
 * class [Unit](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../unit/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

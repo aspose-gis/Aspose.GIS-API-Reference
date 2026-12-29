@@ -1,14 +1,14 @@
 ---
-title: NumericFormat.General
-second_title: Aspose.GIS für .NET-API-Referenz
-description: NumericFormat methode. Konvertiert eine Zahl in die kompaktere Festkomma oder wissenschaftliche Schreibweise je nach Typ der Zahl und ob ein Genauigkeitsbezeichner vorhanden ist. Verwendung empfohlen.
+title: "NumericFormat.General"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "NumericFormat-Methode. Konvertiert eine Zahl in die kompaktere Darstellung, entweder Festkomma- oder wissenschaftliche Notation, abhängig vom Typ der Zahl und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden."
 type: docs
 weight: 30
 url: /de/net/aspose.gis/numericformat/general/
 ---
 ## NumericFormat.General method
 
-Konvertiert eine Zahl in die kompaktere Festkomma- oder wissenschaftliche Schreibweise, je nach Typ der Zahl und ob ein Genauigkeitsbezeichner vorhanden ist. Verwendung empfohlen.
+Konvertiert eine Zahl in die kompaktere Darstellung, entweder Festkomma- oder wissenschaftliche Notation, abhängig vom Zahlentyp und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden.
 
 ```csharp
 public static NumericFormat General(int precision = 0)
@@ -16,26 +16,26 @@ public static NumericFormat General(int precision = 0)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| precision | Int32 | Die Genauigkeit definiert die maximale Anzahl signifikanter Stellen, die im Ergebnisstring vorkommen können. Wenn die Genauigkeit Null ist, wird der Wert "15" verwendet. Die maximal verfügbare Genauigkeit ist "17". |
+| Präzision | Int32 | Die Präzision definiert die maximale Anzahl signifikanter Stellen, die im Ergebnis-String erscheinen können. Ist die Präzision null, wird der Wert "15" verwendet. Die maximal verfügbare Präzision beträgt "17". |
 
 ### Rückgabewert
 
-Der allgemeine Formatbezeichner.
+Der allgemeine Format-Specifier.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentOutOfRangeException | Anzahl signifikanter Stellen ist kleiner als 0 oder größer als 17. |
+| ArgumentOutOfRangeException | Die Anzahl signifikanter Stellen ist kleiner als 0 oder größer als 17. |
 
-### Bemerkungen
+## Bemerkungen
 
-Interner Code generiert Zahlenzeichenfolgen für WKT über:ordinate.ToString("G", CultureInfo.InvariantCulture).
+Interner Code erzeugt Zahlstrings für WKT über: coordinate.ToString("G", CultureInfo.InvariantCulture).
 
 ### Siehe auch
 
 * class [NumericFormat](../)
-* namensraum [Aspose.Gis](../../numericformat/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

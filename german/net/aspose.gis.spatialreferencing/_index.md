@@ -1,49 +1,49 @@
 ---
-title: Aspose.Gis.SpatialReferencing
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.SpatialReferencing namespace stellt Klassen für die Arbeit mit räumlichen Bezügen Koordinatenbezugssystemen bereit.
+title: "Aspose.Gis.SpatialReferencing"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.SpatialReferencing-Namespace stellt Klassen für die Arbeit mit räumlichen Referenzen und Koordinatenreferenzsystemen bereit."
 type: docs
-weight: 370
+weight: 750
 url: /de/net/aspose.gis.spatialreferencing/
 ---
-`Aspose.Gis.SpatialReferencing` namespace stellt Klassen für die Arbeit mit räumlichen Bezügen (Koordinatenbezugssystemen) bereit.
+`Aspose.Gis.SpatialReferencing` Namespace stellt Klassen zur Arbeit mit räumlichen Referenzen (Koordinatenreferenzsystemen) bereit.
 
 ## Klassen
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [Axis](./axis/) | Eine Achse beschreibt eine Dimension von SRS. |
-| [BursaWolfParameters](./bursawolfparameters/) | Klasse, die Parameter der Bursa-Wolf-Formel enthält, um sie in ein anderes Datum umzuwandeln. |
-| [CompoundSpatialReferenceSystem](./compoundspatialreferencesystem/) | Verbund-SRS vereint zwei zugrunde liegende SRS, von denen keine zusammengesetzt sein kann. |
-| [Ellipsoid](./ellipsoid/) | Ellipsoid stellt ein Ellipsoid dar, das sich der Erde annähert. |
-| [GeocentricSpatialReferenceSystem](./geocentricspatialreferencesystem/) | Geozentrische SRS ist eine dreidimensionale kartesische SRS mit Ursprung im Erdmittelpunkt. |
-| [GeocentricSpatialReferenceSystemParameters](./geocentricspatialreferencesystemparameters/) | Parameter zum Erstellen geozentrischer SRS. Parameter haben vernünftige Standardwerte, daher müssen Sie nur einige davon zuweisen. Wenn Sie zuweisen`null` Für jeden Parameter wird ein Standardwert verwendet. |
-| [GeographicDatum](./geographicdatum/) | Das geografische Datum bezieht sich auf Längen- und Breitengrad auf einen bestimmten Ort auf der Erde. |
-| [GeographicSpatialReferenceSystem](./geographicspatialreferencesystem/) | Ein geografisches SRS ist ein SRS, das auf Längen- und Breitengrad basiert. Ein geografisches SRS kann zweidimensional oder dreidimensional sein. Wenn ein geografisches SRS dreidimensional ist, dann ist es eigentlich ein zusammengesetztes SRS aus zweidimensionalem SRS und vertikalem SRS. |
-| [GeographicSpatialReferenceSystemParameters](./geographicspatialreferencesystemparameters/) | Parameter zum Erstellen geografischer SRS. Parameter haben vernünftige Standardwerte, daher müssen Sie nur einige davon zuweisen. Wenn Sie zuweisen`null` Für jeden Parameter wird ein Standardwert verwendet. |
-| [IdentifiableObject](./identifiableobject/) | Stellt ein Objekt dar, das EPSG-Code und Namen haben könnte. |
-| [Identifier](./identifier/) | Stellt einen Bezeichner dar – einen Verweis auf eine externe Beschreibung eines Objekts. Wenn Sie eine SRS von WKT erstellen,[`Identifier`](../aspose.gis.spatialreferencing/identifier/) entspricht dem Schlüsselwort „AUTHORITY“. |
-| [LocalDatum](./localdatum/) | Gibt die Methode an, die für Messungen im lokalen räumlichen Bezugssystem verwendet wird. |
-| [LocalSpatialReferenceSystem](./localspatialreferencesystem/) | Lokale SRS-bezogene Koordinaten zu einem Objekt, nicht zur Erde. |
-| [PrimeMeridian](./primemeridian/) | PrimeMeridian stellt einen Meridian dar, an dem der Längengrad als 0 definiert ist. |
-| [ProjectedSpatialReferenceSystem](./projectedspatialreferencesystem/) | Die projizierte SRS ist das Ergebnis der Anwendung einer Projektion auf eine geografische SRS. Eine projizierte SRS kann zweidimensional oder dreidimensional sein. Wenn die projizierte SRS dreidimensional ist, dann ist sie tatsächlich eine zusammengesetzte SRS aus einer zweidimensionalen projizierten SRS und einer eindimensionalen Vertikalen SRS. |
-| [ProjectedSpatialReferenceSystemParameters](./projectedspatialreferencesystemparameters/) | Parameter zum Erstellen von projizierten SRS. Einige Parameter haben Voreinstellungen. Einige Parameter haben vernünftige Voreinstellungen, sodass Sie nicht nur diese zuweisen müssen. Wenn Sie zuweisen`null` Für diese Parameter wird ein Standardwert verwendet. [`ProjectionMethodName`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/) Und[`Base`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/) haben keine Voreinstellungen - Sie müssen einige nicht zuweisen`null` Wert für diese Eigenschaften. |
-| [Projection](./projection/) | Stellt eine Projektionsmethode mit Parametern dar, die (Längengrad, Breitengrad) in (x, y) umwandelt. |
-| [SpatialReferenceSystem](./spatialreferencesystem/) | Das räumliche Referenzsystem bildet Koordinaten mit Orten auf der Erde ab. Es gibt verschiedene Arten von SRS, siehe[`Type`](../aspose.gis.spatialreferencing/spatialreferencesystem/type/) . Was mehr ist, wenn Typ SRS istGeographic oder Projected SRS kann zusammengesetzt oder einfach sein, siehe[`IsCompound`](../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/) . |
-| [SpatialReferenceSystemTransformation](./spatialreferencesystemtransformation/) | Transformation des räumlichen Bezugssystems transformiert Geometrien aus dem räumlichen Bezugssystem der Quelle in das räumliche Bezugssystem des Ziels. |
-| [TransformationException](./transformationexception/) | Transformationsausnahme wird ausgelöst, wenn während der Transformation von Koordinaten oder während der Transformationserstellung ein Fehler auftritt. |
+| [Axis](./axis/) | Eine Achse beschreibt eine Dimension des SRS. |
+| [BursaWolfParameters](./bursawolfparameters/) | Klasse, die Parameter der Bursa‑Wolf‑Formel enthält, um zu einem anderen Datum zu transformieren. |
+| [CompoundSpatialReferenceSystem](./compoundspatialreferencesystem/) | Ein zusammengesetztes SRS vereint zwei zugrunde liegende SRS, von denen keines zusammengesetzt sein kann. |
+| [Ellipsoid](./ellipsoid/) | Ein Ellipsoid stellt ein Ellipsoid dar, das die Erde annähert. |
+| [GeocentricSpatialReferenceSystem](./geocentricspatialreferencesystem/) | Ein geozentrisches SRS ist ein dreidimensionales kartesisches SRS mit Ursprung im Erdmittelpunkt. |
+| [GeocentricSpatialReferenceSystemParameters](./geocentricspatialreferencesystemparameters/) | Parameter zur Erstellung eines geozentrischen SRS. Die Parameter haben vernünftige Standardwerte, sodass Sie nur einige von ihnen zuweisen müssen. Wenn Sie `null` einem Parameter zuweisen, wird ein Standardwert verwendet. |
+| [GeographicDatum](./geographicdatum/) | Ein geographisches Datum verknüpft Längen- und Breitengrad mit einem bestimmten Ort auf der Erde. |
+| [GeographicSpatialReferenceSystem](./geographicspatialreferencesystem/) | Ein geographisches SRS ist ein SRS, das auf Längen- und Breitengrad basiert. Ein geographisches SRS kann zweidimensional oder dreidimensional sein. Wenn ein geographisches SRS dreidimensional ist, dann ist es tatsächlich ein zusammengesetztes SRS aus einem zweidimensionalen SRS und einem vertikalen SRS. |
+| [GeographicSpatialReferenceSystemParameters](./geographicspatialreferencesystemparameters/) | Parameter zur Erstellung eines geographischen SRS. Die Parameter haben vernünftige Standardwerte, sodass Sie nur einige von ihnen zuweisen müssen. Wenn Sie `null` einem Parameter zuweisen, wird ein Standardwert verwendet. |
+| [IdentifiableObject](./identifiableobject/) | Stellt ein Objekt dar, das einen EPSG‑Code und einen Namen haben kann. |
+| [Identifier](./identifier/) | Stellt einen Bezeichner dar – eine Referenz zur externen Beschreibung eines Objekts. Wenn Sie ein SRS aus WKT erstellen, entspricht [`Identifier`](../aspose.gis.spatialreferencing/identifier/) dem Schlüsselwort "AUTHORITY". |
+| [LocalDatum](./localdatum/) | Gibt die Methode an, die für Messungen im lokalen räumlichen Referenzsystem verwendet wird. |
+| [LocalSpatialReferenceSystem](./localspatialreferencesystem/) | Lokales SRS bezieht sich auf Koordinaten eines Objekts, nicht der Erde. |
+| [PrimeMeridian](./primemeridian/) | Der Nullmeridian stellt einen Meridian dar, bei dem die Länge auf 0 definiert ist. |
+| [ProjectedSpatialReferenceSystem](./projectedspatialreferencesystem/) | Ein projiziertes SRS ist das Ergebnis der Anwendung einer Projektion auf ein geographisches SRS. Ein projiziertes SRS kann zweidimensional oder dreidimensional sein. Wenn ein projiziertes SRS dreidimensional ist, dann ist es tatsächlich ein zusammengesetztes SRS aus einem zweidimensionalen projizierten SRS und einem eindimensionalen vertikalen SRS. |
+| [ProjectedSpatialReferenceSystemParameters](./projectedspatialreferencesystemparameters/) | Parameter zur Erstellung eines projizierten SRS. Einige Parameter haben Standardwerte. Einige Parameter haben vernünftige Standardwerte, sodass Sie nicht nur diese zuweisen müssen. Wenn Sie `null` diesen Parametern zuweisen, wird ein Standardwert verwendet. [`ProjectionMethodName`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodname/) und [`Base`](../aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/base/) haben keine Standardwerte – Sie müssen diesen Eigenschaften einen nicht `null`‑Wert zuweisen. |
+| [Projection](./projection/) | Stellt eine Projektionsmethode mit Parametern dar, die (Länge, Breite) nach (x, y) transformiert. |
+| [SpatialReferenceSystem](./spatialreferencesystem/) | Das räumliche Referenzsystem ordnet Koordinaten Orten auf der Erde zu. Es gibt verschiedene Arten von SRS, siehe [`Type`](../aspose.gis.spatialreferencing/spatialreferencesystem/type/). Außerdem kann, wenn der Typ des SRS geografisch oder projiziert ist, das SRS zusammengesetzt oder einfach sein, siehe [`IsCompound`](../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/). |
+| [SpatialReferenceSystemTransformation](./spatialreferencesystemtransformation/) | Die Transformation des räumlichen Referenzsystems transformiert Geometrien vom Quell‑räumlichen Referenzsystem zum Ziel‑räumlichen Referenzsystem. |
+| [TransformationException](./transformationexception/) | Eine Transformationsausnahme wird ausgelöst, wenn ein Fehler während der Transformation einer Koordinate oder während der Erstellung der Transformation auftritt. |
 | [Unit](./unit/) | Stellt die Maßeinheit dar. |
 | [VerticalDatum](./verticaldatum/) | Gibt die für vertikale Messungen verwendete Methode an. |
-| [VerticalSpatialReferenceSystem](./verticalspatialreferencesystem/) | Vertical SRS ist ein eindimensionales SRS, das Höhenkoordinaten beschreibt. |
+| [VerticalSpatialReferenceSystem](./verticalspatialreferencesystem/) | Vertikales SRS ist ein eindimensionales SRS, das Höhenkoordinaten beschreibt. |
 ## Aufzählung
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [AxisDirection](./axisdirection/) | Achsrichtung definiert die Richtung, in die die Achse zeigt. |
-| [GeocentricAxisesOrder](./geocentricaxisesorder/) | Repräsentiert die Reihenfolge der Achsen in geozentrischen SRS. |
+| [AxisDirection](./axisdirection/) | Die Achsenrichtung definiert die Richtung, in die die Achse zeigt. |
+| [GeocentricAxisesOrder](./geocentricaxisesorder/) | Stellt die Reihenfolge der Achsen im geozentrischen SRS dar. |
 | [GeographicAxisesOrder](./geographicaxisesorder/) | Stellt die Reihenfolge der Achsen im geografischen SRS dar. |
-| [ParameterType](./parametertype/) | Bestimmt den Typ des Parameters in[`Projection`](../aspose.gis.spatialreferencing/projection/) . |
+| [ParameterType](./parametertype/) | Bestimmt den Typ des Parameters in [`Projection`](../aspose.gis.spatialreferencing/projection/). |
 | [ProjectedAxisesOrder](./projectedaxisesorder/) | Stellt die Reihenfolge der Achsen im geografischen SRS dar. |
-| [SpatialReferenceSystemType](./spatialreferencesystemtype/) | Repräsentiert die Art des räumlichen Bezugssystems. |
+| [SpatialReferenceSystemType](./spatialreferencesystemtype/) | Stellt den Typ des räumlichen Referenzsystems dar. |
 
 

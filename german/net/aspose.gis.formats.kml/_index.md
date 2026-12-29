@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.Kml
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.Kml Namespace stellt Klassen für die Arbeit mit dem KMLFormat bereit.
+title: "Aspose.Gis.Formats.Kml"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Der Namespace Aspose.Gis.Formats.Kml stellt Klassen für die Arbeit mit dem KML-Format bereit"
 type: docs
-weight: 120
+weight: 350
 url: /de/net/aspose.gis.formats.kml/
 ---
-`Aspose.Gis.Formats.Kml` Namespace stellt Klassen für die Arbeit mit dem KML-Format bereit.
+`Aspose.Gis.Formats.Kml` Namensraum stellt Klassen für die Arbeit mit dem KML‑Format bereit.
 
 ## Klassen
 
 | Klasse | Beschreibung |
 | --- | --- |
 | [KmlDriver](./kmldriver/) | Ein Treiber für das KML-Format |
-| [KmlOptions](./kmloptions/) | Treiberspezifische Optionen für das KML-Format. |
+| [KmlOptions](./kmloptions/) | Treiber-spezifische Optionen für das KML-Format. |
 ## Aufzählung
 
 | Aufzählung | Beschreibung |

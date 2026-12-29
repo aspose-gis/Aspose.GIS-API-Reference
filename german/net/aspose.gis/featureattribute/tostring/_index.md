@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.ToString
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttribute methode. Gibt eine Zeichenfolge zurück die das aktuelle Objekt darstellt.
+title: "FeatureAttribute.ToString"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttribute-Methode. Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt."
 type: docs
-weight: 120
+weight: 130
 url: /de/net/aspose.gis/featureattribute/tostring/
 ---
 ## FeatureAttribute.ToString method
 
-Gibt eine Zeichenfolge zurück, die das aktuelle Objekt darstellt.
+Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt.
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### Rückgabewert
 
-Eine Zeichenfolge, die das aktuelle Objekt darstellt.
+Eine Zeichenkette, die das aktuelle Objekt darstellt.
 
 ### Siehe auch
 
 * class [FeatureAttribute](../)
-* namensraum [Aspose.Gis](../../featureattribute/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

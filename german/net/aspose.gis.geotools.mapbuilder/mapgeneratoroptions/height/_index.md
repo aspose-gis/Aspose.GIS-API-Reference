@@ -1,14 +1,14 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MapGeneratorOptions eigendom. Höhe der Karte Zeilenanzahl.
+title: "MapGeneratorOptions.Height"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MapGeneratorOptions-Eigenschaft. Höhe der Kartenzeilenanzahl"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
 ---
 ## MapGeneratorOptions.Height property
 
-Höhe der Karte (Zeilenanzahl).
+Höhe der Karte (Anzahl der Zeilen).
 
 ```csharp
 public int Height { get; set; }
@@ -17,7 +17,7 @@ public int Height { get; set; }
 ### Siehe auch
 
 * class [MapGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

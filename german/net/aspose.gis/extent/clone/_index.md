@@ -1,14 +1,14 @@
 ---
-title: Extent.Clone
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. Klont diese Instanz.
+title: "Extent.Clone"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Klont diese Instanz"
 type: docs
 weight: 110
 url: /de/net/aspose.gis/extent/clone/
 ---
 ## Extent.Clone method
 
-Klont diese Instanz.
+Erstellt eine Kopie dieser Instanz.
 
 ```csharp
 public Extent Clone()
@@ -21,7 +21,7 @@ Klon dieser Instanz.
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

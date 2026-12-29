@@ -1,14 +1,14 @@
 ---
-title: Map.Render
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Map methode. Rendert Map in eine Datei.
+title: "Map.Render"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Map-Methode. Rendert die Karte in eine Datei"
 type: docs
 weight: 140
 url: /de/net/aspose.gis.rendering/map/render/
 ---
 ## Render(string, Renderer) {#render_1}
 
-Rendert Map in eine Datei.
+Rendert die Karte in eine Datei.
 
 ```csharp
 public void Render(string outputPath, Renderer renderer)
@@ -23,14 +23,14 @@ public void Render(string outputPath, Renderer renderer)
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Render(AbstractPath, Renderer) {#render}
 
-Rendert Map in eine Datei.
+Rendert die Karte in eine Datei.
 
 ```csharp
 public void Render(AbstractPath outputPath, Renderer renderer)
@@ -45,8 +45,8 @@ public void Render(AbstractPath outputPath, Renderer renderer)
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Irgendein Argument`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentNullException | Jedes Argument `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../../aspose.gis/gisexception/) | Ein Fehler beim Verarbeiten oder Lesen von GIS-Daten. |
 
 ### Siehe auch
@@ -54,7 +54,7 @@ public void Render(AbstractPath outputPath, Renderer renderer)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

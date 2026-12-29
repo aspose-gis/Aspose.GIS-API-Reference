@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.OpenLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlDriver methode. Öffnet eine Ebene zum Lesen.
+title: "KmlDriver.OpenLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlDriver Methode. Öffnet ein Layer zum Lesen"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.formats.kml/kmldriver/openlayer/
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, KmlOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | KmlOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | KmlOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* namensraum [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -56,8 +56,8 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [KmlDriver](../)
-* namensraum [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, KmlOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | KmlOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | KmlOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -84,7 +84,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* namensraum [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

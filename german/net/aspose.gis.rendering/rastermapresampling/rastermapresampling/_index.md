@@ -1,14 +1,14 @@
 ---
-title: RasterMapResampling.RasterMapResampling
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterMapResampling constructeur. Default_Constructor
+title: "RasterMapResampling.RasterMapResampling"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterMapResampling-Konstruktor. Der Standardkonstruktor"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering/rastermapresampling/rastermapresampling/
 ---
 ## RasterMapResampling constructor
 
-Default_Constructor
+Der Standardkonstruktor.
 
 ```csharp
 public RasterMapResampling()
@@ -17,7 +17,7 @@ public RasterMapResampling()
 ### Siehe auch
 
 * class [RasterMapResampling](../)
-* namensraum [Aspose.Gis.Rendering](../../rastermapresampling/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermapresampling/)
+* assembly [Aspose.GIS](../../../)
 
 

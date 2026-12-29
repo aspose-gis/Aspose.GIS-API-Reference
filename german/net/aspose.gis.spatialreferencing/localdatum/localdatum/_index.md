@@ -1,7 +1,7 @@
 ---
-title: LocalDatum.LocalDatum
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LocalDatum constructeur. Neue Instanz erstellen.
+title: "LocalDatum.LocalDatum"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LocalDatum‑Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.spatialreferencing/localdatum/localdatum/
@@ -16,15 +16,15 @@ public LocalDatum(string name, int datumType, Identifier identifier = null)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name des Datums. |
-| datumType | Int32 | Ganzzahl, die den Datumstyp darstellt. |
-| identifier | Identifier | Kennung des Datums. |
+| Name | String | Name des Datums. |
+| datumType | Int32 | Ganzzahl, die den Typ des Datums darstellt. |
+| Bezeichner | Bezeichner | Bezeichner des Datums. |
 
 ### Siehe auch
 
 * class [Identifier](../../identifier/)
 * class [LocalDatum](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

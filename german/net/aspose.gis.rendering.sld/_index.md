@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Rendering.Sld
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Sld Namespace stellt Klassen zum Konfigurieren des SLDImports bereit.
+title: "Aspose.Gis.Rendering.Sld"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Der Namespace Aspose.Gis.Rendering.Sld stellt Klassen zur Konfiguration des SLD-Imports bereit."
 type: docs
-weight: 350
+weight: 730
 url: /de/net/aspose.gis.rendering.sld/
 ---
 `Aspose.Gis.Rendering.Sld` Namespace stellt Klassen zum Konfigurieren des SLD-Imports bereit.
@@ -12,6 +12,6 @@ url: /de/net/aspose.gis.rendering.sld/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [SldImportOptions](./sldimportoptions/) | Optionen für den Import der Styled Layer Descriptor-Datei (Sld). |
+| [SldImportOptions](./sldimportoptions/) | Optionen für den Import von Styled Layer Descriptor-Dateien (Sld). |
 
 

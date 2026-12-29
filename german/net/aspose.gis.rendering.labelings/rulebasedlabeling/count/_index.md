@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.Count
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RuleBasedLabeling eigendom. Ruft die Anzahl der Regeln ab.
+title: "RuleBasedLabeling.Count"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RuleBasedLabeling Eigenschaft. Gibt die Anzahl der Regeln zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
 ---
 ## RuleBasedLabeling.Count property
 
-Ruft die Anzahl der Regeln ab.
+Gibt die Anzahl der Regeln zurück.
 
 ```csharp
 public int Count { get; }
@@ -21,7 +21,7 @@ Die Anzahl der Regeln.
 ### Siehe auch
 
 * class [RuleBasedLabeling](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

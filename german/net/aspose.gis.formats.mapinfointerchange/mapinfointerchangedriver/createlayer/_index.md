@@ -1,14 +1,14 @@
 ---
-title: MapInfoInterchangeDriver.CreateLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MapInfoInterchangeDriver methode. Erstellt einen Layer und öffnet ihn zum Hinzufügen neuer Features.
+title: "MapInfoInterchangeDriver.CreateLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MapInfoInterchangeDriver Methode. Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/createlayer/
 ---
 ## CreateLayer(string, MapInfoInterchangeOptions) {#createlayer_7}
 
-Erstellt einen Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options)
@@ -16,32 +16,32 @@ public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | MapInfoInterchangeOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | MapInfoInterchangeOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Die Ebene ist bereits vorhanden. |
+| InvalidOperationException | Die Ebene existiert bereits. |
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* namensraum [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Erstellt einen Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -50,19 +50,19 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Die Ebene ist bereits vorhanden. |
+| InvalidOperationException | Die Ebene existiert bereits. |
 
 ### Siehe auch
 
@@ -71,14 +71,14 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* namensraum [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, MapInfoInterchangeOptions, SpatialReferenceSystem) {#createlayer_8}
 
-Erstellt einen Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options, 
@@ -87,20 +87,20 @@ public VectorLayer CreateLayer(string path, MapInfoInterchangeOptions options,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | MapInfoInterchangeOptions | Fahrerspezifische Optionen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | MapInfoInterchangeOptions | Treiber-spezifische Optionen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Die Ebene ist bereits vorhanden. |
-| NotSupportedException | Das räumliche Bezugssystem wird vom Treiber nicht unterstützt. |
+| InvalidOperationException | Die Ebene existiert bereits. |
+| NotSupportedException | Räumliches Referenzsystem wird vom Treiber nicht unterstützt. |
 
 ### Siehe auch
 
@@ -108,7 +108,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* namensraum [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

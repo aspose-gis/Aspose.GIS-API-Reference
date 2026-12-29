@@ -1,14 +1,14 @@
 ---
-title: Unit.Deapply
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Unit methode. Konvertiert das Argument von der durch diese Instanz beschriebenen Einheit in Bogenmaß oder Meter.
+title: "Unit.Deapply"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Unit-Methode. Konvertiert das Argument von der durch diese Instanz beschriebenen Einheit zu Radianten oder Metern"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.spatialreferencing/unit/deapply/
 ---
 ## Unit.Deapply method
 
-Konvertiert das Argument von der durch diese Instanz beschriebenen Einheit in Bogenmaß oder Meter.
+Konvertiert das Argument von der Einheit, die durch diese Instanz beschrieben wird, zu Radianten oder Metern.
 
 ```csharp
 public double Deapply(double value)
@@ -16,16 +16,16 @@ public double Deapply(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | Double | Umzuwandelnder Wert. |
+| Wert | Double | Wert zum Konvertieren. |
 
 ### Rückgabewert
 
-In Radiant oder Meter umgerechneter Wert.
+Wert konvertiert zu Radianten oder Metern.
 
 ### Siehe auch
 
 * class [Unit](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../unit/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

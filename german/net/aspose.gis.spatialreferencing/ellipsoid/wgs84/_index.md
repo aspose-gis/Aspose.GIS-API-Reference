@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.Wgs84
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Ellipsoid eigendom. WGS 84 Ellipsoid.
+title: "Ellipsoid.Wgs84"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Ellipsoid-Eigenschaft. WGS‑84‑Ellipsoid"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.spatialreferencing/ellipsoid/wgs84/
@@ -17,7 +17,7 @@ public static Ellipsoid Wgs84 { get; }
 ### Siehe auch
 
 * class [Ellipsoid](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

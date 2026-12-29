@@ -1,14 +1,14 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset methode. Öffnet die Ebene am angegebenen Index zum Lesen.
+title: "Dataset.OpenLayerAt"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Methode. Öffnet die Ebene am angegebenen Index zum Lesen"
 type: docs
-weight: 120
+weight: 140
 url: /de/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-Öffnet die Ebene am angegebenen Index zum Lesen.
+Öffnet den Layer am angegebenen Index zum Lesen.
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
@@ -16,8 +16,8 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| index | Int32 | Index der zu öffnenden Ebene. |
-| options | DriverOptions | Optionen öffnen. |
+| Index | Int32 | Index der zu öffnenden Ebene. |
+| Optionen | DriverOptions | Optionen öffnen. |
 
 ### Rückgabewert
 
@@ -27,18 +27,18 @@ Die Ebene wurde zum Lesen geöffnet.
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für dieses Dataset. |
-| ArgumentOutOfRangeException | Der Index liegt außerhalb des gültigen Bereichs |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für dieses Dataset. |
-| [GisException](../../gisexception/) | Fehler beim Lesen des Features aus dem Layer. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Datensatz. |
+| ArgumentOutOfRangeException | Index liegt außerhalb des Bereichs |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Datensatz. |
+| [GisException](../../gisexception/) | Fehler beim Lesen des Features aus der Ebene. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes opsomming. Steuert ob das Element angezeigt oder ausgeblendet wird.
+title: "Enum KmlDisplayModes"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum. Steuert, ob das Element angezeigt oder ausgeblendet wird."
 type: docs
-weight: 460
+weight: 2100
 url: /de/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
@@ -18,12 +18,12 @@ public enum KmlDisplayModes
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Show | `0` | Gibt an, dass das Element angezeigt werden soll (bekannt als „Standard“ in der kml-Spezifikation). |
-| Hide | `1` | Gibt an, dass das Element ausgeblendet wird. |
+| Show | `0` | Gibt an, das Element anzuzeigen (bekannt als 'default' in der kml-Spezifikation). |
+| Hide | `1` | Gibt an, das Element auszublenden. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

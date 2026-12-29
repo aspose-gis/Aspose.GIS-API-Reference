@@ -1,14 +1,14 @@
 ---
-title: MapInfoInterchangeDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MapInfoInterchangeDriver methode. Bestimmt ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+title: "MapInfoInterchangeDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MapInfoInterchangeDriver Methode. Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/supportsspatialreferencesystem/
 ---
 ## MapInfoInterchangeDriver.SupportsSpatialReferenceSystem method
 
-Bestimmt, ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,17 +16,17 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Boolescher Wert, der angibt, ob das angegebene räumliche Bezugssystem vom Treiber unterstützt wird.
+Boolescher Wert, der angibt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* namensraum [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

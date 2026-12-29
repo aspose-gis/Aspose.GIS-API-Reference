@@ -1,14 +1,14 @@
 ---
-title: Class NumericFormat
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.NumericFormat klas. NumericFormat werden verwendet um allgemeine numerische Typen in Text zu formatieren.
+title: "Klasse NumericFormat"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.NumericFormat Klasse. NumericFormat wird verwendet, um gängige numerische Typen im Text zu formatieren"
 type: docs
-weight: 1290
+weight: 3440
 url: /de/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
 
-`NumericFormat` werden verwendet, um allgemeine numerische Typen in Text zu formatieren.
+`NumericFormat` wird verwendet, um gängige numerische Typen im Text zu formatieren.
 
 ```csharp
 public abstract class NumericFormat
@@ -18,22 +18,22 @@ public abstract class NumericFormat
 
 | Name | Beschreibung |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Konvertiert und versucht sicherzustellen, dass ein numerischer Wert, der in eine Zeichenfolge konvertiert wird, wieder in denselben numerischen Wert geparst wird. |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Konvertiert und versucht sicherzustellen, dass ein numerischer Wert, der in eine Zeichenkette konvertiert wurde, wieder in denselben numerischen Wert zurückgeparst wird. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Konvertiert eine Zahl in einen Festkommatext ohne wissenschaftliche Schreibweise. |
-| static [General](../../aspose.gis/numericformat/general/)(int) | Konvertiert eine Zahl in die kompaktere Festkomma- oder wissenschaftliche Schreibweise, je nach Typ der Zahl und ob ein Genauigkeitsbezeichner vorhanden ist. Verwendung empfohlen. |
+| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Konvertiert eine Zahl in einen Festkomma-Text ohne wissenschaftliche Notation. |
+| static [General](../../aspose.gis/numericformat/general/)(int) | Konvertiert eine Zahl in die kompaktere Darstellung, entweder Festkomma- oder wissenschaftliche Notation, abhängig vom Zahlentyp und davon, ob ein Präzisionsangabe vorhanden ist. Empfohlen zu verwenden. |
 
-### Bemerkungen
+## Bemerkungen
 
-Es gibt drei Arten von`NumericFormat` :  Allgemein - Festkomma- oder wissenschaftliche Notation. Einige Ziffern sind signifikant. RoundTrip - Festkomma- oder wissenschaftliche Notation. Max. Ziffern sind signifikant. Flat - Festkommanotation. Einige Ziffern sind signifikant. A`NumericFormat` eingestellt werden kann[`IGeometry`](../../aspose.gis.geometries/igeometry/) über[`AsText`](../../aspose.gis.geometries/igeometry/astext/) , um das numerische Format anzugeben, wenn Geometrie in ihre WKT-Darstellung (Well-Known Text) übersetzt wird.
+Es gibt drei Typen von `NumericFormat`: General – Festkomma- oder wissenschaftliche Notation. Eine bestimmte Anzahl von Ziffern ist signifikant. RoundTrip – Festkomma- oder wissenschaftliche Notation. Maximal viele Ziffern sind signifikant. Flat – Festkomma-Notation. Eine bestimmte Anzahl von Ziffern ist signifikant.  Ein `NumericFormat` kann über [`IGeometry`](../../aspose.gis.geometries/igeometry/) mittels [`AsText`](../../aspose.gis.geometries/igeometry/astext/) festgelegt werden, um das numerische Format beim Übersetzen einer Geometrie in ihre Well-Known Text (WKT)-Darstellung anzugeben.
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

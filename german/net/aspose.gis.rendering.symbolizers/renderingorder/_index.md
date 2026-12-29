@@ -1,9 +1,9 @@
 ---
-title: Enum RenderingOrder
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.Symbolizers.RenderingOrder opsomming. Bestimmt die Renderreihenfolge.
+title: "Aufzählung RenderingOrder"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.Symbolizers.RenderingOrder Aufzählung. Bestimmt die Renderreihenfolge"
 type: docs
-weight: 1910
+weight: 4360
 url: /de/net/aspose.gis.rendering.symbolizers/renderingorder/
 ---
 ## RenderingOrder enumeration
@@ -18,12 +18,12 @@ public enum RenderingOrder
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| ByFeatures | `0` | Rendern Sie das Feature mit allen Symbolisierern und fahren Sie dann mit dem nächsten Feature fort. |
-| ByLayers | `1` | Alle Features mit einem Symbolisierer rendern, dann mit dem Zeichnen von Features zum nächsten Symbolisierer fortfahren. |
+| ByFeatures | `0` | Rendern Sie das Feature mit allen Symbolisierern, dann fahren Sie mit dem nächsten Feature fort. |
+| ByLayers | `1` | Rendern Sie alle Features mit einem Symbolisierer, dann fahren Sie mit dem Zeichnen der Features zum nächsten Symbolisierer fort. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

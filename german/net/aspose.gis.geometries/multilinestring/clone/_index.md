@@ -1,14 +1,14 @@
 ---
-title: MultiLineString.Clone
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MultiLineString methode. Klont diese Instanz.
+title: "MultiLineString.Clone"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MultiLineString-Methode. Klont diese Instanz."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.geometries/multilinestring/clone/
 ---
 ## MultiLineString.Clone method
 
-Klont diese Instanz.
+Erstellt eine Kopie dieser Instanz.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Rückgabewert
 
-Der Klon dieser Instanz
+Die Kopie dieser Instanz.
 
 ### Siehe auch
 
 * class [Geometry](../../geometry/)
 * class [MultiLineString](../)
-* namensraum [Aspose.Gis.Geometries](../../multilinestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

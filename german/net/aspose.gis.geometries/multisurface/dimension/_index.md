@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.Dimension
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MultiSurface eigendom. Ruft die topologische Dimension davon abGeometry .
+title: "MultiSurface.Dimension"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MultiSurface Eigenschaft. Gibt die topologische Dimension dieser Geometrie zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geometries/multisurface/dimension/
 ---
 ## MultiSurface.Dimension property
 
-Ruft die topologische Dimension davon ab[`Geometry`](../../geometry/) .
+Gibt die topologische Dimension dieser [`Geometry`](../../geometry/) zurück.
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiSurface](../)
-* namensraum [Aspose.Gis.Geometries](../../multisurface/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

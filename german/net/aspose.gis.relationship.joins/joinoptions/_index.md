@@ -1,38 +1,38 @@
 ---
-title: Class JoinOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Relationship.Joins.JoinOptions klas. Optionen zum Verbinden von Ebenen.
+title: "Klasse JoinOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Relationship.Joins.JoinOptions Klasse. Optionen für das Zusammenführen von Layern"
 type: docs
-weight: 1480
+weight: 3930
 url: /de/net/aspose.gis.relationship.joins/joinoptions/
 ---
 ## JoinOptions class
 
-Optionen zum Verbinden von Ebenen.
+Optionen für das Verbinden von Layern.
 
 ```csharp
 public class JoinOptions
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [JoinOptions](joinoptions/)() | Erstellen Sie eine neue Instanz. |
+| [JoinOptions](joinoptions/)() | Erstelle eine neue Instanz. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Definiert die Art und Weise, wie die Merkmale zweier Schichten in einer Abfrage in Beziehung stehen, indem eine Logik angegeben wird, die beim Vergleichen von Werten aus den Merkmalen verwendet werden soll. |
-| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Gibt einen Attributnamen des verbundenen Layers an, in dem der Wert verwendet wird[`ConditionComparer`](./conditioncomparer/). |
-| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Gibt eine Liste von Attributnamen an, die verknüpft werden sollen. Wenn ja`null`oder leer, alle Attribute der verbundenen Ebene werden verbunden. |
-| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Gibt eine Präfixzeichenfolge für die Namen der verknüpften Attribute an. Standard ist "joined_". |
-| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Gibt einen Attributnamen der Hauptebene an, in der der Wert verwendet wird[`ConditionComparer`](./conditioncomparer/). |
+| [ConditionComparer](../../aspose.gis.relationship.joins/joinoptions/conditioncomparer/) { get; set; } | Definiert, wie die Features zweier Layer in einer Abfrage miteinander verknüpft sind, indem eine Logik angegeben wird, die beim Vergleich von Werten der Features verwendet wird. |
+| [JoinAttributeName](../../aspose.gis.relationship.joins/joinoptions/joinattributename/) { get; set; } | Gibt einen Attributnamen des zusammengeführten Layers an, dessen Wert in [`ConditionComparer`](./conditioncomparer/) verwendet wird. |
+| [JoinAttributeNames](../../aspose.gis.relationship.joins/joinoptions/joinattributenames/) { get; set; } | Gibt eine Liste von Attributnamen an, die zusammengeführt werden sollen. Wenn sie `null` oder leer ist, werden alle Attribute des zusammengeführten Layers zusammengeführt. |
+| [JoinedAttributesPrefix](../../aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/) { get; set; } | Gibt einen Präfix-String für die Namen der zusammengeführten Attribute an. Standard ist "joined_". |
+| [TargetAttributeName](../../aspose.gis.relationship.joins/joinoptions/targetattributename/) { get; set; } | Gibt einen Attributnamen des Hauptlayers an, dessen Wert in [`ConditionComparer`](./conditioncomparer/) verwendet wird. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../aspose.gis.relationship.joins/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapLayer.Opacity
-second_title: Aspose.GIS für .NET-API-Referenz
-description: MapLayer eigendom. Deckkraft der Ebene.
+title: "MapLayer.Opacity"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "MapLayer-Eigenschaft. Deckkraft der Ebene"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering/maplayer/opacity/
@@ -23,7 +23,7 @@ public double Opacity { get; set; }
 ### Siehe auch
 
 * class [MapLayer](../)
-* namensraum [Aspose.Gis.Rendering](../../maplayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

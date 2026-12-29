@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.MapLayer klas. AKartenebene ist eine Basisklasse für Ebenen innerhalb derMap.
+title: "Klasse MapLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.MapLayer class. Eine MapLayer ist eine Basisklasse für Ebenen innerhalb der Karte"
 type: docs
-weight: 1730
+weight: 4180
 url: /de/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-A`Kartenebene` ist eine Basisklasse für Ebenen innerhalb der[`Map`](../map/).
+Ein `MapLayer` ist eine Basisklasse für Ebenen innerhalb der [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -24,11 +24,11 @@ public abstract class MapLayer : IDisposable
 
 | Name | Beschreibung |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Verfügt über Ressourcen. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Gibt Ressourcen frei. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

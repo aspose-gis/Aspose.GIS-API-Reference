@@ -1,9 +1,9 @@
 ---
-title: ShapefileDriver.OpenLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ShapefileDriver methode. Öffnet eine Ebene zum Lesen.
+title: "ShapefileDriver.OpenLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ShapefileDriver-Methode. Öffnet eine Ebene zum Lesen"
 type: docs
-weight: 60
+weight: 50
 url: /de/net/aspose.gis.formats.shapefile/shapefiledriver/openlayer/
 ---
 ## OpenLayer(string, ShapefileOptions) {#openlayer_5}
@@ -16,20 +16,20 @@ public VectorLayer OpenLayer(string path, ShapefileOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | ShapefileOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | ShapefileOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -56,8 +56,8 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, ShapefileOptions options)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | ShapefileOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | ShapefileOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -84,7 +84,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

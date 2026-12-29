@@ -1,14 +1,14 @@
 ---
-title: RasterBand.DataType
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RasterBand eigendom. Ruft den Typ der in jeder Zelle gespeicherten Werte ab.
+title: "RasterBand.DataType"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RasterBand-Eigenschaft. Gibt den Typ der in jeder Zelle gespeicherten Werte zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.raster/rasterband/datatype/
 ---
 ## RasterBand.DataType property
 
-Ruft den Typ der in jeder Zelle gespeicherten Werte ab.
+Ermittelt den Typ der in jeder Zelle gespeicherten Werte.
 
 ```csharp
 public BandTypes DataType { get; }
@@ -18,7 +18,7 @@ public BandTypes DataType { get; }
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* namensraum [Aspose.Gis.Raster](../../rasterband/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

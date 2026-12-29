@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.DashPattern
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleLine eigendom. Gibt ein Array von Abständen an das die Längen abwechselnder Bindestriche und Leerzeichen in gestrichelten Linien angibt.
+title: "SimpleLine.DashPattern"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleLine Eigenschaft. Gibt ein Array von Abständen an, das die Längen von abwechselnden Strichen und Lücken in gestrichelten Linien bestimmt"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.rendering.symbolizers/simpleline/dashpattern/
 ---
 ## SimpleLine.DashPattern property
 
-Gibt ein Array von Abständen an, das die Längen abwechselnder Bindestriche und Leerzeichen in gestrichelten Linien angibt.
+Gibt ein Array von Abständen an, das die Längen von abwechselnden Strichen und Lücken in gestrichelten Linien definiert.
 
 ```csharp
 public IEnumerable<Measurement> DashPattern { get; set; }
@@ -18,7 +18,7 @@ public IEnumerable<Measurement> DashPattern { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

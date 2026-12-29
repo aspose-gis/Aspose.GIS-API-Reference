@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.MTolerance
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbOptions eigendom. M Fangtoleranz.
+title: "FileGdbOptions.MTolerance"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbOptions property. M‑Einrasttoleranz."
 type: docs
-weight: 50
+weight: 80
 url: /de/net/aspose.gis.formats.filegdb/filegdboptions/mtolerance/
 ---
 ## FileGdbOptions.MTolerance property
 
-M Fangtoleranz.
+M‑Einrast‑Toleranz.
 
 ```csharp
 public double? MTolerance { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Dies ist eine Erstellungsoption und wirkt sich nicht auf das Lesen aus. Dieser Parameter steuert eine Fangtoleranz, die für erweiterte ArcGIS-Features verwendet wird. Er wirkt sich nicht auf das Verhalten von Aspose.GIS aus, kann aber von ArcGIS verwendet werden. Die Einheit des Parameters ist die Einheit des Raumbezugssystems. Wenn eingestellt auf`null` , der Standardwert wird verwendet. Der Standardwert ist 0,001.
+Dies ist eine Erstellungsoption und beeinflusst das Lesen und Bearbeiten nicht. Dieser Parameter steuert eine Einrasttoleranz, die für erweiterte ArcGIS‑Funktionen verwendet wird. Er hat keinen Einfluss auf das Verhalten von Aspose.GIS, kann aber von ArcGIS genutzt werden. Die Einheit des Parameters entspricht der Einheit des räumlichen Referenzsystems. Wenn er auf `null` gesetzt wird, wird der Standardwert verwendet. Der Standardwert ist 0,001.
 
 ### Siehe auch
 
 * class [FileGdbOptions](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Transform
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystemTransformation methode. Wandelt die Geometrie vom räumlichen Bezugssystem der Quelle in das räumliche Bezugssystem des Ziels um.
+title: "SpatialReferenceSystemTransformation.Transform"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystemTransformation‑Methode. Transformiert Geometrie vom Quell‑Räumlichen Referenzsystem zum Ziel‑Räumlichen Referenzsystem."
 type: docs
 weight: 40
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
 ---
 ## SpatialReferenceSystemTransformation.Transform method
 
-Wandelt die Geometrie vom räumlichen Bezugssystem der Quelle in das räumliche Bezugssystem des Ziels um.
+Transformiert Geometrien vom Quell‑Räumlichen Referenzsystem zum Ziel‑Räumlichen Referenzsystem.
 
 ```csharp
 public Geometry Transform(IGeometry geometry)
@@ -16,18 +16,18 @@ public Geometry Transform(IGeometry geometry)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| geometry | IGeometry | Geometrie zu transformieren. |
+| Geometrie | IGeometry | Zu transformierende Geometrie. |
 
 ### Rückgabewert
 
-Neue Geometrie im räumlichen Bezugssystem des Ziels.
+Neue Geometrie im Ziel‑Räumlichen Referenzsystem.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Geometrie ist`null` . |
-| ArgumentException | Geometrien[`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) ist nicht`null` und entspricht nicht [`Source`](../source/) |
+| ArgumentNullException | Geometrie ist `null`. |
+| ArgumentException | Geometrien [`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) ist nicht `null` und ist nicht äquivalent zu [`Source`](../source/) |
 | [TransformationException](../../transformationexception/) | Transformation fehlgeschlagen. |
 
 ### Siehe auch
@@ -35,7 +35,7 @@ Neue Geometrie im räumlichen Bezugssystem des Ziels.
 * class [Geometry](../../../aspose.gis.geometries/geometry/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SpatialReferenceSystemTransformation](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

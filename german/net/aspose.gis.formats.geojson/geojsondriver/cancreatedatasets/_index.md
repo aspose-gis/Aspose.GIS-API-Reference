@@ -1,27 +1,27 @@
 ---
-title: GeoJsonDriver.CanCreateDatasets
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeoJsonDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Datensätze erstellen kann.
+title: "GeoJsonDriver.CanCreateDatasets"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeoJsonDriver Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Datensätze erstellen kann"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.formats.geojson/geojsondriver/cancreatedatasets/
 ---
 ## GeoJsonDriver.CanCreateDatasets property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Datensätze erstellen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Datensätze erstellen kann.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Datensätze erstellen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Datensätze erstellen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [GeoJsonDriver](../)
-* namensraum [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

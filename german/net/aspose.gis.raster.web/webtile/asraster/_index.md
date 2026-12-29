@@ -1,7 +1,7 @@
 ---
-title: WebTile.AsRaster
-second_title: Aspose.GIS für .NET-API-Referenz
-description: WebTile methode. Stellt den Kachelinhalt als Rasterebene dar.
+title: "WebTile.AsRaster"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "WebTile-Methode. Präsentiert den Kachelinhalt als Rasterebene"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.raster.web/webtile/asraster/
@@ -22,7 +22,7 @@ Das Raster.
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [WebTile](../)
-* namensraum [Aspose.Gis.Raster.Web](../../webtile/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

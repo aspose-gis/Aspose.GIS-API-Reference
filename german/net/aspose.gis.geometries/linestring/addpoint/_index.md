@@ -1,7 +1,7 @@
 ---
-title: LineString.AddPoint
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineString methode. Fügt einen Punkt am Ende der Linie hinzu.
+title: "LineString.AddPoint"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineString-Methode. Fügt einen Punkt am Ende der Linie hinzu."
 type: docs
 weight: 110
 url: /de/net/aspose.gis.geometries/linestring/addpoint/
@@ -22,16 +22,16 @@ public void AddPoint(IPoint point)
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
-| ArgumentException | Das Argument ist leer (seine[`IsEmpty`](../../igeometry/isempty/) Ist`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dieser Geometrie und[`SpatialReferenceSystem`](../spatialreferencesystem/) Argument sind beide nicht`null` und sind nicht gleich. |
+| ArgumentNullException | Das Argument ist `null`. |
+| ArgumentException | Das Argument ist leer (sein [`IsEmpty`](../../igeometry/isempty/) ist `true`). |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dieser Geometrie und [`SpatialReferenceSystem`](../spatialreferencesystem/) des Arguments sind beide nicht `null` und sind nicht gleich. |
 
 ### Siehe auch
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -45,14 +45,14 @@ public void AddPoint(double x, double y)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | Double | Der Wert für die X-Koordinate. |
-| y | Double | Der Wert für die Y-Koordinate. |
+| x | Double | Der Wert für die X‑Koordinate. |
+| y | Double | Der Wert für die Y‑Koordinate. |
 
 ### Siehe auch
 
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -66,15 +66,15 @@ public void AddPoint(double x, double y, double z)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | Double | Der Wert für die X-Koordinate. |
-| y | Double | Der Wert für die Y-Koordinate. |
-| z | Double | Der Wert für die Z-Koordinate. |
+| x | Double | Der Wert für die X‑Koordinate. |
+| y | Double | Der Wert für die Y‑Koordinate. |
+| z | Double | Der Wert für die Z‑Koordinate. |
 
 ### Siehe auch
 
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -88,15 +88,15 @@ public void AddPoint(double x, double y, double z, double m)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | Double | Der Wert für die X-Koordinate. |
-| y | Double | Der Wert für die Y-Koordinate. |
-| z | Double | Der Wert für die Z-Koordinate. |
-| m | Double | Der Wert für die M-Koordinate. |
+| x | Double | Der Wert für die X‑Koordinate. |
+| y | Double | Der Wert für die Y‑Koordinate. |
+| z | Double | Der Wert für die Z‑Koordinate. |
+| m | Double | Der Wert für die M‑Koordinate. |
 
 ### Siehe auch
 
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Open
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Ebene zum Lesen öffnen.
+title: "VectorLayer.Open"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Öffnet die Ebene zum Lesen."
 type: docs
 weight: 20
 url: /de/net/aspose.gis/vectorlayer/open/
 ---
 ## Open(string, FileDriver) {#open_2}
 
-Ebene zum Lesen öffnen.
+Öffne die Ebene zum Lesen.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver)
@@ -16,34 +16,34 @@ public static VectorLayer Open(string path, FileDriver driver)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
+| Pfad | String | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
 
 ### Rückgabewert
 
-Eine schreibgeschützte Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Features aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-Ebene zum Lesen öffnen.
+Öffne die Ebene zum Lesen.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver)
@@ -51,35 +51,35 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
 
 ### Rückgabewert
 
-Eine schreibgeschützte Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Features aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_3}
 
-Ebene zum Lesen öffnen.
+Öffne die Ebene zum Lesen.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver, DriverOptions options)
@@ -87,36 +87,36 @@ public static VectorLayer Open(string path, FileDriver driver, DriverOptions opt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine schreibgeschützte Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Features aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-Ebene zum Lesen öffnen.
+Öffne die Ebene zum Lesen.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -124,22 +124,22 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptio
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| driver | FileDriver | Treiber zu verwenden. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Treiber | FileDriver | Zu verwendender Treiber. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine schreibgeschützte Schicht.
+Eine schreibgeschützte Ebene.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../gisexception/) | Fehler beim Lesen des Features aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
@@ -147,7 +147,7 @@ Eine schreibgeschützte Schicht.
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

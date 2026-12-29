@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Raster.Web
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Raster.WebNamespace bietet Klassen für die Arbeit mit Web Warping.
+title: "Aspose.Gis.Raster.Web"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Der Namespace Aspose.Gis.Raster.Web stellt Klassen für die Arbeit mit Web‑Warping bereit."
 type: docs
-weight: 260
+weight: 640
 url: /de/net/aspose.gis.raster.web/
 ---
-`Aspose.Gis.Raster.Web`Namespace bietet Klassen für die Arbeit mit Web Warping.
+`Aspose.Gis.Raster.Web` Namespace stellt Klassen zum Arbeiten mit Web-Warping bereit.
 
 ## Klassen
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [WebTile](./webtile/) | Abstraktes Webkachelmodell. |
-| [WebTiles](./webtiles/) | Bietet Zugriff auf Webkacheln. |
+| [WebTile](./webtile/) | Abstraktes Web‑Tile‑Modell. |
+| [WebTiles](./webtiles/) | Stellt Zugriff auf Web‑Tiles bereit. |
 
 

@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Combine
-second_title: Aspose.GIS für .NET-API-Referenz
-description: AbstractPath methode. Kombiniert diesAbstractPath mit angegebenen Pfadkomponenten.
+title: "AbstractPath.Combine"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "AbstractPath-Methode. Kombiniert dieses AbstractPath mit angegebenen Pfadkomponenten"
 type: docs
 weight: 50
 url: /de/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-Kombiniert dies[`AbstractPath`](../) mit angegebenen Pfadkomponenten.
+Kombiniert dieses [`AbstractPath`](../) mit angegebenen Pfadkomponenten.
 
 ```csharp
 public virtual AbstractPath Combine(string location)
@@ -16,20 +16,20 @@ public virtual AbstractPath Combine(string location)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| location | String | Eine daran anzuhängende Pfadkomponente[`AbstractPath`](../). |
+| location | String | Eine Pfadkomponente, die an dieses [`AbstractPath`](../) angehängt wird. |
 
 ### Rückgabewert
 
-Ein neues[`AbstractPath`](../) zeigt auf a[`Location`](../location/) das ist eine Kombination von Standorten davon[`AbstractPath`](../)und das Argument.
+Ein neues [`AbstractPath`](../), das auf eine [`Location`](../location/) zeigt, die eine Kombination der Orte dieses [`AbstractPath`](../) und des Arguments ist.
 
-### Bemerkungen
+## Bemerkungen
 
-Normalerweise sollte diese Methode nicht von einem Erben überschrieben werden. Die Standardimplementierung verkettet dies[`Location`](../location/) mit dem Argument und ruft die[`WithLocation`](../withlocation/) -Methode mit der verketteten Zeichenfolge als Argument. Das Kombinationsergebnis ist wie folgt definiert:  Wenn das Argument mit dem beginnt[`Separator`](../separator/), das Kombinationsergebnis ist gleich dem Argument; Ansonsten, wenn[`Location`](../location/) endet mit der[`Separator`](../separator/) , das Kombinationsergebnis gleich ist` +`; Andernfalls ist das Ergebnis gleich` + +`
+Normalerweise sollte diese Methode von einem Erben nicht überschrieben werden. Die Standardimplementierung verkettet diese [`Location`](../location/) mit dem Argument und ruft die [`WithLocation`](../withlocation/)‑Methode mit dem verketteten String als Argument auf. Das Ergebnis der Kombination wird wie folgt definiert: Wenn das Argument mit dem [`Separator`](../separator/) beginnt, ist das Kombinationsergebnis das Argument; andernfalls, wenn [`Location`](../location/) mit dem [`Separator`](../separator/) endet, ist das Kombinationsergebnis ` + `; andernfalls ist das Ergebnis ` + + `.
 
 ### Siehe auch
 
 * class [AbstractPath](../)
-* namensraum [Aspose.Gis](../../abstractpath/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

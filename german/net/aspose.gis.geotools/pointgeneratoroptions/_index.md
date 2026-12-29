@@ -1,24 +1,24 @@
 ---
-title: Class PointGeneratorOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.GeoTools.PointGeneratorOptions klas. Optionen aus Produzieren von Punkten auf Oberfläche oder Fläche.
+title: "Klasse PointGeneratorOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.GeoTools.PointGeneratorOptions Klasse. Optionen zum Erzeugen von Punkten auf einer Oberfläche oder Fläche"
 type: docs
-weight: 840
+weight: 2600
 url: /de/net/aspose.gis.geotools/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions class
 
-Optionen aus Produzieren von Punkten auf Oberfläche oder Fläche.
+Optionen zum Erzeugen von Punkten auf Oberflächen oder Flächen.
 
 ```csharp
 public class PointGeneratorOptions
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [PointGeneratorOptions](pointgeneratoroptions/)() | Default_Constructor |
+| [PointGeneratorOptions](pointgeneratoroptions/)() | Instanz mit Standardoptionen erstellen. |
 
 ## Eigenschaften
 
@@ -26,18 +26,18 @@ public class PointGeneratorOptions
 | --- | --- |
 | [Count](../../aspose.gis.geotools/pointgeneratoroptions/count/) { get; set; } | Anzahl der zu erstellenden Punkte. |
 | [Place](../../aspose.gis.geotools/pointgeneratoroptions/place/) { get; set; } | Platzierungsmodus in generierten Zellen. |
-| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | Eine Zahl, die verwendet wird, um den Startwert für eine Folge von Pseudozufallszahlen zu berechnen. |
+| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | Eine Zahl, die verwendet wird, um den Seed-Wert für eine Sequenz von Pseudozufallszahlen zu berechnen. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/pointgeneratoroptions/clone/)() | Objekte untereinander klonen. |
-| override [ToString](../../aspose.gis.geotools/pointgeneratoroptions/tostring/)() | Gibt eine Zeichenfolge zurück, die das aktuelle Objekt darstellt. |
+| [Clone](../../aspose.gis.geotools/pointgeneratoroptions/clone/)() | Objekt zueinander klonen. |
+| override [ToString](../../aspose.gis.geotools/pointgeneratoroptions/tostring/)() | Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

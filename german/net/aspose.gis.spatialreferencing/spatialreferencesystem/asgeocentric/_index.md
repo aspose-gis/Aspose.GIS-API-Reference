@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeocentric
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem eigendom. Gibt dieses SRS konvertiert zurückGeocentricSpatialReferenceSystem . verwendenType um herauszufinden ob eine Konvertierung möglich ist.
+title: "SpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem Eigenschaft. Gibt dieses SRS zurück, konvertiert zu GeocentricSpatialReferenceSystem. Verwenden Sie Type, um herauszufinden, ob die Konvertierung möglich ist."
 type: docs
 weight: 40
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/
 ---
 ## SpatialReferenceSystem.AsGeocentric property
 
-Gibt dieses SRS konvertiert zurück[`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/) . verwenden[`Type`](../type/) um herauszufinden, ob eine Konvertierung möglich ist.
+Gibt dieses SRS zurück, konvertiert zu [`GeocentricSpatialReferenceSystem`](../../geocentricspatialreferencesystem/). Verwenden Sie [`Type`](../type/), um herauszufinden, ob die Konvertierung möglich ist.
 
 ```csharp
 public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
@@ -24,7 +24,7 @@ public virtual GeocentricSpatialReferenceSystem AsGeocentric { get; }
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

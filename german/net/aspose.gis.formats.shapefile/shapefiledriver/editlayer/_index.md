@@ -1,14 +1,14 @@
 ---
-title: ShapefileDriver.EditLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ShapefileDriver methode. Öffnet eine Ebene zur Bearbeitung.
+title: "ShapefileDriver.EditLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ShapefileDriver-Methode. Öffnet eine Ebene zur Bearbeitung"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
 ---
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-Öffnet eine Ebene zur Bearbeitung.
+Öffnet eine Ebene zum Bearbeiten.
 
 ```csharp
 public override VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
@@ -16,21 +16,21 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für diesen Treiber. |
-| ArgumentNullException | Der Weg ist`null`. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Treiber. |
+| ArgumentNullException | Der Pfad ist `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fehler beim Lesen des Features aus der Datei. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
@@ -38,14 +38,14 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(string, ShapefileOptions) {#editlayer_3}
 
-Öffnet eine Ebene zur Bearbeitung.
+Öffnet eine Ebene zum Bearbeiten.
 
 ```csharp
 public VectorLayer EditLayer(string path, ShapefileOptions options = null)
@@ -53,26 +53,26 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | String | Pfad zur Datei. |
-| options | ShapefileOptions | Fahrerspezifische Optionen. |
+| Pfad | String | Pfad zur Datei. |
+| Optionen | ShapefileOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(AbstractPath, ShapefileOptions) {#editlayer_1}
 
-Öffnet eine Ebene zur Bearbeitung.
+Öffnet eine Ebene zum Bearbeiten.
 
 ```csharp
 public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
@@ -80,12 +80,12 @@ public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | ShapefileOptions | Fahrerspezifische Optionen. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | ShapefileOptions | Treiber-spezifische Optionen. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Siehe auch
 
@@ -93,7 +93,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* namensraum [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

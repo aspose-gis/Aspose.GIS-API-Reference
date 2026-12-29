@@ -1,31 +1,31 @@
 ---
-title: GmlOptions.SchemaLocation
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GmlOptions eigendom. Durch Leerzeichen getrennte Liste von URIPaaren. Der erste URI in jedem Paar ist ein URI des Namensraums der zweite URI ist ein Pfad zum XMLSchema des Namensraums. Wenn festgelegt aufnull GmlDriver wird versuchen schemaLocation aus dem Stammelement des Dokuments zu lesen. Standard istnull .
+title: "GmlOptions.SchemaLocation"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GmlOptions property. Space separated list of URI pairs. First URI in every pair is a URI of the namespace second URI is a Path to XML schema of the namespace. If set to null GmlDriver will try read schemaLocation from the root element of the document. Default is null"
 type: docs
 weight: 50
 url: /de/net/aspose.gis.formats.gml/gmloptions/schemalocation/
 ---
 ## GmlOptions.SchemaLocation property
 
-Durch Leerzeichen getrennte Liste von URI-Paaren. Der erste URI in jedem Paar ist ein URI des Namensraums, der zweite URI ist ein Pfad zum XML-Schema des Namensraums. Wenn festgelegt auf`null` ,[`GmlDriver`](../../gmldriver/) wird versuchen, schemaLocation aus dem Stammelement des Dokuments zu lesen. Standard ist`null` .
+Space separated list of URI pairs. First URI in every pair is a URI of the namespace, second URI is a Path to XML schema of the namespace. If set to `null`, [`GmlDriver`](../../gmldriver/) will try read schemaLocation from the root element of the document. Default is `null`.
 
 ```csharp
 public string SchemaLocation { get; set; }
 ```
 
-### Bemerkungen
+## Bemerkungen
 
-Aspose.GIS verwendet das XML-Schema der GML-Datei zum Erstellen[`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) Standardmäßig wird die Schemaposition aus dem Attribut schemaLocation extrahiert . Wenn ein solches Attribut nicht vorhanden ist oder auf einen ungültigen Speicherort verweist, kann Aspose.GIS die GML-Datei nicht lesen. Setzen Sie in diesem Fall diese Option, damit Aspose.GIS schema. laden kann.
+Aspose.GIS uses XML schema of GML file in order to create [`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/). By defualt, schema location is extracted from schemaLocation attribute. If there is no such attribute or it points to invalid location, Aspose.GIS will fail to read GML file. In this case - set this option, so Aspose.GIS can load schema.
 
-### Beispiele
+## Beispiele
 
 "http://site.com/namespace http://site.com/schema.xsd"
 
 ### Siehe auch
 
 * class [GmlOptions](../)
-* namensraum [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

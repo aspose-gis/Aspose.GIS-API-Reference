@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereGreater
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Wählt Features aus deren Attributwert größer als der angegebene Wert ist.
+title: "FeaturesSequence.WhereGreater"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Wählt Features aus, deren Attributwert größer als der angegebene Wert ist."
 type: docs
 weight: 80
 url: /de/net/aspose.gis/featuressequence/wheregreater/
 ---
 ## FeaturesSequence.WhereGreater&lt;T&gt; method
 
-Wählt Features aus, deren Attributwert größer als der angegebene Wert ist.
+Wählt Features mit Attributwert, der größer als der angegebene Wert ist, aus.
 
 ```csharp
 public virtual FeaturesSequence WhereGreater<T>(string attributeName, T value)
@@ -16,24 +16,24 @@ public virtual FeaturesSequence WhereGreater<T>(string attributeName, T value)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Typ des Werts, mit dem verglichen werden soll. |
+| T | Typ des zu vergleichenden Wertes. |
 | attributeName | Attribut, nach dem gefiltert werden soll. |
-| value | Vergleichswert. |
+| Wert | Wert, mit dem verglichen wird. |
 
 ### Rückgabewert
 
-Features mit einem Attributwert, der größer als der angegebene Wert ist.
+Features mit Attributwert, der größer als der angegebene Wert ist.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | In dieser Feature-Sequenz ist kein Attribut mit einem solchen Namen vorhanden. |
+| ArgumentException | Kein Attribut mit diesem Namen existiert in dieser Feature-Sequenz. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

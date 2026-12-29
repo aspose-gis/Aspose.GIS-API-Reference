@@ -1,14 +1,14 @@
 ---
-title: PolygonGeneratorOptions.ToString
-second_title: Aspose.GIS für .NET-API-Referenz
-description: PolygonGeneratorOptions methode. Gibt eine Zeichenfolge zurück die das aktuelle Objekt darstellt.
+title: "PolygonGeneratorOptions.ToString"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "PolygonGeneratorOptions Methode. Gibt einen String zurück, der das aktuelle Objekt darstellt"
 type: docs
 weight: 80
 url: /de/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
 ---
 ## PolygonGeneratorOptions.ToString method
 
-Gibt eine Zeichenfolge zurück, die das aktuelle Objekt darstellt.
+Gibt eine Zeichenkette zurück, die das aktuelle Objekt darstellt.
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### Rückgabewert
 
-Eine Zeichenfolge, die das aktuelle Objekt darstellt.
+Eine Zeichenkette, die das aktuelle Objekt darstellt.
 
 ### Siehe auch
 
 * class [PolygonGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

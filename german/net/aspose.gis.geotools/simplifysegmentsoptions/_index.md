@@ -1,41 +1,41 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions klas. Optionen fürSimplifySegments .
+title: "Klasse SimplifySegmentsOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.GeoTools.SimplifySegmentsOptions Klasse. Optionen für SimplifySegments"
 type: docs
-weight: 860
+weight: 2620
 url: /de/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-Optionen für[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+Optionen für [`SimplifySegments`](../geometryoperations/simplifysegments/).
 
 ```csharp
 public class SimplifySegmentsOptions
 ```
 
-## Konstrukteure
+## Konstruktoren
 
 | Name | Beschreibung |
 | --- | --- |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Erstellen Sie standardmäßig eine Instanz mit Initialisierungsfeldern. |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Kopie der Instanz erstellen`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Erstelle standardmäßig eine Instanz mit initialen Feldern. |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Kopie der Instanz `SimplifySegmentsOptions` erstellen. |
 
 ## Eigenschaften
 
 | Name | Beschreibung |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Parameter für die Prüfung ist Punkt in der Nähe des Liniensegments. Der Standardwert ist 0. |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Parameter zur Prüfung, ob ein Punkt in der Nähe eines Liniensegments liegt. Standardwert ist 0. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Kopie des Objekts erstellen. |
+| [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Erstelle eine Kopie des Objekts. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

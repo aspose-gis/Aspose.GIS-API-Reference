@@ -1,14 +1,14 @@
 ---
-title: Dataset.EditLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset methode. Öffnet die Ebene mit dem angegebenen Namen zur Bearbeitung.
+title: "Dataset.EditLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Methode. Öffnet die Ebene mit dem angegebenen Namen zum Bearbeiten"
 type: docs
 weight: 90
 url: /de/net/aspose.gis/dataset/editlayer/
 ---
 ## Dataset.EditLayer method
 
-Öffnet die Ebene mit dem angegebenen Namen zur Bearbeitung.
+Öffnet den Layer mit dem angegebenen Namen zum Bearbeiten.
 
 ```csharp
 public abstract VectorLayer EditLayer(string name, DriverOptions options = null, 
@@ -17,23 +17,23 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name der zu bearbeitenden Ebene. |
-| options | DriverOptions | Optionen öffnen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem für neue Geometrien. |
+| Name | String | Name der zu bearbeitenden Ebene. |
+| Optionen | DriverOptions | Optionen öffnen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem für neue Geometrien. |
 
 ### Rückgabewert
 
-Die zur Bearbeitung geöffnete Ebene.
+Die Ebene wurde zum Bearbeiten geöffnet.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Layer mit dem angegebenen Namen existiert nicht; Das Optionsobjekt hat einen falschen Typ für diesen Datensatz. |
-| ArgumentException | Das Optionsobjekt hat einen falschen Typ für dieses Dataset. |
-| ArgumentNullException | Der Name ist`null`. |
-| [GisException](../../gisexception/) | Fehler beim Lesen des Features aus dem Layer. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentException | Ebene mit angegebenem Namen existiert nicht; Options-Objekt hat einen falschen Typ für diesen Datensatz. |
+| ArgumentException | Options-Objekt hat einen falschen Typ für diesen Datensatz. |
+| ArgumentNullException | Der Name ist `null`. |
+| [GisException](../../gisexception/) | Fehler beim Lesen des Features aus der Ebene. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
@@ -41,7 +41,7 @@ Die zur Bearbeitung geöffnete Ebene.
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

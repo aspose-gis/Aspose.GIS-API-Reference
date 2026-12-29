@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.WarpOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: WarpOptions constructeur. Default_Constructor
+title: "WarpOptions.WarpOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "WarpOptions-Konstruktor. Der Standardkonstruktor"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.raster/warpoptions/warpoptions/
 ---
 ## WarpOptions constructor
 
-Default_Constructor
+Der Standardkonstruktor.
 
 ```csharp
 public WarpOptions()
@@ -17,7 +17,7 @@ public WarpOptions()
 ### Siehe auch
 
 * class [WarpOptions](../)
-* namensraum [Aspose.Gis.Raster](../../warpoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

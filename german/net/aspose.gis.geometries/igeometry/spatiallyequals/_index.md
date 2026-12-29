@@ -1,14 +1,14 @@
 ---
-title: IGeometry.SpatiallyEquals
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IGeometry methode. Bestimmt ob diese Geometrie räumlich gleich einer bestimmten Geometrie ist.
+title: "IGeometry.SpatiallyEquals"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IGeometry Methode. Bestimmt, ob diese Geometrie räumlich gleich einer angegebenen Geometrie ist"
 type: docs
 weight: 320
 url: /de/net/aspose.gis.geometries/igeometry/spatiallyequals/
 ---
 ## IGeometry.SpatiallyEquals method
 
-Bestimmt, ob diese Geometrie räumlich gleich einer bestimmten Geometrie ist.
+Bestimmt, ob diese Geometrie einer angegebenen Geometrie räumlich gleich ist.
 
 ```csharp
 public bool SpatiallyEquals(IGeometry other)
@@ -16,32 +16,34 @@ public bool SpatiallyEquals(IGeometry other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | IGeometry | Eine Geometrie. |
+| andere | IGeometry | Eine Geometrie. |
 
 ### Rückgabewert
 
-`true` wenn diese Geometrie der angegebenen Geometrie "räumlich gleich" ist.`false` andernfalls.
+`true`, wenn diese Geometrie "räumlich gleich" der angegebenen Geometrie ist. `false` sonst.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
-| ArgumentException | Eine der Geometrien ist ungültig, sodass der Vorgang nicht abgeschlossen werden kann. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) von Geometrien sind nicht gleichwertig. Sie können verwenden[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) um Geometrien in dasselbe räumliche Bezugssystem umzuwandeln. |
+| ArgumentNullException | Argument ist `null`. |
+| ArgumentException | Eine der Geometrien ist in einer Weise ungültig, dass der Vorgang nicht abgeschlossen werden kann. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) der Geometrien sind nicht äquivalent. Sie können [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) verwenden, um Geometrien in dasselbe räumliche Referenzsystem zu konvertieren. |
 
-### Bemerkungen
+## Bemerkungen
 
-Diese Methode testet die Gleichheit in Bezug auf die DE-9IM-Schnittpunktmatrix. Es hängt nicht von order der Komponenten (zB Reihenfolge der Innenringe im Polygon), Z- und M-Werten ab. Grundsätzlich testet es , dass zwei Geometrien denselben "Raum" einnehmen, wenn sie auf einen zweidimensionalen Raum projiziert werden. Diese Methode entspricht: Siehe OpenGIS Simple Features Specification für weitere Details zu DE-9IM.
+Diese Methode prüft die Gleichheit anhand der DE-9IM‑Schnittmatrix. Sie hängt nicht von der Reihenfolge der Komponenten ab (z. B. der Reihenfolge der Innenringe in einem Polygon), Z‑ und M‑Werten. Im Wesentlichen prüft sie, ob zwei Geometrien denselben "Raum" belegen, wenn sie auf einen zweidimensionalen Raum projiziert werden. Diese Methode ist äquivalent zu:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
+Siehe die OpenGIS Simple Features Specification für weitere Details zu DE-9IM.
+
 ### Siehe auch
 
 * interface [IGeometry](../)
-* namensraum [Aspose.Gis.Geometries](../../igeometry/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.Item
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IRasterValues eigendom. Ruft den Bandwert als a abdouble Typ.
+title: "IRasterValues.Item"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IRasterValues-Eigenschaft. Gibt den Bandwert als double-Typ zurück"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-Ruft den Bandwert als a ab`double` Typ.
+Gibt den Bandwert als `double`‑Typ zurück.
 
 ```csharp
 public double this[int bandIndex] { get; }
@@ -16,20 +16,20 @@ public double this[int bandIndex] { get; }
 
 | Parameter | Beschreibung |
 | --- | --- |
-| bandIndex | Der Index der Band. Die Nummerierung beginnt bei 0. |
+| bandIndex | Der Index des Bands. Die Nummerierung beginnt bei 0. |
 
 ### Rückgabewert
 
 Die konvertierten Werte.
 
-### Bemerkungen
+## Bemerkungen
 
-Wenn Bandtyp istRawBits zu verwenden erwägen[`AsRawBits`](../asrawbits/) Methode zur Vermeidung von Ausnahmen.
+Wenn der Bandtyp RawBits ist, sollten Sie die Methode [`AsRawBits`](../asrawbits/) verwenden, um Ausnahmen zu vermeiden.
 
 ### Siehe auch
 
 * interface [IRasterValues](../)
-* namensraum [Aspose.Gis.Raster](../../irastervalues/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

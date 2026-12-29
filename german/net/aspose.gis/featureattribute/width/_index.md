@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Width
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeatureAttribute eigendom. Ruft die maximal zulässige Breite der Zeichendarstellung des Attributs ab oder legt sie fest.
+title: "FeatureAttribute.Width"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeatureAttribute-Eigenschaft. Ruft die maximal zulässige Breite der Zeichenrepräsentation des Attributs ab oder legt sie fest"
 type: docs
-weight: 100
+weight: 110
 url: /de/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
 
-Ruft die maximal zulässige Breite der Zeichendarstellung des Attributs ab oder legt sie fest.
+Liest oder setzt die maximal zulässige Breite der Zeichenrepräsentation des Attributs.
 
 ```csharp
 public int? Width { get; set; }
@@ -23,7 +23,7 @@ public int? Width { get; set; }
 ### Siehe auch
 
 * class [FeatureAttribute](../)
-* namensraum [Aspose.Gis](../../featureattribute/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

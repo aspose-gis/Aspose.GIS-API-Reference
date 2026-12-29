@@ -1,14 +1,14 @@
 ---
-title: KmlDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: KmlDriver methode. Bestimmt ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+title: "KmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "KmlDriver Methode. Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
 ---
 ## KmlDriver.SupportsSpatialReferenceSystem method
 
-Bestimmt, ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Boolescher Wert, der angibt, ob das angegebene räumliche Bezugssystem vom Treiber unterstützt wird.
+Boolescher Wert, der angibt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
-### Bemerkungen
+## Bemerkungen
 
-Für KML ist WGS84 das einzige unterstützte Raumbezugssystem.
+Für KML ist das einzige unterstützte räumliche Referenzsystem WGS84.
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* namensraum [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

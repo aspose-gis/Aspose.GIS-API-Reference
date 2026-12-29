@@ -1,14 +1,14 @@
 ---
-title: GdalDriver.CreateLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GdalDriver methode. Erstellt einen Layer und öffnet ihn zum Hinzufügen neuer Features.
+title: "GdalDriver.CreateLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GdalDriver-Methode. Erstellt ein Layer und öffnet es zum Hinzufügen neuer Features"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.formats.gdal/gdaldriver/createlayer/
 ---
 ## GdalDriver.CreateLayer method
 
-Erstellt einen Layer und öffnet ihn zum Hinzufügen neuer Features.
+Erstellt eine Ebene und öffnet sie zum Hinzufügen neuer Features.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -17,20 +17,20 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| path | AbstractPath | Pfad zur Datei. |
-| options | DriverOptions | Fahrerspezifische Optionen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| Pfad | AbstractPath | Pfad zur Datei. |
+| Optionen | DriverOptions | Treiber-spezifische Optionen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Eine Instanz von [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Die Ebene ist bereits vorhanden. |
-| NotSupportedException | Das räumliche Bezugssystem wird vom Treiber nicht unterstützt. |
+| InvalidOperationException | Die Ebene existiert bereits. |
+| NotSupportedException | Räumliches Referenzsystem wird vom Treiber nicht unterstützt. |
 
 ### Siehe auch
 
@@ -39,7 +39,7 @@ Eine Instanz von[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GdalDriver](../)
-* namensraum [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

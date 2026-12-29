@@ -1,14 +1,14 @@
 ---
-title: Measurement.op_Division
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Measurement methode. Messung durch Faktor dividieren.
+title: "Measurement.op_Division"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Measurement-Methode. Teilt die Messung durch den Faktor"
 type: docs
 weight: 120
 url: /de/net/aspose.gis.rendering/measurement/op_division/
 ---
 ## Measurement Division operator
 
-Messung durch Faktor dividieren.
+Teile die Messung durch den Faktor.
 
 ```csharp
 public static Measurement operator /(Measurement measurement, double factor)
@@ -16,17 +16,17 @@ public static Measurement operator /(Measurement measurement, double factor)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| measurement | Measurement | Messung zu multiplizieren. |
-| factor | Double | Faktor zum Teilen. |
+| Messung | Messung | Messung zum Multiplizieren. |
+| Faktor | Double | Faktor zum Teilen. |
 
 ### Rückgabewert
 
-Eine Messung mit[`Value`](../value/) geteilt durch Faktor.
+Eine Messung mit [`Value`](../value/) geteilt durch den Faktor.
 
 ### Siehe auch
 
 * struct [Measurement](../)
-* namensraum [Aspose.Gis.Rendering](../../measurement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.GetEnumerator
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FeaturesSequence methode. Gibt einen Enumerator zurück der die Sammlung durchläuft.
+title: "FeaturesSequence.GetEnumerator"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FeaturesSequence-Methode. Gibt einen Enumerator zurück, der die Sammlung durchläuft."
 type: docs
 weight: 30
 url: /de/net/aspose.gis/featuressequence/getenumerator/
@@ -22,13 +22,13 @@ Ein Enumerator, der verwendet werden kann, um die Sammlung zu durchlaufen.
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | wird ausgelöst, wenn die Operation von der Schicht nicht unterstützt wird. |
+| InvalidOperationException | wird ausgelöst, wenn die Operation von der Ebene nicht unterstützt wird. |
 
 ### Siehe auch
 
 * class [Feature](../../feature/)
 * class [FeaturesSequence](../)
-* namensraum [Aspose.Gis](../../featuressequence/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ConversionOptions eigendom. Räumliches Bezugssystem das der Zielebene zugewiesen werden soll.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ConversionOptions-Eigenschaft. Räumliches Referenzsystem, das der Ziel‑Ebene zugewiesen wird."
 type: docs
 weight: 40
 url: /de/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 ---
 ## ConversionOptions.DestinationSpatialReferenceSystem property
 
-Räumliches Bezugssystem, das der Zielebene zugewiesen werden soll.
+Spatial Reference System, das der Zielschicht zugewiesen wird.
 
 ```csharp
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* namensraum [Aspose.Gis](../../conversionoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

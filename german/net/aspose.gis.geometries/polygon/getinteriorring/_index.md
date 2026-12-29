@@ -1,14 +1,14 @@
 ---
-title: Polygon.GetInteriorRing
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Polygon methode. Ruft den inneren Ring anhand seines Index ab.
+title: "Polygon.GetInteriorRing"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Polygon-Methode. Gibt den Innenring anhand seines Index zurück."
 type: docs
 weight: 130
 url: /de/net/aspose.gis.geometries/polygon/getinteriorring/
 ---
 ## Polygon.GetInteriorRing method
 
-Ruft den inneren Ring anhand seines Index ab.
+Gibt den inneren Ring nach seinem Index zurück.
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
@@ -16,7 +16,7 @@ public ILinearRing GetInteriorRing(int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| index | Int32 | Der Index. |
+| Index | Int32 | Der Index. |
 
 ### Rückgabewert
 
@@ -26,13 +26,13 @@ Der Innenring.
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentOutOfRangeException | Der Index liegt außerhalb des zulässigen Bereichs. |
+| ArgumentOutOfRangeException | Der Index liegt außerhalb des gültigen Bereichs. |
 
 ### Siehe auch
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* namensraum [Aspose.Gis.Geometries](../../polygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

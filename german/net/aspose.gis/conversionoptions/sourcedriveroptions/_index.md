@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.SourceDriverOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ConversionOptions eigendom. Treiberspezifische Optionen für die Quellschicht.
+title: "ConversionOptions.SourceDriverOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ConversionOptions-Eigenschaft. Treiberspezifische Optionen für die Quell‑Ebene."
 type: docs
 weight: 50
 url: /de/net/aspose.gis/conversionoptions/sourcedriveroptions/
 ---
 ## ConversionOptions.SourceDriverOptions property
 
-Treiberspezifische Optionen für die Quellschicht.
+Treiber-spezifische Optionen für die Quellschicht.
 
 ```csharp
 public DriverOptions SourceDriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions SourceDriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* namensraum [Aspose.Gis](../../conversionoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

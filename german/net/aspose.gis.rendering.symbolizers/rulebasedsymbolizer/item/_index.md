@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.Item
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RuleBasedSymbolizer eigendom. Ruft die Regel am angegebenen Index ab.
+title: "RuleBasedSymbolizer.Item"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RuleBasedSymbolizer-Eigenschaft. Gibt die Regel am angegebenen Index zurück."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/
 ---
 ## RuleBasedSymbolizer indexer
 
-Ruft die Regel am angegebenen Index ab.
+Gibt die Regel am angegebenen Index zurück.
 
 ```csharp
 public Rule this[int index] { get; }
@@ -16,7 +16,7 @@ public Rule this[int index] { get; }
 
 | Parameter | Beschreibung |
 | --- | --- |
-| index | Der nullbasierte Index der abzurufenden Regel. |
+| Index | Der nullbasierte Index der abzurufenden Regel. |
 
 ### Rückgabewert
 
@@ -26,7 +26,7 @@ Die Regel am angegebenen Index.
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

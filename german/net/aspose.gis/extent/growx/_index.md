@@ -1,14 +1,14 @@
 ---
-title: Extent.GrowX
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Extent methode. Vergrößert diese Ausdehnung entlang der XAchse sodass sie den angegebenen Wert enthält.
+title: "Extent.GrowX"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Extent-Methode. Vergrößert diesen Extent entlang der X-Achse, sodass er den angegebenen Wert einschließt."
 type: docs
 weight: 170
 url: /de/net/aspose.gis/extent/growx/
 ---
 ## Extent.GrowX method
 
-Vergrößert diese Ausdehnung entlang der X-Achse, sodass sie den angegebenen Wert enthält.
+Erweitert diesen Ausdehnungsbereich entlang der X-Achse, sodass er den angegebenen Wert einschließt.
 
 ```csharp
 public void GrowX(double value)
@@ -16,12 +16,12 @@ public void GrowX(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | Double | Einzubeziehender Wert. |
+| Wert | Double | Einzuschließender Wert. |
 
 ### Siehe auch
 
 * class [Extent](../)
-* namensraum [Aspose.Gis](../../extent/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

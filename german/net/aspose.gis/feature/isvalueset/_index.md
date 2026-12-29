@@ -1,14 +1,14 @@
 ---
-title: Feature.IsValueSet
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Feature methode. Überprüft ob der Attributwert in dieser Funktion festgelegt ist.
+title: "Feature.IsValueSet"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Feature-Methode. Prüft, ob der Attributwert in diesem Feature gesetzt ist."
 type: docs
 weight: 90
 url: /de/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-Überprüft, ob der Attributwert in dieser Funktion festgelegt ist.
+Prüft, ob der Attributwert in diesem Feature gesetzt ist.
 
 ```csharp
 public bool IsValueSet(string attributeName)
@@ -20,20 +20,20 @@ public bool IsValueSet(string attributeName)
 
 ### Rückgabewert
 
-`true`wenn der Wert für das angegebene Attribut gesetzt ist; ansonsten,`false` .
+`true`, wenn der Wert für das angegebene Attribut gesetzt ist; andernfalls `false`.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
 | InvalidOperationException | Das Attribut ist nicht gesperrt. |
-| ArgumentException | Das Attribut mit diesem Namen ist in dieser Ebene nicht vorhanden. |
-| ArgumentNullException | Der Attributname ist`null`. |
+| ArgumentException | Das Attribut mit diesem Namen existiert in dieser Ebene nicht. |
+| ArgumentNullException | Der Attributname ist `null`. |
 
 ### Siehe auch
 
 * class [Feature](../)
-* namensraum [Aspose.Gis](../../feature/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

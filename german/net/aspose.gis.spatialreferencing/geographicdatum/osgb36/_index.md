@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.Osgb36
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicDatum eigendom. OSGB Datum 1936.
+title: "GeographicDatum.Osgb36"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicDatum Eigenschaft. OSGB‑1936‑Datum"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.spatialreferencing/geographicdatum/osgb36/
 ---
 ## GeographicDatum.Osgb36 property
 
-OSGB Datum 1936.
+OSGB 1936 Datum.
 
 ```csharp
 public static GeographicDatum Osgb36 { get; }
@@ -17,7 +17,7 @@ public static GeographicDatum Osgb36 { get; }
 ### Siehe auch
 
 * class [GeographicDatum](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

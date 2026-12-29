@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeographicSpatialReferenceSystemParameters eigendom. Reihenfolge der Achsen. Standardmäßig aufLongitudeLatitude .
+title: "GeographicSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeographicSpatialReferenceSystemParameters-Eigenschaft. Reihenfolge der Achsen. Standard ist LongitudeLatitude."
 type: docs
 weight: 30
 url: /de/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/axisesorder/
 ---
 ## GeographicSpatialReferenceSystemParameters.AxisesOrder property
 
-Reihenfolge der Achsen. Standardmäßig aufLongitudeLatitude .
+Reihenfolge der Achsen. Standard ist LongitudeLatitude.
 
 ```csharp
 public GeographicAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public GeographicAxisesOrder AxisesOrder { get; set; }
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | Wird in den Setter geworfen, wenn das Argument kein gültiges Enumerationsmitglied ist. |
+| ArgumentException | Wird im Setter ausgelöst, wenn das Argument kein gültiges Enum-Mitglied ist. |
 
 ### Siehe auch
 
 * enum [GeographicAxisesOrder](../../geographicaxisesorder/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

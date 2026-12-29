@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS für .NET-API-Referenz
-description: CompoundSpatialReferenceSystem eigendom. Geben Sie das geografische Datum dieses SRS zurück. Wenn beidesHead UndTail Geographisches Datum haben  Geographisches Datum des Kopfes zurückgeben.
+title: "CompoundSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "CompoundSpatialReferenceSystem property. Gibt das geographische Datum dieses SRS zurück. Wenn sowohl Head als auch Tail ein geographisches Datum haben, wird das geographische Datum von Head zurückgegeben."
 type: docs
 weight: 50
 url: /de/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/geographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.GeographicDatum property
 
-Geben Sie das geografische Datum dieses SRS zurück. Wenn beides[`Head`](../head/) Und[`Tail`](../tail/) Geographisches Datum haben - Geographisches Datum des Kopfes zurückgeben.
+Gibt das geographische Datum dieses SRS zurück. Wenn sowohl [`Head`](../head/) als auch [`Tail`](../tail/) ein geographisches Datum besitzen – wird das geographische Datum von Head zurückgegeben.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [CompoundSpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

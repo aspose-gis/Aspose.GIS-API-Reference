@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.DashOffset
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SimpleLine eigendom. Gibt den Abstand vom Anfang einer Linie zum Anfang eines Strichmusters an.
+title: "SimpleLine.DashOffset"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SimpleLine Eigenschaft. Gibt den Abstand vom Beginn einer Linie bis zum Anfang eines Strichmusters an"
 type: docs
 weight: 40
 url: /de/net/aspose.gis.rendering.symbolizers/simpleline/dashoffset/
 ---
 ## SimpleLine.DashOffset property
 
-Gibt den Abstand vom Anfang einer Linie zum Anfang eines Strichmusters an.
+Gibt den Abstand vom Anfang einer Linie bis zum Beginn eines Strichmusters an.
 
 ```csharp
 public Measurement DashOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement DashOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* namensraum [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

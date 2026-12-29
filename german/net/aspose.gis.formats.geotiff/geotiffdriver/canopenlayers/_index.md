@@ -1,27 +1,27 @@
 ---
-title: GeoTiffDriver.CanOpenLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeoTiffDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Rasterebenen öffnen kann.
+title: "GeoTiffDriver.CanOpenLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeoTiffDriver-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Rasterebenen öffnen kann"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/
 ---
 ## GeoTiffDriver.CanOpenLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Rasterebenen öffnen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Rasterebenen öffnen kann.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Rasterebenen öffnen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Rasterebenen öffnen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [GeoTiffDriver](../)
-* namensraum [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

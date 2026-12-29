@@ -1,14 +1,14 @@
 ---
-title: LineString.Count
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineString eigendom. Ruft die Anzahl der Punkte in der abLineString .
+title: "LineString.Count"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineString-Eigenschaft. Gibt die Anzahl der Punkte im LineString zurück."
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geometries/linestring/count/
 ---
 ## LineString.Count property
 
-Ruft die Anzahl der Punkte in der ab[`LineString`](../) .
+Gibt die Anzahl der Punkte im [`LineString`](../) zurück.
 
 ```csharp
 public int Count { get; }
@@ -17,7 +17,7 @@ public int Count { get; }
 ### Siehe auch
 
 * class [LineString](../)
-* namensraum [Aspose.Gis.Geometries](../../linestring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

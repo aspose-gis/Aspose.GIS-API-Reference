@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.Labeling
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorMapLayer eigendom. Gibt WarpOptionen der Kartenebene an.
+title: "VectorMapLayer.Labeling"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorMapLayer-Eigenschaft. Gibt die Verzerrungsoptionen der Kartenebene an"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering/vectormaplayer/labeling/
 ---
 ## VectorMapLayer.Labeling property
 
-Gibt Warp-Optionen der Kartenebene an.
+Gibt die Warp-Optionen der Kartenebene an.
 
 ```csharp
 public Labeling Labeling { get; set; }
@@ -18,7 +18,7 @@ public Labeling Labeling { get; set; }
 
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* namensraum [Aspose.Gis.Rendering](../../vectormaplayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

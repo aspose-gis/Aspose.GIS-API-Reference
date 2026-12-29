@@ -1,14 +1,14 @@
 ---
-title: Class Feature
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Feature klas. Ein geografisches Merkmal das aus einer Geometrie und benutzerdefinierten Attributen besteht.
+title: "Klasse Feature"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Feature Klasse. Ein geografisches Feature, das aus einer Geometrie und benutzerdefinierten Attributen besteht."
 type: docs
-weight: 130
+weight: 1620
 url: /de/net/aspose.gis/feature/
 ---
 ## Feature class
 
-Ein geografisches Merkmal, das aus einer Geometrie und benutzerdefinierten Attributen besteht.
+Ein geografisches Feature, das aus einer Geometrie und benutzerdefinierten Attributen besteht.
 
 ```csharp
 public class Feature
@@ -18,31 +18,31 @@ public class Feature
 
 | Name | Beschreibung |
 | --- | --- |
-| [Geometry](../../aspose.gis/feature/geometry/) { get; set; } | Ruft die Geometrie des Features ab oder legt sie fest. Kann nicht sein`null` , verwenden[`Null`](../../aspose.gis.geometries/geometry/null/) um fehlende Geometrie anzuzeigen. |
+| [Geometry](../../aspose.gis/feature/geometry/) { get; set; } | Liest oder setzt die Geometrie des Features. Darf nicht `null` sein, verwenden Sie [`Null`](../../aspose.gis.geometries/geometry/null/), um fehlende Geometrie anzuzeigen. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| [CopyValues](../../aspose.gis/feature/copyvalues/)(Feature) | Kopiert Werte von Attributen aus einem anderen Feature. |
-| [GetValue](../../aspose.gis/feature/getvalue/#getvalue)(string) | Ruft den Wert eines Attributs ab. |
-| [GetValue&lt;T&gt;](../../aspose.gis/feature/getvalue/#getvalue_1)(string) | Ruft den Wert eines Attributs ab. |
-| [GetValueOrDefault](../../aspose.gis/feature/getvalueordefault/#getvalueordefault)(string, object) | Ruft den Wert eines Attributs ab, oder[`DefaultValue`](../featureattribute/defaultvalue/) wenn der Wert nicht gesetzt ist oder`Null` . |
-| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_1)(string) | Ruft den Wert eines Attributs ab, oder[`DefaultValue`](../featureattribute/defaultvalue/) wenn der Wert nicht gesetzt ist oder`Null` . |
-| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_2)(string, object) | Ruft den Wert eines Attributs ab, oder[`DefaultValue`](../featureattribute/defaultvalue/) wenn der Wert nicht gesetzt ist oder`Null` . |
-| [GetValues](../../aspose.gis/feature/getvalues/)(object[], object) | Gibt die Werte für alle Attribute in einem Array zurück. |
-| [GetValuesDump](../../aspose.gis/feature/getvaluesdump/)(object) | Gibt die Werte für alle Attribute in einem Array zurück. Ziehen Sie die Verwendung in Betracht[`GetValues`](./getvalues/) Methode, um zusätzliche Speicherzuweisung zu vermeiden. |
-| [GetValuesList&lt;T&gt;](../../aspose.gis/feature/getvalueslist/)(string, string) | Ruft die Werte einer Attributsequenz als Liste ab. |
-| [IsValueNull](../../aspose.gis/feature/isvaluenull/)(string) | Bestimmt, ob das angegebene Attribut explizit auf gesetzt wurde`Null` wert. |
-| [IsValueSet](../../aspose.gis/feature/isvalueset/)(string) | Überprüft, ob der Attributwert in dieser Funktion festgelegt ist. |
-| [SetValue&lt;T&gt;](../../aspose.gis/feature/setvalue/)(string, T) | Legt einen neuen Wert eines Attributs fest. |
-| [SetValueNull](../../aspose.gis/feature/setvaluenull/)(string) | Setzt den Wert des Attributs auf`Null` . |
-| [SetValues](../../aspose.gis/feature/setvalues/)(object[]) | Legt neue Werte für alle Attribute fest. Ziehen Sie auch die Verwendung in Betracht[`CopyValues`](./copyvalues/) Methode zum Optimieren von Einstellungswerten in einem Aufruf. |
-| [UnsetValue](../../aspose.gis/feature/unsetvalue/)(string) | Entfernt den Attributwert von dieser Funktion. |
+| [CopyValues](../../aspose.gis/feature/copyvalues/)(Feature) | Kopiert Attributwerte von einem anderen Feature. |
+| [GetValue](../../aspose.gis/feature/getvalue/#getvalue)(string) | Liest den Wert eines Attributs. |
+| [GetValue&lt;T&gt;](../../aspose.gis/feature/getvalue/#getvalue_1)(string) | Liest den Wert eines Attributs. |
+| [GetValueOrDefault](../../aspose.gis/feature/getvalueordefault/#getvalueordefault)(string, object) | Liest den Wert eines Attributs oder [`DefaultValue`](../featureattribute/defaultvalue/), wenn der Wert nicht gesetzt oder `null` ist. |
+| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_1)(string) | Liest den Wert eines Attributs oder [`DefaultValue`](../featureattribute/defaultvalue/), wenn der Wert nicht gesetzt oder `null` ist. |
+| [GetValueOrDefault&lt;T&gt;](../../aspose.gis/feature/getvalueordefault/#getvalueordefault_2)(string, object) | Liest den Wert eines Attributs oder [`DefaultValue`](../featureattribute/defaultvalue/), wenn der Wert nicht gesetzt oder `null` ist. |
+| [GetValues](../../aspose.gis/feature/getvalues/)(object[], object) | Gibt die Werte aller Attribute in einem Array zurück. |
+| [GetValuesDump](../../aspose.gis/feature/getvaluesdump/)(object) | Gibt die Werte aller Attribute in einem Array zurück. Erwägen Sie die Verwendung der Methode [`GetValues`](./getvalues/), um zusätzliche Speicherzuweisungen zu vermeiden. |
+| [GetValuesList&lt;T&gt;](../../aspose.gis/feature/getvalueslist/)(string, string, int) | Liest die Werte einer Attributsequenz als Liste. |
+| [IsValueNull](../../aspose.gis/feature/isvaluenull/)(string) | Bestimmt, ob das angegebene Attribut explizit auf den Wert `null` gesetzt wurde. |
+| [IsValueSet](../../aspose.gis/feature/isvalueset/)(string) | Prüft, ob der Attributwert in diesem Feature gesetzt ist. |
+| [SetValue&lt;T&gt;](../../aspose.gis/feature/setvalue/)(string, T) | Setzt einen neuen Wert für ein Attribut. |
+| [SetValueNull](../../aspose.gis/feature/setvaluenull/)(string) | Setzt den Wert des Attributs auf `null`. |
+| [SetValues](../../aspose.gis/feature/setvalues/)(object[]) | Setzt neue Werte für alle Attribute. Erwägen Sie außerdem die Verwendung der Methode [`CopyValues`](./copyvalues/), um das Setzen von Werten in einem Aufruf zu vereinfachen. |
+| [UnsetValue](../../aspose.gis/feature/unsetvalue/)(string) | Entfernt den Attributwert aus diesem Feature. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: Aspose.GIS für .NET-API-Referenz
-description: SpatialReferenceSystem methode. Lokalen SRS erstellen.
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "SpatialReferenceSystem‑Methode. Erstellt ein lokales Spatial Reference System"
 type: docs
 weight: 370
 url: /de/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-Lokalen SRS erstellen.
+Erstellt ein lokales Spatial Reference System.
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
@@ -17,22 +17,23 @@ public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum da
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name des SRS. |
-| datum | LocalDatum | In SRS zu verwendendes Datum. |
-| unit | Unit | Einheit zur Verwendung in SRS. |
-| axises | ICollection`1 | In SRS zu verwendende Achsen. Darf nicht leer sein |
-| identifier | Identifier | Kennung, die an SRS angehängt wird. Durch das Anhängen einer Kennung werden andere SRS-Parameter nicht geändert. Es liegt an Ihnen, die Konsistenz von Kennung und SRS-Parametern sicherzustellen. |
+| Name | String | Name des Spatial Reference Systems. |
+| Datum | LocalDatum | Datum, das im SRS verwendet wird. |
+| Einheit | Einheit | Einheit, die im SRS verwendet wird. |
+| Achsen | ICollection`1 | Achsen, die im SRS verwendet werden. Müssen nicht leer sein. |
+| Bezeichner | Bezeichner | Bezeichner, der dem SRS angehängt wird. Das Anhängen eines Bezeichners ändert keine anderen SRS‑Parameter. Es liegt an Ihnen, die Konsistenz von Bezeichner und SRS‑Parametern sicherzustellen. |
 
 ### Rückgabewert
 
-Neues lokales SRS.
+Neues lokales räumliches Referenzsystem.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
+| InvalidOperationException | Es muss mindestens eine Achse geben. |
 | InvalidOperationException | *axises* ist leer. |
-| ArgumentNullException | Irgendein Argument, außer*identifier* ist Null. |
+| ArgumentNullException | Ein beliebiges Argument, außer *identifier*, ist null. |
 
 ### Siehe auch
 
@@ -42,7 +43,7 @@ Neues lokales SRS.
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

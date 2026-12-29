@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.RemoveAt
-second_title: Aspose.GIS für .NET-API-Referenz
-description: VectorLayer methode. Entfernen Sie dieFeature am angegebenen Index.
+title: "VectorLayer.RemoveAt"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "VectorLayer-Methode. Entfernt das Feature am angegebenen Index."
 type: docs
-weight: 160
+weight: 180
 url: /de/net/aspose.gis/vectorlayer/removeat/
 ---
 ## VectorLayer.RemoveAt method
 
-Entfernen Sie die[`Feature`](../../feature/) am angegebenen Index.
+Entferne das [`Feature`](../../feature/) am angegebenen Index.
 
 ```csharp
 public virtual void RemoveAt(int index)
@@ -16,20 +16,20 @@ public virtual void RemoveAt(int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| index | Int32 | Der Index des Features. |
+| Index | Int32 | Der Index des Features. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | wird ausgelöst, wenn die Ebene nicht bearbeitet werden kann. |
-| ArgumentOutOfRangeException | Der Index liegt außerhalb des gültigen Bereichs. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| InvalidOperationException | wird ausgelöst, wenn die Ebene nicht editierbar ist. |
+| ArgumentOutOfRangeException | Index liegt außerhalb des gültigen Bereichs. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [VectorLayer](../)
-* namensraum [Aspose.Gis](../../vectorlayer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

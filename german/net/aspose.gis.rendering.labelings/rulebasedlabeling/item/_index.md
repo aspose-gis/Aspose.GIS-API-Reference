@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.Item
-second_title: Aspose.GIS für .NET-API-Referenz
-description: RuleBasedLabeling eigendom. Ruft die Regel am angegebenen Index ab.
+title: "RuleBasedLabeling.Item"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "RuleBasedLabeling Eigenschaft. Gibt die Regel am angegebenen Index zurück"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.rendering.labelings/rulebasedlabeling/item/
 ---
 ## RuleBasedLabeling indexer
 
-Ruft die Regel am angegebenen Index ab.
+Gibt die Regel am angegebenen Index zurück.
 
 ```csharp
 public LabelingRule this[int index] { get; }
@@ -16,7 +16,7 @@ public LabelingRule this[int index] { get; }
 
 | Parameter | Beschreibung |
 | --- | --- |
-| index | Der nullbasierte Index der abzurufenden Regel. |
+| Index | Der nullbasierte Index der abzurufenden Regel. |
 
 ### Rückgabewert
 
@@ -26,7 +26,7 @@ Die Regel am angegebenen Index.
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: AbstractPath.Delete
-second_title: Aspose.GIS für .NET-API-Referenz
-description: AbstractPath methode. Löscht eine Datei auf die dieser Pfad zeigt.
+title: "AbstractPath.Delete"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "AbstractPath-Methode. Löscht eine Datei, auf die dieser Pfad zeigt."
 type: docs
 weight: 60
 url: /de/net/aspose.gis/abstractpath/delete/
@@ -18,16 +18,16 @@ public abstract void Delete()
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| InvalidOperationException | Das Argument zeigt auf ein Verzeichnis statt auf eine Datei. |
+| InvalidOperationException | Das Argument verweist auf ein Verzeichnis anstelle einer Datei. |
 
-### Bemerkungen
+## Bemerkungen
 
 Es wird keine Ausnahme ausgelöst, wenn die Datei nicht existiert.
 
 ### Siehe auch
 
 * class [AbstractPath](../)
-* namensraum [Aspose.Gis](../../abstractpath/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: EsriJsonDriver.CanOpenLayers
-second_title: Aspose.GIS für .NET-API-Referenz
-description: EsriJsonDriver eigendom. Ruft einen Wert ab der angibt ob dieser Treiber Vektorebenen öffnen kann.
+title: "EsriJsonDriver.CanOpenLayers"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "EsriJsonDriver-Eigenschaft. Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorlayer öffnen kann"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.formats.esrijson/esrijsondriver/canopenlayers/
 ---
 ## EsriJsonDriver.CanOpenLayers property
 
-Ruft einen Wert ab, der angibt, ob dieser Treiber Vektorebenen öffnen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Treiber Vektorebenen öffnen kann.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` , wenn dieser Treiber Vektorebenen öffnen kann; ansonsten,`false` .
+`true`, wenn dieser Treiber Vektorlayer öffnen kann; andernfalls `false`.
 
 ### Siehe auch
 
 * class [EsriJsonDriver](../)
-* namensraum [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum CapStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.Rendering.CapStyle opsomming. Gibt an wie Linien an ihren Enden gerendert werden.
+title: "Enum CapStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.Rendering.CapStyle Enum. Gibt an, wie Linien an ihren Enden gerendert werden."
 type: docs
-weight: 1490
+weight: 3940
 url: /de/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
@@ -20,11 +20,11 @@ public enum CapStyle
 | --- | --- | --- |
 | Butt | `0` | Scharfe quadratische Kante. |
 | Round | `1` | Abgerundete Kante. |
-| Square | `2` | Leicht verlängerter rechteckiger Rand. |
+| Square | `2` | Leicht verlängerte quadratische Kante. |
 
 ### Siehe auch
 
-* namensraum [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

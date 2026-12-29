@@ -1,14 +1,14 @@
 ---
-title: Axis.IsUpDownAxis
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Axis eigendom. Erkennt ob die Richtung der Achse Oben oder Unten ist.
+title: "Axis.IsUpDownAxis"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Axis-Eigenschaft. Erkennt, ob die Richtung der Achse Aufwärts oder Abwärts ist"
 type: docs
 weight: 60
 url: /de/net/aspose.gis.spatialreferencing/axis/isupdownaxis/
 ---
 ## Axis.IsUpDownAxis property
 
-Erkennt, ob die Richtung der Achse Oben oder Unten ist.
+Erkennt, ob die Richtung der Achse Aufwärts oder Abwärts ist.
 
 ```csharp
 public bool IsUpDownAxis { get; }
@@ -17,7 +17,7 @@ public bool IsUpDownAxis { get; }
 ### Siehe auch
 
 * class [Axis](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../axis/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

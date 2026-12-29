@@ -1,9 +1,9 @@
 ---
-title: Drivers.XyzTiles
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Drivers eigendom. Ein Treiber für die gekachelte Webkarte wie OpenStreetMaps Google Maps usw.
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Drivers-Eigenschaft. Ein Treiber für kachelbasierte Webkarten wie OpenStreetMaps, Google Maps usw."
 type: docs
-weight: 190
+weight: 260
 url: /de/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
@@ -18,7 +18,7 @@ public static XyzTilesDriver XyzTiles { get; }
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* namensraum [Aspose.Gis](../../drivers/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

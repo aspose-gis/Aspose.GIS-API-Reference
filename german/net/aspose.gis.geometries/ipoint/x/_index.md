@@ -1,14 +1,14 @@
 ---
-title: IPoint.X
-second_title: Aspose.GIS für .NET-API-Referenz
-description: IPoint eigendom. Ruft die xKoordinate ab.
+title: "IPoint.X"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "IPoint-Eigenschaft. Gibt die x-Koordinate zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geometries/ipoint/x/
 ---
 ## IPoint.X property
 
-Ruft die x-Koordinate ab.
+Liefert die x-Koordinate.
 
 ```csharp
 public double X { get; }
@@ -17,7 +17,7 @@ public double X { get; }
 ### Siehe auch
 
 * interface [IPoint](../)
-* namensraum [Aspose.Gis.Geometries](../../ipoint/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

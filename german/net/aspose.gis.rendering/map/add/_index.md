@@ -1,14 +1,14 @@
 ---
-title: Map.Add
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Map methode. Erstellt einVectorMapLayer mit dem Standardsymbolisierer und fügt ihn der Karte hinzu. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+title: "Map.Add"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Map-Methode. Erstellt ein VectorMapLayer mit Standard‑Symbolizer und fügt es der Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert."
 type: docs
 weight: 110
 url: /de/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-Erstellt ein[`VectorMapLayer`](../../vectormaplayer/) mit dem Standardsymbolisierer und fügt ihn der Karte hinzu. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Erstellt ein [`VectorMapLayer`](../../vectormaplayer/) mit Standard‑Symbolizer und fügt es der Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
@@ -16,27 +16,27 @@ public void Add(VectorLayer layer, bool keepOpen = false)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| layer | VectorLayer | Eine Vektorebene zur Darstellung[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` um die Vektorebene nach dem geöffnet zu lassen[`Map`](../) Objekt wird entsorgt; `false` um die Schicht zu entsorgen. |
+| layer | VectorLayer | Ein Vektorlayer, der durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
+| keepOpen | Boolean | `true`, um den Vektorlayer nach der Entsorgung des [`Map`](../)-Objekts offen zu lassen; `false`, um den Layer zu entsorgen. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Schicht ist`null`. |
+| ArgumentNullException | Ebene ist `null`. |
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-Erstellt und fügt a hinzu[`VectorMapLayer`](../../vectormaplayer/) zur Karte. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Erstellt und fügt ein [`VectorMapLayer`](../../vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
@@ -44,29 +44,29 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| layer | VectorLayer | Eine Vektorebene zur Darstellung[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. Wenn`null`, wird der Standardsymbolisierer verwendet. |
-| keepOpen | Boolean | `true` um die Vektorebene nach dem geöffnet zu lassen[`Map`](../) Objekt wird entsorgt; `false` um die Schicht zu entsorgen. |
+| layer | VectorLayer | Ein Vektorlayer, der durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
+| keepOpen | Boolean | `true`, um den Vektorlayer nach der Entsorgung des [`Map`](../)-Objekts offen zu lassen; `false`, um den Layer zu entsorgen. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Schicht ist`null`. |
+| ArgumentNullException | Ebene ist `null`. |
 
 ### Siehe auch
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-Erstellt und fügt a hinzu[`VectorMapLayer`](../../vectormaplayer/) zur Karte. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Erstellt und fügt ein [`VectorMapLayer`](../../vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
@@ -75,16 +75,16 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| layer | VectorLayer | Eine Vektorebene zur Darstellung[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. Wenn`null`, wird der Standardsymbolisierer verwendet. |
-| labeling | Labeling | Beschriftung zum Beschriften von Features im Layer. Wenn`null` , Standard[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) wird verwendet. |
-| keepOpen | Boolean | `true` um die Ebene nach dem offen zu lassen[`Map`](../) Objekt wird entsorgt; ansonsten,`false` . |
+| layer | VectorLayer | Ein Vektorlayer, der durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
+| labeling | Labeling | Beschriftung, die zur Kennzeichnung von Features im Layer verwendet wird. Wenn `null`, wird die Standard-[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
+| keepOpen | Boolean | `true`, um den Layer nach der Entsorgung des [`Map`](../)-Objekts offen zu lassen; andernfalls `false`. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Schicht ist`null`. |
+| ArgumentNullException | Ebene ist `null`. |
 
 ### Siehe auch
 
@@ -92,14 +92,49 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+Erstellt und fügt ein [`VectorMapLayer`](../../vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| layer | VectorLayer | Ein Vektorlayer, der durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
+| labeling | Labeling | Beschriftung, die zur Kennzeichnung von Features im Layer verwendet wird. Wenn `null`, wird die Standard-[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
+| defaultReferenceSystem | SpatialReferenceSystem | Gibt einen Wert für eine Quell‑räumliche Referenz (layer\sequence) an, falls diese fehlt. Standard **null** wird verwendet. |
+| keepOpen | Boolean | `true`, um den Layer nach der Entsorgung des [`Map`](../)-Objekts offen zu lassen; andernfalls `false`. |
+
+### Ausnahmen
+
+| Ausnahme | Bedingung |
+| --- | --- |
+| ArgumentNullException | Ebene ist `null`. |
+
+### Siehe auch
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-Erstellt und fügt a hinzu[`VectorMapLayer`](../../vectormaplayer/) zur Karte. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Erstellt und fügt ein [`VectorMapLayer`](../../vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
@@ -107,26 +142,26 @@ public void Add(FeaturesSequence featuresSequence)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Eine Feature-Sequenz zur Darstellung durch[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | Eine Feature‑Sequenz, die durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Features-Reihenfolge ist`null`. |
+| ArgumentNullException | Feature‑Sequenz ist `null`. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-Erstellt und fügt a hinzu[`VectorMapLayer`](../../vectormaplayer/) zur Karte. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Erstellt und fügt ein [`VectorMapLayer`](../../vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
@@ -134,28 +169,28 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Eine Feature-Sequenz zur Darstellung durch[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. Wenn`null`, wird der Standardsymbolisierer verwendet. |
+| featuresSequence | FeaturesSequence | Eine Feature‑Sequenz, die durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendering verwendet wird. Wenn `null`, wird der Standardsymbolizer verwendet. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Features-Reihenfolge ist`null`. |
+| ArgumentNullException | Feature‑Sequenz ist `null`. |
 
 ### Siehe auch
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-Erstellt und fügt a hinzu[`VectorMapLayer`](../../vectormaplayer/) zur Karte. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Erstellt und fügt ein [`VectorMapLayer`](../../vectormaplayer/) zur Karte hinzu. Ebenen werden in Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
@@ -163,15 +198,15 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Eine Feature-Sequenz zur Darstellung durch[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ein Symbolisierer zum Rendern. |
-| labeling | Labeling | Beschriftung zum Beschriften von Features im Layer. Wenn`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) wird verwendet. |
+| featuresSequence | FeaturesSequence | Eine Feature‑Sequenz, die durch [`VectorMapLayer`](../../vectormaplayer/) dargestellt wird. |
+| symbolizer | VectorSymbolizer | Ein Symbolizer, der für das Rendern verwendet wird. |
+| labeling | Labeling | Beschriftung, die zur Kennzeichnung von Features im Layer verwendet wird. Wenn `null`, wird [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) verwendet. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Features-Reihenfolge ist`null`. |
+| ArgumentNullException | Feature‑Sequenz ist `null`. |
 
 ### Siehe auch
 
@@ -179,14 +214,14 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-Fügt der Karte eine Ebene hinzu. Ebenen werden in zusätzlicher Reihenfolge gerendert.
+Fügt der Karte eine Ebene hinzu. Ebenen werden in der Hinzufügungsreihenfolge gerendert.
 
 ```csharp
 public void Add(MapLayer mapLayer)
@@ -194,26 +229,26 @@ public void Add(MapLayer mapLayer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| mapLayer | MapLayer | Die hinzuzufügende Ebene. |
+| mapLayer | MapLayer | Der hinzuzufügende Layer. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Argument ist`null`. |
+| ArgumentNullException | Argument ist `null`. |
 
 ### Siehe auch
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-Erstellt ein[`RasterMapLayer`](../../rastermaplayer/) mit Standard-Colorizer und fügt es der Karte hinzu.
+Erstellt ein [`RasterMapLayer`](../../rastermaplayer/) mit Standard‑Colorizer und fügt es der Karte hinzu.
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
@@ -221,22 +256,22 @@ public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOp
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| layer | RasterLayer | Eine Vektorebene zur Darstellung[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | Ein Colorizer zum Rendern. Wenn`null`, wird der Standardcolorizer verwendet. |
-| keepOpen | Boolean | `true` um die Rasterebene nach dem offen zu lassen[`Map`](../) Objekt wird entsorgt; `false` um die Schicht zu entsorgen. |
+| layer | RasterLayer | Ein Vektorlayer, der durch [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) dargestellt wird. |
+| colorizer | RasterColorizer | Ein Colorizer, der für das Rendern verwendet wird. Wenn `null`, wird der Standard‑Colorizer verwendet. |
+| keepOpen | Boolean | `true`, um den Rasterlayer nach der Entsorgung des [`Map`](../)-Objekts offen zu lassen; `false`, um den Layer zu entsorgen. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Schicht ist`null`. |
+| ArgumentNullException | Ebene ist `null`. |
 
 ### Siehe auch
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* namensraum [Aspose.Gis.Rendering](../../map/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

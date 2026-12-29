@@ -1,14 +1,14 @@
 ---
-title: ILinearRing.ToEditable
-second_title: Aspose.GIS für .NET-API-Referenz
-description: ILinearRing methode. Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+title: "ILinearRing.ToEditable"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "ILinearRing-Methode. Gibt eine editierbare Kopie dieser Geometrie zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geometries/ilinearring/toeditable/
 ---
 ## ILinearRing.ToEditable method
 
-Ruft eine bearbeitbare Kopie dieser Geometrie ab.
+Liefert eine editierbare Kopie dieser Geometrie.
 
 ```csharp
 public LinearRing ToEditable()
@@ -16,13 +16,13 @@ public LinearRing ToEditable()
 
 ### Rückgabewert
 
-Eine bearbeitbare Kopie dieser Geometrie.
+Eine editierbare Kopie dieser Geometrie.
 
 ### Siehe auch
 
 * class [LinearRing](../../linearring/)
 * interface [ILinearRing](../)
-* namensraum [Aspose.Gis.Geometries](../../ilinearring/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

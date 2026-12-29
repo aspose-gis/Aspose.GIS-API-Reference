@@ -1,7 +1,7 @@
 ---
-title: Renderer.Render
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Renderer methode. Rendert Karte.
+title: "Renderer.Render"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Renderer-Methode. Rendert Karte"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering/renderer/render/
@@ -16,22 +16,22 @@ public void Render(Map map, string outputPath)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| map | Map | Zu rendernde Karte. |
+| Karte | Karte | Karte zum Rendern. |
 | outputPath | String | Pfad zur Ausgabedatei. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Jedes Argument ist`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentNullException | Ein Argument ist `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [Map](../../map/)
 * class [Renderer](../)
-* namensraum [Aspose.Gis.Rendering](../../renderer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -45,22 +45,22 @@ public void Render(Map map, AbstractPath outputPath)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| map | Map | Zu rendernde Karte. |
+| Karte | Karte | Karte zum Rendern. |
 | outputPath | AbstractPath | Pfad zur Ausgabedatei. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Jedes Argument ist`null`. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| ArgumentNullException | Ein Argument ist `null`. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 
 ### Siehe auch
 
 * class [Map](../../map/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../)
-* namensraum [Aspose.Gis.Rendering](../../renderer/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderer/)
+* assembly [Aspose.GIS](../../../)
 
 

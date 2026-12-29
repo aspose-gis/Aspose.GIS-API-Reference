@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.Clone
-second_title: Aspose.GIS für .NET-API-Referenz
-description: StarGeneratorOptions methode. Objekte untereinander klonen.
+title: "StarGeneratorOptions.Clone"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "StarGeneratorOptions Methode. Objekt zu einem anderen klonen"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.geotools/stargeneratoroptions/clone/
 ---
 ## StarGeneratorOptions.Clone method
 
-Objekte untereinander klonen.
+Objekt zueinander klonen.
 
 ```csharp
 public StarGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public StarGeneratorOptions Clone()
 
 ### Rückgabewert
 
-Objekte miteinander klonen[`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
+Objekt zu einem anderen klonen [`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
 
 ### Siehe auch
 
 * class [StarGeneratorOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

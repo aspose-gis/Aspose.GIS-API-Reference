@@ -1,14 +1,14 @@
 ---
-title: Unit.Meter
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Unit eigendom. Holen Sie sich eine Einheit die Meter darstellt.
+title: "Unit.Meter"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Unit-Eigenschaft. Gibt die Unit zurück, die Meter darstellt"
 type: docs
 weight: 30
 url: /de/net/aspose.gis.spatialreferencing/unit/meter/
 ---
 ## Unit.Meter property
 
-Holen Sie sich eine Einheit, die Meter darstellt.
+Erhalte die Einheit, die Meter darstellt.
 
 ```csharp
 public static Unit Meter { get; }
@@ -17,7 +17,7 @@ public static Unit Meter { get; }
 ### Siehe auch
 
 * class [Unit](../)
-* namensraum [Aspose.Gis.SpatialReferencing](../../unit/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

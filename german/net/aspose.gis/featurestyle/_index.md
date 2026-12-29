@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Aspose.Gis.FeatureStyle klas. Die abstrakte Stammklasse der Objektstilhierarchie.
+title: "Klasse FeatureStyle"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Aspose.Gis.FeatureStyle Klasse. Die abstrakte Basisklasse der Feature-Styles-Hierarchie"
 type: docs
-weight: 160
+weight: 1650
 url: /de/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-Die abstrakte Stammklasse der Objektstilhierarchie.
+Die abstrakte Basisklasse der Feature-Stil-Hierarchie.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -18,12 +18,12 @@ public abstract class FeatureStyle : IFeatureStyle
 
 | Name | Beschreibung |
 | --- | --- |
-| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Ruft eine Instanz des Null-Stils ab. |
+| static [Null](../../aspose.gis/featurestyle/null/) { get; } | Erhält eine Instanz des Null-Stils. |
 
 ### Siehe auch
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* namensraum [Aspose.Gis](../../aspose.gis/)
-* Montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

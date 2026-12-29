@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS für .NET-API-Referenz
-description: FileGdbDriver methode. Bestimmt ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+title: "FileGdbDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "FileGdbDriver-Methode. Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird"
 type: docs
-weight: 90
+weight: 100
 url: /de/net/aspose.gis.formats.filegdb/filegdbdriver/supportsspatialreferencesystem/
 ---
 ## FileGdbDriver.SupportsSpatialReferenceSystem method
 
-Bestimmt, ob das angegebene Raumbezugssystem vom Treiber unterstützt wird.
+Bestimmt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Bezugssystem. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem. |
 
 ### Rückgabewert
 
-Boolescher Wert, der angibt, ob das angegebene räumliche Bezugssystem vom Treiber unterstützt wird.
+Boolescher Wert, der angibt, ob das angegebene räumliche Referenzsystem vom Treiber unterstützt wird.
 
-### Bemerkungen
+## Bemerkungen
 
-ESRI File Geodatabase unterstützt alle Raumbezugssysteme.
+ESRI File Geodatabase unterstützt alle räumlichen Referenzsysteme.
 
 ### Siehe auch
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* namensraum [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

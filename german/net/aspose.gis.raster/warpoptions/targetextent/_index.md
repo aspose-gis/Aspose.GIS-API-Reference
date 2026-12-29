@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetExtent
-second_title: Aspose.GIS für .NET-API-Referenz
-description: WarpOptions eigendom. Gibt die Grenzen der zu verzerrenden Rasterebene an. Wenn eingestellt aufnull  wird die Ausdehnung während des Warpings berechnet um alle Zellen des Rasters einzuschließen.
+title: "WarpOptions.TargetExtent"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "WarpOptions-Eigenschaft. Gibt die Grenzen der zu verzerrenden Rasterebene an. Wenn null gesetzt, wird das Ausdehnungsgebiet während der Verzerrung berechnet, um alle Zellen des Rasters einzuschließen."
 type: docs
 weight: 60
 url: /de/net/aspose.gis.raster/warpoptions/targetextent/
 ---
 ## WarpOptions.TargetExtent property
 
-Gibt die Grenzen der zu verzerrenden Rasterebene an. Wenn eingestellt auf`null` , wird die Ausdehnung während des Warpings berechnet, um alle Zellen des Rasters einzuschließen.
+Gibt die Grenzen der zu verzerrenden Rasterebene an. Wenn `null` gesetzt ist, wird der Umfang während des Verzerrens berechnet, um alle Zellen des Rasters einzuschließen.
 
 ```csharp
 public Extent TargetExtent { get; set; }
@@ -18,7 +18,7 @@ public Extent TargetExtent { get; set; }
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WarpOptions](../)
-* namensraum [Aspose.Gis.Raster](../../warpoptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

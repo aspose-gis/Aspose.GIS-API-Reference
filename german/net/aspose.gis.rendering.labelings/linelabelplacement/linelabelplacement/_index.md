@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: Aspose.GIS für .NET-API-Referenz
-description: LineLabelPlacement constructeur. Erstellt eine neue Instanz.
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "LineLabelPlacement-Konstruktor. Erstellt eine neue Instanz"
 type: docs
 weight: 10
 url: /de/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
@@ -17,8 +17,8 @@ public LineLabelPlacement()
 ### Siehe auch
 
 * class [LineLabelPlacement](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,18 +32,18 @@ public LineLabelPlacement(LineLabelPlacement other)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | LineLabelPlacement | Das andere[`LineLabelPlacement`](../) um Daten zu kopieren. |
+| other | LineLabelPlacement | Die andere [`LineLabelPlacement`](../), von der Daten kopiert werden sollen. |
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentNullException | Das Argument ist`null`. |
+| ArgumentNullException | Das Argument ist `null`. |
 
 ### Siehe auch
 
 * class [LineLabelPlacement](../)
-* namensraum [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

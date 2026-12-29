@@ -1,14 +1,14 @@
 ---
-title: Dataset.CreateLayer
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Dataset methode. Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
+title: "Dataset.CreateLayer"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Dataset-Methode. Erstellt eine neue Vektor-Ebene und öffnet sie zum Anhängen"
 type: docs
 weight: 70
 url: /de/net/aspose.gis/dataset/createlayer/
 ---
 ## CreateLayer() {#createlayer}
 
-Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
+Erstellt einen neuen Vektorlayer und öffnet ihn zum Anhängen.
 
 ```csharp
 public virtual VectorLayer CreateLayer()
@@ -16,20 +16,20 @@ public virtual VectorLayer CreateLayer()
 
 ### Rückgabewert
 
-A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
+Ein [`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 
 ### Siehe auch
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(SpatialReferenceSystem) {#createlayer_2}
 
-Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
+Erstellt einen neuen Vektorlayer und öffnet ihn zum Anhängen.
 
 ```csharp
 public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
@@ -37,25 +37,25 @@ public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSy
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Raumbezugssystem der neuen Schicht. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem der neuen Ebene. |
 
 ### Rückgabewert
 
-A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
+Ein [`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 
 ### Siehe auch
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(DriverOptions, SpatialReferenceSystem) {#createlayer_1}
 
-Erstellt eine neue Vektorebene und öffnet sie zum Anhängen.
+Erstellt einen neuen Vektorlayer und öffnet ihn zum Anhängen.
 
 ```csharp
 public virtual VectorLayer CreateLayer(DriverOptions options, 
@@ -64,19 +64,19 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| options | DriverOptions | Optionen öffnen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Raumbezugssystem der neuen Schicht. |
+| Optionen | DriverOptions | Optionen öffnen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem der neuen Ebene. |
 
 ### Rückgabewert
 
-A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
+Ein [`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| NotSupportedException | Layer-Erstellung wird für dieses Dataset nicht unterstützt. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| NotSupportedException | Das Erstellen von Ebenen wird für diesen Datensatz nicht unterstützt. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen der Ebene. |
 
 ### Siehe auch
@@ -85,14 +85,14 @@ A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-Erstellt eine neue Vektorebene mit dem angegebenen Namen und öffnet sie zum Anhängen.
+Erstellt einen neuen Vektorlayer mit dem angegebenen Namen und öffnet ihn zum Anhängen.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
@@ -101,19 +101,19 @@ public virtual VectorLayer CreateLayer(string name,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name der Ebene. |
-| spatialReferenceSystem | SpatialReferenceSystem | Raumbezugssystem der neuen Schicht. |
+| Name | String | Name der Ebene. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem der neuen Ebene. |
 
 ### Rückgabewert
 
-A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
+Ein [`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| NotSupportedException | Layer-Erstellung wird für dieses Dataset nicht unterstützt. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| NotSupportedException | Das Erstellen von Ebenen wird für diesen Datensatz nicht unterstützt. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen der Ebene. |
 
 ### Siehe auch
@@ -121,14 +121,14 @@ A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Erstellt eine neue Vektorebene mit dem angegebenen Namen und öffnet sie zum Anhängen.
+Erstellt einen neuen Vektorlayer mit dem angegebenen Namen und öffnet ihn zum Anhängen.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
@@ -137,20 +137,20 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | String | Name der Ebene. |
-| options | DriverOptions | Optionen öffnen. |
-| spatialReferenceSystem | SpatialReferenceSystem | Raumbezugssystem der neuen Schicht. |
+| Name | String | Name der Ebene. |
+| Optionen | DriverOptions | Optionen öffnen. |
+| spatialReferenceSystem | SpatialReferenceSystem | Räumliches Referenzsystem der neuen Ebene. |
 
 ### Rückgabewert
 
-A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
+Ein [`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| NotSupportedException | Layer-Erstellung wird für dieses Dataset nicht unterstützt. |
-| IOException | Ein E/A-Fehler ist aufgetreten. |
+| NotSupportedException | Das Erstellen von Ebenen wird für diesen Datensatz nicht unterstützt. |
+| IOException | Ein I/O-Fehler ist aufgetreten. |
 | [GisException](../../gisexception/) | Fehler beim Erstellen der Ebene. |
 
 ### Siehe auch
@@ -159,7 +159,7 @@ A[`VectorLayer`](../../vectorlayer/) zum Schreiben geöffnet.
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* namensraum [Aspose.Gis](../../dataset/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

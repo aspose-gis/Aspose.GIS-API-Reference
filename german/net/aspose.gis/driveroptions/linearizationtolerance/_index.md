@@ -1,31 +1,31 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Aspose.GIS für .NET-API-Referenz
-description: DriverOptions eigendom. Eine Toleranz zum Linearisieren von Kurvengeometrien.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "DriverOptions-Eigenschaft. Eine Toleranz, die zur Lineariserung von Kurvengeometrien verwendet wird."
 type: docs
 weight: 50
 url: /de/net/aspose.gis/driveroptions/linearizationtolerance/
 ---
 ## DriverOptions.LinearizationTolerance property
 
-Eine Toleranz zum Linearisieren von Kurvengeometrien.
+Ein Toleranzwert, der zur Lineariserung von Kurvengeometrien verwendet wird.
 
 ```csharp
 public double LinearizationTolerance { get; set; }
 ```
 
-### Eigentumswert
+### Property Value
 
-Die zu übergebende Toleranz[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) vor dem Hinzufügen von Geometrien.
+Die Toleranz, die an [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) übergeben wird, bevor Geometrien hinzugefügt werden.
 
-### Bemerkungen
+## Bemerkungen
 
-Dies ist eine Erstellungsoption – sie wirkt sich nicht auf das Öffnen aus. Wenn der Treiber keine nichtlinearen Geometrien unterstützt, werden sie automatisch linearisiert. Diese Eigenschaft gibt ein Argument für die an[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) Methode, die zur Linearisierung verwendet wird.
+Dies ist eine Erstellungsoption – sie beeinflusst das Öffnen nicht. Wenn der Treiber nicht-lineare Geometrien nicht unterstützt, werden sie automatisch linearisiert. Diese Eigenschaft gibt ein Argument für die Methode [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) an, das für die Lineariserung verwendet wird.
 
 ### Siehe auch
 
 * class [DriverOptions](../)
-* namensraum [Aspose.Gis](../../driveroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

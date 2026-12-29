@@ -1,34 +1,38 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Aspose.GIS für .NET-API-Referenz
-description: Polygon eigendom. Ruft den Außenring ab.
+title: "Polygon.ExteriorRing"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "Polygon-Eigenschaft. Gibt den äußeren Ring zurück"
 type: docs
 weight: 20
 url: /de/net/aspose.gis.geometries/polygon/exteriorring/
 ---
 ## Polygon.ExteriorRing property
 
-Ruft den Außenring ab.
+Gibt den äußeren Ring zurück.
 
 ```csharp
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### Eigentumswert
+### Rückgabewert
 
-Der Außenring.
+Der äußere Ring. Gibt [`ILinearRing`](../../ilinearring/) zurück
+
+### Property Value
+
+Der äußere Ring. Gibt [`ILinearRing`](../../ilinearring/) zurück
 
 ### Ausnahmen
 
 | Ausnahme | Bedingung |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dieser Geometrie und[`SpatialReferenceSystem`](../spatialreferencesystem/) Argument sind beide nicht`null` und sind nicht gleich. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) dieser Geometrie und [`SpatialReferenceSystem`](../spatialreferencesystem/) des Arguments sind beide nicht `null` und sind nicht gleich. |
 
 ### Siehe auch
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* namensraum [Aspose.Gis.Geometries](../../polygon/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

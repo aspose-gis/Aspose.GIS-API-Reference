@@ -1,14 +1,14 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: Aspose.GIS für .NET-API-Referenz
-description: NearPointsCleanerOptions constructeur. Erstellen Sie standardmäßig eine Instanz mit Initialisierungsfeldern.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "NearPointsCleanerOptions Konstruktor. Erstellt standardmäßig eine Instanz mit Initialisierungsfeldern."
 type: docs
 weight: 10
 url: /de/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-Erstellen Sie standardmäßig eine Instanz mit Initialisierungsfeldern.
+Erstelle standardmäßig eine Instanz mit initialen Feldern.
 
 ```csharp
 public NearPointsCleanerOptions()
@@ -17,14 +17,14 @@ public NearPointsCleanerOptions()
 ### Siehe auch
 
 * class [NearPointsCleanerOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-Kopie der Instanz erstellen[`NearPointsCleanerOptions`](../) .
+Kopie der Instanz [`NearPointsCleanerOptions`](../) erstellen.
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
@@ -32,12 +32,12 @@ public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | Das Quellobjekt. |
+| Quelle | NearPointsCleanerOptions | Das Quellobjekt. |
 
 ### Siehe auch
 
 * class [NearPointsCleanerOptions](../)
-* namensraum [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

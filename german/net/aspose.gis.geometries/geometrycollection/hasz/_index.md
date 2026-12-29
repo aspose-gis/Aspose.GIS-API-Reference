@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasZ
-second_title: Aspose.GIS für .NET-API-Referenz
-description: GeometryCollection eigendom. Ruft einen Wert ab der angibt ob diese Instanz eine ZKoordinate hat.
+title: "GeometryCollection.HasZ"
+second_title: "Aspose.GIS für .NET API-Referenz"
+description: "GeometryCollection-Eigenschaft. Gibt einen Wert zurück, der angibt, ob diese Instanz eine Z‑Koordinate hat"
 type: docs
 weight: 70
 url: /de/net/aspose.gis.geometries/geometrycollection/hasz/
 ---
 ## GeometryCollection.HasZ property
 
-Ruft einen Wert ab, der angibt, ob diese Instanz eine Z-Koordinate hat.
+Ermittelt einen Wert, der angibt, ob diese Instanz Z‑Koordinate hat.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Eigentumswert
+### Property Value
 
-`true` wenn diese Instanz eine Z-Koordinate hat; ansonsten,`false` .
+`true`, wenn diese Instanz eine Z‑Koordinate hat; andernfalls `false`.
 
 ### Siehe auch
 
 * class [GeometryCollection](../)
-* namensraum [Aspose.Gis.Geometries](../../geometrycollection/)
-* Montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 
