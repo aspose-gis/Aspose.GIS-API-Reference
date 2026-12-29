@@ -1,7 +1,7 @@
 ---
-title: KmlOptions.AutoId
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlOptions ιδιοκτησία. Αυτόματη δημιουργία ids
+title: "KmlOptions.AutoId"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlOptions. Αυτόματη δημιουργία αναγνωριστικών"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.kml/kmloptions/autoid/
@@ -18,7 +18,7 @@ public AutoIds AutoId { get; set; }
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [KmlOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

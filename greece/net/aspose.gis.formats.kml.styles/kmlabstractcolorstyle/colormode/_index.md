@@ -1,14 +1,14 @@
 ---
-title: KmlAbstractColorStyle.ColorMode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlAbstractColorStyle ιδιοκτησία. Καθορίζει τη λειτουργία χρώματος του στοιχείου γραφικών. Προεπιλεγμένη τιμή κανονική.
+title: "KmlAbstractColorStyle.ColorMode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlAbstractColorStyle. Καθορίζει τη λειτουργία χρώματος του γραφικού στοιχείου. Προεπιλεγμένη τιμή normal"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/
 ---
 ## KmlAbstractColorStyle.ColorMode property
 
-Καθορίζει τη λειτουργία χρώματος του στοιχείου γραφικών. Προεπιλεγμένη τιμή: κανονική.
+Καθορίζει τη λειτουργία χρώματος του γραφικού στοιχείου. Προεπιλεγμένη τιμή: normal.
 
 ```csharp
 public KmlColorModes ColorMode { get; set; }
@@ -18,7 +18,7 @@ public KmlColorModes ColorMode { get; set; }
 
 * enum [KmlColorModes](../../kmlcolormodes/)
 * class [KmlAbstractColorStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

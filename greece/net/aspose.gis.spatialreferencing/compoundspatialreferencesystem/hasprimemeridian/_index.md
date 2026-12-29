@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.HasPrimeMeridian
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Το σύνθετο SRS έχει πρώτο μεσημβρινό εάν κάποιο από τα υποκείμενα SRS έχει πρώτο μεσημβρινό.
+title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CompoundSpatialReferenceSystem. Το Compound SRS έχει πρωτεύουσα μεσημβρία εάν κάποιο από τα υποκείμενα SRS έχουν πρωτεύουσα μεσημβρία."
 type: docs
 weight: 70
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
 ---
 ## CompoundSpatialReferenceSystem.HasPrimeMeridian property
 
-Το σύνθετο SRS έχει πρώτο μεσημβρινό εάν κάποιο από τα υποκείμενα SRS έχει πρώτο μεσημβρινό.
+Το Compound SRS έχει πρωτεύον μεσημβρινό εάν κάποιο από τα υποκείμενα SRS έχει πρωτεύον μεσημβρινό.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
@@ -17,7 +17,7 @@ public override bool HasPrimeMeridian { get; }
 ### Δείτε επίσης
 
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetSpatialPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Μετατρέπει την καθορισμένη στήλη και σειρά στη χωρική συντεταγμένη.
+title: "RasterLayer.GetSpatialPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Μετατρέπει τη συγκεκριμένη στήλη και γραμμή σε χωρική συντεταγμένη"
 type: docs
 weight: 150
 url: /el/net/aspose.gis.raster/rasterlayer/getspatialpoint/
 ---
 ## RasterLayer.GetSpatialPoint method
 
-Μετατρέπει την καθορισμένη στήλη και σειρά στη χωρική συντεταγμένη.
+Μετατρέπει τη συγκεκριμένη στήλη και γραμμή σε χωρική συντεταγμένη.
 
 ```csharp
 public IPoint GetSpatialPoint(int cellX, int cellY)
@@ -17,21 +17,21 @@ public IPoint GetSpatialPoint(int cellX, int cellY)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | cellX | Int32 | Η τιμή για τη στήλη (συντεταγμένη x). Η αρίθμηση ξεκινά από το 0. |
-| cellY | Int32 | Η τιμή για τη σειρά (συντεταγμένη y). Η αρίθμηση ξεκινά από το 0. |
+| cellY | Int32 | Η τιμή για τη γραμμή (συντεταγμένη y). Η αρίθμηση ξεκινά από το 0. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Επιστρέφει τη συντεταγμένη x της επάνω αριστερής γωνίας που δίνεται σε στήλη και γραμμή.
+Επιστρέφει τη συντεταγμένη x του επάνω αριστερού γωνίου δεδομένης μιας στήλης και γραμμής.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν κάποια παράμετρος περάσει εκτός του εύρους της αντίστοιχης διάστασης του ράστερ, θα επιστρέψει συντεταγμένες εκτός του ράστερ υποθέτοντας ότι το πλέγμα του ράστερ είναι εφαρμόσιμο εκτός των ορίων του ράστερ.
+Εάν οποιαδήποτε παράμετρος περαστεί εκτός του εύρους της αντίστοιχης διάστασης του raster, θα επιστρέψει συντεταγμένες εκτός του raster, υποθέτοντας ότι το πλέγμα του raster ισχύει εκτός των ορίων του raster.
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

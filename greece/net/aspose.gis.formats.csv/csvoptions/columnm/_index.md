@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnM
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CsvOptions ιδιοκτησία. Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένων M. Η προεπιλογή είναιnull .
+title: "CsvOptions.ColumnM"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CsvOptions. Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένης M. Η προεπιλογή είναι null"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.csv/csvoptions/columnm/
 ---
 ## CsvOptions.ColumnM property
 
-Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένων M. Η προεπιλογή είναι`null` .
+Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένης M. Η προεπιλογή είναι `null`.
 
 ```csharp
 public string ColumnM { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν η τιμή της στήλης είναι`null` ή`empty string` θα εξαιρεθεί από τη γεωμετρία.
+Εάν η τιμή της στήλης είναι `null` ή `empty string`, θα εξαιρεθεί από τη γεωμετρία.
 
 ### Δείτε επίσης
 
 * class [CsvOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

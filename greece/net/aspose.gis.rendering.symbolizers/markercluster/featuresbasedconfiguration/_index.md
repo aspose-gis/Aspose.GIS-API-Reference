@@ -1,28 +1,28 @@
 ---
-title: MarkerCluster.FeaturesBasedConfiguration
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MarkerCluster ιδιοκτησία. Μια επιστροφή κλήσης που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολοποιητή πριν από την απόδοση ενός κέντρου συμπλέγματος.
+title: "MarkerCluster.FeaturesBasedConfiguration"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MarkerCluster. Μια κλήση επιστροφής που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολιστή πριν από την απόδοση του κέντρου της σύμπλεξης"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/
 ---
 ## MarkerCluster.FeaturesBasedConfiguration property
 
-Μια επιστροφή κλήσης που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολοποιητή πριν από την απόδοση ενός κέντρου συμπλέγματος.
+Μια κλήση επιστροφής που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολιστή πριν από την απόδοση του κέντρου του συγκρότηματος.
 
 ```csharp
 public Action<IEnumerable<Feature>, MarkerCluster> FeaturesBasedConfiguration { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η επανάκληση καλείται πριν από την απόδοση κάθε κέντρου συμπλέγματος. Αποδέχεται ένα χαρακτηριστικό που πρόκειται να αποδοθεί και έναν κλώνο αυτού του συμβολιστή. Αλλάζοντας τις ιδιότητες του κλώνου, είναι δυνατό να ενημέρωση της συμπεριφοράς του συμβολιστή με βάση τα χαρακτηριστικά των χαρακτηριστικών.
+Αυτή η κλήση επιστροφής καλείται πριν από την απόδοση κάθε κέντρου σύμπλεξης. Δέχεται χαρακτηριστικά που πρόκειται να αποδοθούν και ένα κλώνο αυτού του συμβολιστή. Με την αλλαγή των ιδιοτήτων του κλώνου, είναι δυνατόν να ενημερωθεί η συμπεριφορά του συμβολιστή βάσει των ιδιοτήτων των χαρακτηριστικών.
 
 ### Δείτε επίσης
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [MarkerCluster](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.DimensionsCount
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Αριθμός διαστάσεων. Για το σύνθετο SRS αυτό είναι το άθροισμα του αριθμού των διαστάσεων του υποκείμενου SRS.
+title: "CompoundSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundSpatialReferenceSystem ιδιότητα. Αριθμός διαστάσεων. Για σύνθετο SRS αυτό είναι το άθροισμα του αριθμού διαστάσεων των υποκείμενων SRS"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/dimensionscount/
 ---
 ## CompoundSpatialReferenceSystem.DimensionsCount property
 
-Αριθμός διαστάσεων. Για το σύνθετο SRS αυτό είναι το άθροισμα του αριθμού των διαστάσεων του υποκείμενου SRS.
+Αριθμός διαστάσεων. Για σύνθετο SRS αυτό είναι το άθροισμα του αριθμού διαστάσεων των υποκείμενων SRS.
 
 ```csharp
 public override int DimensionsCount { get; }
@@ -17,7 +17,7 @@ public override int DimensionsCount { get; }
 ### Δείτε επίσης
 
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

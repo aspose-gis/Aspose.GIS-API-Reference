@@ -1,14 +1,14 @@
 ---
-title: IGeometryCollection.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometryCollection ιδιοκτησία. Παίρνει έναIGeometry στον καθορισμένο δείκτη.
+title: "IGeometryCollection.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IGeometryCollection. Επιστρέφει ένα IGeometry στο καθορισμένο δείκτη."
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/igeometrycollection/item/
 ---
 ## IGeometryCollection indexer
 
-Παίρνει ένα[`IGeometry`](../../igeometry/) στον καθορισμένο δείκτη.
+Λαμβάνει ένα [`IGeometry`](../../igeometry/) στον καθορισμένο δείκτη.
 
 ```csharp
 public IGeometry this[int index] { get; }
@@ -16,15 +16,15 @@ public IGeometry this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο δείκτης. |
+| δείκτης | Ο δείκτης. |
 
-### Αξία περιουσίας
+### Property Value
 
-Το[`IGeometry`](../../igeometry/) .
+Το [`IGeometry`](../../igeometry/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 
@@ -32,7 +32,7 @@ public IGeometry this[int index] { get; }
 
 * interface [IGeometry](../../igeometry/)
 * interface [IGeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.LabelAttribute
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Όνομα χαρακτηριστικού για χρήση ως πηγή ετικετών. Αγνοήθηκε ανLabelExpression έχει οριστεί. ΕίτεLabelAttribute ήLabelExpression πρέπει να ρυθμιστεί πριν από την απόδοση InvalidOperationException πετιέται αλλιώς.
+title: "SimpleLabeling.LabelAttribute"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleLabeling ιδιότητα. Όνομα χαρακτηριστικού που χρησιμοποιείται ως πηγή ετικετών. Αγνοείται εάν το LabelExpression έχει οριστεί. Είτε το LabelAttribute είτε το LabelExpression πρέπει να οριστεί πριν από την απόδοση, διαφορετικά θα εξαχθεί InvalidOperationException."
 type: docs
 weight: 100
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/labelattribute/
 ---
 ## SimpleLabeling.LabelAttribute property
 
-Όνομα χαρακτηριστικού για χρήση ως πηγή ετικετών. Αγνοήθηκε αν[`LabelExpression`](../labelexpression/) έχει οριστεί. Είτε`LabelAttribute` ή[`LabelExpression`](../labelexpression/) πρέπει να ρυθμιστεί πριν από την απόδοση; InvalidOperationException πετιέται αλλιώς.
+Όνομα χαρακτηριστικού που χρησιμοποιείται ως πηγή ετικετών. Αγνοείται εάν το [`LabelExpression`](../labelexpression/) έχει οριστεί. Είτε το `LabelAttribute` είτε το [`LabelExpression`](../labelexpression/) πρέπει να οριστεί πριν από την απόδοση· διαφορετικά θα εξαχθεί InvalidOperationException.
 
 ```csharp
 public string LabelAttribute { get; set; }
@@ -17,7 +17,7 @@ public string LabelAttribute { get; set; }
 ### Δείτε επίσης
 
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

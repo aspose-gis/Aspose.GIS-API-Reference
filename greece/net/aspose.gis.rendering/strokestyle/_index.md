@@ -1,34 +1,34 @@
 ---
-title: Enum StrokeStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.StrokeStyle αρίθμηση. Καθορίζει ένα στυλ διαδρομής.
+title: "Απαρίθμηση StrokeStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.StrokeStyle απαρίθμηση. Καθορίζει ένα στυλ γραμμής"
 type: docs
-weight: 1800
+weight: 4250
 url: /el/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
 
-Καθορίζει ένα στυλ διαδρομής.
+Καθορίζει ένα στυλ γραμμής.
 
 ```csharp
 public enum StrokeStyle
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
 | Solid | `0` | Καθορίζει μια απλή γραμμή. |
-| None | `1` | Καθορίζει ότι δεν πρέπει να χαράσσεται καμία γραμμή. |
-| Dash | `2` | Καθορίζει μια παύλα. |
+| None | `1` | Καθορίζει ότι δεν πρέπει να σχεδιαστεί γραμμή. |
+| Dash | `2` | Καθορίζει μια γραμμή παύλας. |
 | Dot | `3` | Καθορίζει μια διακεκομμένη γραμμή. |
-| DashDot | `4` | Καθορίζει εναλλακτικές κουκκίδες και παύλες . |
-| DashDotDot | `5` | Καθορίζει μια γραμμή παύλα-κουκκίδα. |
-| Custom | `6` | Προσαρμοσμένη γραμμή μοτίβου παύλας. |
+| DashDot | `4` | Καθορίζει εναλλασσόμενα σημεία και παύλες. |
+| DashDotDot | `5` | Καθορίζει μια γραμμή παύλα-κουκκίδα-κουκκίδα. |
+| Custom | `6` | Γραμμή προσαρμοσμένου μοτίβου παύλας. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface IFeatureStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.IFeatureStyle διεπαφή. Η κλάση ρίζας διεπαφής της ιεραρχίας στυλ χαρακτηριστικών.
+title: "Διεπαφή IFeatureStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.IFeatureStyle διεπαφή. Η ρίζα της διεπαφής της ιεραρχίας των στυλ χαρακτηριστικών."
 type: docs
-weight: 1260
+weight: 3040
 url: /el/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-Η κλάση ρίζας διεπαφής της ιεραρχίας στυλ χαρακτηριστικών.
+Η κλάση ρίζας του διεπαφής της ιεραρχίας στυλ χαρακτηριστικών.
 
 ```csharp
 public interface IFeatureStyle
@@ -16,7 +16,7 @@ public interface IFeatureStyle
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

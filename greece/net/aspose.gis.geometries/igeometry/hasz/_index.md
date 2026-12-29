@@ -1,27 +1,27 @@
 ---
-title: IGeometry.HasZ
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+title: "IGeometry.HasZ"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IGeometry. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη Z"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geometries/igeometry/hasz/
 ---
 ## IGeometry.HasZ property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη Z.
 
 ```csharp
 public bool HasZ { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτή η περίπτωση έχει συντεταγμένη Z. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη Z· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

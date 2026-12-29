@@ -1,7 +1,7 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbCoordinatePrecisionGrid κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής FileGdbCoordinatePrecisionGrid. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbcoordinateprecisiongrid/
@@ -17,7 +17,7 @@ public FileGdbCoordinatePrecisionGrid()
 ### Δείτε επίσης
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

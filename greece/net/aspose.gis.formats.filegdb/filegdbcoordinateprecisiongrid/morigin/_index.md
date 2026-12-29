@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MOrigin
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbCoordinatePrecisionGrid ιδιοκτησία. Λαμβάνει ή ορίζει την αρχή της συντεταγμένης M. Εάν έχει οριστεί σεnull χρησιμοποιείται η προεπιλογή.
+title: "FileGdbCoordinatePrecisionGrid.MOrigin"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα FileGdbCoordinatePrecisionGrid. Λαμβάνει ή ορίζει την προέλευση της συντεταγμένης M. Εάν οριστεί σε null, χρησιμοποιείται η προεπιλογή"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/morigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.MOrigin property
 
-Λαμβάνει ή ορίζει την αρχή της συντεταγμένης M. Εάν έχει οριστεί σε`null` χρησιμοποιείται η προεπιλογή.
+Λαμβάνει ή ορίζει την προέλευση της συντεταγμένης M. Εάν οριστεί σε `null`, χρησιμοποιείται η προεπιλογή.
 
 ```csharp
 public double? MOrigin { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
 Η προεπιλεγμένη τιμή είναι -1e5.
 
 ### Δείτε επίσης
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

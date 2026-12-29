@@ -1,7 +1,7 @@
 ---
-title: Geometry.Intersection
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Δημιουργεί μια τομή μεταξύ αυτής της γεωμετρίας και μιας καθορισμένης γεωμετρίας.
+title: "Geometry.Intersection"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Δημιουργεί μια τομή μεταξύ αυτού του γεωμετρικού αντικειμένου και ενός καθορισμένου γεωμετρικού αντικειμένου."
 type: docs
 weight: 270
 url: /el/net/aspose.gis.geometries/geometry/intersection/
@@ -16,25 +16,25 @@ public IGeometry Intersection(IGeometry other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | IGeometry | Μια γεωμετρία για τον υπολογισμό της τομής. |
+| άλλο | IGeometry | Μια γεωμετρία για υπολογισμό τομής με. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία που αντιπροσωπεύει μια τομή αυτής της γεωμετρίας και ένα όρισμα. Το σύνολο της γεωμετρίας αποτελέσματος περιέχει σημείο που υπάρχει τόσο σε αυτήν τη γεωμετρία όσο και σε ένα όρισμα.
+Μια γεωμετρία που αντιπροσωπεύει την τομή αυτής της γεωμετρίας και ενός ορίσματος. Η γεωμετρία αποτελέσματος περιέχει σύνολο σημείων που εμφανίζονται και στις δύο, αυτή τη γεωμετρία και το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | *other* είναι`null`. |
-| ArgumentException | Μία από τις γεωμετρίες δεν είναι έγκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμες. Μπορείτε να χρησιμοποιήσετε[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) προκειμένου να μετατραπούν οι γεωμετρίες στο ίδιο σύστημα αναφοράς spatial . |
+| ArgumentNullException | *other* είναι `null`. |
+| ArgumentException | Μία από τις γεωμετρίες είναι άκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμα. Μπορείτε να χρησιμοποιήσετε το [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) για να μετατρέψετε τις γεωμετρίες στο ίδιο σύστημα αναφοράς χώρου. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

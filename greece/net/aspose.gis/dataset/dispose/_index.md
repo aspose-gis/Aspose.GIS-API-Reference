@@ -1,14 +1,14 @@
 ---
-title: Dataset.Dispose
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Απελευθερώνει τους πόρους που χρησιμοποιούνται από τοDataset .
+title: "Dataset.Dispose"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Dataset. Απελευθερώνει τους πόρους που χρησιμοποιεί το Dataset"
 type: docs
 weight: 80
 url: /el/net/aspose.gis/dataset/dispose/
 ---
 ## Dataset.Dispose method
 
-Απελευθερώνει τους πόρους που χρησιμοποιούνται από το[`Dataset`](../) .
+Απελευθερώνει τους πόρους που χρησιμοποιεί το [`Dataset`](../).
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

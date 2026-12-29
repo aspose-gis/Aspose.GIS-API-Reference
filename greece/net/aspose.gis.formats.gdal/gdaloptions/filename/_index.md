@@ -1,14 +1,14 @@
 ---
-title: GdalOptions.FileName
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GdalOptions ιδιοκτησία. Όνομα της εφαρμογής για start
+title: "GdalOptions.FileName"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GdalOptions. Όνομα της εφαρμογής που θα ξεκινήσει"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.gdal/gdaloptions/filename/
 ---
 ## GdalOptions.FileName property
 
-Όνομα της εφαρμογής για start
+Όνομα της εφαρμογής για εκκίνηση
 
 ```csharp
 public string FileName { get; set; }
@@ -17,7 +17,7 @@ public string FileName { get; set; }
 ### Δείτε επίσης
 
 * class [GdalOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

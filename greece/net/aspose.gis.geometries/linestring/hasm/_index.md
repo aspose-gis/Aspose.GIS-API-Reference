@@ -1,27 +1,27 @@
 ---
-title: LineString.HasM
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineString ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες M.
+title: "LineString.HasM"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineString ιδιότητα. Επιστρέφει μια τιμή που υποδεικνύει αν αυτή η παρουσία έχει συντεταγμένη M"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geometries/linestring/hasm/
 ---
 ## LineString.HasM property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες M.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη M.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτό το στιγμιότυπο έχει συντεταγμένη M. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη M· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [LineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

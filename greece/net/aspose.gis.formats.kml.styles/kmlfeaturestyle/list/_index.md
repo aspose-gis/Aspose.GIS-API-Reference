@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.List
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlFeatureStyle ιδιοκτησία. Καθορίζει τον τρόπο με τον οποίο εμφανίζεται μια δυνατότητα στην προβολή λίστας. Χρήσηnull για να υποδείξετε ένα στυλ που λείπει. Η προεπιλεγμένη τιμή είναιnull .
+title: "KmlFeatureStyle.List"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlFeatureStyle. Καθορίζει πώς εμφανίζεται ένα Feature στην προβολή λίστας. Χρησιμοποιήστε null για να υποδείξετε ένα ελλιπές στυλ. Η προεπιλεγμένη τιμή είναι null"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/list/
 ---
 ## KmlFeatureStyle.List property
 
-Καθορίζει τον τρόπο με τον οποίο εμφανίζεται μια δυνατότητα στην προβολή λίστας. Χρήση`null` για να υποδείξετε ένα στυλ που λείπει. Η προεπιλεγμένη τιμή είναι`null` .
+Καθορίζει πώς εμφανίζεται ένα Feature στην προβολή λίστας. Χρησιμοποιήστε `null` για να υποδείξετε ένα ελλιπές στυλ. Η προεπιλεγμένη τιμή είναι `null`.
 
 ```csharp
 public KmlListStyle List { get; set; }
@@ -18,7 +18,7 @@ public KmlListStyle List { get; set; }
 
 * class [KmlListStyle](../../kmlliststyle/)
 * class [KmlFeatureStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

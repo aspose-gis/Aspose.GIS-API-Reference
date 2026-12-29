@@ -1,14 +1,14 @@
 ---
-title: Renderers.Jpeg
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Renderers ιδιοκτησία. Μια απόδοση απόδοσης που αποδίδεται σε μορφή JPEG.
+title: "Renderers.Jpeg"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Renderers. Ένας αποδίδοντας που αποδίδει σε μορφή JPEG"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering/renderers/jpeg/
 ---
 ## Renderers.Jpeg property
 
-Μια απόδοση απόδοσης που αποδίδεται σε μορφή JPEG.
+Ένας απεικονιστής που αποδίδει σε μορφή JPEG.
 
 ```csharp
 public static JpegRenderer Jpeg { get; }
@@ -18,7 +18,7 @@ public static JpegRenderer Jpeg { get; }
 
 * class [JpegRenderer](../../../aspose.gis.rendering.formats.jpeg/jpegrenderer/)
 * class [Renderers](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../renderers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

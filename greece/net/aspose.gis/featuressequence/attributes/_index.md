@@ -1,20 +1,20 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence ιδιοκτησία. Λαμβάνει τη συλλογή προσαρμοσμένων χαρακτηριστικών για λειτουργίες σε αυτόVectorLayer .
+title: "FeaturesSequence.Attributes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα FeaturesSequence. Λαμβάνει τη συλλογή των προσαρμοσμένων ιδιοτήτων για στοιχεία σε αυτό το VectorLayer"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-Λαμβάνει τη συλλογή προσαρμοσμένων χαρακτηριστικών για λειτουργίες σε αυτό[`VectorLayer`](../../vectorlayer/) .
+Λαμβάνει τη συλλογή των προσαρμοσμένων ιδιοτήτων για στοιχεία σε αυτό το [`VectorLayer`](../../vectorlayer/).
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Η συλλογή των χαρακτηριστικών.
 
@@ -22,7 +22,7 @@ public abstract FeatureAttributeCollection Attributes { get; }
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

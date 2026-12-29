@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.LayeredSymbolizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LayeredSymbolizer κατασκευαστής. Δημιουργεί νέα παρουσία.
+title: "LayeredSymbolizer.LayeredSymbolizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής LayeredSymbolizer. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/layeredsymbolizer/
@@ -17,8 +17,8 @@ public LayeredSymbolizer()
 ### Δείτε επίσης
 
 * class [LayeredSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,13 +32,13 @@ public LayeredSymbolizer(RenderingOrder renderingOrder)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| renderingOrder | RenderingOrder | Καθορίζει τη σειρά απόδοσης. ByFeatures - render χαρακτηριστικό με όλους τους συμβολιστές και μετά προχωρήστε στην επόμενη λειτουργία.ByLayers - αποδίδουν όλα τα χαρακτηριστικά με έναν συμβολιστή και, στη συνέχεια, προχωρήστε με τη σχεδίαση χαρακτηριστικών στον επόμενο συμβολοποιητή. |
+| renderingOrder | RenderingOrder | Καθορίζει τη σειρά απόδοσης. ByFeatures - αποδίδει το χαρακτηριστικό με όλους τους συμβολιστές, μετά προχωρά στο επόμενο χαρακτηριστικό. ByLayers - αποδίδει όλα τα χαρακτηριστικά με έναν συμβολιστή, μετά προχωρά στη σχεδίαση των χαρακτηριστικών προς τον επόμενο συμβολιστή. |
 
 ### Δείτε επίσης
 
 * enum [RenderingOrder](../../renderingorder/)
 * class [LayeredSymbolizer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

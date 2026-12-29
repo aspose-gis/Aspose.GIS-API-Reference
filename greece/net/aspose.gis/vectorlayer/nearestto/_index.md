@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Λαμβάνει το πλησιέστερο χαρακτηριστικό στην παρεχόμενη συντεταγμένη.
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Επιστρέφει το κοντινότερο χαρακτηριστικό στη δοθείσα συντεταγμένη"
 type: docs
-weight: 150
+weight: 170
 url: /el/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Λαμβάνει το πλησιέστερο χαρακτηριστικό στην παρεχόμενη συντεταγμένη.
+Λαμβάνει το πλησιέστερο χαρακτηριστικό στη δοσμένη συντεταγμένη.
 
 ```csharp
 public Feature NearestTo(double x, double y)
@@ -16,25 +16,25 @@ public Feature NearestTo(double x, double y)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Double | Χ της συντεταγμένης. |
-| y | Double | Υ της συντεταγμένης. |
+| x | Double | X της συντεταγμένης. |
+| y | Double | Y της συντεταγμένης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το πλησιέστερο χαρακτηριστικό στην παρεχόμενη συντεταγμένη.
+Το κοντινότερο χαρακτηριστικό στη δοθείσα συντεταγμένη.
 
 ### Δείτε επίσης
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Λαμβάνει το πλησιέστερο χαρακτηριστικό στο παρεχόμενο σημείο.
+Λαμβάνει το πλησιέστερο χαρακτηριστικό στο δοσμένο σημείο.
 
 ```csharp
 public Feature NearestTo(IPoint point)
@@ -42,25 +42,25 @@ public Feature NearestTo(IPoint point)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| point | IPoint | Το σημείο. |
+| σημείο | IPoint | Το σημείο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το πλησιέστερο χαρακτηριστικό στο παρεχόμενο σημείο.
+Το κοντινότερο χαρακτηριστικό στο δοθέν σημείο.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το σημείο είναι`null`. |
-| ArgumentException | Το σημείο είναι κενό ή δεν ισχύει. |
+| ArgumentNullException | Το Point είναι `null`. |
+| ArgumentException | Το Point είναι κενό ή μη έγκυρο. |
 
 ### Δείτε επίσης
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

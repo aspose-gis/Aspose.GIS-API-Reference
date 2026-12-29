@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.Labeling
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorMapLayer ιδιοκτησία. Καθορίζει τις επιλογές παραμόρφωσης του επιπέδου χάρτη.
+title: "VectorMapLayer.Labeling"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VectorMapLayer ιδιότητα. Καθορίζει τις επιλογές παραμόρφωσης του χάρτη στρώματος"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering/vectormaplayer/labeling/
 ---
 ## VectorMapLayer.Labeling property
 
-Καθορίζει τις επιλογές παραμόρφωσης του επιπέδου χάρτη.
+Καθορίζει τις επιλογές warp του επιπέδου χάρτη.
 
 ```csharp
 public Labeling Labeling { get; set; }
@@ -18,7 +18,7 @@ public Labeling Labeling { get; set; }
 
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../vectormaplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

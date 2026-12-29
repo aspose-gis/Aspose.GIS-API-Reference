@@ -1,7 +1,7 @@
 ---
-title: KmlIconResource.KmlIconResource
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlIconResource κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlIconResource.KmlIconResource"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής KmlIconResource. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmliconresource/kmliconresource/
@@ -17,7 +17,7 @@ public KmlIconResource()
 ### Δείτε επίσης
 
 * class [KmlIconResource](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

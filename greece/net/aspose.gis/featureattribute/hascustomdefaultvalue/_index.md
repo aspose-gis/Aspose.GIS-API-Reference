@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν η προκαθορισμένη προεπιλεγμένη τιμή για αυτό το χαρακτηριστικό αντικαταστάθηκε με μια προσαρμοσμένη τιμή.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttribute ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν η προκαθορισμένη προεπιλεγμένη τιμή για αυτό το χαρακτηριστικό αντικαταστάθηκε με προσαρμοσμένη τιμή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν η προκαθορισμένη προεπιλεγμένη τιμή για αυτό το χαρακτηριστικό αντικαταστάθηκε με μια προσαρμοσμένη τιμή.
+Λαμβάνει μια τιμή που υποδεικνύει εάν η προ-ορισμένη προεπιλεγμένη τιμή για αυτό το χαρακτηριστικό αντικαταστάθηκε με προσαρμοσμένη τιμή.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`αληθής` εάν αυτή η παρουσία έχει μια προσαρμοσμένη προεπιλεγμένη τιμή. σε διαφορετική περίπτωση,`ψευδής` .
+`true` εάν αυτή η παρουσία έχει προσαρμοσμένη προεπιλεγμένη τιμή· διαφορετικά, `false`.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εκτός εάνObject) ονομάστηκε, αξία αυτού του ακινήτου είναι`ψευδής` .
+Εκτός εάν κλήθηκε Object), η τιμή αυτής της ιδιότητας είναι `false`.
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

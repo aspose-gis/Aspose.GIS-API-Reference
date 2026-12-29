@@ -1,14 +1,14 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapLayersGenerator μέθοδος. Δημιουργία χάρτη.
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος MapLayersGenerator. Παράγει χάρτη"
 type: docs
-weight: 20
+weight: 30
 url: /el/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
 
-Δημιουργία χάρτη.
+Δημιουργήστε χάρτη.
 
 ```csharp
 public static Map ProduceMap(MapGeneratorOptions options)
@@ -16,9 +16,9 @@ public static Map ProduceMap(MapGeneratorOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| options | MapGeneratorOptions | Επιλογές δημιουργίας χαρτών. |
+| επιλογές | MapGeneratorOptions | Επιλογές δημιουργού χάρτη. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ο ολοκληρωμένος χάρτης.
 
@@ -27,7 +27,7 @@ public static Map ProduceMap(MapGeneratorOptions options)
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

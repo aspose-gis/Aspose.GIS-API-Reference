@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Equals
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
+title: "VectorLayer.Equals"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο"
 type: docs
 weight: 130
 url: /el/net/aspose.gis/vectorlayer/equals/
 ---
 ## VectorLayer.Equals method
 
-Καθορίζει εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
+Καθορίζει εάν το συγκεκριμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,16 +16,16 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | Το αντικείμενο προς σύγκριση με το τρέχον αντικείμενο. |
+| obj | Object | Το αντικείμενο για σύγκριση με το τρέχον αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο. διαφορετικά, ψευδής.
+true εάν το καθορισμένο αντικείμενο είναι ίσο με το τρέχον αντικείμενο· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

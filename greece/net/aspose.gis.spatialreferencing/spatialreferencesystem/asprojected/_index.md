@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsProjected
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. Επιστρέφει αυτό το SRS που έχει μετατραπεί σεProjectedSpatialReferenceSystem . ΧρήσηType για να μάθετε αν είναι δυνατή η μετατροπή.
+title: "SpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SpatialReferenceSystem. Επιστρέφει αυτό το SRS μετατρεπόμενο σε ProjectedSpatialReferenceSystem. Χρησιμοποιήστε Type για να διαπιστώσετε αν η μετατροπή είναι δυνατή."
 type: docs
 weight: 70
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/asprojected/
 ---
 ## SpatialReferenceSystem.AsProjected property
 
-Επιστρέφει αυτό το SRS που έχει μετατραπεί σε[`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/) . Χρήση[`Type`](../type/) για να μάθετε αν είναι δυνατή η μετατροπή.
+Επιστρέφει αυτό το SRS μετατρεπόμενο σε [`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/). Χρησιμοποιήστε [`Type`](../type/) για να διαπιστώσετε αν η μετατροπή είναι δυνατή.
 
 ```csharp
 public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -16,7 +16,7 @@ public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Η μετατροπή δεν είναι δυνατή. |
 
@@ -24,7 +24,7 @@ public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

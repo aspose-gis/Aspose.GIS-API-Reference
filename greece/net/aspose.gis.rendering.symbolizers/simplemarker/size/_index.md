@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.Size
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker ιδιοκτησία. Καθορίζει το μέγεθος του δείκτη.
+title: "SimpleMarker.Size"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleMarker. Καθορίζει το μέγεθος του δείκτη"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/size/
@@ -16,15 +16,15 @@ public Measurement Size { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | Η τιμή είναι μικρότερη από το μηδέν. |
+| ArgumentOutOfRangeException | Η τιμή είναι μικρότερη του μηδενός. |
 
 ### Δείτε επίσης
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

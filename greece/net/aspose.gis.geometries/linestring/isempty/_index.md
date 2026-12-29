@@ -1,27 +1,27 @@
 ---
-title: LineString.IsEmpty
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineString ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι κενή.
+title: "LineString.IsEmpty"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LineString. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι κενή"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.geometries/linestring/isempty/
 ---
 ## LineString.IsEmpty property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι κενή.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο είναι κενό.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτή η περίπτωση είναι κενή. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία είναι κενή· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [LineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

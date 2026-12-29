@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.WriteBoundingBoxes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoJsonOptions ιδιοκτησία. Καθορίζει εάν τα αντικείμενα GeoJSON θα πρέπει να περιλαμβάνονται πληροφορίες σχετικά με το εύρος συντεταγμένων για τις Γεωμετρίες του. Εάν έχει οριστεί σεtrue  ένα μέλος bbox δημιουργείται για κάθε γεωμετρία όχι null όταν προστίθεται στο επίπεδο. Η προεπιλεγμένη τιμή είναιfalse .
+title: "GeoJsonOptions.WriteBoundingBoxes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeoJsonOptions. Καθορίζει εάν τα αντικείμενα GeoJSON πρέπει να περιλαμβάνουν πληροφορίες για το εύρος συντεταγμένων των Γεωμετριών τους. Εάν οριστεί σε true, δημιουργείται ένα μέλος bbox για κάθε γεωμετρία που δεν είναι null όταν προστίθεται στο στρώμα. Η προεπιλεγμένη τιμή είναι false."
 type: docs
 weight: 110
 url: /el/net/aspose.gis.formats.geojson/geojsonoptions/writeboundingboxes/
 ---
 ## GeoJsonOptions.WriteBoundingBoxes property
 
-Καθορίζει εάν τα αντικείμενα GeoJSON θα πρέπει να περιλαμβάνονται πληροφορίες σχετικά με το εύρος συντεταγμένων για τις Γεωμετρίες του. Εάν έχει οριστεί σε`true` , ένα μέλος "bbox" δημιουργείται για κάθε γεωμετρία (όχι null) όταν προστίθεται στο επίπεδο. Η προεπιλεγμένη τιμή είναι`false` .
+Καθορίζει εάν τα αντικείμενα GeoJSON πρέπει να περιλαμβάνουν πληροφορίες για το εύρος συντεταγμένων των γεωμετριών τους. Εάν οριστεί σε `true`, ένα μέλος \"bbox\" δημιουργείται για κάθε γεωμετρία (μη μηδενική) όταν προστίθεται στο στρώμα. Η προεπιλεγμένη τιμή είναι `false`.
 
 ```csharp
 public bool WriteBoundingBoxes { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
 Αυτή είναι μια επιλογή δημιουργίας - δεν επηρεάζει το άνοιγμα.
 
 ### Δείτε επίσης
 
 * class [GeoJsonOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

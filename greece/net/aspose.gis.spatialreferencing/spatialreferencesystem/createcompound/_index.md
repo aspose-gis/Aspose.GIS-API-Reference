@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateCompound
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργία ένωσης SRS.
+title: "SpatialReferenceSystem.CreateCompound"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem μέθοδος. Δημιουργήστε σύνθετο SRS"
 type: docs
 weight: 340
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/createcompound/
 ---
 ## SpatialReferenceSystem.CreateCompound method
 
-Δημιουργία ένωσης SRS.
+Δημιουργήστε σύνθετο SRS.
 
 ```csharp
 public static CompoundSpatialReferenceSystem CreateCompound(string name, 
@@ -17,28 +17,28 @@ public static CompoundSpatialReferenceSystem CreateCompound(string name,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα νέου SRS. |
-| head | SpatialReferenceSystem | Επικεφαλής SRS του νέου SRS. |
-| tail | SpatialReferenceSystem | Ουρά SRS νέου SRS. |
-| identifier | Identifier | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η επισύναψη ενός αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους SRS. Εναπόκειται σε εσάς να διασφαλίσετε τη συνοχή του αναγνωριστικού και των παραμέτρων SRS. |
+| όνομα | String | Όνομα του νέου SRS. |
+| κεφαλή | SpatialReferenceSystem | Κεφαλή SRS του νέου SRS. |
+| ουρά | SpatialReferenceSystem | Ουρά SRS του νέου SRS. |
+| αναγνωριστικό | Αναγνωριστικό | Αναγνωριστικό, που θα προσαρτηθεί στο SRS. Η προσθήκη ενός Αναγνωριστικού δεν θα τροποποιήσει άλλες παραμέτρους του SRS. Εξαρτάται από εσάς να διασφαλίσετε τη συνέπεια του αναγνωριστικού και των παραμέτρων του SRS. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέα ένωση SRS.
+Νέο Σύνθετο SRS.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Οποιοδήποτε επιχείρημα εκτός από*identifier* είναι`null` . |
-| InvalidOperationException | *head* ή*tail* είναι τα ίδια σύνθετα SRS. |
+| ArgumentNullException | Οποιοδήποτε όρισμα εκτός του *identifier* είναι `null`. |
+| InvalidOperationException | *head* ή *tail* είναι σύνθετα SRS από μόνα τους. |
 
 ### Δείτε επίσης
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

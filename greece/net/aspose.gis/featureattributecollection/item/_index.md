@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection ιδιοκτησία. Λαμβάνει ή ορίζει τοFeatureAttribute στον καθορισμένο δείκτη.
+title: "FeatureAttributeCollection.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection ιδιότητα. Επιστρέφει ή ορίζει το FeatureAttribute στο καθορισμένο δείκτη"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-Λαμβάνει ή ορίζει το[`FeatureAttribute`](../../featureattribute/) στον καθορισμένο δείκτη.
+Αποκτά ή ορίζει το [`FeatureAttribute`](../../featureattribute/) στο καθορισμένο δείκτη.
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
@@ -16,31 +16,31 @@ public FeatureAttribute this[int index] { get; set; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο μηδενικός δείκτης του χαρακτηριστικού προς λήψη ή ορισμό. |
+| δείκτης | Ο δείκτης μηδενικής βάσης του χαρακτηριστικού για λήψη ή ορισμό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το χαρακτηριστικό στο καθορισμένο ευρετήριο.
+Το χαρακτηριστικό στο καθορισμένο δείκτη.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
-| InvalidOperationException | Προσπαθήστε να τροποποιήσετε μια κλειδωμένη συλλογή. |
+| InvalidOperationException | Προσπάθεια τροποποίησης μιας κλειδωμένης συλλογής. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-Λαμβάνει ή ορίζει το[`FeatureAttribute`](../../featureattribute/) με καθορισμένο όνομα.
+Αποκτά ή ορίζει το [`FeatureAttribute`](../../featureattribute/) με καθορισμένο όνομα.
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
@@ -48,23 +48,23 @@ public FeatureAttribute this[string name] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| name | Όνομα των χαρακτηριστικών. |
+| όνομα | Όνομα των χαρακτηριστικών. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το χαρακτηριστικό με το καθορισμένο όνομα ή`null` αν δεν βρεθεί.
+Το χαρακτηριστικό με το καθορισμένο όνομα, ή `null` αν δεν βρεθεί.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι`null`. |
+| ArgumentNullException | Το όνομα του χαρακτηριστικού είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

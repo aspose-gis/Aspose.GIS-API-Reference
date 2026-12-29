@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.CanBeNull
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία μπορεί να είναι null.
+title: "FeatureAttribute.CanBeNull"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttribute ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία μπορεί να είναι null"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/featureattribute/canbenull/
@@ -14,20 +14,20 @@ url: /el/net/aspose.gis/featureattribute/canbenull/
 public bool CanBeNull { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτή η περίπτωση μπορεί να είναι μηδενική? σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία μπορεί να είναι `null`; διαφορετικά, `false`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το χαρακτηριστικό είναι κλειδωμένο. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

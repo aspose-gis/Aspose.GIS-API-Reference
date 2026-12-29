@@ -1,7 +1,7 @@
 ---
-title: WarpOptions.WarpOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: WarpOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "WarpOptions.WarpOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής WarpOptions. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster/warpoptions/warpoptions/
@@ -17,7 +17,7 @@ public WarpOptions()
 ### Δείτε επίσης
 
 * class [WarpOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../warpoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

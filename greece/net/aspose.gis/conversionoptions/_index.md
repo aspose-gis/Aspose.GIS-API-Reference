@@ -1,9 +1,9 @@
 ---
-title: Class ConversionOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.ConversionOptions τάξη. Επιλογές για μετατροπή δεδομένων μεταξύ μορφών.
+title: "Κλάση ConversionOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.ConversionOptions class. Επιλογές για τη μετατροπή δεδομένων μεταξύ μορφών"
 type: docs
-weight: 50
+weight: 1400
 url: /el/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
@@ -16,22 +16,22 @@ public class ConversionOptions
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [ConversionOptions](conversionoptions/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά. Μας επιτρέπει να μετονομάσουμε ή να εξαιρέσουμε χαρακτηριστικά προορισμού. Εάν όχι`null` καλείται για κάθε χαρακτηριστικό του επιπέδου πηγής και αναμένεται να το αλλάξει εάν είναι απαραίτητο. |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Επιλογές ειδικά για το πρόγραμμα οδήγησης για το επίπεδο προορισμού. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Χωρικό σύστημα αναφοράς για εκχώρηση στο επίπεδο προορισμού. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Επιλογές ειδικές για το πρόγραμμα οδήγησης για το επίπεδο πηγής. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Ένας προσαρμοσμένος μετατροπέας για ιδιότητες. Επιτρέπει την μετονομασία ή την εξαίρεση των ιδιοτήτων προορισμού. Εάν δεν είναι `null`, καλείται για κάθε ιδιότητα του επιπέδου προέλευσης και αναμένεται να την αλλάξει εάν είναι απαραίτητο. |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Επιλογές ειδικές για τον οδηγό για το επίπεδο προορισμού. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Σύστημα αναφοράς χώρου που θα ανατεθεί στο επίπεδο προορισμού. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Επιλογές ειδικές για τον οδηγό για το επίπεδο προέλευσης. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

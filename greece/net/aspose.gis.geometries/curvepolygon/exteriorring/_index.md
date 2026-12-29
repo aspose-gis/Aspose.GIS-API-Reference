@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.ExteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon ιδιοκτησία. Παίρνει το εξωτερικό δαχτυλίδι.
+title: "CurvePolygon.ExteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CurvePolygon. Λαμβάνει το εξωτερικό δακτύλιο"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/curvepolygon/exteriorring/
 ---
 ## CurvePolygon.ExteriorRing property
 
-Παίρνει το εξωτερικό δαχτυλίδι.
+Αποκτά το εξωτερικό δακτύλιο.
 
 ```csharp
 public ICurve ExteriorRing { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Ο εξωτερικός δακτύλιος.
+Η τιμή του εξωτερικού δακτυλίου.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και[`SpatialReferenceSystem`](../spatialreferencesystem/) του επιχειρήματος δεν είναι και τα δύο`null` και δεν είναι ίσα μεταξύ τους. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτού του γεωμετρικού αντικειμένου και [`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

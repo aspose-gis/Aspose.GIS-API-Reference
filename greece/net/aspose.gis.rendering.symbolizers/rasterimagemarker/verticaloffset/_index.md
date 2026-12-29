@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.VerticalOffset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterImageMarker ιδιοκτησία. Καθορίζει την κατακόρυφη μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης σχήματος.
+title: "RasterImageMarker.VerticalOffset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterImageMarker. Καθορίζει την κατακόρυφη μετατόπιση από μια θέση σημείου προς το σημείο αγκύρωσης του σχήματος"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/
 ---
 ## RasterImageMarker.VerticalOffset property
 
-Καθορίζει την κατακόρυφη μετατόπιση από μια θέση σημείου στο σημείο αγκύρωσης σχήματος.
+Καθορίζει την κάθετη απόσταση από τη θέση ενός σημείου μέχρι το σημείο αγκύρωσης του σχήματος.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

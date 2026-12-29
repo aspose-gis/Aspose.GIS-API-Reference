@@ -1,14 +1,14 @@
 ---
-title: PolygonGeneratorOptions.PolygonGeneratorOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PolygonGeneratorOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "PolygonGeneratorOptions.PolygonGeneratorOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής PolygonGeneratorOptions. Δημιουργεί ένα αντικείμενο με προεπιλεγμένα αρχικά πεδία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geotools/polygongeneratoroptions/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Δημιουργήστε ένα αντικείμενο με προεπιλεγμένα αρχικά πεδία.
 
 ```csharp
 public PolygonGeneratorOptions()
@@ -17,7 +17,7 @@ public PolygonGeneratorOptions()
 ### Δείτε επίσης
 
 * class [PolygonGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

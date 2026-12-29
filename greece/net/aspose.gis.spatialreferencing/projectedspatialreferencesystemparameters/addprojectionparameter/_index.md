@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AddProjectionParameter
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters μέθοδος. Προσθέτει την παράμετρο προβολής σε αυτό το SRS. Εάν έχει ήδη προστεθεί παράμετρος με τέτοιο όνομα  ενημερώστε την.
+title: "ProjectedSpatialReferenceSystemParameters.AddProjectionParameter"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystemParameters method. Προσθέτει παράμετρο προβολής σε αυτό το SRS. Εάν μια παράμετρος με αυτό το όνομα έχει ήδη προστεθεί, την ενημερώνει."
 type: docs
 weight: 100
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/addprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AddProjectionParameter method
 
-Προσθέτει την παράμετρο προβολής σε αυτό το SRS. Εάν έχει ήδη προστεθεί παράμετρος με τέτοιο όνομα - ενημερώστε την.
+Προσθέτει παράμετρο προβολής σε αυτό το SRS. Εάν υπάρχει ήδη παράμετρος με αυτό το όνομα, την ενημερώνει.
 
 ```csharp
 public void AddProjectionParameter(string parameterName, double value)
@@ -16,19 +16,19 @@ public void AddProjectionParameter(string parameterName, double value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| parameterName | String | Όνομα παραμέτρου προβολής. |
-| value | Double | Τιμή παραμέτρου. Η μονάδα αξίας πρέπει να είναι μέσα[`LinearUnit`](../linearunit/) ή[`AngularUnit`](../../geographicspatialreferencesystem/angularunit/) του[`Base`](../base/) . |
+| parameterName | String | Όνομα της παραμέτρου προβολής. |
+| value | Double | Τιμή της παραμέτρου. Η μονάδα της τιμής πρέπει να είναι σε [`LinearUnit`](../linearunit/) ή [`AngularUnit`](../../geographicspatialreferencesystem/angularunit/) του [`Base`](../base/). |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | *parameterName* είναι μηδενικό. |
+| ArgumentNullException | *parameterName* είναι null. |
 
 ### Δείτε επίσης
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

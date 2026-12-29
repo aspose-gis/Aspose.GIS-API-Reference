@@ -1,14 +1,14 @@
 ---
-title: Class TransformationException
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.SpatialReferencing.TransformationException τάξη. Η εξαίρεση μετασχηματισμού δημιουργείται όταν παρουσιάζεται σφάλμα κατά τον μετασχηματισμό της συντεταγμένης ή κατά τη δημιουργία του μετασχηματισμού.
+title: "Κλάση TransformationException"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.SpatialReferencing.TransformationException. Η εξαίρεση μετασχηματισμού ρίχνεται όταν συμβαίνει σφάλμα κατά τη μετατροπή της συντεταγμένης ή κατά τη δημιουργία του μετασχηματισμού"
 type: docs
-weight: 2280
+weight: 4730
 url: /el/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
 
-Η εξαίρεση μετασχηματισμού δημιουργείται όταν παρουσιάζεται σφάλμα κατά τον μετασχηματισμό της συντεταγμένης ή κατά τη δημιουργία του μετασχηματισμού.
+Η εξαίρεση μετασχηματισμού προκαλείται όταν εμφανίζεται σφάλμα κατά τη μετατροπή του συντεταγμένου ή κατά τη δημιουργία του μετασχηματισμού.
 
 ```csharp
 public class TransformationException : Exception
@@ -16,15 +16,15 @@ public class TransformationException : Exception
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [TransformationException](transformationexception/#constructor)() | Δημιουργία νέας παρουσίας. |
-| [TransformationException](transformationexception/#constructor_1)(string) | Δημιουργία νέας παρουσίας. |
-| [TransformationException](transformationexception/#constructor_2)(string, Exception) | Δημιουργία νέας παρουσίας. |
+| [TransformationException](transformationexception/#constructor)() | Δημιουργήστε νέα παρουσία. |
+| [TransformationException](transformationexception/#constructor_1)(string) | Δημιουργήστε νέα παρουσία. |
+| [TransformationException](transformationexception/#constructor_2)(string, Exception) | Δημιουργήστε νέα παρουσία. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

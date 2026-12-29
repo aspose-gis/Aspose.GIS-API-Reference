@@ -1,9 +1,9 @@
 ---
-title: Class Renderer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Renderer τάξη. Μια βασική κλάση για renderers.
+title: "Κλάση Renderer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.Rendering.Renderer. Μια βασική κλάση για renderers"
 type: docs
-weight: 1770
+weight: 4220
 url: /el/net/aspose.gis.rendering/renderer/
 ---
 ## Renderer class
@@ -16,14 +16,14 @@ public abstract class Renderer
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Αποδίδει χάρτη. |
 | [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Αποδίδει χάρτη. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

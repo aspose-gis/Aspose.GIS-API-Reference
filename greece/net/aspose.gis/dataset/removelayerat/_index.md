@@ -1,14 +1,14 @@
 ---
-title: Dataset.RemoveLayerAt
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Αφαιρεί το διανυσματικό επίπεδο σε καθορισμένο ευρετήριο.
+title: "Dataset.RemoveLayerAt"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Dataset. Αφαιρεί το διανυσματικό επίπεδο στον καθορισμένο δείκτη"
 type: docs
-weight: 140
+weight: 160
 url: /el/net/aspose.gis/dataset/removelayerat/
 ---
 ## Dataset.RemoveLayerAt method
 
-Αφαιρεί το διανυσματικό επίπεδο σε καθορισμένο ευρετήριο.
+Αφαιρεί το διανυσματικό στρώμα στον καθορισμένο δείκτη.
 
 ```csharp
 public virtual void RemoveLayerAt(int index)
@@ -16,11 +16,11 @@ public virtual void RemoveLayerAt(int index)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Ευρετήριο του στρώματος |
+| δείκτης | Int32 | Δείκτης του επιπέδου |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 | NotSupportedException | Η αφαίρεση στρώματος δεν υποστηρίζεται. |
@@ -30,7 +30,7 @@ public virtual void RemoveLayerAt(int index)
 ### Δείτε επίσης
 
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

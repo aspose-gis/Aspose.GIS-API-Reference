@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Στυλ για εφαρμογή στο κείμενο.
+title: "SimpleLabeling.FontStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleLabeling ιδιότητα. Στυλ που εφαρμόζεται στο κείμενο"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
 ---
 ## SimpleLabeling.FontStyle property
 
-Στυλ για εφαρμογή στο κείμενο.
+Στυλ που εφαρμόζεται στο κείμενο.
 
 ```csharp
 public FontStyle FontStyle { get; set; }
@@ -18,7 +18,7 @@ public FontStyle FontStyle { get; set; }
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,25 +1,25 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Απόδοση Το namespace παρέχει κλάσεις για απόδοση χαρτών.
+title: "Aspose.Gis.Rendering"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Rendering παρέχει κλάσεις για την απόδοση χαρτών."
 type: docs
-weight: 280
+weight: 660
 url: /el/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Απόδοση` Το namespace παρέχει κλάσεις για απόδοση χαρτών.
+`Aspose.Gis.Rendering` namespace παρέχει κλάσεις για απόδοση χαρτών.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [Map](./map/) | Ο χάρτης είναι μια συλλογή επιπέδων που μπορούν να αποδοθούν το ένα πάνω στο άλλο μέσω[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | ΕΝΑ`MapLayer` είναι μια βασική κλάση για στρώματα μέσα στο[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | Ένα στρώμα μέσα[`Map`](../aspose.gis.rendering/map/) που αντιπροσωπεύει δεδομένα επιπέδου ράστερ. |
-| [RasterMapResampling](./rastermapresampling/) | Αυτή η κλάση περιγράφει τον τρόπο επαναδειγματοληψίας ενός επιπέδου ράστερ κατά την απόδοση ενός χάρτη. |
+| [Map](./map/) | Το Map είναι μια συλλογή επιπέδων που μπορούν να αποδοθούν το ένα πάνω στο άλλο μέσω του [`Renderer`](../aspose.gis.rendering/renderer/). |
+| [MapLayer](./maplayer/) | Το `MapLayer` είναι μια βασική κλάση για επίπεδα μέσα στο [`Map`](../aspose.gis.rendering/map/). |
+| [RasterMapLayer](./rastermaplayer/) | Ένα επίπεδο μέσα στο [`Map`](../aspose.gis.rendering/map/) που αντιπροσωπεύει δεδομένα raster επιπέδου. |
+| [RasterMapResampling](./rastermapresampling/) | Αυτή η κλάση περιγράφει πώς να επαναδειγματοληπτεί ένα raster επίπεδο κατά την απόδοση ενός χάρτη. |
 | [Renderer](./renderer/) | Μια βασική κλάση για renderers. |
 | [Renderers](./renderers/) | Renderers για όλες τις υποστηριζόμενες μορφές. |
-| [VectorMapLayer](./vectormaplayer/) | Ένα στρώμα μέσα[`Map`](../aspose.gis.rendering/map/) που αντιπροσωπεύει δεδομένα διανυσματικού επιπέδου. |
-## Δομές
+| [VectorMapLayer](./vectormaplayer/) | Ένα επίπεδο μέσα στο [`Map`](../aspose.gis.rendering/map/) που αντιπροσωπεύει δεδομένα vector επιπέδου. |
+## Structures
 
 | Δομή | Περιγραφή |
 | --- | --- |
@@ -29,9 +29,9 @@ url: /el/net/aspose.gis.rendering/
 | Απαρίθμηση | Περιγραφή |
 | --- | --- |
 | [CapStyle](./capstyle/) | Καθορίζει πώς αποδίδονται οι γραμμές στα άκρα τους. |
-| [FillStyle](./fillstyle/) | Καθορίζει ένα μοτίβο πλήρωσης. |
-| [LineJoin](./linejoin/) | Καθορίζει τον τρόπο απόδοσης των γραμμών σε διασταυρώσεις γραμμικών τμημάτων. |
-| [StrokeStyle](./strokestyle/) | Καθορίζει ένα στυλ διαδρομής. |
-| [Unit](./unit/) | Μια μονάδα μέτρησης. |
+| [FillStyle](./fillstyle/) | Καθορίζει ένα μοτίβο γεμίσματος. |
+| [LineJoin](./linejoin/) | Καθορίζει πώς αποδίδονται οι γραμμές στις τομές των τμημάτων γραμμής. |
+| [StrokeStyle](./strokestyle/) | Καθορίζει ένα στυλ γραμμής. |
+| [Unit](./unit/) | Μονάδα μέτρησης. |
 
 

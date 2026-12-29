@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.Rotation
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointLabelPlacement ιδιοκτησία. Καθορίζει την περιστροφή της ετικέτας σε μοίρες.
+title: "PointLabelPlacement.Rotation"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointLabelPlacement ιδιότητα. Καθορίζει την περιστροφή της ετικέτας σε μοίρες"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.labelings/pointlabelplacement/rotation/
@@ -17,7 +17,7 @@ public double Rotation { get; set; }
 ### Δείτε επίσης
 
 * class [PointLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

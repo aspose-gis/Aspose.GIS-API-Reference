@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.GeoJsonOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoJsonOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "GeoJsonOptions.GeoJsonOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeoJsonOptions κατασκευαστής. Δημιουργία νέου αντικειμένου"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.geojson/geojsonoptions/geojsonoptions/
 ---
 ## GeoJsonOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public GeoJsonOptions()
@@ -17,7 +17,7 @@ public GeoJsonOptions()
 ### Δείτε επίσης
 
 * class [GeoJsonOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

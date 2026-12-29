@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Overlaps
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Καθορίζει εάν αυτή η γεωμετρία επικαλύπτεται με μια καθορισμένη γεωμετρία.
+title: "IGeometry.Overlaps"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry μέθοδος. Καθορίζει εάν αυτή η γεωμετρία επικαλύπτεται με μια καθορισμένη γεωμετρία"
 type: docs
 weight: 280
 url: /el/net/aspose.gis.geometries/igeometry/overlaps/
@@ -16,36 +16,40 @@ public bool Overlaps(IGeometry other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | IGeometry | Μια γεωμετρία. |
+| άλλο | IGeometry | Μια γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν αυτή η γεωμετρία «επικαλύπτεται χωρικά» μια άλλη γεωμετρία.`false` διαφορετικά.
+`true` εάν αυτή η γεωμετρία "spatially overlaps" άλλη γεωμετρία. `false` διαφορετικά.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Μία από τις γεωμετρίες δεν είναι έγκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμες. Μπορείτε να χρησιμοποιήσετε[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) προκειμένου να μετατραπούν οι γεωμετρίες στο ίδιο σύστημα αναφοράς spatial . |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Μία από τις γεωμετρίες είναι άκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμα. Μπορείτε να χρησιμοποιήσετε [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) για να μετατρέψετε τις γεωμετρίες στο ίδιο σύστημα αναφοράς χώρου. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος ελέγχει εάν οι γεωμετρίες είναι αλληλοεπικαλυπτόμενες ως προς τον πίνακα τομής DE-9IM. Δύο γεωμετρίες επικαλύπτονται εάν έχουν μερικά αλλά όχι όλα τα εσωτερικά σημεία κοινά και η τομή των geometries έχει την ίδια διάσταση με τις ίδιες τις γεωμετρίες. Για δύοPoint γεωμετρίες ή δύοSurface γεωμετρίες this μέθοδος είναι ισοδύναμη με: Για δύοLine γεωμετρίες αυτή η μέθοδος είναι ισοδύναμη με: Για δύο γεωμετρίες με μη ίσες[`Dimension`](../dimension/) αυτή η μέθοδος επιστρέφει πάντα`false`. Ανατρέξτε στο OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με τη σχέση DE-9IM και "χωρικές επικαλύψεις".
+Αυτή η μέθοδος ελέγχει εάν οι γεωμετρίες επικαλύπτονται σύμφωνα με το μήτρα τομής DE-9IM. Δύο γεωμετρίες επικαλύπτονται εάν έχουν κάποια αλλά όχι όλα τα εσωτερικά σημεία κοινά και η τομή των γεωμετριών έχει την ίδια διάσταση με τις ίδιες τις γεωμετρίες. Για δύο γεωμετρίες Point ή δύο γεωμετρίες Surface αυτή η μέθοδος είναι ισοδύναμη με:
 
 ```csharp
 this.Relate(other, "T*T***T**");
 ```
 
+Για δύο γεωμετρίες Line αυτή η μέθοδος είναι ισοδύναμη με:
+
 ```csharp
 this.Relate(other, "1*T***T**");
 ```
 
+Για δύο γεωμετρίες με μη ίσες [`Dimension`](../dimension/) αυτή η μέθοδος πάντα επιστρέφει `false`. Δείτε την OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "spatially overlaps".
+
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

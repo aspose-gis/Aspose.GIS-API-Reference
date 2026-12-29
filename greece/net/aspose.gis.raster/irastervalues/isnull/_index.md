@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.IsNull
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterValues μέθοδος. Ελέγχει εάν η τιμή ράστερ έχει οριστεί στην καθορισμένη ζώνη.
+title: "IRasterValues.IsNull"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IRasterValues. Ελέγχει αν η τιμή raster έχει οριστεί στην καθορισμένη ζώνη"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.raster/irastervalues/isnull/
 ---
 ## IRasterValues.IsNull method
 
-Ελέγχει εάν η τιμή ράστερ έχει οριστεί στην καθορισμένη ζώνη.
+Ελέγχει εάν η τιμή ραστερ έχει οριστεί στην καθορισμένη ζώνη.
 
 ```csharp
 public bool IsNull(int bandIndex = 0)
@@ -16,16 +16,16 @@ public bool IsNull(int bandIndex = 0)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bandIndex | Int32 | Ο δείκτης του συγκροτήματος. Η αρίθμηση ξεκινά από το 0. |
+| bandIndex | Int32 | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Επιστρέψτε "false" εάν δεν υπάρχει.
+Επιστρέφει 'false' αν δεν υπάρχει.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastervalues/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

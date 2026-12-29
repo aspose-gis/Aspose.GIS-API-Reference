@@ -1,14 +1,14 @@
 ---
-title: Class JpegRenderer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer τάξη. ΑRenderer που αποδίδειMap σε αρχείο JPEG.
+title: "Κλάση JpegRenderer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Formats.Jpeg.JpegRenderer class. Ένας Renderer που αποδίδει το Map σε αρχείο JPEG"
 type: docs
-weight: 1570
+weight: 4020
 url: /el/net/aspose.gis.rendering.formats.jpeg/jpegrenderer/
 ---
 ## JpegRenderer class
 
-Α[`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../../aspose.gis.rendering/map/) σε αρχείο JPEG.
+Ένας [`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει [`Map`](../../aspose.gis.rendering/map/) σε αρχείο JPEG.
 
 ```csharp
 public class JpegRenderer : Renderer
@@ -16,7 +16,7 @@ public class JpegRenderer : Renderer
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Αποδίδει χάρτη. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Αποδίδει χάρτη. |
@@ -24,7 +24,7 @@ public class JpegRenderer : Renderer
 ### Δείτε επίσης
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Jpeg](../../aspose.gis.rendering.formats.jpeg/)
+* assembly [Aspose.GIS](../../)
 
 

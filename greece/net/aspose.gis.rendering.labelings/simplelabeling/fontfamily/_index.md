@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Οικογένεια γραμματοσειρών για χρήση για απόδοση κειμένου. Η προεπιλογή είναι η τιμή που εξαρτάται από το σύστημα.
+title: "SimpleLabeling.FontFamily"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleLabeling ιδιότητα. Οικογένεια γραμματοσειράς που χρησιμοποιείται για την απόδοση κειμένου. Η προεπιλογή είναι τιμή εξαρτημένη από το σύστημα"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-Οικογένεια γραμματοσειρών για χρήση για απόδοση κειμένου. Η προεπιλογή είναι η τιμή που εξαρτάται από το σύστημα.
+Οικογένεια γραμματοσειράς για την απόδοση του κειμένου. Η προεπιλογή είναι τιμή εξαρτημένη από το σύστημα.
 
 ```csharp
 public string FontFamily { get; set; }
@@ -16,14 +16,14 @@ public string FontFamily { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

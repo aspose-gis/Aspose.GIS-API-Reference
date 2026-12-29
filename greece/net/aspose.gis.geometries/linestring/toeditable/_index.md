@@ -1,7 +1,7 @@
 ---
-title: LineString.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineString μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "LineString.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineString μέθοδος. Επιστρέφει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 180
 url: /el/net/aspose.gis.geometries/linestring/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/linestring/toeditable/
 public LineString ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [LineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

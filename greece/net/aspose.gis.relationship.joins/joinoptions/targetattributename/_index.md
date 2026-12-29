@@ -1,14 +1,14 @@
 ---
-title: JoinOptions.TargetAttributeName
-second_title: Αναφορά Aspose.GIS για .NET API
-description: JoinOptions ιδιοκτησία. Καθορίζει ένα όνομα χαρακτηριστικού του κύριου επιπέδου στο οποίο θα χρησιμοποιηθεί η τιμήConditionComparer.
+title: "JoinOptions.TargetAttributeName"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα JoinOptions. Καθορίζει ένα όνομα χαρακτηριστικού του κύριου επιπέδου του οποίου η τιμή θα χρησιμοποιηθεί στο ConditionComparer"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.relationship.joins/joinoptions/targetattributename/
 ---
 ## JoinOptions.TargetAttributeName property
 
-Καθορίζει ένα όνομα χαρακτηριστικού του κύριου επιπέδου στο οποίο θα χρησιμοποιηθεί η τιμή[`ConditionComparer`](../conditioncomparer/).
+Καθορίζει ένα όνομα χαρακτηριστικού του κύριου επιπέδου του οποίου η τιμή θα χρησιμοποιηθεί στο [`ConditionComparer`](../conditioncomparer/).
 
 ```csharp
 public string TargetAttributeName { get; set; }
@@ -17,7 +17,7 @@ public string TargetAttributeName { get; set; }
 ### Δείτε επίσης
 
 * class [JoinOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

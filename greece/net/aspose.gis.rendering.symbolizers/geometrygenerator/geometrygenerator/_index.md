@@ -1,7 +1,7 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryGenerator κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryGenerator constructor. Ο προεπιλεγμένος κατασκευαστής."
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
@@ -17,7 +17,7 @@ public GeometryGenerator()
 ### Δείτε επίσης
 
 * class [GeometryGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

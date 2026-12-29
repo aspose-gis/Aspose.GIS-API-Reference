@@ -1,14 +1,14 @@
 ---
-title: Class WebTiles
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Raster.Web.WebTiles τάξη. Παρέχει πρόσβαση σε πλακίδια web.
+title: "Κλάση WebTiles"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Raster.Web.WebTiles κλάση. Παρέχει πρόσβαση σε διαδικτυακά πλακίδια"
 type: docs
-weight: 1450
+weight: 3890
 url: /el/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-Παρέχει πρόσβαση σε πλακίδια web.
+Παρέχει πρόσβαση σε πλακίδια ιστού.
 
 ```csharp
 public abstract class WebTiles : IDisposable
@@ -16,13 +16,13 @@ public abstract class WebTiles : IDisposable
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Εκτελεί εργασίες που καθορίζονται από την εφαρμογή που σχετίζονται με την απελευθέρωση, την αποδέσμευση ή την επαναφορά μη διαχειριζόμενων πόρων. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Εκτελεί εργασίες που ορίζονται από την εφαρμογή και σχετίζονται με την απελευθέρωση, την αποδέσμευση ή την επαναφορά μη διαχειριζόμενων πόρων. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

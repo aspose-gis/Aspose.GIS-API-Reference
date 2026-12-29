@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ConversionOptions ιδιοκτησία. Χωρικό σύστημα αναφοράς για εκχώρηση στο επίπεδο προορισμού.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα ConversionOptions. Σύστημα χωρικής αναφοράς για ανάθεση στο προορισμένο επίπεδο"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 ---
 ## ConversionOptions.DestinationSpatialReferenceSystem property
 
-Χωρικό σύστημα αναφοράς για εκχώρηση στο επίπεδο προορισμού.
+Σύστημα αναφοράς χώρου που θα ανατεθεί στο επίπεδο προορισμού.
 
 ```csharp
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../conversionoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

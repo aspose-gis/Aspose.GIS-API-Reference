@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Target
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystemTransformation ιδιοκτησία. Χωρικό σύστημα αναφοράς στόχου.
+title: "SpatialReferenceSystemTransformation.Target"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystemTransformation ιδιότητα. Σύστημα αναφοράς χώρου-στόχο"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/
 ---
 ## SpatialReferenceSystemTransformation.Target property
 
-Χωρικό σύστημα αναφοράς στόχου.
+Σύστημα αναφοράς χώρου προορισμού.
 
 ```csharp
 public SpatialReferenceSystem Target { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Target { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

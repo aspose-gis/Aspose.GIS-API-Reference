@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.CreateMidpoints
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryOperations μέθοδος. Δημιουργήστε μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση σε κάθε τμήμα.
+title: "GeometryOperations.CreateMidpoints"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryOperations μέθοδος. Δημιουργήστε ενδιάμεσα σημεία προσθέτοντας ένα νέο σημείο στη μέση κάθε τμήματος"
 type: docs
-weight: 20
+weight: 30
 url: /el/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-Δημιουργήστε μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση σε κάθε τμήμα.
+Δημιουργήστε μεσαία σημεία προσθέτοντας ένα νέο σημείο στη μέση κάθε τμήματος.
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
@@ -16,9 +16,9 @@ public static IGeometry CreateMidpoints(IGeometry geometry)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Γεωμετρία για επεξεργασία. |
+| γεωμετρία | IGeometry | Γεωμετρία για επεξεργασία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Η γεωμετρία μετά την επεξεργασία.
 
@@ -26,7 +26,7 @@ public static IGeometry CreateMidpoints(IGeometry geometry)
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geometryoperations/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

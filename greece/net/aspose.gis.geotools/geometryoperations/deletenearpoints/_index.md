@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.DeleteNearPoints
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryOperations μέθοδος. Διαγράψτε σημεία που είναι πολύ κοντά το ένα στο άλλο.
+title: "GeometryOperations.DeleteNearPoints"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryOperations μέθοδος. Διαγράψτε σημεία που είναι πολύ κοντά μεταξύ τους"
 type: docs
-weight: 30
+weight: 40
 url: /el/net/aspose.gis.geotools/geometryoperations/deletenearpoints/
 ---
 ## GeometryOperations.DeleteNearPoints method
 
-Διαγράψτε σημεία που είναι πολύ κοντά το ένα στο άλλο.
+Διαγράψτε σημεία που είναι πολύ κοντά μεταξύ τους.
 
 ```csharp
 public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOptions options)
@@ -16,10 +16,10 @@ public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOp
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Γεωμετρία για τη διαγραφή των πλησιέστερων σημείων. |
-| options | NearPointsCleanerOptions | Επιλογές για τη διαγραφή των πλησιέστερων σημείων. |
+| γεωμετρία | IGeometry | Γεωμετρία για τη διαγραφή των πλησιέστερων σημείων. |
+| επιλογές | NearPointsCleanerOptions | Επιλογές για τη διαγραφή των πλησιέστερων σημείων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Η γεωμετρία μετά τη διαγραφή του πλησιέστερου σημείου.
 
@@ -28,7 +28,7 @@ public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOp
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [NearPointsCleanerOptions](../../nearpointscleaneroptions/)
 * class [GeometryOperations](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geometryoperations/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

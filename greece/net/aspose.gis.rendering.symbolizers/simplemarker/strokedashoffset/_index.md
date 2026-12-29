@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.StrokeDashOffset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker ιδιοκτησία. Καθορίζει την απόσταση από την αρχή μιας γραμμής έως την αρχή ενός σχεδίου παύλας.
+title: "SimpleMarker.StrokeDashOffset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleMarker. Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του μοτίβου παύλας"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/
 ---
 ## SimpleMarker.StrokeDashOffset property
 
-Καθορίζει την απόσταση από την αρχή μιας γραμμής έως την αρχή ενός σχεδίου παύλας.
+Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του μοτίβου παύλας.
 
 ```csharp
 public Measurement StrokeDashOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement StrokeDashOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

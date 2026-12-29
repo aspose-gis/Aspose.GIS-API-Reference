@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.Count
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RuleBasedLabeling ιδιοκτησία. Λαμβάνει τον αριθμό των κανόνων.
+title: "RuleBasedLabeling.Count"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RuleBasedLabeling. Λαμβάνει τον αριθμό των κανόνων."
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
 public int Count { get; }
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ο αριθμός των κανόνων.
 
 ### Δείτε επίσης
 
 * class [RuleBasedLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

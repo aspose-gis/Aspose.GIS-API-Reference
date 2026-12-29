@@ -1,34 +1,34 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence μέθοδος. Λαμβάνει μια χωρική έκταση αυτού του στρώματος.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FeaturesSequence. Λαμβάνει μια χωρική έκταση αυτού του layer"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-Λαμβάνει μια χωρική έκταση αυτού του στρώματος.
+Αποκτά την χωρική έκταση αυτού του στρώματος.
 
 ```csharp
 public virtual Extent GetExtent()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια χωρική έκταση αυτού του στρώματος.
+Μια χωρική έκταση αυτού του layer.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | πετιέται εάν ανοιχτεί το επίπεδο μόνο για εγγραφή. |
+| InvalidOperationException | Εκτοξεύεται εάν το στρώμα ανοίξει μόνο για εγγραφή. |
 
 ### Δείτε επίσης
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

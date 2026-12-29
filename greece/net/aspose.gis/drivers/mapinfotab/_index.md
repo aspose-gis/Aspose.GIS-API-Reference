@@ -1,14 +1,14 @@
 ---
-title: Drivers.MapInfoTab
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή της καρτέλας MapInfo.
+title: "Drivers.MapInfoTab"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τη μορφή MapInfo Tab"
 type: docs
-weight: 130
+weight: 170
 url: /el/net/aspose.gis/drivers/mapinfotab/
 ---
 ## Drivers.MapInfoTab property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή της καρτέλας MapInfo.
+Ένας οδηγός για τη μορφή MapInfo Tab.
 
 ```csharp
 public static MapInfoTabDriver MapInfoTab { get; }
@@ -18,7 +18,7 @@ public static MapInfoTabDriver MapInfoTab { get; }
 
 * class [MapInfoTabDriver](../../../aspose.gis.formats.mapinfotab/mapinfotabdriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

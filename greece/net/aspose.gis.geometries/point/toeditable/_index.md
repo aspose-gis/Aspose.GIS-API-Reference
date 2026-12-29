@@ -1,7 +1,7 @@
 ---
-title: Point.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Point μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "Point.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Point. Επιστρέφει ένα επεξεργάσιμο αντίγραφο αυτού του geometry"
 type: docs
 weight: 150
 url: /el/net/aspose.gis.geometries/point/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/point/toeditable/
 public Point ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [Point](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../point/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

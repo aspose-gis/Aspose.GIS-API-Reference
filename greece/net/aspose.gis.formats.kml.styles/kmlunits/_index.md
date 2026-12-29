@@ -1,30 +1,30 @@
 ---
-title: Enum KmlUnits
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlUnits αρίθμηση. Καθορίζει μονάδες για ένα σύστημα συντεταγμένων εικόνας.
+title: "Απαρίθμηση KmlUnits"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlUnits απαρίθμηση. Καθορίζει τις μονάδες ενός συστήματος συντεταγμένων εικόνας"
 type: docs
-weight: 570
+weight: 2210
 url: /el/net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 ## KmlUnits enumeration
 
-Καθορίζει μονάδες για ένα σύστημα συντεταγμένων εικόνας.
+Καθορίζει τις μονάδες για ένα σύστημα συντεταγμένων εικόνας.
 
 ```csharp
 public enum KmlUnits
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Pixels | `0` | Υποδεικνύει την τιμή x σε pixel. |
-| Fraction | `1` | Υποδεικνύει ότι η τιμή x είναι ένα κλάσμα του εικονιδίου. |
-| InsetPixels | `2` | Υποδεικνύει την εσοχή από τη δεξιά άκρη του εικονιδίου. |
+| Pixels | `0` | Δείχνει την τιμή x σε εικονοστοιχεία. |
+| Fraction | `1` | Δείχνει ότι η τιμή x είναι ένα κλάσμα του εικονιδίου. |
+| InsetPixels | `2` | Δείχνει την εσοχή από τη δεξιά άκρη του εικονιδίου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

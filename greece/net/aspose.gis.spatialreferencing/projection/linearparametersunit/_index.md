@@ -1,7 +1,7 @@
 ---
-title: Projection.LinearParametersUnit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Projection ιδιοκτησία. Μονάδα που χρησιμοποιείται για γραμμικές παραμέτρους.
+title: "Projection.LinearParametersUnit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Projection. Μονάδα που χρησιμοποιείται για γραμμικές παραμέτρους"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/projection/linearparametersunit/
@@ -18,7 +18,7 @@ public Unit LinearParametersUnit { get; }
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

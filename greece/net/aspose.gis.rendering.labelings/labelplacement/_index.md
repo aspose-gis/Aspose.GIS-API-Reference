@@ -1,9 +1,9 @@
 ---
-title: Class LabelPlacement
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Labelings.LabelPlacement τάξη. Η τοποθέτηση ετικετών καθορίζει πώς τοποθετούνται οι ετικέτες σε σχέση με τη γεωμετρία του χαρακτηριστικού.
+title: "Κλάση LabelPlacement"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Labelings.LabelPlacement class. Η τοποθέτηση ετικετών καθορίζει πώς τοποθετούνται οι ετικέτες σε σχέση με τη γεωμετρία των χαρακτηριστικών"
 type: docs
-weight: 1610
+weight: 4060
 url: /el/net/aspose.gis.rendering.labelings/labelplacement/
 ---
 ## LabelPlacement class
@@ -16,13 +16,13 @@ public abstract class LabelPlacement
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Κλωνοποιεί αυτή την περίπτωση. |
+| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Κλωνοποιεί αυτό το αντικείμενο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

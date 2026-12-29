@@ -1,14 +1,14 @@
 ---
-title: CircularString.Reverse
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CircularString μέθοδος. Αντιστρέφει τη σειρά των πόντων σε αυτόCircularString .
+title: "CircularString.Reverse"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος CircularString. Αντιστρέφει τη σειρά των σημείων σε αυτό το CircularString"
 type: docs
 weight: 170
 url: /el/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-Αντιστρέφει τη σειρά των πόντων σε αυτό[`CircularString`](../) .
+Αντιστρέφει τη σειρά των σημείων σε αυτό το [`CircularString`](../).
 
 ```csharp
 public override void Reverse()
@@ -17,7 +17,7 @@ public override void Reverse()
 ### Δείτε επίσης
 
 * class [CircularString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../circularstring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

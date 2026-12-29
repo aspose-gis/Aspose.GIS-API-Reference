@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.StrokeLineJoin
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleFill ιδιοκτησία. Καθορίζει τον τρόπο απόδοσης των γραμμών στη διασταύρωση των ευθύγραμμων τμημάτων.
+title: "SimpleFill.StrokeLineJoin"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleFill ιδιότητα. Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/
 ---
 ## SimpleFill.StrokeLineJoin property
 
-Καθορίζει τον τρόπο απόδοσης των γραμμών στη διασταύρωση των ευθύγραμμων τμημάτων.
+Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής.
 
 ```csharp
 public LineJoin StrokeLineJoin { get; set; }
@@ -18,7 +18,7 @@ public LineJoin StrokeLineJoin { get; set; }
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

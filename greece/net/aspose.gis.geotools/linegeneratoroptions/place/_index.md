@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Place
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineGeneratorOptions ιδιοκτησία. Λειτουργία τοποθέτησης σε δημιουργημένα κελιά.
+title: "LineGeneratorOptions.Place"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineGeneratorOptions property. Λειτουργία τοποθέτησης στα παραγόμενα κελιά"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geotools/linegeneratoroptions/place/
 ---
 ## LineGeneratorOptions.Place property
 
-Λειτουργία τοποθέτησης σε δημιουργημένα κελιά.
+Λειτουργία τοποθέτησης στα παραγόμενα κελιά.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [LineGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

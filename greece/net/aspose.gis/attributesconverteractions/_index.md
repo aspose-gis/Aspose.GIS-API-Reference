@@ -1,14 +1,14 @@
 ---
-title: Class AttributesConverterActions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.AttributesConverterActions τάξη. Προαιρετικές ενέργειες με χαρακτηριστικά του επιπέδου προορισμού.
+title: "Κλάση AttributesConverterActions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.AttributesConverterActions κλάση. Προαιρετικές ενέργειες με ιδιότητες του στρώματος προορισμού."
 type: docs
 weight: 30
 url: /el/net/aspose.gis/attributesconverteractions/
 ---
 ## AttributesConverterActions class
 
-Προαιρετικές ενέργειες με χαρακτηριστικά του επιπέδου προορισμού.
+Προαιρετικές ενέργειες με τα χαρακτηριστικά του στρώματος προορισμού.
 
 ```csharp
 public class AttributesConverterActions
@@ -16,19 +16,19 @@ public class AttributesConverterActions
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [AttributesConverterActions](attributesconverteractions/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Σετ`true` για να εξαιρέσετε το χαρακτηριστικό από το επίπεδο προορισμού. Η αρχική τιμή είναι`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Ορίζει `true` για να εξαιρέσει την ιδιότητα από το στρώμα προορισμού. Η αρχική τιμή είναι `false`. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

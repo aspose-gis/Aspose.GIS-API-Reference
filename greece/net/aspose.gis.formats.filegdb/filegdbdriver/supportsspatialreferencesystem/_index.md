@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.SupportsSpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbDriver μέθοδος. Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+title: "FileGdbDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileGdbDriver. Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό"
 type: docs
-weight: 90
+weight: 100
 url: /el/net/aspose.gis.formats.filegdb/filegdbdriver/supportsspatialreferencesystem/
 ---
 ## FileGdbDriver.SupportsSpatialReferenceSystem method
 
-Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Boolean τιμή, που υποδεικνύει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+Τιμή Boolean, που υποδεικνύει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Η Γεωβάση Αρχείων ESRI υποστηρίζει όλα τα χωρικά συστήματα αναφοράς.
+Το ESRI File Geodatabase υποστηρίζει όλα τα συστήματα αναφοράς χώρου.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

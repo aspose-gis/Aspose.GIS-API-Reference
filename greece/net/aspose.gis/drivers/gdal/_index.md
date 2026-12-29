@@ -1,14 +1,14 @@
 ---
-title: Drivers.GDAL
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή GDAL.
+title: "Drivers.GDAL"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τη μορφή GDAL"
 type: docs
-weight: 50
+weight: 60
 url: /el/net/aspose.gis/drivers/gdal/
 ---
 ## Drivers.GDAL property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή GDAL.
+Ένας οδηγός για τη μορφή GDAL.
 
 ```csharp
 public static GdalDriver GDAL { get; }
@@ -18,7 +18,7 @@ public static GdalDriver GDAL { get; }
 
 * class [GdalDriver](../../../aspose.gis.formats.gdal/gdaldriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

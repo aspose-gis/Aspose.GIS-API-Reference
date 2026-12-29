@@ -1,35 +1,35 @@
 ---
-title: Enum AxisDirection
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.SpatialReferencing.AxisDirection αρίθμηση. Η κατεύθυνση του άξονα καθορίζει την κατεύθυνση στην οποία δείχνει ο άξονας.
+title: "Απαρίθμηση AxisDirection"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Απαρίθμηση Aspose.Gis.SpatialReferencing.AxisDirection. Η κατεύθυνση του άξονα ορίζει τη διεύθυνση προς την οποία δείχνει ο άξονας"
 type: docs
-weight: 2040
+weight: 4490
 url: /el/net/aspose.gis.spatialreferencing/axisdirection/
 ---
 ## AxisDirection enumeration
 
-Η κατεύθυνση του άξονα καθορίζει την κατεύθυνση στην οποία δείχνει ο άξονας.
+Η κατεύθυνση του άξονα ορίζει την κατεύθυνση προς την οποία δείχνει ο άξονας.
 
 ```csharp
 public enum AxisDirection
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
 | Invalid | `0` | Προεπιλεγμένη τιμή. |
-| North | `1` | Άξονας που δείχνει προς βορρά. |
+| North | `1` | Άξονας που δείχνει προς το βορρά. |
 | South | `2` | Άξονας που δείχνει προς το νότο. |
-| East | `3` | Άξονας που δείχνει προς τα ανατολικά. |
-| West | `4` | Άξονας που δείχνει προς τα δυτικά. |
+| East | `3` | Άξονας που δείχνει προς την ανατολή. |
+| West | `4` | Άξονας που δείχνει προς τη δύση. |
 | Up | `5` | Άξονας που δείχνει προς τα πάνω. |
 | Down | `6` | Άξονας που δείχνει προς τα κάτω. |
-| Other | `7` | Άξονας που δείχνει προς κάποια άλλη κατεύθυνση. Αυτός μπορεί να είναι ο άξονας "Χ" στο γεωκεντρικό SRS (δείχνει τον πρώτο μεσημβρινό). |
+| Other | `7` | Άξονας που δείχνει προς κάποια άλλη κατεύθυνση. Αυτό μπορεί να είναι ο άξονας 'X' σε γεωκεντρικό SRS (δείχνει προς τον αρχικό μεσημβρινό). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

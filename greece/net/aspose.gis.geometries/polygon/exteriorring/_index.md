@@ -1,34 +1,38 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon ιδιοκτησία. Παίρνει το εξωτερικό δαχτυλίδι.
+title: "Polygon.ExteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Polygon. Λαμβάνει τον εξωτερικό δακτύλιο"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/polygon/exteriorring/
 ---
 ## Polygon.ExteriorRing property
 
-Παίρνει το εξωτερικό δαχτυλίδι.
+Αποκτά το εξωτερικό δακτύλιο.
 
 ```csharp
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### Αξία περιουσίας
+### Τιμή επιστροφής
 
-Ο εξωτερικός δακτύλιος.
+Ο εξωτερικός δακτύλιος. Επιστρέφει [`ILinearRing`](../../ilinearring/)
+
+### Property Value
+
+Ο εξωτερικός δακτύλιος. Επιστρέφει [`ILinearRing`](../../ilinearring/)
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και[`SpatialReferenceSystem`](../spatialreferencesystem/) του επιχειρήματος δεν είναι και τα δύο`null` και δεν είναι ίσα μεταξύ τους. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτού του γεωμετρικού αντικειμένου και [`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

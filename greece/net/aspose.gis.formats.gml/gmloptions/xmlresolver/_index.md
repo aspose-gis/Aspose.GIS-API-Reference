@@ -1,14 +1,14 @@
 ---
-title: GmlOptions.XmlResolver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GmlOptions ιδιοκτησία. ΑXmlResolver χρησιμοποιείται για την επίλυση εξωτερικών πόρων. Η προεπιλογή είναιXmlUrlResolver .
+title: "GmlOptions.XmlResolver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GmlOptions. Ένας XmlResolver που χρησιμοποιείται για την επίλυση εξωτερικών πόρων. Η προεπιλογή είναι XmlUrlResolver."
 type: docs
 weight: 60
 url: /el/net/aspose.gis.formats.gml/gmloptions/xmlresolver/
 ---
 ## GmlOptions.XmlResolver property
 
-Α`XmlResolver` χρησιμοποιείται για την επίλυση εξωτερικών πόρων. Η προεπιλογή είναιXmlUrlResolver .
+Ένας `XmlResolver` που χρησιμοποιείται για την επίλυση εξωτερικών πόρων. Η προεπιλογή είναι XmlUrlResolver.
 
 ```csharp
 public XmlResolver XmlResolver { get; set; }
@@ -17,7 +17,7 @@ public XmlResolver XmlResolver { get; set; }
 ### Δείτε επίσης
 
 * class [GmlOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

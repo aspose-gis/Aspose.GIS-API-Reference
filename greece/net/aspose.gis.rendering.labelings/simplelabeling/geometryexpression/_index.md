@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.GeometryExpression
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Παρέχει έναν τρόπο αντικατάστασης της γεωμετρίας χαρακτηριστικών με μια τροποποιημένη για επισήμανση. Αυτή η επανάκληση καλείται την πρώτη μετάFeatureBasedConfiguration . Η προεπιλογή είναιnull χρησιμοποιήστε τη γεωμετρία χαρακτηριστικών ως έχει.
+title: "SimpleLabeling.GeometryExpression"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLabeling. Παρέχει έναν τρόπο να αντικαταστήσετε τη γεωμετρία του χαρακτηριστικού με μια τροποποιημένη για επισήμανση. Αυτή η κλήση επιστροφής ενεργοποιείται πρώτη μετά το FeatureBasedConfiguration. Η προεπιλογή είναι null, χρησιμοποιήστε τη γεωμετρία του χαρακτηριστικού όπως είναι."
 type: docs
 weight: 70
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/geometryexpression/
 ---
 ## SimpleLabeling.GeometryExpression property
 
-Παρέχει έναν τρόπο αντικατάστασης της γεωμετρίας χαρακτηριστικών με μια τροποποιημένη για επισήμανση. Αυτή η επανάκληση καλείται την πρώτη μετά[`FeatureBasedConfiguration`](../featurebasedconfiguration/) . Η προεπιλογή είναι`null` (χρησιμοποιήστε τη γεωμετρία χαρακτηριστικών ως έχει).
+Παρέχει έναν τρόπο να αντικαταστήσετε τη γεωμετρία του χαρακτηριστικού με μια τροποποιημένη για επισήμανση. Αυτή η κλήση επιστροφής ενεργοποιείται πρώτη μετά το [`FeatureBasedConfiguration`](../featurebasedconfiguration/). Η προεπιλογή είναι `null` (χρησιμοποιήστε τη γεωμετρία του χαρακτηριστικού όπως είναι).
 
 ```csharp
 public Func<Feature, IGeometry> GeometryExpression { get; set; }
@@ -19,7 +19,7 @@ public Func<Feature, IGeometry> GeometryExpression { get; set; }
 * class [Feature](../../../aspose.gis/feature/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

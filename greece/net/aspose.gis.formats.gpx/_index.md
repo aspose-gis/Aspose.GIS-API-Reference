@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Gpx
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Gpx Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή GPX.
+title: "Aspose.Gis.Formats.Gpx"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.Gpx παρέχει κλάσεις για εργασία με τη μορφή GPX."
 type: docs
-weight: 100
+weight: 310
 url: /el/net/aspose.gis.formats.gpx/
 ---
-`Aspose.Gis.Formats.Gpx` Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή GPX.
+`Aspose.Gis.Formats.Gpx` χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή GPX.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [GpxDriver](./gpxdriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή GPX. |
-| [GpxOptions](./gpxoptions/) | Επιλογές ειδικές για το πρόγραμμα οδήγησης για μορφή GPX. |
+| [GpxDriver](./gpxdriver/) | Ένας οδηγός για τη μορφή GPX. |
+| [GpxOptions](./gpxoptions/) | Επιλογές ειδικές για τον οδηγό της μορφής GPX. |
 
 

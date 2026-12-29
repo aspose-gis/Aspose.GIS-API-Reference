@@ -1,27 +1,27 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "SimpleLabeling.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SimpleLabeling. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 150
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/clone/
 ---
 ## SimpleLabeling.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public SimpleLabeling Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

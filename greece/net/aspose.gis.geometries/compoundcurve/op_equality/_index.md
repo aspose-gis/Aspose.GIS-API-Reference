@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.op_Equality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundCurve μέθοδος. Υλοποιεί τον τελεστή .
+title: "CompoundCurve.op_Equality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος CompoundCurve. Υλοποιεί τον τελεστή"
 type: docs
 weight: 200
 url: /el/net/aspose.gis.geometries/compoundcurve/op_equality/
@@ -16,17 +16,17 @@ public static bool operator ==(CompoundCurve a, CompoundCurve b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | CompoundCurve | Το παράδειγμα Α. |
-| b | CompoundCurve | Η Β περίπτωση. |
+| a | CompoundCurve | Το αντίτυπο A. |
+| b | CompoundCurve | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [CompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../compoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

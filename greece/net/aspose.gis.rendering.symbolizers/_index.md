@@ -1,38 +1,38 @@
 ---
-title: Aspose.Gis.Rendering.Symbolizers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers Ο χώρος ονομάτων παρέχει κλάσεις για τη ρύθμιση παραμέτρων απόδοσης διανυσματικών χαρακτηριστικών.
+title: "Aspose.Gis.Rendering.Symbolizers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Rendering.Symbolizers παρέχει κλάσεις για τη διαμόρφωση της απόδοσης διανυσματικών χαρακτηριστικών."
 type: docs
-weight: 360
+weight: 740
 url: /el/net/aspose.gis.rendering.symbolizers/
 ---
-`Aspose.Gis.Rendering.Symbolizers` Ο χώρος ονομάτων παρέχει κλάσεις για τη ρύθμιση παραμέτρων απόδοσης διανυσματικών χαρακτηριστικών.
+`Aspose.Gis.Rendering.Symbolizers` χώρος ονομάτων παρέχει κλάσεις για τη διαμόρφωση απόδοσης διανυσματικών χαρακτηριστικών.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [GeometryGenerator](./geometrygenerator/) | Διακοσμήστε έναν συμβολισμό για να τροποποιήσετε τη γεωμετρία του χαρακτηριστικού πριν από την απόδοση. |
-| [LayeredSymbolizer](./layeredsymbolizer/) | Ένας συμβολισμός που αποδίδει πολλούς άλλους συμβολιστές. |
-| [MarkerCluster](./markercluster/) | Συμβολιστής συμπλέγματος δεικτών. |
-| [MarkerLine](./markerline/) | Συμβολιστής γραμμής δείκτη. |
-| [MarkerPatternFill](./markerpatternfill/) | Συμβολιστής γεμίσματος μοτίβου δείκτη. |
-| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Εφαρμόζει σωστό συμβολισμό σε μια γεωμετρία χαρακτηριστικών σύμφωνα με τον τύπο της γεωμετρίας του. |
-| [NullVectorSymbolizer](./nullvectorsymbolizer/) | Το`NullSymbolizer` δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
-| [RasterImageMarker](./rasterimagemarker/) | Αυτός ο συμβολισμός αποδίδει μια παρεχόμενη εικόνα ράστερ. |
-| [Rule](./rule/) | Ένας κανόνας που ορίζεται από το χρήστη για[`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) . |
-| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Εφαρμόζει έναν συμβολισμό για να χαρακτηρίζει γεωμετρίες σύμφωνα με κανόνες που καθορίζονται από το χρήστη. |
-| [SimpleFill](./simplefill/) | Απλός συμβολισμός πολυγώνου. |
-| [SimpleLine](./simpleline/) | Απλός συμβολισμός γραμμής. |
-| [SimpleMarker](./simplemarker/) | Απλός συμβολισμός σημείων. |
-| [VectorSymbolizer](./vectorsymbolizer/) | Η αφηρημένη ρίζα για τους συμβολιστές που αποδίδουν διανυσματικά χαρακτηριστικά. |
+| [GeometryGenerator](./geometrygenerator/) | Διακοσμήστε έναν συμβολιστή για να τροποποιήσετε τη γεωμετρία του χαρακτηριστικού πριν από την απόδοση. |
+| [LayeredSymbolizer](./layeredsymbolizer/) | Ένας συμβολιστής που αποδίδει πολλούς άλλους συμβολιστές. |
+| [MarkerCluster](./markercluster/) | Συμβολιστής σύμπλεξης δεικτών. |
+| [MarkerLine](./markerline/) | Συμβολιστής γραμμής δεικτών. |
+| [MarkerPatternFill](./markerpatternfill/) | Συμβολιστής γεμίσματος μοτίβου δεικτών. |
+| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Εφαρμόζει τον σωστό συμβολιστή σε μια γεωμετρία χαρακτηριστικού ανάλογα με τον τύπο της γεωμετρίας. |
+| [NullVectorSymbolizer](./nullvectorsymbolizer/) | Το `NullSymbolizer` δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται. |
+| [RasterImageMarker](./rasterimagemarker/) | Αυτός ο συμβολιστής αποδίδει μια παρεχόμενη ραστερ εικόνα. |
+| [Rule](./rule/) | Κανόνας ορισμένος από τον χρήστη για το [`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/). |
+| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Εφαρμόζει έναν συμβολιστή σε γεωμετρίες χαρακτηριστικών σύμφωνα με κανόνες που ορίζονται από τον χρήστη. |
+| [SimpleFill](./simplefill/) | Απλός συμβολιστής πολυγώνου. |
+| [SimpleLine](./simpleline/) | Απλός συμβολιστής γραμμής. |
+| [SimpleMarker](./simplemarker/) | Απλός συμβολιστής σημείου. |
+| [VectorSymbolizer](./vectorsymbolizer/) | Η αφηρημένη κλάση ρίζας για τους συμβολιστές που αποδίδουν διανυσματικά χαρακτηριστικά. |
 ## Απαρίθμηση
 
 | Απαρίθμηση | Περιγραφή |
 | --- | --- |
 | [HorizontalAnchor](./horizontalanchor/) | Καθορίζει την πλευρά που θα ευθυγραμμιστεί οριζόντια. |
-| [MarkerShapeType](./markershapetype/) | Ένας τύπος σχήματος του δείκτη. |
+| [MarkerShapeType](./markershapetype/) | Τύπος σχήματος του δείκτη. |
 | [RenderingOrder](./renderingorder/) | Καθορίζει τη σειρά απόδοσης. |
-| [VerticalAnchor](./verticalanchor/) | Καθορίζει την πλευρά που θα ευθυγραμμιστεί κατακόρυφα. |
+| [VerticalAnchor](./verticalanchor/) | Καθορίζει την πλευρά που θα ευθυγραμμιστεί κάθετα. |
 
 

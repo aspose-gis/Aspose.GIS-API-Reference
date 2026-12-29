@@ -1,14 +1,14 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PostGisOptions κατασκευαστής. Δημιουργία νέου στιγμιότυπου.
+title: "PostGisOptions.PostGisOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής PostGisOptions. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
 ---
 ## PostGisOptions constructor
 
-Δημιουργία νέου στιγμιότυπου.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public PostGisOptions()
@@ -17,7 +17,7 @@ public PostGisOptions()
 ### Δείτε επίσης
 
 * class [PostGisOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

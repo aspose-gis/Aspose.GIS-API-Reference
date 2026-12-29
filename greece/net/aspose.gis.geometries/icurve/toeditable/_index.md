@@ -1,7 +1,7 @@
 ---
-title: ICurve.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ICurve μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "ICurve.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ICurve μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/icurve/toeditable/
@@ -14,7 +14,7 @@ url: /el/net/aspose.gis.geometries/icurve/toeditable/
 public Curve ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public Curve ToEditable()
 
 * class [Curve](../../curve/)
 * interface [ICurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../icurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

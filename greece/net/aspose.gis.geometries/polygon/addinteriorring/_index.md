@@ -1,7 +1,7 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon μέθοδος. Προσθέτει έναν εσωτερικό δακτύλιο.
+title: "Polygon.AddInteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Polygon. Προσθέτει ένα εσωτερικό δακτύλιο"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.geometries/polygon/addinteriorring/
@@ -16,20 +16,20 @@ public void AddInteriorRing(ILinearRing ring)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| ring | ILinearRing | Το δαχτυλίδι για προσθήκη. |
+| δακτύλιο | ILinearRing | Ο δακτύλιος προς προσθήκη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και[`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος είναι και τα δύο not `null` και δεν είναι ίσα μεταξύ τους. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτού του γεωμετρικού αντικειμένου και [`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

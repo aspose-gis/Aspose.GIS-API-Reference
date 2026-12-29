@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.FileGdb
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.FileGdbΟ χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή Γεωδεδομένων Αρχείων ESRI.
+title: "Aspose.Gis.Formats.FileGdb"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ο χώρος ονομάτων Aspose.Gis.Formats.FileGdb παρέχει κλάσεις για εργασία με τη μορφή ESRI File Geodatabase."
 type: docs
-weight: 50
+weight: 250
 url: /el/net/aspose.gis.formats.filegdb/
 ---
-`Aspose.Gis.Formats.FileGdb`Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή Γεωδεδομένων Αρχείων ESRI.
+`Aspose.Gis.Formats.FileGdb` χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή ESRI File Geodatabase.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | Ένα πλέγμα ακριβείας συντεταγμένων μέσα σε ένα επίπεδο FileGDB. |
-| [FileGdbDriver](./filegdbdriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή ESRI File Geodatabase. |
-| [FileGdbOptions](./filegdboptions/) | Επιλογές ειδικές για το πρόγραμμα οδήγησης για τη μορφή FileGDB. |
+| [FileGdbCoordinatePrecisionGrid](./filegdbcoordinateprecisiongrid/) | Πλέγμα ακρίβειας συντεταγμένων μέσα σε ένα στρώμα FileGDB. |
+| [FileGdbDriver](./filegdbdriver/) | Μονάδα οδήγησης για τη μορφή ESRI File Geodatabase. |
+| [FileGdbOptions](./filegdboptions/) | Επιλογές ειδικές για τον οδηγό για τη μορφή FileGDB. |
 
 

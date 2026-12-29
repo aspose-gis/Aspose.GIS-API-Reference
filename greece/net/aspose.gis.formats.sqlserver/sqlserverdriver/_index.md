@@ -1,14 +1,14 @@
 ---
-title: Class SqlServerDriver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.SqlServer.SqlServerDriver τάξη. Ένα πρόγραμμα οδήγησης για τη βάση δεδομένων του SQL Server.
+title: "Κλάση SqlServerDriver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.SqlServer.SqlServerDriver κλάση. Ένας οδηγός για τη βάση δεδομένων SQL Server"
 type: docs
-weight: 680
+weight: 2330
 url: /el/net/aspose.gis.formats.sqlserver/sqlserverdriver/
 ---
 ## SqlServerDriver class
 
-Ένα πρόγραμμα οδήγησης για τη βάση δεδομένων του SQL Server.
+Ένας οδηγός για τη βάση δεδομένων SQL Server.
 
 ```csharp
 public class SqlServerDriver : DatabaseDriver
@@ -16,14 +16,14 @@ public class SqlServerDriver : DatabaseDriver
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | override [OpenDataset](../../aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/)(IDbConnection) | Ανοίγει το σύνολο δεδομένων. |
 
 ### Δείτε επίσης
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* χώρος ονομάτων [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
+* assembly [Aspose.GIS](../../)
 
 

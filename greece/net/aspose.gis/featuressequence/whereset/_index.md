@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence μέθοδος. Επιλέγει χαρακτηριστικά με σύνολο χαρακτηριστικών.
+title: "FeaturesSequence.WhereSet"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeaturesSequence μέθοδος. Επιλέγει χαρακτηριστικά με ορισμένη ιδιότητα"
 type: docs
-weight: 140
+weight: 150
 url: /el/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Επιλέγει χαρακτηριστικά με σύνολο χαρακτηριστικών.
+Επιλέγει χαρακτηριστικά με ορισμένο χαρακτηριστικό.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
@@ -16,22 +16,22 @@ public virtual FeaturesSequence WhereSet(string attributeName)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| attributeName | String | Χαρακτηριστικό για φιλτράρισμα κατά. |
+| attributeName | String | Ιδιότητα για φιλτράρισμα. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Χαρακτηριστικά με καθορισμένη τιμή χαρακτηριστικού.
+Χαρακτηριστικά με ορισμένη τιμή ιδιότητας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν υπάρχει χαρακτηριστικό με τέτοιο όνομα σε αυτήν την ακολουθία χαρακτηριστικών. |
+| ArgumentException | Δεν υπάρχει ιδιότητα με αυτό το όνομα σε αυτή τη σειρά στοιχείων. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

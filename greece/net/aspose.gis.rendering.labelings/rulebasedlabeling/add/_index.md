@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RuleBasedLabeling μέθοδος. Προσθέτει νέαLabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RuleBasedLabeling. Προσθέτει νέο LabelingRule"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-Προσθέτει νέα[`LabelingRule`](../../labelingrule/) .
+Προσθέτει νέο [`LabelingRule`](../../labelingrule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
@@ -16,16 +16,16 @@ public void Add(Func<Feature, bool> filter, Labeling labeling)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| filter | Func`2 | Καθορίζει πότε πρέπει να εφαρμόζεται η επισήμανση σε ένα χαρακτηριστικό. |
-| labeling | Labeling | Επισήμανση για εφαρμογή σε ένα χαρακτηριστικό όταν*filter* επιστρέφει αληθινό. |
+| filter | Func`2 | Καθορίζει πότε πρέπει να εφαρμοστεί η ετικετοθέτηση σε ένα χαρακτηριστικό. |
+| labeling | Labeling | Ετικετοθέτηση που θα εφαρμοστεί σε ένα χαρακτηριστικό όταν το *filter* επιστρέφει true. |
 
 ### Δείτε επίσης
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,19 +39,19 @@ public void Add(LabelingRule rule)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rule | LabelingRule | Κανόνας για προσθήκη. |
+| κανόνας | LabelingRule | Κανόνας για προσθήκη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

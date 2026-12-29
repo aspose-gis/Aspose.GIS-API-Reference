@@ -1,20 +1,20 @@
 ---
-title: IGeometryCollection.GetPointOnSurface
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometryCollection μέθοδος. Βρίσκει ένα σημείο που είναι εγγυημένο ότι βρίσκεται σε μία από τις επιφάνειες αυτής της συλλογής.
+title: "IGeometryCollection.GetPointOnSurface"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IGeometryCollection. Βρίσκει ένα σημείο που είναι εγγυημένα πάνω σε μία από τις επιφάνειες σε αυτή τη συλλογή."
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geometries/igeometrycollection/getpointonsurface/
 ---
 ## IGeometryCollection.GetPointOnSurface method
 
-Βρίσκει ένα σημείο που είναι εγγυημένο ότι βρίσκεται σε μία από τις επιφάνειες αυτής της συλλογής.
+Βρίσκει ένα σημείο που είναι εγγυημένα πάνω σε μία από τις επιφάνειες σε αυτή τη συλλογή.
 
 ```csharp
 public IPoint GetPointOnSurface()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα σημείο σε μία από τις επιφάνειες. Ένα κενό σημείο εάν αυτή η συλλογή δεν περιέχει επιφάνειες ή όλες οι επιφάνειες είναι κενές.
 
@@ -22,7 +22,7 @@ public IPoint GetPointOnSurface()
 
 * interface [IPoint](../../ipoint/)
 * interface [IGeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

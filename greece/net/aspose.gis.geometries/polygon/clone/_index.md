@@ -1,28 +1,28 @@
 ---
-title: Polygon.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "Polygon.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Polygon. Κλωνοποιεί αυτή την παρουσία"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.geometries/polygon/clone/
 ---
 ## Polygon.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κλώνος αυτής της περίπτωσης
+Το κλώνο αυτής της παρουσίας
 
 ### Δείτε επίσης
 
 * class [Geometry](../../geometry/)
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

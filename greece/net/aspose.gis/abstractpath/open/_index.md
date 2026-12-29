@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Open
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath μέθοδος. Ανοίγει αυτόAbstractPathως αρχείο.
+title: "AbstractPath.Open"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος AbstractPath. Ανοίγει αυτό το AbstractPath ως αρχείο"
 type: docs
 weight: 120
 url: /el/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-Ανοίγει αυτό`AbstractPath`ως αρχείο.
+Ανοίγει αυτό το `AbstractPath` ως αρχείο.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
@@ -16,20 +16,20 @@ public abstract Stream Open(FileAccess access)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| access | FileAccess | Καθορίζει ένα υποσύνολο λειτουργιών που μπορούν να εκτελεστούν σε αStream. |
+| πρόσβαση | FileAccess | Καθορίζει ένα υποσύνολο λειτουργιών που μπορούν να εκτελεστούν σε ένα Stream. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-ΕΝΑStream άνοιξε με το καθορισμένοFileAccess .
+Ένα Stream ανοιγμένο με το καθορισμένο FileAccess.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αν*access* έχει τη σημαίαWrite set, και το αρχείο δεν υπάρχει, ένας κληρονόμος πρέπει να το δημιουργήσει. Αν`AbstractPath` μπορεί να ανοίξει πολλές φορές από`Aspose.GIS` . Αυτό απαιτείται για να διαβάσετε ένα αρχείο ανεξάρτητα με πολλαπλές ροές. Δεν πρέπει να αποθηκεύσετε το αποτέλεσμα αλλά να επιστρέψετε νέοStream κάθε φορά καλείται αυτή η μέθοδος.
+Εάν το *access* έχει το σημείο Write ενεργοποιημένο και το αρχείο δεν υπάρχει, ένας κληρονόμος πρέπει να το δημιουργήσει. Ένα `AbstractPath` μπορεί να ανοιχτεί πολλές φορές από το `Aspose.GIS`. Αυτό απαιτείται για να διαβάσετε ένα αρχείο ανεξάρτητα με πολλαπλά streams. Δεν πρέπει να αποθηκεύετε στην κρυφή μνήμη το αποτέλεσμα, αλλά να επιστρέφετε νέο Stream κάθε φορά που καλείται αυτή η μέθοδος.
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

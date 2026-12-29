@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.HorizontalAnchorPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker ιδιοκτησία. Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου.
+title: "SimpleMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleMarker. Καθορίζει ποια πλευρά του σχήματος του δείκτη θα ευθυγραμμίζεται οριζόντια με τη θέση του σημείου"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/
 ---
 ## SimpleMarker.HorizontalAnchorPoint property
 
-Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου.
+Καθορίζει ποια πλευρά του σχήματος του δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

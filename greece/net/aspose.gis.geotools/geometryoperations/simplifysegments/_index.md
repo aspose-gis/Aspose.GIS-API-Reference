@@ -1,9 +1,9 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryOperations μέθοδος. Διαγράψτε σημεία που βρίσκονται στο ίδιο τμήμα.
+title: "GeometryOperations.SimplifySegments"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryOperations μέθοδος. Διαγράψτε σημεία που βρίσκονται στο ίδιο τμήμα"
 type: docs
-weight: 50
+weight: 90
 url: /el/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
@@ -16,10 +16,10 @@ public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOpt
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Γεωμετρία για τη διαγραφή επιπλέον σημείου |
-| options | SimplifySegmentsOptions | Επιλογές για τη διαγραφή επιπλέον πόντων |
+| γεωμετρία | IGeometry | Γεωμετρία για τη διαγραφή επιπλέον σημείου |
+| επιλογές | SimplifySegmentsOptions | Επιλογές για τη διαγραφή επιπλέον σημείου |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Η γεωμετρία μετά τη διαγραφή επιπλέον σημείου
 
@@ -28,7 +28,7 @@ public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOpt
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geometryoperations/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

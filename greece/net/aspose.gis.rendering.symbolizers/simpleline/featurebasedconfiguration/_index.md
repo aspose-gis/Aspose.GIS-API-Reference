@@ -1,28 +1,28 @@
 ---
-title: SimpleLine.FeatureBasedConfiguration
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine ιδιοκτησία. Μια επιστροφή κλήσης που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολοποιητή πριν από την απόδοση μιας δυνατότητας.
+title: "SimpleLine.FeatureBasedConfiguration"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLine. Μια κλήση επιστροφής που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολιστή πριν από την απόδοση ενός χαρακτηριστικού."
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/
 ---
 ## SimpleLine.FeatureBasedConfiguration property
 
-Μια επιστροφή κλήσης που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολοποιητή πριν από την απόδοση μιας δυνατότητας.
+Μία κλήση επιστροφής που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολιστή πριν από την απόδοση ενός χαρακτηριστικού.
 
 ```csharp
 public Action<Feature, SimpleLine> FeatureBasedConfiguration { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η επανάκληση καλείται πριν από την απόδοση κάθε δυνατότητας. Αποδέχεται ένα χαρακτηριστικό που πρόκειται να αποδοθεί και έναν κλώνο αυτού του συμβολιστή. Με την αλλαγή των ιδιοτήτων του κλώνου, είναι δυνατό να ενημέρωση της συμπεριφοράς του συμβολιστή με βάση τα χαρακτηριστικά του χαρακτηριστικού.
+Αυτή η κλήση επιστροφής καλείται πριν από την απόδοση κάθε στοιχείου. Δέχεται ένα στοιχείο που πρόκειται να αποδοθεί και ένα κλώνο αυτού του συμβολιστή. Με την αλλαγή των ιδιοτήτων του κλώνου, είναι δυνατόν να ενημερωθεί η συμπεριφορά του συμβολιστή βάσει των χαρακτηριστικών του στοιχείου.
 
 ### Δείτε επίσης
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

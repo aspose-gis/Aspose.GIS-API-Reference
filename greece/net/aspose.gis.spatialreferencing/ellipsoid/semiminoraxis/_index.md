@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.SemiMinorAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Ellipsoid ιδιοκτησία. Ημιμικρός άξονας ελλειψοειδούς. Ισούται με ημιμείζονα άξονα εάν αυτός είναι σφαίρα.
+title: "Ellipsoid.SemiMinorAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ellipsoid ιδιότητα. Semi minor axis του ellipsoid. Ισούται με το semi major axis αν αυτό είναι σφαίρα"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.spatialreferencing/ellipsoid/semiminoraxis/
 ---
 ## Ellipsoid.SemiMinorAxis property
 
-Ημιμικρός άξονας ελλειψοειδούς. Ισούται με ημιμείζονα άξονα εάν αυτός είναι σφαίρα.
+Ημι-μικρός άξονας του έλλειψου. Ισούται με τον ημι-μεγάλο άξονα εάν αυτό είναι σφαίρα.
 
 ```csharp
 public double SemiMinorAxis { get; }
@@ -17,7 +17,7 @@ public double SemiMinorAxis { get; }
 ### Δείτε επίσης
 
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

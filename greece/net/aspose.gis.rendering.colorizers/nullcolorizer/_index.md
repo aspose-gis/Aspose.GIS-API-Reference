@@ -1,14 +1,14 @@
 ---
-title: Class NullColorizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Colorizers.NullColorizer τάξη. ΤοNullColorizer δεν σχεδιάζει τίποτα και παραλείπει αποτελεσματικά την απόδοση ενός κελιού ράστερ στο οποίο εφαρμόζεται.
+title: "Κλάση NullColorizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Colorizers.NullColorizer κλάση. Το NullColorizer δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση ενός κελιού raster στο οποίο εφαρμόζεται"
 type: docs
-weight: 1520
+weight: 3970
 url: /el/net/aspose.gis.rendering.colorizers/nullcolorizer/
 ---
 ## NullColorizer class
 
-Το`NullColorizer` δεν σχεδιάζει τίποτα και παραλείπει αποτελεσματικά την απόδοση ενός κελιού ράστερ στο οποίο εφαρμόζεται.
+Ο `NullColorizer` δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση ενός κελιού raster στο οποίο εφαρμόζεται.
 
 ```csharp
 public class NullColorizer : RasterColorizer
@@ -16,14 +16,14 @@ public class NullColorizer : RasterColorizer
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | Λαμβάνει ένα παράδειγμα του`NullColorizer` . |
+| static [Instance](../../aspose.gis.rendering.colorizers/nullcolorizer/instance/) { get; } | Λαμβάνει μια παρουσία του `NullColorizer`. |
 
 ### Δείτε επίσης
 
 * class [RasterColorizer](../rastercolorizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

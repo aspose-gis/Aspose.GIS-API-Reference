@@ -1,27 +1,27 @@
 ---
-title: RasterImageMarker.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterImageMarker μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "RasterImageMarker.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterImageMarker. Κλωνοποιεί αυτήν την παρουσία."
 type: docs
 weight: 110
 url: /el/net/aspose.gis.rendering.symbolizers/rasterimagemarker/clone/
 ---
 ## RasterImageMarker.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public RasterImageMarker Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

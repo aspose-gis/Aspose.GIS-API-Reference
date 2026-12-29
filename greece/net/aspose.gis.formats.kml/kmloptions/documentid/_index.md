@@ -1,14 +1,14 @@
 ---
-title: KmlOptions.DocumentId
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlOptions ιδιοκτησία. Χρησιμοποιείται για τον καθορισμό του αναγνωριστικού της ρίζας Document node
+title: "KmlOptions.DocumentId"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlOptions. Χρησιμοποιείται για τον καθορισμό του αναγνωριστικού του ριζικού κόμβου Document"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.kml/kmloptions/documentid/
 ---
 ## KmlOptions.DocumentId property
 
-Χρησιμοποιείται για τον καθορισμό του αναγνωριστικού της ρίζας "Document" node
+Χρησιμοποιείται για τον καθορισμό του id του ριζικού κόμβου 'Document'
 
 ```csharp
 public string DocumentId { get; set; }
@@ -17,7 +17,7 @@ public string DocumentId { get; set; }
 ### Δείτε επίσης
 
 * class [KmlOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

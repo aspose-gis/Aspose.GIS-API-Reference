@@ -1,14 +1,14 @@
 ---
-title: Class KmlIconResource
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource τάξη. Καθορίζει μια θέση πόρου εικονιδίου
+title: "Κλάση KmlIconResource"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconResource κλάση. Καθορίζει τη θέση του πόρου εικονιδίου"
 type: docs
-weight: 480
+weight: 2120
 url: /el/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
 
-Καθορίζει μια θέση πόρου εικονιδίου
+Καθορίζει τη θέση του πόρου εικονιδίου.
 
 ```csharp
 public class KmlIconResource
@@ -16,19 +16,19 @@ public class KmlIconResource
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [KmlIconResource](kmliconresource/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Καθορίζει τη θέση του πόρου ως URL. Η προεπιλεγμένη τιμή είναι`null` σημαίνει ότι το href δεν είναι κανένα. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Καθορίζει τη θέση του πόρου ως URL. Η προεπιλεγμένη τιμή είναι `null`, που σημαίνει ότι το href είναι κενό. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

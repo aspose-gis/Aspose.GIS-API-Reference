@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CanOpenLayers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapInfoInterchangeDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+title: "MapInfoInterchangeDriver.CanOpenLayers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MapInfoInterchangeDriver. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά στρώματα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/canopenlayers/
 ---
 ## MapInfoInterchangeDriver.CanOpenLayers property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά στρώματα.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά επίπεδα· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [MapInfoInterchangeDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

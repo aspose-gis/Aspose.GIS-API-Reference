@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Within
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Καθορίζει εάν αυτή η γεωμετρία βρίσκεται εντός καθορισμένης έκτασης.
+title: "IGeometry.Within"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry μέθοδος. Καθορίζει αν αυτή η γεωμετρία βρίσκεται εντός μιας καθορισμένης έκτασης"
 type: docs
 weight: 380
 url: /el/net/aspose.gis.geometries/igeometry/within/
 ---
 ## Within(Extent) {#within}
 
-Καθορίζει εάν αυτή η γεωμετρία βρίσκεται εντός καθορισμένης έκτασης.
+Καθορίζει εάν αυτή η γεωμετρία βρίσκεται εντός ενός καθορισμένου εύρους.
 
 ```csharp
 public bool Within(Extent extent)
@@ -16,25 +16,25 @@ public bool Within(Extent extent)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| extent | Extent | Η έκταση. |
+| εμβέλεια | Εμβέλεια | Η εμβέλεια. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` εάν αυτή η γεωμετρία είναι εντός της έκτασης?`false` διαφορετικά.
+`true` εάν αυτή η γεωμετρία βρίσκεται εντός του εύρους· `false` διαφορετικά.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * method [Contains](../../../aspose.gis/extent/contains/)
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,34 +48,36 @@ public bool Within(IGeometry other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | IGeometry | Μια γεωμετρία. |
+| άλλο | IGeometry | Μια γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν αυτή η γεωμετρία βρίσκεται «χωρικά εντός» μιας άλλης γεωμετρίας.`false` διαφορετικά.
+`true` εάν αυτή η γεωμετρία είναι "spatially within" μια άλλη γεωμετρία. `false` διαφορετικά.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Μία από τις γεωμετρίες δεν είναι έγκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμες. Μπορείτε να χρησιμοποιήσετε[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) προκειμένου να μετατραπούν οι γεωμετρίες στο ίδιο σύστημα αναφοράς spatial . |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Μία από τις γεωμετρίες είναι άκυρη με τέτοιο τρόπο ώστε η λειτουργία να μην μπορεί να ολοκληρωθεί. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) των γεωμετριών δεν είναι ισοδύναμα. Μπορείτε να χρησιμοποιήσετε [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) για να μετατρέψετε τις γεωμετρίες στο ίδιο σύστημα αναφοράς χώρου. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος ελέγχει εάν μια γεωμετρία βρίσκεται μέσα σε μια άλλη ως προς τον πίνακα τομής DE-9IM. Μια γεωμετρία βρίσκεται μέσα σε μια άλλη, εάν μια άλλη γεωμετρία περιέχει κάθε σημείο της γεωμετρίας και οι εσωτερικοί χώροι geometries τέμνονται. Αυτή η μέθοδος είναι ισοδύναμη με: Δείτε την προδιαγραφή απλών δυνατοτήτων του OpenGIS για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "χωρικά εντός".
+Αυτή η μέθοδος ελέγχει εάν μια γεωμετρία βρίσκεται εντός μιας άλλης με βάση το μήτρα τομής DE-9IM. Μια γεωμετρία είναι εντός μιας άλλης εάν η άλλη γεωμετρία περιέχει κάθε σημείο της γεωμετρίας και τα εσωτερικά των γεωμετριών τέμνονται. Αυτή η μέθοδος είναι ισοδύναμη με:
 
 ```csharp
 this.Relate(other, "T*F**F***");
 ```
+
+Δείτε την OpenGIS Simple Features Specification για περισσότερες λεπτομέρειες σχετικά με το DE-9IM και τη σχέση "spatially within".
 
 ### Δείτε επίσης
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

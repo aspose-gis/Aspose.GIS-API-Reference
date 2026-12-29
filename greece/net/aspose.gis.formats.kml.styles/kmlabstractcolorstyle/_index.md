@@ -1,9 +1,9 @@
 ---
-title: Class KmlAbstractColorStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle τάξη. Παρέχει στοιχεία για τον καθορισμό του χρώματος και της λειτουργίας χρώματος των τύπων στυλ που προέρχονται από αυτό.
+title: "Κλάση KmlAbstractColorStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle κλάση. Παρέχει στοιχεία για τον καθορισμό του χρώματος και της λειτουργίας χρώματος των τύπων στυλ που προέρχονται από αυτήν."
 type: docs
-weight: 420
+weight: 2060
 url: /el/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle class
@@ -16,20 +16,20 @@ public class KmlAbstractColorStyle
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [KmlAbstractColorStyle](kmlabstractcolorstyle/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Καθορίζει το χρώμα του γραφικού στοιχείου. Προεπιλεγμένη τιμήWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Καθορίζει τη λειτουργία χρώματος του στοιχείου γραφικών. Προεπιλεγμένη τιμή: κανονική. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Καθορίζει το χρώμα του γραφικού στοιχείου. Η προεπιλεγμένη τιμή είναι White. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Καθορίζει τη λειτουργία χρώματος του γραφικού στοιχείου. Προεπιλεγμένη τιμή: normal. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

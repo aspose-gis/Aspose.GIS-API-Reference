@@ -1,14 +1,14 @@
 ---
-title: InMemoryDriver.SupportsSpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: InMemoryDriver μέθοδος. Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+title: "InMemoryDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος InMemoryDriver. Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.formats.inmemory/inmemorydriver/supportsspatialreferencesystem/
 ---
 ## InMemoryDriver.SupportsSpatialReferenceSystem method
 
-Καθορίζει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
+Καθορίζει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,17 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Boolean τιμή, που υποδεικνύει εάν το καθορισμένο χωρικό σύστημα αναφοράς υποστηρίζεται από το πρόγραμμα οδήγησης.
-
-### Παρατηρήσεις
-
-Για την EsriJson, το μόνο υποστηριζόμενο σύστημα χωρικής αναφοράς είναι το WGS84.
+Τιμή Boolean, που υποδεικνύει εάν το καθορισμένο σύστημα αναφοράς χώρου υποστηρίζεται από τον οδηγό.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

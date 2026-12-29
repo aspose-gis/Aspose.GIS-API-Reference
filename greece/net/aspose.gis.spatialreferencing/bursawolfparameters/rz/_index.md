@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Rz
-second_title: Αναφορά Aspose.GIS για .NET API
-description: BursaWolfParameters ιδιοκτησία. Rz σε δευτερόλεπτα.
+title: "BursaWolfParameters.Rz"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα BursaWolfParameters. Rz σε δευτερόλεπτα"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.spatialreferencing/bursawolfparameters/rz/
@@ -17,7 +17,7 @@ public double Rz { get; }
 ### Δείτε επίσης
 
 * class [BursaWolfParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

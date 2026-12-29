@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeColor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleFill ιδιοκτησία. Καθορίζει το χρώμα και τη διαφάνεια που δίνονται στη γραμμή.
+title: "SimpleFill.StrokeColor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleFill. Καθορίζει το χρώμα και τη διαφάνεια που δίνονται στη γραμμή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/strokecolor/
@@ -17,7 +17,7 @@ public Color StrokeColor { get; set; }
 ### Δείτε επίσης
 
 * class [SimpleFill](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

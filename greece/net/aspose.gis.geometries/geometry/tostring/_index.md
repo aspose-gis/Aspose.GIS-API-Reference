@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "Geometry.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 410
 url: /el/net/aspose.gis.geometries/geometry/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/geometry/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

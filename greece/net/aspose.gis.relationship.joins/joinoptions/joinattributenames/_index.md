@@ -1,14 +1,14 @@
 ---
-title: JoinOptions.JoinAttributeNames
-second_title: Αναφορά Aspose.GIS για .NET API
-description: JoinOptions ιδιοκτησία. Καθορίζει μια λίστα ονομάτων χαρακτηριστικών που πρέπει να ενωθούν. Εάν είναιnullή κενό όλα τα χαρακτηριστικά του συνδεδεμένου επιπέδου θα ενωθούν.
+title: "JoinOptions.JoinAttributeNames"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα JoinOptions. Καθορίζει μια λίστα ονομάτων χαρακτηριστικών προς ένωση. Εάν είναι null ή κενή, όλα τα χαρακτηριστικά του ενωμένου επιπέδου θα ενωθούν"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.relationship.joins/joinoptions/joinattributenames/
 ---
 ## JoinOptions.JoinAttributeNames property
 
-Καθορίζει μια λίστα ονομάτων χαρακτηριστικών που πρέπει να ενωθούν. Εάν είναι`null`ή κενό, όλα τα χαρακτηριστικά του συνδεδεμένου επιπέδου θα ενωθούν.
+Καθορίζει μια λίστα ονομάτων ιδιοτήτων προς σύνδεση. Εάν είναι `null` ή κενή, όλες οι ιδιότητες του συνδεδεμένου επιπέδου θα συνδεθούν.
 
 ```csharp
 public List<string> JoinAttributeNames { get; set; }
@@ -17,7 +17,7 @@ public List<string> JoinAttributeNames { get; set; }
 ### Δείτε επίσης
 
 * class [JoinOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

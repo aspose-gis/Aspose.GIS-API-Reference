@@ -1,7 +1,7 @@
 ---
-title: Polygon.GetHashCode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon μέθοδος. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού.
+title: "Polygon.GetHashCode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Polygon. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.geometries/polygon/gethashcode/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/polygon/gethashcode/
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένας κωδικός κατακερματισμού για το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

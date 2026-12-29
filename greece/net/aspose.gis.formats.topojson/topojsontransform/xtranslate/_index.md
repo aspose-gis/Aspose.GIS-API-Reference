@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.XTranslate
-second_title: Αναφορά Aspose.GIS για .NET API
-description: TopoJsonTransform ιδιοκτησία. Μετάφραση για εφαρμογή στη συντεταγμένη Χ.
+title: "TopoJsonTransform.XTranslate"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα TopoJsonTransform. Μετατόπιση για εφαρμογή στην X συντεταγμένη"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.topojson/topojsontransform/xtranslate/
 ---
 ## TopoJsonTransform.XTranslate property
 
-Μετάφραση για εφαρμογή στη συντεταγμένη Χ.
+Μετατόπιση που θα εφαρμοστεί στη συντεταγμένη X.
 
 ```csharp
 public double XTranslate { get; set; }
@@ -17,7 +17,7 @@ public double XTranslate { get; set; }
 ### Δείτε επίσης
 
 * class [TopoJsonTransform](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

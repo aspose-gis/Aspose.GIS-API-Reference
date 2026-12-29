@@ -1,7 +1,7 @@
 ---
-title: Curve.EndPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Curve ιδιοκτησία. Επιστρέφει ένα αντίγραφο του τελικού σημείου της καμπύλης.
+title: "Curve.EndPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Curve. Επιστρέφει ένα αντίγραφο του τελικού σημείου της καμπύλης."
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/curve/endpoint/
@@ -16,15 +16,15 @@ public abstract IPoint EndPoint { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η γεωμετρία είναι άδεια. |
+| InvalidOperationException | Η γεωμετρία είναι κενή. |
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

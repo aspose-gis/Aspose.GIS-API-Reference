@@ -1,7 +1,7 @@
 ---
-title: RasterStatistics.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterStatistics μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "RasterStatistics.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterStatistics. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.raster/rasterstatistics/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.raster/rasterstatistics/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [RasterStatistics](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterstatistics/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

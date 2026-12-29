@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon ιδιοκτησία. Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναιnull  είναι άγνωστο το SpatialReferenceSystem. Η εκχώρηση νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων αλλά μόνο η αναφορά.
+title: "CurvePolygon.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CurvePolygon ιδιότητα. Λαμβάνει το SpatialReferenceSystem αυτής της παρουσίασης. Αυτή η ιδιότητα μπορεί να είναι null εάν το SpatialReferenceSystem είναι άγνωστο. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετατροπή συντεταγμένων, μόνο η αναφορά θα αλλάξει."
 type: docs
 weight: 90
 url: /el/net/aspose.gis.geometries/curvepolygon/spatialreferencesystem/
 ---
 ## CurvePolygon.SpatialReferenceSystem property
 
-Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναι`null` , είναι άγνωστο το SpatialReferenceSystem. Η εκχώρηση νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων, αλλά μόνο η αναφορά.
+Λαμβάνει το SpatialReferenceSystem αυτού του αντικειμένου. Αυτή η ιδιότητα μπορεί να είναι `null`, εάν το SpatialReferenceSystem είναι άγνωστο. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετασχηματισμό συντεταγμένων, μόνο η αναφορά θα αλλάξει.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

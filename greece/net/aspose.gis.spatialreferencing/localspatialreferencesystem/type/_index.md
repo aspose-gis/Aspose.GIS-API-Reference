@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.Type
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LocalSpatialReferenceSystem ιδιοκτησία. ΕπιστροφήLocal .
+title: "LocalSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LocalSpatialReferenceSystem. Επιστρέφει Local"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.spatialreferencing/localspatialreferencesystem/type/
 ---
 ## LocalSpatialReferenceSystem.Type property
 
-ΕπιστροφήLocal .
+Επιστρέφει Local.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [LocalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

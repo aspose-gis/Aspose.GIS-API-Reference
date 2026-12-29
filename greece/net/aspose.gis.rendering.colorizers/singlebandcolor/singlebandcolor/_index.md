@@ -1,14 +1,14 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SingleBandColor κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "SingleBandColor.SingleBandColor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής SingleBandColor. Αρχικοποιεί μια νέα παρουσία της κλάσης SingleBandColor"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`SingleBandColor`](../).
 
 ```csharp
 public SingleBandColor()
@@ -17,7 +17,7 @@ public SingleBandColor()
 ### Δείτε επίσης
 
 * class [SingleBandColor](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

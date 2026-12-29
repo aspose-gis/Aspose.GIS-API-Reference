@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.ScaleY
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterCellSize ιδιοκτησία. Λαμβάνει το στοιχείο y του κελιού ή το ύψος του εικονοστοιχείου κλίμακα y συνήθως αρνητικό.
+title: "IRasterCellSize.ScaleY"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IRasterCellSize. Λαμβάνει το ycomponent του ύψους του κελιού ή του pixel yscale, συνήθως αρνητικό"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.raster/irastercellsize/scaley/
 ---
 ## IRasterCellSize.ScaleY property
 
-Λαμβάνει το στοιχείο y του κελιού ή το ύψος του εικονοστοιχείου (κλίμακα y), συνήθως αρνητικό.
+Λαμβάνει το y-συστατικό του ύψους του κελιού ή του pixel (y-κλίμακα), συνήθως αρνητικό.
 
 ```csharp
 public double ScaleY { get; }
@@ -17,7 +17,7 @@ public double ScaleY { get; }
 ### Δείτε επίσης
 
 * interface [IRasterCellSize](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastercellsize/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

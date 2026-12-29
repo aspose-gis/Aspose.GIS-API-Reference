@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.op_Inequality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryCollection μέθοδος. Υλοποιεί τον τελεστή .
+title: "GeometryCollection.op_Inequality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeometryCollection. Υλοποιεί τον τελεστή"
 type: docs
 weight: 240
 url: /el/net/aspose.gis.geometries/geometrycollection/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(GeometryCollection a, GeometryCollection b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | GeometryCollection | Το παράδειγμα Α. |
-| b | GeometryCollection | Η Β περίπτωση. |
+| a | GeometryCollection | Το αντίτυπο A. |
+| b | GeometryCollection | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [GeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

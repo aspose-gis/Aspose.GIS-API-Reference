@@ -1,7 +1,7 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Metered μέθοδος. Λαμβάνει πίστωση κατανάλωσης
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Metered μέθοδος. Λαμβάνει την πίστωση κατανάλωσης"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/metered/getconsumptioncredit/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis/metered/getconsumptioncredit/
 public static decimal GetConsumptionCredit()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 ποσότητα κατανάλωσης
 
 ### Δείτε επίσης
 
 * class [Metered](../)
-* χώρος ονομάτων [Aspose.Gis](../../metered/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

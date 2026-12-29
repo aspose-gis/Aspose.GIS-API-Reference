@@ -1,7 +1,7 @@
 ---
-title: LineGeneratorOptions.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineGeneratorOptions μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "LineGeneratorOptions.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineGeneratorOptions method. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.geotools/linegeneratoroptions/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geotools/linegeneratoroptions/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [LineGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

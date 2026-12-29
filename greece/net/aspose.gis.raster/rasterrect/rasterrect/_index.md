@@ -1,14 +1,14 @@
 ---
-title: RasterRect.RasterRect
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterRect κατασκευαστής. Δημιουργήστε μια παρουσία τουRasterRect .
+title: "RasterRect.RasterRect"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής RasterRect. Δημιουργήστε μια παρουσία του RasterRect"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster/rasterrect/rasterrect/
 ---
 ## RasterRect constructor
 
-Δημιουργήστε μια παρουσία του[`RasterRect`](../) .
+Δημιουργήστε μια παρουσία του [`RasterRect`](../).
 
 ```csharp
 public RasterRect(int x, int y, int width, int height)
@@ -16,15 +16,15 @@ public RasterRect(int x, int y, int width, int height)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| x | Int32 | Η συντεταγμένη x της επάνω αριστερής γωνίας (στήλη έναρξης). Η αρίθμηση ξεκινά από το 0. |
-| y | Int32 | Η συντεταγμένη y της επάνω αριστερής γωνίας (σειρά έναρξης). Η αρίθμηση ξεκινά από το 0. |
-| width | Int32 | Η τιμή για το πλάτος (πλήθος στηλών). |
-| height | Int32 | Η τιμή για το ύψος (πλήθος σειρών). |
+| x | Int32 | Η συντεταγμένη x της επάνω αριστερής γωνίας (αρχική στήλη). Η αρίθμηση ξεκινά από το 0. |
+| y | Int32 | Η συντεταγμένη y της επάνω αριστερής γωνίας (αρχική σειρά). Η αρίθμηση ξεκινά από το 0. |
+| width | Int32 | Η τιμή για το πλάτος (αριθμός στηλών). |
+| height | Int32 | Η τιμή για το ύψος (αριθμός σειρών). |
 
 ### Δείτε επίσης
 
 * class [RasterRect](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterrect/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

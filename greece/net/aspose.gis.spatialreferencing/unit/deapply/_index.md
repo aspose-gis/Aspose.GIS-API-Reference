@@ -1,14 +1,14 @@
 ---
-title: Unit.Deapply
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Unit μέθοδος. Μετατρέπει το όρισμα από μονάδα που περιγράφεται από αυτήν την περίπτωση σε ακτίνια ή μέτρα.
+title: "Unit.Deapply"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Unit μέθοδος. Μετατρέπει το όρισμα από τη μονάδα που περιγράφεται από αυτήν την παρουσία σε ακτίνια ή μέτρα"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.spatialreferencing/unit/deapply/
 ---
 ## Unit.Deapply method
 
-Μετατρέπει το όρισμα από μονάδα, που περιγράφεται από αυτήν την περίπτωση, σε ακτίνια ή μέτρα.
+Μετατρέπει το όρισμα από μονάδα, όπως περιγράφεται από αυτήν την παρουσία, σε ακτίνια ή μέτρα.
 
 ```csharp
 public double Deapply(double value)
@@ -16,16 +16,16 @@ public double Deapply(double value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | Double | Αξία για μετατροπή. |
+| τιμή | Double | Τιμή προς μετατροπή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Η τιμή μετατράπηκε σε ακτίνια ή μέτρα.
+Τιμή μετατρεπόμενη σε ακτίνια ή μέτρα.
 
 ### Δείτε επίσης
 
 * class [Unit](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../unit/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

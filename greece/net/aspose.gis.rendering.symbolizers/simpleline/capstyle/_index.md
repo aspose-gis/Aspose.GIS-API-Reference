@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.CapStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLine ιδιοκτησία. Καθορίζει πώς αποδίδονται οι γραμμές στα άκρα τους.
+title: "SimpleLine.CapStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleLine. Καθορίζει πώς αποδίδονται οι γραμμές στα άκρα τους"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/capstyle/
@@ -18,7 +18,7 @@ public CapStyle CapStyle { get; set; }
 
 * enum [CapStyle](../../../aspose.gis.rendering/capstyle/)
 * class [SimpleLine](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

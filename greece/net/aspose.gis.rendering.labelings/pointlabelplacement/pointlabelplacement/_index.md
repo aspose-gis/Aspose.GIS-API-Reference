@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PointLabelPlacement κατασκευαστής. Δημιουργεί νέο παράδειγμα.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PointLabelPlacement κατασκευαστής. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
 ---
 ## PointLabelPlacement() {#constructor}
 
-Δημιουργεί νέο παράδειγμα.
+Δημιουργεί νέα παρουσία.
 
 ```csharp
 public PointLabelPlacement()
@@ -17,14 +17,14 @@ public PointLabelPlacement()
 ### Δείτε επίσης
 
 * class [PointLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## PointLabelPlacement(PointLabelPlacement) {#constructor_1}
 
-Δημιουργεί νέο παράδειγμα.
+Δημιουργεί νέα παρουσία.
 
 ```csharp
 public PointLabelPlacement(PointLabelPlacement other)
@@ -32,18 +32,18 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | PointLabelPlacement | Το άλλο[`PointLabelPlacement`](../) για να αντιγράψετε δεδομένα από. |
+| other | PointLabelPlacement | Το άλλο [`PointLabelPlacement`](../) από το οποίο θα αντιγραφούν τα δεδομένα. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [PointLabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum MultipartMode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Labelings.MultipartMode αρίθμηση. Καθορίζει πώς αποδίδονται οι ετικέτες για χαρακτηριστικά που περιέχουν γεωμετρίες πολλαπλών τμημάτων.
+title: "Απαρίθμηση MultipartMode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Labelings.MultipartMode απαρίθμηση. Καθορίζει πώς αποδίδονται οι ετικέτες για χαρακτηριστικά που περιέχουν πολυμερικές γεωμετρίες."
 type: docs
-weight: 1660
+weight: 4110
 url: /el/net/aspose.gis.rendering.labelings/multipartmode/
 ---
 ## MultipartMode enumeration
@@ -14,17 +14,17 @@ url: /el/net/aspose.gis.rendering.labelings/multipartmode/
 public enum MultipartMode
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| All | `0` | Τοποθετεί μια ετικέτα κοντά σε κάθε τμήμα της γεωμετρίας, εφόσον υπάρχει χώρος κοντά στο τμήμα. |
+| All | `0` | Τοποθετεί μια ετικέτα κοντά σε κάθε μέρος της γεωμετρίας, εφόσον υπάρχει χώρος κοντά στο μέρος. |
 | Any | `1` | Τοποθετεί μία ετικέτα για ολόκληρη τη γεωμετρία. |
-| Largest | `2` | Τοποθετεί μια ετικέτα για το μεγαλύτερο μέρος της γεωμετρίας, εφόσον υπάρχει χώρος για την ετικέτα. |
+| Largest | `2` | Τοποθετεί μια ετικέτα για το μεγαλύτερο τμήμα της γεωμετρίας, εφόσον υπάρχει χώρος για την ετικέτα. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

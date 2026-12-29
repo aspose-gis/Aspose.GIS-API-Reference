@@ -1,14 +1,14 @@
 ---
-title: MultiPoint.MultiPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiPoint κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMultiPoint τάξη.
+title: "MultiPoint.MultiPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MultiPoint. Αρχικοποιεί μια νέα παρουσία της κλάσης MultiPoint"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/multipoint/multipoint/
 ---
 ## MultiPoint constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MultiPoint`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`MultiPoint`](../).
 
 ```csharp
 public MultiPoint()
@@ -17,7 +17,7 @@ public MultiPoint()
 ### Δείτε επίσης
 
 * class [MultiPoint](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multipoint/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

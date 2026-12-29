@@ -1,14 +1,14 @@
 ---
-title: Class RasterRect
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Raster.RasterRect τάξη. Μπλοκ κελιών ράστερ.
+title: "Κλάση RasterRect"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.Raster.RasterRect. Μπλοκ κελιών ραστερ"
 type: docs
-weight: 1410
+weight: 3850
 url: /el/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
 
-Μπλοκ κελιών ράστερ.
+Μπλοκ κελιών raster.
 
 ```csharp
 public class RasterRect
@@ -16,28 +16,28 @@ public class RasterRect
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | Δημιουργήστε μια παρουσία του`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | Δημιουργήστε μια παρουσία του `RasterRect`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Παίρνει ύψος (αριθμός σειρών). |
-| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Λαμβάνει πλάτος (καταμέτρηση στηλών). |
-| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Λήψη στήλης έναρξης (συντεταγμένη x). |
-| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Λήψη σειράς έναρξης (συντεταγμένη y). |
+| [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Λαμβάνει το ύψος (αριθμός γραμμών). |
+| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Λαμβάνει το πλάτος (αριθμός στηλών). |
+| [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Λαμβάνει τη στήλη έναρξης (συντεταγμένη x). |
+| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Λαμβάνει τη γραμμή έναρξης (συντεταγμένη y). |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

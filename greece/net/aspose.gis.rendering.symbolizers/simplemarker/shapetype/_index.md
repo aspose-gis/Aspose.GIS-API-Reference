@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.ShapeType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker ιδιοκτησία. Καθορίζει το σχήμα του δείκτη.
+title: "SimpleMarker.ShapeType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SimpleMarker. Καθορίζει το σχήμα του δείκτη"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/shapetype/
@@ -18,7 +18,7 @@ public MarkerShapeType ShapeType { get; set; }
 
 * enum [MarkerShapeType](../../markershapetype/)
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

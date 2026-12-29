@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Base
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystem ιδιοκτησία. Γεωγραφικό SRS στο οποίοProjection εφαρμόστηκε για τη λήψη αυτού του SRS.
+title: "ProjectedSpatialReferenceSystem.Base"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystem ιδιότητα. Geographic SRS στο οποίο εφαρμόστηκε το Projection για να ληφθεί αυτό το SRS"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/
 ---
 ## ProjectedSpatialReferenceSystem.Base property
 
-Γεωγραφικό SRS στο οποίο[`Projection`](../projection/) εφαρμόστηκε για τη λήψη αυτού του SRS.
+Geographic SRS στο οποίο εφαρμόστηκε το [`Projection`](../projection/) για να ληφθεί αυτό το SRS.
 
 ```csharp
 public abstract GeographicSpatialReferenceSystem Base { get; }
@@ -18,7 +18,7 @@ public abstract GeographicSpatialReferenceSystem Base { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

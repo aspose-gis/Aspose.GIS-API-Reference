@@ -1,14 +1,14 @@
 ---
-title: Interface IAttributesConverter
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.IAttributesConverter διεπαφή. Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά επιπέδου.
+title: "Διεπαφή IAttributesConverter"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Διεπαφή Aspose.Gis.IAttributesConverter. Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά στρώματος"
 type: docs
-weight: 1250
+weight: 3030
 url: /el/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-Ένας προσαρμοσμένος μετατροπέας για χαρακτηριστικά επιπέδου.
+Ένας προσαρμοσμένος μετατροπέας για τα χαρακτηριστικά του στρώματος.
 
 ```csharp
 public interface IAttributesConverter
@@ -16,13 +16,13 @@ public interface IAttributesConverter
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Προσαρμόζει α[`FeatureAttribute`](../featureattribute/) όπως απαιτείται για το επίπεδο στόχο. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Προσαρμόζει ένα [`FeatureAttribute`](../featureattribute/) όπως απαιτείται για το στρώμα-στόχο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

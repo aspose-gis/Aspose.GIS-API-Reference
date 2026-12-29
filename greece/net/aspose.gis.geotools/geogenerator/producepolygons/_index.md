@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePolygons
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoGenerator μέθοδος. Δημιουργεί έναν νέο απαριθμητή IPolygon με δεδομένο αριθμό τυχαίων στοιχείων όλα σε μια δεδομένη έκταση.
+title: "GeoGenerator.ProducePolygons"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeoGenerator. Δημιουργεί έναν νέο Enumerator IPolygon με δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geotools/geogenerator/producepolygons/
 ---
 ## GeoGenerator.ProducePolygons method
 
-Δημιουργεί έναν νέο απαριθμητή IPolygon με δεδομένο αριθμό τυχαίων στοιχείων, όλα σε μια δεδομένη έκταση.
+Δημιουργεί έναν νέο IPolygon Enumerator με έναν δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους.
 
 ```csharp
 public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGeneratorOptions options)
@@ -16,20 +16,20 @@ public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGenerato
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Extent | Καθορισμένη περιοχή (βλ[`Εκταση`](../../../aspose.gis/extent/)) |
-| options | PolygonGeneratorOptions | Επιλογές δημιουργίας πολυγώνου (βλ[`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
+| rect | Extent | Καθορισμένη περιοχή (δείτε [`Extent`](../../../aspose.gis/extent/)) |
+| options | PolygonGeneratorOptions | Επιλογές δημιουργίας πολυγώνου (see [`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Πίνακας πολυγώνων (βλ. απαρίθμηση του[`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
+Πίνακας πολυγώνων (see enumeration of [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο αριθμός των πολυγώνων πρέπει να είναι μεγαλύτερος από ένα. |
-| NullReferenceException | Η έκταση πρέπει να έχει τιμή (όχι NULL) |
-| ArgumentException | Το ελάχιστο και το μέγιστο μήκος πρέπει να είναι άνισα και μεγαλύτερα από 0 |
+| NullReferenceException | Το Extent πρέπει να έχει τιμή (να μην είναι NULL) |
+| ArgumentException | Το ελάχιστο και το μέγιστο μήκος πρέπει να είναι διαφορετικά και μεγαλύτερα από 0 |
 | ArgumentException | Το μέγιστο μήκος πρέπει να είναι μεγαλύτερο από το ελάχιστο |
 
 ### Δείτε επίσης
@@ -38,7 +38,7 @@ public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGenerato
 * class [Extent](../../../aspose.gis/extent/)
 * class [PolygonGeneratorOptions](../../polygongeneratoroptions/)
 * class [GeoGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geogenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

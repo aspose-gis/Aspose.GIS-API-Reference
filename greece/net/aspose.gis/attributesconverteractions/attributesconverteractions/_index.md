@@ -1,7 +1,7 @@
 ---
-title: AttributesConverterActions.AttributesConverterActions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AttributesConverterActions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "AttributesConverterActions.AttributesConverterActions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "AttributesConverterActions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/attributesconverteractions/attributesconverteractions/
@@ -17,7 +17,7 @@ public AttributesConverterActions()
 ### Δείτε επίσης
 
 * class [AttributesConverterActions](../)
-* χώρος ονομάτων [Aspose.Gis](../../attributesconverteractions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

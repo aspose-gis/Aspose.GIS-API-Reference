@@ -1,14 +1,14 @@
 ---
-title: Class SvgRenderer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Formats.Svg.SvgRenderer τάξη. ΑRenderer που αποδίδειMap σε αρχείο SVG.
+title: "Κλάση SvgRenderer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Formats.Svg.SvgRenderer κλάση. Ένας Renderer που αποδίδει το Map σε αρχείο SVG"
 type: docs
-weight: 1590
+weight: 4040
 url: /el/net/aspose.gis.rendering.formats.svg/svgrenderer/
 ---
 ## SvgRenderer class
 
-Α[`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../../aspose.gis.rendering/map/) σε αρχείο SVG.
+Ένας [`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει το [`Map`](../../aspose.gis.rendering/map/) σε αρχείο SVG.
 
 ```csharp
 public class SvgRenderer : Renderer
@@ -16,7 +16,7 @@ public class SvgRenderer : Renderer
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Αποδίδει χάρτη. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Αποδίδει χάρτη. |
@@ -24,7 +24,7 @@ public class SvgRenderer : Renderer
 ### Δείτε επίσης
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
+* assembly [Aspose.GIS](../../)
 
 

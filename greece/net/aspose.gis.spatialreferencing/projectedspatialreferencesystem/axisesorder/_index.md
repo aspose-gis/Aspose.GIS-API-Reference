@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.AxisesOrder
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystem ιδιοκτησία. Σειρά αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λάθος κατευθύνσεις αξόνωνInvalid επιστρέφεται.
+title: "ProjectedSpatialReferenceSystem.AxisesOrder"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystem ιδιότητα. Σειρά των αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λανθασμένες κατευθύνσεις αξόνων, επιστρέφεται Invalid."
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystem.AxisesOrder property
 
-Σειρά αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λάθος κατευθύνσεις αξόνων,Invalid επιστρέφεται.
+Σειρά των αξόνων σε αυτό το SRS. Εάν αυτό το SRS δεν είναι έγκυρο και έχει λανθασμένες κατευθύνσεις αξόνων, επιστρέφεται Invalid.
 
 ```csharp
 public abstract ProjectedAxisesOrder AxisesOrder { get; }
@@ -18,7 +18,7 @@ public abstract ProjectedAxisesOrder AxisesOrder { get; }
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

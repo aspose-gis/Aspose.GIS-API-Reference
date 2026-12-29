@@ -1,14 +1,14 @@
 ---
-title: Drivers.InMemory
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για εργασία με δεδομένα στη μνήμη.
+title: "Drivers.InMemory"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για εργασία με δεδομένα στη μνήμη"
 type: docs
-weight: 100
+weight: 130
 url: /el/net/aspose.gis/drivers/inmemory/
 ---
 ## Drivers.InMemory property
 
-Ένα πρόγραμμα οδήγησης για εργασία με δεδομένα στη μνήμη.
+Ένας οδηγός για εργασία με δεδομένα στη μνήμη.
 
 ```csharp
 public static InMemoryDriver InMemory { get; }
@@ -18,7 +18,7 @@ public static InMemoryDriver InMemory { get; }
 
 * class [InMemoryDriver](../../../aspose.gis.formats.inmemory/inmemorydriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AngularUnit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystemParameters ιδιοκτησία. Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Η προεπιλογή είναιDegree .
+title: "GeographicSpatialReferenceSystemParameters.AngularUnit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystemParameters. Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Η προεπιλογή είναι Degree"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/
 ---
 ## GeographicSpatialReferenceSystemParameters.AngularUnit property
 
-Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Η προεπιλογή είναι[`Degree`](../../unit/degree/) .
+Μονάδες που θα χρησιμοποιηθούν σε αυτό το SRS. Η προεπιλογή είναι [`Degree`](../../unit/degree/).
 
 ```csharp
 public Unit AngularUnit { get; set; }
@@ -18,7 +18,7 @@ public Unit AngularUnit { get; set; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

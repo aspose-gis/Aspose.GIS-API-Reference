@@ -1,9 +1,9 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes αρίθμηση. Ελέγχει εάν το στοιχείο εμφανίζεται ή κρύβεται.
+title: "Enum KmlDisplayModes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum. Ελέγχει αν το στοιχείο εμφανίζεται ή κρύβεται"
 type: docs
-weight: 460
+weight: 2100
 url: /el/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
@@ -14,16 +14,16 @@ url: /el/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 public enum KmlDisplayModes
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Show | `0` | Καθορίζει την εμφάνιση του στοιχείου (γνωστό ως "προεπιλογή" στην προδιαγραφή kml). |
+| Show | `0` | Καθορίζει την εμφάνιση του στοιχείου (γνωστό ως 'default' στην προδιαγραφή kml). |
 | Hide | `1` | Καθορίζει την απόκρυψη του στοιχείου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

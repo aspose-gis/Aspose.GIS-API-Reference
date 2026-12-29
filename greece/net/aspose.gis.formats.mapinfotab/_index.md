@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.MapInfoTab
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.MapInfoTab Το namespace παρέχει κλάσεις για εργασία με τη μορφή της καρτέλας MapInfo.
+title: "Aspose.Gis.Formats.MapInfoTab"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.MapInfoTab παρέχει κλάσεις για εργασία με τη μορφή MapInfo Tab"
 type: docs
-weight: 150
+weight: 380
 url: /el/net/aspose.gis.formats.mapinfotab/
 ---
-`Aspose.Gis.Formats.MapInfoTab` Το namespace παρέχει κλάσεις για εργασία με τη μορφή της καρτέλας MapInfo.
+`Aspose.Gis.Formats.MapInfoTab` namespace παρέχει κλάσεις για εργασία με τη μορφή MapInfo Tab.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [MapInfoTabDriver](./mapinfotabdriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή της καρτέλας MapInfo. |
-| [MapInfoTabOptions](./mapinfotaboptions/) | Επιλογές ειδικές για το πρόγραμμα οδήγησης για τη μορφή της καρτέλας MapInfo. |
+| [MapInfoTabDriver](./mapinfotabdriver/) | Ένας οδηγός για τη μορφή MapInfo Tab. |
+| [MapInfoTabOptions](./mapinfotaboptions/) | Επιλογές του οδηγού για τη μορφή MapInfo Tab. |
 
 

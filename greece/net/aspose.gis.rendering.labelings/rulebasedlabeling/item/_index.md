@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RuleBasedLabeling ιδιοκτησία. Λαμβάνει τον κανόνα στο καθορισμένο ευρετήριο .
+title: "RuleBasedLabeling.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RuleBasedLabeling. Λαμβάνει τον κανόνα στο καθορισμένο δείκτη"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.labelings/rulebasedlabeling/item/
 ---
 ## RuleBasedLabeling indexer
 
-Λαμβάνει τον κανόνα στο καθορισμένο ευρετήριο .
+Λαμβάνει τον κανόνα στο καθορισμένο δείκτη.
 
 ```csharp
 public LabelingRule this[int index] { get; }
@@ -16,17 +16,17 @@ public LabelingRule this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο μηδενικός δείκτης του κανόνα για να πάρει. |
+| δείκτης | Ο μηδενικός δείκτης του κανόνα που θα ληφθεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κανόνας στο καθορισμένο ευρετήριο.
+Ο κανόνας στον καθορισμένο δείκτη.
 
 ### Δείτε επίσης
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

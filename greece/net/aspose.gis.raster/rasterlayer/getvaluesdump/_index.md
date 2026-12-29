@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetValuesDump
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Διαβάζει τις τιμές στο καθορισμένο μπλοκ ως πίνακα 1 διαστάσεων.
+title: "RasterLayer.GetValuesDump"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Διαβάζει τις τιμές στο καθορισμένο μπλοκ ως μονοδιάστατο πίνακα"
 type: docs
 weight: 180
 url: /el/net/aspose.gis.raster/rasterlayer/getvaluesdump/
 ---
 ## RasterLayer.GetValuesDump method
 
-Διαβάζει τις τιμές στο καθορισμένο μπλοκ ως πίνακα 1 διαστάσεων.
+Διαβάζει τις τιμές στο καθορισμένο μπλοκ ως μονοδιάστατο πίνακα.
 
 ```csharp
 public IRasterValues[] GetValuesDump(RasterRect rect)
@@ -16,18 +16,18 @@ public IRasterValues[] GetValuesDump(RasterRect rect)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | RasterRect | Μπλοκ κελιών ράστερ όπου διαβάζεται η ένδειξη dump. |
+| rect | RasterRect | Μπλοκ κελιών raster από όπου διαβάζεται η αποτύπωση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Η χωματερή των αξιών.
+Η αποτύπωση των τιμών.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class NullVectorSymbolizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer τάξη. ΤοNullSymbolizer δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται.
+title: "Κλάση NullVectorSymbolizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer class. Ο NullSymbolizer δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται"
 type: docs
-weight: 1890
+weight: 4340
 url: /el/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ---
 ## NullVectorSymbolizer class
 
-Το`NullSymbolizer` δεν σχεδιάζει τίποτα και παρακάμπτει αποτελεσματικά την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται.
+Το `NullSymbolizer` δεν σχεδιάζει τίποτα και ουσιαστικά παραλείπει την απόδοση μιας γεωμετρίας στην οποία εφαρμόζεται.
 
 ```csharp
 public class NullVectorSymbolizer : VectorSymbolizer
@@ -16,14 +16,14 @@ public class NullVectorSymbolizer : VectorSymbolizer
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Λαμβάνει μια παρουσία του`NullSymbolizer` . |
+| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Λαμβάνει μια παρουσία του `NullSymbolizer`. |
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

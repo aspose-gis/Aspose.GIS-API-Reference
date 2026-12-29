@@ -1,14 +1,14 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoConvert μέθοδος. Επιστρέφει την υπολογιζόμενη θέση ως συμβολοσειρά στην καθορισμένη μορφή.
+title: "GeoConvert.AsPointText"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeoConvert. Επιστρέφει τη υπολογισμένη θέση ως συμβολοσειρά στην καθορισμένη μορφή."
 type: docs
 weight: 10
 url: /el/net/aspose.gis/geoconvert/aspointtext/
 ---
 ## AsPointText(double, double, PointFormats) {#aspointtext_1}
 
-Επιστρέφει την υπολογιζόμενη θέση ως συμβολοσειρά στην καθορισμένη μορφή.
+Επιστρέφει τη υπολογισμένη θέση ως συμβολοσειρά στην καθορισμένη μορφή.
 
 ```csharp
 public static string AsPointText(double latitude, double longitude, PointFormats format)
@@ -16,26 +16,26 @@ public static string AsPointText(double latitude, double longitude, PointFormats
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| latitude | Double | Γεωγραφικό πλάτος θέσης. |
-| longitude | Double | Γεωγραφικό μήκος θέσης. |
-| format | PointFormats | Μορφή αποτελέσματος. |
+| πλάτος | Double | Γεωγραφικό πλάτος θέσης. |
+| γεωγραφικό μήκος | Double | Γεωγραφικό μήκος θέσης. |
+| μορφή | PointFormats | Μορφή του αποτελέσματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τοποθέτηση ως συμβολοσειρά.
+Θέση ως συμβολοσειρά.
 
 ### Δείτε επίσης
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* χώρος ονομάτων [Aspose.Gis](../../geoconvert/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsPointText(IPoint, PointFormats) {#aspointtext}
 
-Επιστρέφει την υπολογιζόμενη θέση ως συμβολοσειρά στην καθορισμένη μορφή.
+Επιστρέφει τη υπολογισμένη θέση ως συμβολοσειρά στην καθορισμένη μορφή.
 
 ```csharp
 public static string AsPointText(IPoint point, PointFormats format)
@@ -43,19 +43,19 @@ public static string AsPointText(IPoint point, PointFormats format)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| point | IPoint | Αντικείμενο σημείου IP. |
-| format | PointFormats | Μορφή αποτελέσματος. |
+| σημείο | IPoint | Αντικείμενο IPoint. |
+| μορφή | PointFormats | Μορφή του αποτελέσματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τοποθέτηση ως συμβολοσειρά.
+Θέση ως συμβολοσειρά.
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* χώρος ονομάτων [Aspose.Gis](../../geoconvert/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

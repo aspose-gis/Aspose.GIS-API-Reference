@@ -1,7 +1,7 @@
 ---
-title: ICurve.EndPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ICurve ιδιοκτησία. Επιστρέφει ένα αντίγραφο του τελικού σημείου της καμπύλης.
+title: "ICurve.EndPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ICurve ιδιότητα. Επιστρέφει ένα αντίγραφο του τελικού σημείου της καμπύλης"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/icurve/endpoint/
@@ -16,15 +16,15 @@ public IPoint EndPoint { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | Η γεωμετρία είναι άδεια. |
+| InvalidOperationException | Η γεωμετρία είναι κενή. |
 
 ### Δείτε επίσης
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../icurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Curve.Reverse
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Curve μέθοδος. Αντιστρέφει αυτήν την καμπύλη.
+title: "Curve.Reverse"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Curve. Αντιστρέφει αυτήν την καμπύλη."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geometries/curve/reverse/
@@ -17,7 +17,7 @@ public abstract void Reverse()
 ### Δείτε επίσης
 
 * class [Curve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

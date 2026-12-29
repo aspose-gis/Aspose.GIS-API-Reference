@@ -1,14 +1,14 @@
 ---
-title: MultiBandColor.MultiBandColor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiBandColor κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "MultiBandColor.MultiBandColor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MultiBandColor. Αρχικοποιεί μια νέα παρουσία της κλάσης MultiBandColor"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.colorizers/multibandcolor/multibandcolor/
 ---
 ## MultiBandColor constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`MultiBandColor`](../).
 
 ```csharp
 public MultiBandColor()
@@ -17,7 +17,7 @@ public MultiBandColor()
 ### Δείτε επίσης
 
 * class [MultiBandColor](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

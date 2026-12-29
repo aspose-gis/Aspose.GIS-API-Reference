@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Επιστρέψτε αυτό.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundSpatialReferenceSystem ιδιότητα. Επιστρέφει αυτό"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
@@ -17,7 +17,7 @@ public override CompoundSpatialReferenceSystem AsCompound { get; }
 ### Δείτε επίσης
 
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

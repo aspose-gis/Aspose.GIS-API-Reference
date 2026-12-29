@@ -1,20 +1,20 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: DatabaseDriverOptions ιδιοκτησία. Καθορίζει πώς θα πρέπει να χειρίζεται το SRS των άγνωστων γεωμετριών για τη βάση δεδομένων όταν προστίθενται στο επίπεδο. Η προεπιλεγμένη τιμή είναιThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα DatabaseDriverOptions. Καθορίζει πώς πρέπει να αντιμετωπίζεται το άγνωστο σύστημα αναφοράς γεωμετριών (SRS) για τη βάση δεδομένων όταν προστίθεται στο επίπεδο. Η προεπιλεγμένη τιμή είναι ThrowException"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-Καθορίζει πώς θα πρέπει να χειρίζεται το SRS των άγνωστων γεωμετριών για τη βάση δεδομένων όταν προστίθενται στο επίπεδο. Η προεπιλεγμένη τιμή είναιThrowException .
+Καθορίζει πώς πρέπει να αντιμετωπίζεται το SRS των άγνωστων γεωμετριών για τη βάση δεδομένων όταν προστίθενται στο επίπεδο. Η προεπιλεγμένη τιμή είναι ThrowException.
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
 Αυτή είναι μια επιλογή δημιουργίας - δεν επηρεάζει το άνοιγμα.
 
@@ -22,7 +22,7 @@ public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../databasedriveroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

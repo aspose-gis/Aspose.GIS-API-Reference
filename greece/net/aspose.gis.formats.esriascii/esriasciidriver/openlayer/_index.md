@@ -1,7 +1,7 @@
 ---
-title: EsriAsciiDriver.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: EsriAsciiDriver μέθοδος. Ανοίγει το επίπεδο για ανάγνωση.
+title: "EsriAsciiDriver.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος EsriAsciiDriver. Ανοίγει το στρώμα για ανάγνωση"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.esriascii/esriasciidriver/openlayer/
@@ -16,21 +16,21 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | RasterDriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | RasterDriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει επίπεδα ράστερ (βλ[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει επίπεδα raster (δείτε [`CanOpenLayers`](../canopenlayers/)). |
 
 ### Δείτε επίσης
 
@@ -38,14 +38,14 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterDriverOptions](../../../aspose.gis/rasterdriveroptions/)
 * class [EsriAsciiDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, EsriAsciiOptions) {#openlayer_4}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public RasterLayer OpenLayer(string path, EsriAsciiOptions options)
@@ -53,26 +53,26 @@ public RasterLayer OpenLayer(string path, EsriAsciiOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | EsriAsciiOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | EsriAsciiOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, EsriAsciiOptions) {#openlayer_1}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
@@ -80,12 +80,12 @@ public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | EsriAsciiOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | EsriAsciiOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Μία παρουσία του [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Δείτε επίσης
 
@@ -93,7 +93,7 @@ public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

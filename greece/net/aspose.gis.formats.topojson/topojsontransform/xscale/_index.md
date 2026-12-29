@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.XScale
-second_title: Αναφορά Aspose.GIS για .NET API
-description: TopoJsonTransform ιδιοκτησία. Κλίμακα για εφαρμογή στη συντεταγμένη Χ.
+title: "TopoJsonTransform.XScale"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα TopoJsonTransform. Κλίμακα για εφαρμογή στην X συντεταγμένη"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.topojson/topojsontransform/xscale/
 ---
 ## TopoJsonTransform.XScale property
 
-Κλίμακα για εφαρμογή στη συντεταγμένη Χ.
+Κλίμακα που θα εφαρμοστεί στη συντεταγμένη X.
 
 ```csharp
 public double XScale { get; set; }
@@ -17,7 +17,7 @@ public double XScale { get; set; }
 ### Δείτε επίσης
 
 * class [TopoJsonTransform](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

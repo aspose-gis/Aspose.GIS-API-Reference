@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: StarGeneratorOptions μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "StarGeneratorOptions.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος StarGeneratorOptions. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.geotools/stargeneratoroptions/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geotools/stargeneratoroptions/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [StarGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

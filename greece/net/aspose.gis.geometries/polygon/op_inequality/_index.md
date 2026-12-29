@@ -1,7 +1,7 @@
 ---
-title: Polygon.op_Inequality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Polygon μέθοδος. Υλοποιεί τον τελεστή .
+title: "Polygon.op_Inequality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Polygon. Υλοποιεί τον τελεστή"
 type: docs
 weight: 180
 url: /el/net/aspose.gis.geometries/polygon/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(Polygon a, Polygon b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | Polygon | Το παράδειγμα Α. |
-| b | Polygon | Η Β περίπτωση. |
+| a | Polygon | Το αντίτυπο A. |
+| b | Polygon | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [Polygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../polygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttributeCollection μέθοδος. Προσθέτει ένα χαρακτηριστικό στη συλλογή.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttributeCollection μέθοδος. Προσθέτει ένα χαρακτηριστικό στη συλλογή"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/featureattributecollection/add/
@@ -16,21 +16,21 @@ public void Add(FeatureAttribute attribute)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Το χαρακτηριστικό για προσθήκη. |
+| χαρακτηριστικό | FeatureAttribute | Το χαρακτηριστικό προς προσθήκη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η ιδιότητα είναι`null`. |
+| ArgumentNullException | Το χαρακτηριστικό είναι `null`. |
 | InvalidOperationException | Η συλλογή είναι κλειδωμένη. |
-| ArgumentException | Ένα χαρακτηριστικό με το ίδιο όνομα υπάρχει ήδη στη συλλογή. |
+| ArgumentException | Υπάρχει ήδη ένα χαρακτηριστικό με το ίδιο όνομα στη συλλογή. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattributecollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

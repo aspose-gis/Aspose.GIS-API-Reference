@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetInteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon μέθοδος. Παίρνει τον εσωτερικό δακτύλιο από τον δείκτη του.
+title: "CurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CurvePolygon μέθοδος. Λαμβάνει το εσωτερικό δακτύλιο με το δείκτη του"
 type: docs
 weight: 140
 url: /el/net/aspose.gis.geometries/curvepolygon/getinteriorring/
 ---
 ## CurvePolygon.GetInteriorRing method
 
-Παίρνει τον εσωτερικό δακτύλιο από τον δείκτη του.
+Αποκτά τον εσωτερικό δακτύλιο με βάση το ευρετήριο του.
 
 ```csharp
 public ICurve GetInteriorRing(int index)
@@ -16,15 +16,15 @@ public ICurve GetInteriorRing(int index)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Ο δείκτης. |
+| δείκτης | Int32 | Ο δείκτης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το εσωτερικό δαχτυλίδι.
+Ο εσωτερικός δακτύλιος.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 
@@ -32,7 +32,7 @@ public ICurve GetInteriorRing(int index)
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: LabelingRule.Labeling
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LabelingRule ιδιοκτησία. Επισήμανση για εφαρμογή στο χαρακτηριστικό.
+title: "LabelingRule.Labeling"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LabelingRule. Ετικετοποίηση προς εφαρμογή στο χαρακτηριστικό"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering.labelings/labelingrule/labeling/
 ---
 ## LabelingRule.Labeling property
 
-Επισήμανση για εφαρμογή στο χαρακτηριστικό.
+Ετικετοποίηση που θα εφαρμοστεί στο χαρακτηριστικό.
 
 ```csharp
 public Labeling Labeling { get; }
@@ -18,7 +18,7 @@ public Labeling Labeling { get; }
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

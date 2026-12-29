@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.InverseFlattening
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Ellipsoid ιδιοκτησία. Αντίστροφη ισοπέδωση ελλειψοειδούς. 0 αν πρόκειται για σφαίρα.
+title: "Ellipsoid.InverseFlattening"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ellipsoid ιδιότητα. Inverse flattening του ellipsoid. 0 αν αυτό είναι σφαίρα"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.spatialreferencing/ellipsoid/inverseflattening/
 ---
 ## Ellipsoid.InverseFlattening property
 
-Αντίστροφη ισοπέδωση ελλειψοειδούς. 0 αν πρόκειται για σφαίρα.
+Αντίστροφη επίπεδωση του έλλειψου. 0 εάν αυτό είναι σφαίρα.
 
 ```csharp
 public double InverseFlattening { get; }
@@ -17,7 +17,7 @@ public double InverseFlattening { get; }
 ### Δείτε επίσης
 
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

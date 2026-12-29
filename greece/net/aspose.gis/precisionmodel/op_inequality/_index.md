@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.op_Inequality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrecisionModel μέθοδος. Υλοποιεί τον τελεστή .
+title: "PrecisionModel.op_Inequality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PrecisionModel μέθοδος. Υλοποιεί τον τελεστή"
 type: docs
 weight: 90
 url: /el/net/aspose.gis/precisionmodel/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(PrecisionModel a, PrecisionModel b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | PrecisionModel | Το παράδειγμα Α. |
-| b | PrecisionModel | Η Β περίπτωση. |
+| a | PrecisionModel | Το αντίτυπο A. |
+| b | PrecisionModel | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [PrecisionModel](../)
-* χώρος ονομάτων [Aspose.Gis](../../precisionmodel/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.RasterImageMarker
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterImageMarker κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουRasterImageMarker τάξη.
+title: "RasterImageMarker.RasterImageMarker"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής RasterImageMarker. Αρχικοποιεί μια νέα παρουσία της κλάσης RasterImageMarker"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rasterimagemarker/
 ---
 ## RasterImageMarker(string) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`RasterImageMarker`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`RasterImageMarker`](../).
 
 ```csharp
 public RasterImageMarker(string imagePath)
@@ -21,14 +21,14 @@ public RasterImageMarker(string imagePath)
 ### Δείτε επίσης
 
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(AbstractPath) {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`RasterImageMarker`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`RasterImageMarker`](../).
 
 ```csharp
 public RasterImageMarker(AbstractPath imagePath)
@@ -42,14 +42,14 @@ public RasterImageMarker(AbstractPath imagePath)
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(RasterImageMarker) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`RasterImageMarker`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`RasterImageMarker`](../).
 
 ```csharp
 public RasterImageMarker(RasterImageMarker other)
@@ -57,18 +57,18 @@ public RasterImageMarker(RasterImageMarker other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | RasterImageMarker | Το άλλο[`RasterImageMarker`](../) για να αντιγράψετε δεδομένα από. |
+| other | RasterImageMarker | Το άλλο [`RasterImageMarker`](../) από το οποίο θα αντιγραφούν τα δεδομένα. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

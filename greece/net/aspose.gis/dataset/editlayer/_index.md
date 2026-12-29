@@ -1,14 +1,14 @@
 ---
-title: Dataset.EditLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Ανοίγει το επίπεδο με καθορισμένο όνομα για επεξεργασία.
+title: "Dataset.EditLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Dataset. Ανοίγει το επίπεδο με το καθορισμένο όνομα για επεξεργασία"
 type: docs
 weight: 90
 url: /el/net/aspose.gis/dataset/editlayer/
 ---
 ## Dataset.EditLayer method
 
-Ανοίγει το επίπεδο με καθορισμένο όνομα για επεξεργασία.
+Ανοίγει το στρώμα με το καθορισμένο όνομα για επεξεργασία.
 
 ```csharp
 public abstract VectorLayer EditLayer(string name, DriverOptions options = null, 
@@ -17,22 +17,22 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του επιπέδου προς επεξεργασία. |
-| options | DriverOptions | Ανοίξτε τις επιλογές. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς για νέες γεωμετρίες. |
+| όνομα | String | Όνομα του επιπέδου προς επεξεργασία. |
+| επιλογές | DriverOptions | Επιλογές ανοίγματος. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα χωρικής αναφοράς για νέα γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το επίπεδο άνοιξε για επεξεργασία.
+Το επίπεδο ανοίχτηκε για επεξεργασία.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Δεν υπάρχει επίπεδο με καθορισμένο όνομα. Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
+| ArgumentException | Το επίπεδο με το καθορισμένο όνομα δεν υπάρχει· το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
 | ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
-| ArgumentNullException | Το όνομα είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση της δυνατότητας από το επίπεδο. |
+| ArgumentNullException | Το όνομα είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του χαρακτηριστικού από το στρώμα. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
@@ -41,7 +41,7 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

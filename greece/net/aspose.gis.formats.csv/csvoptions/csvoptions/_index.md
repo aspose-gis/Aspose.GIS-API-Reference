@@ -1,14 +1,14 @@
 ---
-title: CsvOptions.CsvOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CsvOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "CsvOptions.CsvOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής CsvOptions. Δημιουργεί νέα παρουσία."
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.csv/csvoptions/csvoptions/
 ---
 ## CsvOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public CsvOptions()
@@ -17,7 +17,7 @@ public CsvOptions()
 ### Δείτε επίσης
 
 * class [CsvOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

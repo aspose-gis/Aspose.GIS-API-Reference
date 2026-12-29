@@ -1,14 +1,14 @@
 ---
-title: Drivers.Gpx
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή GPX.
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τη μορφή GPX."
 type: docs
-weight: 90
+weight: 110
 url: /el/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή GPX.
+Ένας οδηγός για τη μορφή GPX.
 
 ```csharp
 public static GpxDriver Gpx { get; }
@@ -18,7 +18,7 @@ public static GpxDriver Gpx { get; }
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

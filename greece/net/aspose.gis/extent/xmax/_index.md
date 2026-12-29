@@ -1,14 +1,14 @@
 ---
-title: Extent.XMax
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent ιδιοκτησία. Μέγιστη τιμή της συντεταγμένης Χ.
+title: "Extent.XMax"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Extent. Μέγιστη τιμή της συντεταγμένης X"
 type: docs
 weight: 70
 url: /el/net/aspose.gis/extent/xmax/
 ---
 ## Extent.XMax property
 
-Μέγιστη τιμή της συντεταγμένης Χ.
+Μέγιστη τιμή της συντεταγμένης X.
 
 ```csharp
 public double XMax { get; set; }
@@ -17,7 +17,7 @@ public double XMax { get; set; }
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

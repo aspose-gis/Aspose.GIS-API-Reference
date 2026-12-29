@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiLineString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.IMultiLineString διεπαφή. ΑMultiLineString είναι μονοδιάστατηGeometryCollection του οποίου τα στοιχεία είναιLineString s.
+title: "Διεπαφή IMultiLineString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Διεπαφή Aspose.Gis.Geometries.IMultiLineString. Ένα MultiLineString είναι μια μονοδιάστατη GeometryCollection των οποίων τα στοιχεία είναι LineStrings"
 type: docs
-weight: 1050
+weight: 2830
 url: /el/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-Α[`MultiLineString`](../multilinestring/) είναι μονοδιάστατη[`GeometryCollection`](../geometrycollection/) του οποίου τα στοιχεία είναι[`LineString`](../linestring/) s.
+Ένα [`MultiLineString`](../multilinestring/) είναι μια μονοδιάστατη [`GeometryCollection`](../geometrycollection/) των οποίων τα στοιχεία είναι [`LineString`](../linestring/)s.
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
@@ -16,14 +16,14 @@ public interface IMultiLineString : IMultiCurve
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας. |
 
 ### Δείτε επίσης
 
 * interface [IMultiCurve](../imulticurve/)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

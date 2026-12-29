@@ -1,14 +1,14 @@
 ---
-title: Drivers.Gml
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή GML.
+title: "Drivers.Gml"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Drivers ιδιότητα. Ένας οδηγός για τη μορφή GML"
 type: docs
-weight: 80
+weight: 100
 url: /el/net/aspose.gis/drivers/gml/
 ---
 ## Drivers.Gml property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή GML.
+Ένας οδηγός για τη μορφή GML.
 
 ```csharp
 public static GmlDriver Gml { get; }
@@ -18,7 +18,7 @@ public static GmlDriver Gml { get; }
 
 * class [GmlDriver](../../../aspose.gis.formats.gml/gmldriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

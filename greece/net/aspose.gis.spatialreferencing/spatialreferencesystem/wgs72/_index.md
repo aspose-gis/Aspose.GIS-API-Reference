@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Wgs72
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. WGS 72 EPSG4322 χωρικό σύστημα αναφοράς.
+title: "SpatialReferenceSystem.Wgs72"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem ιδιότητα. WGS 72 EPSG4322 σύστημα αναφοράς χώρου"
 type: docs
 weight: 320
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs72/
 ---
 ## SpatialReferenceSystem.Wgs72 property
 
-WGS 72 (EPSG:4322) χωρικό σύστημα αναφοράς.
+Σύστημα αναφοράς χώρου WGS 72 (EPSG:4322).
 
 ```csharp
 public static GeographicSpatialReferenceSystem Wgs72 { get; }
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Wgs72 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

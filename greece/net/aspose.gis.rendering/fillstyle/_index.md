@@ -1,35 +1,35 @@
 ---
-title: Enum FillStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.FillStyle αρίθμηση. Καθορίζει ένα μοτίβο πλήρωσης.
+title: "Απαρίθμηση FillStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.FillStyle απαρίθμηση. Καθορίζει ένα μοτίβο γεμίσματος"
 type: docs
-weight: 1550
+weight: 4000
 url: /el/net/aspose.gis.rendering/fillstyle/
 ---
 ## FillStyle enumeration
 
-Καθορίζει ένα μοτίβο πλήρωσης.
+Καθορίζει ένα μοτίβο γεμίσματος.
 
 ```csharp
 public enum FillStyle
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| Solid | `0` | Στερεό γέμισμα. |
+| Solid | `0` | Συμπαγής γέμιση. |
 | None | `1` | Μην γεμίζετε. |
-| HorizontalHatch | `2` | Ένα σχέδιο οριζόντιων γραμμών. |
-| VerticalHatch | `3` | Ένα σχέδιο από κάθετες γραμμές. |
-| CrossHatch | `4` | Ένα σχέδιο οριζόντιων και κάθετων γραμμών που διασταυρώνονται. |
-| ForwardDiagonalHatch | `5` | Ένα σχέδιο γραμμών σε μια διαγώνιο από πάνω αριστερά προς τα κάτω δεξιά. |
-| BackwardDiagonalHatch | `6` | Ένα σχέδιο γραμμών σε μια διαγώνιο από πάνω δεξιά προς τα κάτω αριστερά. |
-| DiagonalCrossHatch | `7` | Ένα σχέδιο από σταυρωτές διαγώνιες γραμμές. |
+| HorizontalHatch | `2` | Ένα μοτίβο οριζόντιων γραμμών. |
+| VerticalHatch | `3` | Ένα μοτίβο κάθετων γραμμών. |
+| CrossHatch | `4` | Ένα μοτίβο οριζόντιων και κάθετων γραμμών που διασταυρώνονται. |
+| ForwardDiagonalHatch | `5` | Ένα μοτίβο γραμμών σε διαγώνιο από πάνω αριστερά προς κάτω δεξιά. |
+| BackwardDiagonalHatch | `6` | Ένα μοτίβο γραμμών σε διαγώνιο από πάνω δεξιά προς κάτω αριστερά. |
+| DiagonalCrossHatch | `7` | Ένα μοτίβο διαγώνιων γραμμών που διασταυρώνονται. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

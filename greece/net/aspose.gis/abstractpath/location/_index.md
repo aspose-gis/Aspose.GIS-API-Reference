@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.Location
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath ιδιοκτησία. Λαμβάνει μια παράσταση συμβολοσειράς της θέσης αυτήςAbstractPath .
+title: "AbstractPath.Location"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα AbstractPath. Παίρνει μια αναπαράσταση συμβολοσειράς της θέσης αυτού του AbstractPath"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/abstractpath/location/
 ---
 ## AbstractPath.Location property
 
-Λαμβάνει μια παράσταση συμβολοσειράς της θέσης αυτής`AbstractPath` .
+Λαμβάνει μια αναπαράσταση συμβολοσειράς της τοποθεσίας αυτού του `AbstractPath`.
 
 ```csharp
 public abstract string Location { get; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Οποιαδήποτε δύο[`AbstractPath`](../) είναι τόσο ίσο`Location` σημείο στο ίδιο αρχείο ή κατάλογο. Η αναπαράσταση συμβολοσειράς πρέπει να χρησιμοποιείται[`Separator`](../separator/) για να διαχωρίσετε τα επίπεδα καταλόγου. Για παράδειγμα, για το τοπικό σύστημα αρχείων μια τοποθεσία είναι μια διαδρομή συστήματος αρχείων, για τα Azure blobs μπορεί να είναι μια διαδρομή προς το blob μέσα σε ένα κοντέινερ blob.
+Οποιοδήποτε δύο [`AbstractPath`](../) που ισούνται με `Location`s δείχνουν στο ίδιο αρχείο ή κατάλογο. Η αναπαράσταση συμβολοσειράς πρέπει να χρησιμοποιεί το [`Separator`](../separator/) για να διαχωρίζει τα επίπεδα καταλόγου. Ως παράδειγμα, για το τοπικό σύστημα αρχείων μια θέση είναι μια διαδρομή συστήματος αρχείων, για τα Azure blobs μπορεί να είναι μια διαδρομή προς το blob μέσα σε ένα κοντέινερ blob.
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

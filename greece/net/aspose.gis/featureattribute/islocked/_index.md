@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το χαρακτηριστικό είναι κλειδωμένο.
+title: "FeatureAttribute.IsLocked"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttribute ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το χαρακτηριστικό είναι κλειδωμένο"
 type: docs
 weight: 70
 url: /el/net/aspose.gis/featureattribute/islocked/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis/featureattribute/islocked/
 public bool IsLocked { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτό το χαρακτηριστικό είναι κλειδωμένο. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτό το χαρακτηριστικό είναι κλειδωμένο· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

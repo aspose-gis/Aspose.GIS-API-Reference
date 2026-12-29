@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterCellSize μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "RasterCellSize.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterCellSize. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.raster/rastercellsize/tostring/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.raster/rastercellsize/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [RasterCellSize](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rastercellsize/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

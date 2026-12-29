@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters ιδιοκτησία. Άξονας που περιγράφει Χ οριζόντια διάσταση. Προεπιλογή σε άξονα με ανατολική κατεύθυνση.
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ProjectedSpatialReferenceSystemParameters property. Άξονας που περιγράφει τη οριζόντια διάσταση X. Προεπιλογή είναι άξονας με κατεύθυνση ανατολής."
 type: docs
 weight: 80
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-Άξονας που περιγράφει Χ (οριζόντια) διάσταση. Προεπιλογή σε άξονα με ανατολική κατεύθυνση.
+Άξονας που περιγράφει τη διάσταση X (οριζόντια). Προεπιλογή είναι άξονας με κατεύθυνση ανατολής.
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis XAxis { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Πετάχτηκε από τον ρυθμιστή εάν η κατεύθυνση του άξονα δεν είναιEast ήWest . |
+| ArgumentException | Εκτοπίζεται από το setter εάν η κατεύθυνση του άξονα δεν είναι Ανατολή ή Δύση. |
 
 ### Δείτε επίσης
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

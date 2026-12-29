@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.Exact
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrecisionModel ιδιοκτησία. Επιστρέφει ένα μοντέλο ακριβούς ακρίβειας. Σύμφωνα με το μοντέλο ακριβείας όλα τα ψηφία σε διπλή τιμή είναι σημαντικά.
+title: "PrecisionModel.Exact"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PrecisionModel ιδιότητα. Επιστρέφει ένα ακριβές μοντέλο ακρίβειας. Σύμφωνα με το ακριβές μοντέλο ακρίβειας, όλα τα ψηφία σε μια τιμή double είναι σημαντικά."
 type: docs
 weight: 10
 url: /el/net/aspose.gis/precisionmodel/exact/
 ---
 ## PrecisionModel.Exact property
 
-Επιστρέφει ένα μοντέλο ακριβούς ακρίβειας. Σύμφωνα με το μοντέλο ακριβείας, όλα τα ψηφία σε διπλή τιμή είναι σημαντικά.
+Επιστρέφει ένα ακριβές μοντέλο ακρίβειας. Σύμφωνα με το ακριβές μοντέλο ακρίβειας, όλα τα ψηφία σε μια τιμή double είναι σημαντικά.
 
 ```csharp
 public static PrecisionModel Exact { get; }
@@ -17,7 +17,7 @@ public static PrecisionModel Exact { get; }
 ### Δείτε επίσης
 
 * class [PrecisionModel](../)
-* χώρος ονομάτων [Aspose.Gis](../../precisionmodel/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

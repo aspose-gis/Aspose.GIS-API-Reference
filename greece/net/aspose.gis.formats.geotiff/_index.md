@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GeoTiff
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.GeoTiff Το namespace παρέχει κλάσεις για εργασία με μορφή GeoTiff.
+title: "Aspose.Gis.Formats.GeoTiff"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.GeoTiff παρέχει κλάσεις για εργασία με τη μορφή GeoTiff."
 type: docs
-weight: 80
+weight: 290
 url: /el/net/aspose.gis.formats.geotiff/
 ---
-`Aspose.Gis.Formats.GeoTiff` Το namespace παρέχει κλάσεις για εργασία με μορφή GeoTiff.
+`Aspose.Gis.Formats.GeoTiff` χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή GeoTiff.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [GeoTiffDriver](./geotiffdriver/) | Ένα πρόγραμμα οδήγησης για το ράστερ Geo TIFF. |
-| [GeoTiffOptions](./geotiffoptions/) | Επιλογές ειδικές για το πρόγραμμα οδήγησης για τη μορφή GeoTiff. |
+| [GeoTiffDriver](./geotiffdriver/) | Ένας οδηγός για το raster Geo TIFF. |
+| [GeoTiffOptions](./geotiffoptions/) | Επιλογές οδηγού για τη μορφή GeoTiff. |
 
 

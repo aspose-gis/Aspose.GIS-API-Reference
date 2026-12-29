@@ -1,27 +1,27 @@
 ---
-title: Geometry.GetArea
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Υπολογίζει το εμβαδόν αυτής της γεωμετρίας.
+title: "Geometry.GetArea"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Υπολογίζει το εμβαδόν αυτής της γεωμετρίας"
 type: docs
 weight: 200
 url: /el/net/aspose.gis.geometries/geometry/getarea/
 ---
 ## Geometry.GetArea method
 
-Υπολογίζει το εμβαδόν αυτής της γεωμετρίας.
+Υπολογίζει την περιοχή αυτής της γεωμετρίας.
 
 ```csharp
 public double GetArea()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το εμβαδόν αυτής της γεωμετρίας. Άθροισμα εμβαδών στοιχείων αυτής της γεωμετρίας αν αυτή η γεωμετρία είναι[`GeometryCollection`](../../geometrycollection/) .
+Το εμβαδόν αυτής της γεωμετρίας. Άθροισμα των εμβαδών των στοιχείων αυτής της γεωμετρίας εάν αυτή η γεωμετρία είναι μια [`GeometryCollection`](../../geometrycollection/).
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

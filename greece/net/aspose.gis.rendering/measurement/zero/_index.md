@@ -1,7 +1,7 @@
 ---
-title: Measurement.Zero
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Measurement ιδιοκτησία. Μέτρηση μηδενικού μήκους.
+title: "Measurement.Zero"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Measurement. Μέτρηση μηδενικού μήκους"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering/measurement/zero/
@@ -17,7 +17,7 @@ public static Measurement Zero { get; }
 ### Δείτε επίσης
 
 * struct [Measurement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../measurement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

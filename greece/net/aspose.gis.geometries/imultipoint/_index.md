@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.IMultiPoint διεπαφή. ΑIMultiPoint είναι μονοδιάστατηIGeometryCollection του οποίου τα στοιχεία είναιIPoint s.
+title: "Διεπαφή IMultiPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Geometries.IMultiPoint interface. Ένα IMultiPoint είναι μια μονοδιάστατη IGeometryCollection των οποίων τα στοιχεία είναι IPoints."
 type: docs
-weight: 1060
+weight: 2840
 url: /el/net/aspose.gis.geometries/imultipoint/
 ---
 ## IMultiPoint interface
 
-Α`IMultiPoint` είναι μονοδιάστατη[`IGeometryCollection`](../igeometrycollection/) του οποίου τα στοιχεία είναι[`IPoint`](../ipoint/) s.
+Ένα `IMultiPoint` είναι μια μονοδιάστατη [`IGeometryCollection`](../igeometrycollection/) των οποίων τα στοιχεία είναι [`IPoint`](../ipoint/)s.
 
 ```csharp
 public interface IMultiPoint : IGeometryCollection
@@ -16,14 +16,14 @@ public interface IMultiPoint : IGeometryCollection
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας. |
 
 ### Δείτε επίσης
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

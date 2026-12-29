@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SavingOptions κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "SavingOptions.SavingOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής SavingOptions. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/savingoptions/savingoptions/
@@ -17,7 +17,7 @@ public SavingOptions()
 ### Δείτε επίσης
 
 * class [SavingOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../savingoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

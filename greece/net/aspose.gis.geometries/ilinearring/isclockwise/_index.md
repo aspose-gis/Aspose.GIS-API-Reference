@@ -1,27 +1,27 @@
 ---
-title: ILinearRing.IsClockwise
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ILinearRing μέθοδος. Καθορίζει εάν ο δακτύλιος έχει δεξιόστροφη περιέλιξη
+title: "ILinearRing.IsClockwise"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος ILinearRing. Καθορίζει εάν ο δακτύλιος έχει δεξιόστροφη σπείρωση"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/ilinearring/isclockwise/
 ---
 ## ILinearRing.IsClockwise method
 
-Καθορίζει εάν ο δακτύλιος έχει δεξιόστροφη περιέλιξη
+Καθορίζει εάν ο δακτύλιος έχει δεξιόστροφη περιδίνηση
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν δεξιόστροφα? σε διαφορετική περίπτωση`false`.
+`true` εάν δεξιόστροφο; διαφορετικά `false`.
 
 ### Δείτε επίσης
 
 * interface [ILinearRing](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../ilinearring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

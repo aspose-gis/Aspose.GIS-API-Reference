@@ -1,7 +1,7 @@
 ---
-title: SqlServerDriver.OpenDataset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SqlServerDriver μέθοδος. Ανοίγει το σύνολο δεδομένων.
+title: "SqlServerDriver.OpenDataset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SqlServerDriver. Ανοίγει το σύνολο δεδομένων"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/
@@ -16,17 +16,17 @@ public override Dataset OpenDataset(IDbConnection connection)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| connection | IDbConnection | Άνοιξε σύνδεση με τη βάση δεδομένων. |
+| σύνδεση | IDbConnection | Ανοιχτή σύνδεση στη βάση δεδομένων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../../aspose.gis/dataset/).
+Μία παρουσία του [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η σύνδεση είναι`null`. |
+| ArgumentNullException | Η σύνδεση είναι `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Σφάλμα κατά την ανάγνωση του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -34,7 +34,7 @@ public override Dataset OpenDataset(IDbConnection connection)
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [SqlServerDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserverdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

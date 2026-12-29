@@ -1,7 +1,7 @@
 ---
-title: KmlCoordinate.KmlCoordinate
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlCoordinate κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlCoordinate.KmlCoordinate"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής KmlCoordinate. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmlcoordinate/kmlcoordinate/
@@ -17,7 +17,7 @@ public KmlCoordinate()
 ### Δείτε επίσης
 
 * class [KmlCoordinate](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

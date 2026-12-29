@@ -1,14 +1,14 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterExpressionContext μέθοδος. Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+title: "RasterExpressionContext.Equals"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterExpressionContext. Καθορίζει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.raster/rasterexpressioncontext/equals/
 ---
 ## Equals(RasterExpressionContext) {#equals}
 
-Υποδεικνύει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
+Δείχνει εάν το τρέχον αντικείμενο είναι ίσο με άλλο αντικείμενο του ίδιου τύπου.
 
 ```csharp
 public bool Equals(RasterExpressionContext other)
@@ -16,23 +16,23 @@ public bool Equals(RasterExpressionContext other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | RasterExpressionContext | Ένα αντικείμενο προς σύγκριση με αυτό το αντικείμενο. |
+| άλλο | RasterExpressionContext | Ένα αντικείμενο για σύγκριση με αυτό το αντικείμενο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αληθές αν το τρέχον αντικείμενο είναι ίσο με το*other* παράμετρος? διαφορετικά, ψευδής.
+true εάν το τρέχον αντικείμενο είναι ίσο με την παράμετρο *other*· διαφορετικά, false.
 
 ### Δείτε επίσης
 
 * struct [RasterExpressionContext](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(object) {#equals_1}
 
-Υποδεικνύει εάν αυτό το στιγμιότυπο και ένα καθορισμένο αντικείμενο είναι ίσα.
+Δείχνει εάν αυτή η παρουσία και ένα συγκεκριμένο αντικείμενο είναι ίσα.
 
 ```csharp
 public override bool Equals(object obj)
@@ -40,16 +40,16 @@ public override bool Equals(object obj)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| obj | Object | Το αντικείμενο προς σύγκριση με το τρέχον παράδειγμα. |
+| obj | Object | Το αντικείμενο για σύγκριση με την τρέχουσα παρουσία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-αλήθεια αν*obj* και αυτή η περίπτωση είναι του ίδιου τύπου και αντιπροσωπεύει την ίδια τιμή. διαφορετικά, ψευδής.
+αληθές εάν το *obj* και αυτή η παρουσία είναι του ίδιου τύπου και αντιπροσωπεύουν την ίδια τιμή· διαφορετικά, ψευδές.
 
 ### Δείτε επίσης
 
 * struct [RasterExpressionContext](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

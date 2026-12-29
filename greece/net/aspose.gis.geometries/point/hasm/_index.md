@@ -1,7 +1,7 @@
 ---
-title: Point.HasM
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Point ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη M.
+title: "Point.HasM"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Point. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη M"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/point/hasm/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/point/hasm/
 public override bool HasM { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτό το στιγμιότυπο έχει συντεταγμένη Μ. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη M· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Point](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../point/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

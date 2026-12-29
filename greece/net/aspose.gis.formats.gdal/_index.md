@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GDAL
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.GDAL Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή GDAL.
+title: "Aspose.Gis.Formats.GDAL"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ο χώρος ονομάτων Aspose.Gis.Formats.GDAL παρέχει κλάσεις για εργασία με τη μορφή GDAL."
 type: docs
-weight: 60
+weight: 260
 url: /el/net/aspose.gis.formats.gdal/
 ---
-`Aspose.Gis.Formats.GDAL` Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή GDAL.
+`Aspose.Gis.Formats.GDAL` χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή GDAL.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [GdalDriver](./gdaldriver/) | Ένα πρόγραμμα οδήγησης για τη μορφή GDAL. |
-| [GdalOptions](./gdaloptions/) | Επιλογές ειδικές για το πρόγραμμα οδήγησης για μορφή GDAL. |
+| [GdalDriver](./gdaldriver/) | Ένας οδηγός για τη μορφή GDAL. |
+| [GdalOptions](./gdaloptions/) | Επιλογές ειδικές για τον οδηγό της μορφής GDAL. |
 
 

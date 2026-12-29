@@ -1,28 +1,28 @@
 ---
-title: RasterLayer.GetExtent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Υπολογίζει μια χωρική έκταση αυτού του στρώματος.
+title: "RasterLayer.GetExtent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Υπολογίζει το χωρικό εύρος αυτού του στρώματος"
 type: docs
 weight: 140
 url: /el/net/aspose.gis.raster/rasterlayer/getextent/
 ---
 ## RasterLayer.GetExtent method
 
-Υπολογίζει μια χωρική έκταση αυτού του στρώματος.
+Υπολογίζει το χωρικό εύρος αυτής της στρώσης.
 
 ```csharp
 public virtual Extent GetExtent()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια χωρική έκταση αυτού του στρώματος.
+Μια χωρική έκταση αυτού του layer.
 
 ### Δείτε επίσης
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

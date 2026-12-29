@@ -1,20 +1,20 @@
 ---
-title: VectorLayer.Attributes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer ιδιοκτησία. Λαμβάνει τη συλλογή προσαρμοσμένων χαρακτηριστικών για λειτουργίες σε αυτόVectorLayer .
+title: "VectorLayer.Attributes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VectorLayer ιδιότητα. Επιστρέφει τη συλλογή των προσαρμοσμένων χαρακτηριστικών για τα στοιχεία σε αυτό το VectorLayer"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-Λαμβάνει τη συλλογή προσαρμοσμένων χαρακτηριστικών για λειτουργίες σε αυτό[`VectorLayer`](../) .
+Επιστρέφει τη συλλογή των προσαρμοσμένων χαρακτηριστικών για τα στοιχεία σε αυτό το [`VectorLayer`](../).
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Η συλλογή των χαρακτηριστικών.
 
@@ -22,7 +22,7 @@ public override FeatureAttributeCollection Attributes { get; }
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

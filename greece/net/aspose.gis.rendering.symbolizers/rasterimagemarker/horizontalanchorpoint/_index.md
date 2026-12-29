@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.HorizontalAnchorPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterImageMarker ιδιοκτησία. καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου.
+title: "RasterImageMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterImageMarker. Καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου."
 type: docs
 weight: 40
 url: /el/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/
 ---
 ## RasterImageMarker.HorizontalAnchorPoint property
 
-καθορίζει ποια πλευρά ενός σχήματος δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου.
+Καθορίζει ποια πλευρά του σχήματος του δείκτη θα ευθυγραμμιστεί οριζόντια με τη θέση του σημείου.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundSpatialReferenceSystem ιδιοκτησία. Επιστρεφόμενος πρώτος μεσημβρινός αυτού του SRS. Εάν και τα δύοHead καιTail έχουν πρώτο μεσημβρινό  επιστροφή κύριο μεσημβρινό της κεφαλής.
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundSpatialReferenceSystem ιδιότητα. Επιστρέφει την πρωτεύουσα μεσημβρία του SRS. Εάν και οι Head και Tail έχουν πρωτεύουσα μεσημβρία, επιστρέφει την πρωτεύουσα μεσημβρία του Head"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-Επιστρεφόμενος πρώτος μεσημβρινός αυτού του SRS. Εάν και τα δύο[`Head`](../head/) και[`Tail`](../tail/) έχουν πρώτο μεσημβρινό - επιστροφή κύριο μεσημβρινό της κεφαλής.
+Επιστρέφει την πρωτεύουσα μεσημβρία του SRS. Εάν και το [`Head`](../head/) και το [`Tail`](../tail/) έχουν πρωτεύουσα μεσημβρία - επιστρέφει την πρωτεύουσα μεσημβρία του Head.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

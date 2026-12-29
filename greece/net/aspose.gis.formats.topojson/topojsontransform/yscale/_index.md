@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.YScale
-second_title: Αναφορά Aspose.GIS για .NET API
-description: TopoJsonTransform ιδιοκτησία. Κλίμακα για εφαρμογή στη συντεταγμένη Y.
+title: "TopoJsonTransform.YScale"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα TopoJsonTransform. Κλίμακα για εφαρμογή στην Y συντεταγμένη"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.topojson/topojsontransform/yscale/
 ---
 ## TopoJsonTransform.YScale property
 
-Κλίμακα για εφαρμογή στη συντεταγμένη Y.
+Κλίμακα που θα εφαρμοστεί στη συντεταγμένη Y.
 
 ```csharp
 public double YScale { get; set; }
@@ -17,7 +17,7 @@ public double YScale { get; set; }
 ### Δείτε επίσης
 
 * class [TopoJsonTransform](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

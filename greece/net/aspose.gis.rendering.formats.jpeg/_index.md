@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Jpeg
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Jpeg Το namespace παρέχει κλάσεις για εργασία με μορφή JPEG.
+title: "Aspose.Gis.Rendering.Formats.Jpeg"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.Jpeg παρέχει κλάσεις για εργασία με τη μορφή JPEG."
 type: docs
-weight: 310
+weight: 690
 url: /el/net/aspose.gis.rendering.formats.jpeg/
 ---
-`Aspose.Gis.Formats.Jpeg` Το namespace παρέχει κλάσεις για εργασία με μορφή JPEG.
+`Aspose.Gis.Formats.Jpeg` namespace παρέχει κλάσεις για εργασία με τη μορφή JPEG.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [JpegRenderer](./jpegrenderer/) | Α[`Renderer`](../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../aspose.gis.rendering/map/) σε αρχείο JPEG. |
+| [JpegRenderer](./jpegrenderer/) | Ένας [`Renderer`](../aspose.gis.rendering/renderer/) που αποδίδει το [`Map`](../aspose.gis.rendering/map/) σε αρχείο JPEG. |
 
 

@@ -1,14 +1,14 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Ανοίγει το επίπεδο σε καθορισμένο ευρετήριο για ανάγνωση.
+title: "Dataset.OpenLayerAt"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Dataset. Ανοίγει το στρώμα στον καθορισμένο δείκτη για ανάγνωση"
 type: docs
-weight: 120
+weight: 140
 url: /el/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-Ανοίγει το επίπεδο σε καθορισμένο ευρετήριο για ανάγνωση.
+Ανοίγει το στρώμα στον καθορισμένο δείκτη για ανάγνωση.
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
@@ -16,21 +16,21 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Ευρετήριο του επιπέδου προς άνοιγμα. |
-| options | DriverOptions | Ανοίξτε τις επιλογές. |
+| δείκτης | Int32 | Δείκτης του στρώματος προς άνοιγμα. |
+| επιλογές | DriverOptions | Επιλογές ανοίγματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το επίπεδο άνοιξε για ανάγνωση.
+Το στρώμα ανοίχτηκε για ανάγνωση.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους |
 | ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το σύνολο δεδομένων. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση της δυνατότητας από το επίπεδο. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του χαρακτηριστικού από το στρώμα. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
@@ -38,7 +38,7 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

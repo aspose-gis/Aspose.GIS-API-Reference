@@ -1,20 +1,20 @@
 ---
-title: MultiPolygon.GeometryType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiPolygon ιδιοκτησία. Παίρνει τον τύπο της γεωμετρίας.
+title: "MultiPolygon.GeometryType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MultiPolygon. Επιστρέφει τον τύπο της γεωμετρίας"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/multipolygon/geometrytype/
 ---
 ## MultiPolygon.GeometryType property
 
-Παίρνει τον τύπο της γεωμετρίας.
+Λαμβάνει τον τύπο της γεωμετρίας.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ο τύπος της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public override GeometryType GeometryType { get; }
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multipolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

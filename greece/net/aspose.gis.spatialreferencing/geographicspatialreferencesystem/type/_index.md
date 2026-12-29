@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.Type
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicSpatialReferenceSystem ιδιοκτησία. ΕπιστρέφειGeographic .
+title: "GeographicSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeographicSpatialReferenceSystem. Επιστρέφει Geographic"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/type/
 ---
 ## GeographicSpatialReferenceSystem.Type property
 
-ΕπιστρέφειGeographic .
+Επιστρέφει Geographic.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeographicSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

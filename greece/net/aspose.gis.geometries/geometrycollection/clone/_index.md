@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryCollection μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "GeometryCollection.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryCollection μέθοδος. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 130
 url: /el/net/aspose.gis.geometries/geometrycollection/clone/
 ---
 ## GeometryCollection.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public override Geometry Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ο κλώνος αυτής της περίπτωσης
+Το κλώνο αυτής της παρουσίας
 
 ### Δείτε επίσης
 
 * class [Geometry](../../geometry/)
 * class [GeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

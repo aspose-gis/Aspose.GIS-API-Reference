@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.FileGdbOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "FileGdbOptions.FileGdbOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής FileGdbOptions. Δημιουργία νέου αντικειμένου"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.filegdb/filegdboptions/filegdboptions/
 ---
 ## FileGdbOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public FileGdbOptions()
@@ -17,7 +17,7 @@ public FileGdbOptions()
 ### Δείτε επίσης
 
 * class [FileGdbOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IPoint.Z
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IPoint ιδιοκτησία. Λαμβάνει τη συντεταγμένη z.
+title: "IPoint.Z"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IPoint ιδιότητα. Λαμβάνει το zcoordinate"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/ipoint/z/
 ---
 ## IPoint.Z property
 
-Λαμβάνει τη συντεταγμένη z.
+Λαμβάνει τη z-συντεταγμένη.
 
 ```csharp
 public double Z { get; }
@@ -17,7 +17,7 @@ public double Z { get; }
 ### Δείτε επίσης
 
 * interface [IPoint](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../ipoint/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

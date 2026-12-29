@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.CloseLinearRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryOperations μέθοδος. Κλείνει γεωμετρικά τμήματα σε δακτυλίους εάν χρειάζεται.
+title: "GeometryOperations.CloseLinearRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeometryOperations. Κλείνει γεωμετρικά τμήματα σε δακτυλίους εάν χρειάζεται"
 type: docs
-weight: 10
+weight: 20
 url: /el/net/aspose.gis.geotools/geometryoperations/closelinearring/
 ---
 ## GeometryOperations.CloseLinearRing method
 
-Κλείνει γεωμετρικά τμήματα σε δακτυλίους εάν χρειάζεται.
+Κλείνει γεωμετρικά τμήματα σε δακτυλίους αν χρειάζεται.
 
 ```csharp
 public static IGeometry CloseLinearRing(IGeometry geometry)
@@ -16,9 +16,9 @@ public static IGeometry CloseLinearRing(IGeometry geometry)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Γεωμετρία για το κλείσιμο. |
+| γεωμετρία | IGeometry | Γεωμετρία για κλείσιμο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Η γεωμετρία μετά το κλείσιμο.
 
@@ -26,7 +26,7 @@ public static IGeometry CloseLinearRing(IGeometry geometry)
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geometryoperations/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

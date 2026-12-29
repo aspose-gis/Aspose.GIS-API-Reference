@@ -1,14 +1,14 @@
 ---
-title: Extent.Center
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent ιδιοκτησία. Κέντρο της έκτασης.
+title: "Extent.Center"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Extent. Κέντρο του εύρους."
 type: docs
 weight: 20
 url: /el/net/aspose.gis/extent/center/
 ---
 ## Extent.Center property
 
-Κέντρο της έκτασης.
+Κέντρο του ορίου.
 
 ```csharp
 public IPoint Center { get; }
@@ -18,7 +18,7 @@ public IPoint Center { get; }
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

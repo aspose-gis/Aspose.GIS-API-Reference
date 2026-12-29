@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystemTransformation κατασκευαστής. Δημιουργεί νέα παρουσία.
+title: "SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής SpatialReferenceSystemTransformation. Δημιουργεί νέα παρουσία."
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/spatialreferencesystemtransformation/
@@ -17,21 +17,21 @@ public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| sourceSrs | SpatialReferenceSystem | Πηγή[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
-| targetSrs | SpatialReferenceSystem | Στόχος[`SpatialReferenceSystem`](../../spatialreferencesystem/) . |
+| sourceSrs | SpatialReferenceSystem | Πηγή [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
+| targetSrs | SpatialReferenceSystem | Στόχος [`SpatialReferenceSystem`](../../spatialreferencesystem/). |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Ο μετασχηματισμός μεταξύ δεδομένων χωρικών συστημάτων αναφοράς δεν υποστηρίζεται. |
-| [TransformationException](../../transformationexception/) | Ο μετασχηματισμός απέτυχε να δημιουργηθεί λόγω εσφαλμένων παραμέτρων στο SRS. |
+| NotSupportedException | Ο μετασχηματισμός μεταξύ των δοσμένων συστημάτων αναφοράς δεν υποστηρίζεται. |
+| [TransformationException](../../transformationexception/) | Απέτυχε η δημιουργία του μετασχηματισμού λόγω λανθασμένων παραμέτρων στο SRS. |
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromText
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry μέθοδος. Δημιουργεί μια γεωμετρία από τη γνωστή αναπαράσταση κειμένου.
+title: "Geometry.FromText"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Geometry. Δημιουργεί μια γεωμετρία από την αναπαράσταση WellKnown Text της."
 type: docs
-weight: 470
+weight: 480
 url: /el/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-Δημιουργεί μια γεωμετρία από τη γνωστή αναπαράσταση κειμένου.
+Δημιουργεί μια γεωμετρία από την αναπαράσταση Well-Known Text της.
 
 ```csharp
 public static IGeometry FromText(string wkt)
@@ -16,32 +16,32 @@ public static IGeometry FromText(string wkt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| wkt | String | Γνωστή Αναπαράσταση κειμένου μιας γεωμετρίας. |
+| wkt | String | Αναπαράσταση Well-Known Text μιας γεωμετρίας. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία που αντιπροσωπεύεται από το όρισμα.
+Μια γεωμετρία που αναπαρίσταται από το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 | NotSupportedException | Το όρισμα αντιπροσωπεύει μια γεωμετρία μη υποστηριζόμενου τύπου. |
-| FormatException | Το επιχείρημα δεν είναι έγκυρο Γνωστό Κείμενο. |
+| FormatException | Το όρισμα δεν είναι έγκυρο Well-Known Text. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-Δημιουργεί μια γεωμετρία από τη γνωστή αναπαράσταση κειμένου.
+Δημιουργεί μια γεωμετρία από την αναπαράσταση Well-Known Text της.
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,27 +49,27 @@ public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialRefer
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| wkt | String | Γνωστή Αναπαράσταση κειμένου μιας γεωμετρίας. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό Σύστημα Αναφοράς που θα εκχωρηθεί στη γεωμετρία. |
+| wkt | String | Αναπαράσταση Well-Known Text μιας γεωμετρίας. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα Χωρικής Αναφοράς που θα εκχωρηθεί στη γεωμετρία. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μια γεωμετρία που αντιπροσωπεύεται από το όρισμα.
+Μια γεωμετρία που αναπαρίσταται από το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 | NotSupportedException | Το όρισμα αντιπροσωπεύει μια γεωμετρία μη υποστηριζόμενου τύπου. |
-| FormatException | Το επιχείρημα δεν είναι έγκυρο Γνωστό Κείμενο. |
+| FormatException | Το όρισμα δεν είναι έγκυρο Well-Known Text. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

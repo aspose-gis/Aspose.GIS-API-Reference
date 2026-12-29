@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenDatasets
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει σύνολα δεδομένων.
+title: "FileDriver.CanOpenDatasets"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα FileDriver. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει σύνολα δεδομένων"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/filedriver/canopendatasets/
 ---
 ## FileDriver.CanOpenDatasets property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει σύνολα δεδομένων.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει σύνολα δεδομένων.
 
 ```csharp
 public virtual bool CanOpenDatasets { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει σύνολα δεδομένων. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να ανοίξει σύνολα δεδομένων· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

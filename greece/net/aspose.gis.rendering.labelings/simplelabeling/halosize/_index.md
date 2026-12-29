@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.HaloSize
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleLabeling ιδιοκτησία. Μέγεθος του φωτοστέφανου εγκεφαλικό επεισόδιο γύρω από το κείμενο.
+title: "SimpleLabeling.HaloSize"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimpleLabeling ιδιότητα. Μέγεθος του περίγραμμα halo γύρω από το κείμενο"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.rendering.labelings/simplelabeling/halosize/
 ---
 ## SimpleLabeling.HaloSize property
 
-Μέγεθος του φωτοστέφανου (εγκεφαλικό επεισόδιο) γύρω από το κείμενο.
+Μέγεθος του περιγράμματος (stroke) γύρω από το κείμενο.
 
 ```csharp
 public Measurement HaloSize { get; set; }
@@ -16,7 +16,7 @@ public Measurement HaloSize { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentException | Η τιμή είναι αρνητική. |
 
@@ -24,7 +24,7 @@ public Measurement HaloSize { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

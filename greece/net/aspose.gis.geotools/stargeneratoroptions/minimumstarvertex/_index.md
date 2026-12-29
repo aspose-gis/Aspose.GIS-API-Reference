@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.MinimumStarVertex
-second_title: Αναφορά Aspose.GIS για .NET API
-description: StarGeneratorOptions ιδιοκτησία. Η ελάχιστη εξωτερική κορυφή της παραγόμενης πλευράς.
+title: "StarGeneratorOptions.MinimumStarVertex"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα StarGeneratorOptions. Το ελάχιστο εξωτερικό κορυφαίο σημείο της παραγόμενης πλευράς"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/
@@ -17,7 +17,7 @@ public int MinimumStarVertex { get; set; }
 ### Δείτε επίσης
 
 * class [StarGeneratorOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

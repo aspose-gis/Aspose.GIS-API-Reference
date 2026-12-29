@@ -1,27 +1,27 @@
 ---
-title: OsmXmlDriver.CanOpenLayers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: OsmXmlDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+title: "OsmXmlDriver.CanOpenLayers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα OsmXmlDriver. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά επίπεδα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.osmxml/osmxmldriver/canopenlayers/
 ---
 ## OsmXmlDriver.CanOpenLayers property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά στρώματα.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά επίπεδα· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [OsmXmlDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

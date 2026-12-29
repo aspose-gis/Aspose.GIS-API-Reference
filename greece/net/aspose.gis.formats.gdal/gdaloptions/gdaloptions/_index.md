@@ -1,14 +1,14 @@
 ---
-title: GdalOptions.GdalOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GdalOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "GdalOptions.GdalOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής GdalOptions. Δημιουργεί μια νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.gdal/gdaloptions/gdaloptions/
 ---
 ## GdalOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε μια νέα παρουσία.
 
 ```csharp
 public GdalOptions(string tempDirectory = null)
@@ -16,12 +16,12 @@ public GdalOptions(string tempDirectory = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| tempDirectory | String | Διαδρομή σε προσωρινά αρχεία. Προσωρινός φάκελος χρηστών από προεπιλογή. |
+| tempDirectory | String | Διαδρομή προς τα προσωρινά αρχεία. Ο προσωρινός φάκελος του χρήστη εξ ορισμού. |
 
 ### Δείτε επίσης
 
 * class [GdalOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

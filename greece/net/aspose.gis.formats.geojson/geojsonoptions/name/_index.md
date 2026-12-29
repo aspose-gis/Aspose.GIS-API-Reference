@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.Name
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoJsonOptions ιδιοκτησία. Όνομα σε επίπεδο συλλογής χαρακτηριστικών για δημιουργία επιπέδου
+title: "GeoJsonOptions.Name"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα GeoJsonOptions. Όνομα σε επίπεδο συλλογής χαρακτηριστικών για τη δημιουργία στρώματος"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.formats.geojson/geojsonoptions/name/
 ---
 ## GeoJsonOptions.Name property
 
-Όνομα σε επίπεδο συλλογής χαρακτηριστικών (για δημιουργία επιπέδου)
+Όνομα σε επίπεδο συλλογής χαρακτηριστικών (για δημιουργία στρώματος)
 
 ```csharp
 public string Name { get; set; }
@@ -17,7 +17,7 @@ public string Name { get; set; }
 ### Δείτε επίσης
 
 * class [GeoJsonOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Measurement.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Measurement μέθοδος. Επιστρέφει αυτό το στιγμιότυπο που έχει μετατραπεί σε συμβολοσειρά.
+title: "Measurement.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Measurement. Επιστρέφει αυτήν την παρουσία μετατρεπόμενη σε συμβολοσειρά."
 type: docs
 weight: 110
 url: /el/net/aspose.gis.rendering/measurement/tostring/
 ---
 ## Measurement.ToString method
 
-Επιστρέφει αυτό το στιγμιότυπο που έχει μετατραπεί σε συμβολοσειρά.
+Επιστρέφει αυτό το αντικείμενο μετατρεπόμενο σε συμβολοσειρά.
 
 ```csharp
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Αναπαράσταση συμβολοσειράς αυτής της περίπτωσης.
+Αναπαράσταση σε συμβολοσειρά αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * struct [Measurement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../measurement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

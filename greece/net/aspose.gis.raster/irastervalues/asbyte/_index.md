@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsByte
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterValues μέθοδος. Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε αbyte τιμή.
+title: "IRasterValues.AsByte"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IRasterValues. Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε τιμή τύπου byte"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.raster/irastervalues/asbyte/
 ---
 ## IRasterValues.AsByte method
 
-Μετατρέπει τα δεδομένα της καθορισμένης ζώνης σε α`byte` τιμή.
+Μετατρέπει τα καθορισμένα δεδομένα ζώνης σε τιμή `byte`.
 
 ```csharp
 public byte AsByte(int bandIndex = 0)
@@ -16,16 +16,16 @@ public byte AsByte(int bandIndex = 0)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| bandIndex | Int32 | Ο δείκτης του συγκροτήματος. Η αρίθμηση ξεκινά από το 0. |
+| bandIndex | Int32 | Ο δείκτης της ζώνης. Η αρίθμηση ξεκινά από το 0. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Η τιμή μετατροπής.
+Η μετατρεπόμενη τιμή.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastervalues/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

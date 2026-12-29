@@ -1,14 +1,14 @@
 ---
-title: Drivers.TopoJson
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή TopoJSON.
+title: "Drivers.TopoJson"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τη μορφή TopoJSON"
 type: docs
-weight: 180
+weight: 240
 url: /el/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή TopoJSON.
+Ένας οδηγός για τη μορφή TopoJSON.
 
 ```csharp
 public static TopoJsonDriver TopoJson { get; }
@@ -18,7 +18,7 @@ public static TopoJsonDriver TopoJson { get; }
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

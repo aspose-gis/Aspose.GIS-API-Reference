@@ -1,14 +1,14 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: XyzTilesDriver μέθοδος. Ανοίγει το σετ πλακιδίων.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος XyzTilesDriver. Ανοίγει το σύνολο των πλακιδίων"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
 ---
 ## XyzTilesDriver.OpenLayer method
 
-Ανοίγει το σετ πλακιδίων.
+Ανοίγει το σύνολο των πλακιδίων.
 
 ```csharp
 public XyzTiles OpenLayer(XyzConnection connection)
@@ -16,24 +16,24 @@ public XyzTiles OpenLayer(XyzConnection connection)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| connection | XyzConnection | Μια σύνδεση για τη μορφή XyzTiles. |
+| σύνδεση | XyzConnection | Μια σύνδεση για τη μορφή XyzTiles. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`XyzTiles`](../../xyztiles/).
+Μία παρουσία του [`XyzTiles`](../../xyztiles/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η σύνδεση είναι`null`. |
+| ArgumentNullException | Η σύνδεση είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

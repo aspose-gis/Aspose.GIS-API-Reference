@@ -1,20 +1,24 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IPolygon ιδιοκτησία. Παίρνει το εξωτερικό δαχτυλίδι.
+title: "IPolygon.ExteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IPolygon. Επιστρέφει το εξωτερικό δακτύλιο"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/ipolygon/exteriorring/
 ---
 ## IPolygon.ExteriorRing property
 
-Παίρνει το εξωτερικό δαχτυλίδι.
+Αποκτά το εξωτερικό δακτύλιο.
 
 ```csharp
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Αξία περιουσίας
+### Τιμή επιστροφής
+
+Ο εξωτερικός δακτύλιος.
+
+### Property Value
 
 Ο εξωτερικός δακτύλιος.
 
@@ -22,7 +26,7 @@ public ILinearRing ExteriorRing { get; }
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../ipolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

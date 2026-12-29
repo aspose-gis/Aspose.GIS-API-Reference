@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoGenerator μέθοδος. Δημιουργεί έναν νέο απαριθμητή ILineString με δεδομένο αριθμό τυχαίων στοιχείων όλα σε μια δεδομένη έκταση.
+title: "GeoGenerator.ProduceLines"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeoGenerator. Δημιουργεί έναν νέο Enumerator ILineString με δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-Δημιουργεί έναν νέο απαριθμητή ILineString με δεδομένο αριθμό τυχαίων στοιχείων, όλα σε μια δεδομένη έκταση.
+Δημιουργεί έναν νέο ILineString Enumerator με έναν δεδομένο αριθμό τυχαίων στοιχείων, όλα εντός ενός δεδομένου εύρους.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
@@ -16,19 +16,19 @@ public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOp
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Extent | Καθορισμένη περιοχή (βλ[`Εκταση`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | Επιλογές δημιουργίας γραμμής (βλ[`LineGeneratorOptions`](../../linegeneratoroptions/)) |
+| rect | Extent | Καθορισμένη περιοχή (δείτε [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | Επιλογές δημιουργίας γραμμής (see [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Πίνακας γραμμών (βλ. απαρίθμηση του[`ILineString`](../../../aspose.gis.geometries/ilinestring/))
+Πίνακας γραμμών (see enumeration of [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | Ο αριθμός των γραμμών πρέπει να είναι μεγαλύτερος από μία. |
-| NullReferenceException | Η έκταση πρέπει να έχει τιμή (όχι NULL) |
+| ArgumentOutOfRangeException | Ο αριθμός των γραμμών πρέπει να είναι μεγαλύτερος από ένα. |
+| NullReferenceException | Το Extent πρέπει να έχει τιμή (να μην είναι NULL) |
 
 ### Δείτε επίσης
 
@@ -36,7 +36,7 @@ public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOp
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geogenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

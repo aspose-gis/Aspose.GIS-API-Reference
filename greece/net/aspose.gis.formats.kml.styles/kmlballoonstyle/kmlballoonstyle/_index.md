@@ -1,7 +1,7 @@
 ---
-title: KmlBalloonStyle.KmlBalloonStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlBalloonStyle κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlBalloonStyle.KmlBalloonStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής KmlBalloonStyle. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
@@ -17,7 +17,7 @@ public KmlBalloonStyle()
 ### Δείτε επίσης
 
 * class [KmlBalloonStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

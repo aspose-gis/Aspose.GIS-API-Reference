@@ -1,14 +1,14 @@
 ---
-title: Renderers.Png
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Renderers ιδιοκτησία. Μια απόδοση απόδοσης που αποδίδεται σε μορφή PNG.
+title: "Renderers.Png"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Renderers. Ένας renderer που αποδίδει σε μορφή PNG"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering/renderers/png/
 ---
 ## Renderers.Png property
 
-Μια απόδοση απόδοσης που αποδίδεται σε μορφή PNG.
+Ένας απεικονιστής που αποδίδει σε μορφή PNG.
 
 ```csharp
 public static PngRenderer Png { get; }
@@ -18,7 +18,7 @@ public static PngRenderer Png { get; }
 
 * class [PngRenderer](../../../aspose.gis.rendering.formats.png/pngrenderer/)
 * class [Renderers](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../renderers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Map.Item
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map ιδιοκτησία. Λαμβάνει το επίπεδο στο καθορισμένο ευρετήριο.
+title: "Map.Item"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Map property. Επιστρέφει το επίπεδο στο καθορισμένο δείκτη"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering/map/item/
 ---
 ## Map indexer
 
-Λαμβάνει το επίπεδο στο καθορισμένο ευρετήριο.
+Επιστρέφει το επίπεδο στο καθορισμένο δείκτη.
 
 ```csharp
 public MapLayer this[int index] { get; }
@@ -16,15 +16,15 @@ public MapLayer this[int index] { get; }
 
 | Παράμετρος | Περιγραφή |
 | --- | --- |
-| index | Ο δείκτης του στρώματος για να πάρετε. |
+| δείκτης | Ο δείκτης του επιπέδου που θα ληφθεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το επίπεδο στο καθορισμένο ευρετήριο.
+Το επίπεδο στο καθορισμένο δείκτη.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 
@@ -32,7 +32,7 @@ public MapLayer this[int index] { get; }
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

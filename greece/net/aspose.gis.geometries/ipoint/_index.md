@@ -1,14 +1,14 @@
 ---
-title: Interface IPoint
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.IPoint διεπαφή. Μια ενιαία τοποθεσία στο χώρο συντεταγμένων.
+title: "Διεπαφή IPoint"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Geometries.IPoint interface. Μία μοναδική θέση στον χώρο συντεταγμένων"
 type: docs
-weight: 1090
+weight: 2870
 url: /el/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-Μια ενιαία τοποθεσία στο χώρο συντεταγμένων.
+Μία μοναδική θέση στον χώρο συντεταγμένων.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry
@@ -16,23 +16,23 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Λαμβάνει τη συντεταγμένη m. |
-| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Λαμβάνει τη συντεταγμένη x. |
-| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Λαμβάνει τη συντεταγμένη y. |
-| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Λαμβάνει τη συντεταγμένη z. |
+| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Λαμβάνει τη m-συντεταγμένη. |
+| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Λαμβάνει τη x-συντεταγμένη. |
+| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Λαμβάνει τη y-συντεταγμένη. |
+| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Λαμβάνει τη z-συντεταγμένη. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../igeometry/)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class LineLabelPlacement
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement τάξη. Η τοποθέτηση ετικετών γραμμής τοποθετεί τις ετικέτες κατά μήκος της γραμμής.
+title: "Κλάση LineLabelPlacement"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement κλάση. Η τοποθέτηση ετικετών γραμμής τοποθετεί ετικέτες κατά μήκος της γραμμής."
 type: docs
-weight: 1650
+weight: 4100
 url: /el/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-Η τοποθέτηση ετικετών γραμμής τοποθετεί τις ετικέτες κατά μήκος της γραμμής.
+Η τοποθέτηση ετικετών σε γραμμή τοποθετεί ετικέτες κατά μήκος της γραμμής.
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
@@ -16,29 +16,29 @@ public class LineLabelPlacement : LabelPlacement
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [LineLabelPlacement](linelabelplacement/#constructor)() | Δημιουργεί νέο παράδειγμα. |
-| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Δημιουργεί νέο παράδειγμα. |
+| [LineLabelPlacement](linelabelplacement/#constructor)() | Δημιουργεί νέα παρουσία. |
+| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Δημιουργεί νέα παρουσία. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Καθορίζει τον τρόπο με τον οποίο η ετικέτα ευθυγραμμίζεται με τη γραμμική διαδρομή. Η προεπιλογή είναιParallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Όταν χρησιμοποιείται μεCurvedορίζει τη μέγιστη γωνία σε μοίρες μεταξύ δύο επόμενων χαρακτήρων σε μια κυρτή ετικέτα. Η προεπιλογή είναι 25. |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | Η μετατόπιση από τη γραμμική διαδρομή. Οι θετικές τιμές μετατοπίζονται αριστερά της γραμμής, αρνητικές προς τα δεξιά. Η προεπιλογή είναι 0. |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Καθορίζει πώς η ετικέτα ευθυγραμμίζεται με τη γραμμική διαδρομή. Η προεπιλογή είναι Παράλληλη. |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Όταν χρησιμοποιείται με Curved, ορίζει τη μέγιστη γωνία σε μοίρες μεταξύ δύο διαδοχικών χαρακτήρων σε μια καμπυλωτή ετικέτα. Η προεπιλογή είναι 25. |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | Η απόσταση από τη γραμμική διαδρομή. Οι θετικές τιμές μετατοπίζουν προς τα αριστερά της γραμμής, οι αρνητικές προς τα δεξιά. Η προεπιλογή είναι 0. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | Κλωνοποιεί αυτήν την παρουσία. |
+| override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | Κλωνοποιεί αυτό το αντικείμενο. |
 
 ### Δείτε επίσης
 
 * class [LabelPlacement](../labelplacement/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ProjectedSpatialReferenceSystemParameters μέθοδος. Λαμβάνει την παράμετρο προβολής με καθορισμένο όνομα.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος ProjectedSpatialReferenceSystemParameters. Λαμβάνει την παράμετρο προβολής με το συγκεκριμένο όνομα"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-Λαμβάνει την παράμετρο προβολής με καθορισμένο όνομα.
+Λαμβάνει την παράμετρο προβολής με το καθορισμένο όνομα.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
@@ -18,21 +18,21 @@ public double GetProjectionParameter(string parameterName)
 | --- | --- | --- |
 | parameterName | String | Όνομα παραμέτρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Τιμή παραμέτρου προβολής.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το όνομα της παραμέτρου είναι null. |
-| InvalidOperationException | Η παράμετρος με τέτοιο όνομα δεν έχει οριστεί. |
+| ArgumentNullException | Το όνομα παραμέτρου είναι null. |
+| InvalidOperationException | Η παράμετρος με αυτό το όνομα δεν έχει οριστεί. |
 
 ### Δείτε επίσης
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

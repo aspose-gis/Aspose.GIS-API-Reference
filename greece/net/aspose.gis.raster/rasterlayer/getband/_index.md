@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetBand
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Λαμβάνει μια ζώνη βάσει του καθορισμένου ευρετηρίου.
+title: "RasterLayer.GetBand"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Λαμβάνει ένα κανάλι με το καθορισμένο δείκτη"
 type: docs
 weight: 130
 url: /el/net/aspose.gis.raster/rasterlayer/getband/
 ---
 ## RasterLayer.GetBand method
 
-Λαμβάνει μια ζώνη βάσει του καθορισμένου ευρετηρίου.
+Λαμβάνει μια ζώνη με το καθορισμένο δείκτη.
 
 ```csharp
 public abstract IRasterBand GetBand(int index = 0)
@@ -16,21 +16,21 @@ public abstract IRasterBand GetBand(int index = 0)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Οι αριθμοί μπάντας ξεκινούν από το 0 και η ζώνη θεωρείται ότι είναι 0 εάν δεν έχει καθοριστεί. |
+| δείκτης | Int32 | Οι αριθμοί καναλιών ξεκινούν από το 0 και το κανάλι θεωρείται 0 εάν δεν καθοριστεί. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Επιστρέφει βασικά μεταδεδομένα για μια μπάντα ράστερ.
+Επιστρέφει βασικά μεταδεδομένα για ένα raster κανάλι.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν το ράστερ δεν περιέχει ζώνες, τότε εμφανίζεται ένα σφάλμα.
+Εάν το raster δεν περιέχει κανάλια, τότε προκύπτει σφάλμα.
 
 ### Δείτε επίσης
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

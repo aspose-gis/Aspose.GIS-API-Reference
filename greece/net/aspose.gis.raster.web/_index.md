@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Raster.Web
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Raster.WebΟ χώρος ονομάτων παρέχει κλάσεις για εργασία με στρέβλωση ιστού.
+title: "Aspose.Gis.Raster.Web"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ο χώρος ονομάτων Aspose.Gis.Raster.Web παρέχει κλάσεις για εργασία με την παραμόρφωση ιστού."
 type: docs
-weight: 260
+weight: 640
 url: /el/net/aspose.gis.raster.web/
 ---
-`Aspose.Gis.Raster.Web`Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με στρέβλωση ιστού.
+`Aspose.Gis.Raster.Web` namespace παρέχει κλάσεις για εργασία με το web warping.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [WebTile](./webtile/) | Abstract Web Tile Model. |
-| [WebTiles](./webtiles/) | Παρέχει πρόσβαση σε πλακίδια web. |
+| [WebTile](./webtile/) | Αφηρημένο μοντέλο πλακιδίων ιστού. |
+| [WebTiles](./webtiles/) | Παρέχει πρόσβαση σε πλακίδια ιστού. |
 
 

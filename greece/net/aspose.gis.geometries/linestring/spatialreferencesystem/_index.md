@@ -1,14 +1,14 @@
 ---
-title: LineString.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineString ιδιοκτησία. Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναιnull  εάν το SpatialReferenceSystem δεν έχει οριστεί. Η αντιστοίχιση του νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων θα αλλάξει μόνο η αναφορά.
+title: "LineString.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα LineString. Λαμβάνει το SpatialReferenceSystem αυτής της παρουσίασης. Αυτή η ιδιότητα μπορεί να είναι null εάν το SpatialReferenceSystem δεν έχει οριστεί. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετασχηματισμό συντεταγμένων· μόνο η αναφορά θα αλλάξει"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.geometries/linestring/spatialreferencesystem/
 ---
 ## LineString.SpatialReferenceSystem property
 
-Παίρνει το SpatialReferenceSystem αυτής της παρουσίας. Αυτή η ιδιότητα μπορεί να είναι`null` , εάν το SpatialReferenceSystem δεν έχει οριστεί. Η αντιστοίχιση του νέου SpatialReferenceSystem δεν θα εκτελέσει μετασχηματισμό συντεταγμένων, θα αλλάξει μόνο η αναφορά.
+Ανακτά το SpatialReferenceSystem αυτής της παρουσίασης. Αυτή η ιδιότητα μπορεί να είναι `null`, εάν το SpatialReferenceSystem δεν έχει οριστεί. Η ανάθεση νέου SpatialReferenceSystem δεν θα εκτελέσει καμία μετασχηματισμό συντεταγμένων, μόνο η αναφορά θα αλλάξει.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [LineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

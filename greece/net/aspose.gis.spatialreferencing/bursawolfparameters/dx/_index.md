@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Dx
-second_title: Αναφορά Aspose.GIS για .NET API
-description: BursaWolfParameters ιδιοκτησία. Dx σε μέτρα.
+title: "BursaWolfParameters.Dx"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα BursaWolfParameters. Dx σε μέτρα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/bursawolfparameters/dx/
@@ -17,7 +17,7 @@ public double Dx { get; }
 ### Δείτε επίσης
 
 * class [BursaWolfParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapInfoInterchangeOptions κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MapInfoInterchangeOptions. Δημιουργία νέας παρουσίας"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
 ---
 ## MapInfoInterchangeOptions constructor
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public MapInfoInterchangeOptions()
@@ -17,7 +17,7 @@ public MapInfoInterchangeOptions()
 ### Δείτε επίσης
 
 * class [MapInfoInterchangeOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

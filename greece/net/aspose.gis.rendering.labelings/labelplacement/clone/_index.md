@@ -1,27 +1,27 @@
 ---
-title: LabelPlacement.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LabelPlacement μέθοδος. Κλωνοποιεί αυτή την περίπτωση.
+title: "LabelPlacement.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος LabelPlacement. Κλωνοποιεί αυτήν την παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/labelplacement/clone/
 ---
 ## LabelPlacement.Clone method
 
-Κλωνοποιεί αυτή την περίπτωση.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public abstract LabelPlacement Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [LabelPlacement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

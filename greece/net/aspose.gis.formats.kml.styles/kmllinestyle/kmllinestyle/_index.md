@@ -1,7 +1,7 @@
 ---
-title: KmlLineStyle.KmlLineStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlLineStyle κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "KmlLineStyle.KmlLineStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "KmlLineStyle constructor. Ο προεπιλεγμένος κατασκευαστής"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.kml.styles/kmllinestyle/kmllinestyle/
@@ -17,7 +17,7 @@ public KmlLineStyle()
 ### Δείτε επίσης
 
 * class [KmlLineStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

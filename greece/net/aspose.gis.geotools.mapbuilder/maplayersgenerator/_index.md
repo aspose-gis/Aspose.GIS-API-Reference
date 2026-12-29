@@ -1,14 +1,14 @@
 ---
-title: Class MapLayersGenerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator τάξη. Δημιουργία επιπέδων χάρτη
+title: "Κλάση MapLayersGenerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapLayersGenerator κλάση. Γεννήτρια επιπέδων χάρτη"
 type: docs
-weight: 820
+weight: 2580
 url: /el/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/
 ---
 ## MapLayersGenerator class
 
-Δημιουργία επιπέδων χάρτη
+Γεννήτρια επιπέδων χάρτη
 
 ```csharp
 public class MapLayersGenerator
@@ -16,19 +16,20 @@ public class MapLayersGenerator
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [MapLayersGenerator](maplayersgenerator/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Δημιουργία χάρτη. |
+| static [GetListOfLayers](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/getlistoflayers/)(MapGeneratorOptions) | Αποκτήστε τη λίστα των επιπέδων: roadLayer, buildingLayer, parkLayer, parkRoadLayer, industrialLayer. |
+| static [ProduceMap](../../aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/)(MapGeneratorOptions) | Δημιουργήστε χάρτη. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.Polygon
-second_title: Αναφορά Aspose.GIS για .NET API
-description: KmlFeatureStyle ιδιοκτησία. Καθορίζει το στυλ σχεδίασης για όλα τα πολύγωνα συμπεριλαμβανομένων των εξωθήσεων πολυγώνων και των εξωθήσεων γραμμών. Χρήσηnull για να υποδείξετε ένα στυλ που λείπει. Η προεπιλεγμένη τιμή είναιnull .
+title: "KmlFeatureStyle.Polygon"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα KmlFeatureStyle. Καθορίζει το στυλ σχεδίασης για όλα τα πολύγωνα, συμπεριλαμβανομένων των εξωθημάτων πολύγωνων και των εξωθημάτων γραμμών. Χρησιμοποιήστε null για να υποδείξετε ένα ελλιπές στυλ. Η προεπιλεγμένη τιμή είναι null"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/
 ---
 ## KmlFeatureStyle.Polygon property
 
-Καθορίζει το στυλ σχεδίασης για όλα τα πολύγωνα, συμπεριλαμβανομένων των εξωθήσεων πολυγώνων και των εξωθήσεων γραμμών. Χρήση`null` για να υποδείξετε ένα στυλ που λείπει. Η προεπιλεγμένη τιμή είναι`null` .
+Καθορίζει το στυλ σχεδίασης για όλα τα πολύγωνα, συμπεριλαμβανομένων των εξώθησεων πολύγωνων και των εξώθησεων γραμμών. Χρησιμοποιήστε `null` για να υποδείξετε ένα ελλιπές στυλ. Η προεπιλεγμένη τιμή είναι `null`.
 
 ```csharp
 public KmlPolygonStyle Polygon { get; set; }
@@ -18,7 +18,7 @@ public KmlPolygonStyle Polygon { get; set; }
 
 * class [KmlPolygonStyle](../../kmlpolygonstyle/)
 * class [KmlFeatureStyle](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

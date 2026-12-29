@@ -1,14 +1,14 @@
 ---
-title: Delegate RasterReadExpression
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Αντιπροσωπεύει έναν εκπρόσωπο ο οποίος διαβάζει την έκφραση.
+title: "Αντιπρόσωπος RasterReadExpression"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Αντιπροσωπεύει έναν αντιπρόσωπο που διαβάζει την έκφραση"
 type: docs
-weight: 1400
+weight: 3840
 url: /el/net/aspose.gis.raster/rasterreadexpression/
 ---
 ## RasterReadExpression delegate
 
-Αντιπροσωπεύει έναν εκπρόσωπο, ο οποίος διαβάζει την έκφραση.
+Αντιπροσωπεύει έναν delegate, ο οποίος διαβάζει την έκφραση.
 
 ```csharp
 public delegate void RasterReadExpression(RasterExpressionContext context, 
@@ -17,14 +17,14 @@ public delegate void RasterReadExpression(RasterExpressionContext context,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| context | RasterExpressionContext | Το πλαίσιο της αξίας. |
-| rasterValues | IRasterValues | Τις αναγνωσμένες τιμές. |
+| πλαίσιο | RasterExpressionContext | Το πλαίσιο τιμής. |
+| rasterValues | IRasterValues | Οι αναγνωσμένες τιμές. |
 
 ### Δείτε επίσης
 
 * struct [RasterExpressionContext](../rasterexpressioncontext/)
 * interface [IRasterValues](../irastervalues/)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

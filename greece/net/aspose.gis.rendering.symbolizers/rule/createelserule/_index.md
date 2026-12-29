@@ -1,14 +1,14 @@
 ---
-title: Rule.CreateElseRule
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Rule μέθοδος. Δημιουργεί νέο κανόνα που εφαρμόζει έναν συμβολισμό για να εμφανίζεται όποτε δεν ταιριάζει με κανέναν κανόνα φίλτρου.
+title: "Rule.CreateElseRule"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Rule. Δημιουργεί νέο κανόνα που εφαρμόζει έναν συμβολιστή στο χαρακτηριστικό όποτε δεν ταιριάζει με κανέναν filter rule"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-Δημιουργεί νέο κανόνα που εφαρμόζει έναν συμβολισμό για να εμφανίζεται όποτε δεν ταιριάζει με κανέναν κανόνα φίλτρου.
+Δημιουργεί νέο κανόνα που εφαρμόζει έναν συμβολιστή στο χαρακτηριστικό όποτε δεν ταιριάζει με κανέναν κανόνα φίλτρου.
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
@@ -18,15 +18,15 @@ public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 | --- | --- | --- |
 | symbolizer | VectorSymbolizer | Συμβολιστής για εφαρμογή. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέο αντικείμενο κανόνα.
+Νέο αντικείμενο Rule.
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

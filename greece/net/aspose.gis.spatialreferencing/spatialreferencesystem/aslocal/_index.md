@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsLocal
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. Επιστρέφει αυτό το SRS που έχει μετατραπεί σεLocalSpatialReferenceSystem . ΧρήσηType για να μάθετε αν είναι δυνατή η μετατροπή.
+title: "SpatialReferenceSystem.AsLocal"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem ιδιότητα. Επιστρέφει αυτή τη SRS μετατρεπόμενη σε LocalSpatialReferenceSystem. Χρησιμοποιήστε Type για να διαπιστώσετε εάν η μετατροπή είναι δυνατή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/
 ---
 ## SpatialReferenceSystem.AsLocal property
 
-Επιστρέφει αυτό το SRS που έχει μετατραπεί σε[`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . Χρήση[`Type`](../type/) για να μάθετε αν είναι δυνατή η μετατροπή.
+Επιστρέφει αυτή τη SRS μετατρεπόμενη σε [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). Χρησιμοποιήστε [`Type`](../type/) για να διαπιστώσετε εάν η μετατροπή είναι δυνατή.
 
 ```csharp
 public virtual LocalSpatialReferenceSystem AsLocal { get; }
@@ -16,7 +16,7 @@ public virtual LocalSpatialReferenceSystem AsLocal { get; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Η μετατροπή δεν είναι δυνατή. |
 
@@ -24,7 +24,7 @@ public virtual LocalSpatialReferenceSystem AsLocal { get; }
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

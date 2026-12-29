@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Bmp
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Bmp Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή BMP.
+title: "Aspose.Gis.Rendering.Formats.Bmp"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.Bmp παρέχει κλάσεις για εργασία με τη μορφή BMP"
 type: docs
-weight: 300
+weight: 680
 url: /el/net/aspose.gis.rendering.formats.bmp/
 ---
-`Aspose.Gis.Formats.Bmp` Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή BMP.
+`Aspose.Gis.Formats.Bmp` namespace παρέχει κλάσεις για εργασία με τη μορφή BMP.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [BmpRenderer](./bmprenderer/) | Α[`Renderer`](../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../aspose.gis.rendering/map/) σε αρχείο BMP. |
+| [BmpRenderer](./bmprenderer/) | Ένα [`Renderer`](../aspose.gis.rendering/renderer/) που αποδίδει το [`Map`](../aspose.gis.rendering/map/) σε αρχείο BMP. |
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.Type
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeocentricSpatialReferenceSystem ιδιοκτησία. ΕπιστροφήGeocentric .
+title: "GeocentricSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeocentricSpatialReferenceSystem ιδιότητα. Επιστρέφει Geocentric"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/type/
 ---
 ## GeocentricSpatialReferenceSystem.Type property
 
-ΕπιστροφήGeocentric .
+Επιστρέφει Geocentric.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeocentricSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

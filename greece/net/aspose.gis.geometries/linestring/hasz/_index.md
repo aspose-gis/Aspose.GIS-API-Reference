@@ -1,27 +1,27 @@
 ---
-title: LineString.HasZ
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LineString ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+title: "LineString.HasZ"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LineString ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη Z"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.geometries/linestring/hasz/
 ---
 ## LineString.HasZ property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες Z.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτή η περίπτωση έχει συντεταγμένη Z. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη Z· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [LineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

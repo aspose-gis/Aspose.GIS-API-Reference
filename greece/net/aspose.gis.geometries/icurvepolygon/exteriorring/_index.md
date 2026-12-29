@@ -1,20 +1,24 @@
 ---
-title: ICurvePolygon.ExteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ICurvePolygon ιδιοκτησία. Παίρνει το εξωτερικό δαχτυλίδι.
+title: "ICurvePolygon.ExteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "ICurvePolygon ιδιότητα. Λαμβάνει τον εξωτερικό δακτύλιο"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/icurvepolygon/exteriorring/
 ---
 ## ICurvePolygon.ExteriorRing property
 
-Παίρνει το εξωτερικό δαχτυλίδι.
+Αποκτά το εξωτερικό δακτύλιο.
 
 ```csharp
 public ICurve ExteriorRing { get; }
 ```
 
-### Αξία περιουσίας
+### Τιμή επιστροφής
+
+Ο εξωτερικός δακτύλιος.
+
+### Property Value
 
 Ο εξωτερικός δακτύλιος.
 
@@ -22,7 +26,7 @@ public ICurve ExteriorRing { get; }
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../icurvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

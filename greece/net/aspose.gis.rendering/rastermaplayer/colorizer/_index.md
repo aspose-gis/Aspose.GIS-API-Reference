@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.Colorizer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterMapLayer ιδιοκτησία. Colorizer για χρήση για απόδοση κελιών του ράστερ.
+title: "RasterMapLayer.Colorizer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterMapLayer. Colorizer για χρήση στην απόδοση των κελιών του raster"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.rendering/rastermaplayer/colorizer/
 ---
 ## RasterMapLayer.Colorizer property
 
-Colorizer για χρήση για απόδοση κελιών του ράστερ.
+Χρωματιστής για χρήση στην απόδοση των κελιών του ραστερ.
 
 ```csharp
 public RasterColorizer Colorizer { get; set; }
@@ -18,7 +18,7 @@ public RasterColorizer Colorizer { get; set; }
 
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [RasterMapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../rastermaplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

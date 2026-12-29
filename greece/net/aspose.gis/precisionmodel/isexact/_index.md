@@ -1,27 +1,27 @@
 ---
-title: PrecisionModel.IsExact
-second_title: Αναφορά Aspose.GIS για .NET API
-description: PrecisionModel ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακριβείας είναι ακριβές.
+title: "PrecisionModel.IsExact"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "PrecisionModel ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακρίβειας είναι ακριβές"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/precisionmodel/isexact/
 ---
 ## PrecisionModel.IsExact property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το μοντέλο ακριβείας είναι ακριβές.
+Λαμβάνει μια τιμή που υποδεικνύει αν αυτό το μοντέλο ακρίβειας είναι ακριβές.
 
 ```csharp
 public bool IsExact { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` αν αυτό το μοντέλο ακριβείας είναι ακριβές.`false` σε διαφορετική περίπτωση.
+`true` εάν αυτό το μονodel ακρίβειας είναι ακριβές· `false` διαφορετικά.
 
 ### Δείτε επίσης
 
 * class [PrecisionModel](../)
-* χώρος ονομάτων [Aspose.Gis](../../precisionmodel/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

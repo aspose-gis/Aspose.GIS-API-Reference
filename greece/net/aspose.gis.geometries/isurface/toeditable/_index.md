@@ -1,7 +1,7 @@
 ---
-title: ISurface.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ISurface μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "ISurface.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος ISurface. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geometries/isurface/toeditable/
@@ -14,7 +14,7 @@ url: /el/net/aspose.gis.geometries/isurface/toeditable/
 public Surface ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public Surface ToEditable()
 
 * class [Surface](../../surface/)
 * interface [ISurface](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../isurface/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

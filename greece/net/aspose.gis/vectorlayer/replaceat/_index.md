@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Αντικαταστήστε τοFeature στον καθορισμένο δείκτη.
+title: "VectorLayer.ReplaceAt"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VectorLayer μέθοδος. Αντικαθιστά το Feature στο καθορισμένο δείκτη."
 type: docs
-weight: 170
+weight: 190
 url: /el/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-Αντικαταστήστε το[`Feature`](../../feature/) στον καθορισμένο δείκτη.
+Αντικαθιστά το [`Feature`](../../feature/) στο καθορισμένο δείκτη.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
@@ -16,14 +16,14 @@ public virtual void ReplaceAt(int index, Feature feature)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Το ευρετήριο του χαρακτηριστικού. |
-| feature | Feature | Το χαρακτηριστικό που πρέπει να ρυθμίσετε. |
+| δείκτης | Int32 | Ο δείκτης του χαρακτηριστικού. |
+| feature | Feature | Η δυνατότητα για ορισμό. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | ρίχνεται εάν το επίπεδο δεν είναι επεξεργάσιμο. |
+| InvalidOperationException | εκρίνεται εάν το στρώμα δεν είναι επεξεργάσιμο. |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
@@ -31,7 +31,7 @@ public virtual void ReplaceAt(int index, Feature feature)
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

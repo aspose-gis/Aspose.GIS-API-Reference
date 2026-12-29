@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.DefaultSpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: WarpOptions ιδιοκτησία. Καθορίζει μια τιμή για μια χωρική αναφορά πηγής εάν αυτή λείπει.
+title: "WarpOptions.DefaultSpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα WarpOptions. Καθορίζει μια τιμή για την πηγή αναφοράς χώρου εάν λείπει."
 type: docs
 weight: 40
 url: /el/net/aspose.gis.raster/warpoptions/defaultspatialreferencesystem/
 ---
 ## WarpOptions.DefaultSpatialReferenceSystem property
 
-Καθορίζει μια τιμή για μια χωρική αναφορά πηγής, εάν αυτή λείπει.
+Καθορίζει μια τιμή για την πηγή χωρικής αναφοράς εάν αυτή λείπει.
 
 ```csharp
 public SpatialReferenceSystem DefaultSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DefaultSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../warpoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

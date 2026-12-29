@@ -1,14 +1,14 @@
 ---
-title: GpxOptions.ReadNestedAttributes
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GpxOptions ιδιοκτησία. Καθορίζει εάν τα σημεία GPX όπως τα trkpt και rtept περιέχουν εσωτερικά χαρακτηριστικά και εάν πρέπει να διαβαστούν. Προεπιλογές σεfalse .
+title: "GpxOptions.ReadNestedAttributes"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GpxOptions ιδιότητα. Καθορίζει αν τα σημεία GPX όπως trkpt και rtept περιέχουν εσωτερικά χαρακτηριστικά και αν πρέπει να διαβαστούν. Η προεπιλογή είναι false"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.formats.gpx/gpxoptions/readnestedattributes/
 ---
 ## GpxOptions.ReadNestedAttributes property
 
-Καθορίζει εάν τα σημεία GPX, όπως τα 'trkpt' και 'rtept', περιέχουν εσωτερικά χαρακτηριστικά και εάν πρέπει να διαβαστούν. Προεπιλογές σε`false` .
+Καθορίζει αν τα σημεία GPX, όπως 'trkpt' και 'rtept', περιέχουν εσωτερικά χαρακτηριστικά και αν πρέπει να διαβαστούν. Προεπιλογή είναι `false`.
 
 ```csharp
 public bool ReadNestedAttributes { get; set; }
@@ -17,7 +17,7 @@ public bool ReadNestedAttributes { get; set; }
 ### Δείτε επίσης
 
 * class [GpxOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

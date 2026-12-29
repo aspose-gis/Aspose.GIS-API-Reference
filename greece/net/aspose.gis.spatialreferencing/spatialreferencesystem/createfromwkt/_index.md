@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateFromWkt
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργεί ένα νέοSpatialReferenceSystem με βάση τη συμβολοσειρά WKT Γνωστό Κείμενο.
+title: "SpatialReferenceSystem.CreateFromWkt"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SpatialReferenceSystem. Δημιουργεί ένα νέο SpatialReferenceSystem βάσει της συμβολοσειράς κειμένου WKT WellKnown Text."
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromwkt/
 ---
 ## SpatialReferenceSystem.CreateFromWkt method
 
-Δημιουργεί ένα νέο`SpatialReferenceSystem` με βάση τη συμβολοσειρά WKT (Γνωστό Κείμενο).
+Δημιουργεί ένα νέο `SpatialReferenceSystem` βασισμένο σε συμβολοσειρά WKT (Well-Known Text).
 
 ```csharp
 public static SpatialReferenceSystem CreateFromWkt(string wkt)
@@ -16,25 +16,25 @@ public static SpatialReferenceSystem CreateFromWkt(string wkt)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| wkt | String | Χορδή WKT. |
+| wkt | String | Συμβολοσειρά WKT. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέος`SpatialReferenceSystem` .
+Νέο `SpatialReferenceSystem`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null` . |
-| FormatException | Η ιεραρχία των τιμών wkt, η σειρά ή οι τύποι τους, είναι λάθος. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| FormatException | Η ιεραρχία των τιμών wkt, η σειρά ή οι τύποι τους, είναι λανθασμένα. |
 | NotSupportedException | Το ριζικό στοιχείο WKT δεν υποστηρίζεται (για παράδειγμα είναι FITTED_CS). |
 
 ### Δείτε επίσης
 
 * method [TryCreateFromWkt](../trycreatefromwkt/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationDriverOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ConversionOptions ιδιοκτησία. Επιλογές ειδικά για το πρόγραμμα οδήγησης για το επίπεδο προορισμού.
+title: "ConversionOptions.DestinationDriverOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα ConversionOptions. Επιλογές συγκεκριμένες για τον οδηγό για το προορισμένο επίπεδο"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/conversionoptions/destinationdriveroptions/
 ---
 ## ConversionOptions.DestinationDriverOptions property
 
-Επιλογές ειδικά για το πρόγραμμα οδήγησης για το επίπεδο προορισμού.
+Επιλογές ειδικές για τον οδηγό για το επίπεδο προορισμού.
 
 ```csharp
 public DriverOptions DestinationDriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions DestinationDriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../conversionoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

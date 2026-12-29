@@ -1,27 +1,27 @@
 ---
-title: TopoJsonDriver.CanOpenLayers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: TopoJsonDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+title: "TopoJsonDriver.CanOpenLayers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "TopoJsonDriver property. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά επίπεδα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.topojson/topojsondriver/canopenlayers/
 ---
 ## TopoJsonDriver.CanOpenLayers property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά στρώματα.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά επίπεδα· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [TopoJsonDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

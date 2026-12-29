@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Osgb36BritishNationalGrid
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. OSGB 36 / Βρετανικό Εθνικό Πλέγμα EPSG27700 χωρικό σύστημα αναφοράς.
+title: "SpatialReferenceSystem.Osgb36BritishNationalGrid"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem ιδιότητα. OSGB 36 / British National Grid EPSG27700 σύστημα αναφοράς χώρου"
 type: docs
 weight: 300
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36britishnationalgrid/
 ---
 ## SpatialReferenceSystem.Osgb36BritishNationalGrid property
 
-OSGB 36 / Βρετανικό Εθνικό Πλέγμα (EPSG:27700) χωρικό σύστημα αναφοράς.
+Σύστημα αναφοράς χώρου OSGB 36 / British National Grid (EPSG:27700).
 
 ```csharp
 public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
@@ -18,7 +18,7 @@ public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

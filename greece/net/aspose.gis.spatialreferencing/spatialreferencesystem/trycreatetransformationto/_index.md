@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.TryCreateTransformationTo
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. Δημιουργεί μετασχηματισμό από αυτόSpatialReferenceSystem σε άλλοSpatialReferenceSystem .
+title: "SpatialReferenceSystem.TryCreateTransformationTo"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem μέθοδος. Δημιουργεί μετασχηματισμό από αυτό το SpatialReferenceSystem σε άλλο SpatialReferenceSystem"
 type: docs
 weight: 230
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/
 ---
 ## SpatialReferenceSystem.TryCreateTransformationTo method
 
-Δημιουργεί μετασχηματισμό από αυτό`SpatialReferenceSystem` σε άλλο`SpatialReferenceSystem` .
+Δημιουργεί μετασχηματισμό από αυτό το `SpatialReferenceSystem` σε άλλο `SpatialReferenceSystem`.
 
 ```csharp
 public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs, 
@@ -17,21 +17,21 @@ public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Αλλο`SpatialReferenceSystem`. |
-| value | SpatialReferenceSystemTransformation& | Όταν αυτή η μέθοδος επιστρέφει`true` , περιέχει έναν μετασχηματισμό. διαφορετικά, περιέχει`null` . |
+| targetSrs | SpatialReferenceSystem | Άλλο `SpatialReferenceSystem`. |
+| τιμή | SpatialReferenceSystemTransformation& | Όταν αυτή η μέθοδος επιστρέφει `true`, περιέχει έναν μετασχηματισμό· διαφορετικά, περιέχει `null`. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μεταμόρφωση από αυτό`SpatialReferenceSystem` σε άλλο`SpatialReferenceSystem`.
+Μετασχηματισμός από αυτό το `SpatialReferenceSystem` σε άλλο `SpatialReferenceSystem`.
 
-`true` εάν ο μετασχηματισμός δημιουργήθηκε με επιτυχία.`false` σε διαφορετική περίπτωση.
+`true` εάν ο μετασχηματισμός δημιουργήθηκε επιτυχώς· `false` διαφορετικά.
 
 ### Δείτε επίσης
 
 * method [CreateTransformationTo](../createtransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: NullLabeling.Instance
-second_title: Αναφορά Aspose.GIS για .NET API
-description: NullLabeling ιδιοκτησία. Λαμβάνει μια παρουσία τουNullLabeling .
+title: "NullLabeling.Instance"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα NullLabeling. Λαμβάνει μια παρουσία του NullLabeling"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/nulllabeling/instance/
 ---
 ## NullLabeling.Instance property
 
-Λαμβάνει μια παρουσία του[`NullLabeling`](../) .
+Λαμβάνει ένα στιγμιότυπο του [`NullLabeling`](../).
 
 ```csharp
 public static NullLabeling Instance { get; }
@@ -17,7 +17,7 @@ public static NullLabeling Instance { get; }
 ### Δείτε επίσης
 
 * class [NullLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../nulllabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../nulllabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

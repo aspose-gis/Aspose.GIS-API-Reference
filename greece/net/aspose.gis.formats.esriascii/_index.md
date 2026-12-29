@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriAscii
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.EsriAscii Το namespace παρέχει κλάσεις για εργασία με μορφή EsriAscii.
+title: "Aspose.Gis.Formats.EsriAscii"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το namespace Aspose.Gis.Formats.EsriAscii παρέχει κλάσεις για εργασία με τη μορφή EsriAscii."
 type: docs
-weight: 30
+weight: 230
 url: /el/net/aspose.gis.formats.esriascii/
 ---
-`Aspose.Gis.Formats.EsriAscii` Το namespace παρέχει κλάσεις για εργασία με μορφή EsriAscii.
+`Aspose.Gis.Formats.EsriAscii` χώρος ονομάτων παρέχει κλάσεις για εργασία με τη μορφή EsriAscii.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
-| [EsriAsciiDriver](./esriasciidriver/) | Ένα πρόγραμμα οδήγησης για το Esri ASCII Grid. |
-| [EsriAsciiOptions](./esriasciioptions/) | Επιλογές ειδικές για προγράμματα οδήγησης για μορφή EsriAscii. |
+| [EsriAsciiDriver](./esriasciidriver/) | Ένας οδηγός για το Esri ASCII Grid. |
+| [EsriAsciiOptions](./esriasciioptions/) | Επιλογές του οδηγού για τη μορφή EsriAscii. |
 
 

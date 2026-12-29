@@ -1,14 +1,14 @@
 ---
-title: Class MultiBandColor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor τάξη. Ο χρωματιστής πολλαπλών ζωνών καθορίζει τα κόκκινα πράσινα και μπλε στοιχεία για ένα ράστερ.
+title: "Κλάση MultiBandColor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Colorizers.MultiBandColor κλάση. Ο πολυζώνης χρωματιστής καθορίζει τα κόκκινα, πράσινα και μπλε συστατικά για ένα raster"
 type: docs
-weight: 1510
+weight: 3960
 url: /el/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Ο χρωματιστής πολλαπλών ζωνών καθορίζει τα κόκκινα, πράσινα και μπλε στοιχεία για ένα ράστερ.
+Ο χρωματιστής πολλαπλών ζωνών καθορίζει τα κόκκινα, πράσινα και μπλε στοιχεία για ένα raster.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -16,23 +16,23 @@ public class MultiBandColor : RasterColorizer
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Ο προεπιλεγμένος κατασκευαστής. |
+| [MultiBandColor](multibandcolor/)() | Αρχικοποιεί μια νέα παρουσία της κλάσης `MultiBandColor`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Καθορίζει το στοιχείο άλφα για το ράστερ μας. |
-| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Καθορίζει το μπλε στοιχείο για το ράστερ μας. |
-| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Καθορίζει το πράσινο στοιχείο για το ράστερ μας. |
-| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Καθορίζει το κόκκινο στοιχείο για το ράστερ μας. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Καθορίζει το άλφα συστατικό για το raster μας. |
+| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Καθορίζει το μπλε συστατικό για το raster μας. |
+| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Καθορίζει το πράσινο συστατικό για το raster μας. |
+| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Καθορίζει το κόκκινο συστατικό για το raster μας. |
 
 ### Δείτε επίσης
 
 * class [RasterColorizer](../rastercolorizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

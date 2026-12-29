@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.ScaleX
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterCellSize ιδιοκτησία. Λαμβάνει το στοιχείο x του πλάτους κελιού ή εικονοστοιχείου κλίμακα x.
+title: "IRasterCellSize.ScaleX"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα IRasterCellSize. Λαμβάνει το xcomponent του πλάτους του κελιού ή του pixel xscale"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.raster/irastercellsize/scalex/
 ---
 ## IRasterCellSize.ScaleX property
 
-Λαμβάνει το στοιχείο x του πλάτους κελιού ή εικονοστοιχείου (κλίμακα x).
+Λαμβάνει το x-συστατικό του πλάτους του κελιού ή του pixel (x-κλίμακα).
 
 ```csharp
 public double ScaleX { get; }
@@ -17,7 +17,7 @@ public double ScaleX { get; }
 ### Δείτε επίσης
 
 * interface [IRasterCellSize](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastercellsize/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

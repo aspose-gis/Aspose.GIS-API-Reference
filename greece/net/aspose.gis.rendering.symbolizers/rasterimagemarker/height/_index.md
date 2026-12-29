@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Height
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterImageMarker ιδιοκτησία. Καθορίζει το ύψος του δείκτη.
+title: "RasterImageMarker.Height"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterImageMarker. Καθορίζει το ύψος του δείκτη."
 type: docs
 weight: 30
 url: /el/net/aspose.gis.rendering.symbolizers/rasterimagemarker/height/
@@ -16,15 +16,15 @@ public Measurement Height { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | Η τιμή είναι μικρότερη από το μηδέν. |
+| ArgumentOutOfRangeException | Η τιμή είναι μικρότερη του μηδενός. |
 
 ### Δείτε επίσης
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

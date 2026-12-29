@@ -1,27 +1,27 @@
 ---
-title: ShapefileDriver.CanOpenLayers
-second_title: Αναφορά Aspose.GIS για .NET API
-description: ShapefileDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+title: "ShapefileDriver.CanOpenLayers"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα ShapefileDriver. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά στρώματα"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.formats.shapefile/shapefiledriver/canopenlayers/
 ---
 ## ShapefileDriver.CanOpenLayers property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά στρώματα.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να ανοίξει διανυσματικά επίπεδα. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να ανοίξει διανυσματικά επίπεδα· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [ShapefileDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

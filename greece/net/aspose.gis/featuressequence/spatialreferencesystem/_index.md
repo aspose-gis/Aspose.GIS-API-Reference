@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeaturesSequence ιδιοκτησία. Λαμβάνει σύστημα χωρικής αναφοράς αυτής της ακολουθίας χαρακτηριστικών.
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα FeaturesSequence. Επιστρέφει το σύστημα αναφοράς χώρου αυτής της σειράς χαρακτηριστικών"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/featuressequence/spatialreferencesystem/
 ---
 ## FeaturesSequence.SpatialReferenceSystem property
 
-Λαμβάνει σύστημα χωρικής αναφοράς αυτής της ακολουθίας χαρακτηριστικών.
+Αποκτά το σύστημα αναφοράς χώρου αυτής της ακολουθίας χαρακτηριστικών.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-Χωρικό σύστημα αναφοράς. Μπορεί να είναι`null` αν είναι άγνωστο.
+Σύστημα αναφοράς χώρου. Μπορεί να είναι `null` εάν είναι άγνωστο.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* χώρος ονομάτων [Aspose.Gis](../../featuressequence/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

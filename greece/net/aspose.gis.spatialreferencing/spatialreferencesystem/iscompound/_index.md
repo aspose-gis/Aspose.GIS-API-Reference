@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsCompound
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem ιδιοκτησία. Επιστρέφει εάν αυτό το SRS είναι σύνθετο μια ένωση δύο SRS. Οι ακόλουθοι συνδυασμοί SRS στην ένωση SRS θεωρούνται έγκυροι Γεωγραφικό SRS  Κατακόρυφο SRS σε αυτήν την περίπτωση ο τύπος ένωσης SRS θα είναιGeographic . Προβαλλόμενο SRS  Κατακόρυφο SRS σε αυτήν την περίπτωση ο τύπος ένωσης SRS θα είναιProjected . Εάν ο συνδυασμός SRS διαφέρει ο τύπος της ένωσης SRS θα είναιUnknown .
+title: "SpatialReferenceSystem.IsCompound"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα SpatialReferenceSystem. Επιστρέφει εάν αυτό το SRS είναι σύνθετο, ένωση δύο SRS. Οι παρακάτω συνδυασμοί SRS σε σύνθετο SRS θεωρούνται έγκυροι: Geographic SRS  Vertical SRS – σε αυτή την περίπτωση ο τύπος του σύνθετου SRS θα είναι Geographic. Projected SRS  Vertical SRS – σε αυτή την περίπτωση ο τύπος του σύνθετου SRS θα είναι Projected. Εάν ο συνδυασμός των SRS διαφέρει, ο τύπος του σύνθετου SRS θα είναι Unknown."
 type: docs
 weight: 130
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/
 ---
 ## SpatialReferenceSystem.IsCompound property
 
-Επιστρέφει εάν αυτό το SRS είναι σύνθετο (μια ένωση δύο SRS). Οι ακόλουθοι συνδυασμοί SRS στην ένωση SRS θεωρούνται έγκυροι: Γεωγραφικό SRS + Κατακόρυφο SRS, σε αυτήν την περίπτωση ο τύπος ένωσης SRS θα είναιGeographic . Προβαλλόμενο SRS + Κατακόρυφο SRS, σε αυτήν την περίπτωση ο τύπος ένωσης SRS θα είναιProjected . Εάν ο συνδυασμός SRS διαφέρει, ο τύπος της ένωσης SRS θα είναιUnknown .
+Επιστρέφει αν αυτό το SRS είναι σύνθετο (ένωση δύο SRS). Οι ακόλουθοι συνδυασμοί SRS σε σύνθετο SRS θεωρούνται έγκυροι: Geographic SRS + Vertical SRS, σε αυτήν την περίπτωση ο τύπος του σύνθετου SRS θα είναι Geographic. Projected SRS + Vertical SRS, σε αυτήν την περίπτωση ο τύπος του σύνθετου SRS θα είναι Projected. Εάν ο συνδυασμός των SRS διαφέρει, ο τύπος του σύνθετου SRS θα είναι Unknown.
 
 ```csharp
 public virtual bool IsCompound { get; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
 Στο WKT αυτό είναι COMPD_CS.
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

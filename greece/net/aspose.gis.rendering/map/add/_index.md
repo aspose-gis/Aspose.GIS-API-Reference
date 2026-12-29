@@ -1,14 +1,14 @@
 ---
-title: Map.Add
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map μέθοδος. Δημιουργεί έναVectorMapLayer με προεπιλεγμένο σύμβολο και τον προσθέτει στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+title: "Map.Add"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Map. Δημιουργεί ένα VectorMapLayer με προεπιλεγμένο συμβολιστή και το προσθέτει στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης"
 type: docs
 weight: 110
 url: /el/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-Δημιουργεί ένα[`VectorMapLayer`](../../vectormaplayer/) με προεπιλεγμένο σύμβολο και τον προσθέτει στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Δημιουργεί ένα [`VectorMapLayer`](../../vectormaplayer/) με προεπιλεγμένο συμβολιστή και το προσθέτει στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
@@ -16,27 +16,27 @@ public void Add(VectorLayer layer, bool keepOpen = false)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση με[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` για να αφήσετε το διανυσματικό στρώμα ανοιχτό μετά το[`Map`](../) το αντικείμενο είναι απόρριψη; `false` για να απορρίψετε το στρώμα. |
+| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
+| keepOpen | Boolean | `true` για να παραμείνει το διανυσματικό επίπεδο ανοιχτό μετά την απελευθέρωση του αντικειμένου [`Map`](../); `false` για να απελευθερωθεί το επίπεδο. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το στρώμα είναι`null`. |
+| ArgumentNullException | Το επίπεδο είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-Δημιουργεί και προσθέτει ένα[`VectorMapLayer`](../../vectormaplayer/) στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Δημιουργεί και προσθέτει ένα [`VectorMapLayer`](../../vectormaplayer/) στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
@@ -44,29 +44,29 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = 
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση με[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
-| keepOpen | Boolean | `true` για να αφήσετε το διανυσματικό στρώμα ανοιχτό μετά το[`Map`](../) το αντικείμενο είναι απόρριψη; `false` για να απορρίψετε το στρώμα. |
+| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
+| keepOpen | Boolean | `true` για να παραμείνει το διανυσματικό επίπεδο ανοιχτό μετά την απελευθέρωση του αντικειμένου [`Map`](../); `false` για να απελευθερωθεί το επίπεδο. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το στρώμα είναι`null`. |
+| ArgumentNullException | Το επίπεδο είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-Δημιουργεί και προσθέτει ένα[`VectorMapLayer`](../../vectormaplayer/) στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Δημιουργεί και προσθέτει ένα [`VectorMapLayer`](../../vectormaplayer/) στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
@@ -75,16 +75,16 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση με[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
-| labeling | Labeling | Ετικέτα για χρήση για την επισήμανση χαρακτηριστικών σε επίπεδο. Αν`null` , Προκαθορισμένο[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) θα χρησιμοποιηθεί. |
-| keepOpen | Boolean | `true` για να αφήσετε το στρώμα ανοιχτό μετά το[`Map`](../) Το αντικείμενο διατίθεται. σε διαφορετική περίπτωση,`false` . |
+| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
+| labeling | Labeling | Ετικετοποίηση για χρήση στην επισήμανση χαρακτηριστικών στο επίπεδο. Εάν `null`, θα χρησιμοποιηθεί η προεπιλεγμένη [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
+| keepOpen | Boolean | `true` για να παραμείνει το επίπεδο ανοιχτό μετά την απελευθέρωση του αντικειμένου [`Map`](../); διαφορετικά, `false`. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το στρώμα είναι`null`. |
+| ArgumentNullException | Το επίπεδο είναι `null`. |
 
 ### Δείτε επίσης
 
@@ -92,14 +92,49 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+Δημιουργεί και προσθέτει ένα [`VectorMapLayer`](../../vectormaplayer/) στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| Παράμετρος | Τύπος | Περιγραφή |
+| --- | --- | --- |
+| layer | VectorLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
+| labeling | Labeling | Ετικετοποίηση για χρήση στην επισήμανση χαρακτηριστικών στο επίπεδο. Εάν `null`, θα χρησιμοποιηθεί η προεπιλεγμένη [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
+| defaultReferenceSystem | SpatialReferenceSystem | Καθορίζει μια τιμή για μια πηγή χωρικής αναφοράς (layer\sequence) εάν λείπει. Θα χρησιμοποιηθεί το προεπιλεγμένο **null**. |
+| keepOpen | Boolean | `true` για να παραμείνει το επίπεδο ανοιχτό μετά την απελευθέρωση του αντικειμένου [`Map`](../); διαφορετικά, `false`. |
+
+### Εξαιρέσεις
+
+| εξαίρεση | συνθήκη |
+| --- | --- |
+| ArgumentNullException | Το επίπεδο είναι `null`. |
+
+### Δείτε επίσης
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-Δημιουργεί και προσθέτει ένα[`VectorMapLayer`](../../vectormaplayer/) στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Δημιουργεί και προσθέτει ένα [`VectorMapLayer`](../../vectormaplayer/) στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
@@ -107,26 +142,26 @@ public void Add(FeaturesSequence featuresSequence)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Μια ακολουθία χαρακτηριστικών προς αναπαράσταση[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | Μια ακολουθία χαρακτηριστικών για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η ακολουθία χαρακτηριστικών είναι`null`. |
+| ArgumentNullException | Η ακολουθία χαρακτηριστικών είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-Δημιουργεί και προσθέτει ένα[`VectorMapLayer`](../../vectormaplayer/) στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Δημιουργεί και προσθέτει ένα [`VectorMapLayer`](../../vectormaplayer/) στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
@@ -134,28 +169,28 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Μια ακολουθία χαρακτηριστικών προς αναπαράσταση[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος συμβολιστής. |
+| featuresSequence | FeaturesSequence | Μια ακολουθία χαρακτηριστικών για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Ένας symbolizer για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος symbolizer. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η ακολουθία χαρακτηριστικών είναι`null`. |
+| ArgumentNullException | Η ακολουθία χαρακτηριστικών είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-Δημιουργεί και προσθέτει ένα[`VectorMapLayer`](../../vectormaplayer/) στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Δημιουργεί και προσθέτει ένα [`VectorMapLayer`](../../vectormaplayer/) στο χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
@@ -163,15 +198,15 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Μια ακολουθία χαρακτηριστικών προς αναπαράσταση[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | Ένας συμβολισμός που χρησιμοποιείται για απόδοση. |
-| labeling | Labeling | Ετικέτα για χρήση για την επισήμανση χαρακτηριστικών σε επίπεδο. Αν`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) θα χρησιμοποιηθεί. |
+| featuresSequence | FeaturesSequence | Μια ακολουθία χαρακτηριστικών για αναπαράσταση από το [`VectorMapLayer`](../../vectormaplayer/). |
+| symbolizer | VectorSymbolizer | Ένας συμβολιστής για χρήση στην απόδοση. |
+| labeling | Labeling | Ετικετοποίηση για χρήση στην επισήμανση χαρακτηριστικών στο επίπεδο. Εάν `null`, θα χρησιμοποιηθεί το [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/). |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Η ακολουθία χαρακτηριστικών είναι`null`. |
+| ArgumentNullException | Η ακολουθία χαρακτηριστικών είναι `null`. |
 
 ### Δείτε επίσης
 
@@ -179,14 +214,14 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-Προσθέτει ένα επίπεδο στον χάρτη. Τα επίπεδα αποδίδονται με πρόσθετη σειρά.
+Προσθέτει ένα επίπεδο στον χάρτη. Τα επίπεδα αποδίδονται με τη σειρά προσθήκης.
 
 ```csharp
 public void Add(MapLayer mapLayer)
@@ -194,26 +229,26 @@ public void Add(MapLayer mapLayer)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| mapLayer | MapLayer | Το στρώμα που θα προστεθεί. |
+| mapLayer | MapLayer | Το επίπεδο που θα προστεθεί. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-Δημιουργεί ένα[`RasterMapLayer`](../../rastermaplayer/) με προεπιλεγμένο χρωματιστή και τον προσθέτει στον χάρτη.
+Δημιουργεί ένα [`RasterMapLayer`](../../rastermaplayer/) με προεπιλεγμένο χρωματοποιητή και το προσθέτει στο χάρτη.
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
@@ -221,22 +256,22 @@ public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOp
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| layer | RasterLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση με[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | Ένας χρωματιστής που χρησιμοποιείται για απόδοση. Αν`null`, χρησιμοποιείται ο προεπιλεγμένος χρωματιστής. |
-| keepOpen | Boolean | `true` για να αφήσετε το επίπεδο ράστερ ανοιχτό μετά το[`Map`](../) το αντικείμενο είναι απόρριψη; `false` για να απορρίψετε το στρώμα. |
+| layer | RasterLayer | Ένα διανυσματικό επίπεδο για αναπαράσταση από το [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
+| colorizer | RasterColorizer | Ένας χρωματοποιητής για χρήση στην απόδοση. Εάν `null`, χρησιμοποιείται ο προεπιλεγμένος χρωματοποιητής. |
+| keepOpen | Boolean | `true` για να παραμείνει το raster επίπεδο ανοιχτό μετά την απελευθέρωση του αντικειμένου [`Map`](../); `false` για να απελευθερωθεί το επίπεδο. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το στρώμα είναι`null`. |
+| ArgumentNullException | Το επίπεδο είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

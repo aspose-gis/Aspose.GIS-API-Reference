@@ -1,14 +1,14 @@
 ---
-title: Class KmlLabelStyle
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle τάξη. Καθορίζει πώς σχεδιάζεται η ετικέτα στη γεωγραφική προβολή.
+title: "Κλάση KmlLabelStyle"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Η κλάση Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle. Καθορίζει πώς σχεδιάζεται η ετικέτα στην γεωγραφική προβολή"
 type: docs
-weight: 530
+weight: 2170
 url: /el/net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ---
 ## KmlLabelStyle class
 
-Καθορίζει πώς σχεδιάζεται η ετικέτα στη γεωγραφική προβολή.
+Καθορίζει πώς σχεδιάζεται η ετικέτα στην γεωγραφική προβολή.
 
 ```csharp
 public class KmlLabelStyle : KmlAbstractColorStyle
@@ -16,22 +16,22 @@ public class KmlLabelStyle : KmlAbstractColorStyle
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [KmlLabelStyle](kmllabelstyle/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Καθορίζει το χρώμα του γραφικού στοιχείου. Προεπιλεγμένη τιμήWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Καθορίζει τη λειτουργία χρώματος του στοιχείου γραφικών. Προεπιλεγμένη τιμή: κανονική. |
-| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Καθορίζει έναν παράγοντα κλίμακας που θα εφαρμοστεί στην ετικέτα. Η προεπιλεγμένη τιμή είναι '1'. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Καθορίζει το χρώμα του γραφικού στοιχείου. Η προεπιλεγμένη τιμή είναι White. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Καθορίζει τη λειτουργία χρώματος του γραφικού στοιχείου. Προεπιλεγμένη τιμή: normal. |
+| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Καθορίζει έναν συντελεστή κλίμακας που θα εφαρμοστεί στην ετικέτα. Η προεπιλεγμένη τιμή είναι '1'. |
 
 ### Δείτε επίσης
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* χώρος ονομάτων [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

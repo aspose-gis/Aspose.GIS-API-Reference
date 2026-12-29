@@ -1,30 +1,30 @@
 ---
-title: Enum WktVariant
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Geometries.WktVariant αρίθμηση. Η παραλλαγή του Γνωστού Κειμένου
+title: "Απαρίθμηση WktVariant"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Geometries.WktVariant enum. Η παραλλαγή του WellKnown Text"
 type: docs
-weight: 1230
+weight: 3010
 url: /el/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-Η παραλλαγή του Γνωστού Κειμένου
+Η παραλλαγή του Well-Known Text
 
 ```csharp
 public enum WktVariant
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Γνωστό κείμενο συμβατό με την προδιαγραφή Simple Feature Access, έκδοση 1.1. |
-| Iso | `1` | Γνωστό Κείμενο συμβατό με το πρότυπο ISO "SQL Multimedia and application packages - Part 3: Spatial" and Προδιαγραφές Simple Feature Access, έκδοση 1.2. |
-| ExtendedPostGis | `2` | Εκτεταμένη ευρέως γνωστή παραλλαγή κειμένου που σχεδιάστηκε από την PostGIS που εξάγει το αναγνωριστικό συστήματος χωρικής αναφοράς (κωδικός EPSG). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Text σύμφωνο με την προδιαγραφή Simple Feature Access, έκδοση 1.1. |
+| Iso | `1` | Well-Known Text σύμφωνο με το πρότυπο ISO "SQL Multimedia and application packages - Part 3: Spatial" και την προδιαγραφή Simple Feature Access, έκδοση 1.2. |
+| ExtendedPostGis | `2` | Εκτεταμένη παραλλαγή Well-Known Text σχεδιασμένη από το PostGIS που εξάγει το αναγνωριστικό του Συστήματος Αναφοράς Χώρου (κώδικας EPSG). |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

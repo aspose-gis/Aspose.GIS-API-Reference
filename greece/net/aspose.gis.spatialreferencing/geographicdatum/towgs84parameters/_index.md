@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.ToWgs84Parameters
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicDatum ιδιοκτησία. BursaWolfParamters που μπορούν να χρησιμοποιηθούν για τη μετατροπή συντεταγμένων σε αυτό το δεδομένο σε συντεταγμένες στο σημείο αναφοράς WGS84.
+title: "GeographicDatum.ToWgs84Parameters"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeographicDatum ιδιότητα. BursaWolfParamters που μπορούν να χρησιμοποιηθούν για τη μετατροπή συντεταγμένων σε αυτό το datum σε συντεταγμένες στο WGS84 datum"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.spatialreferencing/geographicdatum/towgs84parameters/
 ---
 ## GeographicDatum.ToWgs84Parameters property
 
-BursaWolfParamters που μπορούν να χρησιμοποιηθούν για τη μετατροπή συντεταγμένων σε αυτό το δεδομένο σε συντεταγμένες στο σημείο αναφοράς WGS84.
+BursaWolfParamters που μπορούν να χρησιμοποιηθούν για τη μετατροπή των συντεταγμένων σε αυτό το datum σε συντεταγμένες στο datum WGS84.
 
 ```csharp
 public BursaWolfParameters ToWgs84Parameters { get; }
@@ -18,7 +18,7 @@ public BursaWolfParameters ToWgs84Parameters { get; }
 
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [GeographicDatum](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

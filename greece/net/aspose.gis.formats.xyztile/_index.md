@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.XyzTile
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.XyzTile Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή XyzTile.
+title: "Aspose.Gis.Formats.XyzTile"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Το χώρο ονομάτων Aspose.Gis.Formats.XyzTile παρέχει κλάσεις για εργασία με τη μορφή XyzTile."
 type: docs
-weight: 210
+weight: 470
 url: /el/net/aspose.gis.formats.xyztile/
 ---
-`Aspose.Gis.Formats.XyzTile` Ο χώρος ονομάτων παρέχει κλάσεις για εργασία με μορφή XyzTile.
+`Aspose.Gis.Formats.XyzTile` namespace παρέχει κλάσεις για εργασία με τη μορφή XyzTile.
 
-## Τάξεις
+## Κλάσεις
 
-| Τάξη | Περιγραφή |
+| Κλάση | Περιγραφή |
 | --- | --- |
 | [XyzConnection](./xyzconnection/) | Μια σύνδεση για τη μορφή XyzTiles. |
-| [XyzTiles](./xyztiles/) | Τα XyzTiles παρέχουν πρόσβαση σεXyzTile αντικείμενα. |
-| [XyzTilesDriver](./xyztilesdriver/) | Ένα πρόγραμμα οδήγησης για τους χάρτες ιστού με πλακάκια XYZ. |
+| [XyzTiles](./xyztiles/) | Τα XyzTiles παρέχουν πρόσβαση σε αντικείμενα XyzTile. |
+| [XyzTilesDriver](./xyztilesdriver/) | Ένας οδηγός για τους πλακιδικούς διαδικτυακούς χάρτες XYZ. |
 
 

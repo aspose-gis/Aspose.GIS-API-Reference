@@ -1,7 +1,7 @@
 ---
-title: Identifier.op_Inequality
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Identifier μέθοδος. Υλοποιεί τον τελεστή .
+title: "Identifier.op_Inequality"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Identifier. Υλοποιεί τον τελεστή"
 type: docs
 weight: 90
 url: /el/net/aspose.gis.spatialreferencing/identifier/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(Identifier a, Identifier b)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| a | Identifier | Το παράδειγμα Α. |
-| b | Identifier | Η Β περίπτωση. |
+| a | Αναγνωριστικό | Το αντίτυπο A. |
+| b | Αναγνωριστικό | Το αντίτυπο B. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Το αποτέλεσμα του τελεστή.
 
 ### Δείτε επίσης
 
 * class [Identifier](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../identifier/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

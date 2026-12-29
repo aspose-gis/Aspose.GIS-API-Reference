@@ -1,31 +1,31 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Αναφορά Aspose.GIS για .NET API
-description: LinearRing μέθοδος. Καθορίζει εάν ο δακτύλιος έχει δεξιόστροφη περιέλιξη.
+title: "LinearRing.IsClockwise"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "LinearRing μέθοδος. Καθορίζει αν το δαχτυλίδι έχει δεξιόστροφη σπείρωση"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Καθορίζει εάν ο δακτύλιος έχει δεξιόστροφη περιέλιξη.
+Καθορίζει εάν το δαχτυλίδι έχει δεξιόστροφη περιδίνηση.
 
 ```csharp
 public bool IsClockwise()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` αν δεξιόστροφα? σε διαφορετική περίπτωση`false`.
+`true` εάν δεξιόστροφο; διαφορετικά `false`.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν ο γραμμικός δακτύλιος δεν είναι έγκυρος (για παράδειγμα είναι αυτοτεμμένος), τότε το αποτέλεσμα της συνάρτησης δεν είναι καθορισμένο.
+Εάν το linear ring δεν είναι έγκυρο (για παράδειγμα είναι αυτοδιατομενόμενο), τότε το αποτέλεσμα της συνάρτησης είναι ακαθόριστο.
 
 ### Δείτε επίσης
 
 * class [LinearRing](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../linearring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

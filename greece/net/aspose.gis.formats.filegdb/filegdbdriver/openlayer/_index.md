@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileGdbDriver μέθοδος. Ανοίγει ένα επίπεδο για ανάγνωση.
+title: "FileGdbDriver.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileGdbDriver. Ανοίγει ένα στρώμα για ανάγνωση"
 type: docs
-weight: 80
+weight: 90
 url: /el/net/aspose.gis.formats.filegdb/filegdbdriver/openlayer/
 ---
 ## OpenLayer(string, FileGdbOptions) {#openlayer_5}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public VectorLayer OpenLayer(string path, FileGdbOptions options)
@@ -16,26 +16,26 @@ public VectorLayer OpenLayer(string path, FileGdbOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | FileGdbOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | FileGdbOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Δείτε επίσης
 
@@ -56,14 +56,14 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, FileGdbOptions) {#openlayer_2}
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
@@ -71,12 +71,12 @@ public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | FileGdbOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | FileGdbOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Δείτε επίσης
 
@@ -84,7 +84,7 @@ public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

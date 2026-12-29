@@ -1,14 +1,14 @@
 ---
-title: Extent.SpatialReferenceSystem
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent ιδιοκτησία. SpatialReferenceSystem σχετίζεται με αυτήν την έκταση. Μπορεί να είναιnull ανSpatialReferenceSystem είναι άγνωστο. ΧρήσηGetTransformed προκειμένου να μετασχηματιστεί η έκταση μεταξύ διαφορετικών χωρικών συστημάτων αναφοράς.
+title: "Extent.SpatialReferenceSystem"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Extent. Το SpatialReferenceSystem που συσχετίζεται με αυτό το εύρος. Μπορεί να είναι `null` αν το SpatialReferenceSystem είναι άγνωστο. Χρησιμοποιήστε GetTransformed για να μετατρέψετε το εύρος μεταξύ διαφορετικών συστημάτων αναφοράς χώρου"
 type: docs
 weight: 50
 url: /el/net/aspose.gis/extent/spatialreferencesystem/
 ---
 ## Extent.SpatialReferenceSystem property
 
-[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) σχετίζεται με αυτήν την έκταση. Μπορεί να είναι`null` αν`SpatialReferenceSystem` είναι άγνωστο. Χρήση[`GetTransformed`](../gettransformed/) προκειμένου να μετασχηματιστεί η έκταση μεταξύ διαφορετικών χωρικών συστημάτων αναφοράς.
+[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associated with this extent. Can be `null` if `SpatialReferenceSystem` is unknown. Use [`GetTransformed`](../gettransformed/) in order to transform extent between difference spatial reference systems.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

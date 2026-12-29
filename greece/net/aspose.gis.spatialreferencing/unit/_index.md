@@ -1,14 +1,14 @@
 ---
-title: Class Unit
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.SpatialReferencing.Unit τάξη. Αντιπροσωπεύει μονάδα μέτρησης.
+title: "Κλάση Unit"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.SpatialReferencing.Unit κλάση. Αντιπροσωπεύει μονάδα μέτρησης"
 type: docs
-weight: 2290
+weight: 4740
 url: /el/net/aspose.gis.spatialreferencing/unit/
 ---
 ## Unit class
 
-Αντιπροσωπεύει μονάδα μέτρησης.
+Αναπαριστά μονάδα μέτρησης.
 
 ```csharp
 public class Unit : IdentifiableObject
@@ -16,34 +16,34 @@ public class Unit : IdentifiableObject
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Unit](unit/)(string, double, Identifier) | Δημιουργία νέας παρουσίας. |
+| [Unit](unit/)(string, double, Identifier) | Δημιουργήστε νέα παρουσία. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | Αποκτήστε μονάδα που αντιπροσωπεύει βαθμούς. |
-| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | Αποκτήστε μονάδα που αντιπροσωπεύει μέτρα. |
-| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | Λάβετε μονάδα που αντιπροσωπεύει ακτίνια. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Εάν αυτό το αναγνωριστικό αντικειμένων είναι αναγνωριστικό EPSG - επιστρέψτε τον κωδικό του. Διαφορετικά - επιστροφή -1. |
-| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | Συντελεστής προς μέτρο, εάν αυτό είναι μονάδα μήκους, συντελεστής προς ακτίνιο, εάν αυτή είναι μονάδα γωνίας. |
+| static [Degree](../../aspose.gis.spatialreferencing/unit/degree/) { get; } | Λάβετε Unit που αντιπροσωπεύει μοίρες. |
+| static [Meter](../../aspose.gis.spatialreferencing/unit/meter/) { get; } | Λάβετε Unit που αντιπροσωπεύει μέτρα. |
+| static [Radian](../../aspose.gis.spatialreferencing/unit/radian/) { get; } | Λάβετε Unit που αντιπροσωπεύει ακτίνια. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Εάν το αναγνωριστικό αυτού του αντικειμένου είναι αναγνωριστικό EPSG - επιστρέψτε τον κωδικό του. Διαφορετικά - επιστρέψτε -1. |
+| [Factor](../../aspose.gis.spatialreferencing/unit/factor/) { get; } | Συντελεστής προς μέτρο, εάν αυτή είναι μονάδα μήκους, συντελεστής προς ακτίνιο, εάν αυτή είναι μονάδα γωνίας. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Αναγνωριστικό αυτού του αναγνωρίσιμου αντικειμένου. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Όνομα αυτού του αντικειμένου. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | Μετατρέπει το όρισμα σε μονάδα, που περιγράφεται από αυτήν την περίπτωση. |
-| [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | Μετατρέπει το όρισμα από μονάδα, που περιγράφεται από αυτήν την περίπτωση, σε ακτίνια ή μέτρα. |
+| [Apply](../../aspose.gis.spatialreferencing/unit/apply/)(double) | Μετατρέπει το όρισμα σε μονάδα, όπως περιγράφεται από αυτήν την παρουσία. |
+| [Deapply](../../aspose.gis.spatialreferencing/unit/deapply/)(double) | Μετατρέπει το όρισμα από μονάδα, όπως περιγράφεται από αυτήν την παρουσία, σε ακτίνια ή μέτρα. |
 | override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο. |
 
 ### Δείτε επίσης
 
 * class [IdentifiableObject](../identifiableobject/)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

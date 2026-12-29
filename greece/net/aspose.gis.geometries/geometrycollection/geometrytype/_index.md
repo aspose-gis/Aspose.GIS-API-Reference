@@ -1,20 +1,20 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryCollection ιδιοκτησία. Παίρνει τον τύπο της γεωμετρίας.
+title: "GeometryCollection.GeometryType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryCollection ιδιότητα. Λαμβάνει τον τύπο της γεωμετρίας"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.geometries/geometrycollection/geometrytype/
 ---
 ## GeometryCollection.GeometryType property
 
-Παίρνει τον τύπο της γεωμετρίας.
+Λαμβάνει τον τύπο της γεωμετρίας.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ο τύπος της γεωμετρίας.
 
@@ -22,7 +22,7 @@ public override GeometryType GeometryType { get; }
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

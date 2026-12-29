@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath μέθοδος. Επιστρέφει διαδρομές που βρίσκονται μέσα σε αυτόAbstractPath  αν είναι κατάλογος.
+title: "AbstractPath.ListDirectory"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος AbstractPath. Επιστρέφει διαδρομές που βρίσκονται μέσα σε αυτό το AbstractPath εάν είναι κατάλογος."
 type: docs
 weight: 110
 url: /el/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-Επιστρέφει διαδρομές που βρίσκονται μέσα σε αυτό`AbstractPath` , αν είναι κατάλογος.
+Επιστρέφει διαδρομές που βρίσκονται μέσα σε αυτό το `AbstractPath`, εάν είναι κατάλογος.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Μονοπάτια που βρίσκονται μέσα σε αυτό`AbstractPath` .
+Διαδρομές που βρίσκονται μέσα σε αυτό το `AbstractPath`.
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Enum RenderingOrder
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.RenderingOrder αρίθμηση. Καθορίζει τη σειρά απόδοσης.
+title: "Απαρίθμηση RenderingOrder"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.RenderingOrder απαρίθμηση. Καθορίζει τη σειρά απόδοσης"
 type: docs
-weight: 1910
+weight: 4360
 url: /el/net/aspose.gis.rendering.symbolizers/renderingorder/
 ---
 ## RenderingOrder enumeration
@@ -14,16 +14,16 @@ url: /el/net/aspose.gis.rendering.symbolizers/renderingorder/
 public enum RenderingOrder
 ```
 
-### Αξίες
+### Τιμές
 
-| Ονομα | αξία | Περιγραφή |
+| Όνομα | Τιμή | Περιγραφή |
 | --- | --- | --- |
-| ByFeatures | `0` | Αποδώστε τη δυνατότητα με όλους τους συμβολιστές και μετά προχωρήστε στην επόμενη δυνατότητα. |
-| ByLayers | `1` | Αποδώστε όλα τα χαρακτηριστικά με έναν συμβολιστή και, στη συνέχεια, προχωρήστε με τη σχεδίαση χαρακτηριστικών στον επόμενο συμβολοποιητή. |
+| ByFeatures | `0` | Απόδοση χαρακτηριστικού με όλους τους συμβολιστές, έπειτα προχωρήστε στο επόμενο χαρακτηριστικό. |
+| ByLayers | `1` | Απόδοση όλων των χαρακτηριστικών με έναν συμβολιστή, έπειτα προχωρήστε στη σχεδίαση χαρακτηριστικών στον επόμενο συμβολιστή. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

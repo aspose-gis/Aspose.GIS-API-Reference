@@ -1,38 +1,38 @@
 ---
-title: IGeometry.AsText
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry μέθοδος. Μεταφράζει αυτή τη γεωμετρία στη γνωστή αναπαράσταση κειμένου.
+title: "IGeometry.AsText"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry μέθοδος. Μετατρέπει αυτή τη γεωμετρία στην αναπαράσταση WellKnown Text"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.geometries/igeometry/astext/
 ---
 ## AsText() {#astext}
 
-Μεταφράζει αυτή τη γεωμετρία στη γνωστή αναπαράσταση κειμένου.
+Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Text.
 
 ```csharp
 public string AsText()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Γνωστή Αναπαράσταση κειμένου αυτής της γεωμετρίας.
+Αναπαράσταση Well-Known Text αυτής της γεωμετρίας.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Η έξοδος αυτής της μεθόδου είναι μέσαIso Παραλλαγή WKT.
+Η έξοδος αυτής της μεθόδου είναι σε μορφή Iso WKT.
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-Μεταφράζει αυτή τη γεωμετρία στη γνωστή αναπαράσταση κειμένου.
+Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Text.
 
 ```csharp
 public string AsText(WktVariant variant)
@@ -40,31 +40,31 @@ public string AsText(WktVariant variant)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| variant | WktVariant | Γνωστή παραλλαγή κειμένου προς χρήση. |
+| παραλλαγή | WktVariant | Παραλλαγή Well-Known Text προς χρήση. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Γνωστή Αναπαράσταση κειμένου αυτής της γεωμετρίας.
+Αναπαράσταση Well-Known Text αυτής της γεωμετρίας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Η γεωμετρία δεν υποστηρίζεται από την παραλλαγή WKT που ζητήθηκε. Οι ακόλουθες γεωμετρίες υποστηρίζονται μόνο απόIsoΠαραλλαγή WKT: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Όλες οι άλλες γεωμετρίες υποστηρίζονται από οποιαδήποτε παραλλαγή WKT. |
-| ArgumentOutOfRangeException | *variant* δεν είναι έγκυρο[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Η γεωμετρία δεν υποστηρίζεται από το ζητούμενο WKT variant. Οι ακόλουθες γεωμετρίες υποστηρίζονται μόνο από το Iso WKT variant: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Όλες οι άλλες γεωμετρίες υποστηρίζονται από οποιοδήποτε WKT variant. |
+| ArgumentOutOfRangeException | *variant* δεν είναι έγκυρο [`WktVariant`](../../wktvariant/). |
 
 ### Δείτε επίσης
 
 * enum [WktVariant](../../wktvariant/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-Μεταφράζει αυτή τη γεωμετρία στη γνωστή αναπαράσταση κειμένου.
+Μετατρέπει αυτή τη γεωμετρία στην αναπαράστασή της Well-Known Text.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
@@ -72,26 +72,26 @@ public string AsText(WktVariant variant, NumericFormat format)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| variant | WktVariant | Γνωστή παραλλαγή κειμένου προς χρήση. |
-| format | NumericFormat | Μορφή συντεταγμένων για μετατροπή σε συμβολοσειρά. Δείτε το[`NumericFormat`](../../../aspose.gis/numericformat/) να το πάρεις. |
+| παραλλαγή | WktVariant | Παραλλαγή Well-Known Text προς χρήση. |
+| format | NumericFormat | Μορφή συντεταγμένων για μετατροπή σε συμβολοσειρά. Δείτε το [`NumericFormat`](../../../aspose.gis/numericformat/) για να το λάβετε. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Γνωστή Αναπαράσταση κειμένου αυτής της γεωμετρίας.
+Αναπαράσταση Well-Known Text αυτής της γεωμετρίας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Η γεωμετρία δεν μπορεί να αναπαρασταθεί στην παραλλαγή WKT που ζητήθηκε. Προς το παρόν αυτό συμβαίνει όταν [`HasCurveGeometry`](../hascurvegeometry/) της γεωμετρίας είναι`true` και η παραλλαγή WKT είναι SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* δεν είναι έγκυρο[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Η Geometry δεν μπορεί να αναπαρασταθεί στην ζητούμενη παραλλαγή WKT. Αυτό συμβαίνει όταν το [`HasCurveGeometry`](../hascurvegeometry/) της γεωμετρίας είναι `true` και η παραλλαγή WKT είναι SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* δεν είναι έγκυρο [`WktVariant`](../../wktvariant/). |
 
 ### Δείτε επίσης
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

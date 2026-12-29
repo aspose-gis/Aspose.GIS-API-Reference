@@ -1,14 +1,14 @@
 ---
-title: Point.X
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Point ιδιοκτησία. Λαμβάνει ή ορίζει μια τιμή για τη συντεταγμένη x.
+title: "Point.X"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Point ιδιότητα. Λαμβάνει ή ορίζει μια τιμή για τη συντεταγμένη x"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.geometries/point/x/
 ---
 ## Point.X property
 
-Λαμβάνει ή ορίζει μια τιμή για τη συντεταγμένη x.
+Λαμβάνει ή ορίζει τιμή για τη συντεταγμένη x.
 
 ```csharp
 public double X { get; set; }
@@ -17,7 +17,7 @@ public double X { get; set; }
 ### Δείτε επίσης
 
 * class [Point](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../point/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

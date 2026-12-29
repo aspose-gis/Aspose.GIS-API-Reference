@@ -1,14 +1,14 @@
 ---
-title: FileDriver.EditLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileDriver μέθοδος. Ανοίγει ένα επίπεδο για επεξεργασία.
+title: "FileDriver.EditLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileDriver. Ανοίγει ένα επίπεδο για επεξεργασία"
 type: docs
 weight: 70
 url: /el/net/aspose.gis/filedriver/editlayer/
 ---
 ## EditLayer(string, DriverOptions) {#editlayer_1}
 
-Ανοίγει ένα επίπεδο για επεξεργασία.
+Ανοίγει ένα στρώμα για επεξεργασία.
 
 ```csharp
 public VectorLayer EditLayer(string path, DriverOptions options = null)
@@ -16,20 +16,20 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση της δυνατότητας από το αρχείο. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του χαρακτηριστικού από το αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
 ### Δείτε επίσης
@@ -37,14 +37,14 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-Ανοίγει ένα επίπεδο για επεξεργασία.
+Ανοίγει ένα στρώμα για επεξεργασία.
 
 ```csharp
 public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
@@ -52,26 +52,26 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση της δυνατότητας από το αρχείο. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να επεξεργαστεί επίπεδα. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την ανάγνωση του χαρακτηριστικού από το αρχείο. |
+| NotSupportedException | Ο οδηγός δεν μπορεί να επεξεργαστεί επίπεδα. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Το πρόγραμμα οδήγησης δημιουργεί ένα εσωτερικό επίπεδο με όλα τα χαρακτηριστικά. Αλλά έχουμε την επιλογή να χρησιμοποιήσουμε χώρο στο δίσκο αντί της RAM. Υπάρχουν προγράμματα οδήγησης για πιο βέλτιστη χρήση των πόρων (δείτε τη συγκεκριμένη τεκμηρίωση του προγράμματος οδήγησης). Επίσης το πρόγραμμα οδήγησης μπορεί να επεξεργαστεί ένα επίπεδο, εάν μπορεί να δημιουργήσει και να ανοίξει τα επίπεδα.
+Ο οδηγός δημιουργεί ένα εσωτερικό επίπεδο με όλα τα χαρακτηριστικά. Αλλά έχουμε τη δυνατότητα να χρησιμοποιήσουμε χώρο δίσκου αντί για RAM. Υπάρχουν οδηγοί για πιο βέλτιστη χρήση των πόρων (δείτε την τεκμηρίωση του συγκεκριμένου οδηγού). Επίσης, ο οδηγός μπορεί να επεξεργαστεί ένα επίπεδο εάν μπορεί να δημιουργήσει και να ανοίξει τα επίπεδα.
 
 ### Δείτε επίσης
 
@@ -79,7 +79,7 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

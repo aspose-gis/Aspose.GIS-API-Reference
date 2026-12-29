@@ -1,7 +1,7 @@
 ---
-title: GeographicDatum.GeographicDatum
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeographicDatum κατασκευαστής. Δημιουργεί νέα παρουσία.
+title: "GeographicDatum.GeographicDatum"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeographicDatum κατασκευαστής. Δημιουργεί νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/geographicdatum/geographicdatum/
@@ -17,16 +17,16 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα αυτού του δεδομένου. |
-| ellipsoid | Ellipsoid | Ελλειψοειδές αυτού του δεδομένου. Δεν μπορεί να είναι μηδενικό. |
-| toWgs84Parameters | BursaWolfParameters | Παράμετροι, που μπορούν να δοθούν στον τύπο λύκου bursa, για μετατροπή συντεταγμένων σε αυτό το δεδομένο σε συντεταγμένες στο σημείο αναφοράς WGS84. Εάν αυτό το δεδομένο είναι κοντά στο WGS84 και δεν χρειάζεται μετασχηματισμός, περάστε τις παραμέτρους του λύκου bursa με όλες τις τιμές ρυθμισμένες σε 0. null, το ToWgs84 θα οριστεί σε[`IsNull`](../../bursawolfparameters/isnull/) παράμετροι. |
-| identifier | Identifier | Αναγνωριστικό αυτού του δεδομένου. |
+| όνομα | String | Όνομα αυτού του datum. |
+| ellipsoid | Ellipsoid | Ellipsoid αυτού του datum. Δεν μπορεί να είναι null. |
+| toWgs84Parameters | BursaWolfParameters | Παράμετροι που μπορούν να δοθούν στον τύπο bursa wolf, για τη μετατροπή συντεταγμένων σε αυτό το datum σε συντεταγμένες στο WGS84 datum. Εάν αυτό το datum είναι κοντά στο WGS84 και δεν απαιτείται μετασχηματισμός, περάστε τις παραμέτρους bursa wolf με όλες τις τιμές ορισμένες στο 0. Εάν είναι null, το ToWgs84 θα οριστεί σε παραμέτρους [`IsNull`](../../bursawolfparameters/isnull/). |
+| αναγνωριστικό | Αναγνωριστικό | Αναγνωριστικό αυτού του datum. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | ellipsoid είναι μηδενικό. |
+| ArgumentNullException | ellipsoid είναι null. |
 
 ### Δείτε επίσης
 
@@ -34,7 +34,7 @@ public GeographicDatum(string name, Ellipsoid ellipsoid,
 * class [BursaWolfParameters](../../bursawolfparameters/)
 * class [Identifier](../../identifier/)
 * class [GeographicDatum](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

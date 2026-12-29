@@ -1,14 +1,14 @@
 ---
-title: Class XyzTilesDriver
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver τάξη. Ένα πρόγραμμα οδήγησης για τους χάρτες ιστού με πλακάκια XYZ.
+title: "Κλάση XyzTilesDriver"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver κλάση. Ένας οδηγός για τους πλακίδια web χαρτών XYZ"
 type: docs
-weight: 750
+weight: 2420
 url: /el/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-Ένα πρόγραμμα οδήγησης για τους χάρτες ιστού με πλακάκια XYZ.
+Ένας οδηγός για τους πλακιδικούς διαδικτυακούς χάρτες XYZ.
 
 ```csharp
 public class XyzTilesDriver : Driver
@@ -16,20 +16,20 @@ public class XyzTilesDriver : Driver
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [XyzTilesDriver](xyztilesdriver/)() | Ο προεπιλεγμένος κατασκευαστής. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Ανοίγει το σετ πλακιδίων. |
+| [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Ανοίγει το σύνολο των πλακιδίων. |
 
 ### Δείτε επίσης
 
 * class [Driver](../../aspose.gis/driver/)
-* χώρος ονομάτων [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

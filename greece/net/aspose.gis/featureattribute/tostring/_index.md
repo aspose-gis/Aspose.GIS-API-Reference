@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.ToString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
+title: "FeatureAttribute.ToString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttribute μέθοδος. Επιστρέφει μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο"
 type: docs
-weight: 120
+weight: 130
 url: /el/net/aspose.gis/featureattribute/tostring/
 ---
 ## FeatureAttribute.ToString method
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis/featureattribute/tostring/
 public override string ToString()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Μια συμβολοσειρά που αντιπροσωπεύει το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

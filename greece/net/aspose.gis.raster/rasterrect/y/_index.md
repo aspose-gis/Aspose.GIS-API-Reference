@@ -1,14 +1,14 @@
 ---
-title: RasterRect.Y
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterRect ιδιοκτησία. Λήψη σειράς έναρξης συντεταγμένη y.
+title: "RasterRect.Y"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterRect. Λαμβάνει τη συντεταγμένη y της αρχικής σειράς"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.raster/rasterrect/y/
 ---
 ## RasterRect.Y property
 
-Λήψη σειράς έναρξης (συντεταγμένη y).
+Λαμβάνει τη γραμμή έναρξης (συντεταγμένη y).
 
 ```csharp
 public int Y { get; }
@@ -17,7 +17,7 @@ public int Y { get; }
 ### Δείτε επίσης
 
 * class [RasterRect](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterrect/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

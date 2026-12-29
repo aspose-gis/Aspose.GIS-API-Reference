@@ -1,27 +1,27 @@
 ---
-title: Geometry.HasM
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Geometry ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες M.
+title: "Geometry.HasM"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Geometry property. Επιστρέφει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένη M."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.geometries/geometry/hasm/
 ---
 ## Geometry.HasM property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία έχει συντεταγμένες M.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο έχει συντεταγμένη M.
 
 ```csharp
 public virtual bool HasM { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτό το στιγμιότυπο έχει συντεταγμένη M. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία έχει συντεταγμένη M· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [Geometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions τάξη. Επιλογές από την παραγωγή γεωμετριών στην επιφάνεια ή την περιοχή.
+title: "Κλάση MapGeneratorOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions κλάση. Επιλογές για παραγωγή γεωμετριών στην επιφάνεια ή στην περιοχή"
 type: docs
-weight: 810
+weight: 2570
 url: /el/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Επιλογές από την παραγωγή γεωμετριών στην επιφάνεια ή την περιοχή.
+Επιλογές για την παραγωγή γεωμετριών στην επιφάνεια ή στην περιοχή.
 
 ```csharp
 public class MapGeneratorOptions
@@ -16,26 +16,26 @@ public class MapGeneratorOptions
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Ο προεπιλεγμένος κατασκευαστής. |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Δημιουργήστε ένα στιγμιότυπο χρησιμοποιώντας τις προεπιλεγμένες επιλογές. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Ύψος χάρτη (μετράνε οι σειρές). |
-| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Πλάτος του χάρτη (πλήθος στηλών). |
+| [Height](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/) { get; set; } | Ύψος του χάρτη (αριθμός γραμμών). |
+| [Width](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/) { get; set; } | Πλάτος του χάρτη (αριθμός στηλών). |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Κλωνοποίηση αντικειμένου μεταξύ τους. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Κλωνοποιήστε το αντικείμενο σε άλλο. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: BandColor.BandColor
-second_title: Αναφορά Aspose.GIS για .NET API
-description: BandColor κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "BandColor.BandColor"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής BandColor. Αρχικοποιεί μια νέα παρουσία της κλάσης BandColor"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.colorizers/bandcolor/bandcolor/
 ---
 ## BandColor constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`BandColor`](../).
 
 ```csharp
 public BandColor()
@@ -17,7 +17,7 @@ public BandColor()
 ### Δείτε επίσης
 
 * class [BandColor](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

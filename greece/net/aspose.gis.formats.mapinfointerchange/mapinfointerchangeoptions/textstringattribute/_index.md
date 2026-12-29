@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeOptions.TextStringAttribute
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapInfoInterchangeOptions ιδιοκτησία. Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει κείμενο του γραφικού αντικειμένου Κείμενο.
+title: "MapInfoInterchangeOptions.TextStringAttribute"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MapInfoInterchangeOptions. Καθορίζει το όνομα της ιδιότητας που αντιπροσωπεύει το κείμενο του γραφικού αντικειμένου Text"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/textstringattribute/
 ---
 ## MapInfoInterchangeOptions.TextStringAttribute property
 
-Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει κείμενο του γραφικού αντικειμένου "Κείμενο".
+Καθορίζει το όνομα του χαρακτηριστικού που αντιπροσωπεύει το κείμενο του γραφικού αντικειμένου 'Text'.
 
 ```csharp
 public string TextStringAttribute { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Η μορφή MapInfo Interchange Format καθορίζει ένα γραφικό αντικείμενο τύπου «Κείμενο». Το γραφικό αντικείμενο «Κείμενο» αντιπροσωπεύει μια ετικέτα σε έναν χάρτη. Εξάγουμε γραφικά αντικείμενα «Κείμενο» ως a[`Feature`](../../../aspose.gis/feature/) με[`Polygon`](../../../aspose.gis.geometries/polygon/) γεωμετρία που περιορίζει την ετικέτα. Το κείμενο της ετικέτας εξάγεται ως[`FeatureAttribute`](../../../aspose.gis/featureattribute/) . Αυτή η ιδιότητα καθορίζει το όνομα του χαρακτηριστικού που χρησιμοποιείται για την εξαγωγή κειμένου της ετικέτας. Η προεπιλεγμένη τιμή είναι`"συμβολοσειρά κειμένου"` .
+Η μορφή MapInfo Interchange καθορίζει ένα γραφικό αντικείμενο τύπου 'Text'. Το γραφικό αντικείμενο 'Text' αντιπροσωπεύει μια ετικέτα σε χάρτη. Εξάγουμε τα γραφικά αντικείμενα 'Text' ως ένα [`Feature`](../../../aspose.gis/feature/) με γεωμετρία [`Polygon`](../../../aspose.gis.geometries/polygon/) που περιβάλλει την ετικέτα. Το κείμενο της ετικέτας εξάγεται ως [`FeatureAttribute`](../../../aspose.gis/featureattribute/). Αυτή η ιδιότητα καθορίζει το όνομα της ιδιότητας που χρησιμοποιείται για την εξαγωγή του κειμένου της ετικέτας. Η προεπιλεγμένη τιμή είναι `"textstring"`.
 
 ### Δείτε επίσης
 
 * class [MapInfoInterchangeOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

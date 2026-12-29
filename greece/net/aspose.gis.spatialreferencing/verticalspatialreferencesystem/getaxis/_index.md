@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GetAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VerticalSpatialReferenceSystem μέθοδος. ΠάρτεAxis που περιγράφει διάσταση.
+title: "VerticalSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VerticalSpatialReferenceSystem. Λαμβάνει Axis που περιγράφει τη διάσταση"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getaxis/
 ---
 ## VerticalSpatialReferenceSystem.GetAxis method
 
-Πάρτε[`Axis`](../../axis/) που περιγράφει διάσταση.
+Λάβετε [`Axis`](../../axis/) που περιγράφει τη διάσταση.
 
 ```csharp
 public override Axis GetAxis(int dimension)
@@ -18,21 +18,21 @@ public override Axis GetAxis(int dimension)
 | --- | --- | --- |
 | dimension | Int32 | Αριθμός διάστασης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Άξονας που περιγράφει τη διάσταση.
+Axis που περιγράφει τη διάσταση.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* είναι μικρότερο από 0 ή μεγαλύτερο ή ίσο με[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* είναι μικρότερο από 0 ή μεγαλύτερο ή ίσο με το [`DimensionsCount`](../dimensionscount/) |
 
 ### Δείτε επίσης
 
 * class [Axis](../../axis/)
 * class [VerticalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.UseAttributesIndex
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Φορτώνει το ευρετήριο χαρακτηριστικών για να επιταχύνει το φιλτράρισμα κατά τιμή χαρακτηριστικών σε μεθόδους φιλτραρίσματος όπωςWhereGreater. Εάν δεν υπάρχει ευρετήριο το δημιουργεί πρώτα. ΧρήσηforceRebuild για αναγκαστική δημιουργία ευρετηρίου.
+title: "VectorLayer.UseAttributesIndex"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Φορτώνει το ευρετήριο χαρακτηριστικών για να επιταχύνει το φιλτράρισμα με βάση την τιμή των χαρακτηριστικών σε μεθόδους φίλτρου όπως WhereGreater. Εάν το ευρετήριο δεν υπάρχει, το δημιουργεί πρώτα. Χρησιμοποιήστε forceRebuild για να εξαναγκάσετε την επαναδημιουργία του ευρετηρίου."
 type: docs
-weight: 180
+weight: 200
 url: /el/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-Φορτώνει το ευρετήριο χαρακτηριστικών για να επιταχύνει το φιλτράρισμα κατά τιμή χαρακτηριστικών σε μεθόδους φιλτραρίσματος όπως[`WhereGreater`](../../featuressequence/wheregreater/). Εάν δεν υπάρχει ευρετήριο, το δημιουργεί πρώτα. Χρήση*forceRebuild* για αναγκαστική δημιουργία ευρετηρίου.
+Φορτώνει δείκτη χαρακτηριστικού για να επιταχύνει το φιλτράρισμα κατά τιμή χαρακτηριστικών σε μεθόδους φιλτραρίσματος όπως [`WhereGreater`](../../featuressequence/wheregreater/). Εάν ο δείκτης δεν υπάρχει, τον δημιουργεί πρώτα. Χρησιμοποιήστε *forceRebuild* για να εξαναγκάσετε την επαναδημιουργία του δείκτη.
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
@@ -16,31 +16,31 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| indexPath | String | Διαδρομή προς το αρχείο ευρετηρίου. |
-| attributeName | String | Όνομα του χαρακτηριστικού για τη δημιουργία ευρετηρίου. |
-| forceRebuild | Boolean | Αν θα αναδημιουργηθεί ευρετήριο ακόμα κι αν υπάρχει ήδη. |
+| indexPath | String | Διαδρομή προς το αρχείο δείκτη. |
+| attributeName | String | Όνομα του χαρακτηριστικού για το οποίο θα δημιουργηθεί ο δείκτης. |
+| forceRebuild | Boolean | Καθορίζει αν θα δημιουργηθεί ξανά ο δείκτης ακόμη και αν υπάρχει ήδη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Χαρακτηριστικό με τέτοιο όνομα δεν υπάρχει στο επίπεδο. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Το χαρακτηριστικό με αυτό το όνομα δεν υπάρχει στο στρώμα. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| InvalidOperationException | Ευρετήριο για το καθορισμένο χαρακτηριστικό που έχει ήδη φορτωθεί για αυτό το επίπεδο. |
-| [GisException](../../gisexception/) | Το αρχείο υπάρχει και δεν είναι αρχείο ευρετηρίου χαρακτηριστικών που δημιουργήθηκε από το Aspose.GIS. |
+| InvalidOperationException | Ο δείκτης για το καθορισμένο χαρακτηριστικό έχει ήδη φορτωθεί για αυτό το στρώμα. |
+| [GisException](../../gisexception/) | Το αρχείο υπάρχει και δεν είναι αρχείο δείκτη χαρακτηριστικού που δημιουργήθηκε από το Aspose.GIS. |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-Φορτώνει το ευρετήριο χαρακτηριστικών για να επιταχύνει το φιλτράρισμα κατά τιμή χαρακτηριστικών σε μεθόδους φιλτραρίσματος όπως[`WhereGreater`](../../featuressequence/wheregreater/). Εάν δεν υπάρχει ευρετήριο, το δημιουργεί πρώτα. Χρήση*forceRebuild* για αναγκαστική δημιουργία ευρετηρίου.
+Φορτώνει δείκτη χαρακτηριστικού για να επιταχύνει το φιλτράρισμα κατά τιμή χαρακτηριστικών σε μεθόδους φιλτραρίσματος όπως [`WhereGreater`](../../featuressequence/wheregreater/). Εάν ο δείκτης δεν υπάρχει, τον δημιουργεί πρώτα. Χρησιμοποιήστε *forceRebuild* για να εξαναγκάσετε την επαναδημιουργία του δείκτη.
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
@@ -49,25 +49,25 @@ public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeN
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| indexPath | AbstractPath | Διαδρομή προς το αρχείο ευρετηρίου. |
-| attributeName | String | Όνομα του χαρακτηριστικού για τη δημιουργία ευρετηρίου. |
-| forceRebuild | Boolean | Αν θα αναδημιουργηθεί ευρετήριο ακόμα κι αν υπάρχει ήδη. |
+| indexPath | AbstractPath | Διαδρομή προς το αρχείο δείκτη. |
+| attributeName | String | Όνομα του χαρακτηριστικού για το οποίο θα δημιουργηθεί ο δείκτης. |
+| forceRebuild | Boolean | Καθορίζει αν θα δημιουργηθεί ξανά ο δείκτης ακόμη και αν υπάρχει ήδη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | Χαρακτηριστικό με τέτοιο όνομα δεν υπάρχει στο επίπεδο. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | Το χαρακτηριστικό με αυτό το όνομα δεν υπάρχει στο στρώμα. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| InvalidOperationException | Ευρετήριο για το καθορισμένο χαρακτηριστικό που έχει ήδη φορτωθεί για αυτό το επίπεδο. |
-| [GisException](../../gisexception/) | Το αρχείο υπάρχει και δεν είναι αρχείο ευρετηρίου χαρακτηριστικών που δημιουργήθηκε από το Aspose.GIS. |
+| InvalidOperationException | Ο δείκτης για το καθορισμένο χαρακτηριστικό έχει ήδη φορτωθεί για αυτό το στρώμα. |
+| [GisException](../../gisexception/) | Το αρχείο υπάρχει και δεν είναι αρχείο δείκτη χαρακτηριστικού που δημιουργήθηκε από το Aspose.GIS. |
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../../abstractpath/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

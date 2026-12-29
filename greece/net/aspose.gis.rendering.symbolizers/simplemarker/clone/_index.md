@@ -1,27 +1,27 @@
 ---
-title: SimpleMarker.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimpleMarker μέθοδος. Κλωνοποιεί αυτήν την παρουσία.
+title: "SimpleMarker.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος SimpleMarker. Κλωνοποιεί αυτήν την παρουσία."
 type: docs
 weight: 170
 url: /el/net/aspose.gis.rendering.symbolizers/simplemarker/clone/
 ---
 ## SimpleMarker.Clone method
 
-Κλωνοποιεί αυτήν την παρουσία.
+Κλωνοποιεί αυτό το αντικείμενο.
 
 ```csharp
 public SimpleMarker Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας κλώνος αυτής της περίπτωσης.
+Ένα κλώνο αυτής της παρουσίας.
 
 ### Δείτε επίσης
 
 * class [SimpleMarker](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

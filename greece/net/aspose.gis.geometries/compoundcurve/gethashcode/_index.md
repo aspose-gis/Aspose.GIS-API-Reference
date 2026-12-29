@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.GetHashCode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CompoundCurve μέθοδος. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού.
+title: "CompoundCurve.GetHashCode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CompoundCurve method. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού"
 type: docs
 weight: 160
 url: /el/net/aspose.gis.geometries/compoundcurve/gethashcode/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/compoundcurve/gethashcode/
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένας κωδικός κατακερματισμού για το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [CompoundCurve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../compoundcurve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

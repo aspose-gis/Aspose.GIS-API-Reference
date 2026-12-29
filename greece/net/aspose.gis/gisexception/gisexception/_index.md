@@ -1,14 +1,14 @@
 ---
-title: GisException.GisException
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GisException κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουGisException τάξη.
+title: "GisException.GisException"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής GisException. Αρχικοποιεί ένα νέο αντικείμενο της κλάσης GisException"
 type: docs
 weight: 10
 url: /el/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Αρχικοποιεί μια νέα παρουσία του[`GisException`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`GisException`](../).
 
 ```csharp
 public GisException()
@@ -17,14 +17,14 @@ public GisException()
 ### Δείτε επίσης
 
 * class [GisException](../)
-* χώρος ονομάτων [Aspose.Gis](../../gisexception/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Αρχικοποιεί μια νέα παρουσία του[`GisException`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`GisException`](../).
 
 ```csharp
 public GisException(string message)
@@ -37,14 +37,14 @@ public GisException(string message)
 ### Δείτε επίσης
 
 * class [GisException](../)
-* χώρος ονομάτων [Aspose.Gis](../../gisexception/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Αρχικοποιεί μια νέα παρουσία του[`GisException`](../) τάξη.
+Αρχικοποιεί ένα νέο αντικείμενο της κλάσης [`GisException`](../).
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -53,12 +53,12 @@ public GisException(string message, Exception inner)
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
 | message | String | Το μήνυμα που περιγράφει το σφάλμα. |
-| inner | Exception | Η εξαίρεση που είναι η αιτία της τρέχουσας εξαίρεσης. |
+| inner | Εξαίρεση | Η εξαίρεση που είναι η αιτία της τρέχουσας εξαίρεσης. |
 
 ### Δείτε επίσης
 
 * class [GisException](../)
-* χώρος ονομάτων [Aspose.Gis](../../gisexception/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SimplifySegmentsOptions.SimplifySegmentsOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SimplifySegmentsOptions κατασκευαστής. Δημιουργήστε μια παρουσία με πεδία init από προεπιλογή.
+title: "SimplifySegmentsOptions.SimplifySegmentsOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SimplifySegmentsOptions constructor. Δημιουργήστε μια παρουσία με προεπιλεγμένα αρχικά πεδία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geotools/simplifysegmentsoptions/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions() {#constructor}
 
-Δημιουργήστε μια παρουσία με πεδία init από προεπιλογή.
+Δημιουργήστε ένα αντικείμενο με προεπιλεγμένα αρχικά πεδία.
 
 ```csharp
 public SimplifySegmentsOptions()
@@ -17,14 +17,14 @@ public SimplifySegmentsOptions()
 ### Δείτε επίσης
 
 * class [SimplifySegmentsOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimplifySegmentsOptions(SimplifySegmentsOptions) {#constructor_1}
 
-Δημιουργία αντιγράφου του στιγμιότυπου[`SimplifySegmentsOptions`](../) .
+Δημιουργήστε αντίγραφο της παρουσίας [`SimplifySegmentsOptions`](../).
 
 ```csharp
 public SimplifySegmentsOptions(SimplifySegmentsOptions source)
@@ -32,12 +32,12 @@ public SimplifySegmentsOptions(SimplifySegmentsOptions source)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| source | SimplifySegmentsOptions | Το αντικείμενο πηγής. |
+| πηγή | SimplifySegmentsOptions | Το αντικείμενο πηγής. |
 
 ### Δείτε επίσης
 
 * class [SimplifySegmentsOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

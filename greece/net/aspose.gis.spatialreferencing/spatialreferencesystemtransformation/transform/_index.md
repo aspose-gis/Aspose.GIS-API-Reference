@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Transform
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystemTransformation μέθοδος. Μετασχηματίζει τη γεωμετρία από σύστημα χωρικής αναφοράς πηγής σε σύστημα χωρικής αναφοράς στόχου.
+title: "SpatialReferenceSystemTransformation.Transform"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystemTransformation μέθοδος. Μετατρέπει τη γεωμετρία από το πηγαίο σύστημα αναφοράς χώρου στο σύστημα αναφοράς χώρου-στόχο"
 type: docs
 weight: 40
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
 ---
 ## SpatialReferenceSystemTransformation.Transform method
 
-Μετασχηματίζει τη γεωμετρία από σύστημα χωρικής αναφοράς πηγής σε σύστημα χωρικής αναφοράς στόχου.
+Μετατρέπει τη γεωμετρία από το σύστημα αναφοράς χώρου προέλευσης στο σύστημα αναφοράς χώρου προορισμού.
 
 ```csharp
 public Geometry Transform(IGeometry geometry)
@@ -16,18 +16,18 @@ public Geometry Transform(IGeometry geometry)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Γεωμετρία για μεταμόρφωση. |
+| γεωμετρία | IGeometry | Γεωμετρία προς μετασχηματισμό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέα γεωμετρία στο σύστημα χωρικής αναφοράς στόχου.
+Νέα γεωμετρία στο σύστημα αναφοράς χώρου-στόχο.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Γεωμετρία είναι`null` . |
-| ArgumentException | Γεωμετρίες[`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) δεν είναι`null` και δεν ισοδυναμεί με [`Source`](../source/) |
+| ArgumentNullException | Η γεωμετρία είναι `null`. |
+| ArgumentException | Οι γεωμετρίες [`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) δεν είναι `null` και δεν είναι ισοδύναμες με [`Source`](../source/) |
 | [TransformationException](../../transformationexception/) | Ο μετασχηματισμός απέτυχε. |
 
 ### Δείτε επίσης
@@ -35,7 +35,7 @@ public Geometry Transform(IGeometry geometry)
 * class [Geometry](../../../aspose.gis.geometries/geometry/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SpatialReferenceSystemTransformation](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

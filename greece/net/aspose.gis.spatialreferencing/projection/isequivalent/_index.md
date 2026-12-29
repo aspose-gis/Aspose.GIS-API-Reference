@@ -1,14 +1,14 @@
 ---
-title: Projection.IsEquivalent
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Projection μέθοδος. Καθορίζει ότι δύο προβολές είναι ισοδύναμες. Ισοδύναμες προβολές χάρτη γεωγραφικό μήκος γεωγραφικό πλάτος με x y με τον ίδιο τρόπο.
+title: "Projection.IsEquivalent"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Projection. Καθορίζει αν δύο προβολές είναι ισοδύναμες. Οι ισοδύναμες προβολές χαρτογραφούν το γεωγραφικό μήκος και πλάτος σε x y με τον ίδιο τρόπο."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-Καθορίζει ότι δύο προβολές είναι ισοδύναμες. Ισοδύναμες προβολές χάρτη (γεωγραφικό μήκος, γεωγραφικό πλάτος) με (x, y) με τον ίδιο τρόπο.
+Καθορίζει αν δύο προβολές είναι ισοδύναμες. Οι ισοδύναμες προβολές αντιστοιχούν (γεωγραφικό μήκος, γεωγραφικό πλάτος) σε (x, y) με τον ίδιο τρόπο.
 
 ```csharp
 public bool IsEquivalent(Projection other)
@@ -16,16 +16,16 @@ public bool IsEquivalent(Projection other)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| other | Projection | Άλλη προβολή |
+| άλλο | Projection | Άλλη προβολή |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-`true` εάν οι προβολές είναι ισοδύναμες,`false` σε διαφορετική περίπτωση.
+`true` εάν οι προβολές είναι ισοδύναμες, `false` διαφορετικά.
 
 ### Δείτε επίσης
 
 * class [Projection](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../projection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

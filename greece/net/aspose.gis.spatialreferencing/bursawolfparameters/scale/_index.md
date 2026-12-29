@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Scale
-second_title: Αναφορά Aspose.GIS για .NET API
-description: BursaWolfParameters ιδιοκτησία. Κλίμακα σε μέρη ανά εκατομμύριο.
+title: "BursaWolfParameters.Scale"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα BursaWolfParameters. Scale σε μέρη ανά εκατομμύριο"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
@@ -17,7 +17,7 @@ public double Scale { get; }
 ### Δείτε επίσης
 
 * class [BursaWolfParameters](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

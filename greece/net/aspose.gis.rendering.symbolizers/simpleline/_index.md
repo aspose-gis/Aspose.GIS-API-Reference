@@ -1,14 +1,14 @@
 ---
-title: Class SimpleLine
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.SimpleLine τάξη. Απλός συμβολισμός γραμμής.
+title: "Κλάση SimpleLine"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.SimpleLine κλάση. Απλός συμβολιστής γραμμής"
 type: docs
-weight: 1950
+weight: 4400
 url: /el/net/aspose.gis.rendering.symbolizers/simpleline/
 ---
 ## SimpleLine class
 
-Απλός συμβολισμός γραμμής.
+Απλός συμβολιστής γραμμής.
 
 ```csharp
 public class SimpleLine : VectorSymbolizer
@@ -16,35 +16,35 @@ public class SimpleLine : VectorSymbolizer
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [SimpleLine](simpleline/#constructor)() | Δημιουργεί νέα παρουσία. |
-| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Αρχικοποιεί μια νέα παρουσία του`SimpleLine` τάξη. |
+| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `SimpleLine`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [CapStyle](../../aspose.gis.rendering.symbolizers/simpleline/capstyle/) { get; set; } | Καθορίζει πώς αποδίδονται οι γραμμές στα άκρα τους. |
 | [Color](../../aspose.gis.rendering.symbolizers/simpleline/color/) { get; set; } | Καθορίζει το χρώμα και τη διαφάνεια που δίνονται στη γραμμή. |
-| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Καθορίζει την απόσταση από την αρχή μιας γραμμής έως την αρχή ενός σχεδίου παύλας. |
-| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Καθορίζει έναν πίνακα αποστάσεων που καθορίζει τα μήκη των εναλλασσόμενων παύλων και των διαστημάτων σε διακεκομμένες γραμμές. |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Μια επιστροφή κλήσης που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολοποιητή πριν από την απόδοση μιας δυνατότητας. |
-| [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Καθορίζει τον τρόπο απόδοσης των γραμμών στη διασταύρωση των ευθύγραμμων τμημάτων. |
-| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Καθορίζει τη μετατόπιση από την αρχική γραμμή. Για θετική απόσταση η μετατόπιση θα είναι στην αριστερή πλευρά της γραμμής εισόδου (σε σχέση με την κατεύθυνση της γραμμής). Για μια αρνητική απόσταση θα είναι στη δεξιά πλευρά. |
-| [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Καθορίζει πώς πρέπει να σχεδιάζονται οι γραμμές συμβόλων. |
+| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του μοτίβου παύλας. |
+| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Καθορίζει έναν πίνακα αποστάσεων που ορίζει τα μήκη των εναλλασσόμενων παυλών και κενών σε γραμμές με παύλες. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Μία κλήση επιστροφής που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολιστή πριν από την απόδοση ενός χαρακτηριστικού. |
+| [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής. |
+| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Καθορίζει την απόσταση από την αρχική γραμμή. Για θετική απόσταση η μετατόπιση θα είναι στην αριστερή πλευρά της εισαγόμενης γραμμής (σε σχέση με την κατεύθυνση της γραμμής). Για αρνητική απόσταση θα είναι στη δεξιά πλευρά. |
+| [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Καθορίζει πώς πρέπει να σχεδιαστούν οι γραμμές συμβόλου. |
 | [Width](../../aspose.gis.rendering.symbolizers/simpleline/width/) { get; set; } | Καθορίζει το πλάτος της γραμμής. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simpleline/clone/)() | Κλωνοποιεί αυτήν την παρουσία. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simpleline/clone/)() | Κλωνοποιεί αυτό το αντικείμενο. |
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

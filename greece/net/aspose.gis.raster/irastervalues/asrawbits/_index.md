@@ -1,27 +1,27 @@
 ---
-title: IRasterValues.AsRawBits
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IRasterValues μέθοδος. Λάβετε ακατέργαστα bits όλων των τιμών των ζωνών.
+title: "IRasterValues.AsRawBits"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος IRasterValues. Λαμβάνει τα ακατέργαστα bits όλων των τιμών ζωνών"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.raster/irastervalues/asrawbits/
 ---
 ## IRasterValues.AsRawBits method
 
-Λάβετε ακατέργαστα bits όλων των τιμών των ζωνών.
+Αποκτήστε τα ακατέργαστα bits όλων των τιμών ζωνών.
 
 ```csharp
 public BitArray AsRawBits()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τα ακατέργαστα κομμάτια.
+Τα ακατέργαστα bits.
 
 ### Δείτε επίσης
 
 * interface [IRasterValues](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../irastervalues/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

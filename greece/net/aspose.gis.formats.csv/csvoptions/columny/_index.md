@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnY
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CsvOptions ιδιοκτησία. Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένων Y. Η προεπιλογή είναιnull .
+title: "CsvOptions.ColumnY"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα CsvOptions. Λαμβάνει ή ορίζει το όνομα της στήλης που περιέχει την τιμή του συντεταγμένου Y. Η προεπιλογή είναι null."
 type: docs
 weight: 50
 url: /el/net/aspose.gis.formats.csv/csvoptions/columny/
 ---
 ## CsvOptions.ColumnY property
 
-Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή συντεταγμένων Y. Η προεπιλογή είναι`null` .
+Λαμβάνει ή ορίζει ένα όνομα στήλης που περιέχει την τιμή της συντεταγμένης Y. Η προεπιλογή είναι `null`.
 
 ```csharp
 public string ColumnY { get; set; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Εάν η τιμή της στήλης είναι`null` ή`empty string` δεν θα δημιουργηθεί μια σημειακή γεωμετρία.
+Εάν η τιμή της στήλης είναι `null` ή `empty string` δεν θα δημιουργηθεί γεωμετρία Point.
 
 ### Δείτε επίσης
 
 * class [CsvOptions](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

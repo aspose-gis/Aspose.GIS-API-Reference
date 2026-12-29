@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Join
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer μέθοδος. Ενώνει ένα επίπεδο στο τρέχον επίπεδο.
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος VectorLayer. Ενώνει ένα στρώμα με το τρέχον στρώμα"
 type: docs
-weight: 140
+weight: 150
 url: /el/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Ενώνει ένα επίπεδο στο τρέχον επίπεδο.
+Συνδέει ένα στρώμα με το τρέχον στρώμα.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
@@ -16,24 +16,24 @@ public VectorLayer Join(VectorLayer layer, JoinOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| layer | VectorLayer | Ένα στρώμα για σύνδεση. |
-| options | JoinOptions | Ενώστε τις παραμέτρους. |
+| στρώση | VectorLayer | Ένα στρώμα προς ένωση. |
+| επιλογές | JoinOptions | Παράμετροι ένωσης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα νέο στρώμα ως αποτέλεσμα της ένωσης δύο στρώσεων.
+Ένα νέο στρώμα ως αποτέλεσμα της ένωσης δύο στρωμάτων.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι μηδενικό. |
+| ArgumentNullException | Το όρισμα είναι null. |
 
 ### Δείτε επίσης
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

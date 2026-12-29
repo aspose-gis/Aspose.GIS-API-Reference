@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.IsSphere
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Ellipsoid ιδιοκτησία. Ανιχνεύει αν αυτό το ελλειψοειδές είναι σφαίρα.
+title: "Ellipsoid.IsSphere"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ellipsoid ιδιότητα. Ανιχνεύει αν αυτό το ellipsoid είναι σφαίρα"
 type: docs
 weight: 70
 url: /el/net/aspose.gis.spatialreferencing/ellipsoid/issphere/
 ---
 ## Ellipsoid.IsSphere property
 
-Ανιχνεύει αν αυτό το ελλειψοειδές είναι σφαίρα.
+Εντοπίζει εάν αυτό το έλλειψο είναι σφαίρα.
 
 ```csharp
 public bool IsSphere { get; }
@@ -17,7 +17,7 @@ public bool IsSphere { get; }
 ### Δείτε επίσης
 
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabDriver.CanCreateDatasets
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MapInfoTabDriver ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να δημιουργήσει σύνολα δεδομένων.
+title: "MapInfoTabDriver.CanCreateDatasets"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα MapInfoTabDriver. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να δημιουργήσει σύνολα δεδομένων"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/cancreatedatasets/
 ---
 ## MapInfoTabDriver.CanCreateDatasets property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το πρόγραμμα οδήγησης μπορεί να δημιουργήσει σύνολα δεδομένων.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτός ο οδηγός μπορεί να δημιουργήσει σύνολα δεδομένων.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` , εάν αυτό το πρόγραμμα οδήγησης μπορεί να δημιουργήσει σύνολα δεδομένων. σε διαφορετική περίπτωση,`false` .
+`true`, εάν αυτός ο οδηγός μπορεί να δημιουργήσει σύνολα δεδομένων· διαφορετικά, `false`.
 
 ### Δείτε επίσης
 
 * class [MapInfoTabDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

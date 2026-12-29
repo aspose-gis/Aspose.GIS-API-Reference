@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VerticalSpatialReferenceSystem ιδιοκτησία. ΡίψειςInvalidOperationException  αφού το Vertical SRS δεν έχει γεωγραφικό δεδομένο.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα VerticalSpatialReferenceSystem. Ρίχνει InvalidOperationException επειδή το Vertical SRS δεν έχει γεωγραφικό datum"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-ΡίψειςInvalidOperationException , αφού το Vertical SRS δεν έχει γεωγραφικό δεδομένο.
+Ρίχνει InvalidOperationException, επειδή το Κάθετο SRS δεν έχει γεωγραφικό datum.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

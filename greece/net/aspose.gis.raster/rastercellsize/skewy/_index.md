@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.SkewY
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterCellSize ιδιοκτησία. Λαμβάνει ή ορίζει το yσυστατικό του πλάτους pixel yskew.
+title: "RasterCellSize.SkewY"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα RasterCellSize. Λαμβάνει ή ορίζει το ycomponent του πλάτους pixel yskew"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.raster/rastercellsize/skewy/
 ---
 ## RasterCellSize.SkewY property
 
-Λαμβάνει ή ορίζει το y-συστατικό του πλάτους pixel (y-skew).
+Λαμβάνει ή ορίζει το y-συστατικό του πλάτους pixel (y-κλίση).
 
 ```csharp
 public double SkewY { get; set; }
@@ -17,7 +17,7 @@ public double SkewY { get; set; }
 ### Δείτε επίσης
 
 * class [RasterCellSize](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rastercellsize/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

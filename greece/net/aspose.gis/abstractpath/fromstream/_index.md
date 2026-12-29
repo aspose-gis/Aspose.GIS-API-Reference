@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.FromStream
-second_title: Αναφορά Aspose.GIS για .NET API
-description: AbstractPath μέθοδος. Δημιουργεί έναAbstractPath από έναStream .
+title: "AbstractPath.FromStream"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος AbstractPath. Δημιουργεί ένα AbstractPath από ένα Stream"
 type: docs
 weight: 20
 url: /el/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-Δημιουργεί ένα[`AbstractPath`](../) από έναStream .
+Δημιουργεί ένα [`AbstractPath`](../) από ένα Stream.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
@@ -16,20 +16,20 @@ public static AbstractPath FromStream(Stream stream)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| stream | Stream | Μια ροή για τη δημιουργία ενός[`AbstractPath`](../) από.`Aspose.GIS` δεν απορρίπτει το ρεύμα. |
+| stream | Stream | Ένα stream για τη δημιουργία ενός [`AbstractPath`](../). `Aspose.GIS` δεν απελευθερώνει το stream. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα στιγμιότυπο του[`AbstractPath`](../) με τα καθορισμέναStream ως το περιεχόμενό του.
+Μια παρουσία του [`AbstractPath`](../) με το καθορισμένο Stream ως περιεχόμενό του.
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος είναι χρήσιμη για τη μετάδοση μιας ροής δεδομένων σε μορφή ενός αρχείου (όπως GeoJSON ή KML) σε μεθόδους που αναμένουν[`AbstractPath`](../) .
+Αυτή η μέθοδος είναι χρήσιμη για τη μεταφορά ενός stream δεδομένων σε μορφή ενός αρχείου (όπως GeoJSON ή KML) σε μεθόδους που αναμένουν ένα [`AbstractPath`](../).
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../)
-* χώρος ονομάτων [Aspose.Gis](../../abstractpath/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeoGenerator μέθοδος. Δημιουργεί μια σειρά σημείων που ανήκουν στην καθορισμένη περιοχή.
+title: "GeoGenerator.ProducePoints"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος GeoGenerator. Δημιουργεί έναν πίνακα σημείων που ανήκουν στην καθορισμένη περιοχή"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.geotools/geogenerator/producepoints/
 ---
 ## GeoGenerator.ProducePoints method
 
-Δημιουργεί μια σειρά σημείων που ανήκουν στην καθορισμένη περιοχή.
+Δημιουργεί έναν πίνακα σημείων που ανήκουν στην καθορισμένη περιοχή.
 
 ```csharp
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
@@ -16,19 +16,19 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| rect | Extent | Καθορισμένη περιοχή (βλ[`Εκταση`](../../../aspose.gis/extent/)). |
-| options | PointGeneratorOptions | Επιλογές δημιουργίας σημείων (βλ[`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
+| rect | Extent | Καθορισμένη περιοχή (δείτε [`Extent`](../../../aspose.gis/extent/)). |
+| options | PointGeneratorOptions | Επιλογές δημιουργίας σημείων (δείτε [`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Πίνακας σημείων (βλ. απαρίθμηση του[`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
+Πίνακας σημείων (δείτε την απαρίθμηση του [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | Ο αριθμός των πόντων πρέπει να είναι μεγαλύτερος από έναν. |
-| NullReferenceException | Η έκταση πρέπει να έχει τιμή (όχι NULL). |
+| ArgumentOutOfRangeException | Ο αριθμός των σημείων πρέπει να είναι μεγαλύτερος από ένα. |
+| NullReferenceException | Το εύρος πρέπει να έχει τιμή (να μην είναι NULL). |
 
 ### Δείτε επίσης
 
@@ -36,7 +36,7 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../geogenerator/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

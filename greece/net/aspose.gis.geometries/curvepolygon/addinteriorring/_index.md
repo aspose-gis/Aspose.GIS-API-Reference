@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: Αναφορά Aspose.GIS για .NET API
-description: CurvePolygon μέθοδος. Προσθέτει έναν εσωτερικό δακτύλιο.
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "CurvePolygon μέθοδος. Προσθέτει ένα εσωτερικό δακτύλιο"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -16,20 +16,20 @@ public void AddInteriorRing(ICurve ring)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| ring | ICurve | Το δαχτυλίδι για προσθήκη. |
+| δακτύλιο | ICurve | Ο δακτύλιος προς προσθήκη. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το επιχείρημα είναι`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτής της γεωμετρίας και[`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος είναι και τα δύο not `null` και δεν είναι ίσα μεταξύ τους. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) αυτού του γεωμετρικού αντικειμένου και [`SpatialReferenceSystem`](../spatialreferencesystem/) του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curvepolygon/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Measurement.Pixels
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Measurement μέθοδος. Επιστρέφει μια νέα παρουσία τουΜέτρηση που αντιπροσωπεύει το μήκος σε pixel.
+title: "Measurement.Pixels"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Measurement. Επιστρέφει μια νέα παρουσία του Measurement που αντιπροσωπεύει το μήκος σε pixel."
 type: docs
 weight: 70
 url: /el/net/aspose.gis.rendering/measurement/pixels/
 ---
 ## Measurement.Pixels method
 
-Επιστρέφει μια νέα παρουσία του`Μέτρηση` που αντιπροσωπεύει το μήκος σε pixel.
+Επιστρέφει ένα νέο αντικείμενο του `Measurement` που αντιπροσωπεύει το μήκος σε εικονοστοιχεία.
 
 ```csharp
 public static Measurement Pixels(double value)
@@ -16,16 +16,16 @@ public static Measurement Pixels(double value)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| value | Double | Αριθμός εικονοστοιχείων. |
+| τιμή | Double | Αριθμός pixel. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Νέο παράδειγμα του`Μέτρηση` τάξη.
+Νέα παρουσία της κλάσης `Measurement`.
 
 ### Δείτε επίσης
 
 * struct [Measurement](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../measurement/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

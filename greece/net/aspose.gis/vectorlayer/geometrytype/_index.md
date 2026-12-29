@@ -1,34 +1,34 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorLayer ιδιοκτησία. Παίρνει τον τύπο της γεωμετρίας για το στρώμα.
+title: "VectorLayer.GeometryType"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα VectorLayer. Λαμβάνει τον τύπο της γεωμετρίας για το επίπεδο"
 type: docs
 weight: 60
 url: /el/net/aspose.gis/vectorlayer/geometrytype/
 ---
 ## VectorLayer.GeometryType property
 
-Παίρνει τον τύπο της γεωμετρίας για το στρώμα.
+Αποκτά τον τύπο της γεωμετρίας για το στρώμα.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
 Ο τύπος της γεωμετρίας.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| InvalidOperationException | πετιέται εάν ανοιχτεί το επίπεδο μόνο για εγγραφή. |
+| InvalidOperationException | Εκτοξεύεται εάν το στρώμα ανοίξει μόνο για εγγραφή. |
 
 ### Δείτε επίσης
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* χώρος ονομάτων [Aspose.Gis](../../vectorlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

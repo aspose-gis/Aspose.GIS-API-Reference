@@ -1,14 +1,14 @@
 ---
-title: Class FeatureAttributeCollection
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.FeatureAttributeCollection τάξη. ΑFeatureAttributeCollection ορίζει ποιες ιδιότητες είναι διαθέσιμες για το αFeature .
+title: "Κλάση FeatureAttributeCollection"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.FeatureAttributeCollection κλάση. Ένα FeatureAttributeCollection ορίζει ποια χαρακτηριστικά είναι διαθέσιμα για ένα Feature"
 type: docs
-weight: 150
+weight: 1640
 url: /el/net/aspose.gis/featureattributecollection/
 ---
 ## FeatureAttributeCollection class
 
-Α`FeatureAttributeCollection` ορίζει ποιες ιδιότητες είναι διαθέσιμες για το α[`Feature`](../feature/) .
+Ένα `FeatureAttributeCollection` ορίζει ποια χαρακτηριστικά είναι διαθέσιμα για ένα [`Feature`](../feature/).
 
 ```csharp
 public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
@@ -16,29 +16,29 @@ public sealed class FeatureAttributeCollection : IEnumerable<FeatureAttribute>
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | Παίρνει τον αριθμό των χαρακτηριστικών στο a[`Feature`](../feature/) . |
+| [Count](../../aspose.gis/featureattributecollection/count/) { get; } | Λαμβάνει τον αριθμό των χαρακτηριστικών σε ένα [`Feature`](../feature/). |
 | [IsLocked](../../aspose.gis/featureattributecollection/islocked/) { get; } | Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η συλλογή χαρακτηριστικών είναι κλειδωμένη. |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | Λαμβάνει ή ορίζει το[`FeatureAttribute`](../featureattribute/) στον καθορισμένο δείκτη. |
-| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | Λαμβάνει ή ορίζει το[`FeatureAttribute`](../featureattribute/) με καθορισμένο όνομα. |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; set; } | Λαμβάνει ή ορίζει το [`FeatureAttribute`](../featureattribute/) στο καθορισμένο δείκτη. |
+| [Item](../../aspose.gis/featureattributecollection/item/) { get; } | Λαμβάνει ή ορίζει το [`FeatureAttribute`](../featureattribute/) με συγκεκριμένο όνομα. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Add](../../aspose.gis/featureattributecollection/add/)(FeatureAttribute) | Προσθέτει ένα χαρακτηριστικό στη συλλογή. |
-| [Contains](../../aspose.gis/featureattributecollection/contains/)(string) | Καθορίζει εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το καθορισμένο όνομα. |
-| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή. |
-| [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | Αναζητά το χαρακτηριστικό και επιστρέφει το μηδενικό του ευρετήριο. |
-| [Lock](../../aspose.gis/featureattributecollection/lock/)() | Κλειδώνει αυτήν τη συλλογή χαρακτηριστικών για να αποτρέψει περαιτέρω τροποποιήσεις. |
+| [Contains](../../aspose.gis/featureattributecollection/contains/)(string) | Καθορίζει εάν η συλλογή χαρακτηριστικών περιέχει ένα χαρακτηριστικό με το συγκεκριμένο όνομα. |
+| [GetEnumerator](../../aspose.gis/featureattributecollection/getenumerator/)() | Επιστρέφει έναν επαναλήπτη που διασχίζει τη συλλογή. |
+| [IndexOf](../../aspose.gis/featureattributecollection/indexof/)(string) | Αναζητά το χαρακτηριστικό και επιστρέφει τον μηδενικό δείκτη του. |
+| [Lock](../../aspose.gis/featureattributecollection/lock/)() | Κλειδώνει αυτή τη συλλογή χαρακτηριστικών για να αποτρέψει περαιτέρω τροποποιήσεις. |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove)(int) | Αφαιρεί το χαρακτηριστικό από τη συλλογή. |
 | [Remove](../../aspose.gis/featureattributecollection/remove/#remove_1)(string) | Αφαιρεί το χαρακτηριστικό από τη συλλογή. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../featureattribute/)
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

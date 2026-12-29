@@ -1,14 +1,14 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Metered μέθοδος. Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί
+title: "Metered.SetMeteredKey"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Metered μέθοδος. Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί
+Ορίζει το δημόσιο και ιδιωτικό κλειδί με μέτρηση
 
 ```csharp
 public static void SetMeteredKey(string publicKey, string privateKey)
@@ -22,7 +22,7 @@ public static void SetMeteredKey(string publicKey, string privateKey)
 ### Δείτε επίσης
 
 * class [Metered](../)
-* χώρος ονομάτων [Aspose.Gis](../../metered/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

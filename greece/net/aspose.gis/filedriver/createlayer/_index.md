@@ -1,14 +1,14 @@
 ---
-title: FileDriver.CreateLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileDriver μέθοδος. Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+title: "FileDriver.CreateLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileDriver. Δημιουργεί το επίπεδο και το ανοίγει για προσθήκη"
 type: docs
 weight: 60
 url: /el/net/aspose.gis/filedriver/createlayer/
 ---
 ## CreateLayer(string) {#createlayer_4}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(string path)
@@ -16,33 +16,33 @@ public VectorLayer CreateLayer(string path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (βλ[`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (δείτε [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath) {#createlayer}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path)
@@ -50,34 +50,34 @@ public VectorLayer CreateLayer(AbstractPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (βλ[`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (δείτε [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions) {#createlayer_5}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(string path, DriverOptions options)
@@ -85,36 +85,36 @@ public VectorLayer CreateLayer(string path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (βλ[`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (δείτε [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions) {#createlayer_1}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
@@ -122,22 +122,22 @@ public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (βλ[`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (δείτε [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### Δείτε επίσης
 
@@ -145,14 +145,14 @@ public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_7}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(string path, SpatialReferenceSystem spatialReferenceSystem)
@@ -160,35 +160,35 @@ public VectorLayer CreateLayer(string path, SpatialReferenceSystem spatialRefere
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. Χρήση[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε εάν υποστηρίζεται σύστημα χωρικής αναφοράς. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. Χρησιμοποιήστε [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε αν το σύστημα αναφοράς χώρου υποστηρίζεται. |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, SpatialReferenceSystem) {#createlayer_3}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatialReferenceSystem)
@@ -196,21 +196,21 @@ public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatial
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. Χρήση[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε εάν υποστηρίζεται σύστημα χωρικής αναφοράς. |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. Χρησιμοποιήστε [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε αν το σύστημα αναφοράς χώρου υποστηρίζεται. |
 
 ### Δείτε επίσης
 
@@ -218,14 +218,14 @@ public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatial
 * class [AbstractPath](../../abstractpath/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_6}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public VectorLayer CreateLayer(string path, DriverOptions options, 
@@ -234,24 +234,24 @@ public VectorLayer CreateLayer(string path, DriverOptions options,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | String | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. Χρήση[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε εάν υποστηρίζεται σύστημα χωρικής αναφοράς. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (βλ[`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. Χρησιμοποιήστε [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε αν το σύστημα αναφοράς χώρου υποστηρίζεται. |
+| NotSupportedException | Ο οδηγός δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (δείτε [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### Δείτε επίσης
 
@@ -259,14 +259,14 @@ public VectorLayer CreateLayer(string path, DriverOptions options,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Δημιουργεί το επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί το στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -275,24 +275,24 @@ public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../vectorlayer/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή της δυνατότητας στο αρχείο. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| [GisException](../../gisexception/) | Σφάλμα κατά την εγγραφή του χαρακτηριστικού στο αρχείο. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το σύστημα χωρικής αναφοράς δεν υποστηρίζεται από το πρόγραμμα οδήγησης. Χρήση[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε εάν υποστηρίζεται σύστημα χωρικής αναφοράς. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (βλ[`CanCreateLayers`](../cancreatelayers/)). |
+| NotSupportedException | Το σύστημα αναφοράς χώρου δεν υποστηρίζεται από τον οδηγό. Χρησιμοποιήστε [`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) για να ελέγξετε αν το σύστημα αναφοράς χώρου υποστηρίζεται. |
+| NotSupportedException | Ο οδηγός δεν μπορεί να δημιουργήσει διανυσματικά επίπεδα (δείτε [`CanCreateLayers`](../cancreatelayers/)). |
 
 ### Δείτε επίσης
 
@@ -301,7 +301,7 @@ public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

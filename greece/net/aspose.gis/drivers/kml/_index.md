@@ -1,14 +1,14 @@
 ---
-title: Drivers.Kml
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Drivers ιδιοκτησία. Ένα πρόγραμμα οδήγησης για τη μορφή KML.
+title: "Drivers.Kml"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Drivers. Ένας οδηγός για τη μορφή KML"
 type: docs
-weight: 110
+weight: 150
 url: /el/net/aspose.gis/drivers/kml/
 ---
 ## Drivers.Kml property
 
-Ένα πρόγραμμα οδήγησης για τη μορφή KML.
+Ένας οδηγός για τη μορφή KML.
 
 ```csharp
 public static KmlDriver Kml { get; }
@@ -18,7 +18,7 @@ public static KmlDriver Kml { get; }
 
 * class [KmlDriver](../../../aspose.gis.formats.kml/kmldriver/)
 * class [Drivers](../)
-* χώρος ονομάτων [Aspose.Gis](../../drivers/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

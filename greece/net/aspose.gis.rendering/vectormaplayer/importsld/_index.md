@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.ImportSld
-second_title: Αναφορά Aspose.GIS για .NET API
-description: VectorMapLayer μέθοδος. Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στην καθορισμένη διαδρομή.
+title: "VectorMapLayer.ImportSld"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "VectorMapLayer method. Εισάγει το στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στην καθορισμένη διαδρομή"
 type: docs
 weight: 60
 url: /el/net/aspose.gis.rendering/vectormaplayer/importsld/
 ---
 ## ImportSld(string, SldImportOptions) {#importsld_1}
 
-Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στην καθορισμένη διαδρομή.
+Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στη συγκεκριμένη διαδρομή.
 
 ```csharp
 public void ImportSld(string path, SldImportOptions options = null)
@@ -16,33 +16,33 @@ public void ImportSld(string path, SldImportOptions options = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το αρχείο Styled Layer Descriptor. |
-| options | SldImportOptions | Επιλογές εισαγωγής. |
+| διαδρομή | String | Διαδρομή προς το αρχείο Styled Layer Descriptor. |
+| επιλογές | SldImportOptions | Επιλογές εισαγωγής. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| XmlException | Παρουσιάστηκε σφάλμα κατά την ανάλυση της XML. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| XmlException | Παρουσιάστηκε σφάλμα κατά την ανάλυση του XML. |
 | FormatException | Δεν βρέθηκε στυλ SLD στο XML. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος αντικαθιστά την τιμή του[`Symbolizer`](../symbolizer/) ιδιοκτησία.
+Αυτή η μέθοδος αντικαθιστά την τιμή της ιδιότητας [`Symbolizer`](../symbolizer/).
 
 ### Δείτε επίσης
 
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../vectormaplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ImportSld(AbstractPath, SldImportOptions) {#importsld}
 
-Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στην καθορισμένη διαδρομή.
+Εισάγει στυλ από το αρχείο Styled Layer Descriptor που βρίσκεται στη συγκεκριμένη διαδρομή.
 
 ```csharp
 public void ImportSld(AbstractPath path, SldImportOptions options = null)
@@ -50,27 +50,27 @@ public void ImportSld(AbstractPath path, SldImportOptions options = null)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο Styled Layer Descriptor. |
-| options | SldImportOptions | Επιλογές εισαγωγής. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο Styled Layer Descriptor. |
+| επιλογές | SldImportOptions | Επιλογές εισαγωγής. |
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| XmlException | Παρουσιάστηκε σφάλμα κατά την ανάλυση της XML. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| XmlException | Παρουσιάστηκε σφάλμα κατά την ανάλυση του XML. |
 | FormatException | Δεν βρέθηκε στυλ SLD στο XML. |
 
-### Παρατηρήσεις
+## Σχόλια
 
-Αυτή η μέθοδος αντικαθιστά την τιμή του[`Symbolizer`](../symbolizer/) ιδιοκτησία.
+Αυτή η μέθοδος αντικαθιστά την τιμή της ιδιότητας [`Symbolizer`](../symbolizer/).
 
 ### Δείτε επίσης
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [SldImportOptions](../../../aspose.gis.rendering.sld/sldimportoptions/)
 * class [VectorMapLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../vectormaplayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

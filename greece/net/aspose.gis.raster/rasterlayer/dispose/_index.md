@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Dispose
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterLayer μέθοδος. Απελευθερώνει τους πόρους που χρησιμοποιούνται από τοRasterLayer .
+title: "RasterLayer.Dispose"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος RasterLayer. Απελευθερώνει τους πόρους που χρησιμοποιεί το RasterLayer"
 type: docs
 weight: 120
 url: /el/net/aspose.gis.raster/rasterlayer/dispose/
 ---
 ## RasterLayer.Dispose method
 
-Απελευθερώνει τους πόρους που χρησιμοποιούνται από το[`RasterLayer`](../) .
+Απελευθερώνει τους πόρους που χρησιμοποιεί το [`RasterLayer`](../).
 
 ```csharp
 public void Dispose()
@@ -17,7 +17,7 @@ public void Dispose()
 ### Δείτε επίσης
 
 * class [RasterLayer](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rasterlayer/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class MapLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.MapLayer τάξη. ΕΝΑMapLayer είναι μια βασική κλάση για στρώματα μέσα στοMap.
+title: "Κλάση MapLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.MapLayer κλάση. Ένα MapLayer είναι μια βασική κλάση για επίπεδα μέσα στο Map"
 type: docs
-weight: 1730
+weight: 4180
 url: /el/net/aspose.gis.rendering/maplayer/
 ---
 ## MapLayer class
 
-ΕΝΑ`MapLayer` είναι μια βασική κλάση για στρώματα μέσα στο[`Map`](../map/).
+Ένα `MapLayer` είναι μια βασική κλάση για επίπεδα μέσα στο [`Map`](../map/).
 
 ```csharp
 public abstract class MapLayer : IDisposable
@@ -16,19 +16,19 @@ public abstract class MapLayer : IDisposable
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Αδιαφάνεια του στρώματος. |
+| [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Αδιαφάνεια του επιπέδου. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Διαθέτει πόρους. |
+| abstract [Dispose](../../aspose.gis.rendering/maplayer/dispose/)() | Αποδεσμεύει πόρους. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

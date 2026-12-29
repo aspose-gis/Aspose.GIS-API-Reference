@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Metered τάξη. Παρέχει μεθόδους για τον ορισμό μετρημένου κλειδιού.
+title: "Κλάση Metered"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Metered κλάση. Παρέχει μεθόδους για ορισμό κλειδιού με μέτρηση"
 type: docs
-weight: 1280
+weight: 3420
 url: /el/net/aspose.gis/metered/
 ---
 ## Metered class
 
-Παρέχει μεθόδους για τον ορισμό μετρημένου κλειδιού.
+Παρέχει μεθόδους για τον ορισμό κλειδιού μέτρησης.
 
 ```csharp
 public class Metered
@@ -16,16 +16,16 @@ public class Metered
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Λαμβάνει πίστωση κατανάλωσης |
 | static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Λαμβάνει μέγεθος αρχείου κατανάλωσης |
-| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Καταργεί την προηγούμενη άδεια εγκατάστασης |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Ορίζει το μετρημένο δημόσιο και ιδιωτικό κλειδί |
+| static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Αφαιρεί την προηγουμένως ρυθμισμένη άδεια |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Ορίζει το δημόσιο και ιδιωτικό κλειδί με μέτρηση |
 
-### Παραδείγματα
+## Παραδείγματα
 
-Σε αυτό το παράδειγμα, θα γίνει μια προσπάθεια να οριστεί το μετρημένο δημόσιο και ιδιωτικό κλειδί
+Σε αυτό το παράδειγμα, θα γίνει προσπάθεια να οριστεί το δημόσιο και ιδιωτικό κλειδί με μέτρηση
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
+το αρχείο component jar:
+
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis](../../aspose.gis/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

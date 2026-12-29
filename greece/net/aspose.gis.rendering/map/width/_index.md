@@ -1,7 +1,7 @@
 ---
-title: Map.Width
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Map ιδιοκτησία. Οπτικό πλάτος του χάρτη.
+title: "Map.Width"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Map. Οπτικό πλάτος του χάρτη"
 type: docs
 weight: 100
 url: /el/net/aspose.gis.rendering/map/width/
@@ -16,16 +16,16 @@ public Measurement Width { get; set; }
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) της αξίας είναιMapUnits ήMetersOnEarth . |
-| ArgumentOutOfRangeException | Η τιμή είναι αρνητική ή μηδενική. |
+| ArgumentException | [`Unit`](../../measurement/unit/) της τιμής είναι MapUnits ή MetersOnEarth. |
+| ArgumentOutOfRangeException | Η τιμή είναι αρνητική ή μηδέν. |
 
 ### Δείτε επίσης
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering](../../map/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

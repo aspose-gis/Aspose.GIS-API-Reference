@@ -1,14 +1,14 @@
 ---
-title: MultiLineString.MultiLineString
-second_title: Αναφορά Aspose.GIS για .NET API
-description: MultiLineString κατασκευαστής. Αρχικοποιεί μια νέα παρουσία τουMultiLineString τάξη.
+title: "MultiLineString.MultiLineString"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής MultiLineString. Αρχικοποιεί μια νέα παρουσία της κλάσης MultiLineString"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.geometries/multilinestring/multilinestring/
 ---
 ## MultiLineString constructor
 
-Αρχικοποιεί μια νέα παρουσία του[`MultiLineString`](../) τάξη.
+Αρχικοποιεί μια νέα παρουσία της κλάσης [`MultiLineString`](../).
 
 ```csharp
 public MultiLineString()
@@ -17,7 +17,7 @@ public MultiLineString()
 ### Δείτε επίσης
 
 * class [MultiLineString](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../multilinestring/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

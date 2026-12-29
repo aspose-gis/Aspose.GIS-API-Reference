@@ -1,14 +1,14 @@
 ---
-title: Dataset.GetLayerName
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Λαμβάνει το όνομα του επιπέδου στο καθορισμένο ευρετήριο.
+title: "Dataset.GetLayerName"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Dataset method. Λαμβάνει το όνομα του στρώματος στο καθορισμένο δείκτη"
 type: docs
-weight: 100
+weight: 110
 url: /el/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
 
-Λαμβάνει το όνομα του επιπέδου στο καθορισμένο ευρετήριο.
+Λαμβάνει το όνομα του στρώματος στον καθορισμένο δείκτη.
 
 ```csharp
 public abstract string GetLayerName(int index)
@@ -16,22 +16,22 @@ public abstract string GetLayerName(int index)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| index | Int32 | Ευρετήριο του στρώματος. |
+| δείκτης | Int32 | Δείκτης του στρώματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Όνομα του στρώματος.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | ArgumentOutOfRangeException | Ο δείκτης είναι εκτός εύρους. |
 
 ### Δείτε επίσης
 
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

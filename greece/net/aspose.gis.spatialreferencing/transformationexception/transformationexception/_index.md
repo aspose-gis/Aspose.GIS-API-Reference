@@ -1,14 +1,14 @@
 ---
-title: TransformationException.TransformationException
-second_title: Αναφορά Aspose.GIS για .NET API
-description: TransformationException κατασκευαστής. Δημιουργία νέας παρουσίας.
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "TransformationException κατασκευαστής. Δημιουργήστε νέα παρουσία"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
 ---
 ## TransformationException() {#constructor}
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public TransformationException()
@@ -17,14 +17,14 @@ public TransformationException()
 ### Δείτε επίσης
 
 * class [TransformationException](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string) {#constructor_1}
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public TransformationException(string message)
@@ -32,19 +32,19 @@ public TransformationException(string message)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| message | String | Μήνυμα λάθους. |
+| message | String | Μήνυμα σφάλματος. |
 
 ### Δείτε επίσης
 
 * class [TransformationException](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string, Exception) {#constructor_2}
 
-Δημιουργία νέας παρουσίας.
+Δημιουργήστε νέα παρουσία.
 
 ```csharp
 public TransformationException(string message, Exception inner)
@@ -52,13 +52,13 @@ public TransformationException(string message, Exception inner)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| message | String | Μήνυμα λάθους. |
-| inner | Exception | Εσωτερική εξαίρεση |
+| message | String | Μήνυμα σφάλματος. |
+| inner | Εξαίρεση | Εσωτερική εξαίρεση |
 
 ### Δείτε επίσης
 
 * class [TransformationException](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GetAxis
-second_title: Αναφορά Aspose.GIS για .NET API
-description: SpatialReferenceSystem μέθοδος. ΠάρτεAxis που περιγράφει διάσταση.
+title: "SpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "SpatialReferenceSystem μέθοδος. Λάβετε άξονα που περιγράφει τη διάσταση"
 type: docs
 weight: 200
 url: /el/net/aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/
 ---
 ## SpatialReferenceSystem.GetAxis method
 
-Πάρτε[`Axis`](../../axis/) που περιγράφει διάσταση.
+Λάβετε [`Axis`](../../axis/) που περιγράφει τη διάσταση.
 
 ```csharp
 public abstract Axis GetAxis(int dimension)
@@ -18,21 +18,21 @@ public abstract Axis GetAxis(int dimension)
 | --- | --- | --- |
 | dimension | Int32 | Αριθμός διάστασης. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Άξονας που περιγράφει τη διάσταση.
+Axis που περιγράφει τη διάσταση.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* είναι μικρότερο από 0 ή μεγαλύτερο ή ίσο με[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* είναι μικρότερο από 0 ή μεγαλύτερο ή ίσο με το [`DimensionsCount`](../dimensionscount/) |
 
 ### Δείτε επίσης
 
 * class [Axis](../../axis/)
 * class [SpatialReferenceSystem](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

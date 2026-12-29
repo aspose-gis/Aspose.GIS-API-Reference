@@ -1,14 +1,14 @@
 ---
-title: DriverOptions.XYPrecisionModel
-second_title: Αναφορά Aspose.GIS για .NET API
-description: DriverOptions ιδιοκτησία. ΑPrecisionModel που θα εφαρμοστεί στις συντεταγμένες X και Y όταν προστεθούν γεωμετρίες στοVectorLayer ή όταν διαβάζονται από τοVectorLayer . Η προεπιλεγμένη τιμή είναιExact .
+title: "DriverOptions.XYPrecisionModel"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα DriverOptions. Ένα PrecisionModel που θα εφαρμοστεί στις συντεταγμένες X και Y όταν οι γεωμετρίες προστίθενται στο VectorLayer ή όταν διαβάζονται από το VectorLayer. Η προεπιλεγμένη τιμή είναι Exact."
 type: docs
 weight: 110
 url: /el/net/aspose.gis/driveroptions/xyprecisionmodel/
 ---
 ## DriverOptions.XYPrecisionModel property
 
-Α[`PrecisionModel`](../../precisionmodel/) που θα εφαρμοστεί στις συντεταγμένες X και Y όταν προστεθούν γεωμετρίες στο[`VectorLayer`](../../vectorlayer/) ή όταν διαβάζονται από το[`VectorLayer`](../../vectorlayer/) . Η προεπιλεγμένη τιμή είναι[`Exact`](../../precisionmodel/exact/) .
+Ένα [`PrecisionModel`](../../precisionmodel/) που θα εφαρμοστεί στις συντεταγμένες X και Y όταν οι γεωμετρίες προστίθενται στο [`VectorLayer`](../../vectorlayer/) ή όταν διαβάζονται από το [`VectorLayer`](../../vectorlayer/). Η προεπιλεγμένη τιμή είναι [`Exact`](../../precisionmodel/exact/).
 
 ```csharp
 public PrecisionModel XYPrecisionModel { get; set; }
@@ -18,7 +18,7 @@ public PrecisionModel XYPrecisionModel { get; set; }
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* χώρος ονομάτων [Aspose.Gis](../../driveroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

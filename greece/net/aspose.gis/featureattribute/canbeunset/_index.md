@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FeatureAttribute ιδιοκτησία. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν η τιμή για αυτό το χαρακτηριστικό μπορεί να παραλειφθεί.
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "FeatureAttribute ιδιότητα. Λαμβάνει ή ορίζει μια τιμή που υποδεικνύει εάν η τιμή για αυτό το χαρακτηριστικό μπορεί να παραλειφθεί"
 type: docs
 weight: 30
 url: /el/net/aspose.gis/featureattribute/canbeunset/
@@ -14,20 +14,20 @@ url: /el/net/aspose.gis/featureattribute/canbeunset/
 public bool CanBeUnset { get; set; }
 ```
 
-### Αξία περιουσίας
+### Property Value
 
-`true` εάν αυτή η περίπτωση μπορεί να καταργηθεί. σε διαφορετική περίπτωση,`false` .
+`true` εάν αυτή η παρουσία μπορεί να αποεγκατασταθεί· διαφορετικά, `false`.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
 | InvalidOperationException | Το χαρακτηριστικό είναι κλειδωμένο. |
 
 ### Δείτε επίσης
 
 * class [FeatureAttribute](../)
-* χώρος ονομάτων [Aspose.Gis](../../featureattribute/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Extent.IsValid
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent ιδιοκτησία. Καθορίζει εάν αυτόExtent ισχύει.
+title: "Extent.IsValid"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ιδιότητα Extent. Καθορίζει αν αυτό το Extent είναι έγκυρο"
 type: docs
 weight: 40
 url: /el/net/aspose.gis/extent/isvalid/
 ---
 ## Extent.IsValid property
 
-Καθορίζει εάν αυτό[`Extent`](../) ισχύει.
+Καθορίζει αν αυτό το [`Extent`](../) είναι έγκυρο.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Παρατηρήσεις
+## Σχόλια
 
-Μια έγκυρη έκταση έχει μη αρνητική[`Width`](../width/) και[`Height`](../height/) . Επίσης, δεν είναι όλες οι τιμές του`NaN` και πεπερασμένο.
+Ένα έγκυρο εύρος έχει μη αρνητικό [`Width`](../width/) και [`Height`](../height/). Επίσης, όλες οι τιμές του δεν είναι `NaN` και είναι πεπερασμένες.
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

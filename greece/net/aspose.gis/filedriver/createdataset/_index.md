@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CreateDataset
-second_title: Αναφορά Aspose.GIS για .NET API
-description: FileDriver μέθοδος. Δημιουργεί ένα σύνολο δεδομένων.
+title: "FileDriver.CreateDataset"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος FileDriver. Δημιουργεί ένα σύνολο δεδομένων"
 type: docs
 weight: 50
 url: /el/net/aspose.gis/filedriver/createdataset/
@@ -16,28 +16,28 @@ public Dataset CreateDataset(string path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το σύνολο δεδομένων. |
+| διαδρομή | String | Διαδρομή προς το σύνολο δεδομένων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Το σύνολο δεδομένων υπάρχει ήδη. |
 
 ### Δείτε επίσης
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,20 +51,20 @@ public Dataset CreateDataset(AbstractPath path)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
+| διαδρομή | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Το σύνολο δεδομένων υπάρχει ήδη. |
 
 ### Δείτε επίσης
@@ -72,8 +72,8 @@ public Dataset CreateDataset(AbstractPath path)
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -87,22 +87,22 @@ public Dataset CreateDataset(string path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | String | Διαδρομή προς το σύνολο δεδομένων. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | String | Διαδρομή προς το σύνολο δεδομένων. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Το σύνολο δεδομένων υπάρχει ήδη. |
 
 ### Δείτε επίσης
@@ -110,8 +110,8 @@ public Dataset CreateDataset(string path, DriverOptions options)
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -125,22 +125,22 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το σύνολο δεδομένων. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`Dataset`](../../dataset/).
+Μία παρουσία του [`Dataset`](../../dataset/).
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτό το πρόγραμμα οδήγησης. |
-| ArgumentNullException | Το μονοπάτι είναι`null`. |
+| ArgumentException | Το αντικείμενο Options έχει λανθασμένο τύπο για αυτόν τον οδηγό. |
+| ArgumentNullException | Η διαδρομή είναι `null`. |
 | [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του συνόλου δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| NotSupportedException | Το πρόγραμμα οδήγησης δεν μπορεί να ανοίξει σύνολα δεδομένων (βλ[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Ο οδηγός δεν μπορεί να ανοίξει σύνολα δεδομένων (δείτε [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Το σύνολο δεδομένων υπάρχει ήδη. |
 
 ### Δείτε επίσης
@@ -149,7 +149,7 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* χώρος ονομάτων [Aspose.Gis](../../filedriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

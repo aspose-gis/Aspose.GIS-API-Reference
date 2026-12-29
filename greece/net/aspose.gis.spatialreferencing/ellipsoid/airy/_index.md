@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.Airy
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Ellipsoid ιδιοκτησία. Αέρινο ελλειψοειδές.
+title: "Ellipsoid.Airy"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Ellipsoid ιδιότητα. Airy ellipsoid"
 type: docs
 weight: 20
 url: /el/net/aspose.gis.spatialreferencing/ellipsoid/airy/
 ---
 ## Ellipsoid.Airy property
 
-Αέρινο ελλειψοειδές.
+Έλλειψο Airy.
 
 ```csharp
 public static Ellipsoid Airy { get; }
@@ -17,7 +17,7 @@ public static Ellipsoid Airy { get; }
 ### Δείτε επίσης
 
 * class [Ellipsoid](../)
-* χώρος ονομάτων [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

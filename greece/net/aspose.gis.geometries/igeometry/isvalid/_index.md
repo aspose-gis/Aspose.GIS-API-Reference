@@ -1,14 +1,14 @@
 ---
-title: IGeometry.IsValid
-second_title: Αναφορά Aspose.GIS για .NET API
-description: IGeometry ιδιοκτησία. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη.
+title: "IGeometry.IsValid"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "IGeometry ιδιότητα. Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη"
 type: docs
 weight: 80
 url: /el/net/aspose.gis.geometries/igeometry/isvalid/
 ---
 ## IGeometry.IsValid property
 
-Λαμβάνει μια τιμή που υποδεικνύει εάν αυτή η παρουσία είναι έγκυρη.
+Λαμβάνει μια τιμή που υποδεικνύει εάν αυτό το αντικείμενο είναι έγκυρο.
 
 ```csharp
 public bool IsValid { get; }
@@ -17,7 +17,7 @@ public bool IsValid { get; }
 ### Δείτε επίσης
 
 * interface [IGeometry](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../igeometry/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

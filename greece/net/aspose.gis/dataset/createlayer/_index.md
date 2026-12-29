@@ -1,35 +1,35 @@
 ---
-title: Dataset.CreateLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Dataset μέθοδος. Δημιουργεί ένα νέο διανυσματικό επίπεδο και το ανοίγει για προσάρτηση.
+title: "Dataset.CreateLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Dataset method. Δημιουργεί ένα νέο διανυσματικό στρώμα και το ανοίγει για προσθήκη"
 type: docs
 weight: 70
 url: /el/net/aspose.gis/dataset/createlayer/
 ---
 ## CreateLayer() {#createlayer}
 
-Δημιουργεί ένα νέο διανυσματικό επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα νέο διανυσματικό στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public virtual VectorLayer CreateLayer()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-ΕΝΑ[`VectorLayer`](../../vectorlayer/) άνοιξε για γραφή.
+Ένα [`VectorLayer`](../../vectorlayer/) ανοιχτό για εγγραφή.
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(SpatialReferenceSystem) {#createlayer_2}
 
-Δημιουργεί ένα νέο διανυσματικό επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα νέο διανυσματικό στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
@@ -37,25 +37,25 @@ public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSy
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς του νέου στρώματος. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου του νέου στρώματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-ΕΝΑ[`VectorLayer`](../../vectorlayer/) άνοιξε για γραφή.
+Ένα [`VectorLayer`](../../vectorlayer/) ανοιχτό για εγγραφή.
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(DriverOptions, SpatialReferenceSystem) {#createlayer_1}
 
-Δημιουργεί ένα νέο διανυσματικό επίπεδο και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα νέο διανυσματικό στρώμα και το ανοίγει για προσθήκη.
 
 ```csharp
 public virtual VectorLayer CreateLayer(DriverOptions options, 
@@ -64,20 +64,20 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| options | DriverOptions | Ανοίξτε τις επιλογές. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς του νέου στρώματος. |
+| επιλογές | DriverOptions | Επιλογές ανοίγματος. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου του νέου στρώματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-ΕΝΑ[`VectorLayer`](../../vectorlayer/) άνοιξε για γραφή.
+Ένα [`VectorLayer`](../../vectorlayer/) ανοιχτό για εγγραφή.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Η δημιουργία επιπέδου δεν υποστηρίζεται για αυτό το σύνολο δεδομένων. |
+| NotSupportedException | Η δημιουργία στρώματος δεν υποστηρίζεται για αυτό το σύνολο δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του επιπέδου. |
+| [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του στρώματος. |
 
 ### Δείτε επίσης
 
@@ -85,14 +85,14 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-Δημιουργεί ένα νέο διανυσματικό επίπεδο με καθορισμένο όνομα και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα νέο διανυσματικό στρώμα με το καθορισμένο όνομα και το ανοίγει για προσθήκη.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
@@ -101,34 +101,34 @@ public virtual VectorLayer CreateLayer(string name,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του στρώματος. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς του νέου στρώματος. |
+| όνομα | String | Όνομα του στρώματος. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου του νέου στρώματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-ΕΝΑ[`VectorLayer`](../../vectorlayer/) άνοιξε για γραφή.
+Ένα [`VectorLayer`](../../vectorlayer/) ανοιχτό για εγγραφή.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Η δημιουργία επιπέδου δεν υποστηρίζεται για αυτό το σύνολο δεδομένων. |
+| NotSupportedException | Η δημιουργία στρώματος δεν υποστηρίζεται για αυτό το σύνολο δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του επιπέδου. |
+| [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του στρώματος. |
 
 ### Δείτε επίσης
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-Δημιουργεί ένα νέο διανυσματικό επίπεδο με καθορισμένο όνομα και το ανοίγει για προσάρτηση.
+Δημιουργεί ένα νέο διανυσματικό στρώμα με το καθορισμένο όνομα και το ανοίγει για προσθήκη.
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
@@ -137,21 +137,21 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| name | String | Όνομα του στρώματος. |
-| options | DriverOptions | Ανοίξτε τις επιλογές. |
-| spatialReferenceSystem | SpatialReferenceSystem | Χωρικό σύστημα αναφοράς του νέου στρώματος. |
+| όνομα | String | Όνομα του στρώματος. |
+| επιλογές | DriverOptions | Επιλογές ανοίγματος. |
+| spatialReferenceSystem | SpatialReferenceSystem | Σύστημα αναφοράς χώρου του νέου στρώματος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-ΕΝΑ[`VectorLayer`](../../vectorlayer/) άνοιξε για γραφή.
+Ένα [`VectorLayer`](../../vectorlayer/) ανοιχτό για εγγραφή.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| NotSupportedException | Η δημιουργία επιπέδου δεν υποστηρίζεται για αυτό το σύνολο δεδομένων. |
+| NotSupportedException | Η δημιουργία στρώματος δεν υποστηρίζεται για αυτό το σύνολο δεδομένων. |
 | IOException | Παρουσιάστηκε σφάλμα I/O. |
-| [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του επιπέδου. |
+| [GisException](../../gisexception/) | Σφάλμα κατά τη δημιουργία του στρώματος. |
 
 ### Δείτε επίσης
 
@@ -159,7 +159,7 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* χώρος ονομάτων [Aspose.Gis](../../dataset/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

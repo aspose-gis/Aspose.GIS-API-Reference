@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.GetEnumerator
-second_title: Αναφορά Aspose.GIS για .NET API
-description: GeometryCollection μέθοδος. Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+title: "GeometryCollection.GetEnumerator"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "GeometryCollection μέθοδος. Επιστρέφει έναν απαριθμητή που διατρέχει τη συλλογή"
 type: docs
 weight: 150
 url: /el/net/aspose.gis.geometries/geometrycollection/getenumerator/
 ---
 ## GeometryCollection.GetEnumerator method
 
-Επιστρέφει έναν απαριθμητή που επαναλαμβάνει τη συλλογή.
+Επιστρέφει έναν επαναλήπτη που διασχίζει τη συλλογή.
 
 ```csharp
 public IEnumerator<IGeometry> GetEnumerator()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένας απαριθμητής που μπορεί να χρησιμοποιηθεί για επανάληψη στη συλλογή.
+Ένας αριθμητής που μπορεί να χρησιμοποιηθεί για τη διαπέραση της συλλογής.
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../geometrycollection/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: InMemoryDriver.OpenLayer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: InMemoryDriver μέθοδος. Ανοίγει ένα επίπεδο για ανάγνωση.
+title: "InMemoryDriver.OpenLayer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος InMemoryDriver. Ανοίγει ένα επίπεδο για ανάγνωση"
 type: docs
 weight: 50
 url: /el/net/aspose.gis.formats.inmemory/inmemorydriver/openlayer/
 ---
 ## InMemoryDriver.OpenLayer method
 
-Ανοίγει ένα επίπεδο για ανάγνωση.
+Ανοίγει ένα στρώμα για ανάγνωση.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
@@ -16,12 +16,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| path | AbstractPath | Διαδρομή προς το αρχείο. |
-| options | DriverOptions | Επιλογές για συγκεκριμένα προγράμματα οδήγησης. |
+| διαδρομή | AbstractPath | Διαδρομή προς το αρχείο. |
+| επιλογές | DriverOptions | Επιλογές ειδικές για τον οδηγό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Ένα παράδειγμα του[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Μία παρουσία του [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Δείτε επίσης
 
@@ -29,7 +29,7 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [InMemoryDriver](../)
-* χώρος ονομάτων [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

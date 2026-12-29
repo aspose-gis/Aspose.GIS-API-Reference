@@ -1,7 +1,7 @@
 ---
-title: Curve.ToEditable
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Curve μέθοδος. Λαμβάνει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
+title: "Curve.ToEditable"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Curve. Επιστρέφει ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας."
 type: docs
 weight: 60
 url: /el/net/aspose.gis.geometries/curve/toeditable/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis.geometries/curve/toeditable/
 public Curve ToEditable()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένα επεξεργάσιμο αντίγραφο αυτής της γεωμετρίας.
 
 ### Δείτε επίσης
 
 * class [Curve](../)
-* χώρος ονομάτων [Aspose.Gis.Geometries](../../curve/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

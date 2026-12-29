@@ -1,27 +1,27 @@
 ---
-title: NearPointsCleanerOptions.Clone
-second_title: Αναφορά Aspose.GIS για .NET API
-description: NearPointsCleanerOptions μέθοδος. Δημιουργία αντιγράφου αντικειμένου.
+title: "NearPointsCleanerOptions.Clone"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος NearPointsCleanerOptions. Δημιουργεί αντίγραφο του αντικειμένου"
 type: docs
 weight: 30
 url: /el/net/aspose.gis.geotools/nearpointscleaneroptions/clone/
 ---
 ## NearPointsCleanerOptions.Clone method
 
-Δημιουργία αντιγράφου αντικειμένου.
+Δημιουργήστε αντίγραφο του αντικειμένου.
 
 ```csharp
 public NearPointsCleanerOptions Clone()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Οι επιλογές κλώνος.
+Το αντίγραφο των επιλογών.
 
 ### Δείτε επίσης
 
 * class [NearPointsCleanerOptions](../)
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

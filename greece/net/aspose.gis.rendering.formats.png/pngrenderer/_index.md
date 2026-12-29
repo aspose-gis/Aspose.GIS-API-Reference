@@ -1,14 +1,14 @@
 ---
-title: Class PngRenderer
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer τάξη. ΑRenderer που αποδίδειMap σε αρχείο PNG.
+title: "Κλάση PngRenderer"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.Rendering.Formats.Png.PngRenderer. Ένας Renderer που αποδίδει το Map σε αρχείο PNG"
 type: docs
-weight: 1580
+weight: 4030
 url: /el/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-Α[`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει[`Map`](../../aspose.gis.rendering/map/) σε αρχείο PNG.
+Ένας [`Renderer`](../../aspose.gis.rendering/renderer/) που αποδίδει το [`Map`](../../aspose.gis.rendering/map/) σε αρχείο PNG.
 
 ```csharp
 public class PngRenderer : Renderer
@@ -16,7 +16,7 @@ public class PngRenderer : Renderer
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Αποδίδει χάρτη. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Αποδίδει χάρτη. |
@@ -24,7 +24,7 @@ public class PngRenderer : Renderer
 ### Δείτε επίσης
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class SimpleFill
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.Rendering.Symbolizers.SimpleFill τάξη. Απλός συμβολισμός πολυγώνου.
+title: "Κλάση SimpleFill"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Aspose.Gis.Rendering.Symbolizers.SimpleFill κλάση. Απλός πολυγωνικός συμβολιστής"
 type: docs
-weight: 1940
+weight: 4390
 url: /el/net/aspose.gis.rendering.symbolizers/simplefill/
 ---
 ## SimpleFill class
 
-Απλός συμβολισμός πολυγώνου.
+Απλός συμβολιστής πολυγώνου.
 
 ```csharp
 public class SimpleFill : VectorSymbolizer
@@ -16,37 +16,37 @@ public class SimpleFill : VectorSymbolizer
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
 | [SimpleFill](simplefill/#constructor)() | Δημιουργεί νέα παρουσία. |
-| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Αρχικοποιεί μια νέα παρουσία του`SimpleFill` τάξη. |
+| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Αρχικοποιεί ένα νέο αντικείμενο της κλάσης `SimpleFill`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Μια επιστροφή κλήσης που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολοποιητή πριν από την απόδοση μιας δυνατότητας. |
-| [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Καθορίζει το χρώμα και τη διαφάνεια για το γέμισμα. |
-| [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Καθορίζει το στυλ πλήρωσης. |
-| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Καθορίζει οριζόντια μετατόπιση από μια θέση σημείου στο σχήμα που αποδίδεται. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Μία κλήση επιστροφής που χρησιμοποιείται για τη διαμόρφωση αυτού του συμβολιστή πριν από την απόδοση ενός χαρακτηριστικού. |
+| [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Καθορίζει το χρώμα και τη διαφάνεια για τη γέμιση. |
+| [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Καθορίζει το στυλ γεμίσματος. |
+| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Καθορίζει την οριζόντια μετατόπιση από μια θέση σημείου προς το αποδιδόμενο σχήμα. |
 | [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Καθορίζει το χρώμα και τη διαφάνεια που δίνονται στη γραμμή. |
-| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Καθορίζει την απόσταση από την αρχή μιας γραμμής έως την αρχή ενός σχεδίου παύλας. |
-| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Καθορίζει έναν πίνακα αποστάσεων που καθορίζει τα μήκη των εναλλασσόμενων παύλων και των διαστημάτων σε διακεκομμένες γραμμές. |
-| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Καθορίζει τον τρόπο απόδοσης των γραμμών στη διασταύρωση των ευθύγραμμων τμημάτων. |
-| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Καθορίζει πώς πρέπει να σχεδιάζονται οι γραμμές συμβόλων. |
+| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Καθορίζει την απόσταση από την αρχή μιας γραμμής μέχρι την αρχή του μοτίβου παύλας. |
+| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Καθορίζει έναν πίνακα αποστάσεων που ορίζει τα μήκη των εναλλασσόμενων παυλών και κενών σε γραμμές με παύλες. |
+| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Καθορίζει πώς αποδίδονται οι γραμμές στη διασταύρωση των τμημάτων γραμμής. |
+| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Καθορίζει πώς πρέπει να σχεδιαστούν οι γραμμές συμβόλου. |
 | [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplefill/strokewidth/) { get; set; } | Καθορίζει το πλάτος της γραμμής. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Καθορίζει την κατακόρυφη μετατόπιση από μια θέση πολυγώνου στο σχήμα που αποδίδεται. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Καθορίζει την κάθετη μετατόπιση από μια θέση πολυγώνου προς το αποδιδόμενο σχήμα. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Κλωνοποιεί αυτήν την παρουσία. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Κλωνοποιεί αυτό το αντικείμενο. |
 
 ### Δείτε επίσης
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

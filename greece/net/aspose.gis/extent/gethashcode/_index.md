@@ -1,7 +1,7 @@
 ---
-title: Extent.GetHashCode
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού.
+title: "Extent.GetHashCode"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Extent. Λειτουργεί ως η προεπιλεγμένη συνάρτηση κατακερματισμού."
 type: docs
 weight: 140
 url: /el/net/aspose.gis/extent/gethashcode/
@@ -14,14 +14,14 @@ url: /el/net/aspose.gis/extent/gethashcode/
 public override int GetHashCode()
 ```
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
 Ένας κωδικός κατακερματισμού για το τρέχον αντικείμενο.
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

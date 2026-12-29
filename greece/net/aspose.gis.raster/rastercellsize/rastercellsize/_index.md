@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.RasterCellSize
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RasterCellSize κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "RasterCellSize.RasterCellSize"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής RasterCellSize. Δημιουργήστε μια παρουσία του RasterCellSize"
 type: docs
 weight: 10
 url: /el/net/aspose.gis.raster/rastercellsize/rastercellsize/
 ---
 ## RasterCellSize constructor
 
-Ο προεπιλεγμένος κατασκευαστής.
+Δημιουργήστε μια παρουσία του [`RasterCellSize`](../).
 
 ```csharp
 public RasterCellSize()
@@ -17,7 +17,7 @@ public RasterCellSize()
 ### Δείτε επίσης
 
 * class [RasterCellSize](../)
-* χώρος ονομάτων [Aspose.Gis.Raster](../../rastercellsize/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

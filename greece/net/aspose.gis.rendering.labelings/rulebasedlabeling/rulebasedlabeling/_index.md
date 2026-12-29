@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: Αναφορά Aspose.GIS για .NET API
-description: RuleBasedLabeling κατασκευαστής. Ο προεπιλεγμένος κατασκευαστής.
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κατασκευαστής RuleBasedLabeling. Ο προεπιλεγμένος κατασκευαστής."
 type: docs
 weight: 10
 url: /el/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
@@ -17,7 +17,7 @@ public RuleBasedLabeling()
 ### Δείτε επίσης
 
 * class [RuleBasedLabeling](../)
-* χώρος ονομάτων [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

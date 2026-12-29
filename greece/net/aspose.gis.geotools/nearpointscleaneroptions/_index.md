@@ -1,14 +1,14 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions τάξη. Επιλογές για διαγραφή σημείων που είναι πολύ κοντά το ένα στο άλλο.
+title: "Κλάση NearPointsCleanerOptions"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Κλάση Aspose.Gis.GeoTools.NearPointsCleanerOptions. Επιλογές για τη διαγραφή σημείων που είναι πολύ κοντά μεταξύ τους."
 type: docs
-weight: 830
+weight: 2590
 url: /el/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
 
-Επιλογές για διαγραφή σημείων που είναι πολύ κοντά το ένα στο άλλο.
+Επιλογές για διαγραφή σημείων που είναι πολύ κοντά μεταξύ τους.
 
 ```csharp
 public class NearPointsCleanerOptions
@@ -16,26 +16,26 @@ public class NearPointsCleanerOptions
 
 ## Κατασκευαστές
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Δημιουργήστε μια παρουσία με πεδία init από προεπιλογή. |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Δημιουργία αντιγράφου του στιγμιότυπου`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Δημιουργήστε ένα αντικείμενο με προεπιλεγμένα αρχικά πεδία. |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Δημιουργήστε αντίγραφο του αντικειμένου `NearPointsCleanerOptions`. |
 
 ## Ιδιότητες
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Η παράμετρος για έλεγχο είναι σημείο κοντά σε άλλο σημείο. Η προεπιλεγμένη τιμή είναι 0. |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Παράμετρος για έλεγχο αν ένα σημείο είναι κοντά σε άλλο σημείο. Η προεπιλεγμένη τιμή είναι 0. |
 
 ## Μέθοδοι
 
-| Ονομα | Περιγραφή |
+| Όνομα | Περιγραφή |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Δημιουργία αντιγράφου αντικειμένου. |
+| [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Δημιουργήστε αντίγραφο του αντικειμένου. |
 
 ### Δείτε επίσης
 
-* χώρος ονομάτων [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* συνέλευση [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

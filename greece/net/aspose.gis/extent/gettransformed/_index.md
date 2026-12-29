@@ -1,14 +1,14 @@
 ---
-title: Extent.GetTransformed
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Επιστρέφει νέα έκταση σε καθορισμένοSpatialReferenceSystem που περιέχει αυτή την έκταση.
+title: "Extent.GetTransformed"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Extent μέθοδος. Επιστρέφει νέο εύρος στο καθορισμένο SpatialReferenceSystem που περιέχει αυτό το εύρος."
 type: docs
 weight: 150
 url: /el/net/aspose.gis/extent/gettransformed/
 ---
 ## Extent.GetTransformed method
 
-Επιστρέφει νέα έκταση σε καθορισμένο[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) που περιέχει αυτή την έκταση.
+Επιστρέφει νέο εύρος στο καθορισμένο [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) που περιέχει αυτό το εύρος.
 
 ```csharp
 public Extent GetTransformed(SpatialReferenceSystem targetSrs)
@@ -16,26 +16,26 @@ public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) να μεταμορφωθεί σε. |
+| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) για μετασχηματισμό. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Το αποτέλεσμα του μετασχηματισμού σε αυτόν τον βαθμό στο καθορισμένο SRS.
+Το αποτέλεσμα του μετασχηματισμού αυτού του εύρους στο καθορισμένο SRS.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null` . |
-| NotSupportedException | Η μετατροπή στο παρεχόμενο SRS δεν υποστηρίζεται. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| NotSupportedException | Ο μετασχηματισμός στο παρεχόμενο SRS δεν υποστηρίζεται. |
 | [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ο μετασχηματισμός απέτυχε. |
-| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτής της έκτασης είναι`null` . |
+| InvalidOperationException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του εύρους είναι `null`. |
 
 ### Δείτε επίσης
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Extent.Intersects
-second_title: Αναφορά Aspose.GIS για .NET API
-description: Extent μέθοδος. Καθορίζει εάν αυτή η έκταση τέμνεται με το όρισμα.
+title: "Extent.Intersects"
+second_title: "Aspose.GIS για .NET Αναφορά API"
+description: "Μέθοδος Extent. Καθορίζει αν αυτό το εύρος τέμνει το όρισμα"
 type: docs
 weight: 190
 url: /el/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Καθορίζει εάν αυτή η έκταση τέμνεται με το όρισμα.
+Καθορίζει εάν αυτό το εύρος τέμνει το όρισμα.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,30 +16,30 @@ public bool Intersects(Extent extent)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| extent | Extent | Άλλη έκταση. |
+| εμβέλεια | Εμβέλεια | Άλλο εύρος. |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τιμή, που υποδεικνύει εάν αυτή η έκταση τέμνεται με το όρισμα.
+Τιμή, που υποδεικνύει αν αυτό το εύρος τέμνει το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του βαθμού και το επιχείρημα δεν είναι και τα δύο`null` και όχι ίσα μεταξύ τους. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του εύρους και του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Καθορίζει εάν αυτή η έκταση τέμνεται με το όρισμα.
+Καθορίζει εάν αυτό το εύρος τέμνει το όρισμα.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
@@ -47,24 +47,24 @@ public bool Intersects(IGeometry geometry)
 
 | Παράμετρος | Τύπος | Περιγραφή |
 | --- | --- | --- |
-| geometry | IGeometry | Μια γεωμετρία προς δοκιμή για τομή |
+| γεωμετρία | IGeometry | Ένα γεωμετρικό σχήμα για δοκιμή τομής |
 
-### Επιστρεφόμενη Αξία
+### Τιμή επιστροφής
 
-Τιμή, που υποδεικνύει εάν αυτή η έκταση τέμνεται με το όρισμα.
+Τιμή, που υποδεικνύει αν αυτό το εύρος τέμνει το όρισμα.
 
 ### Εξαιρέσεις
 
-| εξαίρεση | κατάσταση |
+| εξαίρεση | συνθήκη |
 | --- | --- |
-| ArgumentNullException | Επιχείρημα είναι`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του βαθμού και το επιχείρημα δεν είναι και τα δύο`null` και όχι ίσα μεταξύ τους. |
+| ArgumentNullException | Το όρισμα είναι `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) αυτού του εύρους και του ορίσματος δεν είναι `null` και δεν είναι ίσα μεταξύ τους. |
 
 ### Δείτε επίσης
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* χώρος ονομάτων [Aspose.Gis](../../extent/)
-* συνέλευση [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 
