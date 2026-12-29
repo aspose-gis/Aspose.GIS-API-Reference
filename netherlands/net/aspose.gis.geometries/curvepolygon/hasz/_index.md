@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasZ
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon eigendom. Krijgt een waarde die aangeeft of deze instantie een Zcoördinaat heeft.
+title: "CurvePolygon.HasZ"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon eigenschap. Haalt een waarde op die aangeeft of deze instantie een Z-coördinaat heeft"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.geometries/curvepolygon/hasz/
 ---
 ## CurvePolygon.HasZ property
 
-Krijgt een waarde die aangeeft of deze instantie een Z-coördinaat heeft.
+Haalt een waarde op die aangeeft of deze instantie een Z-coördinaat heeft.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie een Z-coördinaat heeft; anders,`false` .
+`true` als deze instantie een Z-coördinaat heeft; anders `false`.
 
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

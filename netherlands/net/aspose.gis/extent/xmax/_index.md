@@ -1,14 +1,14 @@
 ---
-title: Extent.XMax
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent eigendom. Maximale waarde van de Xcoördinaat.
+title: "Extent.XMax"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-eigenschap. Maximale waarde van de X-coördinaat"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis/extent/xmax/
 ---
 ## Extent.XMax property
 
-Maximale waarde van de X-coördinaat.
+Maximumwaarde van de X-coördinaat.
 
 ```csharp
 public double XMax { get; set; }
@@ -17,7 +17,7 @@ public double XMax { get; set; }
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

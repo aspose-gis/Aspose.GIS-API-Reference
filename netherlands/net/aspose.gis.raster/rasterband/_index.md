@@ -1,9 +1,9 @@
 ---
-title: Class RasterBand
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Raster.RasterBand klas. Bevat gegevens over een rasterband.
+title: "Klasse RasterBand"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Raster.RasterBand klasse. Bevat gegevens over een rasterband"
 type: docs
-weight: 1360
+weight: 3800
 url: /nl/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
@@ -14,28 +14,28 @@ Bevat gegevens over een rasterband.
 public class RasterBand : IRasterBand
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Maak een instantie van`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Maak een instantie van `RasterBand`. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Krijgt type waarden opgeslagen in elke cel. |
+| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Haalt het type op van waarden die in elke cel zijn opgeslagen. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Retourneert een tekenreeks die het huidige object vertegenwoordigt. |
+| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Retourneert een string die het huidige object vertegenwoordigt. |
 
 ### Zie ook
 
 * interface [IRasterBand](../irasterband/)
-* naamruimte [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

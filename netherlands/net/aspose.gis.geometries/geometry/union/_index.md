@@ -1,14 +1,14 @@
 ---
-title: Geometry.Union
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry methode. Verenigt deze geometrie en een gespecificeerde geometrie.
+title: "Geometry.Union"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-methode. Verenigt deze geometrie met een opgegeven geometrie"
 type: docs
-weight: 430
+weight: 440
 url: /nl/net/aspose.gis.geometries/geometry/union/
 ---
 ## Geometry.Union method
 
-Verenigt deze geometrie en een gespecificeerde geometrie.
+Voegt deze geometrie en een opgegeven geometrie samen.
 
 ```csharp
 public IGeometry Union(IGeometry other)
@@ -16,25 +16,25 @@ public IGeometry Union(IGeometry other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie om mee te verbinden. |
+| andere | IGeometry | Een geometrie om mee te verenigen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie die een unie vertegenwoordigt van deze geometrie en een argument. De resulterende geometrie bevat puntenset die aanwezig is in deze geometrie of in een argument.
+Een geometrie die een unie van deze geometrie en een argument vertegenwoordigt. De resulterende geometrie bevat de puntenset die aanwezig is in deze geometrie of in een argument.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | *other* is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | *other* is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van geometrieën is niet gelijk. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

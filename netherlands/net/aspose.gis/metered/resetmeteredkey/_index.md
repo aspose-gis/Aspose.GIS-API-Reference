@@ -1,7 +1,7 @@
 ---
-title: Metered.ResetMeteredKey
-second_title: Aspose.GIS voor .NET API-referentie
-description: Metered methode. Verwijdert eerder ingestelde licentie
+title: "Metered.ResetMeteredKey"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Metered methode. Verwijdert eerder ingestelde licentie"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis/metered/resetmeteredkey/
@@ -17,7 +17,7 @@ public static void ResetMeteredKey()
 ### Zie ook
 
 * class [Metered](../)
-* naamruimte [Aspose.Gis](../../metered/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

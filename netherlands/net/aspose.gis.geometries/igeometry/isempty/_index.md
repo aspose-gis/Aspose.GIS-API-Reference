@@ -1,27 +1,27 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry eigendom. Krijgt een waarde die aangeeft of deze instantie leeg is vertegenwoordigt de lege puntenset.
+title: "IGeometry.IsEmpty"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry property. Haalt een waarde op die aangeeft of deze instantie leeg is, wat de lege puntenset vertegenwoordigt"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.geometries/igeometry/isempty/
 ---
 ## IGeometry.IsEmpty property
 
-Krijgt een waarde die aangeeft of deze instantie leeg is (vertegenwoordigt de lege puntenset).
+Haalt een waarde op die aangeeft of deze instantie leeg is (vertegenwoordigt de lege puntenset).
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie leeg is; anders,`false` .
+`true` als deze instantie leeg is; anders `false`.
 
 ### Zie ook
 
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

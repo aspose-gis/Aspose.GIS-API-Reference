@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeaturesSequence methode. Selecteert objecten waar het gespecificeerde attribuut niet is ingesteld.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeaturesSequence-methode. Selecteert features waarbij het opgegeven attribuut niet is ingesteld"
 type: docs
-weight: 170
+weight: 180
 url: /nl/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Selecteert objecten waar het gespecificeerde attribuut niet is ingesteld.
+Selecteert features waarbij het opgegeven attribuut niet is ingesteld.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
@@ -16,16 +16,16 @@ public virtual FeaturesSequence WhereUnset(string attributeName)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| attributeName | String | Kenmerk om op te filteren. |
+| attributeName | String | Attribuut om op te filteren. |
 
-### Winstwaarde
+### Retourwaarde
 
-Functies met een niet-ingestelde kenmerkwaarde.
+Features met niet-ingesteld attribuutwaarde.
 
 ### Zie ook
 
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

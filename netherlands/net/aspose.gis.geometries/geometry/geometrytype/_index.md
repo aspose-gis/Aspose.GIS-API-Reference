@@ -1,28 +1,28 @@
 ---
-title: Geometry.GeometryType
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry eigendom. Haalt het type geometrie op.
+title: "Geometry.GeometryType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-eigenschap. Geeft het type van de geometrie."
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geometries/geometry/geometrytype/
 ---
 ## Geometry.GeometryType property
 
-Haalt het type geometrie op.
+Haalt het type van de geometrie op.
 
 ```csharp
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het type geometrie.
+Het type van de geometrie.
 
 ### Zie ook
 
 * enum [GeometryType](../../geometrytype/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

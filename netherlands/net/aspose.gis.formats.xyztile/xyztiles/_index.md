@@ -1,37 +1,37 @@
 ---
-title: Class XyzTiles
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.XyzTile.XyzTiles klas. Een XyzTiles geeft toegang totXyzTile objecten.
+title: "Klasse XyzTiles"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.XyzTile.XyzTiles klasse. Een XyzTiles biedt toegang tot XyzTile-objecten"
 type: docs
-weight: 740
+weight: 2410
 url: /nl/net/aspose.gis.formats.xyztile/xyztiles/
 ---
 ## XyzTiles class
 
-Een XyzTiles geeft toegang totXyzTile objecten.
+Een XyzTiles biedt toegang tot XyzTile‑objecten.
 
 ```csharp
 public sealed class XyzTiles : WebTiles
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [XyzTiles](xyztiles/)(XyzConnection) | Maak een instantie van`XyzTiles` . |
+| [XyzTiles](xyztiles/)(XyzConnection) | Maak een instantie van `XyzTiles`. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [Dispose](../../aspose.gis.formats.xyztile/xyztiles/dispose/)() | Voert door de toepassing gedefinieerde taken uit die verband houden met het vrijmaken, vrijgeven of opnieuw instellen van onbeheerde bronnen. |
-| [GetTile](../../aspose.gis.formats.xyztile/xyztiles/gettile/)(int, int, int) | Laadt de gespecificeerde tegel. |
-| [GetTiles](../../aspose.gis.formats.xyztile/xyztiles/gettiles/)(int, Extent) | Laadt tegels door het ruimtelijke begrenzingsvak en zoomniveau. |
+| override [Dispose](../../aspose.gis.formats.xyztile/xyztiles/dispose/)() | Voert door de applicatie gedefinieerde taken uit die verband houden met het vrijgeven, loslaten of opnieuw instellen van niet-beheerde bronnen. |
+| [GetTile](../../aspose.gis.formats.xyztile/xyztiles/gettile/)(int, int, int) | Laadt de opgegeven tegel. |
+| [GetTiles](../../aspose.gis.formats.xyztile/xyztiles/gettiles/)(int, Extent) | Laadt tegels op basis van de ruimtelijke begrenzingsbox en zoomniveau. |
 
 ### Zie ook
 
 * class [WebTiles](../../aspose.gis.raster.web/webtiles/)
-* naamruimte [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

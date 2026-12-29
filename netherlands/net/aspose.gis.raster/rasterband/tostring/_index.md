@@ -1,27 +1,27 @@
 ---
-title: RasterBand.ToString
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterBand methode. Retourneert een tekenreeks die het huidige object vertegenwoordigt.
+title: "RasterBand.ToString"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterBand methode. Retourneert een string die het huidige object vertegenwoordigt"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.raster/rasterband/tostring/
 ---
 ## RasterBand.ToString method
 
-Retourneert een tekenreeks die het huidige object vertegenwoordigt.
+Retourneert een string die het huidige object vertegenwoordigt.
 
 ```csharp
 public override string ToString()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een tekenreeks die het huidige object vertegenwoordigt.
+Een string die het huidige object vertegenwoordigt.
 
 ### Zie ook
 
 * class [RasterBand](../)
-* naamruimte [Aspose.Gis.Raster](../../rasterband/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

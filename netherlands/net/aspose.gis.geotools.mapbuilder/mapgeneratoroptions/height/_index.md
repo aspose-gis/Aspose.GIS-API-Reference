@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapGeneratorOptions eigendom. Hoogte van de kaart aantal rijen.
+title: "MapGeneratorOptions.Height"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapGeneratorOptions eigenschap. Hoogte van het aantal rijen van de kaart"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
@@ -17,7 +17,7 @@ public int Height { get; set; }
 ### Zie ook
 
 * class [MapGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

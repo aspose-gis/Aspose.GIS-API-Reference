@@ -1,7 +1,7 @@
 ---
-title: Identifier.GetHashCode
-second_title: Aspose.GIS voor .NET API-referentie
-description: Identifier methode. Dient als de standaard hashfunctie.
+title: "Identifier.GetHashCode"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Identifier-methode. Dient als de standaard hash-functie"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/identifier/gethashcode/
@@ -14,14 +14,14 @@ Dient als de standaard hash-functie.
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een hash-code voor het huidige object.
+Een hashcode voor het huidige object.
 
 ### Zie ook
 
 * class [Identifier](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../identifier/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

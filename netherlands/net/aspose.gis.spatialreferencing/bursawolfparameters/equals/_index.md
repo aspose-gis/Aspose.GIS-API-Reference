@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: BursaWolfParameters methode. Bepaalt of het opgegeven object gelijk is aan het huidige object.
+title: "BursaWolfParameters.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "BursaWolfParameters methode. Bepaalt of het opgegeven object gelijk is aan het huidige object"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.spatialreferencing/bursawolfparameters/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | Het object dat moet worden vergeleken met het huidige object. |
+| obj | Object | Het object om te vergelijken met het huidige object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het opgegeven object gelijk is aan het huidige object; anders, vals.
+true als het opgegeven object gelijk is aan het huidige object; anders false.
 
 ### Zie ook
 
 * class [BursaWolfParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public bool Equals(BursaWolfParameters other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | BursaWolfParameters | Een object om te vergelijken met dit object. |
+| andere | BursaWolfParameters | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * class [BursaWolfParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

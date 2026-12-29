@@ -1,7 +1,7 @@
 ---
-title: Identifier.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: Identifier methode. Bepaalt of het opgegeven object gelijk is aan het huidige object.
+title: "Identifier.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Identifier-methode. Bepaalt of het opgegeven object gelijk is aan het huidige object"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.spatialreferencing/identifier/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | Het object dat moet worden vergeleken met het huidige object. |
+| obj | Object | Het object om te vergelijken met het huidige object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het opgegeven object gelijk is aan het huidige object; anders, vals.
+true als het opgegeven object gelijk is aan het huidige object; anders false.
 
 ### Zie ook
 
 * class [Identifier](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../identifier/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public bool Equals(Identifier other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | Identifier | Een object om te vergelijken met dit object. |
+| andere | Identificatie | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * class [Identifier](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../identifier/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileGdbDriver methode. Opent de dataset.
+title: "FileGdbDriver.OpenDataset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileGdbDriver-methode. Opent de dataset"
 type: docs
-weight: 70
+weight: 80
 url: /nl/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
@@ -16,30 +16,30 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar de gegevensset. |
-| options | FileGdbOptions | Bestuurderspecifieke opties. |
+| pad | String | Pad naar de dataset. |
+| opties | FileGdbOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../../aspose.gis/dataset/).
+Een instantie van [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fout bij het lezen van de laag uit de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,22 +53,22 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar de gegevensset. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar de dataset. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../../aspose.gis/dataset/).
+Een instantie van [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fout bij het lezen van de laag uit de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
@@ -76,8 +76,8 @@ Een voorbeeld van[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -91,22 +91,22 @@ public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar de gegevensset. |
-| options | FileGdbOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar de dataset. |
+| opties | FileGdbOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../../aspose.gis/dataset/).
+Een instantie van [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../../aspose.gis/gisexception/) | Fout bij het lezen van de laag uit de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
@@ -114,7 +114,7 @@ Een voorbeeld van[`Dataset`](../../../aspose.gis/dataset/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

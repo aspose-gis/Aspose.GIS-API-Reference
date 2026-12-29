@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.FromStream
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Creëert eenAbstractPath van eenStream .
+title: "AbstractPath.FromStream"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath-methode. Maakt een AbstractPath van een Stream"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-Creëert een[`AbstractPath`](../) van eenStream .
+Maakt een [`AbstractPath`](../) van een Stream.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
@@ -16,20 +16,20 @@ public static AbstractPath FromStream(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | Een stream om een[`AbstractPath`](../) van.`Aspose.GIS` verwijdert de stroom niet. |
+| stream | Stream | Een stream om een [`AbstractPath`](../) van te maken. `Aspose.GIS` maakt de stream niet vrij. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een exemplaar van[`AbstractPath`](../) met de aangegevenStream als zijn inhoud.
+Een instantie van [`AbstractPath`](../) met de opgegeven Stream als inhoud.
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode is handig voor het doorgeven van een gegevensstroom in een indeling met één bestand (zoals GeoJSON of KML) aan methoden die een[`AbstractPath`](../) .
+Deze methode is handig om een gegevensstroom in een enkel‑bestandformaat (zoals GeoJSON of KML) door te geven aan methoden die een [`AbstractPath`](../) verwachten.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

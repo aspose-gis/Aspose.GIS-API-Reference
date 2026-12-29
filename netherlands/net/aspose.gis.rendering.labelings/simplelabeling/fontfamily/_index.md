@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleLabeling eigendom. Lettertypefamilie om te gebruiken om tekst weer te geven. De standaardwaarde is systeemafhankelijke waarde.
+title: "SimpleLabeling.FontFamily"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleLabeling property. Lettertypefamilie die wordt gebruikt om tekst te renderen. Standaard is een systeemafhankelijke waarde."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-Lettertypefamilie om te gebruiken om tekst weer te geven. De standaardwaarde is systeemafhankelijke waarde.
+Lettertypefamilie om tekst weer te geven. De standaardwaarde is systeemafhankelijk.
 
 ```csharp
 public string FontFamily { get; set; }
@@ -16,14 +16,14 @@ public string FontFamily { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
+| ArgumentNullException | Argument is `null`. |
 
 ### Zie ook
 
 * class [SimpleLabeling](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Feature.GetValuesDump
-second_title: Aspose.GIS voor .NET API-referentie
-description: Feature methode. Retourneert de waarden voor alle attributen in een array. Overweeg om te gebruikenGetValues methode om extra geheugentoewijzing te vermijden.
+title: "Feature.GetValuesDump"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Feature-methode. Retourneert de waarden voor alle attributen in een array. Overweeg om de GetValues-methode te gebruiken om extra geheugenallocatie te voorkomen."
 type: docs
 weight: 60
 url: /nl/net/aspose.gis/feature/getvaluesdump/
 ---
 ## Feature.GetValuesDump method
 
-Retourneert de waarden voor alle attributen in een array. Overweeg om te gebruiken[`GetValues`](../getvalues/) methode om extra geheugentoewijzing te vermijden.
+Retourneert de waarden voor alle attributen in een array. Overweeg om de [`GetValues`](../getvalues/)‑methode te gebruiken om extra geheugenallocatie te voorkomen.
 
 ```csharp
 public object[] GetValuesDump(object defaultValue = null)
@@ -16,27 +16,27 @@ public object[] GetValuesDump(object defaultValue = null)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| defaultValue | Object | De waarde die moet worden geretourneerd als de kenmerkwaarde ontbreekt (niet ingesteld). Standaardwaarde is`null`. Overweeg om 'DBNull.Value' voor het scheiden van 'unset' en '`null` waarden. |
+| defaultValue | Object | De waarde die moet worden geretourneerd als de attribuutwaarde ontbreekt (niet ingesteld). Standaardwaarde is `null`. Overweeg om 'DBNull.Value' te gebruiken voor het scheiden van 'niet ingesteld' en '`null`' waarden. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een nieuwe array waarnaar de kenmerkwaarden moeten worden gekopieerd.
+Een nieuwe array waarin de attribuutwaarden gekopieerd worden.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 | InvalidOperationException | Het attribuut is niet vergrendeld. |
 
-### Opmerkingen
+## Opmerkingen
 
-De waardenattributen van de functie worden gekopieerd naar de waardenmatrix die wordt doorgegeven als een parameter. Voor attributen met een niet ingestelde waarde wordt de opgegeven parameter 'unsetValue' geretourneerd.
+De waardaattributen van de feature worden gekopieerd naar de waardearray die als parameter wordt doorgegeven. Voor attributen zonder ingestelde waarde wordt de opgegeven 'unsetValue'-parameter geretourneerd.
 
 ### Zie ook
 
 * class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

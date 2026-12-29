@@ -1,14 +1,14 @@
 ---
-title: Class NullVectorSymbolizer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer klas. DeNullSymbolizer tekent niets en slaat in feite de weergave over van een geometrie waarop deze is toegepast.
+title: "Klasse NullVectorSymbolizer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer class. De NullSymbolizer tekent niets en slaat effectief het renderen van een geometrie over waarop hij wordt toegepast"
 type: docs
-weight: 1890
+weight: 4340
 url: /nl/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ---
 ## NullVectorSymbolizer class
 
-De`NullSymbolizer` tekent niets en slaat in feite de weergave over van een geometrie waarop deze is toegepast.
+De `NullSymbolizer` tekent niets en slaat effectief het renderen van een geometrie waarop het wordt toegepast over.
 
 ```csharp
 public class NullVectorSymbolizer : VectorSymbolizer
@@ -18,12 +18,12 @@ public class NullVectorSymbolizer : VectorSymbolizer
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Krijgt een instantie van`NullSymbolizer` . |
+| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | Haalt een instantie op van `NullSymbolizer`. |
 
 ### Zie ook
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

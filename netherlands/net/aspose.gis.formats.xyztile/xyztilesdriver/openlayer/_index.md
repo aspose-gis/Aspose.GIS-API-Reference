@@ -1,7 +1,7 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: XyzTilesDriver methode. Opent de tegelset.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "XyzTilesDriver methode. Opent de tegelset"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
@@ -16,24 +16,24 @@ public XyzTiles OpenLayer(XyzConnection connection)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| connection | XyzConnection | Een aansluiting voor het XyzTiles formaat. |
+| verbinding | XyzConnection | Een verbinding voor het XyzTiles-formaat. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`XyzTiles`](../../xyztiles/).
+Een instantie van [`XyzTiles`](../../xyztiles/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De verbinding is`null`. |
+| ArgumentNullException | De verbinding is `null`. |
 
 ### Zie ook
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* naamruimte [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

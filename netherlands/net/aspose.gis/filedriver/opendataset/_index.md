@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileDriver methode. Opent de dataset.
+title: "FileDriver.OpenDataset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileDriver-methode. Opent de dataset"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis/filedriver/opendataset/
@@ -16,27 +16,27 @@ public Dataset OpenDataset(string path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar de gegevensset. |
+| pad | String | Pad naar de dataset. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../dataset/).
+Een instantie van [`Dataset`](../../dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../gisexception/) | Fout bij het lezen van de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* naamruimte [Aspose.Gis](../../filedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public Dataset OpenDataset(AbstractPath path)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar de gegevensset. |
+| pad | AbstractPath | Pad naar de dataset. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../dataset/).
+Een instantie van [`Dataset`](../../dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../gisexception/) | Fout bij het lezen van de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* naamruimte [Aspose.Gis](../../filedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public Dataset OpenDataset(string path, DriverOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar de gegevensset. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | String | Pad naar de dataset. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../dataset/).
+Een instantie van [`Dataset`](../../dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../gisexception/) | Fout bij het lezen van de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* naamruimte [Aspose.Gis](../../filedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,22 +122,22 @@ public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar de gegevensset. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar de dataset. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`Dataset`](../../dataset/).
+Een instantie van [`Dataset`](../../dataset/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| ArgumentNullException | Het pad is`null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| ArgumentNullException | Het pad is `null`. |
 | [GisException](../../gisexception/) | Fout bij het lezen van de dataset. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Driver kan datasets niet openen (zie[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Driver kan datasets niet openen (zie [`CanOpenDatasets`](../canopendatasets/)). |
 
 ### Zie ook
 
@@ -145,7 +145,7 @@ Een voorbeeld van[`Dataset`](../../dataset/).
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* naamruimte [Aspose.Gis](../../filedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

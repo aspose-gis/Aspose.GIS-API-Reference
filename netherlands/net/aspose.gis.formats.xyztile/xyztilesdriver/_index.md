@@ -1,26 +1,26 @@
 ---
-title: Class XyzTilesDriver
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver klas. Een stuurprogramma voor de XYZgetegelde webkaarten.
+title: "Klasse XyzTilesDriver"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver klasse. Een driver voor de XYZ-tegelwebkaarten"
 type: docs
-weight: 750
+weight: 2420
 url: /nl/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-Een stuurprogramma voor de XYZ-getegelde webkaarten.
+Een driver voor de XYZ-tegelwebkaarten.
 
 ```csharp
 public class XyzTilesDriver : Driver
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [XyzTilesDriver](xyztilesdriver/)() | De standaard constructeur. |
+| [XyzTilesDriver](xyztilesdriver/)() | De standaardconstructor. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
@@ -29,7 +29,7 @@ public class XyzTilesDriver : Driver
 ### Zie ook
 
 * class [Driver](../../aspose.gis/driver/)
-* naamruimte [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

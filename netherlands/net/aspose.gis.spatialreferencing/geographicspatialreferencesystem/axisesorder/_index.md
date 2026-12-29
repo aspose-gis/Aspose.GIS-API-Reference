@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.AxisesOrder
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeographicSpatialReferenceSystem eigendom. Volgorde van assen in deze SRS. Als deze SRS niet geldig is en verkeerde asrichtingen heeftInvalid wordt geretourneerd.
+title: "GeographicSpatialReferenceSystem.AxisesOrder"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeographicSpatialReferenceSystem eigenschap. Volgorde van assen in dit SRS. Als dit SRS niet geldig is en verkeerde asrichtingen heeft, wordt Invalid geretourneerd"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/axisesorder/
 ---
 ## GeographicSpatialReferenceSystem.AxisesOrder property
 
-Volgorde van assen in deze SRS. Als deze SRS niet geldig is en verkeerde asrichtingen heeft,Invalid wordt geretourneerd.
+Volgorde van assen in dit SRS. Als dit SRS niet geldig is en verkeerde asrichtingen heeft, wordt Invalid geretourneerd.
 
 ```csharp
 public abstract GeographicAxisesOrder AxisesOrder { get; }
@@ -18,7 +18,7 @@ public abstract GeographicAxisesOrder AxisesOrder { get; }
 
 * enum [GeographicAxisesOrder](../../geographicaxisesorder/)
 * class [GeographicSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

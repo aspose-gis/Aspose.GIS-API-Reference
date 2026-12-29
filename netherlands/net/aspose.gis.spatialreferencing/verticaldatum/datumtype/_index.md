@@ -1,14 +1,14 @@
 ---
-title: VerticalDatum.DatumType
-second_title: Aspose.GIS voor .NET API-referentie
-description: VerticalDatum eigendom. Een geheel getal dat de gebruikte methode aangeeft.
+title: "VerticalDatum.DatumType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VerticalDatum eigenschap. Een geheel getal dat de gebruikte methode aangeeft"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.spatialreferencing/verticaldatum/datumtype/
 ---
 ## VerticalDatum.DatumType property
 
-Een geheel getal dat de gebruikte methode aangeeft.
+Een geheel getal, dat de gebruikte methode aangeeft.
 
 ```csharp
 public int DatumType { get; }
@@ -17,7 +17,7 @@ public int DatumType { get; }
 ### Zie ook
 
 * class [VerticalDatum](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

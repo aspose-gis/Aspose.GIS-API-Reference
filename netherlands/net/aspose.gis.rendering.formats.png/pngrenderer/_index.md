@@ -1,30 +1,30 @@
 ---
-title: Class PngRenderer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer klas. EENRenderer dat geeft weerMap in PNGbestand.
+title: "Klasse PngRenderer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Formats.Png.PngRenderer klasse. Een Renderer die een Map rendert naar een PNG‑bestand"
 type: docs
-weight: 1580
+weight: 4030
 url: /nl/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-EEN[`Renderer`](../../aspose.gis.rendering/renderer/) dat geeft weer[`Map`](../../aspose.gis.rendering/map/) in PNG-bestand.
+Een [`Renderer`](../../aspose.gis.rendering/renderer/) die [`Map`](../../aspose.gis.rendering/map/) rendert naar een PNG‑bestand.
 
 ```csharp
 public class PngRenderer : Renderer
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Geeft kaart weer. |
-| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Geeft kaart weer. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | Rendert kaart. |
+| [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | Rendert kaart. |
 
 ### Zie ook
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* naamruimte [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

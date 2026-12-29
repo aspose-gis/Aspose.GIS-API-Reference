@@ -1,14 +1,14 @@
 ---
-title: EsriJsonDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: EsriJsonDriver methode. Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+title: "EsriJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "EsriJsonDriver methode. Bepaalt of het opgegeven ruimtelijk referentiesysteem wordt ondersteund door de driver"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.formats.esrijson/esrijsondriver/supportsspatialreferencesystem/
 ---
 ## EsriJsonDriver.SupportsSpatialReferenceSystem method
 
-Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -18,19 +18,19 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Booleaanse waarde, die aangeeft of het gespecificeerde ruimtelijke referentiesysteem wordt ondersteund door de driver.
+Booleaanse waarde, die aangeeft of het opgegeven ruimtelijk referentiesysteem wordt ondersteond door de driver.
 
-### Opmerkingen
+## Opmerkingen
 
-Voor EsriJson is WGS84. het enige ondersteunde ruimtelijke referentiesysteem
+Voor EsriJson is het enige ondersteunde ruimtelijk referentiesysteem WGS84.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [EsriJsonDriver](../)
-* naamruimte [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

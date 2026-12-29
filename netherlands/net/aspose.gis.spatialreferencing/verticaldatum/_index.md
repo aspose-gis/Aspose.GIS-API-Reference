@@ -1,44 +1,44 @@
 ---
-title: Class VerticalDatum
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.VerticalDatum klas. Geeft de gebruikte methode voor verticale metingen aan.
+title: "Klasse VerticalDatum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.VerticalDatum class. Geeft de methode aan die wordt gebruikt voor verticale metingen"
 type: docs
-weight: 2300
+weight: 4750
 url: /nl/net/aspose.gis.spatialreferencing/verticaldatum/
 ---
 ## VerticalDatum class
 
-Geeft de gebruikte methode voor verticale metingen aan.
+Geeft de methode aan die wordt gebruikt voor verticale metingen.
 
 ```csharp
 public class VerticalDatum : IdentifiableObject
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [VerticalDatum](verticaldatum/)(string, int, Identifier) | Nieuwe instantie maken. |
+| [VerticalDatum](verticaldatum/)(string, int, Identifier) | Maak een nieuw exemplaar. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | Een geheel getal dat de gebruikte methode aangeeft. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Als deze object-ID een EPSG-ID is - geef de code terug. Anders - retourneer -1. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identificatie van dit identificeerbare object. |
+| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | Een geheel getal, dat de gebruikte methode aangeeft. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Als de identifier van dit object een EPSG-identifier is, retourneer dan de code. Anders - retourneer -1. |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identifier van dit identificeerbare object. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Naam van dit object. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Retourneert een tekenreeks die het huidige object vertegenwoordigt. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Retourneert een string die het huidige object vertegenwoordigt. |
 
 ### Zie ook
 
 * class [IdentifiableObject](../identifiableobject/)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

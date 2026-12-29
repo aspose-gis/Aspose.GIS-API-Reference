@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeaturesSequence eigendom. Krijgt een ruimtelijk referentiesysteem van deze kenmerkenreeks.
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeaturesSequence-eigenschap. Haalt het ruimtelijk referentiesysteem op van deze features-reeks"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/featuressequence/spatialreferencesystem/
 ---
 ## FeaturesSequence.SpatialReferenceSystem property
 
-Krijgt een ruimtelijk referentiesysteem van deze kenmerkenreeks.
+Haalt het ruimtelijk referentiesysteem op van deze objectenreeks.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Ruimtelijk referentiesysteem. Kan zijn`null` als het niet bekend is.
+Ruimtelijk referentiesysteem. Kan `null` zijn als het onbekend is.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

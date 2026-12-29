@@ -1,14 +1,14 @@
 ---
-title: Projection.GetParameterValue
-second_title: Aspose.GIS voor .NET API-referentie
-description: Projection methode. Krijgt parameter met opgegeven naam van deze projectie.
+title: "Projection.GetParameterValue"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Projection methode. Haalt parameter met opgegeven naam van deze projectie op"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.spatialreferencing/projection/getparametervalue/
 ---
 ## Projection.GetParameterValue method
 
-Krijgt parameter met opgegeven naam van deze projectie.
+Haalt parameter met opgegeven naam van deze projectie op.
 
 ```csharp
 public double GetParameterValue(string name, ParameterType type = ParameterType.Other)
@@ -16,25 +16,25 @@ public double GetParameterValue(string name, ParameterType type = ParameterType.
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van parameter. |
-| type | ParameterType | Type parameter. Definieert eenheidsfactor die niet meer wordt toegepast: als type isLinear Dan[`LinearParametersUnit`](../linearparametersunit/) wordt niet toegepast en het resultaat is in meters. als type isAngular Dan[`AngularParametersUnit`](../angularparametersunit/) wordt niet meer toegepast en het resultaat is in radialen. als type isOtherparameterwaarde wordt geretourneerd 'zoals het is'. |
+| naam | String | Naam van parameter. |
+| type | ParameterType | Type van parameter. Definieert een eenheidsfactor die wordt verwijderd: als type Linear is, dan wordt [`LinearParametersUnit`](../linearparametersunit/) verwijderd en zal het resultaat in meters zijn. als type Angular is, dan wordt [`AngularParametersUnit`](../angularparametersunit/) verwijderd en zal het resultaat in radialen zijn. als type Other is, wordt de parameterwaarde 'as is' geretourneerd. |
 
-### Winstwaarde
+### Retourwaarde
 
 Parameter met opgegeven naam.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
+| ArgumentNullException | Argument is null. |
 | InvalidOperationException | Er is geen parameter met deze naam. |
 
 ### Zie ook
 
 * enum [ParameterType](../../parametertype/)
 * class [Projection](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

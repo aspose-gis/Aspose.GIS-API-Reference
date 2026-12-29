@@ -1,34 +1,34 @@
 ---
-title: Class SldImportOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Sld.SldImportOptions klas. Opties voor het importeren van Styled Layer Descriptorbestand Sld.
+title: "Klasse SldImportOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Sld.SldImportOptions klasse. Opties voor het importeren van Styled Layer Descriptor‑bestand Sld"
 type: docs
-weight: 1790
+weight: 4240
 url: /nl/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
 
-Opties voor het importeren van Styled Layer Descriptor-bestand (Sld).
+Opties voor het importeren van een Styled Layer Descriptor‑bestand (Sld).
 
 ```csharp
 public class SldImportOptions
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SldImportOptions](sldimportoptions/)() | De standaard constructeur. |
+| [SldImportOptions](sldimportoptions/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Bepaalt of Aspose.GIS bronnen van internet mag laden. Indien ingesteld op`false` worden schema's met absolute URI's die niet beginnen met 'file://' niet geladen. Standaard is`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Bepaalt of Aspose.GIS bronnen van internet mag laden. Indien ingesteld op `false`, worden schema's met absolute URI's die niet beginnen met 'file://' niet geladen. Standaard is `false`. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

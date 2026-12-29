@@ -1,14 +1,14 @@
 ---
-title: Geometry.Null
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry eigendom. Krijgt een instantie van nullgeometrie.
+title: "Geometry.Null"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-eigenschap. Geeft een instantie van een null- geometrie."
 type: docs
-weight: 450
+weight: 460
 url: /nl/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
 
-Krijgt een instantie van null-geometrie.
+Haalt een instantie van een null-geometry op.
 
 ```csharp
 public static IGeometry Null { get; }
@@ -18,7 +18,7 @@ public static IGeometry Null { get; }
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

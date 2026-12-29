@@ -1,14 +1,14 @@
 ---
-title: IGeometry.SpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry eigendom. Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kannull  als SpatialReferenceSystem onbekend is.
+title: "IGeometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry property. Haalt het SpatialReferenceSystem van deze instantie op. Deze eigenschap kan null zijn als het SpatialReferenceSystem onbekend is"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.geometries/igeometry/spatialreferencesystem/
 ---
 ## IGeometry.SpatialReferenceSystem property
 
-Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan`null` , als SpatialReferenceSystem onbekend is.
+Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan `null` zijn, als SpatialReferenceSystem onbekend is.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

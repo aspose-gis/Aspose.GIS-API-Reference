@@ -1,41 +1,41 @@
 ---
-title: MultiSurface.ToLinearGeometry
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiSurface methode. Krijgt een geschatte of gelijkwaardige nietkromme versie van deze geometrie met de standaardwaardetolerantie .
+title: "MultiSurface.ToLinearGeometry"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiSurface-methode. Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met de standaardtolerantie"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.geometries/multisurface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_4}
 
-Krijgt een geschatte of gelijkwaardige niet-kromme versie van deze geometrie met de standaardwaarde`tolerantie` .
+Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard `tolerance`.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`IMultiPolygon`](../../imultipolygon/) die dit benadert of gelijkwaardig is[`IMultiSurface`](../../imultisurface/). Dit is het equivalent van[`ToLinearGeometry`](../../imultisurface/tolineargeometry/) met standaard`tolerantie` . Standaard`tolerantie` s waarde is afhankelijk van[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:  Voor geprojecteerde SRS-tolerantie is 0,001 meter (in SRS-eenheden) Voor geografische SRS-tolerantie is`1e-5` graden (in SRS-eenheden) Voor onbekende SRS Tolerantie is`1e-5` Raadpleeg voor meer details over welke transformaties worden toegepast[`ToLinearGeometry`](../../imultisurface/tolineargeometry/) specificatie.
+A [`IMultiPolygon`](../../imultipolygon/) die benaderend of equivalent is aan dit [`IMultiSurface`](../../imultisurface/). Dit is het equivalent van [`ToLinearGeometry`](../../imultisurface/tolineargeometry/) met de standaard `tolerance`. De waarde van de standaard `tolerance` is afhankelijk van de [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:  Voor een geprojecteerd SRS is de tolerantie 0.001 meter (in SRS-eenheden)  Voor een geografisch SRS is de tolerantie `1e-5` graden (in SRS-eenheden)  Voor een onbekend SRS is de tolerantie `1e-5`  Voor meer details over welke transformaties worden toegepast, zie de specificatie van [`ToLinearGeometry`](../../imultisurface/tolineargeometry/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | Deze geometrie is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| InvalidOperationException | Deze geometrie is op een dergelijke manier ongeldig, dat de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [IMultiPolygon](../../imultipolygon/)
 * class [MultiSurface](../)
-* naamruimte [Aspose.Gis.Geometries](../../multisurface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_5}
 
-Krijgt geschatte of equivalente niet-kromme versie van deze geometrie met behulp van de gespecificeerde`tolerantie` .
+Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de opgegeven `tolerance`.
 
 ```csharp
 public IMultiPolygon ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IMultiPolygon ToLinearGeometry(double tolerance)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| tolerance | Double | De`tolerantie`gebruiken. Het resultaat is gegarandeerd minder dan`tolerantie` weg van de gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het maximum per kwadrant overschrijdt, momenteel gelijk aan 10.000 punten. |
+| tolerantie | Double | De `tolerance` die moet worden gebruikt. Het resultaat is gegarandeerd minder dan `tolerance` verwijderd van de gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het per kwadrant maximum overschrijdt, momenteel gelijk aan 10000 punten. |
 
-### Winstwaarde
+### Retourwaarde
 
-EEN[`IMultiPolygon`](../../imultipolygon/) die dit benadert of gelijkwaardig is[`IMultiSurface`](../../imultisurface/) :  Als dit object is[`IMultiPolygon`](../../imultipolygon/) zelf is het resultaat gelijk aan dit object Als dit object dat niet is[`IMultiPolygon`](../../imultipolygon/) - alle oppervlakken zijn gelineariseerd en nieuw`IMultiPolygon` is gemaakt
+A [`IMultiPolygon`](../../imultipolygon/) die benaderend of equivalent is aan dit [`IMultiSurface`](../../imultisurface/):  Als dit object zelf een [`IMultiPolygon`](../../imultipolygon/) is, is het resultaat equivalent aan dit object. Als dit object geen [`IMultiPolygon`](../../imultipolygon/) is, worden alle oppervlakken gelineariseerd en wordt een nieuw `IMultiPolygon` aangemaakt.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolerantie` is kleiner dan of gelijk aan`0` . |
-| InvalidOperationException | Deze geometrie is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| ArgumentOutOfRangeException | `tolerance` is kleiner dan of gelijk aan `0`. |
+| InvalidOperationException | Deze geometrie is op een dergelijke manier ongeldig, dat de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [IMultiPolygon](../../imultipolygon/)
 * class [MultiSurface](../)
-* naamruimte [Aspose.Gis.Geometries](../../multisurface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

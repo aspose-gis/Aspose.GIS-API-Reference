@@ -1,14 +1,14 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: OsmXmlOptions constructeur. Nieuwe instantie maken.
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "OsmXmlOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
 ---
 ## OsmXmlOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public OsmXmlOptions()
@@ -17,7 +17,7 @@ public OsmXmlOptions()
 ### Zie ook
 
 * class [OsmXmlOptions](../)
-* naamruimte [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

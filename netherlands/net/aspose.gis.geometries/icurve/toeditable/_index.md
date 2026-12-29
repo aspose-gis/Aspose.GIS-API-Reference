@@ -1,20 +1,20 @@
 ---
-title: ICurve.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: ICurve methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "ICurve.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ICurve methode. Krijgt een bewerkbare kopie van deze geometrie"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/icurve/toeditable/
 ---
 ## ICurve.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public Curve ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
@@ -22,7 +22,7 @@ Een bewerkbare kopie van deze geometrie.
 
 * class [Curve](../../curve/)
 * interface [ICurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../icurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

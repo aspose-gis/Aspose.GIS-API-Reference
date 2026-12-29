@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttributeCollection methode. Verwijdert het attribuut uit de collectie.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttributeCollection method. Verwijdert het attribuut uit de collectie"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis/featureattributecollection/remove/
@@ -16,20 +16,20 @@ public void Remove(string name)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van het attribuut. |
+| naam | String | Naam van het attribuut. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
-| InvalidOperationException | De collectie is op slot. |
+| ArgumentNullException | Het argument is `null`. |
+| InvalidOperationException | De collectie is vergrendeld. |
 
 ### Zie ook
 
 * class [FeatureAttributeCollection](../)
-* naamruimte [Aspose.Gis](../../featureattributecollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -47,15 +47,15 @@ public void Remove(int index)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | De collectie is op slot. |
-| ArgumentOutOfRangeException | De index is buiten bereik. |
+| InvalidOperationException | De collectie is vergrendeld. |
+| ArgumentOutOfRangeException | De index valt buiten het bereik. |
 
 ### Zie ook
 
 * class [FeatureAttributeCollection](../)
-* naamruimte [Aspose.Gis](../../featureattributecollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

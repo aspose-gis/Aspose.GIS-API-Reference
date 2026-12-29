@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Dataset methode. Verwijdert de vectorlaag met opgegeven naam.
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Dataset-methode. Verwijdert de vectorlaag met de opgegeven naam"
 type: docs
-weight: 130
+weight: 150
 url: /nl/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
@@ -16,21 +16,21 @@ public virtual void RemoveLayer(string name)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van de laag |
+| naam | String | Naam van de laag |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Geen laag met opgegeven naam gevonden. |
-| NotSupportedException | Het verwijderen van lagen wordt niet ondersteund. |
+| ArgumentException | Geen laag met de opgegeven naam gevonden. |
+| NotSupportedException | Verwijderen van lagen wordt niet ondersteund. |
 | IOException | Er is een I/O-fout opgetreden. |
 | [GisException](../../gisexception/) | Fout bij het verwijderen van de laag. |
 
 ### Zie ook
 
 * class [Dataset](../)
-* naamruimte [Aspose.Gis](../../dataset/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

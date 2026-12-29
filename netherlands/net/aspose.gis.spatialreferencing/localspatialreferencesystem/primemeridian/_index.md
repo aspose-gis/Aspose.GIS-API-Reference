@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: LocalSpatialReferenceSystem eigendom. GooitInvalidOperationException  aangezien Lokale SRS geen nulmeridiaan heeft.
+title: "LocalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LocalSpatialReferenceSystem-eigenschap. Gooit InvalidOperationException omdat het lokale SRS geen nulmeridiaan heeft."
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/localspatialreferencesystem/primemeridian/
 ---
 ## LocalSpatialReferenceSystem.PrimeMeridian property
 
-GooitInvalidOperationException , aangezien Lokale SRS geen nulmeridiaan heeft.
+Gooit InvalidOperationException, omdat de lokale SRS geen nulmeridiaan heeft.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [LocalSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

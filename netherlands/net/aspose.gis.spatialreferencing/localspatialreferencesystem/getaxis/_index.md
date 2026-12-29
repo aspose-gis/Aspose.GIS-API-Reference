@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.GetAxis
-second_title: Aspose.GIS voor .NET API-referentie
-description: LocalSpatialReferenceSystem methode. GetAxis dat beschrijft dimensie.
+title: "LocalSpatialReferenceSystem.GetAxis"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LocalSpatialReferenceSystem methode. Haal as op die de dimensie beschrijft"
 type: docs
 weight: 100
 url: /nl/net/aspose.gis.spatialreferencing/localspatialreferencesystem/getaxis/
 ---
 ## LocalSpatialReferenceSystem.GetAxis method
 
-Get[`Axis`](../../axis/) dat beschrijft dimensie.
+Haal [`Axis`](../../axis/) op die de dimensie beschrijft.
 
 ```csharp
 public override Axis GetAxis(int dimension)
@@ -16,23 +16,23 @@ public override Axis GetAxis(int dimension)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| dimension | Int32 | Aantal dimensies. |
+| dimensie | Int32 | Aantal dimensies. |
 
-### Winstwaarde
+### Retourwaarde
 
-As die dimensie beschrijft.
+Axis die de dimensie beschrijft.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* is kleiner dan 0 of groter of gelijk aan[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimensie* is kleiner dan 0 of groter dan of gelijk aan [`DimensionsCount`](../dimensionscount/) |
 
 ### Zie ook
 
 * class [Axis](../../axis/)
 * class [LocalSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

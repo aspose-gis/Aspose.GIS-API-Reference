@@ -1,14 +1,14 @@
 ---
-title: GdalDriver.OpenLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: GdalDriver methode. Opent een laag om te lezen.
+title: "GdalDriver.OpenLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GdalDriver methode. Opent een laag voor lezen"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.formats.gdal/gdaldriver/openlayer/
 ---
 ## OpenLayer(string, GdalOptions) {#openlayer_4}
 
-Opent een laag om te lezen.
+Opent een laag voor lezen.
 
 ```csharp
 public VectorLayer OpenLayer(string path, GdalOptions options)
@@ -16,26 +16,26 @@ public VectorLayer OpenLayer(string path, GdalOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | String | Pad naar het bestand. |
-| options | GdalOptions | Bestuurderspecifieke opties. |
+| pad | String | Pad naar het bestand. |
+| opties | GdalOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Zie ook
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GdalOptions](../../gdaloptions/)
 * class [GdalDriver](../)
-* naamruimte [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-Opent een laag om te lezen.
+Opent een laag voor lezen.
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| path | AbstractPath | Pad naar het bestand. |
-| options | DriverOptions | Bestuurderspecifieke opties. |
+| pad | AbstractPath | Pad naar het bestand. |
+| opties | DriverOptions | Driver-specifieke opties. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Een instantie van [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Zie ook
 
@@ -56,7 +56,7 @@ Een voorbeeld van[`VectorLayer`](../../../aspose.gis/vectorlayer/).
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GdalDriver](../)
-* naamruimte [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

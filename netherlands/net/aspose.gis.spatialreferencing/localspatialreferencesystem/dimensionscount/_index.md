@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.DimensionsCount
-second_title: Aspose.GIS voor .NET API-referentie
-description: LocalSpatialReferenceSystem eigendom. Aantal dimensies in deze SRS.
+title: "LocalSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LocalSpatialReferenceSystem-eigenschap. Aantal dimensies in dit SRS"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.spatialreferencing/localspatialreferencesystem/dimensionscount/
@@ -17,7 +17,7 @@ public override int DimensionsCount { get; }
 ### Zie ook
 
 * class [LocalSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

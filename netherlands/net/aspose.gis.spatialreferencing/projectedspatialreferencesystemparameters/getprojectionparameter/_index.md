@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Aspose.GIS voor .NET API-referentie
-description: ProjectedSpatialReferenceSystemParameters methode. Haalt projectieparameter op met gespecificeerde naam.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ProjectedSpatialReferenceSystemParameters methode. Haalt projectieparameter op met opgegeven naam"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-Haalt projectieparameter op met gespecificeerde naam.
+Haalt de projectieparameter op met de opgegeven naam.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
@@ -18,21 +18,21 @@ public double GetProjectionParameter(string parameterName)
 | --- | --- | --- |
 | parameterName | String | Naam van parameter. |
 
-### Winstwaarde
+### Retourwaarde
 
-Projectieparameterwaarde.
+Waarde van projectieparameter.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentNullException | Parameternaam is null. |
-| InvalidOperationException | Parameter met een dergelijke naam is niet ingesteld. |
+| InvalidOperationException | Parameter met die naam is niet ingesteld. |
 
 ### Zie ook
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: GmlOptions.LoadSchemasFromInternet
-second_title: Aspose.GIS voor .NET API-referentie
-description: GmlOptions eigendom. Bepaalt of Aspose.GIS XMLschema mag laden van internet. Indien ingesteld opfalse worden schemas met absolute URIs die niet beginnen met file// niet geladen. Standaard isfalse .
+title: "GmlOptions.LoadSchemasFromInternet"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GmlOptions eigenschap. Bepaalt of Aspose.GIS XML‑schema's van internet mag laden. Indien ingesteld op false, worden schema's met absolute URI's die niet met file// beginnen niet geladen. Standaard is false"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.gml/gmloptions/loadschemasfrominternet/
 ---
 ## GmlOptions.LoadSchemasFromInternet property
 
-Bepaalt of Aspose.GIS XML-schema mag laden van internet. Indien ingesteld op`false` worden schema's met absolute URI's die niet beginnen met 'file://' niet geladen. Standaard is`false` .
+Bepaalt of Aspose.GIS XML‑schema's van internet mag laden. Indien ingesteld op `false`, worden schema's met absolute URI's die niet beginnen met 'file://' niet geladen. Standaard is `false`.
 
 ```csharp
 public bool LoadSchemasFromInternet { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Aspose.GIS gebruikt XML-schema van GML-bestand om te creëren[`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) . XML-schemabestanden kunnen samen met GML-bestanden worden gedistribueerd of kunnen op internet worden geplaatst. In het eerste geval moet u deze optie instellen op`true` om Aspose.GIS toe te staan XML-schema. te laden
+Aspose.GIS gebruikt het XML‑schema van een GML‑bestand om een [`FeatureAttributeCollection`](../../../aspose.gis/featureattributecollection/) te maken. XML‑schemabestanden kunnen worden meegeleverd met GML‑bestanden of op internet worden geplaatst. In het eerste geval moet u deze optie instellen op `true` om Aspose.GIS toe te staan het XML‑schema te laden.
 
 ### Zie ook
 
 * class [GmlOptions](../)
-* naamruimte [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

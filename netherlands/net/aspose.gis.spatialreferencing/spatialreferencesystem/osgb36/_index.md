@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Osgb36
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem eigendom. OSGB 36 EPSG4277 ruimtelijk referentiesysteem.
+title: "SpatialReferenceSystem.Osgb36"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem-eigenschap. OSGB 36 EPSG4277 ruimtelijk referentiesysteem"
 type: docs
 weight: 290
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36/
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Osgb36 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

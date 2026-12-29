@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.RasterImageMarker
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterImageMarker constructeur. Initialiseert een nieuw exemplaar van hetRasterImageMarker klas.
+title: "RasterImageMarker.RasterImageMarker"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterImageMarker constructor. Initialiseert een nieuwe instantie van de RasterImageMarker klasse."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rasterimagemarker/
 ---
 ## RasterImageMarker(string) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`RasterImageMarker`](../) klas.
+Initialiseert een nieuw exemplaar van de [`RasterImageMarker`](../) klasse.
 
 ```csharp
 public RasterImageMarker(string imagePath)
@@ -21,14 +21,14 @@ public RasterImageMarker(string imagePath)
 ### Zie ook
 
 * class [RasterImageMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(AbstractPath) {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`RasterImageMarker`](../) klas.
+Initialiseert een nieuw exemplaar van de [`RasterImageMarker`](../) klasse.
 
 ```csharp
 public RasterImageMarker(AbstractPath imagePath)
@@ -42,14 +42,14 @@ public RasterImageMarker(AbstractPath imagePath)
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterImageMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(RasterImageMarker) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`RasterImageMarker`](../) klas.
+Initialiseert een nieuw exemplaar van de [`RasterImageMarker`](../) klasse.
 
 ```csharp
 public RasterImageMarker(RasterImageMarker other)
@@ -57,18 +57,18 @@ public RasterImageMarker(RasterImageMarker other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | RasterImageMarker | De andere[`RasterImageMarker`](../) om gegevens van te kopiëren. |
+| other | RasterImageMarker | De andere [`RasterImageMarker`](../) om gegevens van te kopiëren. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * class [RasterImageMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

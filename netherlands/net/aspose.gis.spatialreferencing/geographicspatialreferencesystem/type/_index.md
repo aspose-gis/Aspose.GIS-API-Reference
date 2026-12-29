@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.Type
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeographicSpatialReferenceSystem eigendom. RetourneertGeographic .
+title: "GeographicSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeographicSpatialReferenceSystem eigenschap. Retourneert Geographic"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/type/
 ---
 ## GeographicSpatialReferenceSystem.Type property
 
-RetourneertGeographic .
+Retourneert Geographic.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeographicSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

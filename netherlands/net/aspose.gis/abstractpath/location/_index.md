@@ -1,27 +1,27 @@
 ---
-title: AbstractPath.Location
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath eigendom. Krijgt een tekenreeksrepresentatie van de locatie hiervanAbstractPath .
+title: "AbstractPath.Location"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath‑eigenschap. Haalt een tekenreeksrepresentatie op van de locatie van deze AbstractPath"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis/abstractpath/location/
 ---
 ## AbstractPath.Location property
 
-Krijgt een tekenreeksrepresentatie van de locatie hiervan`AbstractPath` .
+Haalt een tekenreeksrepresentatie op van de locatie van deze `AbstractPath`.
 
 ```csharp
 public abstract string Location { get; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Elke twee[`AbstractPath`](../) dat is gelijk`Location` verwijzen naar hetzelfde bestand of dezelfde map. De tekenreeksrepresentatie moet gebruiken[`Separator`](../separator/) om mapniveaus te scheiden. Voor het lokale bestandssysteem is een locatie bijvoorbeeld een bestandssysteempad, voor Azure-blobs kan het een pad zijn naar de blob binnen een blob-container.
+Elke twee [`AbstractPath`](../)s die gelijke `Location`s hebben, verwijzen naar hetzelfde bestand of dezelfde map. De tekenreeksrepresentatie moet [`Separator`](../separator/) gebruiken om mapniveaus te scheiden. Als voorbeeld is voor het lokale bestandssysteem een locatie een bestandssysteempad, voor Azure‑blobs kan het een pad naar de blob binnen een blobcontainer zijn.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

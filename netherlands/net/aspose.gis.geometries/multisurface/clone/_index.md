@@ -1,7 +1,7 @@
 ---
-title: MultiSurface.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiSurface methode. Kloont deze instantie.
+title: "MultiSurface.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiSurface-methode. Kloont dit exemplaar"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/multisurface/clone/
@@ -14,15 +14,15 @@ Kloont deze instantie.
 public override Geometry Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De kloon van deze instantie
+De kloon van dit exemplaar
 
 ### Zie ook
 
 * class [Geometry](../../geometry/)
 * class [MultiSurface](../)
-* naamruimte [Aspose.Gis.Geometries](../../multisurface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

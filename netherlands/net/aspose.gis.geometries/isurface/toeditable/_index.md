@@ -1,20 +1,20 @@
 ---
-title: ISurface.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: ISurface methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "ISurface.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ISurface-methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/isurface/toeditable/
 ---
 ## ISurface.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public Surface ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
@@ -22,7 +22,7 @@ Een bewerkbare kopie van deze geometrie.
 
 * class [Surface](../../surface/)
 * interface [ISurface](../)
-* naamruimte [Aspose.Gis.Geometries](../../isurface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

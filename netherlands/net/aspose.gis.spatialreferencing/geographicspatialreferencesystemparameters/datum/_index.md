@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Datum
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeographicSpatialReferenceSystemParameters eigendom. Datum van geografische SRS. Standaard isWgs84 .
+title: "GeographicSpatialReferenceSystemParameters.Datum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeographicSpatialReferenceSystemParameters eigenschap. Datum van geografisch SRS. Standaard is Wgs84"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/datum/
 ---
 ## GeographicSpatialReferenceSystemParameters.Datum property
 
-Datum van geografische SRS. Standaard is[`Wgs84`](../../geographicdatum/wgs84/) .
+Datum van geografisch SRS. Standaard is [`Wgs84`](../../geographicdatum/wgs84/).
 
 ```csharp
 public GeographicDatum Datum { get; set; }
@@ -18,7 +18,7 @@ public GeographicDatum Datum { get; set; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

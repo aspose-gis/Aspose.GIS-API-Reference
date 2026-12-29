@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePolygons
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoGenerator methode. Creëert een nieuwe IPolygon Enumerator met een bepaald aantal willekeurige items allemaal binnen een bepaald bereik.
+title: "GeoGenerator.ProducePolygons"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoGenerator-methode. Maakt een nieuwe IPolygon Enumerator met een opgegeven aantal willekeurige items, allemaal binnen een opgegeven extent."
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geotools/geogenerator/producepolygons/
 ---
 ## GeoGenerator.ProducePolygons method
 
-Creëert een nieuwe IPolygon Enumerator met een bepaald aantal willekeurige items, allemaal binnen een bepaald bereik.
+Maakt een nieuwe IPolygon Enumerator aan met een opgegeven aantal willekeurige items, allemaal binnen een opgegeven extent.
 
 ```csharp
 public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGeneratorOptions options)
@@ -16,21 +16,21 @@ public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGenerato
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Extent | Gespecificeerd gebied (zie[`Omvang`](../../../aspose.gis/extent/)) |
-| options | PolygonGeneratorOptions | Opties voor het maken van veelhoeken (zie[`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
+| rect | Extent | Gespecificeerd gebied (zie [`Extent`](../../../aspose.gis/extent/)) |
+| options | PolygonGeneratorOptions | Polygooncreatie-opties (zie [`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
 
-### Winstwaarde
+### Retourwaarde
 
-Reeks veelhoeken (zie opsomming van[`IPolygoon`](../../../aspose.gis.geometries/ipolygon/))
+Array van polygonen (zie enumeratie van [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Het aantal polygonen moet groter zijn dan één. |
-| NullReferenceException | Omvang moet een waarde hebben (niet NULL zijn) |
-| ArgumentException | De minimale en maximale lengtes moeten ongelijk zijn en groter dan 0 |
-| ArgumentException | De maximale lengte moet groter zijn dan de minimale |
+| ArgumentOutOfRangeException | Aantal polygonen moet groter dan één zijn. |
+| NullReferenceException | Extent moet een waarde hebben (mag niet NULL zijn) |
+| ArgumentException | De minimum- en maximumlengtes moeten ongelijk en groter dan 0 zijn. |
+| ArgumentException | De maximumlengte moet groter zijn dan de minimum |
 
 ### Zie ook
 
@@ -38,7 +38,7 @@ Reeks veelhoeken (zie opsomming van[`IPolygoon`](../../../aspose.gis.geometries/
 * class [Extent](../../../aspose.gis/extent/)
 * class [PolygonGeneratorOptions](../../polygongeneratoroptions/)
 * class [GeoGenerator](../)
-* naamruimte [Aspose.Gis.GeoTools](../../geogenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

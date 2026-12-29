@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateCompound
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Maak samengestelde SRS.
+title: "SpatialReferenceSystem.CreateCompound"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem-methode. Maak een samengestelde SRS"
 type: docs
 weight: 340
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/createcompound/
 ---
 ## SpatialReferenceSystem.CreateCompound method
 
-Maak samengestelde SRS.
+Maak een samengesteld SRS aan.
 
 ```csharp
 public static CompoundSpatialReferenceSystem CreateCompound(string name, 
@@ -17,28 +17,28 @@ public static CompoundSpatialReferenceSystem CreateCompound(string name,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van nieuwe SRS. |
-| head | SpatialReferenceSystem | Hoofd SRS van nieuwe SRS. |
-| tail | SpatialReferenceSystem | Staart SRS van nieuwe SRS. |
-| identifier | Identifier | Identifier, die zal worden toegevoegd aan SRS. Het toevoegen van een identifier heeft geen invloed op andere SRS-parameters. Het is aan u om te zorgen voor consistentie van identifier en SRS-parameters. |
+| naam | String | Naam van nieuwe SRS. |
+| kop | SpatialReferenceSystem | Kop-SRS van nieuwe SRS. |
+| staart | SpatialReferenceSystem | Staart-SRS van nieuwe SRS. |
+| identificatie | Identificatie | Identifier die aan SRS wordt gekoppeld. Het koppelen van een Identifier wijzigt geen andere SRS‑parameters. Het is aan jou om de consistentie van de identifier en SRS‑parameters te waarborgen. |
 
-### Winstwaarde
+### Retourwaarde
 
 Nieuwe samengestelde SRS.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk argument behalve*identifier* is`null` . |
-| InvalidOperationException | *head* of*tail* zijn zelf samengestelde SRS. |
+| ArgumentNullException | Elk argument behalve *identifier* is `null`. |
+| InvalidOperationException | *head* of *tail* zijn zelf samengestelde SRS. |
 
 ### Zie ook
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanCreateLayers
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+title: "FileDriver.CanCreateLayers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileDriver-eigenschap. Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/filedriver/cancreatelayers/
 ---
 ## FileDriver.CanCreateLayers property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken.
 
 ```csharp
 public abstract bool CanCreateLayers { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma vectorlagen kan maken; anders,`false` .
+`true`, als deze driver vectorlagen kan maken; anders `false`.
 
 ### Zie ook
 
 * class [FileDriver](../)
-* naamruimte [Aspose.Gis](../../filedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

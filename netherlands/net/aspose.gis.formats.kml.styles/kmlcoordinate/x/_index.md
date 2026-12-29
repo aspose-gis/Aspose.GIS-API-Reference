@@ -1,14 +1,14 @@
 ---
-title: KmlCoordinate.X
-second_title: Aspose.GIS voor .NET API-referentie
-description: KmlCoordinate eigendom. De Xcomponent van een punt. De standaardwaarde is 05.
+title: "KmlCoordinate.X"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "KmlCoordinate property. Het X‑component van een punt. Standaardwaarde is 0,5"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.kml.styles/kmlcoordinate/x/
 ---
 ## KmlCoordinate.X property
 
-De X-component van een punt. De standaardwaarde is 0,5.
+Het X‑component van een punt. Standaardwaarde is 0.5.
 
 ```csharp
 public double X { get; set; }
@@ -17,7 +17,7 @@ public double X { get; set; }
 ### Zie ook
 
 * class [KmlCoordinate](../)
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

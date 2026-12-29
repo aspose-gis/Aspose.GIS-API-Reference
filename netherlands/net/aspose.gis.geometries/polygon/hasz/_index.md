@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasZ
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon eigendom. Krijgt een waarde die aangeeft of deze instantie een Zcoördinaat heeft.
+title: "Polygon.HasZ"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon-eigenschap. Haalt een waarde op die aangeeft of dit exemplaar een Z-coördinaat heeft."
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/polygon/hasz/
 ---
 ## Polygon.HasZ property
 
-Krijgt een waarde die aangeeft of deze instantie een Z-coördinaat heeft.
+Haalt een waarde op die aangeeft of deze instantie een Z-coördinaat heeft.
 
 ```csharp
 public override bool HasZ { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie een Z-coördinaat heeft; anders,`false` .
+`true` als deze instantie een Z-coördinaat heeft; anders `false`.
 
 ### Zie ook
 
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Point.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: Point methode. Bepaalt of het opgegeven object gelijk is aan het huidige object.
+title: "Point.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Point-methode. Bepaalt of het opgegeven object gelijk is aan het huidige object"
 type: docs
 weight: 120
 url: /nl/net/aspose.gis.geometries/point/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | Het object dat moet worden vergeleken met het huidige object. |
+| obj | Object | Het object om te vergelijken met het huidige object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het opgegeven object gelijk is aan het huidige object; anders, vals.
+true als het opgegeven object gelijk is aan het huidige object; anders false.
 
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(IPoint other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IPoint | Een object om te vergelijken met dit object. |
+| andere | IPoint | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

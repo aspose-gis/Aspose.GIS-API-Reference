@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Geeft de bestandsnaam en extensie hiervan terugAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath‑methode. Retourneert de bestandsnaam en extensie van deze AbstractPath"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-Geeft de bestandsnaam en extensie hiervan terug[`AbstractPath`](../) .
+Retourneert de bestandsnaam en extensie van deze [`AbstractPath`](../).
 
 ```csharp
 public string GetFileName()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De karakters na de laatste[`Separator`](../separator/) karakter in de[`Location`](../location/) . Als het laatste teken het[`Separator`](../separator/) teken, wordt een lege string geretourneerd. Als er geen is[`Separator`](../separator/) karakters in de[`Location`](../location/) , de[`Location`](../location/) zelf wordt geretourneerd.
+De tekens na het laatste [`Separator`](../separator/)‑teken in de [`Location`](../location/). Als het laatste teken het [`Separator`](../separator/)‑teken is, wordt een lege tekenreeks geretourneerd. Als er geen [`Separator`](../separator/)‑tekens in de [`Location`](../location/) aanwezig zijn, wordt de [`Location`](../location/) zelf geretourneerd.
 
-### Voorbeelden
+## Voorbeelden
 
-Voor een`AbstractPath` met[`Location`](../location/) gelijk aan`"/map/bestand.txt"` en[`Separator`](../separator/) gelijk aan`/'` , retourneert deze methode`"bestand.txt"` .
+Voor een `AbstractPath` met [`Location`](../location/) gelijk aan `"/directory/file.txt"` en [`Separator`](../separator/) gelijk aan `'/'`, retourneert deze methode `"file.txt"`.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

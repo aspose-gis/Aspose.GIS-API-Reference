@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.GetHashCode
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon methode. Dient als de standaard hashfunctie.
+title: "CurvePolygon.GetHashCode"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon methode. Dient als de standaard hash-functie"
 type: docs
 weight: 130
 url: /nl/net/aspose.gis.geometries/curvepolygon/gethashcode/
@@ -14,14 +14,14 @@ Dient als de standaard hash-functie.
 public override int GetHashCode()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een hash-code voor het huidige object.
+Een hashcode voor het huidige object.
 
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

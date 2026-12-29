@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon methode. Vindt een punt dat zich gegarandeerd op deze gebogen veelhoek bevindt.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon methode. Vindt een punt dat gegarandeerd op dit gebogen veelhoek ligt"
 type: docs
 weight: 150
 url: /nl/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-Vindt een punt dat zich gegarandeerd op deze gebogen veelhoek bevindt.
+Vindt een punt dat gegarandeerd op dit gebogen polygoon ligt.
 
 ```csharp
 public override IPoint GetPointOnSurface()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een punt op deze gebogen veelhoek. Een leeg punt als deze gebogen veelhoek geen interieur heeft.
+Een punt op dit gebogen veelhoek. Een leeg punt als dit gebogen veelhoek geen binnenkant heeft.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | gebogen polygoon is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
+| InvalidOperationException | Gebogen veelhoek is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
 
 ### Zie ook
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

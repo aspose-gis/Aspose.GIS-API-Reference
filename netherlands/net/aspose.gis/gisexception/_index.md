@@ -1,30 +1,30 @@
 ---
-title: Class GisException
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.GisException klas. De uitzondering die optreedt wanneer er een fout optreedt tijdens GISgegevensverwerking.
+title: "Klasse GisException"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.GisException class. De uitzondering die wordt gegooid wanneer er een fout optreedt tijdens de verwerking van GIS-gegevens"
 type: docs
-weight: 1240
+weight: 3020
 url: /nl/net/aspose.gis/gisexception/
 ---
 ## GisException class
 
-De uitzondering die optreedt wanneer er een fout optreedt tijdens GIS-gegevensverwerking.
+De uitzondering die wordt gegooid wanneer een fout optreedt tijdens de verwerking van GIS-gegevens.
 
 ```csharp
 public class GisException : Exception
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | Initialiseert een nieuw exemplaar van het`GisException` klasse. |
-| [GisException](gisexception/#constructor_1)(string) | Initialiseert een nieuw exemplaar van het`GisException` klasse. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | Initialiseert een nieuw exemplaar van het`GisException` klasse. |
+| [GisException](gisexception/#constructor)() | Initialiseert een nieuw exemplaar van de `GisException`-klasse. |
+| [GisException](gisexception/#constructor_1)(string) | Initialiseert een nieuw exemplaar van de `GisException`-klasse. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | Initialiseert een nieuw exemplaar van de `GisException`-klasse. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

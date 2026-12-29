@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Item
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttributeCollection eigendom. Haalt of stelt deFeatureAttribute op de opgegeven index.
+title: "FeatureAttributeCollection.Item"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttributeCollection property. Haalt de FeatureAttribute op of stelt deze in op de opgegeven index"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-Haalt of stelt de[`FeatureAttribute`](../../featureattribute/) op de opgegeven index.
+Haalt op of stelt de [`FeatureAttribute`](../../featureattribute/) in op de opgegeven index.
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }
@@ -16,31 +16,31 @@ public FeatureAttribute this[int index] { get; set; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| index | De op nul gebaseerde index van het kenmerk dat moet worden opgehaald of ingesteld. |
+| index | De nulgebaseerde index van het attribuut om op te halen of in te stellen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het attribuut bij de opgegeven index.
+Het attribuut op de opgegeven index.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | De index is buiten bereik. |
-| InvalidOperationException | Poging om een vergrendelde verzameling te wijzigen. |
+| ArgumentOutOfRangeException | De index valt buiten het bereik. |
+| InvalidOperationException | Poging om een vergrendelde collectie te wijzigen. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* naamruimte [Aspose.Gis](../../featureattributecollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FeatureAttributeCollection indexer (2 of 2)
 
-Haalt of stelt de[`FeatureAttribute`](../../featureattribute/) met een opgegeven naam.
+Haalt op of stelt de [`FeatureAttribute`](../../featureattribute/) met een opgegeven naam in.
 
 ```csharp
 public FeatureAttribute this[string name] { get; }
@@ -48,23 +48,23 @@ public FeatureAttribute this[string name] { get; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| name | Naam van de attributen. |
+| naam | Naam van de attributen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het kenmerk met de opgegeven naam, of`null` als het niet gevonden wordt.
+Het attribuut met de opgegeven naam, of `null` als het niet wordt gevonden.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* naamruimte [Aspose.Gis](../../featureattributecollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

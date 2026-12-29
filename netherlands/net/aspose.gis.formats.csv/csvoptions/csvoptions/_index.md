@@ -1,14 +1,14 @@
 ---
-title: CsvOptions.CsvOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: CsvOptions constructeur. Nieuwe instantie maken.
+title: "CsvOptions.CsvOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CsvOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.csv/csvoptions/csvoptions/
 ---
 ## CsvOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public CsvOptions()
@@ -17,7 +17,7 @@ public CsvOptions()
 ### Zie ook
 
 * class [CsvOptions](../)
-* naamruimte [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MultiPoint.Dimension
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiPoint eigendom. Krijgt de topologische dimensie hiervanGeometry .
+title: "MultiPoint.Dimension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiPoint-eigenschap. Haalt de topologische dimensie van deze Geometry op"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/multipoint/dimension/
 ---
 ## MultiPoint.Dimension property
 
-Krijgt de topologische dimensie hiervan[`Geometry`](../../geometry/) .
+Haalt de topologische dimensie van deze [`Geometry`](../../geometry/) op.
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiPoint](../)
-* naamruimte [Aspose.Gis.Geometries](../../multipoint/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

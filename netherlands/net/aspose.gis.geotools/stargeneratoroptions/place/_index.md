@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.Place
-second_title: Aspose.GIS voor .NET API-referentie
-description: StarGeneratorOptions eigendom. Modus plaatsen in gegenereerde cellen.
+title: "StarGeneratorOptions.Place"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "StarGeneratorOptions-eigenschap. Plaatsingsmodus in gegenereerde cellen"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geotools/stargeneratoroptions/place/
 ---
 ## StarGeneratorOptions.Place property
 
-Modus plaatsen in gegenereerde cellen.
+Plaatsingsmodus in gegenereerde cellen.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [StarGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

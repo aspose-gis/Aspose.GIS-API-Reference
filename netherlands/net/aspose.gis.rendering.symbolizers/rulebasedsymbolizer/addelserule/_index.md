@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.AddElseRule
-second_title: Aspose.GIS voor .NET API-referentie
-description: RuleBasedSymbolizer methode. Voegt een symbolizer toe die zal worden toegepast op objecten die niet overeenkomen met enige filterregel.
+title: "RuleBasedSymbolizer.AddElseRule"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RuleBasedSymbolizer methode. Voegt een symbolizer toe die wordt toegepast op features die niet overeenkomen met een filterregel"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/addelserule/
 ---
 ## RuleBasedSymbolizer.AddElseRule method
 
-Voegt een symbolizer toe die zal worden toegepast op objecten die niet overeenkomen met enige filterregel.
+Voegt een symbolizer toe die wordt toegepast op features die niet overeenkomen met een filterregel.
 
 ```csharp
 public void AddElseRule(VectorSymbolizer symbolizer)
@@ -16,19 +16,19 @@ public void AddElseRule(VectorSymbolizer symbolizer)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | Een symboliseerder. |
+| symbolizer | VectorSymbolizer | Een symbolizer. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
+| ArgumentNullException | Argument is `null`. |
 
 ### Zie ook
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.IsEquivalent
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem methode. Detecteert of deze SRS gelijkwaardig is aan andere SRS. .
+title: "SpatialReferenceSystem.IsEquivalent"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem methode. Detecteert of dit SRS gelijk is aan een ander SRS."
 type: docs
 weight: 220
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/
 ---
 ## IsEquivalent(SpatialReferenceSystem)
 
-Detecteert of deze SRS gelijkwaardig is aan andere SRS. .
+Detecteert of dit SRS equivalent is aan een ander SRS.
 
 ```csharp
 public virtual bool IsEquivalent(SpatialReferenceSystem other)
@@ -16,23 +16,23 @@ public virtual bool IsEquivalent(SpatialReferenceSystem other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | SpatialReferenceSystem | Andere SRS. |
+| andere | SpatialReferenceSystem | Andere SRS. |
 
-### Winstwaarde
+### Retourwaarde
 
-bool-waarde, die aangeeft of deze SRS gelijk is aan andere SRS.
+bool-waarde, die aangeeft of deze SRS equivalent is aan een andere SRS.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(SpatialReferenceSystem, SpatialReferenceSystem)
 
-Bepaalt of twee SRS equivalent zijn. Dezelfde coördinaten van equivalente SRS komen overeen met dezelfde plaats op aarde. Sommige parameters van equivalente SRS kunnen verschillen, bijvoorbeeld[`Name`](../../identifiableobject/name/) .
+Bepaalt of twee SRS gelijk zijn. Zelfde coördinaten van gelijkwaardige SRS komen overeen met dezelfde plaats op aarde. Sommige parameters van gelijkwaardige SRS kunnen verschillend zijn, bijvoorbeeld [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSystem srs2)
@@ -43,14 +43,14 @@ public static bool IsEquivalent(SpatialReferenceSystem srs1, SpatialReferenceSys
 | srs1 | SpatialReferenceSystem | Eerste SRS. |
 | srs2 | SpatialReferenceSystem | Tweede SRS. |
 
-### Winstwaarde
+### Retourwaarde
 
-bool-waarde, die aangeeft of twee SRS equivalent zijn.
+bool-waarde, die aangeeft of twee SRS gelijk zijn.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

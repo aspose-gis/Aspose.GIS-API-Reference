@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Covers
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry methode. Bepaalt of deze geometrie een gespecificeerde geometrie dekt.
+title: "IGeometry.Covers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry-methode. Bepaalt of deze geometrie een opgegeven geometrie dekt"
 type: docs
 weight: 150
 url: /nl/net/aspose.gis.geometries/igeometry/covers/
 ---
 ## IGeometry.Covers method
 
-Bepaalt of deze geometrie een gespecificeerde geometrie dekt.
+Bepaalt of deze geometrie een opgegeven geometrie dekt.
 
 ```csharp
 public bool Covers(IGeometry other)
@@ -16,23 +16,23 @@ public bool Covers(IGeometry other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie. |
+| andere | IGeometry | Een geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als deze geometrie een andere geometrie "ruimtelijk bedekt".`false` anders.
+`true` als deze geometrie "spatially covers" een andere geometrie. `false` anders.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode test of de ene geometrie een andere dekt in termen van DE-9IM intersectiematrix. De ene geometrie dekt een andere, als de geometrie elk punt van een andere geometrie bevat. Deze methode is vergelijkbaar met[`SpatiallyContains`](../spatiallycontains/) , maar keert terug`true` vaker, omdat het geen onderscheid maakt tussen binnen- en grenspunten. Dus als geometrie A op grens van geometrie B ligt,[`SpatiallyContains`](../spatiallycontains/) geeft terug`false` , terwijl deze methode terugkeert`true`. Deze methode is gelijk aan:
+Deze methode test of de ene geometrie de andere dekt volgens de DE-9IM-intersectiematrix. Een geometrie dekt een andere, als de geometrie elk punt van de andere geometrie bevat. Deze methode is vergelijkbaar met [`SpatiallyContains`](../spatiallycontains/), maar geeft vaker `true` terug, omdat er geen onderscheid wordt gemaakt tussen binnen- en randpunten. Dus, als geometrie A op de rand van geometrie B ligt, geeft [`SpatiallyContains`](../spatiallycontains/) `false` terug, terwijl deze methode `true` teruggeeft. Deze methode is equivalent aan:
 
 ```csharp
 this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relate(other, "***T**FF*) || this.Relate(other, "***T*FF*");
@@ -43,7 +43,7 @@ this.Relate(other, "T*****FF*") || this.Relate(other, "*T****FF*") || this.Relat
 * method [SpatiallyContains](../spatiallycontains/)
 * method [CoveredBy](../coveredby/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

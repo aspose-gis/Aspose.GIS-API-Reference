@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.TopoJson
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.TopoJson naamruimte biedt klassen voor het werken met TopoJSONindeling.
+title: "Aspose.Gis.Formats.TopoJson"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.TopoJson namespace biedt klassen voor het werken met het TopoJSON-formaat"
 type: docs
-weight: 200
+weight: 450
 url: /nl/net/aspose.gis.formats.topojson/
 ---
-`Aspose.Gis.Formats.TopoJson` naamruimte biedt klassen voor het werken met TopoJSON-indeling.
+`Aspose.Gis.Formats.TopoJson` namespace biedt klassen voor het werken met TopoJSON-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [TopoJsonDriver](./topojsondriver/) | Een stuurprogramma voor het TopoJSON-formaat. |
-| [TopoJsonOptions](./topojsonoptions/) | Driverspecifieke opties voor TopoJSON-indeling. |
-| [TopoJsonTransform](./topojsontransform/) | Een transformatieobject dat kan worden gebruikt om coördinaten te kwantiseren bij het schrijven van een TopoJSON-bestand. |
+| [TopoJsonDriver](./topojsondriver/) | Een driver voor het TopoJSON-formaat. |
+| [TopoJsonOptions](./topojsonoptions/) | Driverspecifieke opties voor het TopoJSON-formaat. |
+| [TopoJsonTransform](./topojsontransform/) | Een transformatie‑object dat kan worden gebruikt om coördinaten te kwantiseren bij het schrijven van een TopoJSON‑bestand. |
 
 

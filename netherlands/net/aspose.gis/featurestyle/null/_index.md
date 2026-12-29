@@ -1,14 +1,14 @@
 ---
-title: FeatureStyle.Null
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureStyle eigendom. Krijgt een instantie van nullstijl.
+title: "FeatureStyle.Null"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureStyle eigenschap. Haalt een instantie van null‑stijl op"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis/featurestyle/null/
 ---
 ## FeatureStyle.Null property
 
-Krijgt een instantie van null-stijl.
+Haalt een exemplaar van een null‑stijl op.
 
 ```csharp
 public static IFeatureStyle Null { get; }
@@ -18,7 +18,7 @@ public static IFeatureStyle Null { get; }
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* naamruimte [Aspose.Gis](../../featurestyle/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

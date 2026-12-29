@@ -1,14 +1,14 @@
 ---
-title: Geometry.SpatiallyContains
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry methode. Bepaalt of deze geometrie ruimtelijk een gespecificeerde geometrie bevat.
+title: "Geometry.SpatiallyContains"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-methode. Bepaalt of deze geometrie een opgegeven geometrie ruimtelijk bevat."
 type: docs
 weight: 360
 url: /nl/net/aspose.gis.geometries/geometry/spatiallycontains/
 ---
 ## Geometry.SpatiallyContains method
 
-Bepaalt of deze geometrie ruimtelijk een gespecificeerde geometrie bevat.
+Bepaalt of deze geometrie ruimtelijk een opgegeven geometrie bevat.
 
 ```csharp
 public bool SpatiallyContains(IGeometry other)
@@ -16,23 +16,23 @@ public bool SpatiallyContains(IGeometry other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie. |
+| andere | IGeometry | Een geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true`als deze geometrie "ruimtelijk" een andere geometrie bevat.`false` anders.
+`true` als deze geometrie een andere geometrie "spatially contains". `false` anders.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) van geometrieën is niet gelijk. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode test of een geometrie een andere bevat in termen van DE-9IM intersectiematrix. Deze methode is gelijk aan:
+Deze methode test of een geometrie een andere bevat volgens de DE-9IM intersectiematrix. Deze methode is equivalent aan:
 
 ```csharp
 other.Within(this);
@@ -44,7 +44,7 @@ other.Within(this);
 * method [Covers](../../igeometry/covers/)
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Aspose.GIS voor .NET API-referentie
-description: ConversionOptions eigendom. Een aangepaste converter voor attributen. Hiermee kunnen we bestemmingskenmerken hernoemen of uitsluiten. Zo nietnull wordt het aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat het indien nodig wordt gewijzigd.
+title: "ConversionOptions.AttributesConverter"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ConversionOptions-eigenschap. Een aangepaste converter voor attributen. Het stelt ons in staat om bestemmingsattributen te hernoemen of uit te sluiten. Indien niet null wordt deze voor elk attribuut van de bronlaag aangeroepen en wordt verwacht dat het indien nodig wordt aangepast."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-Een aangepaste converter voor attributen. Hiermee kunnen we bestemmingskenmerken hernoemen of uitsluiten. Zo niet`null` wordt het aangeroepen voor elk attribuut van de bronlaag en wordt verwacht dat het indien nodig wordt gewijzigd.
+Aangepaste converter voor attributen. Het stelt ons in staat om bestemmingsattributen te hernoemen of uit te sluiten. Als het niet `null` is, wordt het voor elk attribuut van de bronlaag aangeroepen en wordt verwacht dat het indien nodig wijzigt.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Het gegevenstype van het attribuut kan ook worden gewijzigd.
+Het attribuutdatatype kan ook worden gewijzigd.
 
 ### Zie ook
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* naamruimte [Aspose.Gis](../../conversionoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

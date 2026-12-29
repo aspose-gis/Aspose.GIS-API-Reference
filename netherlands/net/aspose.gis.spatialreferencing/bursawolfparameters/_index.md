@@ -1,41 +1,41 @@
 ---
-title: Class BursaWolfParameters
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.BursaWolfParameters klas. Klasse die parameters bevat van de BursaWolfformule om te transformeren naar een ander datum.
+title: "Klasse BursaWolfParameters"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.BursaWolfParameters klasse. Klasse die parameters van de BursaWolf-formule bevat om te transformeren naar een ander datum."
 type: docs
-weight: 2050
+weight: 4500
 url: /nl/net/aspose.gis.spatialreferencing/bursawolfparameters/
 ---
 ## BursaWolfParameters class
 
-Klasse die parameters bevat van de Bursa-Wolf-formule om te transformeren naar een ander datum.
+Klasse die parameters van de Bursa‑Wolf‑formule bevat om naar een ander datum te transformeren.
 
 ```csharp
 public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Maakt een nieuw exemplaar van`BursaWolfParameters` . |
-| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Maakt een nieuw exemplaar van`BursaWolfParameters` . |
+| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Maakt een nieuwe instantie van `BursaWolfParameters`. |
+| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Maakt een nieuwe instantie van `BursaWolfParameters`. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | Speciale waarde, die aangeeft dat parameters onbekend zijn. |
-| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Dx in meter. |
+| static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | Speciale waarde, die aangeeft dat de parameters onbekend zijn. |
+| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Dx in meters. |
 | [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Dy in meters. |
-| [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Dz in meter. |
-| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Bepaal of deze instantie is[`Null`](./null/) . |
-| [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Rx in seconden. |
-| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Ry in seconden. |
-| [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Rz in seconden. |
+| [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Dz in meters. |
+| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Bepaal of deze instantie [`Null`](./null/) is. |
+| [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Rx in seconds. |
+| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Ry in seconds. |
+| [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Rz in seconds. |
 | [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | Schaal in delen per miljoen. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
@@ -47,7 +47,7 @@ public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

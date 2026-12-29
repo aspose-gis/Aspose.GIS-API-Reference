@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.Airy
-second_title: Aspose.GIS voor .NET API-referentie
-description: Ellipsoid eigendom. Luchtige ellipsoïde.
+title: "Ellipsoid.Airy"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Ellipsoid-eigenschap. Airy-ellipsoïde"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.spatialreferencing/ellipsoid/airy/
 ---
 ## Ellipsoid.Airy property
 
-Luchtige ellipsoïde.
+Airy-ellipsoïde.
 
 ```csharp
 public static Ellipsoid Airy { get; }
@@ -17,7 +17,7 @@ public static Ellipsoid Airy { get; }
 ### Zie ook
 
 * class [Ellipsoid](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

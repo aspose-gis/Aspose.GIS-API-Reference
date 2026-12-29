@@ -1,14 +1,14 @@
 ---
-title: Polygon.Polygon
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon constructeur. Initialiseert een nieuw exemplaar van hetPolygon klasse.
+title: "Polygon.Polygon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon-constructor. Initialiseert een nieuw exemplaar van de Polygon-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Polygon`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Polygon`](../) klasse.
 
 ```csharp
 public Polygon()
@@ -17,14 +17,14 @@ public Polygon()
 ### Zie ook
 
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Polygon`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Polygon`](../) klasse.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
@@ -36,22 +36,22 @@ public Polygon(ILinearRing exteriorRing)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Polygon`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`Polygon`](../) klasse.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
@@ -64,15 +64,15 @@ public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

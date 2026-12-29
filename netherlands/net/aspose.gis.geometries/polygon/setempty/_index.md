@@ -1,14 +1,14 @@
 ---
-title: Polygon.SetEmpty
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon methode. Maakt ditGeometry leeg.
+title: "Polygon.SetEmpty"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon-methode. Maakt deze geometrie leeg"
 type: docs
 weight: 150
 url: /nl/net/aspose.gis.geometries/polygon/setempty/
 ---
 ## Polygon.SetEmpty method
 
-Maakt dit[`Geometry`](../../geometry/) leeg.
+Maakt deze [`Geometry`](../../geometry/) leeg.
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### Zie ook
 
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

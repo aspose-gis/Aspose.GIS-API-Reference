@@ -1,28 +1,32 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Aspose.GIS voor .NET API-referentie
-description: IPolygon eigendom. Krijgt de buitenste ring.
+title: "IPolygon.ExteriorRing"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IPolygon eigenschap. Geeft de buitenring terug"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/ipolygon/exteriorring/
 ---
 ## IPolygon.ExteriorRing property
 
-Krijgt de buitenste ring.
+Haalt de buitenste ring op.
 
 ```csharp
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Eigendoms-waarde
+### Retourwaarde
 
-De buitenste ring.
+De buitenring.
+
+### Property Value
+
+De buitenring.
 
 ### Zie ook
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../ipolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

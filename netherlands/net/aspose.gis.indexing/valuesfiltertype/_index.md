@@ -1,0 +1,31 @@
+---
+title: "Enum ValuesFilterType"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Indexing.ValuesFilterType enum."
+type: docs
+weight: 3180
+url: /nl/net/aspose.gis.indexing/valuesfiltertype/
+---
+## ValuesFilterType enumeration
+
+```csharp
+public enum ValuesFilterType
+```
+
+### Waarden
+
+| Naam | Waarde | Beschrijving |
+| --- | --- | --- |
+| Greater | `0` |  |
+| Smaller | `1` |  |
+| GreaterOrEqual | `2` |  |
+| SmallerOrEqual | `3` |  |
+| Equal | `4` |  |
+| NotEqual | `5` |  |
+
+### Zie ook
+
+* namespace [Aspose.Gis.Indexing](../../aspose.gis.indexing/)
+* assembly [Aspose.GIS](../../)
+
+

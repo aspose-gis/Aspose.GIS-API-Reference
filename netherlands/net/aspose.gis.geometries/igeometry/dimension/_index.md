@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Dimension
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry eigendom. Krijgt de topologische dimensie hiervanIGeometry . Als de afmeting onbekend is bijv. voor een lege GEOMETRYCOLLECTIONPoint wordt geretourneerd.
+title: "IGeometry.Dimension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry eigenschap. Haalt de topologische dimensie van deze IGeometry op. Als de dimensie onbekend is, bijvoorbeeld bij een lege GEOMETRYCOLLECTION, wordt Point geretourneerd"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/igeometry/dimension/
 ---
 ## IGeometry.Dimension property
 
-Krijgt de topologische dimensie hiervan[`IGeometry`](../) . Als de afmeting onbekend is (bijv. voor een lege GEOMETRYCOLLECTION)Point wordt geretourneerd.
+Haalt de topologische dimensie van deze [`IGeometry`](../) op. Als de dimensie onbekend is (bijvoorbeeld bij een lege GEOMETRYCOLLECTION) wordt Point geretourneerd.
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

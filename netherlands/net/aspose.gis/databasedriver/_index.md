@@ -1,20 +1,20 @@
 ---
-title: Class DatabaseDriver
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.DatabaseDriver klas. Een stuurprogramma voor een specifiek databasegebaseerd formaat.
+title: "Klasse DatabaseDriver"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.DatabaseDriver klasse. Een driver voor een specifiek op een database gebaseerd formaat"
 type: docs
-weight: 60
+weight: 1410
 url: /nl/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
 
-Een stuurprogramma voor een specifiek database-gebaseerd formaat.
+Een driver voor een specifiek op een database gebaseerd formaat.
 
 ```csharp
 public abstract class DatabaseDriver : Driver
 ```
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
@@ -23,7 +23,7 @@ public abstract class DatabaseDriver : Driver
 ### Zie ook
 
 * class [Driver](../driver/)
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

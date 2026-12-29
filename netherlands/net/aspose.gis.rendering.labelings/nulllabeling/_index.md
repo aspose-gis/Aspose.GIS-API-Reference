@@ -1,14 +1,14 @@
 ---
-title: Class NullLabeling
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Labelings.NullLabeling klas. DeNullLabeling slaat het labelen van een geometrie over waarop het is toegepast.
+title: "Klasse NullLabeling"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Labelings.NullLabeling klasse. De NullLabeling slaat labelen van een geometrie over waarop het wordt toegepast"
 type: docs
-weight: 1670
+weight: 4120
 url: /nl/net/aspose.gis.rendering.labelings/nulllabeling/
 ---
 ## NullLabeling class
 
-De`NullLabeling` slaat het labelen van een geometrie over waarop het is toegepast.
+De `NullLabeling` slaat labelen van een geometrie over waarop het wordt toegepast.
 
 ```csharp
 public class NullLabeling : Labeling
@@ -18,12 +18,12 @@ public class NullLabeling : Labeling
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Krijgt een instantie van`NullLabeling` . |
+| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Haalt een instantie van `NullLabeling` op. |
 
 ### Zie ook
 
 * class [Labeling](../labeling/)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

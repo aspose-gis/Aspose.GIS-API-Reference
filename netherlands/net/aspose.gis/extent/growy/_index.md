@@ -1,14 +1,14 @@
 ---
-title: Extent.GrowY
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent methode. Groeit zo lang langs de Yas zodat het de opgegeven waarde bevat.
+title: "Extent.GrowY"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-methode. Vergroot dit extent langs de Y-as zodat het de opgegeven waarde omvat."
 type: docs
 weight: 180
 url: /nl/net/aspose.gis/extent/growy/
 ---
 ## Extent.GrowY method
 
-Groeit zo lang langs de Y-as zodat het de opgegeven waarde bevat.
+Vergroot deze extent langs de Y-as zodat de opgegeven waarde wordt opgenomen.
 
 ```csharp
 public void GrowY(double value)
@@ -16,12 +16,12 @@ public void GrowY(double value)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| value | Double | Waarde om op te nemen. |
+| waarde | Double | Waarde om op te nemen. |
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

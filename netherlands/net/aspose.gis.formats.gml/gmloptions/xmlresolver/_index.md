@@ -1,14 +1,14 @@
 ---
-title: GmlOptions.XmlResolver
-second_title: Aspose.GIS voor .NET API-referentie
-description: GmlOptions eigendom. EENXmlResolver gebruikt om externe bronnen op te lossen. Standaard isXmlUrlResolver .
+title: "GmlOptions.XmlResolver"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GmlOptions eigenschap. Een XmlResolver die wordt gebruikt om externe bronnen op te lossen. Standaard is XmlUrlResolver"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.formats.gml/gmloptions/xmlresolver/
 ---
 ## GmlOptions.XmlResolver property
 
-EEN`XmlResolver` gebruikt om externe bronnen op te lossen. Standaard isXmlUrlResolver .
+Een `XmlResolver` die wordt gebruikt om externe bronnen op te lossen. Standaard is XmlUrlResolver.
 
 ```csharp
 public XmlResolver XmlResolver { get; set; }
@@ -17,7 +17,7 @@ public XmlResolver XmlResolver { get; set; }
 ### Zie ook
 
 * class [GmlOptions](../)
-* naamruimte [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

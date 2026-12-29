@@ -1,27 +1,27 @@
 ---
-title: Metered.GetConsumptionQuantity
-second_title: Aspose.GIS voor .NET API-referentie
-description: Metered methode. Krijgt verbruiksbestandsgrootte
+title: "Metered.GetConsumptionQuantity"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Metered methode. Haalt de bestandsgrootte van het verbruik op"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/metered/getconsumptionquantity/
 ---
 ## Metered.GetConsumptionQuantity method
 
-Krijgt verbruiksbestandsgrootte
+Haalt bestandsgrootte van verbruik op
 
 ```csharp
 public static decimal GetConsumptionQuantity()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-consumptie hoeveelheid
+verbruikshoeveelheid
 
 ### Zie ook
 
 * class [Metered](../)
-* naamruimte [Aspose.Gis](../../metered/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

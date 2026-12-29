@@ -1,34 +1,34 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeaturesSequence methode. Krijgt een ruimtelijke omvang van deze laag.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeaturesSequence methode. Haalt een ruimtelijke extent op van deze laag"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-Krijgt een ruimtelijke omvang van deze laag.
+Haalt een ruimtelijke omvang van deze laag op.
 
 ```csharp
 public virtual Extent GetExtent()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een ruimtelijke omvang van deze laag.
+Een ruimtelijke extent van deze laag.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | wordt gegenereerd als de laag alleen-schrijven wordt geopend. |
+| InvalidOperationException | wordt gegooid als de laag alleen-wegschrijven is geopend. |
 
 ### Zie ook
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

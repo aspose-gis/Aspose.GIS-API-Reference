@@ -1,14 +1,14 @@
 ---
-title: LocalDatum.LocalDatum
-second_title: Aspose.GIS voor .NET API-referentie
-description: LocalDatum constructeur. Nieuwe instantie maken.
+title: "LocalDatum.LocalDatum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LocalDatum constructor. Maak een nieuw exemplaar."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/localdatum/localdatum/
 ---
 ## LocalDatum constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public LocalDatum(string name, int datumType, Identifier identifier = null)
@@ -16,15 +16,15 @@ public LocalDatum(string name, int datumType, Identifier identifier = null)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | naam van het gegeven. |
+| naam | String | naam van datum. |
 | datumType | Int32 | geheel getal, dat het type datum vertegenwoordigt. |
-| identifier | Identifier | identificatie van gegeven. |
+| identificatie | Identificatie | identificatie van datum. |
 
 ### Zie ook
 
 * class [Identifier](../../identifier/)
 * class [LocalDatum](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

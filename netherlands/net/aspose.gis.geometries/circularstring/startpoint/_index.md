@@ -1,14 +1,14 @@
 ---
-title: CircularString.StartPoint
-second_title: Aspose.GIS voor .NET API-referentie
-description: CircularString eigendom. Retourneert een kopie van het beginpunt van de curve.
+title: "CircularString.StartPoint"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CircularString eigenschap. Retourneert een kopie van het startpunt van de curve"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis.geometries/circularstring/startpoint/
 ---
 ## CircularString.StartPoint property
 
-Retourneert een kopie van het beginpunt van de curve.
+Retourneert een kopie van het startpunt van de curve.
 
 ```csharp
 public override IPoint StartPoint { get; }
@@ -16,7 +16,7 @@ public override IPoint StartPoint { get; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De geometrie is leeg. |
 
@@ -24,7 +24,7 @@ public override IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

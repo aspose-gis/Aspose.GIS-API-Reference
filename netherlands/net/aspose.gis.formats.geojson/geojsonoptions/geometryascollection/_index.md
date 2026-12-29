@@ -1,14 +1,14 @@
 ---
-title: GeoJsonOptions.GeometryAsCollection
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoJsonOptions eigendom. controle vertaling van geometrieën ja  wikkel geometrieën met GeometryCollection type
+title: "GeoJsonOptions.GeometryAsCollection"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoJsonOptions property. regelt de vertaling van geometrieën ja  wikkel geometrieën in het type GeometryCollection"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.formats.geojson/geojsonoptions/geometryascollection/
 ---
 ## GeoJsonOptions.GeometryAsCollection property
 
-controle vertaling van geometrieën: ja - wikkel geometrieën met GeometryCollection type
+beheert vertaling van geometrieën: ja - wikkel geometrieën in het type GeometryCollection
 
 ```csharp
 public bool GeometryAsCollection { get; set; }
@@ -17,7 +17,7 @@ public bool GeometryAsCollection { get; set; }
 ### Zie ook
 
 * class [GeoJsonOptions](../)
-* naamruimte [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Class MultiBandColor
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor klas. Multiband colorizer specificeert rode groene en blauwe componenten voor een raster.
+title: "Klasse MultiBandColor"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Colorizers.MultiBandColor klasse. Multiband-kleurmaker specificeert rode, groene en blauwe componenten voor een raster"
 type: docs
-weight: 1510
+weight: 3960
 url: /nl/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Multiband colorizer specificeert rode, groene en blauwe componenten voor een raster.
+Multiband‑colorizer specificeert rode, groene en blauwe componenten voor een raster.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | De standaard constructeur. |
+| [MultiBandColor](multibandcolor/)() | Initialiseert een nieuw exemplaar van de `MultiBandColor` klasse. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Specificeert de alfacomponent voor ons raster. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Specificeert de alfa-component voor ons raster. |
 | [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Specificeert de blauwe component voor ons raster. |
 | [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Specificeert de groene component voor ons raster. |
 | [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Specificeert de rode component voor ons raster. |
@@ -32,7 +32,7 @@ public class MultiBandColor : RasterColorizer
 ### Zie ook
 
 * class [RasterColorizer](../rastercolorizer/)
-* naamruimte [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

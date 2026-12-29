@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Touches
-second_title: Aspose.GIS voor .NET API-referentie
-description: IGeometry methode. Bepaalt of deze geometrie en een opgegeven geometrie elkaar raken.
+title: "IGeometry.Touches"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IGeometry-methode. Bepaalt of deze geometrie en een opgegeven geometrie elkaar raken"
 type: docs
 weight: 360
 url: /nl/net/aspose.gis.geometries/igeometry/touches/
@@ -16,32 +16,34 @@ public bool Touches(IGeometry other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IGeometry | Een geometrie. |
+| andere | IGeometry | Een geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true` als deze geometrie een andere geometrie "ruimtelijk raakt".`false` anders.
+`true` als deze geometrie "spatially touches" een andere geometrie. `false` anders.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | Een van de geometrieën is zodanig ongeldig dat de bewerking niet kan worden voltooid. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. U kunt gebruiken[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) om geometrieën te converteren naar hetzelfde ruimtelijke referentiesysteem. |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | Een van de geometrieën is ongeldig op een manier waardoor de bewerking niet kan worden voltooid. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) van geometrieën zijn niet equivalent. Je kunt [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) gebruiken om geometrieën naar hetzelfde ruimtelijk referentiesysteem te converteren. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode test of geometrieën elkaar raken in termen van DE-9IM snijmatrix. Twee geometrieën raken elkaar als ze tenminste één grenspunt gemeenschappelijk hebben, maar geen interne punten. Dat wil zeggen: twee[`LineString`](../../linestring/)raken elkaar als ze een eindpunt delen, maar geen segment delen, twee polygonen raken elkaar als ze een deel van de buitenste of binnenste ring delen, maar hun binnenkanten overlappen elkaar niet. Deze methode is gelijk aan: Zie OpenGIS Simple Features Specification voor meer details over DE-9IM en de relatie "ruimtelijk raakt".
+Deze methode test of geometrieën elkaar raken volgens de DE-9IM intersectiematrix. Twee geometrieën raken elkaar als ze minstens één grenspunt gemeen hebben, maar geen binnenpunten. Dat betekent: twee [`LineString`](../../linestring/)s raken elkaar als ze een eindpunt delen, maar geen segment delen, twee polygonen raken elkaar als ze een deel van de buiten- of binnenring delen, maar hun binnenste overlappen niet. Deze methode is gelijk aan:
 
 ```csharp
 this.Relate(other, "FT*******") || this.Relate(other, "F**T*****") || this.Relate(other, "F***T****");
 ```
 
+Zie de OpenGIS Simple Features Specification voor meer details over de DE-9IM en de "spatially touches" relatie.
+
 ### Zie ook
 
 * interface [IGeometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../igeometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.HasPrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundSpatialReferenceSystem eigendom. Samengestelde SRS heeft een nulmeridiaan als een van de onderliggende SRS een nulmeridiaan heeft.
+title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundSpatialReferenceSystem eigenschap. Compound SRS heeft een nulmeridiaan als een van de onderliggende SRS een nulmeridiaan heeft"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
@@ -17,7 +17,7 @@ public override bool HasPrimeMeridian { get; }
 ### Zie ook
 
 * class [CompoundSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

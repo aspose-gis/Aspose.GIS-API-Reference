@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Opacity
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterImageMarker eigendom. Dekking van de laag. De standaardwaarde is 10.
+title: "RasterImageMarker.Opacity"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterImageMarker eigenschap. Opaciteit van de laag. Standaardwaarde is 1.0"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
 ---
 ## RasterImageMarker.Opacity property
 
-Dekking van de laag. De standaardwaarde is 1,0.
+Doorzichtigheid van de laag. Standaardwaarde is 1.0.
 
 ```csharp
 public double Opacity { get; set; }
@@ -16,14 +16,14 @@ public double Opacity { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Argument is kleiner dan 0 of groter dan 1. |
 
 ### Zie ook
 
 * class [RasterImageMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

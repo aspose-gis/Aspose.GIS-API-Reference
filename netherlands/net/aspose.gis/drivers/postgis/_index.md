@@ -1,14 +1,14 @@
 ---
-title: Drivers.PostGis
-second_title: Aspose.GIS voor .NET API-referentie
-description: Drivers eigendom. Een stuurprogramma voor de PostGISdatabase.
+title: "Drivers.PostGis"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Drivers eigenschap. Een driver voor de PostGIS-database"
 type: docs
-weight: 150
+weight: 200
 url: /nl/net/aspose.gis/drivers/postgis/
 ---
 ## Drivers.PostGis property
 
-Een stuurprogramma voor de PostGIS-database.
+Een driver voor de PostGIS-database.
 
 ```csharp
 public static PostGisDriver PostGis { get; }
@@ -18,7 +18,7 @@ public static PostGisDriver PostGis { get; }
 
 * class [PostGisDriver](../../../aspose.gis.formats.postgis/postgisdriver/)
 * class [Drivers](../)
-* naamruimte [Aspose.Gis](../../drivers/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Unit.Radian
-second_title: Aspose.GIS voor .NET API-referentie
-description: Unit eigendom. Get Eenheid die radialen vertegenwoordigt.
+title: "Unit.Radian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Unit-eigenschap. Haal Unit op die radialen vertegenwoordigt"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.spatialreferencing/unit/radian/
 ---
 ## Unit.Radian property
 
-Get Eenheid die radialen vertegenwoordigt.
+Haal Unit op die radialen vertegenwoordigt.
 
 ```csharp
 public static Unit Radian { get; }
@@ -17,7 +17,7 @@ public static Unit Radian { get; }
 ### Zie ook
 
 * class [Unit](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../unit/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

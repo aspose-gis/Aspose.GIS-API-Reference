@@ -1,14 +1,14 @@
 ---
-title: Enum HorizontalAnchor
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor opsomming. Specificeert de zijde die horizontaal moet worden uitgelijnd.
+title: "Enum HorizontalAnchor"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor enum. Specificeert de zijde die horizontaal uitgelijnd moet worden."
 type: docs
-weight: 1820
+weight: 4270
 url: /nl/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
 
-Specificeert de zijde die horizontaal moet worden uitgelijnd.
+Specificeert de zijde die horizontaal uitgelijnd moet worden.
 
 ```csharp
 public enum HorizontalAnchor
@@ -18,13 +18,13 @@ public enum HorizontalAnchor
 
 | Naam | Waarde | Beschrijving |
 | --- | --- | --- |
-| Center | `0` | Specificeert dat middelpunten worden uitgelijnd. |
-| Left | `1` | Hiermee geeft u op dat de linkerzijden worden uitgelijnd. |
-| Right | `2` | Specificeert dat de rechterkant wordt uitgelijnd. |
+| Center | `0` | Specificeert dat centra uitgelijnd zullen worden. |
+| Left | `1` | Specificeert dat linker zijden uitgelijnd zullen worden. |
+| Right | `2` | Specificeert dat rechter zijden uitgelijnd zullen worden. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

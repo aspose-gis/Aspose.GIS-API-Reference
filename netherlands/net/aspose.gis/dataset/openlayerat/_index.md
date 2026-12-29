@@ -1,14 +1,14 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: Aspose.GIS voor .NET API-referentie
-description: Dataset methode. Opent de laag op gespecificeerde index om te lezen.
+title: "Dataset.OpenLayerAt"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Dataset-methode. Opent de laag op de opgegeven index voor lezen"
 type: docs
-weight: 120
+weight: 140
 url: /nl/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-Opent de laag op gespecificeerde index om te lezen.
+Opent de laag op de opgegeven index voor lezen.
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
@@ -17,20 +17,20 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | index | Int32 | Index van de te openen laag. |
-| options | DriverOptions | Opties openen. |
+| opties | DriverOptions | Openingsopties. |
 
-### Winstwaarde
+### Retourwaarde
 
-De laag is geopend om te lezen.
+De laag geopend voor lezen.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Options-object heeft een onjuist type voor deze dataset. |
-| ArgumentOutOfRangeException | Index is buiten bereik |
-| ArgumentException | Options-object heeft een onjuist type voor deze dataset. |
-| [GisException](../../gisexception/) | Fout bij het lezen van het object van de laag. |
+| ArgumentException | Opties-object heeft een onjuist type voor deze dataset. |
+| ArgumentOutOfRangeException | Index ligt buiten bereik |
+| ArgumentException | Opties-object heeft een onjuist type voor deze dataset. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit de laag. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
@@ -38,7 +38,7 @@ De laag is geopend om te lezen.
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* naamruimte [Aspose.Gis](../../dataset/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

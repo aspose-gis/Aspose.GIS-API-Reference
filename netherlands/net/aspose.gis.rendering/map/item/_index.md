@@ -1,14 +1,14 @@
 ---
-title: Map.Item
-second_title: Aspose.GIS voor .NET API-referentie
-description: Map eigendom. Haalt de laag op bij de opgegeven index.
+title: "Map.Item"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Map-eigenschap. Haalt de laag op op de opgegeven index"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering/map/item/
 ---
 ## Map indexer
 
-Haalt de laag op bij de opgegeven index.
+Haalt de laag op op de opgegeven index.
 
 ```csharp
 public MapLayer this[int index] { get; }
@@ -18,21 +18,21 @@ public MapLayer this[int index] { get; }
 | --- | --- |
 | index | De index van de op te halen laag. |
 
-### Winstwaarde
+### Retourwaarde
 
 De laag op de opgegeven index.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Index is buiten bereik. |
+| ArgumentOutOfRangeException | Index is buiten het bereik. |
 
 ### Zie ook
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

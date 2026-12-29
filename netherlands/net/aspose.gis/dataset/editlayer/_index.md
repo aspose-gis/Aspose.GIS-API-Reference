@@ -1,14 +1,14 @@
 ---
-title: Dataset.EditLayer
-second_title: Aspose.GIS voor .NET API-referentie
-description: Dataset methode. Opent de laag met opgegeven naam voor bewerking.
+title: "Dataset.EditLayer"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Dataset methode. Opent de laag met de opgegeven naam voor bewerking"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis/dataset/editlayer/
 ---
 ## Dataset.EditLayer method
 
-Opent de laag met opgegeven naam voor bewerking.
+Opent de laag met opgegeven naam voor bewerken.
 
 ```csharp
 public abstract VectorLayer EditLayer(string name, DriverOptions options = null, 
@@ -17,22 +17,22 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van de laag die moet worden bewerkt. |
-| options | DriverOptions | Opties openen. |
+| naam | String | Naam van de te bewerken laag. |
+| opties | DriverOptions | Openingsopties. |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem voor nieuwe geometrieën. |
 
-### Winstwaarde
+### Retourwaarde
 
-De laag is geopend voor bewerking.
+De laag geopend voor bewerking.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Laag met opgegeven naam bestaat niet; Options-object heeft een onjuist type voor deze dataset. |
-| ArgumentException | Options-object heeft een onjuist type voor deze dataset. |
-| ArgumentNullException | De naam is`null`. |
-| [GisException](../../gisexception/) | Fout bij het lezen van het object van de laag. |
+| ArgumentException | Laag met opgegeven naam bestaat niet; Opties-object heeft een onjuist type voor deze dataset. |
+| ArgumentException | Opties-object heeft een onjuist type voor deze dataset. |
+| ArgumentNullException | De naam is `null`. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit de laag. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
@@ -41,7 +41,7 @@ De laag is geopend voor bewerking.
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* naamruimte [Aspose.Gis](../../dataset/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

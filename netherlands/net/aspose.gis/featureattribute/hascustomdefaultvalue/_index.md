@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute eigendom. Krijgt een waarde die aangeeft of de vooraf gedefinieerde standaardwaarde voor dit attribuut is overschreven door een aangepaste waarde.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute-eigenschap. Haalt een waarde op die aangeeft of de vooraf gedefinieerde standaardwaarde voor dit attribuut is overschreven met een aangepaste waarde"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Krijgt een waarde die aangeeft of de vooraf gedefinieerde standaardwaarde voor dit attribuut is overschreven door een aangepaste waarde.
+Haalt een waarde op die aangeeft of de vooraf gedefinieerde standaardwaarde voor dit attribuut is overschreven met een aangepaste waarde.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`WAAR` of deze instantie een aangepaste standaardwaarde heeft; anders,`vals` .
+`true` als deze instantie een aangepaste standaardwaarde heeft; anders `false`.
 
-### Opmerkingen
+## Opmerkingen
 
-TenzijObject) heette, waarde van deze woning is`vals` .
+Tenzij Object) is aangeroepen, is de waarde van deze eigenschap `false`.
 
 ### Zie ook
 
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

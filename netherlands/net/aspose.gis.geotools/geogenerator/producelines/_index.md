@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoGenerator methode. Maakt een nieuwe ILineString Enumerator met een bepaald aantal willekeurige items allemaal binnen een bepaald bereik.
+title: "GeoGenerator.ProduceLines"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoGenerator-methode. Maakt een nieuwe ILineString Enumerator met een opgegeven aantal willekeurige items, allemaal binnen een opgegeven extent."
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-Maakt een nieuwe ILineString Enumerator met een bepaald aantal willekeurige items, allemaal binnen een bepaald bereik.
+Maakt een nieuwe ILineString Enumerator aan met een opgegeven aantal willekeurige items, allemaal binnen een opgegeven extent.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
@@ -16,19 +16,19 @@ public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOp
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| rect | Extent | Gespecificeerd gebied (zie[`Omvang`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | Opties voor het maken van lijnen (zie[`LineGeneratorOpties`](../../linegeneratoroptions/)) |
+| rect | Extent | Gespecificeerd gebied (zie [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | Lijncreatie-opties (zie [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
-### Winstwaarde
+### Retourwaarde
 
-Reeks lijnen (zie opsomming van[`ILineString`](../../../aspose.gis.geometries/ilinestring/))
+Array van lijnen (zie enumeratie van [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Het aantal regels moet groter zijn dan één. |
-| NullReferenceException | Omvang moet een waarde hebben (niet NULL zijn) |
+| ArgumentOutOfRangeException | Aantal lijnen moet groter dan één zijn. |
+| NullReferenceException | Extent moet een waarde hebben (mag niet NULL zijn) |
 
 ### Zie ook
 
@@ -36,7 +36,7 @@ Reeks lijnen (zie opsomming van[`ILineString`](../../../aspose.gis.geometries/il
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* naamruimte [Aspose.Gis.GeoTools](../../geogenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

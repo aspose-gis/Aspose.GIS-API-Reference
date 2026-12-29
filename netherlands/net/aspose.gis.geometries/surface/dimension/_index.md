@@ -1,14 +1,14 @@
 ---
-title: Surface.Dimension
-second_title: Aspose.GIS voor .NET API-referentie
-description: Surface eigendom. Krijgt de topologische dimensie hiervanGeometry .
+title: "Surface.Dimension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Surface-eigenschap. Haalt de topologische dimensie van deze Geometry op"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/surface/dimension/
 ---
 ## Surface.Dimension property
 
-Krijgt de topologische dimensie hiervan[`Geometry`](../../geometry/) .
+Haalt de topologische dimensie van deze [`Geometry`](../../geometry/) op.
 
 ```csharp
 public GeometryDimension Dimension { get; }
@@ -18,7 +18,7 @@ public GeometryDimension Dimension { get; }
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Surface](../)
-* naamruimte [Aspose.Gis.Geometries](../../surface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

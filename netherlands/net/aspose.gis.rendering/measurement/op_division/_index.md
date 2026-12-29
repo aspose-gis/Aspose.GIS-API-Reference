@@ -1,14 +1,14 @@
 ---
-title: Measurement.op_Division
-second_title: Aspose.GIS voor .NET API-referentie
-description: Measurement methode. Deel meting door factor.
+title: "Measurement.op_Division"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Measurement-methode. Deel de meting door een factor"
 type: docs
 weight: 120
 url: /nl/net/aspose.gis.rendering/measurement/op_division/
 ---
 ## Measurement Division operator
 
-Deel meting door factor.
+Deel de meting door een factor.
 
 ```csharp
 public static Measurement operator /(Measurement measurement, double factor)
@@ -16,17 +16,17 @@ public static Measurement operator /(Measurement measurement, double factor)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| measurement | Measurement | Meting om te vermenigvuldigen. |
+| measurement | Meting | Measurement om te vermenigvuldigen. |
 | factor | Double | Factor om door te delen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een meting met[`Value`](../value/) gedeeld door factoren.
+Een meting met [`Value`](../value/) gedeeld door factor.
 
 ### Zie ook
 
 * struct [Measurement](../)
-* naamruimte [Aspose.Gis.Rendering](../../measurement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

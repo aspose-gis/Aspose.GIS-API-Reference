@@ -1,24 +1,24 @@
 ---
-title: Class SpatialReferenceSystemTransformation
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation klas. Transformatie van ruimtelijke referentiesystemen transformeert geometrieën van ruimtelijk bronreferentiesysteem naar doelruimtelijk referentiesysteem.
+title: "Klasse SpatialReferenceSystemTransformation"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation klasse. Een ruimtelijke referentiesysteemtransformatie transformeert geometrieën van het bron-ruimtelijk referentiesysteem naar het doel-ruimtelijk referentiesysteem"
 type: docs
-weight: 2260
+weight: 4710
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation class
 
-Transformatie van ruimtelijke referentiesystemen transformeert geometrieën van ruimtelijk bronreferentiesysteem naar doelruimtelijk referentiesysteem.
+De transformatie van het ruimtelijk referentiesysteem transformeert geometrieën van het bron‑ruimtelijk referentiesysteem naar het doel‑ruimtelijk referentiesysteem.
 
 ```csharp
 public class SpatialReferenceSystemTransformation
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Maakt nieuwe instantie aan. |
+| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Maakt een nieuwe instantie. |
 
 ## Eigenschappen
 
@@ -27,15 +27,15 @@ public class SpatialReferenceSystemTransformation
 | [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Bron ruimtelijk referentiesysteem. |
 | [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Doel ruimtelijk referentiesysteem. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Transformeert geometrie van ruimtelijk bronreferentiesysteem naar doelruimtelijk referentiesysteem. |
+| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Transformeert geometrie van het bron ruimtelijk referentiesysteem naar het doel ruimtelijk referentiesysteem. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

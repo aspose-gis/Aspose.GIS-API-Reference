@@ -1,9 +1,9 @@
 ---
-title: Interface IRasterCellSize
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Raster.IRasterCellSize koppel. Beschrijft de grootte schaal en rotatie van een rastercel op een kaart.
+title: "Interface IRasterCellSize"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Raster.IRasterCellSize interface. Beschrijft de schaalgrootte en rotatie van een rastercel op een kaart"
 type: docs
-weight: 1340
+weight: 3780
 url: /nl/net/aspose.gis.raster/irastercellsize/
 ---
 ## IRasterCellSize interface
@@ -18,16 +18,16 @@ public interface IRasterCellSize
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Krijgt de cel- of pixelhoogte, altijd positief. |
-| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Krijgt de x-component van de cel- of pixelbreedte (x-schaal). |
-| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Krijgt y-component van de cel of pixelhoogte (y-schaal), meestal negatief. |
-| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Krijgt x-component van de cel of pixelhoogte (x-skew). |
-| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Krijgt y-component van de cel of pixelbreedte (y-skew). |
-| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Krijgt de cel- of pixelbreedte, altijd positief. |
+| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Haalt de cel- of pixelhoogte op, altijd positief. |
+| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Haalt de x-component van de cel- of pixelbreedte op (x-schaal). |
+| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Haalt de y-component van de cel- of pixelhoogte op (y-schaal), meestal negatief. |
+| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Haalt de x-component van de cel- of pixelhoogte op (x-helling). |
+| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Haalt de y-component van de cel- of pixelbreedte op (y-helling). |
+| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Haalt de cel- of pixelbreedte op, altijd positief. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

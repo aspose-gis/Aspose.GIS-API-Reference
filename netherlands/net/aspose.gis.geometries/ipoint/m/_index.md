@@ -1,14 +1,14 @@
 ---
-title: IPoint.M
-second_title: Aspose.GIS voor .NET API-referentie
-description: IPoint eigendom. Krijgt de mcoördinaat.
+title: "IPoint.M"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "IPoint eigenschap. Haalt de mcoordinate op"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/ipoint/m/
 ---
 ## IPoint.M property
 
-Krijgt de m-coördinaat.
+Haalt de m-coördinaat op.
 
 ```csharp
 public double M { get; }
@@ -17,7 +17,7 @@ public double M { get; }
 ### Zie ook
 
 * interface [IPoint](../)
-* naamruimte [Aspose.Gis.Geometries](../../ipoint/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Width
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttribute eigendom. Haalt of stelt de maximaal toegestane breedte van tekenrepresentatie van het attribuut in.
+title: "FeatureAttribute.Width"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttribute-eigenschap. Haalt de maximaal toegestane breedte op van de tekenrepresentatie van het attribuut of stelt deze in"
 type: docs
-weight: 100
+weight: 110
 url: /nl/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
 
-Haalt of stelt de maximaal toegestane breedte van tekenrepresentatie van het attribuut in.
+Haalt op of stelt de maximaal toegestane breedte van de tekenrepresentatie van het attribuut in.
 
 ```csharp
 public int? Width { get; set; }
@@ -16,14 +16,14 @@ public int? Width { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | Het attribuut is vergrendeld. |
 
 ### Zie ook
 
 * class [FeatureAttribute](../)
-* naamruimte [Aspose.Gis](../../featureattribute/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

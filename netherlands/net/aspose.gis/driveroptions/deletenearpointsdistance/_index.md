@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPointsDistance
-second_title: Aspose.GIS voor .NET API-referentie
-description: DriverOptions eigendom. Bepaalt de afstand voorDeleteNearPoints . Standaard naar0 .
+title: "DriverOptions.DeleteNearPointsDistance"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "DriverOptions‑eigenschap. Bepaalt de afstand voor DeleteNearPoints. Standaard is 0."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/driveroptions/deletenearpointsdistance/
 ---
 ## DriverOptions.DeleteNearPointsDistance property
 
-Bepaalt de afstand voor[`DeleteNearPoints`](../deletenearpoints/) . Standaard naar`0` .
+Bepaalt de afstand voor [`DeleteNearPoints`](../deletenearpoints/). Standaard is `0`.
 
 ```csharp
 public double DeleteNearPointsDistance { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
-Het heeft geen invloed als[`DeleteNearPoints`](../deletenearpoints/) is onwaar.
+Het heeft geen invloed als [`DeleteNearPoints`](../deletenearpoints/) false is.
 
 ### Zie ook
 
 * class [DriverOptions](../)
-* naamruimte [Aspose.Gis](../../driveroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

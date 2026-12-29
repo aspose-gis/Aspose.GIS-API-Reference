@@ -1,24 +1,24 @@
 ---
-title: Class Axis
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.Axis klas. Een as beschrijft één dimensie van SRS.
+title: "Klasse Axis"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.Axis klasse. Een as beschrijft één dimensie van een SRS."
 type: docs
-weight: 2030
+weight: 4480
 url: /nl/net/aspose.gis.spatialreferencing/axis/
 ---
 ## Axis class
 
-Een as beschrijft één dimensie van SRS.
+Een as beschrijft één dimensie van een SRS.
 
 ```csharp
 public class Axis
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Axis](axis/)(string, AxisDirection) | Maakt nieuwe instantie aan. |
+| [Axis](axis/)(string, AxisDirection) | Maakt een nieuwe instantie. |
 
 ## Eigenschappen
 
@@ -26,14 +26,14 @@ public class Axis
 | --- | --- |
 | [Direction](../../aspose.gis.spatialreferencing/axis/direction/) { get; } | Richting van deze as. |
 | [IsEastWestAxis](../../aspose.gis.spatialreferencing/axis/iseastwestaxis/) { get; } | Detecteert of de richting van de as Oost of West is. |
-| [IsNorthSouthAxis](../../aspose.gis.spatialreferencing/axis/isnorthsouthaxis/) { get; } | Detecteert of de richting van de as noord of zuid is. |
-| [IsOtherAxis](../../aspose.gis.spatialreferencing/axis/isotheraxis/) { get; } | Detecteert of deze asrichting anders is. |
-| [IsUpDownAxis](../../aspose.gis.spatialreferencing/axis/isupdownaxis/) { get; } | Detecteert of de richting van de as omhoog of omlaag is. |
+| [IsNorthSouthAxis](../../aspose.gis.spatialreferencing/axis/isnorthsouthaxis/) { get; } | Detecteert of de richting van de as Noord of Zuid is. |
+| [IsOtherAxis](../../aspose.gis.spatialreferencing/axis/isotheraxis/) { get; } | Detecteert of deze asrichting Anders is. |
+| [IsUpDownAxis](../../aspose.gis.spatialreferencing/axis/isupdownaxis/) { get; } | Detecteert of de richting van de as Omhoog of Omlaag is. |
 | [Name](../../aspose.gis.spatialreferencing/axis/name/) { get; } | Naam van deze as. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

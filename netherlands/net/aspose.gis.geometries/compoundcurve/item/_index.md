@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.Item
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundCurve eigendom. Krijgt deICurve op de opgegeven index.
+title: "CompoundCurve.Item"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundCurve-eigenschap. Haalt de ICurve op op de opgegeven index."
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.geometries/compoundcurve/item/
 ---
 ## CompoundCurve indexer
 
-Krijgt de[`ICurve`](../../icurve/) op de opgegeven index.
+Haalt de [`ICurve`](../../icurve/) op op de opgegeven index.
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -18,21 +18,21 @@ public ICurve this[int index] { get; }
 | --- | --- |
 | index | De index. |
 
-### Eigendoms-waarde
+### Property Value
 
-De[`ICurve`](../../icurve/) .
+De [`ICurve`](../../icurve/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Index is buiten bereik. |
+| ArgumentOutOfRangeException | Index is buiten het bereik. |
 
 ### Zie ook
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../compoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

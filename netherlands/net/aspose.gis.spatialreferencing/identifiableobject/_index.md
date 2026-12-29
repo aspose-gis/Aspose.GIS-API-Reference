@@ -1,14 +1,14 @@
 ---
-title: Class IdentifiableObject
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.SpatialReferencing.IdentifiableObject klas. Vertegenwoordigt een object dat mogelijk EPSGcode en naam heeft.
+title: "Klasse IdentifiableObject"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.SpatialReferencing.IdentifiableObject class. Vertegenwoordigt een object dat een EPSG-code en naam kan hebben"
 type: docs
-weight: 2150
+weight: 4600
 url: /nl/net/aspose.gis.spatialreferencing/identifiableobject/
 ---
 ## IdentifiableObject class
 
-Vertegenwoordigt een object dat mogelijk EPSG-code en -naam heeft.
+Stelt een object voor dat een EPSG‑code en naam kan hebben.
 
 ```csharp
 public class IdentifiableObject
@@ -18,19 +18,19 @@ public class IdentifiableObject
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Als deze object-ID een EPSG-ID is - geef de code terug. Anders - retourneer -1. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identificatie van dit identificeerbare object. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Als de identifier van dit object een EPSG-identifier is, retourneer dan de code. Anders - retourneer -1. |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identifier van dit identificeerbare object. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Naam van dit object. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Retourneert een tekenreeks die het huidige object vertegenwoordigt. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Retourneert een string die het huidige object vertegenwoordigt. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

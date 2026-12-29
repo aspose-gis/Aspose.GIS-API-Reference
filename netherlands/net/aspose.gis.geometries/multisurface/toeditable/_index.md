@@ -1,27 +1,27 @@
 ---
-title: MultiSurface.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiSurface methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "MultiSurface.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiSurface-methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/multisurface/toeditable/
 ---
 ## MultiSurface.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public MultiSurface ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
 ### Zie ook
 
 * class [MultiSurface](../)
-* naamruimte [Aspose.Gis.Geometries](../../multisurface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

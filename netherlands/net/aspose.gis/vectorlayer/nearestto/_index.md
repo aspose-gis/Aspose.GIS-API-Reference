@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer methode. Haalt het object op dat het dichtst bij de opgegeven coördinaat ligt.
+title: "VectorLayer.NearestTo"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer methode. Haalt de dichtstbijzijnde feature op voor de opgegeven coördinaat"
 type: docs
-weight: 150
+weight: 170
 url: /nl/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Haalt het object op dat het dichtst bij de opgegeven coördinaat ligt.
+Haalt de dichtstbijzijnde feature op voor de opgegeven coördinaat.
 
 ```csharp
 public Feature NearestTo(double x, double y)
@@ -19,22 +19,22 @@ public Feature NearestTo(double x, double y)
 | x | Double | X van de coördinaat. |
 | y | Double | Y van de coördinaat. |
 
-### Winstwaarde
+### Retourwaarde
 
-Het object dat het dichtst bij de opgegeven coördinaat ligt.
+De dichtstbijzijnde feature voor de opgegeven coördinaat.
 
 ### Zie ook
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearestTo(IPoint) {#nearestto}
 
-Haalt het object op dat het dichtst bij het opgegeven punt ligt.
+Haalt de dichtstbijzijnde feature op voor het opgegeven punt.
 
 ```csharp
 public Feature NearestTo(IPoint point)
@@ -42,17 +42,17 @@ public Feature NearestTo(IPoint point)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| point | IPoint | Het punt. |
+| punt | IPoint | Het punt. |
 
-### Winstwaarde
+### Retourwaarde
 
-De dichtstbijzijnde feature bij het voorziene punt.
+De dichtstbijzijnde feature voor het opgegeven punt.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Punt is`null`. |
+| ArgumentNullException | Punt is `null`. |
 | ArgumentException | Punt is leeg of niet geldig. |
 
 ### Zie ook
@@ -60,7 +60,7 @@ De dichtstbijzijnde feature bij het voorziene punt.
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

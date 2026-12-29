@@ -1,7 +1,7 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: Map eigendom. SpatialReferenceSystem van de kaart.
+title: "Map.SpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Map-eigenschap. SpatialReferenceSystem van de kaart"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.rendering/map/spatialreferencesystem/
@@ -16,16 +16,16 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is`null`. |
-| ArgumentException | Waarde nietProjected ofGeographic . |
+| ArgumentNullException | Argument is `null`. |
+| ArgumentException | Waarde is niet Projected of Geographic. |
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

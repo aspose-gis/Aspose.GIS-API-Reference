@@ -1,7 +1,7 @@
 ---
-title: CircularString.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: CircularString methode. Bepaalt of het opgegeven object gelijk is aan het huidige object.
+title: "CircularString.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CircularString methode. Bepaalt of het opgegeven object gelijk is aan het huidige object"
 type: docs
 weight: 140
 url: /nl/net/aspose.gis.geometries/circularstring/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | Het object dat moet worden vergeleken met het huidige object. |
+| obj | Object | Het object om te vergelijken met het huidige object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het opgegeven object gelijk is aan het huidige object; anders, vals.
+true als het opgegeven object gelijk is aan het huidige object; anders false.
 
 ### Zie ook
 
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(ICircularString other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | ICircularString | Een object om te vergelijken met dit object. |
+| andere | ICircularString | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Width
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapGeneratorOptions eigendom. Breedte van de kaart aantal kolommen.
+title: "MapGeneratorOptions.Width"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapGeneratorOptions eigenschap. Breedte van het aantal kolommen van de kaart"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
@@ -17,7 +17,7 @@ public int Width { get; set; }
 ### Zie ook
 
 * class [MapGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

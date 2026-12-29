@@ -1,14 +1,14 @@
 ---
-title: RasterMapLayer.Dispose
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterMapLayer methode. Beschikt over middelen.
+title: "RasterMapLayer.Dispose"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterMapLayer-methode. Vrijgeeft bronnen"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering/rastermaplayer/dispose/
 ---
 ## RasterMapLayer.Dispose method
 
-Beschikt over middelen.
+Vrijgeeft bronnen.
 
 ```csharp
 public override void Dispose()
@@ -17,7 +17,7 @@ public override void Dispose()
 ### Zie ook
 
 * class [RasterMapLayer](../)
-* naamruimte [Aspose.Gis.Rendering](../../rastermaplayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

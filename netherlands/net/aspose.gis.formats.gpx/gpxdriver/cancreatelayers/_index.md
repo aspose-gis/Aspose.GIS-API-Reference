@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanCreateLayers
-second_title: Aspose.GIS voor .NET API-referentie
-description: GpxDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+title: "GpxDriver.CanCreateLayers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GpxDriver-eigenschap. Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.gpx/gpxdriver/cancreatelayers/
 ---
 ## GpxDriver.CanCreateLayers property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma vectorlagen kan maken; anders,`false` .
+`true`, als deze driver vectorlagen kan maken; anders `false`.
 
 ### Zie ook
 
 * class [GpxDriver](../)
-* naamruimte [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

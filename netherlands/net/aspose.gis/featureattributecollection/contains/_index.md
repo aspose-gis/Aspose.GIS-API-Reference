@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.Contains
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeatureAttributeCollection methode. Bepaalt of de kenmerkverzameling een kenmerk bevat met de opgegeven naam.
+title: "FeatureAttributeCollection.Contains"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeatureAttributeCollection-methode. Bepaalt of de attributencollectie een attribuut met de opgegeven naam bevat."
 type: docs
 weight: 50
 url: /nl/net/aspose.gis/featureattributecollection/contains/
 ---
 ## FeatureAttributeCollection.Contains method
 
-Bepaalt of de kenmerkverzameling een kenmerk bevat met de opgegeven naam.
+Bepaalt of de attribuutcollectie een attribuut met de opgegeven naam bevat.
 
 ```csharp
 public bool Contains(string name)
@@ -16,22 +16,22 @@ public bool Contains(string name)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| name | String | Naam van het attribuut. |
+| naam | String | Naam van het attribuut. |
 
-### Winstwaarde
+### Retourwaarde
 
-`true`als de attribuutverzameling een attribuut met de opgegeven naam bevat; anders,`false` .
+`true` als de attributencollectie een attribuut met de opgegeven naam bevat; anders `false`.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * class [FeatureAttributeCollection](../)
-* naamruimte [Aspose.Gis](../../featureattributecollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

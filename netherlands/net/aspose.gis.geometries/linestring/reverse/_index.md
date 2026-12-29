@@ -1,14 +1,14 @@
 ---
-title: LineString.Reverse
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineString methode. Keert hierin de volgorde van de punten omLineString .
+title: "LineString.Reverse"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineString-methode. Keert de volgorde van punten in deze LineString om"
 type: docs
 weight: 160
 url: /nl/net/aspose.gis.geometries/linestring/reverse/
 ---
 ## LineString.Reverse method
 
-Keert hierin de volgorde van de punten om[`LineString`](../) .
+Keert de volgorde van punten in deze [`LineString`](../) om.
 
 ```csharp
 public override void Reverse()
@@ -17,7 +17,7 @@ public override void Reverse()
 ### Zie ook
 
 * class [LineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../linestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

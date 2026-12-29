@@ -1,27 +1,27 @@
 ---
-title: NearPointsCleanerOptions.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: NearPointsCleanerOptions methode. Kopie van object maken.
+title: "NearPointsCleanerOptions.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "NearPointsCleanerOptions-methode. Maak een kopie van het object"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geotools/nearpointscleaneroptions/clone/
 ---
 ## NearPointsCleanerOptions.Clone method
 
-Kopie van object maken.
+Maak een kopie van object.
 
 ```csharp
 public NearPointsCleanerOptions Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De opties klonen.
+De kloon van de opties.
 
 ### Zie ook
 
 * class [NearPointsCleanerOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.MapInfoInterchange
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.MapInfoInterchange naamruimte biedt klassen voor het werken met MapInfo Interchange Format.
+title: "Aspose.Gis.Formats.MapInfoInterchange"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.MapInfoInterchange namespace biedt klassen voor het werken met het MapInfo Interchange-formaat."
 type: docs
-weight: 140
+weight: 370
 url: /nl/net/aspose.gis.formats.mapinfointerchange/
 ---
-`Aspose.Gis.Formats.MapInfoInterchange` naamruimte biedt klassen voor het werken met MapInfo Interchange Format.
+`Aspose.Gis.Formats.MapInfoInterchange` namespace biedt klassen voor het werken met MapInfo Interchange-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [MapInfoInterchangeDriver](./mapinfointerchangedriver/) | Een stuurprogramma voor het MapInfo Interchange-formaat. |
-| [MapInfoInterchangeOptions](./mapinfointerchangeoptions/) | Driverspecifieke opties voor MapInfo Interchange-indeling. |
+| [MapInfoInterchangeDriver](./mapinfointerchangedriver/) | Een driver voor het MapInfo Interchange-formaat. |
+| [MapInfoInterchangeOptions](./mapinfointerchangeoptions/) | Driverspecifieke opties voor het MapInfo Interchange-formaat. |
 
 

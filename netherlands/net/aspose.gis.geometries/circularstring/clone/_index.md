@@ -1,7 +1,7 @@
 ---
-title: CircularString.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: CircularString methode. Kloont deze instantie.
+title: "CircularString.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CircularString methode. Kloont deze instantie"
 type: docs
 weight: 130
 url: /nl/net/aspose.gis.geometries/circularstring/clone/
@@ -14,15 +14,15 @@ Kloont deze instantie.
 public override Geometry Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De kloon van deze instantie
+De kloon van dit exemplaar
 
 ### Zie ook
 
 * class [Geometry](../../geometry/)
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

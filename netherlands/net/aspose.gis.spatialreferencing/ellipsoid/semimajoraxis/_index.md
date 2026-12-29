@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.SemiMajorAxis
-second_title: Aspose.GIS voor .NET API-referentie
-description: Ellipsoid eigendom. Halve hoofdas van ellipsoïde.
+title: "Ellipsoid.SemiMajorAxis"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Ellipsoid-eigenschap. Semi major axis van de ellipsoïde"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/
 ---
 ## Ellipsoid.SemiMajorAxis property
 
-Halve hoofdas van ellipsoïde.
+Halve grote as van de ellipsoïde.
 
 ```csharp
 public double SemiMajorAxis { get; }
@@ -17,7 +17,7 @@ public double SemiMajorAxis { get; }
 ### Zie ook
 
 * class [Ellipsoid](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

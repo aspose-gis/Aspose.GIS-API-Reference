@@ -1,27 +1,27 @@
 ---
-title: CircularString.IsEmpty
-second_title: Aspose.GIS voor .NET API-referentie
-description: CircularString eigendom. Krijgt een waarde die aangeeft of deze instantie leeg is.
+title: "CircularString.IsEmpty"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CircularString eigenschap. Haalt een waarde op die aangeeft of deze instantie leeg is"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.geometries/circularstring/isempty/
 ---
 ## CircularString.IsEmpty property
 
-Krijgt een waarde die aangeeft of deze instantie leeg is.
+Haalt een waarde op die aangeeft of deze instantie leeg is.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie leeg is; anders,`false` .
+`true` als deze instantie leeg is; anders `false`.
 
 ### Zie ook
 
 * class [CircularString](../)
-* naamruimte [Aspose.Gis.Geometries](../../circularstring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

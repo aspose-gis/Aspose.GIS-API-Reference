@@ -1,14 +1,14 @@
 ---
-title: Point.SpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: Point eigendom. Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kannull  is SpatialReferenceSystem onbekend. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren alleen de referentie zal veranderen.
+title: "Point.SpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Point eigenschap. Haalt het SpatialReferenceSystem van deze instantie op. Deze eigenschap kan null zijn als het SpatialReferenceSystem onbekend is. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren; alleen de referentie zal wijzigen."
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.geometries/point/spatialreferencesystem/
 ---
 ## Point.SpatialReferenceSystem property
 
-Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan`null` , is SpatialReferenceSystem onbekend. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie zal veranderen.
+Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan `null` zijn, of als SpatialReferenceSystem onbekend is. Het toewijzen van een nieuwe SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie wijzigen.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

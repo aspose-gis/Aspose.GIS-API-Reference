@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.VerticalDisplacement
-second_title: Aspose.GIS voor .NET API-referentie
-description: MarkerPatternFill eigendom. Specificeert de verticale offset voor markeringen in een even verticale lijn.
+title: "MarkerPatternFill.VerticalDisplacement"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MarkerPatternFill eigenschap. Bepaalt de verticale offset voor markers in een even verticale lijn."
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.rendering.symbolizers/markerpatternfill/verticaldisplacement/
 ---
 ## MarkerPatternFill.VerticalDisplacement property
 
-Specificeert de verticale offset voor markeringen in een even verticale lijn.
+Specificeert de verticale offset voor markeringen in even verticale lijnen.
 
 ```csharp
 public Measurement VerticalDisplacement { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalDisplacement { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

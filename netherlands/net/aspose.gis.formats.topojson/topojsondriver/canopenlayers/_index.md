@@ -1,27 +1,27 @@
 ---
-title: TopoJsonDriver.CanOpenLayers
-second_title: Aspose.GIS voor .NET API-referentie
-description: TopoJsonDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan openen.
+title: "TopoJsonDriver.CanOpenLayers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TopoJsonDriver property. Haalt een waarde op die aangeeft of deze driver vectorlagen kan openen"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.formats.topojson/topojsondriver/canopenlayers/
 ---
 ## TopoJsonDriver.CanOpenLayers property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan openen.
+Haalt een waarde op die aangeeft of deze driver vectorlagen kan openen.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma vectorlagen kan openen; anders,`false` .
+`true`, als deze driver vectorlagen kan openen; anders, `false`.
 
 ### Zie ook
 
 * class [TopoJsonDriver](../)
-* naamruimte [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

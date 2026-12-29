@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS voor .NET API-referentie
-description: CurvePolygon eigendom. Krijgt het aantal binnenringen.
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CurvePolygon eigenschap. Haalt het aantal binnenste ringen op"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 ---
 ## CurvePolygon.InteriorRingsCount property
 
-Krijgt het aantal binnenringen.
+Haalt het aantal binnenste ringen op.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal interne ringen.
+Het aantal binnenringen.
 
 ### Zie ook
 
 * class [CurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../curvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

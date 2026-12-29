@@ -1,14 +1,14 @@
 ---
-title: ShapefileDriver.SupportsSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: ShapefileDriver methode. Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+title: "ShapefileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ShapefileDriver methode. Bepaalt of het opgegeven ruimtelijk referentiesysteem wordt ondersteund door de driver"
 type: docs
-weight: 70
+weight: 60
 url: /nl/net/aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/
 ---
 ## ShapefileDriver.SupportsSpatialReferenceSystem method
 
-Bepaalt of gespecificeerd ruimtelijk referentiesysteem wordt ondersteund door de driver.
+Bepaalt of het opgegeven ruimtelijk referentiesysteem door de driver wordt ondersteund.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -18,19 +18,19 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem. |
 
-### Winstwaarde
+### Retourwaarde
 
-Booleaanse waarde, die aangeeft of het gespecificeerde ruimtelijke referentiesysteem wordt ondersteund door de driver.
+Booleaanse waarde, die aangeeft of het opgegeven ruimtelijk referentiesysteem wordt ondersteond door de driver.
 
-### Opmerkingen
+## Opmerkingen
 
-Voor Shapefile wordt elke SRS ondersteund. Shapefile heeft ook een eigen meer optimale modus voor het bewerken van lagen.
+Voor Shapefile wordt elk SRS ondersteund. Bovendien heeft Shapefile een eigen, meer optimale laagbewerkingsmodus.
 
 ### Zie ook
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ShapefileDriver](../)
-* naamruimte [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

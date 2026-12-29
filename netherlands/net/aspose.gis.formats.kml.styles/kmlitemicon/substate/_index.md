@@ -1,14 +1,14 @@
 ---
-title: KmlItemIcon.SubState
-second_title: Aspose.GIS voor .NET API-referentie
-description: KmlItemIcon eigendom. Specificeert de aanvullende status van de NetworkLink of Folder. Standaardwaarde isNone .
+title: "KmlItemIcon.SubState"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "KmlItemIcon eigenschap. Specificeert de extra status van de NetworkLink of map. Standaardwaarde is None"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.formats.kml.styles/kmlitemicon/substate/
 ---
 ## KmlItemIcon.SubState property
 
-Specificeert de aanvullende status van de NetworkLink of Folder. Standaardwaarde isNone .
+Specificeert de aanvullende status van de NetworkLink of map. Standaardwaarde is None.
 
 ```csharp
 public KmlItemIconStates SubState { get; set; }
@@ -18,7 +18,7 @@ public KmlItemIconStates SubState { get; set; }
 
 * enum [KmlItemIconStates](../../kmlitemiconstates/)
 * class [KmlItemIcon](../)
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

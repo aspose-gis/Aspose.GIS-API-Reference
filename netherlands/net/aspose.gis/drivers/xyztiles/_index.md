@@ -1,14 +1,14 @@
 ---
-title: Drivers.XyzTiles
-second_title: Aspose.GIS voor .NET API-referentie
-description: Drivers eigendom. Een driver voor de getegelde webkaart zoals OpenStreetMaps Google Maps etc.
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Drivers eigenschap. Een driver voor de getegelde webkaart zoals OpenStreetMaps, Google Maps, enz."
 type: docs
-weight: 190
+weight: 260
 url: /nl/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-Een driver voor de getegelde webkaart zoals OpenStreetMaps, Google Maps, etc.
+Een driver voor de getegelde webkaart zoals OpenStreetMaps, Google Maps, enz.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
@@ -18,7 +18,7 @@ public static XyzTilesDriver XyzTiles { get; }
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* naamruimte [Aspose.Gis](../../drivers/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

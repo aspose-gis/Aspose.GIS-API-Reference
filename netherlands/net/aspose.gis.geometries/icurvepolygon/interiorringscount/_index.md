@@ -1,27 +1,27 @@
 ---
-title: ICurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS voor .NET API-referentie
-description: ICurvePolygon eigendom. Krijgt het aantal binnenringen.
+title: "ICurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ICurvePolygon eigenschap. Haalt het aantal binnenste ringen op"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/icurvepolygon/interiorringscount/
 ---
 ## ICurvePolygon.InteriorRingsCount property
 
-Krijgt het aantal binnenringen.
+Haalt het aantal binnenste ringen op.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal interne ringen.
+Het aantal binnenringen.
 
 ### Zie ook
 
 * interface [ICurvePolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../icurvepolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.LinearUnit
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeocentricSpatialReferenceSystemParameters eigendom. Eenheden die in deze SRS moeten worden gebruikt. Standaard naarMeter .
+title: "GeocentricSpatialReferenceSystemParameters.LinearUnit"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeocentricSpatialReferenceSystemParameters eigenschap. Eenheden die in dit SRS worden gebruikt. Standaard is Meter"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/linearunit/
 ---
 ## GeocentricSpatialReferenceSystemParameters.LinearUnit property
 
-Eenheden die in deze SRS moeten worden gebruikt. Standaard naar[`Meter`](../../unit/meter/) .
+Eenheden die in dit SRS worden gebruikt. Standaard is [`Meter`](../../unit/meter/).
 
 ```csharp
 public Unit LinearUnit { get; set; }
@@ -18,7 +18,7 @@ public Unit LinearUnit { get; set; }
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

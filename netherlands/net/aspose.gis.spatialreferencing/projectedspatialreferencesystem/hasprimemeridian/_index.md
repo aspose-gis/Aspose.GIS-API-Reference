@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.HasPrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: ProjectedSpatialReferenceSystem eigendom. Retourneert waar aangezien geprojecteerde SRS altijd nulmeridiaan hebben.
+title: "ProjectedSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ProjectedSpatialReferenceSystem eigenschap. Retourneert true aangezien projected SRS altijd een nulmeridiaan hebben"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/
 ---
 ## ProjectedSpatialReferenceSystem.HasPrimeMeridian property
 
-Retourneert waar, aangezien geprojecteerde SRS altijd nulmeridiaan hebben.
+Retourneert true, aangezien een geprojecteerd SRS altijd een primaire meridiaan heeft.
 
 ```csharp
 public bool HasPrimeMeridian { get; }
@@ -17,7 +17,7 @@ public bool HasPrimeMeridian { get; }
 ### Zie ook
 
 * class [ProjectedSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: WarpOptions eigendom. Specificeert ruimtelijke doelreferentie. Indien ingesteld opnull  standaard of ruimtelijke bronverwijzing wordt gebruikt.
+title: "WarpOptions.TargetSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "WarpOptions-eigenschap. Specificeert de doel-spatial-referentie. Als deze op null is ingesteld, wordt de standaard- of bron-spatial-referentie gebruikt."
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.raster/warpoptions/targetspatialreferencesystem/
 ---
 ## WarpOptions.TargetSpatialReferenceSystem property
 
-Specificeert ruimtelijke doelreferentie. Indien ingesteld op`null` , standaard of ruimtelijke bronverwijzing wordt gebruikt.
+Specificeert de doel ruimtelijke referentie. Indien ingesteld op `null`, wordt de standaard- of bron-ruimtelijke referentie gebruikt.
 
 ```csharp
 public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* naamruimte [Aspose.Gis.Raster](../../warpoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,34 +1,34 @@
 ---
-title: Class KmlIconResource
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource klas. Specificeert een pictogramresourcelocatie
+title: "Class KmlIconResource"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconResource class. Specificeert een locatie van een pictogramresource"
 type: docs
-weight: 480
+weight: 2120
 url: /nl/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
 
-Specificeert een pictogramresourcelocatie
+Specificeert een locatie van een pictogrambron
 
 ```csharp
 public class KmlIconResource
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [KmlIconResource](kmliconresource/)() | De standaard constructeur. |
+| [KmlIconResource](kmliconresource/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Specificeert de bronlocatie als een URL. Standaardwaarde is`null` betekent dat de href geen is. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Specificeert de resource‑locatie als een URL. Standaardwaarde is `null` betekent dat de href geen waarde heeft. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

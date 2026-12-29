@@ -1,9 +1,9 @@
 ---
-title: Class KmlLineStyle
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Kml.Styles.KmlLineStyle klas. Specificeert hoe de naam van een kmlAbstractFeatureGroup wordt getekend in de geografische weergave.
+title: "Klasse KmlLineStyle"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlLineStyle klasse. Specificeert hoe de naam van een kmlAbstractFeatureGroup wordt weergegeven in de geografische weergave."
 type: docs
-weight: 540
+weight: 2180
 url: /nl/net/aspose.gis.formats.kml.styles/kmllinestyle/
 ---
 ## KmlLineStyle class
@@ -14,24 +14,24 @@ Specificeert hoe de naam van een kml:AbstractFeatureGroup wordt getekend in de g
 public class KmlLineStyle : KmlAbstractColorStyle
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [KmlLineStyle](kmllinestyle/)() | De standaard constructeur. |
+| [KmlLineStyle](kmllinestyle/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Specificeert de kleur van het grafische element. StandaardwaardeWhite . |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Specificeert de kleur van het grafische element. Standaardwaarde Wit. |
 | [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Specificeert de kleurmodus van het grafische element. Standaardwaarde: normaal. |
 | [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | Breedte van de lijn, in pixels. Standaardwaarde is '1'. |
 
 ### Zie ook
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* naamruimte [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

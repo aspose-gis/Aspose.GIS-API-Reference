@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromBinary
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry methode. Creëert een geometrie van zijn welbekende binaire representatie.
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-methode. Maakt een geometrie aan vanuit zijn WellKnown Binary-representatie"
 type: docs
-weight: 460
+weight: 470
 url: /nl/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Creëert een geometrie van zijn welbekende binaire representatie.
+Maakt een geometrie aan vanuit zijn Well-Known Binary-representatie.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -16,32 +16,32 @@ public static IGeometry FromBinary(byte[] wkb)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| wkb | Byte[] | Bekende binaire weergave van een geometrie. |
+| wkb | Byte[] | Well-Known Binary-representatie van een geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie vertegenwoordigd door het argument.
+Een geometrie die door het argument wordt weergegeven.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
-| NotSupportedException | Argument vertegenwoordigt een geometrie van een niet-ondersteund type. |
-| FormatException | Argument is geen geldige bekende binaire waarde. |
+| ArgumentNullException | Argument is null. |
+| NotSupportedException | Argument stelt een geometrie van een niet-ondersteund type voor. |
+| FormatException | Argument is geen geldige Well-Known Binary. |
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Creëert een geometrie van zijn welbekende binaire representatie.
+Maakt een geometrie aan vanuit zijn Well-Known Binary-representatie.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,31 +49,31 @@ public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialRef
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| wkb | Byte[] | Bekende binaire weergave van een geometrie. |
-| spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem dat aan de geometrie moet worden toegewezen. |
+| wkb | Byte[] | Well-Known Binary-representatie van een geometrie. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial Reference System dat aan de geometrie moet worden toegewezen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie vertegenwoordigd door het argument.
+Een geometrie die door het argument wordt weergegeven.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
-| NotSupportedException | Argument vertegenwoordigt een geometrie van een niet-ondersteund type. |
-| FormatException | Argument is geen geldige bekende binaire waarde. |
+| ArgumentNullException | Argument is null. |
+| NotSupportedException | Argument stelt een geometrie van een niet-ondersteund type voor. |
+| FormatException | Argument is geen geldige Well-Known Binary. |
 
-### Opmerkingen
+## Opmerkingen
 
-Als er extra bytes zijn na de geometrie aFormatException uitzondering wordt gegenereerd.
+Als er extra bytes na de geometrie staan, wordt een FormatException-exceptie gegooid.
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

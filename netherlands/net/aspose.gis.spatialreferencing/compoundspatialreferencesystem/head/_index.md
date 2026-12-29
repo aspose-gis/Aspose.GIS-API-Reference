@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundSpatialReferenceSystem eigendom. Eerste onderliggende SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundSpatialReferenceSystem eigenschap. Eerste onderliggende SRS"
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Head { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

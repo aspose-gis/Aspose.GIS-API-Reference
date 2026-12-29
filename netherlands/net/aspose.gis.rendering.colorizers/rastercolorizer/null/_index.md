@@ -1,14 +1,14 @@
 ---
-title: RasterColorizer.Null
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterColorizer eigendom. DeNullColorizer tekent niets en slaat effectief de weergave over van cellen waarop het is toegepast.
+title: "RasterColorizer.Null"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterColorizer eigenschap. De NullColorizer tekent niets en slaat effectief het renderen van cellen over waarop het wordt toegepast"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.colorizers/rastercolorizer/null/
 ---
 ## RasterColorizer.Null property
 
-De[`NullColorizer`](../../nullcolorizer/) tekent niets en slaat effectief de weergave over van cellen waarop het is toegepast.
+De [`NullColorizer`](../../nullcolorizer/) tekent niets en slaat effectief het renderen van cellen over waarop het wordt toegepast.
 
 ```csharp
 public static NullColorizer Null { get; }
@@ -18,7 +18,7 @@ public static NullColorizer Null { get; }
 
 * class [NullColorizer](../../nullcolorizer/)
 * class [RasterColorizer](../)
-* naamruimte [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

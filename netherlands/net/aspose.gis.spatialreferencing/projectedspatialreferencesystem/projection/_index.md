@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.Projection
-second_title: Aspose.GIS voor .NET API-referentie
-description: ProjectedSpatialReferenceSystem eigendom. Projectie waarop is toegepastBase om deze SRS. te krijgen
+title: "ProjectedSpatialReferenceSystem.Projection"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ProjectedSpatialReferenceSystem eigenschap. Projection die op Base is toegepast om dit SRS te verkrijgen"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-Projectie, waarop is toegepast[`Base`](../base/) om deze SRS. te krijgen
+Projection die op [`Base`](../base/) is toegepast om dit SRS te verkrijgen.
 
 ```csharp
 public abstract Projection Projection { get; }
@@ -18,7 +18,7 @@ public abstract Projection Projection { get; }
 
 * class [Projection](../../projection/)
 * class [ProjectedSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MultiPoint.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiPoint methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "MultiPoint.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiPoint-methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/multipoint/toeditable/
 ---
 ## MultiPoint.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public MultiPoint ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
 ### Zie ook
 
 * class [MultiPoint](../)
-* naamruimte [Aspose.Gis.Geometries](../../multipoint/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

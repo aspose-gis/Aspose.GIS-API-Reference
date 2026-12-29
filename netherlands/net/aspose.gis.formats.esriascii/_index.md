@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriAscii
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.EsriAscii naamruimte biedt klassen voor het werken met EsriAsciiindeling.
+title: "Aspose.Gis.Formats.EsriAscii"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.EsriAscii namespace biedt klassen voor het werken met EsriAscii-formaat"
 type: docs
-weight: 30
+weight: 230
 url: /nl/net/aspose.gis.formats.esriascii/
 ---
-`Aspose.Gis.Formats.EsriAscii` naamruimte biedt klassen voor het werken met EsriAscii-indeling.
+`Aspose.Gis.Formats.EsriAscii` namespace biedt klassen voor het werken met het EsriAscii-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [EsriAsciiDriver](./esriasciidriver/) | Een stuurprogramma voor de Esri ASCII Grid. |
-| [EsriAsciiOptions](./esriasciioptions/) | Driverspecifieke opties voor EsriAscii-indeling. |
+| [EsriAsciiDriver](./esriasciidriver/) | Een driver voor de Esri ASCII Grid. |
+| [EsriAsciiOptions](./esriasciioptions/) | Driverspecifieke opties voor EsriAscii-formaat. |
 
 

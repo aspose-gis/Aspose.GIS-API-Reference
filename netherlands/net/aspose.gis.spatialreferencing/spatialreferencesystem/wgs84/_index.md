@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Wgs84
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem eigendom. WGS 84 EPSG4326 ruimtelijk referentiesysteem.
+title: "SpatialReferenceSystem.Wgs84"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem property. WGS 84 EPSG4326 ruimtelijk referentiesysteem"
 type: docs
 weight: 330
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs84/
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Wgs84 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

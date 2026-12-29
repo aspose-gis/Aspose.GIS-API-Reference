@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.HorizontalDisplacement
-second_title: Aspose.GIS voor .NET API-referentie
-description: MarkerPatternFill eigendom. Specificeert de horizontale offset voor markeringen in een even horizontale lijn.
+title: "MarkerPatternFill.HorizontalDisplacement"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MarkerPatternFill eigenschap. Bepaalt de horizontale offset voor markers in een even horizontale lijn."
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontaldisplacement/
 ---
 ## MarkerPatternFill.HorizontalDisplacement property
 
-Specificeert de horizontale offset voor markeringen in een even horizontale lijn.
+Specificeert de horizontale offset voor markeringen in even horizontale lijnen.
 
 ```csharp
 public Measurement HorizontalDisplacement { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalDisplacement { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

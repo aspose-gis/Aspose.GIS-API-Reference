@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasCurveGeometry
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection eigendom. Krijgt een waarde die aangeeft of deze geometrie kromme niet lineaire geometrie is of bevat.
+title: "GeometryCollection.HasCurveGeometry"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection eigenschap. Haalt een waarde op die aangeeft of deze geometrie een curve bevat die geen lineaire geometrie is"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.geometries/geometrycollection/hascurvegeometry/
 ---
 ## GeometryCollection.HasCurveGeometry property
 
-Krijgt een waarde die aangeeft of deze geometrie kromme (niet lineaire) geometrie is of bevat.
+Haalt een waarde op die aangeeft of deze geometrie een kromme (niet lineaire) geometrie is of bevat.
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`false` als deze geometrie en alle geometrieën die deze bevat lineair zijn; anders,`true` .
+`false` als deze geometrie en alle geometrieën die ze bevat lineair zijn; anders, `true`.
 
 ### Zie ook
 
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

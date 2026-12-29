@@ -1,24 +1,24 @@
 ---
-title: Class RasterMapResampling
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.RasterMapResampling klas. Deze klasse beschrijft hoe een rasterlaag opnieuw moet worden bemonsterd bij het renderen van een kaart.
+title: "Klasse RasterMapResampling"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.RasterMapResampling klasse. Deze klasse beschrijft hoe een rasterlaag te hersamplen bij het renderen van een kaart."
 type: docs
-weight: 1760
+weight: 4210
 url: /nl/net/aspose.gis.rendering/rastermapresampling/
 ---
 ## RasterMapResampling class
 
-Deze klasse beschrijft hoe een rasterlaag opnieuw moet worden bemonsterd bij het renderen van een kaart.
+Deze klasse beschrijft hoe een rasterlaag moet worden geresampled bij het renderen van een kaart.
 
 ```csharp
 public class RasterMapResampling
 ```
 
-## Constructeurs
+## Constructors
 
 | Naam | Beschrijving |
 | --- | --- |
-| [RasterMapResampling](rastermapresampling/)() | De standaard constructeur. |
+| [RasterMapResampling](rastermapresampling/)() | De standaardconstructor. |
 
 ## Eigenschappen
 
@@ -29,7 +29,7 @@ public class RasterMapResampling
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

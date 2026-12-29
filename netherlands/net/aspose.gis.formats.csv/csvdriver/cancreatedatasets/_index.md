@@ -1,27 +1,27 @@
 ---
-title: CsvDriver.CanCreateDatasets
-second_title: Aspose.GIS voor .NET API-referentie
-description: CsvDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma gegevenssets kan maken.
+title: "CsvDriver.CanCreateDatasets"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CsvDriver eigenschap. Haalt een waarde op die aangeeft of deze driver datasets kan maken"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.csv/csvdriver/cancreatedatasets/
 ---
 ## CsvDriver.CanCreateDatasets property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma gegevenssets kan maken.
+Haalt een waarde op die aangeeft of deze driver datasets kan maken.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma gegevenssets kan maken; anders,`false` .
+`true`, als deze driver datasets kan maken; anders `false`.
 
 ### Zie ook
 
 * class [CsvDriver](../)
-* naamruimte [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

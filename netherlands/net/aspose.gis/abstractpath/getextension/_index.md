@@ -1,31 +1,31 @@
 ---
-title: AbstractPath.GetExtension
-second_title: Aspose.GIS voor .NET API-referentie
-description: AbstractPath methode. Geeft de extensie hiervan terugAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "AbstractPath-methode. Retourneert de extensie van deze AbstractPath"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-Geeft de extensie hiervan terug[`AbstractPath`](../) .
+Retourneert de extensie van deze [`AbstractPath`](../).
 
 ```csharp
 public string GetExtension()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De extensie hiervan[`AbstractPath`](../) (inclusief de punt ".") or een lege string als de[`AbstractPath`](../) heeft geen extensie.
+De extensie van deze [`AbstractPath`](../) (inclusief de punt ".") of een lege string als de [`AbstractPath`](../) geen extensie heeft.
 
-### Voorbeelden
+## Voorbeelden
 
-Voor een`AbstractPath` met[`Location`](../location/) gelijk aan`"/map/bestand.txt"` eigenschap this retourneert`".tekst"` .
+Voor een `AbstractPath` met [`Location`](../location/) gelijk aan `"/directory/file.txt"` retourneert deze eigenschap `".txt"`.
 
 ### Zie ook
 
 * class [AbstractPath](../)
-* naamruimte [Aspose.Gis](../../abstractpath/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

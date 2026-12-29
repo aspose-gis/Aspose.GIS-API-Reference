@@ -1,7 +1,7 @@
 ---
-title: LineString.Equals
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineString methode. Bepaalt of het opgegeven object gelijk is aan het huidige object.
+title: "LineString.Equals"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineString-methode. Bepaalt of het opgegeven object gelijk is aan het huidige object"
 type: docs
 weight: 130
 url: /nl/net/aspose.gis.geometries/linestring/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| obj | Object | Het object dat moet worden vergeleken met het huidige object. |
+| obj | Object | Het object om te vergelijken met het huidige object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het opgegeven object gelijk is aan het huidige object; anders, vals.
+true als het opgegeven object gelijk is aan het huidige object; anders false.
 
 ### Zie ook
 
 * class [LineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../linestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(ILineString other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | ILineString | Een object om te vergelijken met dit object. |
+| andere | ILineString | Een object om te vergelijken met dit object. |
 
-### Winstwaarde
+### Retourwaarde
 
-waar als het huidige object gelijk is aan de*other* parameter; anders, vals.
+true als het huidige object gelijk is aan de *other* parameter; anders false.
 
 ### Zie ook
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* naamruimte [Aspose.Gis.Geometries](../../linestring/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

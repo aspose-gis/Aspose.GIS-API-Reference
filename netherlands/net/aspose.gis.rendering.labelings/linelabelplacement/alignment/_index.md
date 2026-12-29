@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.Alignment
-second_title: Aspose.GIS voor .NET API-referentie
-description: LineLabelPlacement eigendom. Geeft aan hoe het label wordt uitgelijnd met het lineaire pad. Standaard isParallel .
+title: "LineLabelPlacement.Alignment"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LineLabelPlacement property. Geeft aan hoe het label is uitgelijnd met het lineaire pad. Standaard is Parallel."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.rendering.labelings/linelabelplacement/alignment/
 ---
 ## LineLabelPlacement.Alignment property
 
-Geeft aan hoe het label wordt uitgelijnd met het lineaire pad. Standaard isParallel .
+Specificeert hoe het label wordt uitgelijnd met het lineaire pad. Standaard is Parallel.
 
 ```csharp
 public LineLabelAlignment Alignment { get; set; }
@@ -18,7 +18,7 @@ public LineLabelAlignment Alignment { get; set; }
 
 * enum [LineLabelAlignment](../../linelabelalignment/)
 * class [LineLabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

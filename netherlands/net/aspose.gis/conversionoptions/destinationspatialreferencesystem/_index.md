@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: ConversionOptions eigendom. Ruimtelijk referentiesysteem om toe te wijzen aan bestemmingslaag.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ConversionOptions-eigenschap. Ruimtelijk referentiesysteem om toe te wijzen aan de bestemmingslaag."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 ---
 ## ConversionOptions.DestinationSpatialReferenceSystem property
 
-Ruimtelijk referentiesysteem om toe te wijzen aan bestemmingslaag.
+Spatial reference system toe te wijzen aan de bestemmingslaag.
 
 ```csharp
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* naamruimte [Aspose.Gis](../../conversionoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

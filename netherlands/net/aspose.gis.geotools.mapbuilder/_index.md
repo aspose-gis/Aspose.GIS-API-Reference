@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.GeoTools.MapBuilder
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.GeoTools naamruimte bevat klassen die geotools vertegenwoordigen.
+title: "Aspose.Gis.GeoTools.MapBuilder"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.GeoTools namespace bevat klassen die geo‑tools vertegenwoordigen."
 type: docs
-weight: 240
+weight: 520
 url: /nl/net/aspose.gis.geotools.mapbuilder/
 ---
-`Aspose.Gis.GeoTools` naamruimte bevat klassen die geotools vertegenwoordigen.
+`Aspose.Gis.GeoTools` namespace bevat klassen die geo‑tools vertegenwoordigen.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | Opties voor het produceren van geometrieën op oppervlak of gebied. |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | Opties om geometrieën te produceren op oppervlak of gebied. |
 | [MapLayersGenerator](./maplayersgenerator/) | Kaartlagen generator |
 
 

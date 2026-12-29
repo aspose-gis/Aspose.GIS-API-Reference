@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleFill constructeur. Maakt nieuwe instantie aan.
+title: "SimpleFill.SimpleFill"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleFill constructor. Maakt een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
 ---
 ## SimpleFill() {#constructor}
 
-Maakt nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public SimpleFill()
@@ -17,14 +17,14 @@ public SimpleFill()
 ### Zie ook
 
 * class [SimpleFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`SimpleFill`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`SimpleFill`](../) klasse.
 
 ```csharp
 public SimpleFill(SimpleFill other)
@@ -32,18 +32,18 @@ public SimpleFill(SimpleFill other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | SimpleFill | De andere[`SimpleFill`](../) om gegevens van te kopiëren. |
+| other | SimpleFill | De andere [`SimpleFill`](../) om gegevens van te kopiëren. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * class [SimpleFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

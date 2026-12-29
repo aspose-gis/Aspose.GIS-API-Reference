@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: Aspose.GIS voor .NET API-referentie
-description: ProjectedSpatialReferenceSystemParameters eigendom. As die X horizontale dimensie beschrijft. Standaard ingesteld op as met oostelijke richting.
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ProjectedSpatialReferenceSystemParameters eigenschap. As die de X‑horizontale dimensie beschrijft. Standaard de as met oostelijke richting."
 type: docs
 weight: 80
 url: /nl/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-As die X (horizontale) dimensie beschrijft. Standaard ingesteld op as met oostelijke richting.
+As die de X‑dimensie (horizontaal) beschrijft. Standaard is de as met oostelijke richting.
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis XAxis { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Gegooid door setter als asrichting dat niet isEast ofWest . |
+| ArgumentException | Gegooid vanuit setter als de asrichting niet Oost of West is. |
 
 ### Zie ook
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

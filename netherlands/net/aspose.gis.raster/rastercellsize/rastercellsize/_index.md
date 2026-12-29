@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.RasterCellSize
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterCellSize constructeur. De standaard constructeur.
+title: "RasterCellSize.RasterCellSize"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterCellSize constructor. Maak een instantie van RasterCellSize"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.raster/rastercellsize/rastercellsize/
 ---
 ## RasterCellSize constructor
 
-De standaard constructeur.
+Maak een instantie van [`RasterCellSize`](../).
 
 ```csharp
 public RasterCellSize()
@@ -17,7 +17,7 @@ public RasterCellSize()
 ### Zie ook
 
 * class [RasterCellSize](../)
-* naamruimte [Aspose.Gis.Raster](../../rastercellsize/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

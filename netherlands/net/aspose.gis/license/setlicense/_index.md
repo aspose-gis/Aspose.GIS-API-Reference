@@ -1,20 +1,20 @@
 ---
-title: License.SetLicense
-second_title: Aspose.GIS voor .NET API-referentie
-description: License methode. Licentie voor de component.
+title: "License.SetLicense"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "License methode. Licentieert het component."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/license/setlicense/
 ---
 ## SetLicense(string) {#setlicense_1}
 
-Licentie voor de component.
+Licentieert het component.
 
 ```csharp
 public void SetLicense(string licenseName)
 ```
 
-### Opmerkingen
+## Opmerkingen
 
 Probeert de licentie te vinden op de volgende locaties:
 
@@ -22,21 +22,25 @@ Probeert de licentie te vinden op de volgende locaties:
 
 2. De map die de Aspose component-assembly bevat.
 
-3. De map die de aanroepende assembly van de client bevat.
+3. De map die de assembly van de aanroepende client bevat.
 
-4. De map die de entry (opstart)-assembly bevat.
+4. De map die de entry (startup) assembly bevat.
 
-5. Een ingesloten bron in de aanroepende assembly van de client.
+5. Een ingebedde resource in de assembly van de aanroepende client.
 
-**Opmerking:**Probeert op het .NET Compact Framework de licentie alleen op deze locaties te vinden:
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. Expliciet pad.
 
-2. Een ingesloten bron in de aanroepende assembly van de client.
+2. Een ingebedde resource in de assembly van de aanroepende client.
 
-### Voorbeelden
+2. De map die het Aspose component JAR-bestand bevat.
 
-In dit voorbeeld wordt geprobeerd een licentiebestand met de naam MyLicense.lic te vinden in de map die de component bevat, in de map die de aanroepende assembly bevat, in de map van de entry-assembly en vervolgens in de ingebedde bronnen van de aanroepende assembly. Kan een volledige of korte bestandsnaam zijn of de naam van een ingebedde bron. Gebruik een lege tekenreeks om over te schakelen naar de evaluatiemodus.
+3. De map die het JAR-bestand van de aanroepende client bevat.
+
+## Voorbeelden
+
+In dit voorbeeld wordt geprobeerd een licentiebestand met de naam MyLicense.lic te vinden in de map die het component bevat, in de map die de aanroepende assembly bevat, in de map van de entry-assembly en vervolgens in de ingebedde bronnen van de aanroepende assembly.
 
 ```csharp
 [C#]
@@ -51,17 +55,26 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
+het component‑jar‑bestand:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+Kan een volledige of korte bestandsnaam of de naam van een ingebedde resource zijn. Gebruik een lege string om over te schakelen naar evaluatiemodus.
+
 ### Zie ook
 
 * class [License](../)
-* naamruimte [Aspose.Gis](../../license/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SetLicense(Stream) {#setlicense}
 
-Licentie voor de component.
+Licentieert het component.
 
 ```csharp
 public void SetLicense(Stream stream)
@@ -69,13 +82,13 @@ public void SetLicense(Stream stream)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| stream | Stream | Een stream die de licentie bevat. |
+| stroom | Stroom | Een stream die de licentie bevat. |
 
-### Opmerkingen
+## Opmerkingen
 
-Gebruik deze methode om een licentie van een stream te laden.
+Gebruik deze methode om een licentie uit een stream te laden.
 
-### Voorbeelden
+## Voorbeelden
 
 ```csharp
 [C#]
@@ -88,12 +101,15 @@ license.SetLicense(myStream);
 
 Dim license as License = new License
 license.SetLicense(myStream)
+
+License license = new License();
+license.setLicense(myStream);
 ```
 
 ### Zie ook
 
 * class [License](../)
-* naamruimte [Aspose.Gis](../../license/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

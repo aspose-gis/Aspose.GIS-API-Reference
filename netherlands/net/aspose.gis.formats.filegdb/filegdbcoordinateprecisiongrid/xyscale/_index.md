@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.XYScale
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileGdbCoordinatePrecisionGrid eigendom. Haalt of stelt de schaal van X en Ycoördinaten in. Indien ingesteld opnull de standaard wordt gebruikt.
+title: "FileGdbCoordinatePrecisionGrid.XYScale"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileGdbCoordinatePrecisionGrid eigenschap. Haalt de schaal van X- en Y-coördinaten op of stelt deze in. Als deze op null wordt gezet, wordt de standaardwaarde gebruikt"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.XYScale property
 
-Haalt of stelt de schaal van X- en Y-coördinaten in. Indien ingesteld op`null` de standaard wordt gebruikt.
+Haalt of stelt de schaal van X- en Y-coördinaten in. Als ingesteld op `null` wordt de standaardwaarde gebruikt.
 
 ```csharp
 public double? XYScale { get; set; }
@@ -16,18 +16,18 @@ public double? XYScale { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Argument is niet positief. |
 
-### Opmerkingen
+## Opmerkingen
 
-Standaardwaarde is`1e9` voor[`VectorLayer`](../../../aspose.gis/vectorlayer/)met geografisch[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) en`XYScale = 1 / XYTolerantie * 10` voor[`VectorLayer`](../../../aspose.gis/vectorlayer/) met geprojecteerd[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+Standaardwaarde is `1e9` voor [`VectorLayer`](../../../aspose.gis/vectorlayer/) met geografisch [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) en `XYScale = 1 / XYTolerance * 10` voor [`VectorLayer`](../../../aspose.gis/vectorlayer/) met geprojecteerd [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/).
 
 ### Zie ook
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

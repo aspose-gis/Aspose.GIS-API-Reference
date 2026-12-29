@@ -1,14 +1,14 @@
 ---
-title: Class LabelingRule
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Rendering.Labelings.LabelingRule klas. Een door de gebruiker gedefinieerde regel voorRuleBasedLabeling .
+title: "Klasse LabelingRule"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Rendering.Labelings.LabelingRule klasse. Een door de gebruiker gedefinieerde regel voor RuleBasedLabeling"
 type: docs
-weight: 1630
+weight: 4080
 url: /nl/net/aspose.gis.rendering.labelings/labelingrule/
 ---
 ## LabelingRule class
 
-Een door de gebruiker gedefinieerde regel voor[`RuleBasedLabeling`](../rulebasedlabeling/) .
+Een door de gebruiker gedefinieerde regel voor [`RuleBasedLabeling`](../rulebasedlabeling/).
 
 ```csharp
 public class LabelingRule
@@ -18,21 +18,21 @@ public class LabelingRule
 
 | Naam | Beschrijving |
 | --- | --- |
-| [Filter](../../aspose.gis.rendering.labelings/labelingrule/filter/) { get; } | Bepaalt of "filterregel" labeling moet toepassen op het object. If retourneert`true` etikettering wordt gebruikt; anders wordt de functie overgeslagen. |
-| [IsElseRule](../../aspose.gis.rendering.labelings/labelingrule/iselserule/) { get; } | Krijgt een waarde die aangeeft of deze regel "else-rule" is. |
-| [IsFilterRule](../../aspose.gis.rendering.labelings/labelingrule/isfilterrule/) { get; } | Krijgt een waarde die aangeeft of deze regel "filterregel" is. |
-| [Labeling](../../aspose.gis.rendering.labelings/labelingrule/labeling/) { get; } | Labeling om toe te passen op het element. |
+| [Filter](../../aspose.gis.rendering.labelings/labelingrule/filter/) { get; } | Bepaalt of "filter-rule" labeling op het object moet toepassen. Als `true` wordt geretourneerd, wordt labeling gebruikt; anders wordt het object overgeslagen. |
+| [IsElseRule](../../aspose.gis.rendering.labelings/labelingrule/iselserule/) { get; } | Haalt een waarde op die aangeeft of deze regel een "else-rule" is. |
+| [IsFilterRule](../../aspose.gis.rendering.labelings/labelingrule/isfilterrule/) { get; } | Haalt een waarde op die aangeeft of deze regel een "filter-rule" is. |
+| [Labeling](../../aspose.gis.rendering.labelings/labelingrule/labeling/) { get; } | Labeling die op het object moet worden toegepast. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [CreateElseRule](../../aspose.gis.rendering.labelings/labelingrule/createelserule/)(Labeling) | Creëert een nieuwe regel die een label toepast op een object wanneer het niet overeenkomt met een filterregel. |
-| static [CreateFilterRule](../../aspose.gis.rendering.labelings/labelingrule/createfilterrule/)(Func&lt;Feature, bool&gt;, Labeling) | Creëert een nieuwe regel die een label toepast op een object wanneer het filter passeert. |
+| static [CreateElseRule](../../aspose.gis.rendering.labelings/labelingrule/createelserule/)(Labeling) | Maakt een nieuwe regel die een labeling op een object toepast wanneer het niet overeenkomt met een filterregel. |
+| static [CreateFilterRule](../../aspose.gis.rendering.labelings/labelingrule/createfilterrule/)(Func&lt;Feature, bool&gt;, Labeling) | Maakt een nieuwe regel die een labeling op een object toepast wanneer het door het filter komt. |
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GmlOptions.GmlOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: GmlOptions constructeur. Nieuwe instantie maken.
+title: "GmlOptions.GmlOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GmlOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.gml/gmloptions/gmloptions/
 ---
 ## GmlOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public GmlOptions()
@@ -17,7 +17,7 @@ public GmlOptions()
 ### Zie ook
 
 * class [GmlOptions](../)
-* naamruimte [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

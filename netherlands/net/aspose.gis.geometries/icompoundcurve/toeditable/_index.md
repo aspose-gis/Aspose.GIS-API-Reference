@@ -1,20 +1,20 @@
 ---
-title: ICompoundCurve.ToEditable
-second_title: Aspose.GIS voor .NET API-referentie
-description: ICompoundCurve methode. Krijgt een bewerkbare kopie van deze geometrie.
+title: "ICompoundCurve.ToEditable"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ICompoundCurve-methode. Haalt een bewerkbare kopie van deze geometrie op"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geometries/icompoundcurve/toeditable/
 ---
 ## ICompoundCurve.ToEditable method
 
-Krijgt een bewerkbare kopie van deze geometrie.
+Haalt een bewerkbare kopie van deze geometrie op.
 
 ```csharp
 public CompoundCurve ToEditable()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
 Een bewerkbare kopie van deze geometrie.
 
@@ -22,7 +22,7 @@ Een bewerkbare kopie van deze geometrie.
 
 * class [CompoundCurve](../../compoundcurve/)
 * interface [ICompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../icompoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: MapInfoInterchangeDriver.CanCreateLayers
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapInfoInterchangeDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+title: "MapInfoInterchangeDriver.CanCreateLayers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapInfoInterchangeDriver eigenschap. Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/cancreatelayers/
 ---
 ## MapInfoInterchangeDriver.CanCreateLayers property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma vectorlagen kan maken; anders,`false` .
+`true`, als deze driver vectorlagen kan maken; anders `false`.
 
 ### Zie ook
 
 * class [MapInfoInterchangeDriver](../)
-* naamruimte [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

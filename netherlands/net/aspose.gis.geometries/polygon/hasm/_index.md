@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasM
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon eigendom. Krijgt een waarde die aangeeft of deze instantie Mcoördinaat heeft.
+title: "Polygon.HasM"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon eigenschap. Geeft een waarde die aangeeft of deze instantie een M-coördinaat heeft"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/polygon/hasm/
 ---
 ## Polygon.HasM property
 
-Krijgt een waarde die aangeeft of deze instantie M-coördinaat heeft.
+Haalt een waarde op die aangeeft of deze instantie een M-coördinaat heeft.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie een M-coördinaat heeft; anders,`false` .
+`true` als deze instantie een M-coördinaat heeft; anders `false`.
 
 ### Zie ook
 
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

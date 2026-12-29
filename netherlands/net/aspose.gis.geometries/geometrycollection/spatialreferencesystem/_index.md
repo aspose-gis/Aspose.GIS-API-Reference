@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.SpatialReferenceSystem
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryCollection eigendom. Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kannull  is SpatialReferenceSystem onbekend. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren alleen de referentie zal veranderen.
+title: "GeometryCollection.SpatialReferenceSystem"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryCollection eigenschap. Haalt de SpatialReferenceSystem op van dit exemplaar. Deze eigenschap kan null zijn als de SpatialReferenceSystem onbekend is. Het toewijzen van een nieuwe SpatialReferenceSystem voert geen coördinatentransformatie uit; alleen de referentie verandert."
 type: docs
 weight: 100
 url: /nl/net/aspose.gis.geometries/geometrycollection/spatialreferencesystem/
 ---
 ## GeometryCollection.SpatialReferenceSystem property
 
-Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan`null` , is SpatialReferenceSystem onbekend. Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie zal veranderen.
+Haalt SpatialReferenceSystem van deze instantie op. Deze eigenschap kan `null` zijn, of als SpatialReferenceSystem onbekend is. Het toewijzen van een nieuwe SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie wijzigen.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GeometryCollection](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometrycollection/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

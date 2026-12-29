@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundCurve methode. Kloont deze instantie.
+title: "CompoundCurve.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundCurve-methode. Kloon deze instantie."
 type: docs
 weight: 130
 url: /nl/net/aspose.gis.geometries/compoundcurve/clone/
@@ -14,15 +14,15 @@ Kloont deze instantie.
 public override Geometry Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De kloon van deze instantie
+De kloon van dit exemplaar
 
 ### Zie ook
 
 * class [Geometry](../../geometry/)
 * class [CompoundCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../compoundcurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

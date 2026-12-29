@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Aspose.GIS voor .NET API-referentie
-description: CompoundSpatialReferenceSystem eigendom. Retournulmeridiaan van deze SRS. Als beideHead EnTail hebben nulmeridiaan  retour nulmeridiaan van hoofd.
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "CompoundSpatialReferenceSystem eigenschap. Retourneer de nulmeridiaan van deze SRS. Als zowel Head als Tail een nulmeridiaan hebben, retourneer de nulmeridiaan van Head"
 type: docs
 weight: 100
 url: /nl/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-Retournulmeridiaan van deze SRS. Als beide[`Head`](../head/) En[`Tail`](../tail/) hebben nulmeridiaan - retour nulmeridiaan van hoofd.
+Retourneer de nulmeridiaan van deze SRS. Als zowel [`Head`](../head/) als [`Tail`](../tail/) een nulmeridiaan hebben - retourneer de nulmeridiaan van head.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
@@ -18,7 +18,7 @@ public override PrimeMeridian PrimeMeridian { get; }
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

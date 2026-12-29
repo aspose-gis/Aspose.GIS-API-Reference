@@ -1,28 +1,28 @@
 ---
-title: Geometry.GetExtent
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry methode. Berekent en retourneert een begrenzing van deze geometrie.
+title: "Geometry.GetExtent"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-methode. Berekent en retourneert een begrenzende extent van deze geometrie"
 type: docs
 weight: 250
 url: /nl/net/aspose.gis.geometries/geometry/getextent/
 ---
 ## Geometry.GetExtent method
 
-Berekent en retourneert een begrenzing van deze geometrie.
+Berekent en retourneert een begrenzende extent van deze geometrie.
 
 ```csharp
 public Extent GetExtent()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een begrenzende omvang van deze geometrie.
+Een begrenzende extent van deze geometrie.
 
 ### Zie ook
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

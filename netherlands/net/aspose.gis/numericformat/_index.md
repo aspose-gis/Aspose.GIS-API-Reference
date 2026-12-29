@@ -1,14 +1,14 @@
 ---
-title: Class NumericFormat
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.NumericFormat klas. NumericFormat worden gebruikt om algemene numerieke typen in tekst op te maken.
+title: "Klasse NumericFormat"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.NumericFormat klasse. NumericFormat wordt gebruikt om algemene numerieke types in tekst te formatteren"
 type: docs
-weight: 1290
+weight: 3440
 url: /nl/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
 
-`NumericFormat` worden gebruikt om algemene numerieke typen in tekst op te maken.
+`NumericFormat` wordt gebruikt om algemene numerieke types in tekst te formatteren.
 
 ```csharp
 public abstract class NumericFormat
@@ -18,22 +18,22 @@ public abstract class NumericFormat
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Converteert en probeert ervoor te zorgen dat een numerieke waarde die wordt geconverteerd naar een tekenreeks, wordt teruggeparseerd naar dezelfde numerieke waarde. |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | Converteert en probeert te waarborgen dat een numerieke waarde die naar een tekenreeks is geconverteerd, weer wordt geparseerd naar dezelfde numerieke waarde. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Converteert een getal naar een vaste-kommatekst zonder wetenschappelijke notatie. |
-| static [General](../../aspose.gis/numericformat/general/)(int) | Converteert een getal naar de meer compacte notatie met een vast punt of de wetenschappelijke notatie, , afhankelijk van het type getal en of er een precisiespecificatie aanwezig is. Aanbevolen om te gebruiken. |
+| static [Flat](../../aspose.gis/numericformat/flat/)(int) | Converteert een getal naar een vaste-komma-tekst zonder wetenschappelijke notatie. |
+| static [General](../../aspose.gis/numericformat/general/)(int) | Converteert een getal naar de compactere van zowel vaste-komma- als wetenschappelijke notatie, afhankelijk van het type getal en of er een precisiespecificatie aanwezig is. Aanbevolen voor gebruik. |
 
-### Opmerkingen
+## Opmerkingen
 
-Er zijn drie soorten`NumericFormat` :  Algemeen - vast punt of wetenschappelijke notatie. Een aantal cijfers is significant. RoundTrip - vast punt of wetenschappelijke notatie. Het maximum aantal cijfers is significant. Flat - notatie met een vast punt. Een aantal cijfers is significant. EEN`NumericFormat` kan worden ingesteld[`IGeometry`](../../aspose.gis.geometries/igeometry/) via[`AsText`](../../aspose.gis.geometries/igeometry/astext/) om het numerieke formaat te specificeren bij het vertalen van geometrie naar zijn Well-Known Text (WKT) representatie.
+Er zijn drie typen `NumericFormat`: General - vaste-komma- of wetenschappelijke notatie. Een bepaald aantal cijfers is significant. RoundTrip - vaste-komma- of wetenschappelijke notatie. Het maximale aantal cijfers is significant. Flat - vaste-komma-notatie. Een bepaald aantal cijfers is significant. Een `NumericFormat` kan worden ingesteld op [`IGeometry`](../../aspose.gis.geometries/igeometry/) via [`AsText`](../../aspose.gis.geometries/igeometry/astext/) om het numerieke formaat op te geven bij het vertalen van geometrie naar zijn Well-Known Text (WKT)-representatie.
 
 ### Zie ook
 
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

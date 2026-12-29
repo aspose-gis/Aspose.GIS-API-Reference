@@ -1,14 +1,14 @@
 ---
-title: NearPointsCleanerOptions.Distance
-second_title: Aspose.GIS voor .NET API-referentie
-description: NearPointsCleanerOptions eigendom. Parameter voor controle is punt dichtbij een ander punt. Standaardwaarde is 0.
+title: "NearPointsCleanerOptions.Distance"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "NearPointsCleanerOptions-eigenschap. Parameter om te controleren of een punt dicht bij een ander punt ligt. Standaardwaarde is 0"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geotools/nearpointscleaneroptions/distance/
 ---
 ## NearPointsCleanerOptions.Distance property
 
-Parameter voor controle is punt dichtbij een ander punt. Standaardwaarde is 0.
+Parameter om te controleren of een punt dicht bij een ander punt ligt. Standaardwaarde is 0.
 
 ```csharp
 public double Distance { get; set; }
@@ -17,7 +17,7 @@ public double Distance { get; set; }
 ### Zie ook
 
 * class [NearPointsCleanerOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

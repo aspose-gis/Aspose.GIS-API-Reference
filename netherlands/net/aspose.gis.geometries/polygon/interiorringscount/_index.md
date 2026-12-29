@@ -1,27 +1,27 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Aspose.GIS voor .NET API-referentie
-description: Polygon eigendom. Krijgt het aantal binnenringen.
+title: "Polygon.InteriorRingsCount"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Polygon-eigenschap. Haalt het aantal binnenringen op"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.geometries/polygon/interiorringscount/
 ---
 ## Polygon.InteriorRingsCount property
 
-Krijgt het aantal binnenringen.
+Haalt het aantal binnenste ringen op.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-Het aantal interne ringen.
+Het aantal binnenringen.
 
 ### Zie ook
 
 * class [Polygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../polygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

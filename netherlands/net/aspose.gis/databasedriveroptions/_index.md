@@ -1,14 +1,14 @@
 ---
-title: Class DatabaseDriverOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.DatabaseDriverOptions klas. Opties voor eenDatabaseDriver .
+title: "Klasse DatabaseDriverOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.DatabaseDriverOptions klasse. Opties voor een DatabaseDriver"
 type: docs
-weight: 70
+weight: 1420
 url: /nl/net/aspose.gis/databasedriveroptions/
 ---
 ## DatabaseDriverOptions class
 
-Opties voor een[`DatabaseDriver`](../databasedriver/) .
+Opties voor een [`DatabaseDriver`](../databasedriver/).
 
 ```csharp
 public abstract class DatabaseDriverOptions : DriverOptions
@@ -18,24 +18,24 @@ public abstract class DatabaseDriverOptions : DriverOptions
 
 | Naam | Beschrijving |
 | --- | --- |
-| [CloseLinearRing](../../aspose.gis/driveroptions/closelinearring/) { get; set; } | Bepaalt of een niet geslotenLinearRing in elke geometrie. Standaard naar`false` . |
-| [CreateMidpoints](../../aspose.gis/driveroptions/createmidpoints/) { get; set; } | Bepaalt of een nieuw punt in het midden wordt toegevoegd aan elk geometriesegment. Standaard naar`false` . |
-| [DeleteNearPoints](../../aspose.gis/driveroptions/deletenearpoints/) { get; set; } | Bepaalt of nabije punten in elke geometrie moeten worden verwijderd. Standaard naar`false` . |
-| [DeleteNearPointsDistance](../../aspose.gis/driveroptions/deletenearpointsdistance/) { get; set; } | Bepaalt de afstand voor[`DeleteNearPoints`](../driveroptions/deletenearpoints/) . Standaard naar`0` . |
-| [LinearizationTolerance](../../aspose.gis/driveroptions/linearizationtolerance/) { get; set; } | Een tolerantie om te gebruiken om krommegeometrieën te lineariseren. |
-| [MPrecisionModel](../../aspose.gis/driveroptions/mprecisionmodel/) { get; set; } | EEN[`PrecisionModel`](../precisionmodel/) die zal worden toegepast op M coordinate wanneer geometrieën worden toegevoegd aan de[`VectorLayer`](../vectorlayer/) of wanneer ze worden voorgelezen uit de[`VectorLayer`](../vectorlayer/) . De standaardwaarde is[`Exact`](../precisionmodel/exact/) . |
-| [SimplifySegments](../../aspose.gis/driveroptions/simplifysegments/) { get; set; } | Bepaalt of verwijder punten die op hetzelfde segment in elke geometrie liggen. Standaard naar`false` . |
-| [SimplifySegmentsDistance](../../aspose.gis/driveroptions/simplifysegmentsdistance/) { get; set; } | Bepaalt de afstand voor[`SimplifySegments`](../driveroptions/simplifysegments/) . Standaard naar`0` . |
-| [SpatialReferenceSystemMode](../../aspose.gis/databasedriveroptions/spatialreferencesystemmode/) { get; set; } | Bepaalt hoe de SRS van de onbekende geometrieën voor de database moeten worden afgehandeld wanneer ze aan de laag worden toegevoegd. De standaardwaarde isThrowException . |
-| [ValidateGeometriesOnWrite](../../aspose.gis/driveroptions/validategeometriesonwrite/) { get; set; } | Bepaalt of geometrieën moeten worden gevalideerd wanneer ze aan de laag worden toegevoegd. Indien ingesteld op`true` ,[`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) wordt aangeroepen voor elke geometrie wanneer deze wordt toegevoegd aan de laag en als de validatie mislukt ([`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) is`false` ),[`GisException`](../gisexception/) wordt gegooid. |
-| [WritePolygonsAsLines](../../aspose.gis/driveroptions/writepolygonsaslines/) { get; set; } | Bepaalt of transformatie van polygoon of multipolygoon naar lijnstring is toegestaan. Standaard naar`false` . |
-| [XYPrecisionModel](../../aspose.gis/driveroptions/xyprecisionmodel/) { get; set; } | EEN[`PrecisionModel`](../precisionmodel/) die zal worden toegepast op X- en Y-coördinaten wanneer geometrieën worden toegevoegd aan de[`VectorLayer`](../vectorlayer/) of wanneer ze worden voorgelezen uit de[`VectorLayer`](../vectorlayer/) . De standaardwaarde is[`Exact`](../precisionmodel/exact/) . |
-| [ZPrecisionModel](../../aspose.gis/driveroptions/zprecisionmodel/) { get; set; } | EEN[`PrecisionModel`](../precisionmodel/) die zal worden toegepast op Z coordinate wanneer geometrieën worden toegevoegd aan de[`VectorLayer`](../vectorlayer/) of wanneer ze worden voorgelezen uit de[`VectorLayer`](../vectorlayer/) . De standaardwaarde is[`Exact`](../precisionmodel/exact/) . |
+| [CloseLinearRing](../../aspose.gis/driveroptions/closelinearring/) { get; set; } | Bepaalt of een niet-gesloten LinearRing in elke geometrie moet worden gesloten. Standaard is `false`. |
+| [CreateMidpoints](../../aspose.gis/driveroptions/createmidpoints/) { get; set; } | Bepaalt of er een nieuw punt in het midden van elk segment van de geometrie moet worden toegevoegd. Standaard is `false`. |
+| [DeleteNearPoints](../../aspose.gis/driveroptions/deletenearpoints/) { get; set; } | Bepaalt of nabije punten in elke geometrie moeten worden verwijderd. Standaard is `false`. |
+| [DeleteNearPointsDistance](../../aspose.gis/driveroptions/deletenearpointsdistance/) { get; set; } | Bepaalt afstand voor [`DeleteNearPoints`](../driveroptions/deletenearpoints/). Standaard is `0`. |
+| [LinearizationTolerance](../../aspose.gis/driveroptions/linearizationtolerance/) { get; set; } | Een tolerantie die wordt gebruikt om kromme geometrieën te lineariseren. |
+| [MPrecisionModel](../../aspose.gis/driveroptions/mprecisionmodel/) { get; set; } | Een [`PrecisionModel`](../precisionmodel/) die wordt toegepast op de M‑coördinaat wanneer geometrieën worden toegevoegd aan de [`VectorLayer`](../vectorlayer/) of wanneer ze worden gelezen uit de [`VectorLayer`](../vectorlayer/). De standaardwaarde is [`Exact`](../precisionmodel/exact/). |
+| [SimplifySegments](../../aspose.gis/driveroptions/simplifysegments/) { get; set; } | Bepaalt of punten die op hetzelfde segment liggen in elke geometrie moeten worden verwijderd. Standaard is `false`. |
+| [SimplifySegmentsDistance](../../aspose.gis/driveroptions/simplifysegmentsdistance/) { get; set; } | Bepaalt afstand voor [`SimplifySegments`](../driveroptions/simplifysegments/). Standaard is `0`. |
+| [SpatialReferenceSystemMode](../../aspose.gis/databasedriveroptions/spatialreferencesystemmode/) { get; set; } | Bepaalt hoe de onbekende geometrieën' SRS voor de database moet worden behandeld wanneer ze aan de laag worden toegevoegd. De standaardwaarde is ThrowException. |
+| [ValidateGeometriesOnWrite](../../aspose.gis/driveroptions/validategeometriesonwrite/) { get; set; } | Bepaalt of geometrieën gevalideerd moeten worden wanneer ze aan de laag worden toegevoegd. Als dit `true` is, wordt [`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) aangeroepen voor elke geometrie wanneer deze aan de laag wordt toegevoegd, en als validatie faalt ([`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) is `false`), wordt [`GisException`](../gisexception/) gegooid. |
+| [WritePolygonsAsLines](../../aspose.gis/driveroptions/writepolygonsaslines/) { get; set; } | Bepaalt of transformatie van polygon of multipolygon naar linestring is toegestaan. Standaard is `false`. |
+| [XYPrecisionModel](../../aspose.gis/driveroptions/xyprecisionmodel/) { get; set; } | Een [`PrecisionModel`](../precisionmodel/) die wordt toegepast op X‑ en Y‑coördinaten wanneer geometrieën worden toegevoegd aan de [`VectorLayer`](../vectorlayer/) of wanneer ze worden gelezen uit de [`VectorLayer`](../vectorlayer/). De standaardwaarde is [`Exact`](../precisionmodel/exact/). |
+| [ZPrecisionModel](../../aspose.gis/driveroptions/zprecisionmodel/) { get; set; } | Een [`PrecisionModel`](../precisionmodel/) die wordt toegepast op de Z‑coördinaat wanneer geometrieën worden toegevoegd aan de [`VectorLayer`](../vectorlayer/) of wanneer ze worden gelezen uit de [`VectorLayer`](../vectorlayer/). De standaardwaarde is [`Exact`](../precisionmodel/exact/). |
 
 ### Zie ook
 
 * class [DriverOptions](../driveroptions/)
-* naamruimte [Aspose.Gis](../../aspose.gis/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

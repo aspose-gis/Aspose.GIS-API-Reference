@@ -1,14 +1,14 @@
 ---
-title: Feature.GetValueOrDefault
-second_title: Aspose.GIS voor .NET API-referentie
-description: Feature methode. Krijgt de waarde van een attribuut ofDefaultValue als de waarde niet is ingesteld ofnul .
+title: "Feature.GetValueOrDefault"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Feature-methode. Haalt de waarde van een attribuut op of DefaultValue als de waarde niet is ingesteld of null is."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis/feature/getvalueordefault/
 ---
 ## GetValueOrDefault&lt;T&gt;(string) {#getvalueordefault_1}
 
-Krijgt de waarde van een attribuut, of[`DefaultValue`](../../featureattribute/defaultvalue/) als de waarde niet is ingesteld of`nul` .
+Haalt de waarde van een attribuut op, of [`DefaultValue`](../../featureattribute/defaultvalue/) als de waarde niet is ingesteld of `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName)
@@ -19,38 +19,38 @@ public T GetValueOrDefault<T>(string attributeName)
 | T | Gewenst type voor de waarde. |
 | attributeName | Naam van het attribuut. |
 
-### Winstwaarde
+### Retourwaarde
 
 Waarde van het attribuut.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 | ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
 | InvalidOperationException | Het attribuut is niet vergrendeld. |
-| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor dit object. |
-| InvalidCastException | Het aangevraagde type wordt niet geïmplementeerdIConvertible. |
-| InvalidCastException | Waarde van het attribuut is`null`, maar het aangevraagde type is een waardetype. |
-| FormatException | Conversie is mislukt omdat de waarde een onjuist formaat heeft. |
-| OverflowException | Conversie mislukt vanwege overflow. |
+| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor deze feature. |
+| InvalidCastException | Het aangevraagde type implementeert IConvertible niet. |
+| InvalidCastException | De waarde van het attribuut is `null`, maar het aangevraagde type is een waardetype. |
+| FormatException | Conversie mislukt omdat de waarde een onjuist formaat heeft. |
+| OverflowException | Conversie mislukt door een overflow. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode converteert de waarde automatisch naar het type dat wordt gevraagd in de generieke typeparameter.
+Deze methode converteert de waarde automatisch naar het type dat is opgegeven in de generieke typeparameter.
 
 ### Zie ook
 
 * class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault(string, object) {#getvalueordefault}
 
-Krijgt de waarde van een attribuut, of[`DefaultValue`](../../featureattribute/defaultvalue/) als de waarde niet is ingesteld of`nul` .
+Haalt de waarde van een attribuut op, of [`DefaultValue`](../../featureattribute/defaultvalue/) als de waarde niet is ingesteld of `null`.
 
 ```csharp
 public object GetValueOrDefault(string attributeName, object defaultValue = null)
@@ -59,32 +59,32 @@ public object GetValueOrDefault(string attributeName, object defaultValue = null
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | attributeName | String | Naam van het attribuut. |
-| defaultValue | Object | De waarde die moet worden geretourneerd als de kenmerkwaarde ontbreekt. Standaardwaarde is`null` . |
+| defaultValue | Object | De waarde die moet worden geretourneerd als de attribuutwaarde ontbreekt. Standaardwaarde is `null`. |
 
-### Winstwaarde
+### Retourwaarde
 
 Waarde van het attribuut.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 | ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
 | InvalidOperationException | Het attribuut is niet vergrendeld. |
-| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor dit object. |
+| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor deze feature. |
 
 ### Zie ook
 
 * class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault&lt;T&gt;(string, object) {#getvalueordefault_2}
 
-Krijgt de waarde van een attribuut, of[`DefaultValue`](../../featureattribute/defaultvalue/) als de waarde niet is ingesteld of`nul` .
+Haalt de waarde van een attribuut op, of [`DefaultValue`](../../featureattribute/defaultvalue/) als de waarde niet is ingesteld of `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName, object defaultValue)
@@ -94,33 +94,33 @@ public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 | --- | --- |
 | T | Gewenst type voor de waarde. |
 | attributeName | Naam van het attribuut. |
-| defaultValue | De waarde die moet worden geretourneerd als de kenmerkwaarde ontbreekt. |
+| defaultValue | De waarde die moet worden geretourneerd als de attribuutwaarde ontbreekt. |
 
-### Winstwaarde
+### Retourwaarde
 
 Waarde van het attribuut.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | De attribuutnaam is`null`. |
+| ArgumentNullException | De attribuutnaam is `null`. |
 | ArgumentException | Het attribuut met deze naam bestaat niet in deze laag. |
 | InvalidOperationException | Het attribuut is niet vergrendeld. |
-| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor dit object. |
-| InvalidCastException | Het aangevraagde type wordt niet geïmplementeerdIConvertible. |
-| InvalidCastException | Waarde van het attribuut is`null`, maar het aangevraagde type is een waardetype. |
-| FormatException | Conversie is mislukt omdat de waarde een onjuist formaat heeft. |
-| OverflowException | Conversie mislukt vanwege overflow. |
+| InvalidOperationException | De waarde van dit attribuut is niet ingesteld voor deze feature. |
+| InvalidCastException | Het aangevraagde type implementeert IConvertible niet. |
+| InvalidCastException | De waarde van het attribuut is `null`, maar het aangevraagde type is een waardetype. |
+| FormatException | Conversie mislukt omdat de waarde een onjuist formaat heeft. |
+| OverflowException | Conversie mislukt door een overflow. |
 
-### Opmerkingen
+## Opmerkingen
 
-Deze methode converteert de waarde automatisch naar het type dat wordt gevraagd in de generieke typeparameter.
+Deze methode converteert de waarde automatisch naar het type dat is opgegeven in de generieke typeparameter.
 
 ### Zie ook
 
 * class [Feature](../)
-* naamruimte [Aspose.Gis](../../feature/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

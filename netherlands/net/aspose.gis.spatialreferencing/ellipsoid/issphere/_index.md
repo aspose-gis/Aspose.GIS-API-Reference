@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.IsSphere
-second_title: Aspose.GIS voor .NET API-referentie
-description: Ellipsoid eigendom. Detecteert of deze ellipsoïde een bol is.
+title: "Ellipsoid.IsSphere"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Ellipsoid-eigenschap. Detecteert of deze ellipsoïde een bol is"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.spatialreferencing/ellipsoid/issphere/
@@ -17,7 +17,7 @@ public bool IsSphere { get; }
 ### Zie ook
 
 * class [Ellipsoid](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

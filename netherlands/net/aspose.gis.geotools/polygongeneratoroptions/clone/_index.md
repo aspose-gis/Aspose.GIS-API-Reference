@@ -1,27 +1,27 @@
 ---
-title: PolygonGeneratorOptions.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: PolygonGeneratorOptions methode. Kloon objecten naar elkaar.
+title: "PolygonGeneratorOptions.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PolygonGeneratorOptions methode. Object klonen naar elkaar"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis.geotools/polygongeneratoroptions/clone/
 ---
 ## PolygonGeneratorOptions.Clone method
 
-Kloon objecten naar elkaar.
+Kloon object naar een ander.
 
 ```csharp
 public PolygonGeneratorOptions Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Kloon bezwaar tegen elkaar[`PolygonGeneratorOptions`](../).
+Object klonen naar elkaar [`PolygonGeneratorOptions`](../).
 
 ### Zie ook
 
 * class [PolygonGeneratorOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

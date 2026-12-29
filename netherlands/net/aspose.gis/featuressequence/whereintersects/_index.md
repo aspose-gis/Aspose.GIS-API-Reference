@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereIntersects
-second_title: Aspose.GIS voor .NET API-referentie
-description: FeaturesSequence methode. Filtert objecten op basis van de vereniging van alle geometrieën in andere volgorde van objecten.
+title: "FeaturesSequence.WhereIntersects"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FeaturesSequence methode. Filtert features op basis van de unie van alle geometrieën in andere features sequence."
 type: docs
 weight: 100
 url: /nl/net/aspose.gis/featuressequence/whereintersects/
 ---
 ## WhereIntersects(FeaturesSequence) {#whereintersects_1}
 
-Filtert objecten op basis van de vereniging van alle geometrieën in andere volgorde van objecten.
+Filtert features op basis van de unie van alle geometrieën in een andere features-reeks.
 
 ```csharp
 public FeaturesSequence WhereIntersects(FeaturesSequence sequence)
@@ -16,23 +16,23 @@ public FeaturesSequence WhereIntersects(FeaturesSequence sequence)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sequence | FeaturesSequence | Volgorde andere functies. |
+| reeks | FeaturesSequence | Andere features sequence. |
 
-### Winstwaarde
+### Retourwaarde
 
-Functies die de vereniging van alle geometrieën in andere reeks kenmerken kruisen.
+Features die snijden met de unie van alle geometrieën in andere features sequence.
 
 ### Zie ook
 
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(IGeometry) {#whereintersects_2}
 
-Filtert objecten op basis van de geleverde geometrie.
+Filtert features op basis van de opgegeven geometrie.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(IGeometry geometry)
@@ -40,24 +40,24 @@ public virtual FeaturesSequence WhereIntersects(IGeometry geometry)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| geometry | IGeometry | Geometrie filteren. |
+| geometrie | IGeometry | Filter geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-Functies die de verstrekte geometrie kruisen.
+Features die snijden met de opgegeven geometrie.
 
 ### Zie ook
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(Extent) {#whereintersects}
 
-Filtert functies op basis van de omvang.
+Filtert features op basis van de extent.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(Extent extent)
@@ -65,17 +65,17 @@ public virtual FeaturesSequence WhereIntersects(Extent extent)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| extent | Extent | Filter bereik. |
+| extent | Extent | Filtergebied. |
 
-### Winstwaarde
+### Retourwaarde
 
-Functies die de verstrekte geometrie kruisen.
+Features die snijden met de opgegeven geometrie.
 
 ### Zie ook
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* naamruimte [Aspose.Gis](../../featuressequence/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

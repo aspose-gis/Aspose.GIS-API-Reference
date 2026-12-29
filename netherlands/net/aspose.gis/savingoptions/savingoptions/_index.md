@@ -1,14 +1,14 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: SavingOptions constructeur. De standaard constructeur.
+title: "SavingOptions.SavingOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SavingOptions-constructeur. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis/savingoptions/savingoptions/
 ---
 ## SavingOptions constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public SavingOptions()
@@ -17,7 +17,7 @@ public SavingOptions()
 ### Zie ook
 
 * class [SavingOptions](../)
-* naamruimte [Aspose.Gis](../../savingoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

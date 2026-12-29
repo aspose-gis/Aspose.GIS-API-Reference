@@ -1,14 +1,14 @@
 ---
-title: MultiPolygon.MultiPolygon
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiPolygon constructeur. Initialiseert een nieuw exemplaar van hetMultiPolygon klasse.
+title: "MultiPolygon.MultiPolygon"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiPolygon constructor. Initialiseert een nieuwe instantie van de MultiPolygon-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/multipolygon/multipolygon/
 ---
 ## MultiPolygon constructor
 
-Initialiseert een nieuw exemplaar van het[`MultiPolygon`](../) klasse.
+Initialiseert een nieuwe instantie van de [`MultiPolygon`](../) klasse.
 
 ```csharp
 public MultiPolygon()
@@ -17,7 +17,7 @@ public MultiPolygon()
 ### Zie ook
 
 * class [MultiPolygon](../)
-* naamruimte [Aspose.Gis.Geometries](../../multipolygon/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

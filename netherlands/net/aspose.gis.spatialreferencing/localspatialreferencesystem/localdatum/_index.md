@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.LocalDatum
-second_title: Aspose.GIS voor .NET API-referentie
-description: LocalSpatialReferenceSystem eigendom. Datum die meetmethode beschrijft.
+title: "LocalSpatialReferenceSystem.LocalDatum"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LocalSpatialReferenceSystem-eigenschap. Datum dat de meetmethode beschrijft"
 type: docs
 weight: 60
 url: /nl/net/aspose.gis.spatialreferencing/localspatialreferencesystem/localdatum/
 ---
 ## LocalSpatialReferenceSystem.LocalDatum property
 
-Datum, die meetmethode beschrijft.
+Datum dat de meetmethode beschrijft.
 
 ```csharp
 public LocalDatum LocalDatum { get; }
@@ -18,7 +18,7 @@ public LocalDatum LocalDatum { get; }
 
 * class [LocalDatum](../../localdatum/)
 * class [LocalSpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: VectorLayer.Convert
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer methode. Converteer een laag naar een ander formaat.
+title: "VectorLayer.Convert"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer-methode. Converteer een laag naar een ander formaat."
 type: docs
-weight: 200
+weight: 220
 url: /nl/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
@@ -17,23 +17,23 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sourcePath | String | Pad naar de laag die wordt geconverteerd. |
-| sourceDriver | FileDriver | Het formaatstuurprogramma voor de bronlaag. |
-| destinationPath | String | Pad naar de laag die wordt gemaakt als resultaat van de conversie. |
-| destinationDriver | FileDriver | Het formaatstuurprogramma voor de bestemmingslaag. |
+| sourcePath | String | Pad naar de laag die zal worden geconverteerd. |
+| sourceDriver | FileDriver | De formatdriver voor de bronlaag. |
+| destinationPath | String | Pad naar de laag die zal worden aangemaakt als resultaat van de conversie. |
+| destinationDriver | FileDriver | De formatdriver voor de bestemmingslaag. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk van de paden is`null`. |
+| ArgumentNullException | Een van de paden is `null`. |
 
 ### Zie ook
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,24 +48,24 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Pad naar de laag die wordt geconverteerd. |
-| sourceDriver | FileDriver | Het formaatstuurprogramma voor de bronlaag. |
-| destinationPath | AbstractPath | Pad naar de laag die wordt gemaakt als resultaat van de conversie. |
-| destinationDriver | FileDriver | Het formaatstuurprogramma voor de bestemmingslaag. |
+| sourcePath | AbstractPath | Pad naar de laag die zal worden geconverteerd. |
+| sourceDriver | FileDriver | De formatdriver voor de bronlaag. |
+| destinationPath | AbstractPath | Pad naar de laag die zal worden aangemaakt als resultaat van de conversie. |
+| destinationDriver | FileDriver | De formatdriver voor de bestemmingslaag. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk van de paden is`null`. |
+| ArgumentNullException | Een van de paden is `null`. |
 
 ### Zie ook
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,30 +80,30 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sourcePath | String | Pad naar de laag die wordt geconverteerd. |
-| sourceDriver | FileDriver | Het formaatstuurprogramma voor de bronlaag. |
-| destinationPath | String | Pad naar de laag die wordt gemaakt als resultaat van de conversie. |
-| destinationDriver | FileDriver | Het formaatstuurprogramma voor de bestemmingslaag. |
-| options | ConversionOptions | Opties voor de conversieprocedure. |
+| sourcePath | String | Pad naar de laag die zal worden geconverteerd. |
+| sourceDriver | FileDriver | De formatdriver voor de bronlaag. |
+| destinationPath | String | Pad naar de laag die zal worden aangemaakt als resultaat van de conversie. |
+| destinationDriver | FileDriver | De formatdriver voor de bestemmingslaag. |
+| opties | ConversionOptions | Opties voor de conversieprocedure. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk van de paden is`null`. |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| [GisException](../../gisexception/) | Fout bij het lezen of schrijven van de functie naar/van het bestand. |
+| ArgumentNullException | Een van de paden is `null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| [GisException](../../gisexception/) | Fout bij het lezen of schrijven van de feature naar/van het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Ruimtelijk referentiesysteem gespecificeerd in*options* wordt niet ondersteund door*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformatie van objectgeometrie van ruimtelijk bronreferentiesysteem naar doelruimtelijk referentiesysteem mislukt. |
+| NotSupportedException | Het ruimtelijk referentiesysteem gespecificeerd in *options* wordt niet ondersteund door *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformatie van de geometrie van features van het bron-ruimtelijk referentiesysteem naar het doel-ruimtelijk referentiesysteem is mislukt. |
 
 ### Zie ook
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -118,22 +118,22 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| sourcePath | AbstractPath | Pad naar de laag die wordt geconverteerd. |
-| sourceDriver | FileDriver | Het formaatstuurprogramma voor de bronlaag. |
-| destinationPath | AbstractPath | Pad naar de laag die wordt gemaakt als resultaat van de conversie. |
-| destinationDriver | FileDriver | Het formaatstuurprogramma voor de bestemmingslaag. |
-| options | ConversionOptions | Opties voor de conversieprocedure. |
+| sourcePath | AbstractPath | Pad naar de laag die zal worden geconverteerd. |
+| sourceDriver | FileDriver | De formatdriver voor de bronlaag. |
+| destinationPath | AbstractPath | Pad naar de laag die zal worden aangemaakt als resultaat van de conversie. |
+| destinationDriver | FileDriver | De formatdriver voor de bestemmingslaag. |
+| opties | ConversionOptions | Opties voor de conversieprocedure. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Elk van de paden is`null`. |
-| ArgumentException | Het object Opties heeft een onjuist type voor dit stuurprogramma. |
-| [GisException](../../gisexception/) | Fout bij het lezen of schrijven van de functie naar/van het bestand. |
+| ArgumentNullException | Een van de paden is `null`. |
+| ArgumentException | Optiesobject heeft een onjuist type voor deze driver. |
+| [GisException](../../gisexception/) | Fout bij het lezen of schrijven van de feature naar/van het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
-| NotSupportedException | Ruimtelijk referentiesysteem gespecificeerd in*options* wordt niet ondersteund door*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformatie van objectgeometrie van ruimtelijk bronreferentiesysteem naar doelruimtelijk referentiesysteem mislukt. |
+| NotSupportedException | Het ruimtelijk referentiesysteem gespecificeerd in *options* wordt niet ondersteund door *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Transformatie van de geometrie van features van het bron-ruimtelijk referentiesysteem naar het doel-ruimtelijk referentiesysteem is mislukt. |
 
 ### Zie ook
 
@@ -141,7 +141,7 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

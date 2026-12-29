@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Etrs89
-second_title: Aspose.GIS voor .NET API-referentie
-description: SpatialReferenceSystem eigendom. ETRS 89 EPSG4258 ruimtelijk referentiesysteem.
+title: "SpatialReferenceSystem.Etrs89"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SpatialReferenceSystem‑eigenschap. ETRS 89 EPSG4258 spatial reference system"
 type: docs
 weight: 250
 url: /nl/net/aspose.gis.spatialreferencing/spatialreferencesystem/etrs89/
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Etrs89 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer eigendom. Krijgt deFeature op de opgegeven index.
+title: "VectorLayer.Item"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer-eigenschap. Haalt de Feature op op de opgegeven index"
 type: docs
 weight: 70
 url: /nl/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Krijgt de[`Feature`](../../feature/) op de opgegeven index.
+Haalt de [`Feature`](../../feature/) op op de opgegeven index.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,26 +16,26 @@ public virtual Feature this[int index] { get; }
 
 | Parameter | Beschrijving |
 | --- | --- |
-| index | De index van het kenmerk. |
+| index | De index van de feature. |
 
-### Eigendoms-waarde
+### Property Value
 
-De[`Feature`](../../feature/) .
+De [`Feature`](../../feature/).
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| InvalidOperationException | wordt gegenereerd als de laag alleen-schrijven wordt geopend. |
-| ArgumentOutOfRangeException | Index is buiten bereik. |
-| [GisException](../../gisexception/) | Fout bij het lezen van de functie uit het bestand. |
+| InvalidOperationException | wordt gegooid als de laag alleen-wegschrijven is geopend. |
+| ArgumentOutOfRangeException | Index is buiten het bereik. |
+| [GisException](../../gisexception/) | Fout bij het lezen van de feature uit het bestand. |
 | IOException | Er is een I/O-fout opgetreden. |
 
 ### Zie ook
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

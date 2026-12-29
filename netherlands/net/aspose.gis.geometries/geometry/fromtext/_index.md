@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromText
-second_title: Aspose.GIS voor .NET API-referentie
-description: Geometry methode. Creëert een geometrie op basis van de welbekende tekstweergave.
+title: "Geometry.FromText"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Geometry-methode. Creëert een geometrie vanuit zijn WellKnown Text-representatie."
 type: docs
-weight: 470
+weight: 480
 url: /nl/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-Creëert een geometrie op basis van de welbekende tekstweergave.
+Maakt een geometrie aan vanuit zijn Well-Known Text-representatie.
 
 ```csharp
 public static IGeometry FromText(string wkt)
@@ -16,32 +16,32 @@ public static IGeometry FromText(string wkt)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| wkt | String | Bekende tekstweergave van een geometrie. |
+| wkt | String | Well-Known Text-representatie van een geometrie. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie vertegenwoordigd door het argument.
+Een geometrie die door het argument wordt weergegeven.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
-| NotSupportedException | Argument vertegenwoordigt een geometrie van een niet-ondersteund type. |
-| FormatException | Argument is geen geldige bekende tekst. |
+| ArgumentNullException | Argument is null. |
+| NotSupportedException | Argument stelt een geometrie van een niet-ondersteund type voor. |
+| FormatException | Argument is geen geldige Well-Known Text. |
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-Creëert een geometrie op basis van de welbekende tekstweergave.
+Maakt een geometrie aan vanuit zijn Well-Known Text-representatie.
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,27 +49,27 @@ public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialRefer
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| wkt | String | Bekende tekstweergave van een geometrie. |
-| spatialReferenceSystem | SpatialReferenceSystem | Ruimtelijk referentiesysteem dat aan de geometrie moet worden toegewezen. |
+| wkt | String | Well-Known Text-representatie van een geometrie. |
+| spatialReferenceSystem | SpatialReferenceSystem | Spatial Reference System dat aan de geometrie moet worden toegewezen. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een geometrie vertegenwoordigd door het argument.
+Een geometrie die door het argument wordt weergegeven.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
-| NotSupportedException | Argument vertegenwoordigt een geometrie van een niet-ondersteund type. |
-| FormatException | Argument is geen geldige bekende tekst. |
+| ArgumentNullException | Argument is null. |
+| NotSupportedException | Argument stelt een geometrie van een niet-ondersteund type voor. |
+| FormatException | Argument is geen geldige Well-Known Text. |
 
 ### Zie ook
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* naamruimte [Aspose.Gis.Geometries](../../geometry/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

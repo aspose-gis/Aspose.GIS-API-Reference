@@ -1,27 +1,27 @@
 ---
-title: SimplifySegmentsOptions.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimplifySegmentsOptions methode. Kopie van object maken.
+title: "SimplifySegmentsOptions.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimplifySegmentsOptions methode. Maak een kopie van het object"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.geotools/simplifysegmentsoptions/clone/
 ---
 ## SimplifySegmentsOptions.Clone method
 
-Kopie van object maken.
+Maak een kopie van object.
 
 ```csharp
 public SimplifySegmentsOptions Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-De opties klonen.
+De kloon van de opties.
 
 ### Zie ook
 
 * class [SimplifySegmentsOptions](../)
-* naamruimte [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

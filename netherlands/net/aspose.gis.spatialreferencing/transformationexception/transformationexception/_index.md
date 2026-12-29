@@ -1,14 +1,14 @@
 ---
-title: TransformationException.TransformationException
-second_title: Aspose.GIS voor .NET API-referentie
-description: TransformationException constructeur. Nieuwe instantie maken.
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TransformationException-constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
 ---
 ## TransformationException() {#constructor}
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public TransformationException()
@@ -17,14 +17,14 @@ public TransformationException()
 ### Zie ook
 
 * class [TransformationException](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string) {#constructor_1}
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public TransformationException(string message)
@@ -37,14 +37,14 @@ public TransformationException(string message)
 ### Zie ook
 
 * class [TransformationException](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## TransformationException(string, Exception) {#constructor_2}
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public TransformationException(string message, Exception inner)
@@ -53,12 +53,12 @@ public TransformationException(string message, Exception inner)
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
 | message | String | Foutmelding. |
-| inner | Exception | Innerlijke uitzondering |
+| inner | Uitzondering | Interne uitzondering |
 
 ### Zie ook
 
 * class [TransformationException](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LabelPlacement.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: LabelPlacement methode. Kloont deze instantie.
+title: "LabelPlacement.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "LabelPlacement method. Kloont deze instantie"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.labelings/labelplacement/clone/
@@ -14,14 +14,14 @@ Kloont deze instantie.
 public abstract LabelPlacement Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Een kloon van deze instantie.
+Een kloon van dit exemplaar.
 
 ### Zie ook
 
 * class [LabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

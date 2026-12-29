@@ -1,14 +1,14 @@
 ---
-title: Point.Y
-second_title: Aspose.GIS voor .NET API-referentie
-description: Point eigendom. Haalt of stelt een waarde in voor de ycoördinaat.
+title: "Point.Y"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Point eigenschap. Haalt een waarde op of stelt een waarde in voor de y-coördinaat"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.geometries/point/y/
 ---
 ## Point.Y property
 
-Haalt of stelt een waarde in voor de y-coördinaat.
+Haalt een waarde op of stelt deze in voor de y-coördinaat.
 
 ```csharp
 public double Y { get; set; }
@@ -17,7 +17,7 @@ public double Y { get; set; }
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

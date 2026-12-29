@@ -1,14 +1,14 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeometryGenerator constructeur. De standaard constructeur.
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeometryGenerator constructor. De standaardconstructor"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
 ---
 ## GeometryGenerator constructor
 
-De standaard constructeur.
+De standaardconstructor.
 
 ```csharp
 public GeometryGenerator()
@@ -17,7 +17,7 @@ public GeometryGenerator()
 ### Zie ook
 
 * class [GeometryGenerator](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

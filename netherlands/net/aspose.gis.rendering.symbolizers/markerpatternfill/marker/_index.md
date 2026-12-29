@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.Marker
-second_title: Aspose.GIS voor .NET API-referentie
-description: MarkerPatternFill eigendom. Specificeert de markering symbolizer voor vulling.
+title: "MarkerPatternFill.Marker"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MarkerPatternFill eigenschap. Bepaalt de marker-symbolizer voor het vullen."
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.rendering.symbolizers/markerpatternfill/marker/
 ---
 ## MarkerPatternFill.Marker property
 
-Specificeert de markering symbolizer voor vulling.
+Specificeert de marker-symbolizer voor het vullen.
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }
@@ -18,7 +18,7 @@ public VectorSymbolizer Marker { get; set; }
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerPatternFill](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

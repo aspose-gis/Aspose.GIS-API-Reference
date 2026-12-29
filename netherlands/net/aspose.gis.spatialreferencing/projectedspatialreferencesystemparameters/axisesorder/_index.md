@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS voor .NET API-referentie
-description: ProjectedSpatialReferenceSystemParameters eigendom. Volgorde van assen. Standaard naarXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "ProjectedSpatialReferenceSystemParameters eigenschap. Volgorde van assen. Standaard XY."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Volgorde van assen. Standaard naarXY .
+Volgorde van assen. Standaard is XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | Gegooid in setter wanneer argument geen geldig enum-lid is. |
+| ArgumentException | Gegooid in setter wanneer het argument geen geldig enum‑lid is. |
 
 ### Zie ook
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* naamruimte [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

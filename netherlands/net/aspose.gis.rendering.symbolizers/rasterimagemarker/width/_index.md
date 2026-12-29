@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Width
-second_title: Aspose.GIS voor .NET API-referentie
-description: RasterImageMarker eigendom. Specificeert de breedte van de markering.
+title: "RasterImageMarker.Width"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "RasterImageMarker eigenschap. Specificeert de breedte van de marker."
 type: docs
 weight: 100
 url: /nl/net/aspose.gis.rendering.symbolizers/rasterimagemarker/width/
 ---
 ## RasterImageMarker.Width property
 
-Specificeert de breedte van de markering.
+Specificeert de breedte van de marker.
 
 ```csharp
 public Measurement Width { get; set; }
@@ -16,7 +16,7 @@ public Measurement Width { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Waarde is kleiner dan nul. |
 
@@ -24,7 +24,7 @@ public Measurement Width { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

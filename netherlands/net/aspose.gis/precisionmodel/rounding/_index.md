@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.Rounding
-second_title: Aspose.GIS voor .NET API-referentie
-description: PrecisionModel methode. Geeft als resultaat een afrondingsprecisiemodel. Volgens het afrondingsprecisiemodel is slechts een beperkt aantal cijfers significant.
+title: "PrecisionModel.Rounding"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PrecisionModel-methode. Retourneert een afrondingsprecisiemodel. Volgens het afrondingsprecisiemodel zijn slechts een beperkt aantal cijfers significant"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis/precisionmodel/rounding/
 ---
 ## PrecisionModel.Rounding method
 
-Geeft als resultaat een afrondingsprecisiemodel. Volgens het afrondingsprecisiemodel is slechts een beperkt aantal cijfers significant.
+Retourneert een afrondend precisiemodel. Volgens het afrondende precisiemodel zijn slechts een beperkt aantal cijfers significant.
 
 ```csharp
 public static PrecisionModel Rounding(int significantDigits)
@@ -16,19 +16,19 @@ public static PrecisionModel Rounding(int significantDigits)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| significantDigits | Int32 | Aantal significante cijfers. |
+| significanteCijfers | Int32 | Aantal significante cijfers. |
 
-### Winstwaarde
+### Retourwaarde
 
 Afrondingsprecisiemodel.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentOutOfRangeException | Aantal significante cijfers is minder dan 0 of meer dan 15. |
+| ArgumentOutOfRangeException | Aantal significante cijfers is kleiner dan 0 of groter dan 15. |
 
-### Opmerkingen
+## Opmerkingen
 
 Wanneer toegepast op een coördinaat, wordt de volgende code gebruikt om de precisie te verminderen:
 
@@ -39,7 +39,7 @@ double rounded = Math.Round(value, significantDigits);
 ### Zie ook
 
 * class [PrecisionModel](../)
-* naamruimte [Aspose.Gis](../../precisionmodel/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

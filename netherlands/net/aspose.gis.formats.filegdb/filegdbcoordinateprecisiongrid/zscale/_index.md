@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZScale
-second_title: Aspose.GIS voor .NET API-referentie
-description: FileGdbCoordinatePrecisionGrid eigendom. Haalt of stelt de schaal van de Zcoördinaat in. Indien ingesteld opnull de standaard wordt gebruikt.
+title: "FileGdbCoordinatePrecisionGrid.ZScale"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "FileGdbCoordinatePrecisionGrid property. Haalt de schaal van de Z-coördinaat op of stelt deze in. Als deze op null wordt gezet, wordt de standaardwaarde gebruikt."
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZScale property
 
-Haalt of stelt de schaal van de Z-coördinaat in. Indien ingesteld op`null` de standaard wordt gebruikt.
+Haalt of stelt de schaal van de Z-coördinaat in. Als ingesteld op `null` wordt de standaardwaarde gebruikt.
 
 ```csharp
 public double? ZScale { get; set; }
@@ -16,18 +16,18 @@ public double? ZScale { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | ArgumentOutOfRangeException | Argument is niet positief. |
 
-### Opmerkingen
+## Opmerkingen
 
-Standaardwaarde is`ZSchaal = 1 / ZTolerantie * 10` .
+Standaardwaarde is `ZScale = 1 / ZTolerance * 10`.
 
 ### Zie ook
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* naamruimte [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

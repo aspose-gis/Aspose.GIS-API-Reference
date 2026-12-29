@@ -1,7 +1,7 @@
 ---
-title: Extent.Clone
-second_title: Aspose.GIS voor .NET API-referentie
-description: Extent methode. Kloont deze instantie.
+title: "Extent.Clone"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Extent-methode. Kloont dit exemplaar"
 type: docs
 weight: 110
 url: /nl/net/aspose.gis/extent/clone/
@@ -14,14 +14,14 @@ Kloont deze instantie.
 public Extent Clone()
 ```
 
-### Winstwaarde
+### Retourwaarde
 
-Kloon van deze instantie.
+Kloon van dit exemplaar.
 
 ### Zie ook
 
 * class [Extent](../)
-* naamruimte [Aspose.Gis](../../extent/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

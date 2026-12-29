@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.XScale
-second_title: Aspose.GIS voor .NET API-referentie
-description: TopoJsonTransform eigendom. Schaal om toe te passen op Xcoördinaat.
+title: "TopoJsonTransform.XScale"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "TopoJsonTransform-eigenschap. Schalen toe te passen op X-coördinaat"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.topojson/topojsontransform/xscale/
 ---
 ## TopoJsonTransform.XScale property
 
-Schaal om toe te passen op X-coördinaat.
+Schaal toe te passen op de X-coördinaat.
 
 ```csharp
 public double XScale { get; set; }
@@ -17,7 +17,7 @@ public double XScale { get; set; }
 ### Zie ook
 
 * class [TopoJsonTransform](../)
-* naamruimte [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

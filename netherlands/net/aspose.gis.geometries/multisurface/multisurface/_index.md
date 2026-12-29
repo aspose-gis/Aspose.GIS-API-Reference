@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiSurface constructeur. Initialiseert een nieuw exemplaar van hetMultiSurface klasse.
+title: "MultiSurface.MultiSurface"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiSurface-constructor. Initialiseert een nieuw exemplaar van de MultiSurface-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-Initialiseert een nieuw exemplaar van het[`MultiSurface`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`MultiSurface`](../) klasse.
 
 ```csharp
 public MultiSurface()
@@ -17,7 +17,7 @@ public MultiSurface()
 ### Zie ook
 
 * class [MultiSurface](../)
-* naamruimte [Aspose.Gis.Geometries](../../multisurface/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

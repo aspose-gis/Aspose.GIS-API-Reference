@@ -1,17 +1,17 @@
 ---
-title: Aspose.Gis.Rendering.Formats.Png
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Png naamruimte biedt klassen voor het werken met PNGindeling.
+title: "Aspose.Gis.Rendering.Formats.Png"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Png namespace biedt klassen voor het werken met PNG-formaat"
 type: docs
-weight: 320
+weight: 700
 url: /nl/net/aspose.gis.rendering.formats.png/
 ---
-`Aspose.Gis.Formats.Png` naamruimte biedt klassen voor het werken met PNG-indeling.
+`Aspose.Gis.Formats.Png` namespace biedt klassen voor het werken met PNG-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [PngRenderer](./pngrenderer/) | EEN[`Renderer`](../aspose.gis.rendering/renderer/) dat geeft weer[`Map`](../aspose.gis.rendering/map/) in PNG-bestand. |
+| [PngRenderer](./pngrenderer/) | Een [`Renderer`](../aspose.gis.rendering/renderer/) die [`Map`](../aspose.gis.rendering/map/) rendert naar een PNG‑bestand. |
 
 

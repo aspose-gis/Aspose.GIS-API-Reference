@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.NestedPropertiesSeparator
-second_title: Aspose.GIS voor .NET API-referentie
-description: GeoJsonOptions eigendom. Hiermee wordt een tekenreeks opgehaald of ingesteld die wordt gebruikt om componenten van geneste attributen te scheiden. Standaard is _.
+title: "GeoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "GeoJsonOptions property. Haalt een string op of stelt deze in die wordt gebruikt om componenten van geneste attributen te scheiden. Standaard is _"
 type: docs
 weight: 90
 url: /nl/net/aspose.gis.formats.geojson/geojsonoptions/nestedpropertiesseparator/
 ---
 ## GeoJsonOptions.NestedPropertiesSeparator property
 
-Hiermee wordt een tekenreeks opgehaald of ingesteld die wordt gebruikt om componenten van geneste attributen te scheiden. Standaard is "_".
+Haalt op of stelt een string in die wordt gebruikt om componenten van geneste attributen te scheiden. Standaard is "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Opmerkingen
+## Opmerkingen
 
 Dit is een leesoptie - het heeft geen invloed op schrijven.
 
 ### Zie ook
 
 * class [GeoJsonOptions](../)
-* naamruimte [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

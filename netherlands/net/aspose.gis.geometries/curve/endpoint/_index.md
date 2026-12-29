@@ -1,14 +1,14 @@
 ---
-title: Curve.EndPoint
-second_title: Aspose.GIS voor .NET API-referentie
-description: Curve eigendom. Geeft een kopie van het eindpunt van de curve.
+title: "Curve.EndPoint"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Curve-eigenschap. Retourneert een kopie van het eindpunt van de curve."
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.geometries/curve/endpoint/
 ---
 ## Curve.EndPoint property
 
-Geeft een kopie van het eindpunt van de curve.
+Retourneert een kopie van het eindpunt van de curve.
 
 ```csharp
 public abstract IPoint EndPoint { get; }
@@ -16,7 +16,7 @@ public abstract IPoint EndPoint { get; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
 | InvalidOperationException | De geometrie is leeg. |
 
@@ -24,7 +24,7 @@ public abstract IPoint EndPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* naamruimte [Aspose.Gis.Geometries](../../curve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

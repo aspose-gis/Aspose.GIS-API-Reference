@@ -1,14 +1,14 @@
 ---
-title: Point.Point
-second_title: Aspose.GIS voor .NET API-referentie
-description: Point constructeur. Initialiseert een nieuw exemplaar van hetPoint klasse.
+title: "Point.Point"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Point-constructor. Initialiseert een nieuwe instantie van de Point-klasse"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-Initialiseert een nieuw exemplaar van het[`Point`](../) klasse.
+Initialiseert een nieuwe instantie van de [`Point`](../)-klasse.
 
 ```csharp
 public Point()
@@ -17,14 +17,14 @@ public Point()
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double) {#constructor_2}
 
-Initialiseert een nieuw exemplaar van het[`Point`](../) klasse.
+Initialiseert een nieuwe instantie van de [`Point`](../)-klasse.
 
 ```csharp
 public Point(double x, double y)
@@ -32,20 +32,20 @@ public Point(double x, double y)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| x | Double | De waarde voor X-coördinaat. |
-| y | Double | De waarde voor Y-coördinaat. |
+| x | Double | De waarde voor de X-coördinaat. |
+| y | Double | De waarde voor de Y-coördinaat. |
 
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double) {#constructor_3}
 
-Initialiseert een nieuw exemplaar van het[`Point`](../) klasse.
+Initialiseert een nieuwe instantie van de [`Point`](../)-klasse.
 
 ```csharp
 public Point(double x, double y, double z)
@@ -53,21 +53,21 @@ public Point(double x, double y, double z)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| x | Double | De waarde voor X-coördinaat. |
-| y | Double | De waarde voor Y-coördinaat. |
-| z | Double | De waarde voor Z-coördinaat. |
+| x | Double | De waarde voor de X-coördinaat. |
+| y | Double | De waarde voor de Y-coördinaat. |
+| z | Double | De waarde voor de Z-coördinaat. |
 
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double, double) {#constructor_4}
 
-Initialiseert een nieuw exemplaar van het[`Point`](../) klasse.
+Initialiseert een nieuwe instantie van de [`Point`](../)-klasse.
 
 ```csharp
 public Point(double x, double y, double z, double m)
@@ -75,22 +75,22 @@ public Point(double x, double y, double z, double m)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| x | Double | De waarde voor X-coördinaat. |
-| y | Double | De waarde voor Y-coördinaat. |
-| z | Double | De waarde voor Z-coördinaat. |
-| m | Double | De waarde voor M-coördinaat. |
+| x | Double | De waarde voor de X-coördinaat. |
+| y | Double | De waarde voor de Y-coördinaat. |
+| z | Double | De waarde voor de Z-coördinaat. |
+| m | Double | De waarde voor de M-coördinaat. |
 
 ### Zie ook
 
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(IPoint) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`Point`](../) klasse.
+Initialiseert een nieuwe instantie van de [`Point`](../)-klasse.
 
 ```csharp
 public Point(IPoint other)
@@ -98,19 +98,19 @@ public Point(IPoint other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | IPoint | De andere[`IPoint`](../../ipoint/) om gegevens van te kopiëren. |
+| other | IPoint | De andere [`IPoint`](../../ipoint/) om gegevens van te kopiëren. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* naamruimte [Aspose.Gis.Geometries](../../point/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

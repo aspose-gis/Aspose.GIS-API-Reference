@@ -1,27 +1,27 @@
 ---
-title: KmlDriver.CanCreateLayers
-second_title: Aspose.GIS voor .NET API-referentie
-description: KmlDriver eigendom. Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+title: "KmlDriver.CanCreateLayers"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "KmlDriver eigenschap. Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken"
 type: docs
 weight: 20
 url: /nl/net/aspose.gis.formats.kml/kmldriver/cancreatelayers/
 ---
 ## KmlDriver.CanCreateLayers property
 
-Krijgt een waarde die aangeeft of dit stuurprogramma vectorlagen kan maken.
+Haalt een waarde op die aangeeft of deze driver vectorlagen kan maken.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` , als dit stuurprogramma vectorlagen kan maken; anders,`false` .
+`true`, als deze driver vectorlagen kan maken; anders `false`.
 
 ### Zie ook
 
 * class [KmlDriver](../)
-* naamruimte [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

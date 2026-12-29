@@ -1,7 +1,7 @@
 ---
-title: MultiBandColor.RedBand
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiBandColor eigendom. Specificeert de rode component voor ons raster.
+title: "MultiBandColor.RedBand"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiBandColor eigenschap. Specificeert het rode component voor onze raster"
 type: docs
 weight: 50
 url: /nl/net/aspose.gis.rendering.colorizers/multibandcolor/redband/
@@ -18,7 +18,7 @@ public BandColor RedBand { get; set; }
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* naamruimte [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

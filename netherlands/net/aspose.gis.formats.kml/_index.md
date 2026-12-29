@@ -1,22 +1,22 @@
 ---
-title: Aspose.Gis.Formats.Kml
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Formats.Kml naamruimte biedt klassen voor het werken met KMLindeling.
+title: "Aspose.Gis.Formats.Kml"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Formats.Kml namespace biedt klassen voor het werken met KML-formaat"
 type: docs
-weight: 120
+weight: 350
 url: /nl/net/aspose.gis.formats.kml/
 ---
-`Aspose.Gis.Formats.Kml` naamruimte biedt klassen voor het werken met KML-indeling.
+`Aspose.Gis.Formats.Kml` namespace biedt klassen voor het werken met KML-formaat.
 
 ## Klassen
 
-| Klas | Beschrijving |
+| Klasse | Beschrijving |
 | --- | --- |
-| [KmlDriver](./kmldriver/) | Een stuurprogramma voor het KML-formaat |
+| [KmlDriver](./kmldriver/) | Een driver voor het KML-formaat |
 | [KmlOptions](./kmloptions/) | Driverspecifieke opties voor KML-indeling. |
-## Opsomming
+## Enumeratie
 
-| Opsomming | Beschrijving |
+| Enumeratie | Beschrijving |
 | --- | --- |
 | [AltitudeModes](./altitudemodes/) | Hoogtemodus voor KML-geometrieën. |
 

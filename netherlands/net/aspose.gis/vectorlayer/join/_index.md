@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Join
-second_title: Aspose.GIS voor .NET API-referentie
-description: VectorLayer methode. Voegt een laag toe aan de huidige laag.
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "VectorLayer-methode. Voegt een laag toe aan de huidige laag"
 type: docs
-weight: 140
+weight: 150
 url: /nl/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Voegt een laag toe aan de huidige laag.
+Voegt een laag samen met de huidige laag.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
@@ -16,24 +16,24 @@ public VectorLayer Join(VectorLayer layer, JoinOptions options)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| layer | VectorLayer | Een laag om aan te sluiten. |
-| options | JoinOptions | Voeg parameters toe. |
+| laag | VectorLayer | Een laag om te koppelen. |
+| opties | JoinOptions | Koppelingsparameters. |
 
-### Winstwaarde
+### Retourwaarde
 
-Een nieuwe laag als resultaat van het samenvoegen van twee lagen.
+Een nieuwe laag als resultaat van het koppelen van twee lagen.
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Argument is nul. |
+| ArgumentNullException | Argument is null. |
 
 ### Zie ook
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* naamruimte [Aspose.Gis](../../vectorlayer/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

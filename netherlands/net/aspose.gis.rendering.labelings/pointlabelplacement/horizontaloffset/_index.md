@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.HorizontalOffset
-second_title: Aspose.GIS voor .NET API-referentie
-description: PointLabelPlacement eigendom. Specificeert de horizontale offset van een puntlocatie naar het ankerpunt van het label.
+title: "PointLabelPlacement.HorizontalOffset"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "PointLabelPlacement eigenschap. Bepaalt de horizontale offset van een puntlocatie naar het ankerpunt van het label"
 type: docs
 weight: 30
 url: /nl/net/aspose.gis.rendering.labelings/pointlabelplacement/horizontaloffset/
@@ -18,7 +18,7 @@ public Measurement HorizontalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* naamruimte [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

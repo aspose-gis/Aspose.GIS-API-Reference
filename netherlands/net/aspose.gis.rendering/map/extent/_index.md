@@ -1,14 +1,14 @@
 ---
-title: Map.Extent
-second_title: Aspose.GIS voor .NET API-referentie
-description: Map eigendom. Specificeert de grenzen van de te renderen kaart. Indien ingesteld opnull  wordt de mate tijdens het renderen berekend om alle geometrieën in alle lagen op te nemen.
+title: "Map.Extent"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Map-eigenschap. Specificeert de grenzen van de kaart die moet worden gerenderd. Indien ingesteld op null wordt de extent berekend tijdens het renderen om alle geometrieën in alle lagen op te nemen."
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.rendering/map/extent/
 ---
 ## Map.Extent property
 
-Specificeert de grenzen van de te renderen kaart. Indien ingesteld op`null` , wordt de mate tijdens het renderen berekend om alle geometrieën in alle lagen op te nemen.
+Specificeert de grenzen van de kaart om te renderen. Indien ingesteld op `null`, wordt de omvang berekend tijdens het renderen om alle geometrieën in alle lagen op te nemen.
 
 ```csharp
 public Extent Extent { get; set; }
@@ -16,19 +16,19 @@ public Extent Extent { get; set; }
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) is`false`.[`Width`](../../../aspose.gis/extent/width/) kleiner is dan of gelijk is aan nul.[`Height`](../../../aspose.gis/extent/height/) kleiner is dan of gelijk is aan nul.[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) is`null`. |
+| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) is `false`.[`Width`](../../../aspose.gis/extent/width/) is kleiner dan of gelijk aan nul.[`Height`](../../../aspose.gis/extent/height/) is kleiner dan of gelijk aan nul.[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) is `null`. |
 
-### Opmerkingen
+## Opmerkingen
 
-Als het ruimtelijke referentiesysteem van het bereik niet gelijk is aan het ruimtelijke referentiesysteem van de kaart, wordt het bereik getransformeerd naar het beoogde ruimtelijke referentiesysteem tijdens het renderen.
+Als het ruimtelijk referentiesysteem van de extent niet gelijk is aan het ruimtelijk referentiesysteem van de kaart, wordt de extent tijdens het renderen getransformeerd naar het doel-ruimtelijk referentiesysteem.
 
 ### Zie ook
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Map](../)
-* naamruimte [Aspose.Gis.Rendering](../../map/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

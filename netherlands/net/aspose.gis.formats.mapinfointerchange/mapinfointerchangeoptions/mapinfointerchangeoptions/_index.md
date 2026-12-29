@@ -1,14 +1,14 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Aspose.GIS voor .NET API-referentie
-description: MapInfoInterchangeOptions constructeur. Nieuwe instantie maken.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MapInfoInterchangeOptions constructor. Maak een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
 ---
 ## MapInfoInterchangeOptions constructor
 
-Nieuwe instantie maken.
+Maak een nieuw exemplaar.
 
 ```csharp
 public MapInfoInterchangeOptions()
@@ -17,7 +17,7 @@ public MapInfoInterchangeOptions()
 ### Zie ook
 
 * class [MapInfoInterchangeOptions](../)
-* naamruimte [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface ICurve
-second_title: Aspose.GIS voor .NET API-referentie
-description: Aspose.Gis.Geometries.ICurve koppel. EENICurve is een reeks punten.
+title: "Interface ICurve"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "Aspose.Gis.Geometries.ICurve interface. Een interface voor ICurve type ICurve is een reeks punten"
 type: docs
-weight: 980
+weight: 2760
 url: /nl/net/aspose.gis.geometries/icurve/
 ---
 ## ICurve interface
 
-EEN`ICurve` is een reeks punten.
+Een interface voor ICurve type `ICurve` is een reeks punten.
 
 ```csharp
 public interface ICurve : IGeometry
@@ -18,22 +18,22 @@ public interface ICurve : IGeometry
 
 | Naam | Beschrijving |
 | --- | --- |
-| [EndPoint](../../aspose.gis.geometries/icurve/endpoint/) { get; } | Geeft een kopie van het eindpunt van de curve. |
-| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Krijgt waarden die aangeven of een curve gesloten is. Een curve is gesloten als het startpunt gelijk is aan het eindpunt. |
-| [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Retourneert een kopie van het beginpunt van de curve. |
+| [EndPoint](../../aspose.gis.geometries/icurve/endpoint/) { get; } | Retourneert een kopie van het eindpunt van de curve. |
+| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Haalt een waarde op die aangeeft of een curve gesloten is. Een curve is gesloten als het startpunt gelijk is aan het eindpunt. |
+| [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Retourneert een kopie van het startpunt van de curve. |
 
-## methoden
+## Methoden
 
 | Naam | Beschrijving |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Krijgt een bewerkbare kopie van deze geometrie. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Krijgt een geschatte of gelijkwaardige niet-kromme versie van deze geometrie met de standaardwaarde`tolerantie` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Krijgt geschatte of equivalente niet-kromme versie van deze geometrie met behulp van de gespecificeerde`tolerantie` . |
+| [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Haalt een bewerkbare kopie van deze geometrie op. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de standaard `tolerance`. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Haalt een benaderde of equivalente niet-curve versie van deze geometrie op met de opgegeven `tolerance`. |
 
 ### Zie ook
 
 * interface [IGeometry](../igeometry/)
-* naamruimte [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* montage [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

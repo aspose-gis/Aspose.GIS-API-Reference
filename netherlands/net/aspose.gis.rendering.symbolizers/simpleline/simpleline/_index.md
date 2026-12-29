@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Aspose.GIS voor .NET API-referentie
-description: SimpleLine constructeur. Maakt nieuwe instantie aan.
+title: "SimpleLine.SimpleLine"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "SimpleLine constructor. Maakt een nieuw exemplaar"
 type: docs
 weight: 10
 url: /nl/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
 ---
 ## SimpleLine() {#constructor}
 
-Maakt nieuwe instantie aan.
+Maakt een nieuwe instantie.
 
 ```csharp
 public SimpleLine()
@@ -17,14 +17,14 @@ public SimpleLine()
 ### Zie ook
 
 * class [SimpleLine](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Initialiseert een nieuw exemplaar van het[`SimpleLine`](../) klasse.
+Initialiseert een nieuw exemplaar van de [`SimpleLine`](../) klasse.
 
 ```csharp
 public SimpleLine(SimpleLine other)
@@ -32,18 +32,18 @@ public SimpleLine(SimpleLine other)
 
 | Parameter | Type | Beschrijving |
 | --- | --- | --- |
-| other | SimpleLine | De andere[`SimpleLine`](../) om gegevens van te kopiëren. |
+| other | SimpleLine | De andere [`SimpleLine`](../) om gegevens van te kopiëren. |
 
 ### Uitzonderingen
 
-| uitzondering | voorwaarde |
+| uitzondering | conditie |
 | --- | --- |
-| ArgumentNullException | Het argument is`null`. |
+| ArgumentNullException | Het argument is `null`. |
 
 ### Zie ook
 
 * class [SimpleLine](../)
-* naamruimte [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

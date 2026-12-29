@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Aspose.GIS voor .NET API-referentie
-description: MultiCurve eigendom. Bepaalt of deze curve gesloten is.
+title: "MultiCurve.IsClosed"
+second_title: "Aspose.GIS voor .NET API-referentie"
+description: "MultiCurve eigenschap. Bepaalt of deze curve gesloten is"
 type: docs
 weight: 40
 url: /nl/net/aspose.gis.geometries/multicurve/isclosed/
@@ -14,14 +14,14 @@ Bepaalt of deze curve gesloten is.
 public virtual bool IsClosed { get; }
 ```
 
-### Eigendoms-waarde
+### Property Value
 
-`true` als deze instantie is gesloten; anders,`false` .
+`true` als dit exemplaar gesloten is; anders `false`.
 
 ### Zie ook
 
 * class [MultiCurve](../)
-* naamruimte [Aspose.Gis.Geometries](../../multicurve/)
-* montage [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 
