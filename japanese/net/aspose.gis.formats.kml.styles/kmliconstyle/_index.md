@@ -1,40 +1,40 @@
 ---
-title: Class KmlIconStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconStyle クラス. kmlPlacemarks および kmlPoint ジオメトリを持つ kmlPhotoOverlay のアイコンが地球ブラウザのリストおよび地理的ビューで 描画される方法を指定します.
+title: "クラス KmlIconStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconStyle クラス。kmlPoint ジオメトリを持つ kmlPlacemarks と kmlPhotoOverlay のアイコンが地球ブラウザのリストおよび地理ビューでどのように描画されるかを指定します。"
 type: docs
-weight: 490
+weight: 2130
 url: /ja/net/aspose.gis.formats.kml.styles/kmliconstyle/
 ---
 ## KmlIconStyle class
 
-kml:Placemarks および kml:Point ジオメトリを持つ kml:PhotoOverlay のアイコンが地球ブラウザのリストおよび地理的ビューで 描画される方法を指定します.
+kml:Placemarks および kml:PhotoOverlay（kml:Point ジオメトリを使用）のアイコンが、地球ブラウザーのリストビューと地理ビューでどのように描画されるかを指定します。
 
 ```csharp
 public class KmlIconStyle : KmlAbstractColorStyle
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [KmlIconStyle](kmliconstyle/)() | デフォルトのコンストラクター。 |
+| [KmlIconStyle](kmliconstyle/)() | デフォルトコンストラクタです。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | グラフィック要素の色を指定します。デフォルト値White. |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | グラフィック要素のカラー モードを指定します。デフォルト値: 通常。 |
-| [Heading](../../aspose.gis.formats.kml.styles/kmliconstyle/heading/) { get; set; } | 方向 (北、南、東、西) (10 進度)。値の範囲は 0 (北) から 360 度です。デフォルト値は「0」です。 |
-| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Placemark で指定されたポイントに固定されるアイコン上の参照ポイントの位置を指定します。 デフォルト値は`null`ホットスポットが見つからないことを意味します. |
-| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | リソースの場所を指定します。デフォルト値は`null`アイコンが見つからないことを意味します。 |
-| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | グラフィック要素に適用される倍率を指定します。デフォルト値は「1」です。 |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | グラフィック要素の色を指定します。デフォルト値は White です。 |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | グラフィック要素のカラーモードを指定します。デフォルト値: normal。 |
+| [Heading](../../aspose.gis.formats.kml.styles/kmliconstyle/heading/) { get; set; } | 方向（北、南、東、西）を十進度で指定します。値は 0（北）から 360 度までです。デフォルト値は '0' です。 |
+| [HotSpot](../../aspose.gis.formats.kml.styles/kmliconstyle/hotspot/) { get; set; } | Placemark で指定されたポイントにアンカーされるアイコン上の基準点の位置を指定します。デフォルト値は `null` で、HotSpot が欠落していることを意味します。 |
+| [Resource](../../aspose.gis.formats.kml.styles/kmliconstyle/resource/) { get; set; } | リソースの場所を指定します。デフォルト値は `null` で、アイコンが欠落していることを意味します。 |
+| [Scale](../../aspose.gis.formats.kml.styles/kmliconstyle/scale/) { get; set; } | グラフィック要素に適用されるスケール係数を指定します。デフォルト値は '1' です。 |
 
 ### 関連項目
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

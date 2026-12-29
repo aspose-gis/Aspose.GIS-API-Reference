@@ -1,40 +1,40 @@
 ---
-title: Class KmlFeatureStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle クラス. スタイルはジオメトリの表示方法に影響します. これらのスタイルはドキュメント セクションでエンコードされ各スタイルに一意の識別子があります. これらは kml 仕様で共有スタイルとして知られています.
+title: "クラス KmlFeatureStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle クラス。スタイルは Geometry の表示方法に影響します。これらのスタイルはドキュメントセクションにエンコードされ、各スタイルに固有の識別子があります。これらは kml 仕様で共有スタイルとして知られています"
 type: docs
-weight: 470
+weight: 2110
 url: /ja/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle class
 
-スタイルはジオメトリの表示方法に影響します. これらのスタイルはドキュメント セクションでエンコードされ、各スタイルに一意の識別子があります. これらは kml 仕様で「共有スタイル」として知られています.
+スタイルはジオメトリの表示方法に影響します。これらのスタイルはドキュメントセクションにエンコードされ、各スタイルに固有の識別子が付与されます。これらは KML 仕様では「共有スタイル」と呼ばれます。
 
 ```csharp
 public class KmlFeatureStyle : FeatureStyle
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [KmlFeatureStyle](kmlfeaturestyle/)() | デフォルトのコンストラクター。 |
+| [KmlFeatureStyle](kmlfeaturestyle/)() | 新しいインスタンスを作成します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | 目印の説明バルーンの描画方法を指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`. |
-| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | ポイントの目印のアイコンの描画方法を指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`. |
-| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | Feature のラベルの描画方法を指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`. |
-| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | すべてのライン ジオメトリの描画スタイル (カラー、カラー モード、ライン幅) を指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`. |
-| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | リスト ビューでフィーチャーを表示する方法を指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`. |
-| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | ポリゴンの押し出しや線の押し出しを含む、すべてのポリゴンの描画スタイルを指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`. |
+| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | プレースマークの説明バルーンの描画方法を指定します。スタイルが欠如していることを示すには `null` を使用します。デフォルト値は `null` です。 |
+| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | ポイントプレースマークのアイコンの描画方法を指定します。スタイルが欠如していることを示すには `null` を使用します。デフォルト値は `null` です。 |
+| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | フィーチャのラベルの描画方法を指定します。スタイルが欠如していることを示すには `null` を使用します。デフォルト値は `null` です。 |
+| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | すべてのラインジオメトリの描画スタイル（色、カラーモード、線幅）を指定します。スタイルが欠如していることを示すには `null` を使用します。デフォルト値は `null` です。 |
+| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | 機能がリストビューにどのように表示されるかを指定します。スタイルが欠落していることを示すには `null` を使用します。デフォルト値は `null` です。 |
+| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | ポリゴン全体（ポリゴンの押し出しや線の押し出しを含む）の描画スタイルを指定します。スタイルが欠落していることを示すには `null` を使用します。デフォルト値は `null` です。 |
 
 ### 関連項目
 
 * class [FeatureStyle](../../aspose.gis/featurestyle/)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

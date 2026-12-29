@@ -1,22 +1,22 @@
 ---
-title: RuleBasedSymbolizer.Item
-second_title: Aspose.GIS for .NET API リファレンス
-description: RuleBasedSymbolizer 財産. 指定された index のルールを取得します
+title: "RuleBasedSymbolizer.Item"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RuleBasedSymbolizer プロパティ。指定されたインデックスのルールを取得します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/item/
 ---
 ## RuleBasedSymbolizer indexer
 
-指定された index のルールを取得します。
+指定されたインデックスのルールを取得します。
 
 ```csharp
 public Rule this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | 取得するルールのゼロから始まるインデックス。 |
+| インデックス | 取得するルールのゼロベースインデックスです。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public Rule this[int index] { get; }
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

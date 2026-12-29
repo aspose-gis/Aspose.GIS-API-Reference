@@ -1,14 +1,14 @@
 ---
-title: MultiPoint.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiPoint 方法. このインスタンスを複製します
+title: "MultiPoint.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiPoint メソッド。このインスタンスをクローンします"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.geometries/multipoint/clone/
 ---
 ## MultiPoint.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [MultiPoint](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multipoint/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Axis.Direction
-second_title: Aspose.GIS for .NET API リファレンス
-description: Axis 財産. この軸の方向
+title: "Axis.Direction"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Axis プロパティ。 この軸の方向"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.spatialreferencing/axis/direction/
@@ -18,7 +18,7 @@ public AxisDirection Direction { get; }
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../axis/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

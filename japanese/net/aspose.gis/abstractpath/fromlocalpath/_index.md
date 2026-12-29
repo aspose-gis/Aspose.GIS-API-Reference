@@ -1,37 +1,37 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. を作成しますAbstractPathローカルファイルシステム上の場所を表します.
+title: "AbstractPath.FromLocalPath"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。 ローカルファイルシステム上の場所を表す AbstractPath を作成します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-を作成します[`AbstractPath`](../)ローカルファイルシステム上の場所を表します.
+ローカルファイルシステム上の場所を表す [`AbstractPath`](../) を作成します。
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | 次のようなローカルファイルシステム上のパス`「C:\\file.shp」`また`"D:\\ディレクトリ\\"`. |
+| パス | String | ローカルファイルシステム上のパスで、例として `\"C:\\\\file.shp\"` や `\"D:\\\\directory\\\\\"` があります。 |
 
 ### 戻り値
 
-アン[`AbstractPath`](../)によって定義された場所を表します。*path* .
+*path* によって定義された場所を表す [`AbstractPath`](../) です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Union
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このジオメトリと指定されたジオメトリを結合します
+title: "IGeometry.Union"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry method. このジオメトリと指定されたジオメトリを結合します"
 type: docs
 weight: 370
 url: /ja/net/aspose.gis.geometries/igeometry/union/
@@ -14,26 +14,26 @@ url: /ja/net/aspose.gis.geometries/igeometry/union/
 public IGeometry Union(IGeometry other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | IGeometry | 結合するジオメトリ。 |
+| 他 | IGeometry | 結合対象のジオメトリ。 |
 
 ### 戻り値
 
-このジオメトリと引数の結合を表すジオメトリ。結果のジオメトリには、このジオメトリまたは引数に存在する ポイント セットが含まれます.
+このジオメトリと引数のユニオンを表すジオメトリ。結果のジオメトリは、このジオメトリまたは引数に存在する点集合を含みます。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | *other*は`null`. |
-| ArgumentException | ジオメトリの 1 つが無効であるため、操作を完了できません。 |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)のジオメトリが同等ではありません. を使用できます[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)ジオメトリを同じ spatial 参照系に変換するため. |
+| ArgumentNullException | *other* は `null` です。 |
+| ArgumentException | ジオメトリの一つが無効であるため、操作を完了できません。 |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) のジオメトリは等価ではありません。同じ空間参照系にジオメトリを変換するために、[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) を使用できます。 |
 
 ### 関連項目
 
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

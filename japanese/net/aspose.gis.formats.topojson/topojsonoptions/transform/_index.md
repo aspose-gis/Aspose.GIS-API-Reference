@@ -1,28 +1,28 @@
 ---
-title: TopoJsonOptions.Transform
-second_title: Aspose.GIS for .NET API リファレンス
-description: TopoJsonOptions 財産. 出力 TopoJSON で座標を量子化し円弧をデルタ エンコードするために使用する変換オブジェクトを指定します
+title: "TopoJsonOptions.Transform"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "TopoJsonOptions プロパティ。出力 TopoJSON の座標を量子化し、弧をデルタエンコードするために使用する変換オブジェクトを指定します"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.formats.topojson/topojsonoptions/transform/
 ---
 ## TopoJsonOptions.Transform property
 
-出力 TopoJSON で座標を量子化し、円弧をデルタ エンコードするために使用する変換オブジェクトを指定します。
+出力TopoJSONで座標を量子化し、弧をデルタエンコードするために使用する変換オブジェクトを指定します。
 
 ```csharp
 public TopoJsonTransform Transform { get; set; }
 ```
 
-### 備考
+## 備考
 
-これは書き込みオプションです - 読み取りには影響しません. このオプションは相互に排他的です[`QuantizationNumber`](../quantizationnumber/) この 2 つのオプションのうちの 1 つだけを使用することはできません`null`. そうでない場合`null` 出力 TopoJSON 座標は量子化され、円弧は指定された 変換オブジェクトでデルタ エンコードされます。 変換オブジェクトの詳細については、TopoJSON 仕様を参照してください。 デフォルトは`null` .
+これは書き込みオプションであり、読み取りには影響しません。このオプションは [`QuantizationNumber`](../quantizationnumber/) と相互排他的です - この 2 つのオプションのうち `null` でないものは一つだけです。これが `null` でない場合、出力 TopoJSON の座標は指定された変換オブジェクトで量子化され、弧はデルタエンコードされます。変換オブジェクトの詳細については TopoJSON 仕様を参照してください。デフォルトは `null` です。
 
 ### 関連項目
 
 * class [TopoJsonTransform](../../topojsontransform/)
 * class [TopoJsonOptions](../)
-* 名前空間 [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

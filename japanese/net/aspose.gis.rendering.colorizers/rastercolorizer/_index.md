@@ -1,14 +1,14 @@
 ---
-title: Class RasterColorizer
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.Colorizers.RasterColorizer クラス. ラスターをレンダリングするカラーライザーの抽象ルート クラス
+title: "クラス RasterColorizer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.Colorizers.RasterColorizer クラス。ラスタをレンダリングするカラライザの抽象的なルートクラスです。"
 type: docs
-weight: 1530
+weight: 3980
 url: /ja/net/aspose.gis.rendering.colorizers/rastercolorizer/
 ---
 ## RasterColorizer class
 
-ラスターをレンダリングするカラーライザーの抽象ルート クラス。
+ラスタを描画するカラライザの抽象ルートクラスです。
 
 ```csharp
 public abstract class RasterColorizer
@@ -18,11 +18,11 @@ public abstract class RasterColorizer
 
 | 名前 | 説明 |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | [`NullColorizer`](../nullcolorizer/)何も描画せず、適用されるセルのレンダリングを効果的にスキップします. |
+| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | この [`NullColorizer`](../nullcolorizer/) は何も描画せず、適用されたセルのレンダリングを実質的にスキップします。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

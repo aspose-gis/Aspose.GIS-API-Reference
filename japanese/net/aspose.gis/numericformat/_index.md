@@ -1,14 +1,14 @@
 ---
-title: Class NumericFormat
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.NumericFormat クラス. NumericFormat text. の一般的な数値型をフォーマットするために使用されます
+title: "NumericFormat クラス"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.NumericFormat クラス。NumericFormat はテキスト内の一般的な数値型をフォーマットするために使用されます"
 type: docs
-weight: 1290
+weight: 3440
 url: /ja/net/aspose.gis/numericformat/
 ---
 ## NumericFormat class
 
-`NumericFormat` text. の一般的な数値型をフォーマットするために使用されます
+`NumericFormat` はテキスト内の一般的な数値型をフォーマットするために使用されます。
 
 ```csharp
 public abstract class NumericFormat
@@ -18,22 +18,22 @@ public abstract class NumericFormat
 
 | 名前 | 説明 |
 | --- | --- |
-| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | 変換し、 文字列に変換された数値が解析されて同じ数値に戻されるようにします。 |
+| static [RoundTrip](../../aspose.gis/numericformat/roundtrip/) { get; } | 数値を文字列に変換した後、同じ数値に再解析できるように変換し、保証しようとします。 |
 
 ## メソッド
 
 | 名前 | 説明 |
 | --- | --- |
 | static [Flat](../../aspose.gis/numericformat/flat/)(int) | 数値を指数表記なしの固定小数点テキストに変換します。 |
-| static [General](../../aspose.gis/numericformat/general/)(int) | 数値の型と精度指定子が存在するかどうかに応じて、数値をよりコンパクトな固定小数点または指数表記の に変換します。使用することをお勧めします. |
+| static [General](../../aspose.gis/numericformat/general/)(int) | 数値の種類と精度指定子の有無に応じて、固定小数点表記または指数表記のいずれか、よりコンパクトな形式に変換します。使用が推奨されます。 |
 
-### 備考
+## 備考
 
-の 3 種類があります。`NumericFormat` : 一般 - 固定小数点または指数表記。一部の桁数は有効です。 RoundTrip - 固定小数点または指数表記。最大桁数は有効です。フラット - 固定小数点表記。一部の桁数は有効です。 A`NumericFormat`に設定できます[`IGeometry`](../../aspose.gis.geometries/igeometry/)経由[`AsText`](../../aspose.gis.geometries/igeometry/astext/) ジオメトリを Well-Known Text (WKT) 表現に変換するときに数値形式を指定するため。
+`NumericFormat` には 3 つのタイプがあります：General - 固定小数点または指数表記。桁数の一部が有効です。RoundTrip - 固定小数点または指数表記。最大桁数が有効です。Flat - 固定小数点表記。桁数の一部が有効です。`NumericFormat` は、ジオメトリを Well-Known Text (WKT) 表現に変換する際に数値形式を指定するため、[`IGeometry`](../../aspose.gis.geometries/igeometry/) に対して[`AsText`](../../aspose.gis.geometries/igeometry/astext/) を介して設定できます。
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

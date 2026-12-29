@@ -1,30 +1,30 @@
 ---
-title: IGeometryCollection.Item
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometryCollection 財産. を取得しますIGeometry指定されたインデックスで.
+title: "IGeometryCollection.Item"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometryCollection プロパティ。指定されたインデックスの IGeometry を取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geometries/igeometrycollection/item/
 ---
 ## IGeometryCollection indexer
 
-を取得します[`IGeometry`](../../igeometry/)指定されたインデックスで.
+指定されたインデックスの [`IGeometry`](../../igeometry/) を取得します。
 
 ```csharp
 public IGeometry this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | インデックス。 |
+| インデックス | インデックスです。 |
 
-### プロパティ値
+### Property Value
 
-[`IGeometry`](../../igeometry/) .
+この [`IGeometry`](../../igeometry/)。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
 
@@ -32,7 +32,7 @@ public IGeometry this[int index] { get; }
 
 * interface [IGeometry](../../igeometry/)
 * interface [IGeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

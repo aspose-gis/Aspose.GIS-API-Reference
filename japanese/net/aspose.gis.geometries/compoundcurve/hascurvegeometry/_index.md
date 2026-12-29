@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasCurveGeometry
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 財産. このジオメトリが曲線 線形ではない ジオメトリであるか曲線を含むかどうかを示す値を取得します
+title: "CompoundCurve.HasCurveGeometry"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve プロパティ。ジオメトリが曲線であるか、線形でないジオメトリを含むかを示す値を取得します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.geometries/compoundcurve/hascurvegeometry/
 ---
 ## CompoundCurve.HasCurveGeometry property
 
-このジオメトリが曲線 (線形ではない) ジオメトリであるか、曲線を含むかどうかを示す値を取得します。
+このジオメトリが曲線（線形でない）ジオメトリであるか、含んでいるかを示す値を取得します。
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`false`このジオメトリとそれに含まれるすべてのジオメトリが線形の場合。さもないと、`true` .
+`false` このジオメトリとそれが含むすべてのジオメトリが線形である場合；それ以外の場合は `true`。
 
 ### 関連項目
 
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

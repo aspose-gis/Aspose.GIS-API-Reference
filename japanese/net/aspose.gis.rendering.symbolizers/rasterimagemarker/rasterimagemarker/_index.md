@@ -1,40 +1,40 @@
 ---
-title: RasterImageMarker.RasterImageMarker
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterImageMarker コンストラクタ. の新しいインスタンスを初期化しますRasterImageMarkerクラス
+title: "RasterImageMarker.RasterImageMarker"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterImageMarker コンストラクタ。RasterImageMarker クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/rasterimagemarker/rasterimagemarker/
 ---
 ## RasterImageMarker(string) {#constructor_2}
 
-の新しいインスタンスを初期化します[`RasterImageMarker`](../)クラス。
+[`RasterImageMarker`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RasterImageMarker(string imagePath)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | imagePath | String | ファイルへのパス。 |
 
 ### 関連項目
 
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(AbstractPath) {#constructor}
 
-の新しいインスタンスを初期化します[`RasterImageMarker`](../)クラス。
+[`RasterImageMarker`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RasterImageMarker(AbstractPath imagePath)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
 | imagePath | AbstractPath | ファイルへのパス。 |
 
@@ -42,33 +42,33 @@ public RasterImageMarker(AbstractPath imagePath)
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## RasterImageMarker(RasterImageMarker) {#constructor_1}
 
-の新しいインスタンスを初期化します[`RasterImageMarker`](../)クラス。
+[`RasterImageMarker`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public RasterImageMarker(RasterImageMarker other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | RasterImageMarker | もう一方[`RasterImageMarker`](../)からデータをコピーします。 |
+| other | RasterImageMarker | データをコピーするための他の [`RasterImageMarker`](../)です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

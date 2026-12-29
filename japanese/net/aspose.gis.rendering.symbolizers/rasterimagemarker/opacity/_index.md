@@ -1,7 +1,7 @@
 ---
-title: RasterImageMarker.Opacity
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterImageMarker 財産. レイヤーの不透明度デフォルト値は 1.0 です
+title: "RasterImageMarker.Opacity"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterImageMarker プロパティ。レイヤーの不透明度。デフォルト値は 1.0 です。"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/
@@ -16,14 +16,14 @@ public double Opacity { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 引数が 0 より小さいか、1 より大きいです。 |
+| ArgumentOutOfRangeException | 引数が 0 未満または 1 より大きいです。 |
 
 ### 関連項目
 
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

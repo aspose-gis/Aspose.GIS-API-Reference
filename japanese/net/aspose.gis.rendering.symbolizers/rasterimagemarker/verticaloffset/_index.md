@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.VerticalOffset
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterImageMarker 財産. ポイントの位置から形状のアンカー ポイントまでの垂直オフセットを指定します
+title: "RasterImageMarker.VerticalOffset"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterImageMarker プロパティ。ポイント位置から形状のアンカーポイントへの垂直オフセットを指定します。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/
 ---
 ## RasterImageMarker.VerticalOffset property
 
-ポイントの位置から形状のアンカー ポイントまでの垂直オフセットを指定します。
+ポイント位置から形状のアンカーポイントまでの垂直オフセットを指定します。
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement VerticalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

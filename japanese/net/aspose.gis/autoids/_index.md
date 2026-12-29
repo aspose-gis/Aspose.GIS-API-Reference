@@ -1,14 +1,14 @@
 ---
-title: Enum AutoIds
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.AutoIds 列挙. 自動生成 ID.
+title: "列挙型 AutoIds"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.AutoIds 列挙型。ID を自動生成します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis/autoids/
 ---
 ## AutoIds enumeration
 
-自動生成 ID.
+ID を自動生成します。
 
 ```csharp
 public enum AutoIds
@@ -16,7 +16,7 @@ public enum AutoIds
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | None | `0` | 自動 ID を非表示にします。 |
 | Number | `1` | 番号 ID をインクリメントします。 |
@@ -24,7 +24,7 @@ public enum AutoIds
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

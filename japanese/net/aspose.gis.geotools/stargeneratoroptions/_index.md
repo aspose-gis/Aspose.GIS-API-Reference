@@ -1,34 +1,34 @@
 ---
-title: Class StarGeneratorOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.GeoTools.StarGeneratorOptions クラス. ジェネレーター固有のオプションProducePolygons .
+title: "クラス StarGeneratorOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.GeoTools.StarGeneratorOptions クラス。ProducePolygons 用のジェネレータ固有オプション。"
 type: docs
-weight: 870
+weight: 2630
 url: /ja/net/aspose.gis.geotools/stargeneratoroptions/
 ---
 ## StarGeneratorOptions class
 
-ジェネレーター固有のオプション[`ProducePolygons`](../geogenerator/producepolygons/) .
+[`ProducePolygons`](../geogenerator/producepolygons/) のジェネレータ固有オプションです。
 
 ```csharp
 public class StarGeneratorOptions
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [StarGeneratorOptions](stargeneratoroptions/)() | デフォルトのコンストラクター。 |
+| [StarGeneratorOptions](stargeneratoroptions/)() | デフォルトで初期フィールドを持つインスタンスを作成します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | 作成するポリゴンの数. |
-| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | 生成された辺の最大外側頂点. |
-| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | 生成された辺の最小外側頂点. |
-| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | 生成されたセルにモードを配置します。 |
-| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | 一連の疑似乱数のシード値を計算するために使用される数値. |
+| [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | 作成するポリゴンの数。 |
+| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | 生成された側の最大外部頂点。 |
+| [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | 生成された側の最小外部頂点。 |
+| [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | 生成されたセルの配置モード。 |
+| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | 疑似乱数列のシード値を計算するために使用される数値。 |
 
 ## メソッド
 
@@ -39,7 +39,7 @@ public class StarGeneratorOptions
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

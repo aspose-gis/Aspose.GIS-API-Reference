@@ -1,31 +1,31 @@
 ---
-title: Projection.IsEquivalent
-second_title: Aspose.GIS for .NET API リファレンス
-description: Projection 方法. 2 つの投影が等しいかどうかを判断します同等の投影は と同じ方法で 経度緯度 を x y にマップします
+title: "Projection.IsEquivalent"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Projection メソッド。2 つの投影が等価かどうかを判断します。等価な投影は、経度と緯度を同じ方法で x と y にマッピングします。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-2 つの投影が等しいかどうかを判断します。同等の投影は、 と同じ方法で (経度、緯度) を (x, y) にマップします。
+2つの投影法が等価かどうかを判定します。等価な投影法は (longitude, latitude) を (x, y) に同じ方法でマッピングします。
 
 ```csharp
 public bool IsEquivalent(Projection other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | Projection | その他の投影 |
+| 他 | Projection | その他の投影 |
 
 ### 戻り値
 
-`true`投影が等しい場合、`false`さもないと。
+`true` は投影が等価な場合、`false` はそれ以外の場合です。
 
 ### 関連項目
 
 * class [Projection](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

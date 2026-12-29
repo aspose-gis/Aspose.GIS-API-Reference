@@ -1,14 +1,14 @@
 ---
-title: WarpOptions.TargetSpatialReferenceSystem
-second_title: Aspose.GIS for .NET API リファレンス
-description: WarpOptions 財産. ターゲットの空間参照を指定します に設定されている場合nullデフォルトまたはソースの空間参照が使用されます
+title: "WarpOptions.TargetSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "WarpOptions プロパティ。対象の空間参照を指定します。null に設定された場合は、デフォルトまたはソースの空間参照が使用されます。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.raster/warpoptions/targetspatialreferencesystem/
 ---
 ## WarpOptions.TargetSpatialReferenceSystem property
 
-ターゲットの空間参照を指定します。 に設定されている場合`null`、デフォルトまたはソースの空間参照が使用されます。
+対象の空間参照を指定します。`null` に設定された場合、デフォルトまたはソースの空間参照が使用されます。
 
 ```csharp
 public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* 名前空間 [Aspose.Gis.Raster](../../warpoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

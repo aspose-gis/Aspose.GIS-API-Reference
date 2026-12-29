@@ -1,14 +1,14 @@
 ---
-title: SimpleLine.LineJoin
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleLine 財産. ライン セグメントの交点でのラインのレンダリング方法を決定します
+title: "SimpleLine.LineJoin"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleLine プロパティ。線分の交差点で線がどのように描画されるかを決定します"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.rendering.symbolizers/simpleline/linejoin/
 ---
 ## SimpleLine.LineJoin property
 
-ライン セグメントの交点でのラインのレンダリング方法を決定します。
+線分の交点で線がどのように描画されるかを決定します。
 
 ```csharp
 public LineJoin LineJoin { get; set; }
@@ -18,7 +18,7 @@ public LineJoin LineJoin { get; set; }
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleLine](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

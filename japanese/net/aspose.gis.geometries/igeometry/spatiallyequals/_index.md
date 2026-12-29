@@ -1,47 +1,49 @@
 ---
-title: IGeometry.SpatiallyEquals
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このジオメトリが指定されたジオメトリと空間的に等しいかどうかを決定します.
+title: "IGeometry.SpatiallyEquals"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry メソッド。このジオメトリが指定されたジオメトリと空間的に等しいかどうかを判定します"
 type: docs
 weight: 320
 url: /ja/net/aspose.gis.geometries/igeometry/spatiallyequals/
 ---
 ## IGeometry.SpatiallyEquals method
 
-このジオメトリが指定されたジオメトリと空間的に等しいかどうかを決定します.
+このジオメトリが指定されたジオメトリと空間的に等しいかどうかを判定します。
 
 ```csharp
 public bool SpatiallyEquals(IGeometry other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | IGeometry | ジオメトリ。 |
+| 他 | IGeometry | ジオメトリです。 |
 
 ### 戻り値
 
-`true`このジオメトリが指定されたジオメトリと「空間的に等しい」場合。`false`そうでなければ.
+`true` このジオメトリが指定されたジオメトリと "空間的に等しい" 場合。 `false` それ以外の場合。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | ジオメトリの 1 つが無効であるため、操作を完了できません。 |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)のジオメトリが同等ではありません. を使用できます[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)ジオメトリを同じ spatial 参照系に変換するため. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | ジオメトリの一つが無効であるため、操作を完了できません。 |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) のジオメトリは等価ではありません。同じ空間参照系にジオメトリを変換するために、[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) を使用できます。 |
 
-### 備考
+## 備考
 
-このメソッドは、DE-9IM 交差行列に関して同等性をテストします。コンポーネントの order (ポリゴンの内部リングの順序など)、Z および M 値には依存しません。基本的に、2 つのジオメトリが 2 次元空間に投影されたときに同じ「空間」を占有することをテストします 。 このメソッドは、 と同等です。 DE-9IM の詳細については、OpenGIS Simple Features Specification を参照してください。
+このメソッドは DE-9IM 交差行列に基づく等価性をテストします。コンポーネントの順序（例: ポリゴンの内部リングの順序）や Z および M の値には依存しません。基本的に、2 次元空間に投影したときに 2 つのジオメトリが同じ "空間" を占めているかをテストします。このメソッドは次と同等です:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
+DE-9IM の詳細については OpenGIS Simple Features Specification を参照してください。
+
 ### 関連項目
 
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

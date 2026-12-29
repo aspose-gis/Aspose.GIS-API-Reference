@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Count
-second_title: Aspose.GIS for .NET API リファレンス
-description: LayeredSymbolizer 財産. シンボライザーの数を取得します
+title: "LayeredSymbolizer.Count"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LayeredSymbolizer プロパティ。シンボライザーの数を取得します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/count/
@@ -21,7 +21,7 @@ public int Count { get; }
 ### 関連項目
 
 * class [LayeredSymbolizer](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

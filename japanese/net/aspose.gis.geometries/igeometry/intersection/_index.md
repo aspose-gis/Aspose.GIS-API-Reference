@@ -1,39 +1,39 @@
 ---
-title: IGeometry.Intersection
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 方法. このジオメトリと指定されたジオメトリの間の交差を構築します
+title: "IGeometry.Intersection"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry メソッド。 このジオメトリと指定されたジオメトリの交差を作成します"
 type: docs
 weight: 260
 url: /ja/net/aspose.gis.geometries/igeometry/intersection/
 ---
 ## IGeometry.Intersection method
 
-このジオメトリと指定されたジオメトリの間の交差を構築します。
+このジオメトリと指定されたジオメトリの交差を作成します。
 
 ```csharp
 public IGeometry Intersection(IGeometry other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | IGeometry | 交差を計算するジオメトリ。 |
+| 他 | IGeometry | 交差を計算するためのジオメトリ。 |
 
 ### 戻り値
 
-このジオメトリと引数の交差を表すジオメトリ。結果のジオメトリには、このジオメトリと引数の両方に存在する ポイント セットが含まれています.
+このジオメトリと引数の交差を表すジオメトリ。結果のジオメトリは、このジオメトリと引数の両方に存在する点集合を含みます。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | *other*は`null`. |
-| ArgumentException | ジオメトリの 1 つが無効であるため、操作を完了できません。 |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)のジオメトリが同等ではありません. を使用できます[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)ジオメトリを同じ spatial 参照系に変換するため. |
+| ArgumentNullException | *other* は `null` です。 |
+| ArgumentException | ジオメトリの一つが無効であるため、操作を完了できません。 |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) のジオメトリは等価ではありません。同じ空間参照系にジオメトリを変換するために、[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) を使用できます。 |
 
 ### 関連項目
 
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

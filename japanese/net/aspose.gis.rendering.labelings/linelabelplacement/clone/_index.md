@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineLabelPlacement 方法. このインスタンスを複製します
+title: "LineLabelPlacement.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineLabelPlacement メソッド。このインスタンスをクローンします"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.rendering.labelings/linelabelplacement/clone/
 ---
 ## LineLabelPlacement.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override LabelPlacement Clone()
@@ -22,7 +22,7 @@ public override LabelPlacement Clone()
 
 * class [LabelPlacement](../../labelplacement/)
 * class [LineLabelPlacement](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

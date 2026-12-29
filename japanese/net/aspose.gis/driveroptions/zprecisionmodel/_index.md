@@ -1,14 +1,14 @@
 ---
-title: DriverOptions.ZPrecisionModel
-second_title: Aspose.GIS for .NET API リファレンス
-description: DriverOptions 財産. APrecisionModelジオメトリがVectorLayerまたはそれらがVectorLayer. デフォルト値はExact .
+title: "DriverOptions.ZPrecisionModel"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "DriverOptions プロパティ。ジオメトリが VectorLayer に追加されるとき、または VectorLayer から読み込まれるときに Z 座標に適用される PrecisionModel。デフォルト値は Exact です。"
 type: docs
 weight: 120
 url: /ja/net/aspose.gis/driveroptions/zprecisionmodel/
 ---
 ## DriverOptions.ZPrecisionModel property
 
-A[`PrecisionModel`](../../precisionmodel/)ジオメトリが[`VectorLayer`](../../vectorlayer/)またはそれらが[`VectorLayer`](../../vectorlayer/). デフォルト値は[`Exact`](../../precisionmodel/exact/) .
+ジオメトリが [`VectorLayer`](../../vectorlayer/) に追加されるとき、または [`VectorLayer`](../../vectorlayer/) から読み込まれるときに Z 座標に適用される [`PrecisionModel`](../../precisionmodel/)。デフォルト値は [`Exact`](../../precisionmodel/exact/) です。
 
 ```csharp
 public PrecisionModel ZPrecisionModel { get; set; }
@@ -18,7 +18,7 @@ public PrecisionModel ZPrecisionModel { get; set; }
 
 * class [PrecisionModel](../../precisionmodel/)
 * class [DriverOptions](../)
-* 名前空間 [Aspose.Gis](../../driveroptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

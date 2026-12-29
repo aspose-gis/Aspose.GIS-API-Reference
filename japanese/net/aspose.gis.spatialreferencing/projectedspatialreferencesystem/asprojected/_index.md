@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS for .NET API リファレンス
-description: ProjectedSpatialReferenceSystem 財産. これを返す.
+title: "ProjectedSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ProjectedSpatialReferenceSystem プロパティ。この値を返します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/
 ---
 ## ProjectedSpatialReferenceSystem.AsProjected property
 
-これを返す.
+このオブジェクトを返します。
 
 ```csharp
 public ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -17,7 +17,7 @@ public ProjectedSpatialReferenceSystem AsProjected { get; }
 ### 関連項目
 
 * class [ProjectedSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

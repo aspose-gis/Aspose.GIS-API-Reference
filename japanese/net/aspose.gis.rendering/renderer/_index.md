@@ -1,14 +1,14 @@
 ---
-title: Class Renderer
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.Renderer クラス. レンダラーの基本クラス
+title: "クラス Renderer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.Renderer クラス。レンダラの基底クラスです。"
 type: docs
-weight: 1770
+weight: 4220
 url: /ja/net/aspose.gis.rendering/renderer/
 ---
 ## Renderer class
 
-レンダラーの基本クラス。
+レンダラーの基底クラスです。
 
 ```csharp
 public abstract class Renderer
@@ -23,7 +23,7 @@ public abstract class Renderer
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

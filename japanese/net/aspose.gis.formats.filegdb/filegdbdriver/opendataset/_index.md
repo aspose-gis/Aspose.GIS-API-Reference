@@ -1,9 +1,9 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileGdbDriver 方法. データセットを開きます
+title: "FileGdbDriver.OpenDataset"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileGdbDriver メソッド。データセットを開きます"
 type: docs
-weight: 70
+weight: 80
 url: /ja/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
@@ -14,32 +14,32 @@ url: /ja/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 public Dataset OpenDataset(string path, FileGdbOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | データセットへのパス。 |
-| options | FileGdbOptions | ドライバー固有のオプション。 |
+| パス | String | データセットへのパスです。 |
+| オプション | FileGdbOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../../aspose.gis/dataset/).
+[`Dataset`](../../../aspose.gis/dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | データセットからのレイヤーの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../../aspose.gis/gisexception/) | データセットからレイヤーを読み取る際にエラーが発生しました。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
 
 ### 関連項目
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,24 +51,24 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | データセットへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | データセットへのパスです。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../../aspose.gis/dataset/).
+[`Dataset`](../../../aspose.gis/dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | データセットからのレイヤーの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../../aspose.gis/gisexception/) | データセットからレイヤーを読み取る際にエラーが発生しました。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
 
 ### 関連項目
 
@@ -76,8 +76,8 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -89,24 +89,24 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | データセットへのパス。 |
-| options | FileGdbOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | データセットへのパスです。 |
+| オプション | FileGdbOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../../aspose.gis/dataset/).
+[`Dataset`](../../../aspose.gis/dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | データセットからのレイヤーの読み取り中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../../aspose.gis/gisexception/) | データセットからレイヤーを読み取る際にエラーが発生しました。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
 
 ### 関連項目
 
@@ -114,7 +114,7 @@ public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

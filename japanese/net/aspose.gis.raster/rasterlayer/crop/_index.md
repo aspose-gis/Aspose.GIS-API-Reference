@@ -1,72 +1,72 @@
 ---
-title: RasterLayer.Crop
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterLayer 方法. シェイプ フォーム およびバンド マスク を使用してラスター レイヤーをトリミングします
+title: "RasterLayer.Crop"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterLayer メソッド。シェイプ形状とバンドマスクを使用してラスタレイヤーを切り取ります。"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-シェイプ フォーム (およびバンド マスク) を使用してラスター レイヤーをトリミングします。
+シェイプ フォーム（およびバンド マスク）を使用してラスタ レイヤーをクロップします。
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| geometry | IGeometry | 形状は形を表していました。 |
-| masks | Double[] | クロップレイヤーのマスク |
+| ジオメトリ | IGeometry | ジオメトリはシェイプ形状を表します。 |
+| マスク | Double[] | 切り取りレイヤー用マスク |
 
 ### 戻り値
 
-トリミングされたラスター レイヤー。交点が見つからない場合は戻ります`null`.
+切り取られたラスタ層です。交差が見つからない場合は `null` を返します。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数を null にすることはできません。パラメータ名: ジオメトリ。 |
-| NotSupportedException | 引数は、ポリゴンまたはサーフェスと異なるものであってはなりません。パラメータ名: ジオメトリ。 |
-| InvalidOperationException | 元のレイヤーを別の CropRasterLayer にすることはできません。 |
-| [GisException](../../../aspose.gis/gisexception/) | レイヤーのトリミング中にエラーが発生しました。 |
+| ArgumentNullException | 引数は null にできません。パラメーター名: geometry。 |
+| NotSupportedException | 引数はポリゴンまたはサーフェス以外にできません。パラメーター名: geometry。 |
+| InvalidOperationException | 元のレイヤーは別の CropRasterLayer にできません。 |
+| [GisException](../../../aspose.gis/gisexception/) | レイヤーの切り取り中にエラーが発生しました。 |
 
 ### 関連項目
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* 名前空間 [Aspose.Gis.Raster](../../rasterlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Crop(double[]) {#crop_1}
 
-バンド マスクを使用してラスター レイヤーをトリミングします。
+バンド マスクを使用してラスタ レイヤーをクロップします)。
 
 ```csharp
 public RasterLayer Crop(double[] masks)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| masks | Double[] | クロップレイヤーのマスク |
+| マスク | Double[] | 切り取りレイヤー用マスク |
 
 ### 戻り値
 
-トリミングされたラスター レイヤー。交点が見つからない場合は戻ります`null`.
+切り取られたラスタ層です。交差が見つからない場合は `null` を返します。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException |  |
 
 ### 関連項目
 
 * class [RasterLayer](../)
-* 名前空間 [Aspose.Gis.Raster](../../rasterlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

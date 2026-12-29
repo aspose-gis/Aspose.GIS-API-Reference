@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve 財産. ジオメトリのタイプを取得します
+title: "CompoundCurve.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve プロパティ。ジオメトリのタイプを取得します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.geometries/compoundcurve/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/compoundcurve/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

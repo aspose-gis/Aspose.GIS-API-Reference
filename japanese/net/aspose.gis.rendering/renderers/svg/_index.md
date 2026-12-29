@@ -1,14 +1,14 @@
 ---
-title: Renderers.Svg
-second_title: Aspose.GIS for .NET API リファレンス
-description: Renderers 財産. SVG 形式にレンダリングするレンダラー
+title: "Renderers.Svg"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Renderers プロパティ。SVG 形式にレンダリングするレンダラです"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering/renderers/svg/
 ---
 ## Renderers.Svg property
 
-SVG 形式にレンダリングするレンダラー。
+SVG フォーマットにレンダリングするレンダラです。
 
 ```csharp
 public static SvgRenderer Svg { get; }
@@ -18,7 +18,7 @@ public static SvgRenderer Svg { get; }
 
 * class [SvgRenderer](../../../aspose.gis.rendering.formats.svg/svgrenderer/)
 * class [Renderers](../)
-* 名前空間 [Aspose.Gis.Rendering](../../renderers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

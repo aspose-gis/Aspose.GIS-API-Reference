@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. 垂直 SRS を作成します
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。垂直 SRS を作成します"
 type: docs
 weight: 390
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
@@ -16,24 +16,24 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
     Identifier identifier = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | SRSの名前。もしも`null`. |
-| verticalDatum | VerticalDatum | SRS で使用するデータム。 |
-| verticalUnit | Unit | SRS で使用される単位。もしも`null`、[`Meter`](../../unit/meter/)使用されます. |
-| verticalAxis | Axis | SRS で使用される「上」または「下」方向の軸。もしも`null`、上方向の軸が使用されます。 |
-| identifier | Identifier | SRS に添付される識別子。識別子をアタッチしても、他の SRS パラメータは変更されません. 識別子と SRS パラメータの一貫性を確保するのはあなた次第です. |
+| 名前 | String | SRS の名前。`null` の場合。 |
+| verticalDatum | VerticalDatum | SRSで使用されるデータム。 |
+| verticalUnit | Unit | SRSで使用される単位。`null` の場合、[`Meter`](../../unit/meter/) が使用されます。 |
+| verticalAxis | 軸 | SRSで使用される、\"up\" または \"down\" 方向の軸。`null` の場合、up 方向の軸が使用されます。 |
+| 識別子 | 識別子 | SRSに付与される識別子。識別子を付与しても他の SRS パラメータは変更されません。識別子と SRS パラメータの一貫性を確保するかどうかはあなた次第です。 |
 
 ### 戻り値
 
-新しいバーティカル SRS。
+新しい垂直 SRS。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | *verticalAxis*方向は上でも下でもありません。 |
-| ArgumentNullException | 必須パラメーターの一部が null です。 |
+| InvalidOperationException | *verticalAxis* の方向が up でも down でもありません。 |
+| ArgumentNullException | 必須パラメータのいくつかが null です。 |
 
 ### 関連項目
 
@@ -43,7 +43,7 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LineString.StartPoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineString 財産. 曲線の始点のコピーを返します
+title: "LineString.StartPoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineString プロパティ。曲線の開始点のコピーを返します"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.geometries/linestring/startpoint/
@@ -16,7 +16,7 @@ public override IPoint StartPoint { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | ジオメトリが空です。 |
 
@@ -24,7 +24,7 @@ public override IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

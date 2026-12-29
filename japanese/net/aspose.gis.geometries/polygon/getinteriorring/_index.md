@@ -1,7 +1,7 @@
 ---
-title: Polygon.GetInteriorRing
-second_title: Aspose.GIS for .NET API リファレンス
-description: Polygon 方法. インデックスで内部リングを取得します
+title: "Polygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Polygon メソッド。インデックスで内部リングを取得します"
 type: docs
 weight: 130
 url: /ja/net/aspose.gis.geometries/polygon/getinteriorring/
@@ -14,17 +14,17 @@ url: /ja/net/aspose.gis.geometries/polygon/getinteriorring/
 public ILinearRing GetInteriorRing(int index)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| index | Int32 | インデックス。 |
+| インデックス | Int32 | インデックスです。 |
 
 ### 戻り値
 
-インナーリングです。
+内部リングです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
 
@@ -32,7 +32,7 @@ public ILinearRing GetInteriorRing(int index)
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

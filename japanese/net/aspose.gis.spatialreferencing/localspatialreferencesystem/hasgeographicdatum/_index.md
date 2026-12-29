@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.HasGeographicDatum
-second_title: Aspose.GIS for .NET API リファレンス
-description: LocalSpatialReferenceSystem 財産. 戻り値falseローカル SRS には地理データがありません
+title: "LocalSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LocalSpatialReferenceSystem プロパティ。ローカル SRS には地理的データムがないため false を返します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasgeographicdatum/
 ---
 ## LocalSpatialReferenceSystem.HasGeographicDatum property
 
-戻り値`false`、ローカル SRS には地理データがありません。
+`false` を返します。Local SRS には地理データムがないためです。
 
 ```csharp
 public override bool HasGeographicDatum { get; }
@@ -17,7 +17,7 @@ public override bool HasGeographicDatum { get; }
 ### 関連項目
 
 * class [LocalSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

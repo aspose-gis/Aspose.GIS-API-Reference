@@ -1,9 +1,9 @@
 ---
-title: Class WebTiles
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Raster.Web.WebTiles クラス. Web タイルへのアクセスを提供します
+title: "クラス WebTiles"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Raster.Web.WebTiles クラス。ウェブタイルへのアクセスを提供します。"
 type: docs
-weight: 1450
+weight: 3890
 url: /ja/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
@@ -18,11 +18,11 @@ public abstract class WebTiles : IDisposable
 
 | 名前 | 説明 |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | アンマネージ リソースの解放、リリース、またはリセットに関連するアプリケーション定義のタスクを実行します。 |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | アプリケーションで定義されたタスクを実行し、アンマネージドリソースの解放、リリース、またはリセットを行います。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

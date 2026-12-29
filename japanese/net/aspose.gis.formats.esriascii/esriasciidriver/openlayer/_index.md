@@ -1,36 +1,36 @@
 ---
-title: EsriAsciiDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: EsriAsciiDriver 方法. 読み取り用にレイヤーを開きます
+title: "EsriAsciiDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "EsriAsciiDriver メソッド。レイヤーを読み取り用に開きます"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.formats.esriascii/esriasciidriver/openlayer/
 ---
 ## OpenLayer(AbstractPath, RasterDriverOptions) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | RasterDriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | RasterDriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーがラスター レイヤーを開くことができません ([`CanOpenLayers`](../canopenlayers/)）。 |
+| NotSupportedException | ドライバーはラスターレイヤーを開くことができません（[`CanOpenLayers`](../canopenlayers/) を参照）。 |
 
 ### 関連項目
 
@@ -38,54 +38,54 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterDriverOptions](../../../aspose.gis/rasterdriveroptions/)
 * class [EsriAsciiDriver](../)
-* 名前空間 [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(string, EsriAsciiOptions) {#openlayer_4}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public RasterLayer OpenLayer(string path, EsriAsciiOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | EsriAsciiOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | EsriAsciiOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 関連項目
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* 名前空間 [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, EsriAsciiOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | EsriAsciiOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | EsriAsciiOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/) のインスタンス。
 
 ### 関連項目
 
@@ -93,7 +93,7 @@ public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* 名前空間 [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

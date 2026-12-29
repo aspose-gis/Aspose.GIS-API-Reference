@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsProjected
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 財産. に変換されたこの SRS を返しますProjectedSpatialReferenceSystem. 使用Type変換が可能かどうかを調べる.
+title: "SpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem プロパティ。この SRS を ProjectedSpatialReferenceSystem に変換したものを返します。変換が可能かどうかを確認するには Type を使用してください。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/asprojected/
 ---
 ## SpatialReferenceSystem.AsProjected property
 
-に変換されたこの SRS を返します[`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/). 使用[`Type`](../type/)変換が可能かどうかを調べる.
+この SRS を [`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/) に変換したものを返します。変換が可能かどうかを確認するには [`Type`](../type/) を使用してください。
 
 ```csharp
 public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -16,15 +16,15 @@ public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | 変換できません. |
+| InvalidOperationException | 変換はできません。 |
 
 ### 関連項目
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

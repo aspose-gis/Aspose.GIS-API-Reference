@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.HasZ
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 財産. このインスタンスが Z 座標を持つかどうかを示す値を取得します
+title: "GeometryCollection.HasZ"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection プロパティ。インスタンスが Z 座標を持つかどうかを示す値を取得します"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.geometries/geometrycollection/hasz/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/geometrycollection/hasz/
 public override bool HasZ { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-`true`このインスタンスが Z 座標を持っている場合。さもないと、`false` .
+`true` このインスタンスが Z 座標を持つ場合; それ以外の場合は `false`。
 
 ### 関連項目
 
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

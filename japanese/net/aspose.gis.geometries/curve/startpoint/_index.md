@@ -1,7 +1,7 @@
 ---
-title: Curve.StartPoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: Curve 財産. 曲線の始点のコピーを返します
+title: "Curve.StartPoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Curve プロパティ。曲線の開始点のコピーを返します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.geometries/curve/startpoint/
@@ -16,7 +16,7 @@ public abstract IPoint StartPoint { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | ジオメトリが空です。 |
 
@@ -24,7 +24,7 @@ public abstract IPoint StartPoint { get; }
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

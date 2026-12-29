@@ -1,7 +1,7 @@
 ---
-title: Point.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: Point 財産. ジオメトリのタイプを取得します
+title: "Point.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Point プロパティ。 ジオメトリのタイプを取得します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geometries/point/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/point/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * class [Point](../)
-* 名前空間 [Aspose.Gis.Geometries](../../point/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Polygon.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: Polygon 方法. このインスタンスを複製します
+title: "Polygon.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Polygon メソッド。 このインスタンスをクローンします"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.geometries/polygon/clone/
 ---
 ## Polygon.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: PolygonGeneratorOptions 方法. オブジェクトを相互にクローンします
+title: "PolygonGeneratorOptions.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "PolygonGeneratorOptions メソッド。オブジェクトを相互にクローンします"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.geotools/polygongeneratoroptions/clone/
@@ -16,12 +16,12 @@ public PolygonGeneratorOptions Clone()
 
 ### 戻り値
 
-オブジェクトを相互に複製[`PolygonGeneratorOptions`](../).
+オブジェクトを相互にクローンする [`PolygonGeneratorOptions`](../)。
 
 ### 関連項目
 
 * class [PolygonGeneratorOptions](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

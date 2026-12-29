@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.HorizontalAnchorPoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleMarker 財産. マーカー シェイプのどちら側をポイントの位置と水平に揃えるかを指定します
+title: "SimpleMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleMarker プロパティ。マーカー形状のどの側をポイント位置と水平に合わせるかを指定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/
 ---
 ## SimpleMarker.HorizontalAnchorPoint property
 
-マーカー シェイプのどちら側をポイントの位置と水平に揃えるかを指定します。
+マーカー形状のどの側がポイント位置と水平に揃えられるかを指定します。
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [SimpleMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

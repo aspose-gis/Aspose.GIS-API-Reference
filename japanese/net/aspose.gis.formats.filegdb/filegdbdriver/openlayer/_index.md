@@ -1,54 +1,54 @@
 ---
-title: FileGdbDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileGdbDriver 方法. 読み取り用にレイヤーを開きます
+title: "FileGdbDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileGdbDriver メソッド。レイヤーを読み取り用に開きます"
 type: docs
-weight: 80
+weight: 90
 url: /ja/net/aspose.gis.formats.filegdb/filegdbdriver/openlayer/
 ---
 ## OpenLayer(string, FileGdbOptions) {#openlayer_5}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(string path, FileGdbOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | FileGdbOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | FileGdbOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -56,27 +56,27 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, FileGdbOptions) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | FileGdbOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | FileGdbOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -84,7 +84,7 @@ public VectorLayer OpenLayer(AbstractPath path, FileGdbOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* 名前空間 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

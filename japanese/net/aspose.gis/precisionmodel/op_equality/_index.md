@@ -1,23 +1,23 @@
 ---
-title: PrecisionModel.op_Equality
-second_title: Aspose.GIS for .NET API リファレンス
-description: PrecisionModel 方法. 演算子 . を実装します
+title: "PrecisionModel.op_Equality"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "PrecisionModel メソッド。演算子を実装します"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis/precisionmodel/op_equality/
 ---
 ## PrecisionModel Equality operator
 
-演算子 ==. を実装します
+演算子 == を実装します。
 
 ```csharp
 public static bool operator ==(PrecisionModel a, PrecisionModel b)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| a | PrecisionModel | インスタンス。 |
-| b | PrecisionModel | B インスタンス。 |
+| a | PrecisionModel | A のインスタンス。 |
+| b | PrecisionModel | B のインスタンス。 |
 
 ### 戻り値
 
@@ -26,7 +26,7 @@ public static bool operator ==(PrecisionModel a, PrecisionModel b)
 ### 関連項目
 
 * class [PrecisionModel](../)
-* 名前空間 [Aspose.Gis](../../precisionmodel/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

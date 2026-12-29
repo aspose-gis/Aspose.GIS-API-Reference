@@ -1,14 +1,14 @@
 ---
-title: MultiLineString.MultiLineString
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiLineString コンストラクタ. の新しいインスタンスを初期化しますMultiLineStringclass.
+title: "MultiLineString.MultiLineString"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiLineString コンストラクタ。 MultiLineString クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/multilinestring/multilinestring/
 ---
 ## MultiLineString constructor
 
-の新しいインスタンスを初期化します[`MultiLineString`](../)class.
+`[`MultiLineString`](../)` クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MultiLineString()
@@ -17,7 +17,7 @@ public MultiLineString()
 ### 関連項目
 
 * class [MultiLineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multilinestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CircularString.CircularString
-second_title: Aspose.GIS for .NET API リファレンス
-description: CircularString コンストラクタ. の新しいインスタンスを初期化しますCircularStringclass.
+title: "CircularString.CircularString"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CircularString コンストラクタ。 CircularString クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-の新しいインスタンスを初期化します[`CircularString`](../)class.
+[`CircularString`](../) クラスの新しいインスタンスを初期化します
 
 ```csharp
 public CircularString()
@@ -17,62 +17,62 @@ public CircularString()
 ### 関連項目
 
 * class [CircularString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../circularstring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-の新しいインスタンスを初期化します[`CircularString`](../)class.
+[`CircularString`](../) クラスの新しいインスタンスを初期化します
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| collection | IEnumerable`1 | ポイントのコレクション。 |
+| コレクション | IEnumerable`1 | ポイントのコレクションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| InvalidOperationException | どの点も空です (その[`IsEmpty`](../../igeometry/isempty/)は`true`）。 |
+| ArgumentNullException | 引数は `null` です。 |
+| InvalidOperationException | 任意のポイントが空である場合（その[`IsEmpty`](../../igeometry/isempty/) が `true` です）。 |
 
 ### 関連項目
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../circularstring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(ICircularString) {#constructor_1}
 
-の新しいインスタンスを初期化します[`CircularString`](../)class.
+[`CircularString`](../) クラスの新しいインスタンスを初期化します
 
 ```csharp
 public CircularString(ICircularString other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | ICircularString | データのコピー元の他の文字列。 |
+| 他 | ICircularString | コピー元となる他の文字列です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../circularstring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

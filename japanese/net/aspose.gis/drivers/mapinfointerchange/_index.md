@@ -1,14 +1,14 @@
 ---
-title: Drivers.MapInfoInterchange
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. MapInfo Interchange Format のドライバー
+title: "Drivers.MapInfoInterchange"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。MapInfo Interchange フォーマットのドライバーです"
 type: docs
-weight: 120
+weight: 160
 url: /ja/net/aspose.gis/drivers/mapinfointerchange/
 ---
 ## Drivers.MapInfoInterchange property
 
-MapInfo Interchange Format のドライバー。
+MapInfo Interchange Format 用のドライバーです。
 
 ```csharp
 public static MapInfoInterchangeDriver MapInfoInterchange { get; }
@@ -18,7 +18,7 @@ public static MapInfoInterchangeDriver MapInfoInterchange { get; }
 
 * class [MapInfoInterchangeDriver](../../../aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

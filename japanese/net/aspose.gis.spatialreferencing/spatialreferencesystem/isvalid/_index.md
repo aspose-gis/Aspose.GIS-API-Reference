@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.IsValid
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 財産. と同じValidateしかしエラーメッセージを返さない.
+title: "SpatialReferenceSystem.IsValid"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem プロパティ。Validate と同じですが、エラーメッセージは返しません。"
 type: docs
 weight: 150
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/
 ---
 ## SpatialReferenceSystem.IsValid property
 
-と同じ[`Validate`](../validate/)、しかしエラーメッセージを返さない.
+[`Validate`](../validate/) と同じですが、エラーメッセージは返しません。
 
 ```csharp
 public bool IsValid { get; }
@@ -16,12 +16,12 @@ public bool IsValid { get; }
 
 ### 戻り値
 
-`true` SRSが有効な場合、`false`さもないと。
+SRS が有効な場合は `true`、それ以外は `false`。
 
 ### 関連項目
 
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

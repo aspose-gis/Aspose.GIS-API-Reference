@@ -1,14 +1,14 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes 列挙. 要素を表示するか非表示にするかを制御します
+title: "列挙型 KmlDisplayModes"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes 列挙型。要素が表示されるか非表示になるかを制御します"
 type: docs
-weight: 460
+weight: 2100
 url: /ja/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
 
-要素を表示するか非表示にするかを制御します。
+要素が表示されるか非表示になるかを制御します。
 
 ```csharp
 public enum KmlDisplayModes
@@ -16,14 +16,14 @@ public enum KmlDisplayModes
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
-| Show | `0` | 要素を表示するように指定します (kml 仕様では「デフォルト」と呼ばれます)。 |
-| Hide | `1` | 要素を非表示にするように指定します。 |
+| Show | `0` | 要素を表示することを指定します（kml 仕様では「default」と呼ばれます）。 |
+| Hide | `1` | 要素を非表示にすることを指定します。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

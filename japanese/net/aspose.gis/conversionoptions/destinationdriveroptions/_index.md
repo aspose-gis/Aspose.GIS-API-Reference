@@ -1,14 +1,14 @@
 ---
-title: ConversionOptions.DestinationDriverOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: ConversionOptions 財産. 宛先レイヤーのドライバー固有のオプション.
+title: "ConversionOptions.DestinationDriverOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ConversionOptions プロパティ。宛先レイヤー用のドライバー固有オプション。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis/conversionoptions/destinationdriveroptions/
 ---
 ## ConversionOptions.DestinationDriverOptions property
 
-宛先レイヤーのドライバー固有のオプション.
+宛先レイヤー用のドライバ固有オプション。
 
 ```csharp
 public DriverOptions DestinationDriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions DestinationDriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [ConversionOptions](../)
-* 名前空間 [Aspose.Gis](../../conversionoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

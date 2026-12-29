@@ -1,14 +1,14 @@
 ---
-title: Polygon.SetEmpty
-second_title: Aspose.GIS for .NET API リファレンス
-description: Polygon 方法. これを作るGeometry空.
+title: "Polygon.SetEmpty"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Polygon メソッド。 このジオメトリを空にします"
 type: docs
 weight: 150
 url: /ja/net/aspose.gis.geometries/polygon/setempty/
 ---
 ## Polygon.SetEmpty method
 
-これを作る[`Geometry`](../../geometry/)空.
+`[`Geometry`](../../geometry/)` を空にします。
 
 ```csharp
 public override void SetEmpty()
@@ -17,7 +17,7 @@ public override void SetEmpty()
 ### 関連項目
 
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

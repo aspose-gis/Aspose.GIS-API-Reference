@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Type
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 財産. この SRS のタイプを取得しますSpatialReferenceSystemType .
+title: "SpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem プロパティ。この SRS のタイプを取得します。SpatialReferenceSystemType を参照してください。"
 type: docs
 weight: 170
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/type/
 ---
 ## SpatialReferenceSystem.Type property
 
-この SRS のタイプを取得します。[`SpatialReferenceSystemType`](../../spatialreferencesystemtype/) .
+この SRS のタイプを取得します。[`SpatialReferenceSystemType`](../../spatialreferencesystemtype/) を参照してください。
 
 ```csharp
 public abstract SpatialReferenceSystemType Type { get; }
@@ -18,7 +18,7 @@ public abstract SpatialReferenceSystemType Type { get; }
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

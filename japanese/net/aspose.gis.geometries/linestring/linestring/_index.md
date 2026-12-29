@@ -1,14 +1,14 @@
 ---
-title: LineString.LineString
-second_title: Aspose.GIS for .NET API リファレンス
-description: LineString コンストラクタ. の新しいインスタンスを初期化しますLineStringclass.
+title: "LineString.LineString"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LineString コンストラクタ。 LineString クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/linestring/linestring/
 ---
 ## LineString() {#constructor}
 
-の新しいインスタンスを初期化します[`LineString`](../)class.
+[`LineString`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LineString()
@@ -17,62 +17,62 @@ public LineString()
 ### 関連項目
 
 * class [LineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-の新しいインスタンスを初期化します[`LineString`](../)class.
+[`LineString`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LineString(IEnumerable<IPoint> collection)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| collection | IEnumerable`1 | ポイントのコレクション。 |
+| コレクション | IEnumerable`1 | ポイントのコレクションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | どの点も空です (その[`IsEmpty`](../../igeometry/isempty/)は`true`）。 |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | 任意のポイントが空である場合（その[`IsEmpty`](../../igeometry/isempty/) が `true` です）。 |
 
 ### 関連項目
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(ILineString) {#constructor_1}
 
-の新しいインスタンスを初期化します[`LineString`](../)class.
+[`LineString`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LineString(ILineString other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | ILineString | データをコピーするもう 1 つの行。 |
+| 他 | ILineString | データをコピーする元となる他のラインです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linestring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

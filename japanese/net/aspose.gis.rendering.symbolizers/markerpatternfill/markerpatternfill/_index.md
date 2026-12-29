@@ -1,14 +1,14 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: Aspose.GIS for .NET API リファレンス
-description: MarkerPatternFill コンストラクタ. の新しいインスタンスを初期化しますMarkerPatternFillclass.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MarkerPatternFill コンストラクタ。MarkerPatternFill クラスの新しいインスタンスを初期化します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-の新しいインスタンスを初期化します[`MarkerPatternFill`](../)class.
+[`MarkerPatternFill`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MarkerPatternFill()
@@ -17,33 +17,33 @@ public MarkerPatternFill()
 ### 関連項目
 
 * class [MarkerPatternFill](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-の新しいインスタンスを初期化します[`MarkerPatternFill`](../)class.
+[`MarkerPatternFill`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | MarkerPatternFill | もう一方[`MarkerPatternFill`](../)からデータをコピーします。 |
+| other | MarkerPatternFill | データをコピーするための他の [`MarkerPatternFill`](../) 。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [MarkerPatternFill](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface ILineString
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.ILineString インターフェース. ポイント間の線形補間による複数頂点の曲線
+title: "インターフェイス ILineString"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.ILineString インターフェイス。ポイント間の線形補間を持つ多頂点曲線。"
 type: docs
-weight: 1020
+weight: 2800
 url: /ja/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
 
-ポイント間の線形補間による複数頂点の曲線。
+点間を線形補間する複数頂点の曲線です。
 
 ```csharp
 public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IPoint>
@@ -18,13 +18,13 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 
 | 名前 | 説明 |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | このジオメトリの編集可能なコピーを取得します. |
+| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | このジオメトリの編集可能なコピーを取得します。 |
 
 ### 関連項目
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

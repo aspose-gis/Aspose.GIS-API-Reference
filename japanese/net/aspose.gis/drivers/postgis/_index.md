@@ -1,14 +1,14 @@
 ---
-title: Drivers.PostGis
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. PostGIS データベースのドライバー
+title: "Drivers.PostGis"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。PostGIS データベース用のドライバーです"
 type: docs
-weight: 150
+weight: 200
 url: /ja/net/aspose.gis/drivers/postgis/
 ---
 ## Drivers.PostGis property
 
-PostGIS データベースのドライバー。
+PostGIS データベース用のドライバーです。
 
 ```csharp
 public static PostGisDriver PostGis { get; }
@@ -18,7 +18,7 @@ public static PostGisDriver PostGis { get; }
 
 * class [PostGisDriver](../../../aspose.gis.formats.postgis/postgisdriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ICompoundCurve.Count
-second_title: Aspose.GIS for .NET API リファレンス
-description: ICompoundCurve 財産. 内の曲線の数を取得しますICompoundCurve .
+title: "ICompoundCurve.Count"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ICompoundCurve プロパティ。この ICompoundCurve に含まれる曲線の数を取得します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/icompoundcurve/count/
 ---
 ## ICompoundCurve.Count property
 
-内の曲線の数を取得します[`ICompoundCurve`](../) .
+[`ICompoundCurve`](../) に含まれる曲線の数を取得します
 
 ```csharp
 public int Count { get; }
@@ -17,7 +17,7 @@ public int Count { get; }
 ### 関連項目
 
 * interface [ICompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../icompoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icompoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

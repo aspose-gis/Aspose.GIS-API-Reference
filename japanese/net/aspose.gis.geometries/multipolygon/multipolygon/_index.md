@@ -1,14 +1,14 @@
 ---
-title: MultiPolygon.MultiPolygon
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiPolygon コンストラクタ. の新しいインスタンスを初期化しますMultiPolygonclass.
+title: "MultiPolygon.MultiPolygon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiPolygon コンストラクタ。MultiPolygon クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/multipolygon/multipolygon/
 ---
 ## MultiPolygon constructor
 
-の新しいインスタンスを初期化します[`MultiPolygon`](../)class.
+`[`MultiPolygon`](../)` クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public MultiPolygon()
@@ -17,7 +17,7 @@ public MultiPolygon()
 ### 関連項目
 
 * class [MultiPolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multipolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Geometry.IsEmpty
-second_title: Aspose.GIS for .NET API リファレンス
-description: Geometry 財産. このインスタンスが空かどうかを示す値を取得します
+title: "Geometry.IsEmpty"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Geometry プロパティ。このインスタンスが空かどうかを示す値を取得します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.geometries/geometry/isempty/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/geometry/isempty/
 public virtual bool IsEmpty { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-`true`このインスタンスが空の場合。さもないと、`false` .
+`true` はこのインスタンスが空の場合です。そうでなければ `false` です。
 
 ### 関連項目
 
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

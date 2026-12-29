@@ -1,41 +1,41 @@
 ---
-title: NumericFormat.General
-second_title: Aspose.GIS for .NET API リファレンス
-description: NumericFormat 方法. 数値の型と精度指定子が存在するかどうかに応じて数値をよりコンパクトな固定小数点または指数表記の に変換します使用することをお勧めします.
+title: "NumericFormat.General"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "NumericFormat メソッド。数値の種類と精度指定子の有無に応じて、固定小数点表記または指数表記のいずれか、よりコンパクトな形式に変換します。使用が推奨されます。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis/numericformat/general/
 ---
 ## NumericFormat.General method
 
-数値の型と精度指定子が存在するかどうかに応じて、数値をよりコンパクトな固定小数点または指数表記の に変換します。使用することをお勧めします.
+数値の種類と精度指定子の有無に応じて、固定小数点表記または指数表記のいずれか、よりコンパクトな形式に変換します。使用が推奨されます。
 
 ```csharp
 public static NumericFormat General(int precision = 0)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| precision | Int32 | 精度は、結果の文字列に表示される最大有効桁数を定義します。 精度がゼロの場合、値「15」が使用されます。利用可能な最大精度は「17」です。 |
+| precision | Int32 | 精度は結果文字列に現れる有効数字の最大数を定義します。精度が 0 の場合は値 "15" が使用されます。利用可能な最大精度は "17" です。 |
 
 ### 戻り値
 
-一般形式指定子。
+一般フォーマット指定子です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 有効桁数が 0 未満または 17 を超えています。 |
+| ArgumentOutOfRangeException | 有効数字の数が 0 未満または 17 を超えています。 |
 
-### 備考
+## 備考
 
-内部コードは、coordinate.ToString("G", CultureInfo.InvariantCulture). を介して WKT の数値文字列を生成しています。
+内部ではコードが WKT 用の数値文字列を次の方法で生成しています: coordinate.ToString("G", CultureInfo.InvariantCulture)。
 
 ### 関連項目
 
 * class [NumericFormat](../)
-* 名前空間 [Aspose.Gis](../../numericformat/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

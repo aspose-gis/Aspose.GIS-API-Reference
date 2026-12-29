@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Aspose.GIS for .NET API リファレンス
-description: CurvePolygon 財産. 内部リングの数を取得します
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CurvePolygon プロパティ。 内部リングの数を取得します"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.geometries/curvepolygon/interiorringscount/
@@ -14,14 +14,14 @@ url: /ja/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 public int InteriorRingsCount { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-内部リングの数.
+内部リングの数です。
 
 ### 関連項目
 
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

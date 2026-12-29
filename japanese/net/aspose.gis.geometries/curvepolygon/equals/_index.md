@@ -1,32 +1,32 @@
 ---
-title: CurvePolygon.Equals
-second_title: Aspose.GIS for .NET API リファレンス
-description: CurvePolygon 方法. 指定されたオブジェクトが現在のオブジェクトと等しいかどうかを判断します
+title: "CurvePolygon.Equals"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CurvePolygon メソッド。指定されたオブジェクトが現在のオブジェクトと等しいかどうかを判定します"
 type: docs
 weight: 120
 url: /ja/net/aspose.gis.geometries/curvepolygon/equals/
 ---
 ## Equals(object) {#equals_1}
 
-指定されたオブジェクトが現在のオブジェクトと等しいかどうかを判断します。
+指定されたオブジェクトが現在のオブジェクトと等しいかどうかを判定します。
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | 現在のオブジェクトと比較するオブジェクト。 |
+| obj | Object | 現在のオブジェクトと比較するオブジェクトです。 |
 
 ### 戻り値
 
-指定されたオブジェクトが現在のオブジェクトと等しい場合は true 。それ以外の場合は false。
+指定されたオブジェクトが現在のオブジェクトと等しい場合は true、そうでなければ false。
 
 ### 関連項目
 
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,19 +38,19 @@ public override bool Equals(object obj)
 public bool Equals(ICurvePolygon other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | ICurvePolygon | このオブジェクトと比較するオブジェクト。 |
+| 他 | ICurvePolygon | このオブジェクトと比較するためのオブジェクト。 |
 
 ### 戻り値
 
-現在のオブジェクトが*other*パラメータ;それ以外の場合は false。
+現在のオブジェクトが *other* パラメータと等しい場合は true、そうでなければ false。
 
 ### 関連項目
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

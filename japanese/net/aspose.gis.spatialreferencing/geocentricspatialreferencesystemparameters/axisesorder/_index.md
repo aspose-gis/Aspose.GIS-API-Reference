@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.AxisesOrder
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystemParameters 財産. 軸の順序デフォルトはXYZ .
+title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystemParameters プロパティ。軸の順序。デフォルトは XYZ です。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystemParameters.AxisesOrder property
 
-軸の順序。デフォルトはXYZ .
+軸の順序。デフォルトは XYZ です。
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public GeocentricAxisesOrder AxisesOrder { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | 引数が有効な列挙メンバーでない場合、setter でスローされます。 |
+| ArgumentException | 引数が有効な enum メンバーでない場合、setter でスローされます。 |
 
 ### 関連項目
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

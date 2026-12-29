@@ -1,14 +1,14 @@
 ---
-title: Drivers.GeoTiff
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. GeoTIFF または TIFF ラスター形式のドライバー
+title: "Drivers.GeoTiff"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。GeoTIFF または TIFF ラスタ形式のドライバーです"
 type: docs
-weight: 70
+weight: 90
 url: /ja/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
 
-GeoTIFF または TIFF ラスター形式のドライバー。
+GeoTIFF または TIFF ラスタ形式用のドライバー。
 
 ```csharp
 public static GeoTiffDriver GeoTiff { get; }
@@ -18,7 +18,7 @@ public static GeoTiffDriver GeoTiff { get; }
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

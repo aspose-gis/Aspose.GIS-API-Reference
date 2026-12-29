@@ -1,143 +1,143 @@
 ---
-title: FileDriver.CreateLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileDriver 方法. レイヤーを作成し追加用に開きます
+title: "FileDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileDriver メソッド。レイヤーを作成し、追加書き込み用に開きます。"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis/filedriver/createlayer/
 ---
 ## CreateLayer(string) {#createlayer_4}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(string path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
+| パス | String | ファイルへのパス。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはベクター レイヤーを作成できません ([`CanCreateLayers`](../cancreatelayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを作成できません（[`CanCreateLayers`](../cancreatelayers/) を参照）。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath) {#createlayer}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
+| パス | AbstractPath | ファイルへのパス。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはベクター レイヤーを作成できません ([`CanCreateLayers`](../cancreatelayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを作成できません（[`CanCreateLayers`](../cancreatelayers/) を参照）。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions) {#createlayer_5}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(string path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはベクター レイヤーを作成できません ([`CanCreateLayers`](../cancreatelayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを作成できません（[`CanCreateLayers`](../cancreatelayers/) を参照）。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions) {#createlayer_1}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはベクター レイヤーを作成できません ([`CanCreateLayers`](../cancreatelayers/)）。 |
+| NotSupportedException | ドライバーはベクターレイヤーを作成できません（[`CanCreateLayers`](../cancreatelayers/) を参照）。 |
 
 ### 関連項目
 
@@ -145,72 +145,72 @@ public VectorLayer CreateLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_7}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(string path, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
+| パス | String | ファイルへのパス。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空間参照系。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーは空間参照系をサポートしていません。 使用[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/)空間参照系がサポートされているかどうかを確認します. |
+| NotSupportedException | 空間参照系はドライバーでサポートされていません。[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) を使用して、空間参照系がサポートされているか確認してください。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../vectorlayer/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, SpatialReferenceSystem) {#createlayer_3}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
+| パス | AbstractPath | ファイルへのパス。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空間参照系。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーは空間参照系をサポートしていません。 使用[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/)空間参照系がサポートされているかどうかを確認します. |
+| NotSupportedException | 空間参照系はドライバーでサポートされていません。[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) を使用して、空間参照系がサポートされているか確認してください。 |
 
 ### 関連項目
 
@@ -218,40 +218,40 @@ public VectorLayer CreateLayer(AbstractPath path, SpatialReferenceSystem spatial
 * class [AbstractPath](../../abstractpath/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_6}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public VectorLayer CreateLayer(string path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空間参照系。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーは空間参照系をサポートしていません。 使用[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/)空間参照系がサポートされているかどうかを確認します. |
-| NotSupportedException | ドライバーはベクター レイヤーを作成できません ([`CanCreateLayers`](../cancreatelayers/)）。 |
+| NotSupportedException | 空間参照系はドライバーでサポートされていません。[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) を使用して、空間参照系がサポートされているか確認してください。 |
+| NotSupportedException | ドライバーはベクターレイヤーを作成できません（[`CanCreateLayers`](../cancreatelayers/) を参照）。 |
 
 ### 関連項目
 
@@ -259,40 +259,40 @@ public VectorLayer CreateLayer(string path, DriverOptions options,
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-レイヤーを作成し、追加用に開きます。
+レイヤーを作成し、追加書き込み用に開きます。
 
 ```csharp
 public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空間参照系。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../vectorlayer/).
+[`VectorLayer`](../../vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| [GisException](../../gisexception/) | ファイルへの機能の書き込み中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| [GisException](../../gisexception/) | ファイルへのフィーチャの書き込みエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーは空間参照系をサポートしていません。 使用[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/)空間参照系がサポートされているかどうかを確認します. |
-| NotSupportedException | ドライバーはベクター レイヤーを作成できません ([`CanCreateLayers`](../cancreatelayers/)）。 |
+| NotSupportedException | 空間参照系はドライバーでサポートされていません。[`SupportsSpatialReferenceSystem`](../supportsspatialreferencesystem/) を使用して、空間参照系がサポートされているか確認してください。 |
+| NotSupportedException | ドライバーはベクターレイヤーを作成できません（[`CanCreateLayers`](../cancreatelayers/) を参照）。 |
 
 ### 関連項目
 
@@ -301,7 +301,7 @@ public abstract VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

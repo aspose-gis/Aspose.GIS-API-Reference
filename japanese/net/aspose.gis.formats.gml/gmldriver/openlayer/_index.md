@@ -1,54 +1,54 @@
 ---
-title: GmlDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: GmlDriver 方法. 読み取り用にレイヤーを開きます
+title: "GmlDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GmlDriver メソッド。レイヤーを読み取り用に開きます"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.formats.gml/gmldriver/openlayer/
 ---
 ## OpenLayer(string, GmlOptions) {#openlayer_5}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(string path, GmlOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | GmlOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | GmlOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [GmlOptions](../../gmloptions/)
 * class [GmlDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -56,27 +56,27 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [GmlDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, GmlOptions) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, GmlOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | GmlOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | GmlOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -84,7 +84,7 @@ public VectorLayer OpenLayer(AbstractPath path, GmlOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [GmlOptions](../../gmloptions/)
 * class [GmlDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Map.Count
-second_title: Aspose.GIS for .NET API リファレンス
-description: Map 財産. マップ内のレイヤー数を取得します
+title: "Map.Count"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Map プロパティ。 マップ内のレイヤー数を取得します。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.rendering/map/count/
@@ -16,12 +16,12 @@ public int Count { get; }
 
 ### 戻り値
 
-マップ内のレイヤーの数。
+マップ内のレイヤー数です。
 
 ### 関連項目
 
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

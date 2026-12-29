@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsCompound
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 財産. に変換されたこの SRS を返しますCompoundSpatialReferenceSystem. 使用IsCompound変換が可能かどうかを調べる.
+title: "SpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem プロパティ。この SRS を CompoundSpatialReferenceSystem に変換したものを返します。変換が可能かどうかは IsCompound を使用して確認してください。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/
 ---
 ## SpatialReferenceSystem.AsCompound property
 
-に変換されたこの SRS を返します[`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/). 使用[`IsCompound`](../iscompound/)変換が可能かどうかを調べる.
+この SRS を [`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/) に変換したものを返します。変換が可能かどうかは [`IsCompound`](../iscompound/) を使用して確認してください。
 
 ```csharp
 public virtual CompoundSpatialReferenceSystem AsCompound { get; }
@@ -16,15 +16,15 @@ public virtual CompoundSpatialReferenceSystem AsCompound { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | 変換できません. |
+| InvalidOperationException | 変換はできません。 |
 
 ### 関連項目
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

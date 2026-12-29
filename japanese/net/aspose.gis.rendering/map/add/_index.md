@@ -1,90 +1,90 @@
 ---
-title: Map.Add
-second_title: Aspose.GIS for .NET API リファレンス
-description: Map 方法. を作成しますVectorMapLayerデフォルトのシンボライザーを使用してマップに追加しますレイヤーは追加順にレンダリングされます.
+title: "Map.Add"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Map メソッド。デフォルトのシンボライザーで VectorMapLayer を作成し、マップに追加します。レイヤーは追加順に描画されます。"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-を作成します[`VectorMapLayer`](../../vectormaplayer/)デフォルトのシンボライザーを使用してマップに追加します。レイヤーは追加順にレンダリングされます.
+デフォルトのシンボライザーで [`VectorMapLayer`](../../vectormaplayer/) を作成し、マップに追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| layer | VectorLayer | 表現するベクターレイヤー[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true`の後にベクターレイヤーを開いたままにする[`Map`](../)オブジェクトは破棄されます; `false`レイヤーを破棄します. |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるベクターレイヤーです。 |
+| keepOpen | Boolean | `true` は [`Map`](../) オブジェクトが破棄された後もベクターレイヤーを開いたままにします；`false` はレイヤーを破棄します。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | レイヤーは`null`. |
+| ArgumentNullException | レイヤーは `null` です。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-を作成して追加します[`VectorMapLayer`](../../vectormaplayer/)マップへ。レイヤーは追加順にレンダリングされます.
+`[`VectorMapLayer`](../../vectormaplayer/)` を作成してマップに追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| layer | VectorLayer | 表現するベクターレイヤー[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。もしも`null`、デフォルトのシンボライザーが使用されます。 |
-| keepOpen | Boolean | `true`の後にベクターレイヤーを開いたままにする[`Map`](../)オブジェクトは破棄されます; `false`レイヤーを破棄します. |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるベクターレイヤーです。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
+| keepOpen | Boolean | `true` は [`Map`](../) オブジェクトが破棄された後もベクターレイヤーを開いたままにします；`false` はレイヤーを破棄します。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | レイヤーは`null`. |
+| ArgumentNullException | レイヤーは `null` です。 |
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-を作成して追加します[`VectorMapLayer`](../../vectormaplayer/)マップへ。レイヤーは追加順にレンダリングされます.
+`[`VectorMapLayer`](../../vectormaplayer/)` を作成してマップに追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
     bool keepOpen = false)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| layer | VectorLayer | 表現するベクターレイヤー[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。もしも`null`、デフォルトのシンボライザーが使用されます。 |
-| labeling | Labeling | レイヤー内のフィーチャにラベルを付けるために使用するラベリング。もしも`null`、 デフォルト[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)使用されます. |
-| keepOpen | Boolean | `true`レイヤーを開いたままにする[`Map`](../)オブジェクトが破棄されます。さもないと、`false` . |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるベクターレイヤーです。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
+| labeling | Labeling | レイヤー内のフィーチャにラベル付けするための Labeling。`null` の場合、デフォルトの [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) が使用されます。 |
+| keepOpen | Boolean | `true` は [`Map`](../) オブジェクトが破棄された後もレイヤーを開いたままにします。そうでなければ `false` です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | レイヤーは`null`. |
+| ArgumentNullException | レイヤーは `null` です。 |
 
 ### 関連項目
 
@@ -92,86 +92,121 @@ public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labelin
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+`[`VectorMapLayer`](../../vectormaplayer/)` を作成してマップに追加します。レイヤーは追加順に描画されます。
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| パラメーター | 型 | 説明 |
+| --- | --- | --- |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるベクターレイヤーです。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
+| labeling | Labeling | レイヤー内のフィーチャにラベル付けするための Labeling。`null` の場合、デフォルトの [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) が使用されます。 |
+| defaultReferenceSystem | SpatialReferenceSystem | ソース空間参照（layer\sequence）が欠落している場合の値を指定します。デフォルトは **null** が使用されます。 |
+| keepOpen | Boolean | `true` は [`Map`](../) オブジェクトが破棄された後もレイヤーを開いたままにします。そうでなければ `false` です。 |
+
+### 例外
+
+| 例外 | 条件 |
+| --- | --- |
+| ArgumentNullException | レイヤーは `null` です。 |
+
+### 関連項目
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-を作成して追加します[`VectorMapLayer`](../../vectormaplayer/)マップへ。レイヤーは追加順にレンダリングされます.
+`[`VectorMapLayer`](../../vectormaplayer/)` を作成してマップに追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | で表す機能シーケンス[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるフィーチャシーケンスです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 機能シーケンスは`null`. |
+| ArgumentNullException | フィーチャシーケンスは `null` です。 |
 
 ### 関連項目
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-を作成して追加します[`VectorMapLayer`](../../vectormaplayer/)マップへ。レイヤーは追加順にレンダリングされます.
+`[`VectorMapLayer`](../../vectormaplayer/)` を作成してマップに追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | で表す機能シーケンス[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。もしも`null`、デフォルトのシンボライザーが使用されます。 |
+| featuresSequence | FeaturesSequence | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるフィーチャシーケンスです。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザです。`null` の場合、デフォルトのシンボライザが使用されます。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 機能シーケンスは`null`. |
+| ArgumentNullException | フィーチャシーケンスは `null` です。 |
 
 ### 関連項目
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-を作成して追加します[`VectorMapLayer`](../../vectormaplayer/)マップへ。レイヤーは追加順にレンダリングされます.
+`[`VectorMapLayer`](../../vectormaplayer/)` を作成してマップに追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | で表す機能シーケンス[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザー。 |
-| labeling | Labeling | レイヤー内のフィーチャにラベルを付けるために使用するラベリング。もしも`null`、[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)使用されます. |
+| featuresSequence | FeaturesSequence | `[`VectorMapLayer`](../../vectormaplayer/)` によって表現されるフィーチャシーケンスです。 |
+| symbolizer | VectorSymbolizer | レンダリングに使用するシンボライザーです。 |
+| labeling | Labeling | レイヤー内のフィーチャにラベル付けするための Labeling。`null` の場合、[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) が使用されます。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 機能シーケンスは`null`. |
+| ArgumentNullException | フィーチャシーケンスは `null` です。 |
 
 ### 関連項目
 
@@ -179,64 +214,64 @@ public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-レイヤーをマップに追加します。レイヤーは追加順にレンダリングされます.
+マップにレイヤーを追加します。レイヤーは追加順に描画されます。
 
 ```csharp
 public void Add(MapLayer mapLayer)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| mapLayer | MapLayer | 追加するレイヤー。 |
+| mapLayer | MapLayer | 追加されるレイヤーです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-を作成します[`RasterMapLayer`](../../rastermaplayer/)デフォルトのカラーライザーでマップに追加します.
+デフォルトのカラライザーで [`RasterMapLayer`](../../rastermaplayer/) を作成し、マップに追加します。
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| layer | RasterLayer | 表現するベクターレイヤー[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | レンダリングに使用するカラライザー。もしも`null`、デフォルトのカラーライザーが使用されます。 |
-| keepOpen | Boolean | `true`ラスタ レイヤを開いたままにします。[`Map`](../)オブジェクトは破棄されます; `false`レイヤーを破棄します. |
+| layer | RasterLayer | `[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/)` によって表現されるベクターレイヤーです。 |
+| colorizer | RasterColorizer | レンダリングに使用するカラライザーです。`null` の場合、デフォルトのカラライザーが使用されます。 |
+| keepOpen | Boolean | `true` は [`Map`](../) オブジェクトが破棄された後もラスターレイヤーを開いたままにします；`false` はレイヤーを破棄します。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | レイヤーは`null`. |
+| ArgumentNullException | レイヤーは `null` です。 |
 
 ### 関連項目
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.CompoundCurve
-second_title: Aspose.GIS for .NET API リファレンス
-description: CompoundCurve コンストラクタ. の新しいインスタンスを初期化しますCompoundCurveclass.
+title: "CompoundCurve.CompoundCurve"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CompoundCurve コンストラクタ。CompoundCurve クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-の新しいインスタンスを初期化します[`CompoundCurve`](../)class.
+[`CompoundCurve`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CompoundCurve()
@@ -17,62 +17,62 @@ public CompoundCurve()
 ### 関連項目
 
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-の新しいインスタンスを初期化します[`CompoundCurve`](../)class.
+[`CompoundCurve`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| curves | IEnumerable`1 | 曲線のコレクション。 |
+| 曲線 | IEnumerable`1 | 曲線のコレクションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数またはその要素のいずれかが`null`. |
-| ArgumentException | 相互に等しくない null でない空間参照系が少なくとも 2 つあります。 |
+| ArgumentNullException | 引数またはその要素のいずれかが `null` です。 |
+| ArgumentException | 等しくない、null でない空間参照系が少なくとも2つ存在します。 |
 
 ### 関連項目
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-の新しいインスタンスを初期化します[`CompoundCurve`](../)class.
+[`CompoundCurve`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | ICompoundCurve | データをコピーするもう 1 つの行。 |
+| 他 | ICompoundCurve | データをコピーする元となる他のラインです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

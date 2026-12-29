@@ -1,14 +1,14 @@
 ---
-title: Class DatabaseDriver
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.DatabaseDriver クラス. 特定のデータベース ベースのフォーマット用のドライバー
+title: "DatabaseDriver クラス"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.DatabaseDriver クラス。特定のデータベースベース形式用のドライバーです"
 type: docs
-weight: 60
+weight: 1410
 url: /ja/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
 
-特定のデータベース ベースのフォーマット用のドライバー。
+特定のデータベースベース形式用のドライバーです。
 
 ```csharp
 public abstract class DatabaseDriver : Driver
@@ -23,7 +23,7 @@ public abstract class DatabaseDriver : Driver
 ### 関連項目
 
 * class [Driver](../driver/)
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

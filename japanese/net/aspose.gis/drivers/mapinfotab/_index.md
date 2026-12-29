@@ -1,14 +1,14 @@
 ---
-title: Drivers.MapInfoTab
-second_title: Aspose.GIS for .NET API リファレンス
-description: Drivers 財産. MapInfo タブ形式のドライバー
+title: "Drivers.MapInfoTab"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Drivers プロパティ。MapInfo Tab 形式のドライバー"
 type: docs
-weight: 130
+weight: 170
 url: /ja/net/aspose.gis/drivers/mapinfotab/
 ---
 ## Drivers.MapInfoTab property
 
-MapInfo タブ形式のドライバー。
+MapInfo Tab 形式用のドライバーです。
 
 ```csharp
 public static MapInfoTabDriver MapInfoTab { get; }
@@ -18,7 +18,7 @@ public static MapInfoTabDriver MapInfoTab { get; }
 
 * class [MapInfoTabDriver](../../../aspose.gis.formats.mapinfotab/mapinfotabdriver/)
 * class [Drivers](../)
-* 名前空間 [Aspose.Gis](../../drivers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

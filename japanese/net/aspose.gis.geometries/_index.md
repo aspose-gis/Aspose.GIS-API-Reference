@@ -1,60 +1,60 @@
 ---
-title: Aspose.Gis.Geometries
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometry名前空間にはジオメトリ データを表すクラスが含まれています
+title: "Aspose.Gis.Geometries"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries 名前空間には、ジオメトリ データを表すクラスが含まれています。"
 type: docs
-weight: 220
+weight: 480
 url: /ja/net/aspose.gis.geometries/
 ---
-`Aspose.Gis.Geometry`名前空間には、ジオメトリ データを表すクラスが含まれています。
+`Aspose.Gis.Geometries` 名前空間には、ジオメトリ データを表すクラスが含まれています。
 
 ## クラス
 
 | クラス | 説明 |
 | --- | --- |
-| [CircularString](./circularstring/) | ポイント間の円形補間を使用する複数頂点の曲線。 |
-| [CompoundCurve](./compoundcurve/) | 隣接する曲線が終点で結合されるように、連続する曲線のシーケンスを表す曲線。 |
-| [Curve](./curve/) | A[`Curve`](../aspose.gis.geometries/curve/)ポイントのシーケンスです. |
-| [CurvePolygon](./curvepolygon/) | 1 つの外部境界と 0 個以上の内部境界で定義される平面サーフェス。 |
-| [Geometry](./geometry/) | ジオメトリ階層の抽象ルート クラス。 |
-| [GeometryCollection](./geometrycollection/) | A[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/)です[`Geometry`](../aspose.gis.geometries/geometry/)これは、1 つ以上のジオメトリのコレクションです。 |
-| [LinearRing](./linearring/) | A[`LinearRing`](../aspose.gis.geometries/linearring/)です[`LineString`](../aspose.gis.geometries/linestring/)それは閉じていてシンプルです. |
-| [LineString](./linestring/) | マルチ頂点ライン. |
-| [MultiCurve](./multicurve/) | A[`MultiCurve`](../aspose.gis.geometries/multicurve/)は一次元です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) の要素は[`Curve`](../aspose.gis.geometries/curve/)s. |
-| [MultiLineString](./multilinestring/) | A[`MultiLineString`](../aspose.gis.geometries/multilinestring/)は一次元です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) の要素は[`LineString`](../aspose.gis.geometries/linestring/)s. |
-| [MultiPoint](./multipoint/) | A[`MultiPoint`](../aspose.gis.geometries/multipoint/)は一次元です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) の要素は[`Point`](../aspose.gis.geometries/point/)s. |
-| [MultiPolygon](./multipolygon/) | A[`MultiPolygon`](../aspose.gis.geometries/multipolygon/)は 1 次元の です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/)その要素は[`Polygon`](../aspose.gis.geometries/polygon/)s. |
-| [MultiSurface](./multisurface/) | A[`MultiSurface`](../aspose.gis.geometries/multisurface/)は一次元です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/)その要素は[`ISurface`](../aspose.gis.geometries/isurface/)s. |
-| [Point](./point/) | A[`Point`](../aspose.gis.geometries/point/)座標空間の単一の位置を表します. |
-| [Polygon](./polygon/) | A[`Polygon`](../aspose.gis.geometries/polygon/)平面サーフェス は、1 つの外部境界と 0 つ以上の内部境界によって定義されます. |
-| [Surface](./surface/) | A[`Surface`](../aspose.gis.geometries/surface/) 2 次元のジオメトリ オブジェクトです。 |
-## インターフェース
+| [CircularString](./circularstring/) | 点間に円形補間を持つ複数頂点の曲線です。 |
+| [CompoundCurve](./compoundcurve/) | 隣接する曲線が端点で接続された、連続する曲線のシーケンスを表す曲線です。 |
+| [Curve](./curve/) | [`Curve`](../aspose.gis.geometries/curve/) は点のシーケンスです。 |
+| [CurvePolygon](./curvepolygon/) | 1 つの外部境界と 0 個以上の内部境界で定義された平面サーフェスです。 |
+| [Geometry](./geometry/) | ジオメトリ階層の抽象的なルートクラスです。 |
+| [GeometryCollection](./geometrycollection/) | [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) は、1 つ以上のジオメトリのコレクションである [`Geometry`](../aspose.gis.geometries/geometry/) です。 |
+| [LinearRing](./linearring/) | [`LinearRing`](../aspose.gis.geometries/linearring/) は、閉じていてシンプルな [`LineString`](../aspose.gis.geometries/linestring/) です。 |
+| [LineString](./linestring/) | 複数頂点のラインです。 |
+| [MultiCurve](./multicurve/) | [`MultiCurve`](../aspose.gis.geometries/multicurve/) は、要素が [`Curve`](../aspose.gis.geometries/curve/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [MultiLineString](./multilinestring/) | [`MultiLineString`](../aspose.gis.geometries/multilinestring/) は、要素が [`LineString`](../aspose.gis.geometries/linestring/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [MultiPoint](./multipoint/) | [`MultiPoint`](../aspose.gis.geometries/multipoint/) は、要素が [`Point`](../aspose.gis.geometries/point/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [MultiPolygon](./multipolygon/) | [`MultiPolygon`](../aspose.gis.geometries/multipolygon/) は、要素が [`Polygon`](../aspose.gis.geometries/polygon/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [MultiSurface](./multisurface/) | [`MultiSurface`](../aspose.gis.geometries/multisurface/) は、要素が [`ISurface`](../aspose.gis.geometries/isurface/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [Point](./point/) | [`Point`](../aspose.gis.geometries/point/) は座標空間内の単一の位置を表します。 |
+| [Polygon](./polygon/) | [`Polygon`](../aspose.gis.geometries/polygon/) は、1 つの外部境界と 0 個以上の内部境界で定義された平面サーフェスです。 |
+| [Surface](./surface/) | [`Surface`](../aspose.gis.geometries/surface/) は二次元の幾何学的オブジェクトです。 |
+## インターフェイス
 
-| インターフェース | 説明 |
+| インターフェイス | 説明 |
 | --- | --- |
-| [ICircularString](./icircularstring/) | ポイント間の円形補間を使用する複数頂点の曲線。 |
-| [ICompoundCurve](./icompoundcurve/) | 隣接する曲線が終点で結合されるように、連続する曲線のシーケンスを表す曲線。 |
-| [ICurve](./icurve/) | A[`ICurve`](../aspose.gis.geometries/icurve/)ポイントのシーケンスです. |
-| [ICurvePolygon](./icurvepolygon/) | 1 つの外部境界と 0 個以上の内部境界で定義される平面サーフェス。 |
-| [IGeometry](./igeometry/) | ジオメトリのインターフェイス ルート クラス hierarchy |
-| [IGeometryCollection](./igeometrycollection/) | A[`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/)です[`IGeometry`](../aspose.gis.geometries/igeometry/)これは、1 つ以上のジオメトリのコレクションです。 |
-| [ILinearRing](./ilinearring/) | マルチ頂点リング. |
-| [ILineString](./ilinestring/) | ポイント間の線形補間による複数頂点の曲線。 |
-| [IMultiCurve](./imulticurve/) | A[`MultiCurve`](../aspose.gis.geometries/multicurve/)は一次元です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) の要素は[`Curve`](../aspose.gis.geometries/curve/)s. |
-| [IMultiLineString](./imultilinestring/) | A[`MultiLineString`](../aspose.gis.geometries/multilinestring/)は一次元です[`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) の要素は[`LineString`](../aspose.gis.geometries/linestring/)s. |
-| [IMultiPoint](./imultipoint/) | A[`IMultiPoint`](../aspose.gis.geometries/imultipoint/)は一次元です[`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) の要素は[`IPoint`](../aspose.gis.geometries/ipoint/)s. |
-| [IMultiPolygon](./imultipolygon/) | A[`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/)は 1 次元の です[`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/)その要素は[`IPolygon`](../aspose.gis.geometries/ipolygon/)s. |
-| [IMultiSurface](./imultisurface/) | A[`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/)は一次元です[`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/)その要素は[`ISurface`](../aspose.gis.geometries/isurface/)s. |
-| [IPoint](./ipoint/) | 座標空間内の単一の位置. |
-| [IPolygon](./ipolygon/) | A[`ICurvePolygon`](../aspose.gis.geometries/icurvepolygon/)その境界は線形リングによって定義されます. |
-| [ISurface](./isurface/) | A[`ISurface`](../aspose.gis.geometries/isurface/) 2 次元のジオメトリ オブジェクトです。 |
-## 列挙
+| [ICircularString](./icircularstring/) | 点間に円形補間を持つ複数頂点の曲線です。 |
+| [ICompoundCurve](./icompoundcurve/) | 隣接する曲線が端点で接続された、連続する曲線のシーケンスを表す曲線です。 |
+| [ICurve](./icurve/) | ICurve タイプのインターフェイス [`ICurve`](../aspose.gis.geometries/icurve/) は点のシーケンスです。 |
+| [ICurvePolygon](./icurvepolygon/) | 1 つの外部境界と 0 個以上の内部境界で定義された平面サーフェスです。 |
+| [IGeometry](./igeometry/) | ジオメトリ階層のインターフェイスルートクラスです。 |
+| [IGeometryCollection](./igeometrycollection/) | [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) は、1 つ以上のジオメトリのコレクションである [`IGeometry`](../aspose.gis.geometries/igeometry/) です。 |
+| [ILinearRing](./ilinearring/) | 複数頂点のリングです。 |
+| [ILineString](./ilinestring/) | 点間を線形補間する複数頂点の曲線です。 |
+| [IMultiCurve](./imulticurve/) | [`MultiCurve`](../aspose.gis.geometries/multicurve/) は、要素が [`Curve`](../aspose.gis.geometries/curve/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [IMultiLineString](./imultilinestring/) | [`MultiLineString`](../aspose.gis.geometries/multilinestring/) は、要素が [`LineString`](../aspose.gis.geometries/linestring/) である一次元 [`GeometryCollection`](../aspose.gis.geometries/geometrycollection/) です。 |
+| [IMultiPoint](./imultipoint/) | [`IMultiPoint`](../aspose.gis.geometries/imultipoint/) は、要素が [`IPoint`](../aspose.gis.geometries/ipoint/) である一次元の [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) です。 |
+| [IMultiPolygon](./imultipolygon/) | [`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/) は、要素が [`IPolygon`](../aspose.gis.geometries/ipolygon/) である一次元の [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) です。 |
+| [IMultiSurface](./imultisurface/) | [`IMultiPolygon`](../aspose.gis.geometries/imultipolygon/) は、要素が [`ISurface`](../aspose.gis.geometries/isurface/) である一次元の [`IGeometryCollection`](../aspose.gis.geometries/igeometrycollection/) です。 |
+| [IPoint](./ipoint/) | 座標空間内の単一の位置です。 |
+| [IPolygon](./ipolygon/) | [`IPolygon`](../aspose.gis.geometries/ipolygon/) は、境界が線形リングで定義されたものです。 |
+| [ISurface](./isurface/) | [`ISurface`](../aspose.gis.geometries/isurface/) は、2 次元の幾何オブジェクトです。 |
+## 列挙体
 
-| 列挙 | 説明 |
+| 列挙体 | 説明 |
 | --- | --- |
-| [GeometryDimension](./geometrydimension/) | a のトポロジー次元[`Geometry`](../aspose.gis.geometries/geometry/) . |
-| [GeometryType](./geometrytype/) | レイヤー内のジオメトリのタイプ. |
-| [WkbVariant](./wkbvariant/) | Well-Known Binary の亜種 |
-| [WktVariant](./wktvariant/) | Well-Known Text のバリアント |
+| [GeometryDimension](./geometrydimension/) | [`Geometry`](../aspose.gis.geometries/geometry/) の位相次元です。 |
+| [GeometryType](./geometrytype/) | レイヤー内のジオメトリのタイプです。 |
+| [WkbVariant](./wkbvariant/) | Well-Known Binary のバリアントです。 |
+| [WktVariant](./wktvariant/) | Well-Known Text のバリアントです。 |
 
 

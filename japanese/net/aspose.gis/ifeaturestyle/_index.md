@@ -1,14 +1,14 @@
 ---
-title: Interface IFeatureStyle
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.IFeatureStyle インターフェース. フィーチャ スタイル階層のインターフェイス ルート クラス
+title: "インターフェイス IFeatureStyle"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.IFeatureStyle インターフェイス。機能スタイル階層のインターフェイス ルート クラスです。"
 type: docs
-weight: 1260
+weight: 3040
 url: /ja/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-フィーチャ スタイル階層のインターフェイス ルート クラス。
+フィーチャスタイル階層のインターフェイスルートクラス。
 
 ```csharp
 public interface IFeatureStyle
@@ -16,7 +16,7 @@ public interface IFeatureStyle
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

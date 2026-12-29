@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: CurvePolygon 方法. このインスタンスを複製します
+title: "CurvePolygon.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CurvePolygon メソッド。このインスタンスをクローンします"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.geometries/curvepolygon/clone/
 ---
 ## CurvePolygon.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [CurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

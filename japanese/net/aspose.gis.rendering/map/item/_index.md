@@ -1,7 +1,7 @@
 ---
-title: Map.Item
-second_title: Aspose.GIS for .NET API リファレンス
-description: Map 財産. 指定されたインデックスのレイヤーを取得します
+title: "Map.Item"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Map プロパティ。指定されたインデックスのレイヤーを取得します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.rendering/map/item/
@@ -14,17 +14,17 @@ url: /ja/net/aspose.gis.rendering/map/item/
 public MapLayer this[int index] { get; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | 取得するレイヤーのインデックス。 |
+| インデックス | 取得するレイヤーのインデックスです。 |
 
 ### 戻り値
 
-指定されたインデックスのレイヤー。
+指定されたインデックスのレイヤーです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
 
@@ -32,7 +32,7 @@ public MapLayer this[int index] { get; }
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

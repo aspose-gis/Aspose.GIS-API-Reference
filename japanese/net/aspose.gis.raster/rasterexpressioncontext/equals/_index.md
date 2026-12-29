@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterExpressionContext 方法. 現在のオブジェクトが同じ型の別のオブジェクトと等しいかどうかを示します
+title: "RasterExpressionContext.Equals"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterExpressionContext メソッド。現在のオブジェクトが同じ型の別のオブジェクトと等しいかどうかを示します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -14,19 +14,19 @@ url: /ja/net/aspose.gis.raster/rasterexpressioncontext/equals/
 public bool Equals(RasterExpressionContext other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | RasterExpressionContext | このオブジェクトと比較するオブジェクト。 |
+| 他 | RasterExpressionContext | このオブジェクトと比較するためのオブジェクト。 |
 
 ### 戻り値
 
-現在のオブジェクトが*other*パラメータ;それ以外の場合は false。
+現在のオブジェクトが *other* パラメータと等しい場合は true、そうでなければ false。
 
 ### 関連項目
 
 * struct [RasterExpressionContext](../)
-* 名前空間 [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ public bool Equals(RasterExpressionContext other)
 public override bool Equals(object obj)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| obj | Object | 現在のインスタンスと比較するオブジェクト。 |
+| obj | Object | 現在のインスタンスと比較するオブジェクトです。 |
 
 ### 戻り値
 
-真の場合*obj*このインスタンスは同じ型で、同じ値を表します。それ以外の場合は false。
+*obj* とこのインスタンスが同じ型で同じ値を表す場合は true、そうでなければ false。
 
 ### 関連項目
 
 * struct [RasterExpressionContext](../)
-* 名前空間 [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

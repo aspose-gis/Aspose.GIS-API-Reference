@@ -1,54 +1,54 @@
 ---
-title: CsvDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: CsvDriver 方法. 読み取り用にレイヤーを開きます
+title: "CsvDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CsvDriver メソッド。レイヤーを読み取り用に開きます。"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis.formats.csv/csvdriver/openlayer/
 ---
 ## OpenLayer(string, CsvOptions) {#openlayer_5}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(string path, CsvOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | CsvOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | CsvOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -56,27 +56,27 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [CsvDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, CsvOptions) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, CsvOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | CsvOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | CsvOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -84,7 +84,7 @@ public VectorLayer OpenLayer(AbstractPath path, CsvOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* 名前空間 [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

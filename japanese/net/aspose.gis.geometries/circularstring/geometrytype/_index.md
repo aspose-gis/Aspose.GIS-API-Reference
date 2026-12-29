@@ -1,7 +1,7 @@
 ---
-title: CircularString.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: CircularString 財産. ジオメトリのタイプを取得します
+title: "CircularString.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CircularString プロパティ。ジオメトリのタイプを取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.geometries/circularstring/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/circularstring/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * class [CircularString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../circularstring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

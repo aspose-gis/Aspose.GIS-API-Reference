@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: VerticalSpatialReferenceSystem 財産. この SRS で使用されるユニット
+title: "VerticalSpatialReferenceSystem.VerticalUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VerticalSpatialReferenceSystem プロパティ。この SRS で使用される単位。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticalunit/
 ---
 ## VerticalSpatialReferenceSystem.VerticalUnit property
 
-この SRS で使用されるユニット。
+この SRS で使用される単位。
 
 ```csharp
 public Unit VerticalUnit { get; }
@@ -18,7 +18,7 @@ public Unit VerticalUnit { get; }
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Map.Extent
-second_title: Aspose.GIS for .NET API リファレンス
-description: Map 財産. レンダリングするマップの境界を指定します に設定されている場合nullレンダリング中に範囲が計算されすべてのレイヤーのすべてのジオメトリが含まれます.
+title: "Map.Extent"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Map プロパティ。マップをレンダリングするための境界を指定します。null に設定した場合、レンダリング中にすべてのレイヤーのすべてのジオメトリを含むように範囲が計算されます。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering/map/extent/
 ---
 ## Map.Extent property
 
-レンダリングするマップの境界を指定します。 に設定されている場合`null`、レンダリング中に範囲が計算され、すべてのレイヤーのすべてのジオメトリが含まれます.
+描画するマップの境界を指定します。`null` に設定した場合、レンダリング中に全レイヤーのすべてのジオメトリを含むように範囲が計算されます。
 
 ```csharp
 public Extent Extent { get; set; }
@@ -16,19 +16,19 @@ public Extent Extent { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/)は`false`.[`Width`](../../../aspose.gis/extent/width/)ゼロ以下です。[`Height`](../../../aspose.gis/extent/height/)ゼロ以下です。[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/)は`null`. |
+| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) は `false` です。[`Width`](../../../aspose.gis/extent/width/) は 0 以下です。[`Height`](../../../aspose.gis/extent/height/) は 0 以下です。[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) は `null` です。 |
 
-### 備考
+## 備考
 
-範囲の空間参照系がマップの空間参照系と等しくない場合、範囲はレンダリング中に ターゲット空間参照系に変換されます.
+範囲の空間参照系がマップの空間参照系と等しくない場合、レンダリング中に範囲は対象の空間参照系に変換されます。
 
 ### 関連項目
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

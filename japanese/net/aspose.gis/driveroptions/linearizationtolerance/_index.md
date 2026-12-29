@@ -1,31 +1,31 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Aspose.GIS for .NET API リファレンス
-description: DriverOptions 財産. 曲線ジオメトリを線形化するために使用する許容差.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "DriverOptions プロパティ。曲線ジオメトリを直線化するために使用する許容値"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/driveroptions/linearizationtolerance/
 ---
 ## DriverOptions.LinearizationTolerance property
 
-曲線ジオメトリを線形化するために使用する許容差.
+曲線ジオメトリを直線化するために使用する許容値。
 
 ```csharp
 public double LinearizationTolerance { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-渡す許容値[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/)ジオメトリを追加する前.
+ジオメトリを追加する前に [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) に渡す許容値です。
 
-### 備考
+## 備考
 
-これは作成オプションです - 開くことには影響しません. ドライバーが非線形ジオメトリをサポートしていない場合、それらは自動的に線形化されます.[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/)線形化のために が使用されるメソッド.
+これは作成オプションです - 開くことには影響しません。ドライバーが非線形ジオメトリをサポートしていない場合、自動的に線形化されます。このプロパティは、線形化に使用される[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/)メソッドへの引数を指定します。
 
 ### 関連項目
 
 * class [DriverOptions](../)
-* 名前空間 [Aspose.Gis](../../driveroptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

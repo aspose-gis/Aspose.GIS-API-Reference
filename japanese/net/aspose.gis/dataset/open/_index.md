@@ -1,7 +1,7 @@
 ---
-title: Dataset.Open
-second_title: Aspose.GIS for .NET API リファレンス
-description: Dataset 方法. データセットを開きます
+title: "Dataset.Open"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Dataset メソッド。 データセットを開きます"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/dataset/open/
@@ -14,29 +14,29 @@ url: /ja/net/aspose.gis/dataset/open/
 public static Dataset Open(string path, FileDriver driver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | データセットへのパス。 |
-| driver | FileDriver | 使用するドライバー。 |
+| パス | String | データセットへのパスです。 |
+| ドライバー | FileDriver | 使用するドライバー。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../).
+[`Dataset`](../) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの読み取りエラー。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセットの読み取りエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,21 +48,21 @@ public static Dataset Open(string path, FileDriver driver)
 public static Dataset Open(AbstractPath path, FileDriver driver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | データセットへのパス。 |
-| driver | FileDriver | 使用するドライバー。 |
+| パス | AbstractPath | データセットへのパスです。 |
+| ドライバー | FileDriver | 使用するドライバー。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../).
+[`Dataset`](../) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの読み取りエラー。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセットの読み取りエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
@@ -70,8 +70,8 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -83,23 +83,23 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 public static Dataset Open(string path, FileDriver driver, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | データセットへのパス。 |
-| driver | FileDriver | 使用するドライバー。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | String | データセットへのパスです。 |
+| ドライバー | FileDriver | 使用するドライバー。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../).
+[`Dataset`](../) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの読み取りエラー。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセットの読み取りエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
@@ -107,8 +107,8 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -120,23 +120,23 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | データセットへのパス。 |
-| driver | FileDriver | 使用するドライバー。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | データセットへのパスです。 |
+| ドライバー | FileDriver | 使用するドライバー。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../).
+[`Dataset`](../) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの読み取りエラー。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセットの読み取りエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
@@ -145,8 +145,8 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -158,29 +158,29 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| connection | IDbConnection | データベースへの接続を開きました。 |
-| driver | DatabaseDriver | 使用するドライバー。 |
+| 接続 | IDbConnection | データベースへの接続が開かれました。 |
+| ドライバー | DatabaseDriver | 使用するドライバー。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../).
+[`Dataset`](../) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの読み取りエラー。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセットの読み取りエラーです。 |
 | IOException | I/O エラーが発生しました。 |
 
 ### 関連項目
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

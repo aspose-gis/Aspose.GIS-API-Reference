@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.GeographicDatum
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystem 財産. この SRS の地理データを返します
+title: "GeocentricSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystem プロパティ。この SRS の測地データムを返します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/geographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.GeographicDatum property
 
-この SRS の地理データを返します。
+この SRS の測地系基準を返します。
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
@@ -18,7 +18,7 @@ public override GeographicDatum GeographicDatum { get; }
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeocentricSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

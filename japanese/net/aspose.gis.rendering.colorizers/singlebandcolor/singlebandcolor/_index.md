@@ -1,14 +1,14 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: Aspose.GIS for .NET API リファレンス
-description: SingleBandColor コンストラクタ. デフォルトのコンストラクター
+title: "SingleBandColor.SingleBandColor"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SingleBandColor コンストラクタ。SingleBandColor クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-デフォルトのコンストラクター。
+[`SingleBandColor`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SingleBandColor()
@@ -17,7 +17,7 @@ public SingleBandColor()
 ### 関連項目
 
 * class [SingleBandColor](../)
-* 名前空間 [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

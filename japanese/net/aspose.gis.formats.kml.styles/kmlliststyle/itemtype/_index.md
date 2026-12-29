@@ -1,14 +1,14 @@
 ---
-title: KmlListStyle.ItemType
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlListStyle 財産. kmlFolder とその内容をリスト ビューのアイテムとして表示する方法を指定します デフォルト値はCheck .
+title: "KmlListStyle.ItemType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlListStyle プロパティ。kmlFolder とその内容がリストビューの項目としてどのように表示されるかを指定します。デフォルト値は Check です。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.formats.kml.styles/kmlliststyle/itemtype/
 ---
 ## KmlListStyle.ItemType property
 
-kml:Folder とその内容をリスト ビューのアイテムとして表示する方法を指定します。 デフォルト値はCheck .
+kml:Folder とその内容がリストビューの項目としてどのように表示されるかを指定します。デフォルト値は Check です。
 
 ```csharp
 public KmlItemTypes ItemType { get; set; }
@@ -18,7 +18,7 @@ public KmlItemTypes ItemType { get; set; }
 
 * enum [KmlItemTypes](../../kmlitemtypes/)
 * class [KmlListStyle](../)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

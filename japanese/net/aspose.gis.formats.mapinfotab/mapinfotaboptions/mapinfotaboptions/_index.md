@@ -1,7 +1,7 @@
 ---
-title: MapInfoTabOptions.MapInfoTabOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: MapInfoTabOptions コンストラクタ. 新しいインスタンスを作成します
+title: "MapInfoTabOptions.MapInfoTabOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MapInfoTabOptions コンストラクタ。 新しいインスタンスを作成します。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
@@ -17,7 +17,7 @@ public MapInfoTabOptions()
 ### 関連項目
 
 * class [MapInfoTabOptions](../)
-* 名前空間 [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

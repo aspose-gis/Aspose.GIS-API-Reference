@@ -1,27 +1,27 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorLayer 方法. を交換してくださいFeature指定されたインデックスで.
+title: "VectorLayer.ReplaceAt"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorLayer メソッド。指定されたインデックスの Feature を置き換えます"
 type: docs
-weight: 170
+weight: 190
 url: /ja/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-を交換してください[`Feature`](../../feature/)指定されたインデックスで.
+指定されたインデックスの [`Feature`](../../feature/) を置き換えます。
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| index | Int32 | 機能のインデックス。 |
+| インデックス | Int32 | フィーチャのインデックス。 |
 | feature | Feature | 設定する機能。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | レイヤーが編集可能でない場合にスローされます。 |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
@@ -31,7 +31,7 @@ public virtual void ReplaceAt(int index, Feature feature)
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* 名前空間 [Aspose.Gis](../../vectorlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

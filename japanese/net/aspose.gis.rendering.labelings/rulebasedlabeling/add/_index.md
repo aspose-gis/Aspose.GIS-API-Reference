@@ -1,31 +1,31 @@
 ---
-title: RuleBasedLabeling.Add
-second_title: Aspose.GIS for .NET API リファレンス
-description: RuleBasedLabeling 方法. 新規追加LabelingRule .
+title: "RuleBasedLabeling.Add"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RuleBasedLabeling メソッド。 新しい LabelingRule を追加します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.labelings/rulebasedlabeling/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, Labeling) {#add_1}
 
-新規追加[`LabelingRule`](../../labelingrule/) .
+新しい [`LabelingRule`](../../labelingrule/) を追加します。
 
 ```csharp
 public void Add(Func<Feature, bool> filter, Labeling labeling)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| filter | Func`2 | フィーチャにラベリングをいつ適用するかを決定します。 |
-| labeling | Labeling | フィーチャに適用するラベリング*filter*true を返します。 |
+| フィルタ | Func`2 | ラベリングをフィーチャーに適用すべきタイミングを決定します。 |
+| ラベリング | ラベリング | *filter* が true を返すときにフィーチャーに適用するラベリング。 |
 
 ### 関連項目
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,21 +37,21 @@ public void Add(Func<Feature, bool> filter, Labeling labeling)
 public void Add(LabelingRule rule)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| rule | LabelingRule | 追加するルール。 |
+| ルール | LabelingRule | 追加するルール。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

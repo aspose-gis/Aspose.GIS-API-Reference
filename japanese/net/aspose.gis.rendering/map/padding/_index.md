@@ -1,7 +1,7 @@
 ---
-title: Map.Padding
-second_title: Aspose.GIS for .NET API リファレンス
-description: Map 財産. 範囲に追加するパディングを指定します
+title: "Map.Padding"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Map プロパティ。範囲に追加するパディングを指定します。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.rendering/map/padding/
@@ -16,7 +16,7 @@ public Measurement Padding { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | 値は負です。 |
 
@@ -24,7 +24,7 @@ public Measurement Padding { get; set; }
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* 名前空間 [Aspose.Gis.Rendering](../../map/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

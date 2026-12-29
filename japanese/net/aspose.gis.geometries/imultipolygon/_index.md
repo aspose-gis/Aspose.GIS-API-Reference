@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPolygon
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.IMultiPolygon インターフェース. AIMultiPolygonは 1 次元の ですIGeometryCollectionその要素はIPolygons.
+title: "インターフェイス IMultiPolygon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.IMultiPolygon インターフェイス。IMultiPolygon は一次元の IGeometryCollection で、要素は IPolygon です。"
 type: docs
-weight: 1070
+weight: 2850
 url: /ja/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-A`IMultiPolygon`は 1 次元の です[`IGeometryCollection`](../igeometrycollection/)その要素は[`IPolygon`](../ipolygon/)s.
+`IMultiPolygon` は一次元の [`IGeometryCollection`](../igeometrycollection/) で、要素は [`IPolygon`](../ipolygon/) です。
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
@@ -18,12 +18,12 @@ public interface IMultiPolygon : IMultiSurface
 
 | 名前 | 説明 |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | このジオメトリの編集可能なコピーを取得します. |
+| [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | このジオメトリの編集可能なコピーを取得します。 |
 
 ### 関連項目
 
 * interface [IMultiSurface](../imultisurface/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

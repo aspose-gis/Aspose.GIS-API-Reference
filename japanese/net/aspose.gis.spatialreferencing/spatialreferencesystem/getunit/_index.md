@@ -1,22 +1,22 @@
 ---
-title: SpatialReferenceSystem.GetUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. 取得Unit次元の.
+title: "SpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。次元の単位を取得します。"
 type: docs
 weight: 210
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/getunit/
 ---
 ## SpatialReferenceSystem.GetUnit method
 
-取得[`Unit`](../../unit/)次元の.
+次元の [`Unit`](../../unit/) を取得します。
 
 ```csharp
 public abstract Unit GetUnit(int dimension)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| dimension | Int32 | 次元数。 |
+| 次元 | Int32 | 次元の数。 |
 
 ### 戻り値
 
@@ -24,15 +24,15 @@ public abstract Unit GetUnit(int dimension)
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0 未満またはそれ以上[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *次元* は 0 未満または [`DimensionsCount`](../dimensionscount/) 以上です。 |
 
 ### 関連項目
 
 * class [Unit](../../unit/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

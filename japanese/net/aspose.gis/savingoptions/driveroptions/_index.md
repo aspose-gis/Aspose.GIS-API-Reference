@@ -1,14 +1,14 @@
 ---
-title: SavingOptions.DriverOptions
-second_title: Aspose.GIS for .NET API リファレンス
-description: SavingOptions 財産. 出力層のドライバー固有のオプション
+title: "SavingOptions.DriverOptions"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SavingOptions プロパティ。 出力レイヤーのドライバ固有オプションです。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis/savingoptions/driveroptions/
 ---
 ## SavingOptions.DriverOptions property
 
-出力層のドライバー固有のオプション。
+出力レイヤ用のドライバ固有オプションです。
 
 ```csharp
 public DriverOptions DriverOptions { get; set; }
@@ -18,7 +18,7 @@ public DriverOptions DriverOptions { get; set; }
 
 * class [DriverOptions](../../driveroptions/)
 * class [SavingOptions](../)
-* 名前空間 [Aspose.Gis](../../savingoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

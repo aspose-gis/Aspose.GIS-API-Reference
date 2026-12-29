@@ -1,24 +1,24 @@
 ---
-title: Class RasterBand
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Raster.RasterBand クラス. ラスター バンドに関するデータが含まれています
+title: "クラス RasterBand"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Raster.RasterBand クラス。ラスターバンドに関するデータを含みます。"
 type: docs
-weight: 1360
+weight: 3800
 url: /ja/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
 
-ラスター バンドに関するデータが含まれています。
+ラスタ バンドに関するデータを含みます。
 
 ```csharp
 public class RasterBand : IRasterBand
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | のインスタンスを作成します`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | `RasterBand` のインスタンスを作成します。 |
 
 ## プロパティ
 
@@ -35,7 +35,7 @@ public class RasterBand : IRasterBand
 ### 関連項目
 
 * interface [IRasterBand](../irasterband/)
-* 名前空間 [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

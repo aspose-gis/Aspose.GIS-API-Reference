@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.Size
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleMarker 財産. マーカーのサイズを指定します
+title: "SimpleMarker.Size"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleMarker プロパティ。マーカーのサイズを指定します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis.rendering.symbolizers/simplemarker/size/
@@ -16,7 +16,7 @@ public Measurement Size { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | 値がゼロ未満です。 |
 
@@ -24,7 +24,7 @@ public Measurement Size { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

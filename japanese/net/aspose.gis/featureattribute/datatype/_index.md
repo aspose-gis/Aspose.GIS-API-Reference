@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeatureAttribute 財産. 属性のデータ型を取得します
+title: "FeatureAttribute.DataType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeatureAttribute プロパティ。属性のデータ型を取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis/featureattribute/datatype/
@@ -14,13 +14,13 @@ url: /ja/net/aspose.gis/featureattribute/datatype/
 public AttributeDataType DataType { get; set; }
 ```
 
-### プロパティ値
+### Property Value
 
-属性のデータ型。
+属性のデータ型です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | 属性はロックされています。 |
 
@@ -28,7 +28,7 @@ public AttributeDataType DataType { get; set; }
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* 名前空間 [Aspose.Gis](../../featureattribute/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

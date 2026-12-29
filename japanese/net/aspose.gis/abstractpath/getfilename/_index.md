@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. このファイルの名前と拡張子を返しますAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。 この AbstractPath のファイル名と拡張子を返します。"
 type: docs
 weight: 80
 url: /ja/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-このファイルの名前と拡張子を返します[`AbstractPath`](../) .
+この [`AbstractPath`](../) のファイル名と拡張子を返します。
 
 ```csharp
 public string GetFileName()
@@ -16,16 +16,16 @@ public string GetFileName()
 
 ### 戻り値
 
-最後の文字の後に[`Separator`](../separator/)のキャラクター[`Location`](../location/) の最後の文字が[`Separator`](../separator/)空の文字列が返されます。 no がない場合[`Separator`](../separator/)の文字[`Location`](../location/)、[`Location`](../location/)それ自体 が返されます.
+[`Location`](../location/) の最後の [`Separator`](../separator/) 文字の後の文字列です。最後の文字が [`Separator`](../separator/) 文字である場合、空文字列が返されます。[`Location`](../location/) に [`Separator`](../separator/) 文字が存在しない場合、[`Location`](../location/) 自体が返されます。
 
-### 例
+## 例
 
-`抽象パス`と[`Location`](../location/)に等しい`「/ディレクトリ/ファイル.txt」` と[`Separator`](../separator/)に等しい`/'`、このメソッドは戻ります`「ファイル.txt」` .
+`AbstractPath` の [`Location`](../location/) が `\"/directory/file.txt\"` で、[`Separator`](../separator/) が '/' の場合、このメソッドは `\"file.txt\"` を返します。
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

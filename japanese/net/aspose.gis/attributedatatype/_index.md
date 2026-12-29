@@ -1,7 +1,7 @@
 ---
-title: Enum AttributeDataType
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.AttributeDataType 列挙. フィーチャ属性のデータ型
+title: "列挙体 AttributeDataType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.AttributeDataType 列挙体。機能属性のデータ型です。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/attributedatatype/
@@ -16,21 +16,21 @@ public enum AttributeDataType
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | Integer | `0` | 32 ビット整数。 |
 | Long | `1` | 64 ビット整数。 |
-| Guid | `2` | グローバル一意識別子 (GUID). |
-| Boolean | `3` | ブール (真/偽) 値. |
-| Double | `4` | 倍精度実数. |
-| Date | `5` | 日付値. |
-| Time | `6` | 時間値. |
-| DateTime | `7` | 日付と時刻の値. |
-| String | `8` | 文字列値. |
+| Guid | `2` | グローバルに一意な識別子 (GUID) です。 |
+| Boolean | `3` | ブール値 (true/false) です。 |
+| Double | `4` | 倍精度実数です。 |
+| Date | `5` | 日付値です。 |
+| Time | `6` | 時刻値です。 |
+| DateTime | `7` | 日時値です。 |
+| String | `8` | 文字列値です。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

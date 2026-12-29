@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CreateDataset
-second_title: Aspose.GIS for .NET API リファレンス
-description: FileDriver 方法. データセットを作成します
+title: "FileDriver.CreateDataset"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FileDriver メソッド。データセットを作成します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/filedriver/createdataset/
@@ -14,30 +14,30 @@ url: /ja/net/aspose.gis/filedriver/createdataset/
 public Dataset CreateDataset(string path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | データセットへのパス。 |
+| パス | String | データセットへのパスです。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの作成中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセット作成時のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
-| InvalidOperationException | データセットは既に存在します。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
+| InvalidOperationException | データセットはすでに存在します。 |
 
 ### 関連項目
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,31 +49,31 @@ public Dataset CreateDataset(string path)
 public Dataset CreateDataset(AbstractPath path)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | データセットへのパス。 |
+| パス | AbstractPath | データセットへのパスです。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの作成中にエラーが発生しました。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセット作成時のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
-| InvalidOperationException | データセットは既に存在します。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
+| InvalidOperationException | データセットはすでに存在します。 |
 
 ### 関連項目
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,33 +85,33 @@ public Dataset CreateDataset(AbstractPath path)
 public Dataset CreateDataset(string path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | データセットへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | String | データセットへのパスです。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの作成中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセット作成時のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
-| InvalidOperationException | データセットは既に存在します。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
+| InvalidOperationException | データセットはすでに存在します。 |
 
 ### 関連項目
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -123,25 +123,25 @@ public Dataset CreateDataset(string path, DriverOptions options)
 public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | データセットへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | データセットへのパスです。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`Dataset`](../../dataset/).
+[`Dataset`](../../dataset/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | オプション オブジェクトは、このドライバーに対して正しくない型を持っています。 |
-| ArgumentNullException | パスは`null`. |
-| [GisException](../../gisexception/) | データセットの作成中にエラーが発生しました。 |
+| ArgumentException | Options object の型がこのドライバーに対して正しくありません。 |
+| ArgumentNullException | パスは `null` です。 |
+| [GisException](../../gisexception/) | データセット作成時のエラーです。 |
 | IOException | I/O エラーが発生しました。 |
-| NotSupportedException | ドライバーはデータセットを開くことができません (参照[`CanOpenDatasets`](../canopendatasets/)）。 |
-| InvalidOperationException | データセットは既に存在します。 |
+| NotSupportedException | ドライバーはデータセットを開くことができません（[`CanOpenDatasets`](../canopendatasets/) を参照）。 |
+| InvalidOperationException | データセットはすでに存在します。 |
 
 ### 関連項目
 
@@ -149,7 +149,7 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* 名前空間 [Aspose.Gis](../../filedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

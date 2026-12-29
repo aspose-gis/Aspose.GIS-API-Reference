@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.ToLinearGeometry
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 方法. デフォルトを使用してこのジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します許容範囲 .
+title: "GeometryCollection.ToLinearGeometry"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection メソッド。デフォルトの許容誤差を使用して、このジオメトリの近似または同等の非曲線バージョンを取得します"
 type: docs
 weight: 220
 url: /ja/net/aspose.gis.geometries/geometrycollection/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-デフォルトを使用して、このジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します`許容範囲` .
+デフォルトの `tolerance` を使用して、このジオメトリの近似または等価な非曲線バージョンを取得します。
 
 ```csharp
 public IGeometryCollection ToLinearGeometry()
@@ -16,51 +16,51 @@ public IGeometryCollection ToLinearGeometry()
 
 ### 戻り値
 
-曲線ジオメトリを持たないジオメトリ。これは[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) with デフォルト`許容範囲`.デフォルト`許容範囲` の値は次のものに依存します[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)このジオメトリの : 予測される SRS の許容範囲は 0.001 メートル (SRS 単位)地理的な SRS の許容範囲は`1e-5`度 (SRS 単位)不明な SRS の許容範囲は`1e-5` 適用される変換の詳細については、次を参照してください。[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/)仕様.
+曲線ジオメトリを持たないジオメトリ。このジオメトリは、デフォルトの `tolerance` を使用した [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) と同等です。デフォルト `tolerance` の値は、このジオメトリの [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) に依存します： 投影 SRS の場合、許容誤差は 0.001 メートル（SRS の単位）です。 地理的 SRS の場合、許容誤差は `1e-5` 度（SRS の単位）です。 不明な SRS の場合、許容誤差は `1e-5` です。 どの変換が適用されるかの詳細については、[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) の仕様を参照してください。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | このジオメトリは無効であり、操作を完了できません. |
+| InvalidOperationException | このジオメトリは無効であるため、操作を完了できません。 |
 
 ### 関連項目
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-指定された値を使用して、このジオメトリの近似バージョンまたは同等の非曲線バージョンを取得します`許容範囲` .
+指定された `tolerance` を使用して、このジオメトリの近似または等価な非曲線バージョンを取得します。
 
 ```csharp
 public IGeometryCollection ToLinearGeometry(double tolerance)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| tolerance | Double | `許容範囲`使用する。結果は以下であることが保証されます`許容範囲` 曲線ジオメトリから離れています。 |
+| 許容誤差 | Double | 使用する `tolerance`。結果は曲線ジオメトリから `tolerance` 未満の距離になることが保証されます。 |
 
 ### 戻り値
 
-曲線ジオメトリを持たないジオメトリ。次の変換が適用されます: CircularString は linearized (に変換されます)LineString指定された*tolerance*)CompoundCurveに結合されます`LineString`sCurvePolygonに変換されますPolygonsMultiCurveに変換されますMultiCurvesMultiSurfaceに変換されますMultiPolygons その結果、[`HasCurveGeometry`](../../igeometry/hascurvegeometry/)出力ジオメトリの`false` .
+曲線ジオメトリを持たないジオメトリ。以下の変換が適用されます：CircularStrings は線形化され（指定された *tolerance* で LineString に変換）、CompoundCurves は `LineString` に結合され、CurvePolygons は Polygon に変換され、MultiCurves は MultiCurves に変換され、MultiSurfaces は MultiPolygons に変換されます。その結果、出力ジオメトリの [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) は `false` です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | `許容範囲`以下です`0` . |
-| InvalidOperationException | このジオメトリは無効であり、操作を完了できません. |
+| ArgumentOutOfRangeException | `tolerance` が `0` 以下です。 |
+| InvalidOperationException | このジオメトリは無効であるため、操作を完了できません。 |
 
 ### 関連項目
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

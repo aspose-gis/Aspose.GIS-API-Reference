@@ -1,14 +1,14 @@
 ---
-title: VectorMapLayer.Labeling
-second_title: Aspose.GIS for .NET API リファレンス
-description: VectorMapLayer 財産. マップ レイヤーのワープ オプションを指定します
+title: "VectorMapLayer.Labeling"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "VectorMapLayer プロパティ。マップレイヤーのワープオプションを指定します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.rendering/vectormaplayer/labeling/
 ---
 ## VectorMapLayer.Labeling property
 
-マップ レイヤーのワープ オプションを指定します。
+マップレイヤーのワープオプションを指定します。
 
 ```csharp
 public Labeling Labeling { get; set; }
@@ -18,7 +18,7 @@ public Labeling Labeling { get; set; }
 
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [VectorMapLayer](../)
-* 名前空間 [Aspose.Gis.Rendering](../../vectormaplayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

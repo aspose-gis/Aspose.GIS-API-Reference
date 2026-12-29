@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.GetInteriorRing
-second_title: Aspose.GIS for .NET API リファレンス
-description: ICurvePolygon 方法. インデックスで内部リングを取得します
+title: "ICurvePolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ICurvePolygon メソッド。インデックスで内部リングを取得します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
@@ -14,19 +14,19 @@ url: /ja/net/aspose.gis.geometries/icurvepolygon/getinteriorring/
 public ICurve GetInteriorRing(int index)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| index | Int32 | インデックス。 |
+| インデックス | Int32 | インデックスです。 |
 
 ### 戻り値
 
-インナーリングです。
+内部リングの値
 
 ### 関連項目
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../icurvepolygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

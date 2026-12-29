@@ -1,14 +1,14 @@
 ---
-title: WebTile.GetExtent
-second_title: Aspose.GIS for .NET API リファレンス
-description: WebTile 方法. このレイヤーの空間範囲を表します
+title: "WebTile.GetExtent"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "WebTile メソッド。 このレイヤーの空間的範囲を提示します"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.raster.web/webtile/getextent/
 ---
 ## WebTile.GetExtent method
 
-このレイヤーの空間範囲を表します。
+このレイヤの空間範囲を提示します。
 
 ```csharp
 public abstract Extent GetExtent()
@@ -22,7 +22,7 @@ public abstract Extent GetExtent()
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WebTile](../)
-* 名前空間 [Aspose.Gis.Raster.Web](../../webtile/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

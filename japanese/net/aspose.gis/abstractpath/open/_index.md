@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. これを開く抽象パスファイルとして.
+title: "AbstractPath.Open"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。この AbstractPath をファイルとして開きます。"
 type: docs
 weight: 120
 url: /ja/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-これを開く`抽象パス`ファイルとして.
+この `AbstractPath` をファイルとして開きます。
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| access | FileAccess | に対して実行できる操作のサブセットを指定します。Stream. |
+| アクセス | FileAccess | Stream で実行できる操作のサブセットを指定します。 |
 
 ### 戻り値
 
-あStream指定で開いたFileAccess.
+指定された FileAccess で開かれた Stream。
 
-### 備考
+## 備考
 
-の場合*access*旗を持っているWrite設定されていて、ファイルが存在しない場合、 継承者が作成する必要があります。 アン`抽象パス`によって複数回開くことができます`Aspose.GIS`.これは、file を複数のストリームで個別に読み取るために必要です。結果をキャッシュするのではなく、新しいものを返す必要がありますStreamtime このメソッドが呼び出されるたびに.
+*access* に Write フラグが設定されていて、ファイルが存在しない場合、継承クラスはそれを作成しなければなりません。`AbstractPath` は `Aspose.GIS` によって複数回開くことができます。これは複数のストリームでファイルを独立して読み取るために必要です。結果をキャッシュせず、メソッドが呼び出されるたびに新しい Stream を返すべきです。
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

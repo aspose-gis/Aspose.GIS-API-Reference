@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiPoint 財産. ジオメトリのタイプを取得します
+title: "MultiPoint.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiPoint プロパティ。ジオメトリのタイプを取得します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geometries/multipoint/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/multipoint/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPoint](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multipoint/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

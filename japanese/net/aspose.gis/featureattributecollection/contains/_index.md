@@ -1,37 +1,37 @@
 ---
-title: FeatureAttributeCollection.Contains
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeatureAttributeCollection 方法. 属性コレクションに指定された名前の属性が含まれているかどうかを判別します.
+title: "FeatureAttributeCollection.Contains"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeatureAttributeCollection メソッド。属性コレクションが指定された名前の属性を含むかどうかを判断します"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/featureattributecollection/contains/
 ---
 ## FeatureAttributeCollection.Contains method
 
-属性コレクションに、指定された名前の属性が含まれているかどうかを判別します.
+属性コレクションに指定された名前の属性が含まれているかどうかを判断します。
 
 ```csharp
 public bool Contains(string name)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | 属性の名前。 |
+| 名前 | String | 属性の名前。 |
 
 ### 戻り値
 
-`true`属性コレクションに、指定された名前の属性が含まれている場合。さもないと、`false` .
+属性コレクションが指定された名前の属性を含む場合は`true`、それ以外は`false`です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [FeatureAttributeCollection](../)
-* 名前空間 [Aspose.Gis](../../featureattributecollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

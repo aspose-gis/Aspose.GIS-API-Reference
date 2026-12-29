@@ -1,32 +1,32 @@
 ---
-title: GeometryOperations.OrderGeometryCollection
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryOperations 方法. ジオメトリ コレクションをタイプ別に 4 つのコレクション ポイントラインポリゴンその他のタイプ に並べ替えます
+title: "GeometryOperations.OrderGeometryCollection"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryOperations メソッド。ジオメトリコレクションをタイプ別に並べ替えて、ポイント、ライン、ポリゴン、その他の4つのコレクションに分割"
 type: docs
-weight: 40
+weight: 80
 url: /ja/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-ジオメトリ コレクションをタイプ別に 4 つのコレクション (ポイント、ライン、ポリゴン、その他のタイプ) に並べ替えます
+ジオメトリコレクションをタイプ別に並べ替えて、4つのコレクション（ポイント、ライン、ポリゴン、その他のタイプ）に分割する
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| geometry | IGeometry | 注文のためのジオメトリ コレクション |
+| ジオメトリ | IGeometry | 順序付け用ジオメトリコレクション |
 
 ### 戻り値
 
-コレクションには、4 つのコレクション (ポイント、ライン、ポリゴン、およびその他のタイプ) が含まれています。
+このコレクションには4つのコレクション（ポイント、ライン、ポリゴン、その他のタイプ）が含まれています
 
 ### 関連項目
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../geometryoperations/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

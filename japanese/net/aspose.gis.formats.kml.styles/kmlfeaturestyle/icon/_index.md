@@ -1,14 +1,14 @@
 ---
-title: KmlFeatureStyle.Icon
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlFeatureStyle 財産. ポイントの目印のアイコンの描画方法を指定します 使用nullスタイルが見つからないことを示します デフォルト値はnull.
+title: "KmlFeatureStyle.Icon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlFeatureStyle プロパティ。ポイント プレースマークのアイコンの描画方法を指定します。null を使用してスタイルが欠如していることを示します。デフォルト値は null です。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/
 ---
 ## KmlFeatureStyle.Icon property
 
-ポイントの目印のアイコンの描画方法を指定します。 使用`null`スタイルが見つからないことを示します。 デフォルト値は`null`.
+ポイントプレースマークのアイコンの描画方法を指定します。スタイルが欠如していることを示すには `null` を使用します。デフォルト値は `null` です。
 
 ```csharp
 public KmlIconStyle Icon { get; set; }
@@ -18,7 +18,7 @@ public KmlIconStyle Icon { get; set; }
 
 * class [KmlIconStyle](../../kmliconstyle/)
 * class [KmlFeatureStyle](../)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

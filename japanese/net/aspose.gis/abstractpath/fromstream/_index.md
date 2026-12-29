@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.FromStream
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. を作成しますAbstractPathからStream .
+title: "AbstractPath.FromStream"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。ストリームから AbstractPath を作成します。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-を作成します[`AbstractPath`](../)からStream .
+ストリームから [`AbstractPath`](../) を作成します。
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| stream | Stream | を作成するストリーム[`AbstractPath`](../)から。`Aspose.GIS`ストリームを破棄しません。 |
+| stream | Stream | [`AbstractPath`](../) を作成するためのストリームです。`Aspose.GIS` はストリームを破棄しません。 |
 
 ### 戻り値
 
-のインスタンス[`AbstractPath`](../)指定されたStreamそのコンテンツとして.
+指定されたストリームを内容とする [`AbstractPath`](../) のインスタンスです。
 
-### 備考
+## 備考
 
-このメソッドは、単一ファイル形式 (GeoJSON や KML など) のデータ ストリームを、[`AbstractPath`](../) .
+このメソッドは、単一ファイル形式（GeoJSON や KML など）のデータストリームを、[`AbstractPath`](../) を期待するメソッドに渡す際に便利です。
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

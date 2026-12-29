@@ -1,36 +1,36 @@
 ---
-title: GeometryCollection.Add
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 方法. 指定したジオメトリをコレクションに追加します
+title: "GeometryCollection.Add"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection メソッド。指定されたジオメトリをコレクションに追加します"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.geometries/geometrycollection/add/
 ---
 ## GeometryCollection.Add method
 
-指定したジオメトリをコレクションに追加します。
+指定されたジオメトリをコレクションに追加します。
 
 ```csharp
 public void Add(IGeometry geometry)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| geometry | IGeometry | 追加するジオメトリ。 |
+| ジオメトリ | IGeometry | 追加するジオメトリ。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | コレクションは、このタイプのジオメトリを受け入れません。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)このジオメトリの[`SpatialReferenceSystem`](../spatialreferencesystem/)の引数はどちらも not です`null`互いに等しくない. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | このコレクションはこのタイプのジオメトリを受け付けません。 |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` このジオメトリのものと、引数の [`SpatialReferenceSystem`](../spatialreferencesystem/) はどちらも `null` ではなく、互いに等しくありません。 |
 
 ### 関連項目
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

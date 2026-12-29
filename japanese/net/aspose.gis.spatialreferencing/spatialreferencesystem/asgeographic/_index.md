@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsGeographic
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 財産. に変換されたこの SRS を返しますGeographicSpatialReferenceSystem. 使用Type変換が可能かどうかを調べる.
+title: "SpatialReferenceSystem.AsGeographic"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem プロパティ。この SRS を GeographicSpatialReferenceSystem に変換して返します。変換が可能かどうかを確認するには Type を使用します"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/
 ---
 ## SpatialReferenceSystem.AsGeographic property
 
-に変換されたこの SRS を返します[`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/). 使用[`Type`](../type/)変換が可能かどうかを調べる.
+この SRS を [`GeographicSpatialReferenceSystem`](../../geographicspatialreferencesystem/) に変換して返します。変換が可能かどうかを確認するには [`Type`](../type/) を使用します。
 
 ```csharp
 public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
@@ -16,15 +16,15 @@ public virtual GeographicSpatialReferenceSystem AsGeographic { get; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | 変換できません. |
+| InvalidOperationException | 変換はできません。 |
 
 ### 関連項目
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

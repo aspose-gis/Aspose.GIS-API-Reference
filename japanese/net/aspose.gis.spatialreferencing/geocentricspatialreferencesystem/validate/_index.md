@@ -1,31 +1,31 @@
 ---
-title: GeocentricSpatialReferenceSystem.Validate
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystem 方法. この SRS が有効かどうかを判断します見るValidate有効性説明用.
+title: "GeocentricSpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystem メソッド。この SRS が有効かどうかを判定します。有効性の説明については Validate を参照してください。"
 type: docs
 weight: 120
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/validate/
 ---
 ## GeocentricSpatialReferenceSystem.Validate method
 
-この SRS が有効かどうかを判断します。見る[`Validate`](../../spatialreferencesystem/validate/)有効性説明用.
+この SRS が有効かどうかを判断します。有効性の説明については [`Validate`](../../spatialreferencesystem/validate/) を参照してください。
 
 ```csharp
 public override bool Validate(out string errorMessage)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| errorMessage | String& | 無効性の説明 (結果が`false`) |
+| errorMessage | String& | 無効であることの説明（結果が `false` の場合） |
 
 ### 戻り値
 
-この SRS が有効な場合 -`true` 、 さもないと -`false`.
+この SRS が有効な場合は `true`、それ以外は `false`。
 
 ### 関連項目
 
 * class [GeocentricSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

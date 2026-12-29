@@ -1,7 +1,7 @@
 ---
-title: Polygon.ExteriorRing
-second_title: Aspose.GIS for .NET API リファレンス
-description: Polygon 財産. 外部リングを取得します
+title: "Polygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Polygon プロパティ。 外部リングを取得します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geometries/polygon/exteriorring/
@@ -14,21 +14,25 @@ url: /ja/net/aspose.gis.geometries/polygon/exteriorring/
 public ILinearRing ExteriorRing { get; set; }
 ```
 
-### プロパティ値
+### 戻り値
 
-外部リング.
+外部リング。[`ILinearRing`](../../ilinearring/) を返します
+
+### Property Value
+
+外部リング。[`ILinearRing`](../../ilinearring/) を返します
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)このジオメトリの[`SpatialReferenceSystem`](../spatialreferencesystem/)の引数はどちらもありません`null` と等しくない. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` このジオメトリのものと、引数の [`SpatialReferenceSystem`](../spatialreferencesystem/) はどちらも `null` ではなく、互いに等しくありません。 |
 
 ### 関連項目
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* 名前空間 [Aspose.Gis.Geometries](../../polygon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

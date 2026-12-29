@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GeometryType
-second_title: Aspose.GIS for .NET API リファレンス
-description: IGeometry 財産. ジオメトリのタイプを取得します
+title: "IGeometry.GeometryType"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IGeometry プロパティ。 ジオメトリのタイプを取得します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.geometries/igeometry/geometrytype/
@@ -14,15 +14,15 @@ url: /ja/net/aspose.gis.geometries/igeometry/geometrytype/
 public GeometryType GeometryType { get; }
 ```
 
-### プロパティ値
+### Property Value
 
-ジオメトリのタイプ。
+ジオメトリのタイプです。
 
 ### 関連項目
 
 * enum [GeometryType](../../geometrytype/)
 * interface [IGeometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../igeometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

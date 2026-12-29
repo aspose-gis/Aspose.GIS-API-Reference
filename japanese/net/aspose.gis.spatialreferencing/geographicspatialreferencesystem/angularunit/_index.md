@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeographicSpatialReferenceSystem 財産. この SRS で角度寸法に使用される単位
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeographicSpatialReferenceSystem プロパティ。 この SRS の角度次元に使用される単位"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-この SRS で角度寸法に使用される単位。
+この座標系で角度の次元に使用される単位。
 
 ```csharp
 public abstract Unit AngularUnit { get; }
@@ -18,7 +18,7 @@ public abstract Unit AngularUnit { get; }
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

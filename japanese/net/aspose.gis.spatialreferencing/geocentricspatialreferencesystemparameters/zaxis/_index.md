@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.ZAxis
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystemParameters 財産. Z 次元を表す地心 SRS の軸 北極または南極を指す軸North方向.
+title: "GeocentricSpatialReferenceSystemParameters.ZAxis"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystemParameters プロパティ。北極または南極を指す Z 軸を表すジオセントリック SRS の軸。デフォルトは北方向の軸です。"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/zaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.ZAxis property
 
-'Z' 次元を表す地心 SRS の軸 (北極または南極を指す軸)。North方向.
+ジオセントリック SRS の 'Z' 次元を表す軸（北極または南極を指す軸）。デフォルトは北方向の軸です。
 
 ```csharp
 public Axis ZAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis ZAxis { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | 軸方向が違いますNorthまたSouth . |
+| ArgumentException | 軸の方向が北または南ではありません。 |
 
 ### 関連項目
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IRasterCellSize.ScaleY
-second_title: Aspose.GIS for .NET API リファレンス
-description: IRasterCellSize 財産. セルまたはピクセルの高さ y スケール の y コンポーネントを取得します通常は負です
+title: "IRasterCellSize.ScaleY"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IRasterCellSize プロパティ。セルまたはピクセル高さの y 成分（yscale）を取得します（通常は負の値です）"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.raster/irastercellsize/scaley/
 ---
 ## IRasterCellSize.ScaleY property
 
-セルまたはピクセルの高さ (y スケール) の y コンポーネントを取得します。通常は負です。
+セルまたはピクセル高さの y 成分 (y スケール) を取得します。通常は負の値です。
 
 ```csharp
 public double ScaleY { get; }
@@ -17,7 +17,7 @@ public double ScaleY { get; }
 ### 関連項目
 
 * interface [IRasterCellSize](../)
-* 名前空間 [Aspose.Gis.Raster](../../irastercellsize/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

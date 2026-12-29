@@ -1,14 +1,14 @@
 ---
-title: MultiCurve.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiCurve 方法. このインスタンスを複製します
+title: "MultiCurve.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiCurve メソッド。このインスタンスをクローンします"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.geometries/multicurve/clone/
 ---
 ## MultiCurve.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [MultiCurve](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multicurve/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

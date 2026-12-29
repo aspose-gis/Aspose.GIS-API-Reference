@@ -1,22 +1,22 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Aspose.GIS for .NET API リファレンス
-description: MapLayersGenerator 方法. マップを作成します
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MapLayersGenerator メソッド。マップを生成します。"
 type: docs
-weight: 20
+weight: 30
 url: /ja/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
 
-マップを作成します。
+マップを生成します。
 
 ```csharp
 public static Map ProduceMap(MapGeneratorOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| options | MapGeneratorOptions | マップ ジェネレーターのオプション。 |
+| オプション | MapGeneratorOptions | マップ生成オプション。 |
 
 ### 戻り値
 
@@ -27,7 +27,7 @@ public static Map ProduceMap(MapGeneratorOptions options)
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* 名前空間 [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryGenerator コンストラクタ. デフォルトのコンストラクター
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryGenerator コンストラクタ。デフォルトコンストラクタです"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
 ---
 ## GeometryGenerator constructor
 
-デフォルトのコンストラクター。
+デフォルトコンストラクタです。
 
 ```csharp
 public GeometryGenerator()
@@ -17,7 +17,7 @@ public GeometryGenerator()
 ### 関連項目
 
 * class [GeometryGenerator](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

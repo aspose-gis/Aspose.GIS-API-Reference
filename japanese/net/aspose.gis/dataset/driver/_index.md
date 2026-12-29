@@ -1,14 +1,14 @@
 ---
-title: Dataset.Driver
-second_title: Aspose.GIS for .NET API リファレンス
-description: Dataset 財産. を取得しますDriverこのデータセットをインスタンス化したもの.
+title: "Dataset.Driver"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Dataset プロパティ。このデータセットをインスタンス化した Driver を取得します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-を取得します`Driver`このデータセットをインスタンス化したもの.
+このデータセットをインスタンス化した `Driver` を取得します。
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* 名前空間 [Aspose.Gis](../../dataset/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

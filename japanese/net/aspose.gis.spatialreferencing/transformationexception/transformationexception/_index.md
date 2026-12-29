@@ -1,7 +1,7 @@
 ---
-title: TransformationException.TransformationException
-second_title: Aspose.GIS for .NET API リファレンス
-description: TransformationException コンストラクタ. 新しいインスタンスを作成します
+title: "TransformationException.TransformationException"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "TransformationException コンストラクタ。新しいインスタンスを作成します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
@@ -17,8 +17,8 @@ public TransformationException()
 ### 関連項目
 
 * class [TransformationException](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ public TransformationException()
 public TransformationException(string message)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| message | String | エラーメッセージ。 |
+| メッセージ | String | エラーメッセージ。 |
 
 ### 関連項目
 
 * class [TransformationException](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,15 +50,15 @@ public TransformationException(string message)
 public TransformationException(string message, Exception inner)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| message | String | エラーメッセージ。 |
-| inner | Exception | 内部例外 |
+| メッセージ | String | エラーメッセージ。 |
+| 内部 | 例外 | 内部例外 |
 
 ### 関連項目
 
 * class [TransformationException](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

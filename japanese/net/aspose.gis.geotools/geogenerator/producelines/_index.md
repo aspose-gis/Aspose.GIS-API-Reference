@@ -1,34 +1,34 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeoGenerator 方法. 指定された数のランダムな項目を持つ新しい ILineString 列挙子を作成しますそれらはすべて指定された範囲内にあります
+title: "GeoGenerator.ProduceLines"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeoGenerator メソッド。指定された数のランダムなアイテムを持つ新しい ILineString 列挙子を作成し、すべてが指定された範囲内にあります。"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-指定された数のランダムな項目を持つ新しい ILineString 列挙子を作成します。それらはすべて指定された範囲内にあります。
+指定された数のランダム項目を持つ新しい ILineString 列挙子を作成し、すべてが指定された範囲内に収まります。
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| rect | Extent | 指定された領域 (参照[`範囲`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | ライン作成オプション (を参照)[`LineGeneratorOptions`](../../linegeneratoroptions/)) |
+| rect | Extent | 指定領域（[`Extent`](../../../aspose.gis/extent/) を参照） |
+| options | LineGeneratorOptions | ライン作成オプション（[`LineGeneratorOptions`](../../linegeneratoroptions/) を参照） |
 
 ### 戻り値
 
-行の配列 (の列挙を参照)[`ILineString`](../../../aspose.gis.geometries/ilinestring/))
+ラインの配列（[`ILineString`](../../../aspose.gis.geometries/ilinestring/) の列挙を参照）
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 行数は 1 より大きい必要があります。 |
-| NullReferenceException | エクステントには値が必要です (NULL ではない) |
+| ArgumentOutOfRangeException | ラインの数は 1 より大きくなければなりません。 |
+| NullReferenceException | Extent は値を持つ必要があります（NULL であってはいけません） |
 
 ### 関連項目
 
@@ -36,7 +36,7 @@ public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOp
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../geogenerator/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

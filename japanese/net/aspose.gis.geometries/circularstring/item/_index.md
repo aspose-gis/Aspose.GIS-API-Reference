@@ -1,41 +1,41 @@
 ---
-title: CircularString.Item
-second_title: Aspose.GIS for .NET API リファレンス
-description: CircularString 財産. を取得または設定しますIPoint指定されたインデックスで.
+title: "CircularString.Item"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "CircularString プロパティ。指定されたインデックスの IPoint を取得または設定します"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis.geometries/circularstring/item/
 ---
 ## CircularString indexer
 
-を取得または設定します[`IPoint`](../../ipoint/)指定されたインデックスで.
+指定されたインデックスの [`IPoint`](../../ipoint/) を取得または設定します。
 
 ```csharp
 public IPoint this[int index] { get; set; }
 ```
 
-| パラメータ | 説明 |
+| パラメーター | 説明 |
 | --- | --- |
-| index | インデックス。 |
+| インデックス | インデックスです。 |
 
-### プロパティ値
+### Property Value
 
-[`IPoint`](../../ipoint/) .
+[`IPoint`](../../ipoint/)です。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
-| ArgumentNullException | 値は`null`. |
-| ArgumentException | ポイントは空です。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)このジオメトリの[`SpatialReferenceSystem`](../spatialreferencesystem/)の引数はどちらもありません`null` と等しくない. |
+| ArgumentNullException | 値は `null` です。 |
+| ArgumentException | ポイントが空です。 |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/)` このジオメトリのものと、引数の [`SpatialReferenceSystem`](../spatialreferencesystem/) はどちらも `null` ではなく、互いに等しくありません。 |
 
 ### 関連項目
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* 名前空間 [Aspose.Gis.Geometries](../../circularstring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

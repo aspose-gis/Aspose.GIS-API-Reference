@@ -1,14 +1,14 @@
 ---
-title: Interface ICurvePolygon
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.ICurvePolygon インターフェース. 1 つの外部境界と 0 個以上の内部境界で定義される平面サーフェス
+title: "インターフェイス ICurvePolygon"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.ICurvePolygon インターフェイス。1 つの外部境界と 0 個以上の内部境界で定義される平面サーフェスです。"
 type: docs
-weight: 990
+weight: 2770
 url: /ja/net/aspose.gis.geometries/icurvepolygon/
 ---
 ## ICurvePolygon interface
 
-1 つの外部境界と 0 個以上の内部境界で定義される平面サーフェス。
+1 つの外部境界と 0 個以上の内部境界で定義された平面サーフェスです。
 
 ```csharp
 public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
@@ -30,7 +30,7 @@ public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
 ### 関連項目
 
 * interface [ISurface](../isurface/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

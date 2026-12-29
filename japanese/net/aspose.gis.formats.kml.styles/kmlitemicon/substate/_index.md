@@ -1,14 +1,14 @@
 ---
-title: KmlItemIcon.SubState
-second_title: Aspose.GIS for .NET API リファレンス
-description: KmlItemIcon 財産. NetworkLink または Folder の追加の状態を指定します デフォルト値はNone .
+title: "KmlItemIcon.SubState"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "KmlItemIcon プロパティ。NetworkLink またはフォルダーの追加状態を指定します。デフォルト値は None です。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.formats.kml.styles/kmlitemicon/substate/
 ---
 ## KmlItemIcon.SubState property
 
-NetworkLink または Folder の追加の状態を指定します。 デフォルト値はNone .
+NetworkLink またはフォルダーの追加状態を指定します。デフォルト値は Noneです。
 
 ```csharp
 public KmlItemIconStates SubState { get; set; }
@@ -18,7 +18,7 @@ public KmlItemIconStates SubState { get; set; }
 
 * enum [KmlItemIconStates](../../kmlitemiconstates/)
 * class [KmlItemIcon](../)
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

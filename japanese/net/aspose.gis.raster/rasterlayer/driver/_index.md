@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Driver
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterLayer 財産. を取得しますDriverこのレイヤーをインスタンス化した.
+title: "RasterLayer.Driver"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterLayer プロパティ。 このレイヤーをインスタンス化した Driver を取得します"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.raster/rasterlayer/driver/
 ---
 ## RasterLayer.Driver property
 
-を取得します`Driver`このレイヤーをインスタンス化した.
+このレイヤーをインスタンス化した `Driver` を取得します。
 
 ```csharp
 public abstract Driver Driver { get; }
@@ -18,7 +18,7 @@ public abstract Driver Driver { get; }
 
 * class [Driver](../../../aspose.gis/driver/)
 * class [RasterLayer](../)
-* 名前空間 [Aspose.Gis.Raster](../../rasterlayer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

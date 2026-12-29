@@ -1,41 +1,41 @@
 ---
-title: Class MarkerLine
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.Symbolizers.MarkerLine クラス. マーカー ライン シンボライザー.
+title: "クラス MarkerLine"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerLine クラス。マーカーラインシンボライザーです"
 type: docs
-weight: 1850
+weight: 4300
 url: /ja/net/aspose.gis.rendering.symbolizers/markerline/
 ---
 ## MarkerLine class
 
-マーカー ライン シンボライザー.
+マーカー ライン シンボライザ。
 
 ```csharp
 public class MarkerLine : VectorSymbolizer
 ```
 
-## コンストラクター
+## コンストラクタ
 
 | 名前 | 説明 |
 | --- | --- |
-| [MarkerLine](markerline/#constructor)() | の新しいインスタンスを初期化します`MarkerLine`class. |
-| [MarkerLine](markerline/#constructor_1)(MarkerLine) | の新しいインスタンスを初期化します`MarkerLine`class. |
+| [MarkerLine](markerline/#constructor)() | `MarkerLine` クラスの新しいインスタンスを初期化します。 |
+| [MarkerLine](markerline/#constructor_1)(MarkerLine) | `MarkerLine` クラスの新しいインスタンスを初期化します。 |
 
 ## プロパティ
 
 | 名前 | 説明 |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/markerline/featurebasedconfiguration/) { get; set; } | フィーチャをレンダリングする前に、このシンボライザーを構成するために使用されるコールバック。 |
-| [Interval](../../aspose.gis.rendering.symbolizers/markerline/interval/) { get; set; } | ラインに沿ったマーカー間の間隔を指定します。 |
-| [Marker](../../aspose.gis.rendering.symbolizers/markerline/marker/) { get; set; } | ラインに沿ってマーカー シンボライザーを指定します。 |
-| [Offset](../../aspose.gis.rendering.symbolizers/markerline/offset/) { get; set; } | 元の線からのオフセットを指定します。 正の距離の場合、オフセットは入力線の左側になります (線の方向に対して)。 負の距離の場合、右側になります。 |
-| [OffsetAlongLine](../../aspose.gis.rendering.symbolizers/markerline/offsetalongline/) { get; set; } | 最初のマーカーの線に沿ったオフセットを指定します。 |
-| [RotateMarkers](../../aspose.gis.rendering.symbolizers/markerline/rotatemarkers/) { get; set; } | マーカーを線に沿って回転させるかどうかを指定します。 |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/markerline/featurebasedconfiguration/) { get; set; } | 機能をレンダリングする前にこのシンボライザーを構成するために使用されるコールバック。 |
+| [Interval](../../aspose.gis.rendering.symbolizers/markerline/interval/) { get; set; } | ライン上のマーカー間の間隔を指定します。 |
+| [Marker](../../aspose.gis.rendering.symbolizers/markerline/marker/) { get; set; } | ライン上のマーカーシンボライザーを指定します。 |
+| [Offset](../../aspose.gis.rendering.symbolizers/markerline/offset/) { get; set; } | 元のラインからのオフセットを指定します。正の距離の場合、オフセットは入力ラインの左側（ラインの方向に対して）に配置されます。負の距離の場合、右側に配置されます。 |
+| [OffsetAlongLine](../../aspose.gis.rendering.symbolizers/markerline/offsetalongline/) { get; set; } | 最初のマーカーのためのライン上のオフセットを指定します。 |
+| [RotateMarkers](../../aspose.gis.rendering.symbolizers/markerline/rotatemarkers/) { get; set; } | マーカーをラインに沿って回転させるかどうかを指定します。 |
 
 ### 関連項目
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

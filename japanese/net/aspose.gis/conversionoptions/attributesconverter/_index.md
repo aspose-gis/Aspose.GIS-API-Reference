@@ -1,20 +1,20 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Aspose.GIS for .NET API リファレンス
-description: ConversionOptions 財産. 属性のカスタム コンバーター宛先属性の名前を変更したり除外したりできます. そうでない場合nullソースレイヤーの各属性に対して呼び出され必要に応じて変更することが期待されます
+title: "ConversionOptions.AttributesConverter"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "ConversionOptions プロパティ。属性用のカスタムコンバータ。宛先属性の名前変更や除外が可能です。null でない場合、ソースレイヤーの各属性に対して呼び出され、必要に応じて変更することが期待されます。"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-属性のカスタム コンバーター。宛先属性の名前を変更したり除外したりできます. そうでない場合`null`、ソースレイヤーの各属性に対して呼び出され、必要に応じて変更することが期待されます。
+属性用のカスタムコンバータ。宛先属性の名前変更や除外が可能です。`null` でない場合、ソースレイヤーの各属性に対して呼び出され、必要に応じて変更されます。
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### 備考
+## 備考
 
 属性のデータ型も変更できます。
 
@@ -22,7 +22,7 @@ public IAttributesConverter AttributesConverter { get; set; }
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* 名前空間 [Aspose.Gis](../../conversionoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

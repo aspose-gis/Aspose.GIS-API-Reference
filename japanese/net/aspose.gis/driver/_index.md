@@ -1,14 +1,14 @@
 ---
-title: Class Driver
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Driver クラス. GIS データへのドライバーの基本クラス
+title: "クラス Driver"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Driver クラス。GIS データ用ドライバーの基底クラスです。"
 type: docs
-weight: 90
+weight: 1440
 url: /ja/net/aspose.gis/driver/
 ---
 ## Driver class
 
-GIS データへのドライバーの基本クラス。
+GIS データ用ドライバーの基底クラスです。
 
 ```csharp
 public abstract class Driver
@@ -16,7 +16,7 @@ public abstract class Driver
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis](../../aspose.gis/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

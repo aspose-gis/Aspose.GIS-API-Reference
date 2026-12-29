@@ -1,14 +1,14 @@
 ---
-title: Enum KmlUnits
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Formats.Kml.Styles.KmlUnits 列挙. イメージ座標系の単位を指定します
+title: "列挙型 KmlUnits"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlUnits 列挙型。画像座標系の単位を指定します"
 type: docs
-weight: 570
+weight: 2210
 url: /ja/net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 ## KmlUnits enumeration
 
-イメージ座標系の単位を指定します。
+画像座標系の単位を指定します。
 
 ```csharp
 public enum KmlUnits
@@ -16,15 +16,15 @@ public enum KmlUnits
 
 ### 値
 
-| 名前 | 価値 | 説明 |
+| 名前 | 値 | 説明 |
 | --- | --- | --- |
 | Pixels | `0` | x 値をピクセル単位で示します。 |
-| Fraction | `1` | x 値がアイコンの分数であることを示します。 |
+| Fraction | `1` | x 値がアイコンの割合であることを示します。 |
 | InsetPixels | `2` | アイコンの右端からのインデントを示します。 |
 
 ### 関連項目
 
-* 名前空間 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

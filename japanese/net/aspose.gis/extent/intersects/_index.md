@@ -1,22 +1,22 @@
 ---
-title: Extent.Intersects
-second_title: Aspose.GIS for .NET API リファレンス
-description: Extent 方法. このエクステントが引数と交差するかどうかを決定します
+title: "Extent.Intersects"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Extent メソッド。この範囲が引数と交差するかどうかを判定します"
 type: docs
 weight: 190
 url: /ja/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-このエクステントが引数と交差するかどうかを決定します。
+この範囲が引数と交差するかどうかを判断します。
 
 ```csharp
 public bool Intersects(Extent extent)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| extent | Extent | 別の程度。 |
+| 範囲 | 範囲 | 別の範囲。 |
 
 ### 戻り値
 
@@ -24,30 +24,30 @@ public bool Intersects(Extent extent)
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)この範囲と議論の両方ではない`null`互いに等しくない. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | この範囲と引数の [`SpatialReferenceSystem`](../spatialreferencesystem/) は両方とも `null` ではなく、互いに等しくありません。 |
 
 ### 関連項目
 
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-このエクステントが引数と交差するかどうかを決定します。
+この範囲が引数と交差するかどうかを判断します。
 
 ```csharp
 public bool Intersects(IGeometry geometry)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| geometry | IGeometry | 交差をテストするジオメトリ |
+| ジオメトリ | IGeometry | 交差をテストするジオメトリ |
 
 ### 戻り値
 
@@ -55,16 +55,16 @@ public bool Intersects(IGeometry geometry)
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)この範囲と議論の両方ではない`null`互いに等しくない. |
+| ArgumentNullException | 引数は `null` です。 |
+| ArgumentException | この範囲と引数の [`SpatialReferenceSystem`](../spatialreferencesystem/) は両方とも `null` ではなく、互いに等しくありません。 |
 
 ### 関連項目
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

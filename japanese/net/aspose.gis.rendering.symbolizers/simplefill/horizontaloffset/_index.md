@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.HorizontalOffset
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleFill 財産. ポイント位置からレンダリングされた形状までの水平オフセットを指定します
+title: "SimpleFill.HorizontalOffset"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleFill プロパティ。ポイント位置から描画された形状への水平オフセットを指定します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/
 ---
 ## SimpleFill.HorizontalOffset property
 
-ポイント位置からレンダリングされた形状までの水平オフセットを指定します。
+ポイント位置から描画された形状への水平オフセットを指定します。
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
@@ -18,7 +18,7 @@ public Measurement HorizontalOffset { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

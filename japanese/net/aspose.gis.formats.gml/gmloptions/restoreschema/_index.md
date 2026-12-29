@@ -1,27 +1,27 @@
 ---
-title: GmlOptions.RestoreSchema
-second_title: Aspose.GIS for .NET API リファレンス
-description: GmlOptions 財産. Aspose.GIS がXML スキーマが欠落しているまたは読み込めない Gml ファイルの属性を解析できるかどうかを決定します に設定されている場合trueAspose.GIS リーダーは XML スキーマの存在を必要としません デフォルトはfalse .
+title: "GmlOptions.RestoreSchema"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GmlOptions プロパティ。XML スキーマが存在しない、またはロードできない GML ファイルの属性を Aspose.GIS が解析できるかどうかを決定します。true に設定すると、Aspose.GIS リーダーは XML スキーマの存在を必要としません。デフォルトは false です。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.formats.gml/gmloptions/restoreschema/
 ---
 ## GmlOptions.RestoreSchema property
 
-Aspose.GIS が、XML スキーマが欠落している、または読み込めない Gml ファイルの属性を解析できるかどうかを決定します。 に設定されている場合`true`、Aspose.GIS リーダーは XML スキーマの存在を必要としません。 デフォルトは`false` .
+XML スキーマが欠落しているかロードできない Gml ファイルの属性を Aspose.GIS が解析できるかどうかを決定します。`true` に設定すると、Aspose.GIS リーダーは XML スキーマの存在を必要としません。デフォルトは `false` です。
 
 ```csharp
 public bool RestoreSchema { get; set; }
 ```
 
-### 備考
+## 備考
 
-ドライバーは、ファイルをスキャンし、「既知の」オブジェクトを検索して構成を特定することにより、フィーチャ クラスとそれに関連付けられたプロパティ を自動的に解析しようとします。 XML スキーマが失われたか、インターネットから読み込めません.
+ドライバはファイルをスキャンし、“既知” のオブジェクトを探して組織構造を判断することで、フィーチャクラスとそれに関連するプロパティを自動的に解析しようとします。このアプローチはエラーが発生しやすいものの、関連する XML スキーマが失われた場合やインターネットからロードできない場合でも GML ファイルで動作するという利点があります。
 
 ### 関連項目
 
 * class [GmlOptions](../)
-* 名前空間 [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

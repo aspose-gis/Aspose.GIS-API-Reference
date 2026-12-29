@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.StrokeWidth
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleFill 財産. 線の幅を指定します
+title: "SimpleFill.StrokeWidth"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleFill プロパティ。線の幅を指定します。"
 type: docs
 weight: 110
 url: /ja/net/aspose.gis.rendering.symbolizers/simplefill/strokewidth/
@@ -18,7 +18,7 @@ public Measurement StrokeWidth { get; set; }
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

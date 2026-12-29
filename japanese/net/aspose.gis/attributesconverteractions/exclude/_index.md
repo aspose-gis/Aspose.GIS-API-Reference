@@ -1,14 +1,14 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: Aspose.GIS for .NET API リファレンス
-description: AttributesConverterActions 財産. セットtrue宛先レイヤーから属性を除外します初期値はfalse .
+title: "AttributesConverterActions.Exclude"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AttributesConverterActions プロパティ。属性を宛先レイヤーから除外するために true を設定します。初期値は false です"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-セット`true`宛先レイヤーから属性を除外します。初期値は`false` .
+`true` を設定すると属性を宛先レイヤーから除外します。初期値は `false` です。
 
 ```csharp
 public bool Exclude { get; set; }
@@ -17,7 +17,7 @@ public bool Exclude { get; set; }
 ### 関連項目
 
 * class [AttributesConverterActions](../)
-* 名前空間 [Aspose.Gis](../../attributesconverteractions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

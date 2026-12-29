@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: Aspose.GIS for .NET API リファレンス
-description: RuleBasedSymbolizer 財産. ルールの数を取得します
+title: "RuleBasedSymbolizer.Count"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RuleBasedSymbolizer プロパティ。ルールの数を取得します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
@@ -21,7 +21,7 @@ public int Count { get; }
 ### 関連項目
 
 * class [RuleBasedSymbolizer](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

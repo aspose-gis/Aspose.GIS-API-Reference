@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.Equals
-second_title: Aspose.GIS for .NET API リファレンス
-description: PrecisionModel 方法. 現在のオブジェクトが同じ型の別のオブジェクトと等しいかどうかを示します
+title: "PrecisionModel.Equals"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "PrecisionModel メソッド。現在のオブジェクトが同じ型の別のオブジェクトと等しいかどうかを示します。"
 type: docs
 weight: 60
 url: /ja/net/aspose.gis/precisionmodel/equals/
@@ -14,19 +14,19 @@ url: /ja/net/aspose.gis/precisionmodel/equals/
 public override bool Equals(object other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | Object | このオブジェクトと比較するオブジェクト。 |
+| 他 | Object | このオブジェクトと比較するためのオブジェクト。 |
 
 ### 戻り値
 
-現在のオブジェクトが*other*パラメータ;それ以外の場合は false。
+現在のオブジェクトが *other* パラメータと等しい場合は true、そうでなければ false。
 
 ### 関連項目
 
 * class [PrecisionModel](../)
-* 名前空間 [Aspose.Gis](../../precisionmodel/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -38,18 +38,18 @@ public override bool Equals(object other)
 public bool Equals(PrecisionModel other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | PrecisionModel | このオブジェクトと比較するオブジェクト。 |
+| 他 | PrecisionModel | このオブジェクトと比較するためのオブジェクト。 |
 
 ### 戻り値
 
-現在のオブジェクトが*other*パラメータ;それ以外の場合は false。
+現在のオブジェクトが *other* パラメータと等しい場合は true、そうでなければ false。
 
 ### 関連項目
 
 * class [PrecisionModel](../)
-* 名前空間 [Aspose.Gis](../../precisionmodel/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.HorizontalAnchorPoint
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterImageMarker 財産. マーカー形状のどちら側をポイント位置に水平に揃えるかを指定します
+title: "RasterImageMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterImageMarker プロパティ。マーカー形状のどの側をポイント位置に水平に合わせるかを指定します。"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/
 ---
 ## RasterImageMarker.HorizontalAnchorPoint property
 
-マーカー形状のどちら側をポイント位置に水平に揃えるかを指定します。
+マーカー形状のどの側がポイント位置と水平に揃えられるかを指定します。
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
@@ -18,7 +18,7 @@ public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [RasterImageMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

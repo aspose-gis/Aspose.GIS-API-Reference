@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiLineString
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Geometries.IMultiLineString インターフェース. AMultiLineStringは一次元ですGeometryCollection の要素はLineStrings.
+title: "インターフェイス IMultiLineString"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Geometries.IMultiLineString インターフェイス。MultiLineString は、要素が LineString である一次元の GeometryCollection です。"
 type: docs
-weight: 1050
+weight: 2830
 url: /ja/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-A[`MultiLineString`](../multilinestring/)は一次元です[`GeometryCollection`](../geometrycollection/) の要素は[`LineString`](../linestring/)s.
+[`MultiLineString`](../multilinestring/) は一次元の [`GeometryCollection`](../geometrycollection/) で、その要素は [`LineString`](../linestring/) です。
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
@@ -18,12 +18,12 @@ public interface IMultiLineString : IMultiCurve
 
 | 名前 | 説明 |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | このジオメトリの編集可能なコピーを取得します. |
+| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | このジオメトリの編集可能なコピーを取得します。 |
 
 ### 関連項目
 
 * interface [IMultiCurve](../imulticurve/)
-* 名前空間 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.GetPointOnSurface
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeometryCollection 方法. このコレクション内のサーフェスの 1 つにあることが保証されているポイントを見つけます
+title: "GeometryCollection.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeometryCollection メソッド。このコレクション内のいずれかのサーフェス上に必ず存在する点を見つけます。"
 type: docs
 weight: 170
 url: /ja/net/aspose.gis.geometries/geometrycollection/getpointonsurface/
 ---
 ## GeometryCollection.GetPointOnSurface method
 
-このコレクション内のサーフェスの 1 つにあることが保証されているポイントを見つけます。
+このコレクション内のいずれかのサーフェス上に必ず存在する点を見つけます。
 
 ```csharp
 public IPoint GetPointOnSurface()
@@ -16,13 +16,13 @@ public IPoint GetPointOnSurface()
 
 ### 戻り値
 
-サーフェスの 1 つのポイント。このコレクションにサーフェスが含まれていないか、すべてのサーフェスが空の場合は空のポイント.
+サーフェスのいずれか上の点です。このコレクションにサーフェスが含まれていない場合、またはすべてのサーフェスが空の場合は空の点が返されます。
 
 ### 関連項目
 
 * interface [IPoint](../../ipoint/)
 * class [GeometryCollection](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

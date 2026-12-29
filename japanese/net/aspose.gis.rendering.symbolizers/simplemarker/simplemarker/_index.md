@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: Aspose.GIS for .NET API リファレンス
-description: SimpleMarker コンストラクタ. の新しいインスタンスを初期化しますSimpleMarkerclass.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SimpleMarker コンストラクタ。SimpleMarker クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-の新しいインスタンスを初期化します[`SimpleMarker`](../)class.
+[`SimpleMarker`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SimpleMarker()
@@ -17,33 +17,33 @@ public SimpleMarker()
 ### 関連項目
 
 * class [SimpleMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-の新しいインスタンスを初期化します[`SimpleMarker`](../)class.
+[`SimpleMarker`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | SimpleMarker | もう一方[`SimpleMarker`](../)からデータをコピーします。 |
+| other | SimpleMarker | データをコピーするための他の [`SimpleMarker`](../)です。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * class [SimpleMarker](../)
-* 名前空間 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

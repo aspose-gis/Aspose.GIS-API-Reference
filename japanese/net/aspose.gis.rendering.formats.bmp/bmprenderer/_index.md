@@ -1,14 +1,14 @@
 ---
-title: Class BmpRenderer
-second_title: Aspose.GIS for .NET API リファレンス
-description: Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer クラス. ARendererレンダリングするMapBMPファイルに.
+title: "クラス BmpRenderer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Aspose.Gis.Rendering.Formats.Bmp.BmpRenderer クラス。マップを BMP ファイルにレンダリングする Renderer。"
 type: docs
-weight: 1560
+weight: 4010
 url: /ja/net/aspose.gis.rendering.formats.bmp/bmprenderer/
 ---
 ## BmpRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/)レンダリングする[`Map`](../../aspose.gis.rendering/map/)BMPファイルに.
+[`Renderer`](../../aspose.gis.rendering/renderer/) が [`Map`](../../aspose.gis.rendering/map/) を BMP ファイルにレンダリングします。
 
 ```csharp
 public class BmpRenderer : Renderer
@@ -24,7 +24,7 @@ public class BmpRenderer : Renderer
 ### 関連項目
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* 名前空間 [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
-* 組み立て [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Bmp](../../aspose.gis.rendering.formats.bmp/)
+* assembly [Aspose.GIS](../../)
 
 

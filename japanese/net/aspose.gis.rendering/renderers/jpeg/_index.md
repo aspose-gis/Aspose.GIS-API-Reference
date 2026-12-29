@@ -1,14 +1,14 @@
 ---
-title: Renderers.Jpeg
-second_title: Aspose.GIS for .NET API リファレンス
-description: Renderers 財産. JPEG 形式にレンダリングするレンダラー
+title: "Renderers.Jpeg"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Renderers プロパティ。JPEG 形式にレンダリングするレンダラです"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.rendering/renderers/jpeg/
 ---
 ## Renderers.Jpeg property
 
-JPEG 形式にレンダリングするレンダラー。
+JPEG フォーマットにレンダリングするレンダラです。
 
 ```csharp
 public static JpegRenderer Jpeg { get; }
@@ -18,7 +18,7 @@ public static JpegRenderer Jpeg { get; }
 
 * class [JpegRenderer](../../../aspose.gis.rendering.formats.jpeg/jpegrenderer/)
 * class [Renderers](../)
-* 名前空間 [Aspose.Gis.Rendering](../../renderers/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

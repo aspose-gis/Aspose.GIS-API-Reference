@@ -1,36 +1,36 @@
 ---
-title: GdalDriver.CreateLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: GdalDriver 方法. レイヤーを作成しそれを開いて新しいフィーチャを追加します
+title: "GdalDriver.CreateLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GdalDriver メソッド。レイヤーを作成し、新しいフィーチャを追加できるように開きます"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.formats.gdal/gdaldriver/createlayer/
 ---
 ## GdalDriver.CreateLayer method
 
-レイヤーを作成し、それを開いて新しいフィーチャを追加します。
+レイヤーを作成し、新しいフィーチャの追加用に開きます。
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
     SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空間参照系。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | レイヤーは既に存在します。 |
-| NotSupportedException | ドライバーは空間参照システムをサポートしていません。 |
+| InvalidOperationException | レイヤーはすでに存在します。 |
+| NotSupportedException | ドライバーは空間参照系をサポートしていません。 |
 
 ### 関連項目
 
@@ -39,7 +39,7 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GdalDriver](../)
-* 名前空間 [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

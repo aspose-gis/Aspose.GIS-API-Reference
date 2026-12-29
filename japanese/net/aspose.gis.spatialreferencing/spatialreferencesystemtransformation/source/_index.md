@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystemTransformation 財産. ソース空間参照系.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystemTransformation プロパティ。ソース空間参照系"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
 ---
 ## SpatialReferenceSystemTransformation.Source property
 
-ソース空間参照系.
+ソース空間参照系。
 
 ```csharp
 public SpatialReferenceSystem Source { get; }
@@ -18,7 +18,7 @@ public SpatialReferenceSystem Source { get; }
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

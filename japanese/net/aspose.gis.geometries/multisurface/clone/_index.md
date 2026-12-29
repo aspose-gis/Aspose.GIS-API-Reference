@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: MultiSurface 方法. このインスタンスを複製します
+title: "MultiSurface.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MultiSurface メソッド。このインスタンスをクローンします"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.geometries/multisurface/clone/
 ---
 ## MultiSurface.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override Geometry Clone()
@@ -22,7 +22,7 @@ public override Geometry Clone()
 
 * class [Geometry](../../geometry/)
 * class [MultiSurface](../)
-* 名前空間 [Aspose.Gis.Geometries](../../multisurface/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: WebTile.AsPath
-second_title: Aspose.GIS for .NET API リファレンス
-description: WebTile 方法. タイル コンテンツをファイルへの URL またはパスとして表示します
+title: "WebTile.AsPath"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "WebTile メソッド。 タイルの内容を URL またはファイルへのパスとして提示します"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-タイル コンテンツをファイルへの URL またはパスとして表示します。
+タイルの内容を URL またはファイルへのパスとして提示します。
 
 ```csharp
 public abstract string AsPath()
@@ -21,7 +21,7 @@ public abstract string AsPath()
 ### 関連項目
 
 * class [WebTile](../)
-* 名前空間 [Aspose.Gis.Raster.Web](../../webtile/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

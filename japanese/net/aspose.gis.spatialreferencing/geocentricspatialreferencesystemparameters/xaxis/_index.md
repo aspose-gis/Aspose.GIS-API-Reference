@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.XAxis
-second_title: Aspose.GIS for .NET API リファレンス
-description: GeocentricSpatialReferenceSystemParameters 財産. X次元を表す地心 SRS の軸 本初子午線を指す軸
+title: "GeocentricSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "GeocentricSpatialReferenceSystemParameters プロパティ。プライム・メリディアンを指す X 軸を表すジオセントリック SRS の軸。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/xaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.XAxis property
 
-「X」次元を表す地心 SRS の軸 (本初子午線を指す軸)。
+ジオセントリック SRS の 'X' 次元を表す軸（本初子午線を指す軸）。
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis XAxis { get; set; }
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | 軸方向はありませんOther. |
+| ArgumentException | 軸の方向は Other ではありません。 |
 
 ### 関連項目
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

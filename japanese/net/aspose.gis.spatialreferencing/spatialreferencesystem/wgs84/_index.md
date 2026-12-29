@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.Wgs84
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 財産. WGS 84 EPSG4326 空間参照系.
+title: "SpatialReferenceSystem.Wgs84"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem プロパティ。 WGS 84 EPSG4326 空間参照系"
 type: docs
 weight: 330
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs84/
 ---
 ## SpatialReferenceSystem.Wgs84 property
 
-WGS 84 (EPSG:4326) 空間参照系.
+WGS 84 (EPSG:4326) 空間参照系です。
 
 ```csharp
 public static GeographicSpatialReferenceSystem Wgs84 { get; }
@@ -18,7 +18,7 @@ public static GeographicSpatialReferenceSystem Wgs84 { get; }
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

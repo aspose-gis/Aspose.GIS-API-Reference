@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: Aspose.GIS for .NET API リファレンス
-description: PointGeneratorOptions 財産. 生成されたセルにモードを配置します
+title: "PointGeneratorOptions.Place"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "PointGeneratorOptions プロパティ。生成されたセルの配置モード"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis.geotools/pointgeneratoroptions/place/
 ---
 ## PointGeneratorOptions.Place property
 
-生成されたセルにモードを配置します。
+生成されたセルの配置モード。
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
@@ -18,7 +18,7 @@ public GeneratorPlaces Place { get; set; }
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* 名前空間 [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

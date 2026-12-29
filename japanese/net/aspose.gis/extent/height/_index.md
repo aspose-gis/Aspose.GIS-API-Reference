@@ -1,14 +1,14 @@
 ---
-title: Extent.Height
-second_title: Aspose.GIS for .NET API リファレンス
-description: Extent 財産. エクステントの高さ
+title: "Extent.Height"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Extent プロパティ。範囲の高さ。"
 type: docs
 weight: 30
 url: /ja/net/aspose.gis/extent/height/
 ---
 ## Extent.Height property
 
-エクステントの高さ。
+エクステントの高さです。
 
 ```csharp
 public double Height { get; }
@@ -17,7 +17,7 @@ public double Height { get; }
 ### 関連項目
 
 * class [Extent](../)
-* 名前空間 [Aspose.Gis](../../extent/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

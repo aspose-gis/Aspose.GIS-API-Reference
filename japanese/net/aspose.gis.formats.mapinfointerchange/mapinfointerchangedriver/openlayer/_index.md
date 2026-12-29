@@ -1,54 +1,54 @@
 ---
-title: MapInfoInterchangeDriver.OpenLayer
-second_title: Aspose.GIS for .NET API リファレンス
-description: MapInfoInterchangeDriver 方法. 読み取り用にレイヤーを開きます
+title: "MapInfoInterchangeDriver.OpenLayer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "MapInfoInterchangeDriver メソッド。レイヤーを読み取り用に開きます。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/openlayer/
 ---
 ## OpenLayer(string, MapInfoInterchangeOptions) {#openlayer_5}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(string path, MapInfoInterchangeOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | String | ファイルへのパス。 |
-| options | MapInfoInterchangeOptions | ドライバー固有のオプション。 |
+| パス | String | ファイルへのパス。 |
+| オプション | MapInfoInterchangeOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* 名前空間 [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | DriverOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | DriverOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -56,27 +56,27 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [MapInfoInterchangeDriver](../)
-* 名前空間 [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenLayer(AbstractPath, MapInfoInterchangeOptions) {#openlayer_2}
 
-読み取り用にレイヤーを開きます。
+レイヤーを読み取り用に開きます。
 
 ```csharp
 public VectorLayer OpenLayer(AbstractPath path, MapInfoInterchangeOptions options)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| path | AbstractPath | ファイルへのパス。 |
-| options | MapInfoInterchangeOptions | ドライバー固有のオプション。 |
+| パス | AbstractPath | ファイルへのパス。 |
+| オプション | MapInfoInterchangeOptions | ドライバー固有のオプション。 |
 
 ### 戻り値
 
-のインスタンス[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+[`VectorLayer`](../../../aspose.gis/vectorlayer/) のインスタンスです。
 
 ### 関連項目
 
@@ -84,7 +84,7 @@ public VectorLayer OpenLayer(AbstractPath path, MapInfoInterchangeOptions option
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [MapInfoInterchangeOptions](../../mapinfointerchangeoptions/)
 * class [MapInfoInterchangeDriver](../)
-* 名前空間 [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,34 +1,34 @@
 ---
-title: SpatialReferenceSystem.CreateProjected
-second_title: Aspose.GIS for .NET API リファレンス
-description: SpatialReferenceSystem 方法. カスタム パラメータから予測 SRS を作成します
+title: "SpatialReferenceSystem.CreateProjected"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "SpatialReferenceSystem メソッド。カスタム パラメータから投影 SRS を作成します"
 type: docs
 weight: 380
 url: /ja/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-カスタム パラメータから予測 SRS を作成します。
+カスタムパラメータから投影 SRS を作成します。
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(
     ProjectedSpatialReferenceSystemParameters parameters, Identifier identifier = null)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| parameters | ProjectedSpatialReferenceSystemParameters | 作成元のパラメーター。 |
-| identifier | Identifier | SRS に添付される識別子。識別子をアタッチしても、他の SRS パラメータは変更されません. 識別子と SRS パラメータの一貫性を確保するのはあなた次第です. |
+| パラメータ | ProjectedSpatialReferenceSystemParameters | 作成元のパラメータ。 |
+| 識別子 | 識別子 | SRSに付与される識別子。識別子を付与しても他の SRS パラメータは変更されません。識別子と SRS パラメータの一貫性を確保するかどうかはあなた次第です。 |
 
 ### 戻り値
 
-新しい予測 SRS。
+新しい投影 SRS。
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| InvalidOperationException | パラメータのベース SRS は`null`. パラメータの投影法は`null` . |
+| InvalidOperationException | パラメータ内のベース SRS は `null` です。パラメータ内の投影方法は `null` です。 |
 
 ### 関連項目
 
@@ -36,7 +36,7 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 * class [ProjectedSpatialReferenceSystemParameters](../../projectedspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* 名前空間 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

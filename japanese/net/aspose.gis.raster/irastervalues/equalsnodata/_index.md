@@ -1,31 +1,31 @@
 ---
-title: IRasterValues.EqualsNoData
-second_title: Aspose.GIS for .NET API リファレンス
-description: IRasterValues 方法. 値が指定されたバンドの背景またはデータなしを表すかどうかを確認します
+title: "IRasterValues.EqualsNoData"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "IRasterValues メソッド。指定されたバンドで値が背景または NoData を表すかチェックします"
 type: docs
 weight: 100
 url: /ja/net/aspose.gis.raster/irastervalues/equalsnodata/
 ---
 ## IRasterValues.EqualsNoData method
 
-値が指定されたバンドの背景または「データなし」を表すかどうかを確認します。
+指定されたバンドで、その値が背景または「no data」を表すかどうかをチェックします。
 
 ```csharp
 public bool EqualsNoData(int bandIndex = 0)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| bandIndex | Int32 | バンドのインデックス。番号付けは 0 から始まります。 |
+| bandIndex | Int32 | バンドのインデックスです。番号は0から始まります。 |
 
 ### 戻り値
 
-背景または「データなし」を表す場合は「true」を返します。
+背景または 'no data' を表す場合は 'true' を返します。
 
 ### 関連項目
 
 * interface [IRasterValues](../)
-* 名前空間 [Aspose.Gis.Raster](../../irastervalues/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

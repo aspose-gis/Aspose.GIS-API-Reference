@@ -1,9 +1,9 @@
 ---
-title: Geometry.Null
-second_title: Aspose.GIS for .NET API リファレンス
-description: Geometry 財産. null ジオメトリのインスタンスを取得します
+title: "Geometry.Null"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "Geometry プロパティ。 null ジオメトリのインスタンスを取得します。"
 type: docs
-weight: 450
+weight: 460
 url: /ja/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
@@ -18,7 +18,7 @@ public static IGeometry Null { get; }
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* 名前空間 [Aspose.Gis.Geometries](../../geometry/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

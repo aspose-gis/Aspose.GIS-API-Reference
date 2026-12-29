@@ -1,22 +1,22 @@
 ---
-title: JoinOptions.ConditionComparer
-second_title: Aspose.GIS for .NET API リファレンス
-description: JoinOptions 財産. フィーチャの値を比較する際に使用するロジックを指定することでクエリで 2 つのレイヤーのフィーチャを関連付ける方法を定義します
+title: "JoinOptions.ConditionComparer"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "JoinOptions プロパティ。2 つのレイヤーのフィーチャーがクエリ内でどのように関連付けられるかを、フィーチャーの値を比較する際に使用するロジックを指定して定義します"
 type: docs
 weight: 20
 url: /ja/net/aspose.gis.relationship.joins/joinoptions/conditioncomparer/
 ---
 ## JoinOptions.ConditionComparer property
 
-フィーチャの値を比較する際に使用するロジックを指定することで、クエリで 2 つのレイヤーのフィーチャを関連付ける方法を定義します。
+2つのレイヤーのフィーチャーがクエリ内でどのように関連付けられるかを定義し、フィーチャーの値を比較する際に使用するロジックを指定します。
 
 ```csharp
 public IEqualityComparer<object> ConditionComparer { get; set; }
 ```
 
-### 備考
+## 備考
 
-デフォルトでは、2 つのオブジェクトが等しいかどうかを判断します:
+デフォルトでは、2 つのオブジェクトが等しいかどうかを判定します：
 
 ```csharp
 EqualityComparer<object>.Default;  
@@ -25,7 +25,7 @@ EqualityComparer<object>.Default;
 ### 関連項目
 
 * class [JoinOptions](../)
-* 名前空間 [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Combine
-second_title: Aspose.GIS for .NET API リファレンス
-description: AbstractPath 方法. これを組み合わせるAbstractPath指定されたパス コンポーネントで.
+title: "AbstractPath.Combine"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "AbstractPath メソッド。この AbstractPath と指定されたパスコンポーネントを結合します。"
 type: docs
 weight: 50
 url: /ja/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-これを組み合わせる[`AbstractPath`](../)指定されたパス コンポーネントで.
+この [`AbstractPath`](../) と指定されたパスコンポーネントを結合します。
 
 ```csharp
 public virtual AbstractPath Combine(string location)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| location | String | これに追加するパス コンポーネント[`AbstractPath`](../). |
+| location | String | この [`AbstractPath`](../) に追加するパスコンポーネントです。 |
 
 ### 戻り値
 
-新しい[`AbstractPath`](../)を指している[`Location`](../location/)これは、この場所の組み合わせです[`AbstractPath`](../)and 引数.
+この [`AbstractPath`](../) と引数の場所を組み合わせた [`Location`](../location/) を指す新しい [`AbstractPath`](../) です。
 
-### 備考
+## 備考
 
-通常、このメソッドは継承者によってオーバーライドされるべきではありません。デフォルトの implementation はこれを連結します[`Location`](../location/)引数を使用して、[`WithLocation`](../withlocation/)連結された文字列を引数とする メソッド。 結合結果は次のように定義されます: 引数が[`Separator`](../separator/)、組み合わせの結果は引数に等しくなります。そうでなければ、もし[`Location`](../location/)で終わる[`Separator`](../separator/), 組み合わせ結果は` +`;それ以外の場合、結果は次のようになります。` + +`
+通常、このメソッドは継承クラスでオーバーライドすべきではありません。デフォルト実装はこの [`Location`](../location/) と引数を連結し、連結した文字列を引数として [`WithLocation`](../withlocation/) メソッドを呼び出します。結合結果は以下のように定義されます：引数が [`Separator`](../separator/) で始まる場合、結合結果は引数と同じになります；それ以外で、[`Location`](../location/) が [`Separator`](../separator/) で終わる場合、結合結果は ` + ` と等しくなります；それ以外の場合、結果は ` + + ` と等しくなります。
 
 ### 関連項目
 
 * class [AbstractPath](../)
-* 名前空間 [Aspose.Gis](../../abstractpath/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

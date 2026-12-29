@@ -1,14 +1,14 @@
 ---
-title: RasterStatistics.Min
-second_title: Aspose.GIS for .NET API リファレンス
-description: RasterStatistics 財産. カウントされたセルまたはピクセル値の最小値.
+title: "RasterStatistics.Min"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "RasterStatistics プロパティ。 カウントされたセルまたはピクセル値の最小値"
 type: docs
 weight: 40
 url: /ja/net/aspose.gis.raster/rasterstatistics/min/
 ---
 ## RasterStatistics.Min property
 
-カウントされたセルまたはピクセル値の最小値.
+カウントされたセルまたはピクセル値の最小値。
 
 ```csharp
 public double? Min { get; }
@@ -17,7 +17,7 @@ public double? Min { get; }
 ### 関連項目
 
 * class [RasterStatistics](../)
-* 名前空間 [Aspose.Gis.Raster](../../rasterstatistics/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,22 +1,22 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeaturesSequence 方法. null に等しい属性を持つフィーチャを選択します
+title: "FeaturesSequence.WhereNull"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeaturesSequence メソッド。属性が null に等しいフィーチャを選択します。"
 type: docs
-weight: 130
+weight: 140
 url: /ja/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-null に等しい属性を持つフィーチャを選択します。
+属性が null のフィーチャを選択します。
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| attributeName | String | フィルタリングする属性。 |
+| attributeName | String | フィルタリングに使用する属性。 |
 
 ### 戻り値
 
@@ -24,14 +24,14 @@ public virtual FeaturesSequence WhereNull(string attributeName)
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentException | このフィーチャ シーケンスには、そのような名前の属性は存在しません。 |
+| ArgumentException | このフィーチャシーケンスにそのような名前の属性は存在しません。 |
 
 ### 関連項目
 
 * class [FeaturesSequence](../)
-* 名前空間 [Aspose.Gis](../../featuressequence/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

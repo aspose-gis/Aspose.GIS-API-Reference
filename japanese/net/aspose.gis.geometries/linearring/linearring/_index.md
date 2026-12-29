@@ -1,14 +1,14 @@
 ---
-title: LinearRing.LinearRing
-second_title: Aspose.GIS for .NET API リファレンス
-description: LinearRing コンストラクタ. の新しいインスタンスを初期化しますLinearRingclass.
+title: "LinearRing.LinearRing"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "LinearRing コンストラクタ。 LinearRing クラスの新しいインスタンスを初期化します"
 type: docs
 weight: 10
 url: /ja/net/aspose.gis.geometries/linearring/linearring/
 ---
 ## LinearRing() {#constructor}
 
-の新しいインスタンスを初期化します[`LinearRing`](../)class.
+[`LinearRing`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LinearRing()
@@ -17,61 +17,61 @@ public LinearRing()
 ### 関連項目
 
 * class [LinearRing](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linearring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(ILineString) {#constructor_1}
 
-の新しいインスタンスを初期化します[`LinearRing`](../)class.
+[`LinearRing`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LinearRing(ILineString other)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| other | ILineString | データをコピーするもう 1 つの行。 |
+| 他 | ILineString | データをコピーする元となる他のラインです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [ILineString](../../ilinestring/)
 * class [LinearRing](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linearring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-の新しいインスタンスを初期化します[`LinearRing`](../)class.
+[`LinearRing`](../) クラスの新しいインスタンスを初期化します。
 
 ```csharp
 public LinearRing(IEnumerable<IPoint> collection)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| collection | IEnumerable`1 | ポイントのコレクション。 |
+| コレクション | IEnumerable`1 | ポイントのコレクションです。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 
 ### 関連項目
 
 * interface [IPoint](../../ipoint/)
 * class [LinearRing](../)
-* 名前空間 [Aspose.Gis.Geometries](../../linearring/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

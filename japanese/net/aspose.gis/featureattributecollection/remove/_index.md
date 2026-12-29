@@ -1,53 +1,53 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Aspose.GIS for .NET API リファレンス
-description: FeatureAttributeCollection 方法. コレクションから属性を削除します
+title: "FeatureAttributeCollection.Remove"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "FeatureAttributeCollection メソッド。コレクションから属性を削除します"
 type: docs
 weight: 90
 url: /ja/net/aspose.gis/featureattributecollection/remove/
 ---
 ## Remove(string) {#remove_1}
 
-コレクションから属性を削除します。
+属性をコレクションから削除します。
 
 ```csharp
 public void Remove(string name)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| name | String | 属性の名前。 |
+| 名前 | String | 属性の名前。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
-| ArgumentNullException | 引数は`null`. |
+| ArgumentNullException | 引数は `null` です。 |
 | InvalidOperationException | コレクションはロックされています。 |
 
 ### 関連項目
 
 * class [FeatureAttributeCollection](../)
-* 名前空間 [Aspose.Gis](../../featureattributecollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Remove(int) {#remove}
 
-コレクションから属性を削除します。
+属性をコレクションから削除します。
 
 ```csharp
 public void Remove(int index)
 ```
 
-| パラメータ | タイプ | 説明 |
+| パラメーター | 型 | 説明 |
 | --- | --- | --- |
-| index | Int32 | 属性のインデックス。 |
+| インデックス | Int32 | 属性のインデックス。 |
 
 ### 例外
 
-| 例外 | 調子 |
+| 例外 | 条件 |
 | --- | --- |
 | InvalidOperationException | コレクションはロックされています。 |
 | ArgumentOutOfRangeException | インデックスが範囲外です。 |
@@ -55,7 +55,7 @@ public void Remove(int index)
 ### 関連項目
 
 * class [FeatureAttributeCollection](../)
-* 名前空間 [Aspose.Gis](../../featureattributecollection/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

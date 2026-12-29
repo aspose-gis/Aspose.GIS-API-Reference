@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.Clone
-second_title: Aspose.GIS for .NET API リファレンス
-description: PointLabelPlacement 方法. このインスタンスを複製します
+title: "PointLabelPlacement.Clone"
+second_title: "Aspose.GIS for .NET API リファレンス"
+description: "PointLabelPlacement メソッド。このインスタンスをクローンします。"
 type: docs
 weight: 70
 url: /ja/net/aspose.gis.rendering.labelings/pointlabelplacement/clone/
 ---
 ## PointLabelPlacement.Clone method
 
-このインスタンスを複製します。
+このインスタンスをクローンします。
 
 ```csharp
 public override LabelPlacement Clone()
@@ -22,7 +22,7 @@ public override LabelPlacement Clone()
 
 * class [LabelPlacement](../../labelplacement/)
 * class [PointLabelPlacement](../)
-* 名前空間 [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* 組み立て [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 
