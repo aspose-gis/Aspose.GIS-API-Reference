@@ -1,23 +1,23 @@
 ---
-title: Projection.ParametersNames
-second_title: Справочник по Aspose.GIS for .NET API
-description: Projection свойство. Получает перечисляемый набор имен параметров заданных для этой проекции
+title: "Projection.ParametersNames"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Projection. Получает перечисляемую коллекцию имён параметров, переданных этой проекции"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/projection/parametersnames/
 ---
 ## Projection.ParametersNames property
 
-Получает перечисляемый набор имен параметров, заданных для этой проекции
+Возвращает перечисляемую коллекцию имен параметров, переданных этой проекции
 
 ```csharp
 public IList<string> ParametersNames { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Projection](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

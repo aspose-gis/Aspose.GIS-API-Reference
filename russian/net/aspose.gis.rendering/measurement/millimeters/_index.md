@@ -1,14 +1,14 @@
 ---
-title: Measurement.Millimeters
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Возвращает новый экземплярИзмерение который представляет длину в миллиметрах.
+title: "Measurement.Millimeters"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Возвращает новый экземпляр Measurement, представляющий длину в миллиметрах"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering/measurement/millimeters/
 ---
 ## Measurement.Millimeters method
 
-Возвращает новый экземпляр`Измерение` который представляет длину в миллиметрах.
+Возвращает новый экземпляр `Measurement`, представляющий длину в миллиметрах.
 
 ```csharp
 public static Measurement Millimeters(double value)
@@ -16,16 +16,16 @@ public static Measurement Millimeters(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Количество миллиметров. |
+| значение | Double | Количество миллиметров. |
 
 ### Возвращаемое значение
 
-Новый экземпляр`Измерение` сорт.
+Новый экземпляр класса `Measurement`.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

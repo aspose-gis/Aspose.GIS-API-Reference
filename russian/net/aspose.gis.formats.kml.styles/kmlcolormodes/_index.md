@@ -1,29 +1,29 @@
 ---
-title: Enum KmlColorModes
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlColorModes перечисление. Определяет цветовой режим для графического элемента.
+title: "Перечисление KmlColorModes"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Formats.Kml.Styles.KmlColorModes. Указывает режим цвета для графического элемента"
 type: docs
-weight: 440
+weight: 2080
 url: /ru/net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 ## KmlColorModes enumeration
 
-Определяет цветовой режим для графического элемента.
+Указывает режим цвета для графического элемента.
 
 ```csharp
 public enum KmlColorModes
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Normal | `0` | Задает одно значение цвета. |
-| Random | `1` | Указывает на использование случайного значения цвета. |
+| Normal | `0` | Указывает одно значение цвета. |
+| Random | `1` | Указывает использовать случайное значение цвета. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

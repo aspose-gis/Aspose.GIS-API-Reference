@@ -1,14 +1,14 @@
 ---
-title: Extent.GrowX
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Увеличивает этот экстент вдоль оси X чтобы он включал указанное значение.
+title: "Extent.GrowX"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Увеличивает этот extent вдоль оси X, чтобы он включал указанное значение"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis/extent/growx/
 ---
 ## Extent.GrowX method
 
-Увеличивает этот экстент вдоль оси X, чтобы он включал указанное значение.
+Увеличивает эту область вдоль оси X так, чтобы она включала указанное значение.
 
 ```csharp
 public void GrowX(double value)
@@ -16,12 +16,12 @@ public void GrowX(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Значение для включения. |
+| значение | Double | Значение для включения. |
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

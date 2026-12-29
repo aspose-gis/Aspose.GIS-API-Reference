@@ -1,14 +1,14 @@
 ---
-title: RasterCellSize.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterCellSize метод. Возвращает строку которая представляет текущий объект.
+title: "RasterCellSize.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterCellSize. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.raster/rastercellsize/tostring/
 ---
 ## RasterCellSize.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [RasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../rastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

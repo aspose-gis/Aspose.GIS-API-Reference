@@ -1,14 +1,14 @@
 ---
-title: Struct RasterExpressionContext
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.RasterExpressionContext структура. Этот класс описывает контекст значения когда он считывает растровый канал.
+title: "Структура RasterExpressionContext"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Структура Aspose.Gis.Raster.RasterExpressionContext. Этот класс описывает контекст значения при чтении растровой полосы"
 type: docs
-weight: 1380
+weight: 3820
 url: /ru/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
 
-Этот класс описывает контекст значения, когда он считывает растровый канал.
+Этот класс описывает контекст значения при чтении растрового канала.
 
 ```csharp
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
@@ -18,14 +18,14 @@ public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 
 | Имя | Описание |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Создать экземпляр`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | Создайте экземпляр `RasterExpressionContext` |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Получает или задает значение столбца (координата x). Нумерация начинается с 0. |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Получает или задает значение строки (координата Y). Нумерация начинается с 0. |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | Получает или задаёт значение столбца (координата x). Нумерация начинается с 0. |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | Получает или задаёт значение строки (координата y). Нумерация начинается с 0. |
 
 ## Методы
 
@@ -33,12 +33,12 @@ public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 | --- | --- |
 | override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | Указывает, равны ли этот экземпляр и указанный объект. |
 | [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | Указывает, равен ли текущий объект другому объекту того же типа. |
-| override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Возвращает хэш-код для этого экземпляра. |
-| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Возвращает полное имя типа этого экземпляра. |
+| override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | Возвращает хеш‑код этого экземпляра. |
+| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | Возвращает полностью квалифицированное имя типа этого экземпляра. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

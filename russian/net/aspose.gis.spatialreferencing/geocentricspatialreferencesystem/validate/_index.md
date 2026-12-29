@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.Validate
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystem метод. Определите действительна ли эта SRS. ВидетьValidate для описания действительности.
+title: "GeocentricSpatialReferenceSystem.Validate"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeocentricSpatialReferenceSystem. Определяет, является ли эта СРС действительной. См. Validate для описания валидности"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/validate/
 ---
 ## GeocentricSpatialReferenceSystem.Validate method
 
-Определите, действительна ли эта SRS. Видеть[`Validate`](../../spatialreferencesystem/validate/) для описания действительности.
+Определить, является ли эта SRS действительной. См. [`Validate`](../../spatialreferencesystem/validate/) для описания валидности.
 
 ```csharp
 public override bool Validate(out string errorMessage)
@@ -16,16 +16,16 @@ public override bool Validate(out string errorMessage)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| errorMessage | String& | Описание недействительности (если результат`false`) |
+| errorMessage | String& | Описание недействительности (если результат `false`) |
 
 ### Возвращаемое значение
 
-Если эта SRS действительна -`true` , в противном случае -`false`.
+Если эта SRS действительна - `true`, иначе - `false`.
 
-### Смотрите также
+### См. также
 
 * class [GeocentricSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

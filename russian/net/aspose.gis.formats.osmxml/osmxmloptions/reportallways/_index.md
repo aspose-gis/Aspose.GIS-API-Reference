@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.ReportAllWays
-second_title: Справочник по Aspose.GIS for .NET API
-description: OsmXmlOptions свойство. Отмечать все пути как функции даже если они не имеют важных тегов или узлов.
+title: "OsmXmlOptions.ReportAllWays"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство OsmXmlOptions. Отчёт о всех путях как объектах, даже если они не имеют значимых тегов или узлов"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.osmxml/osmxmloptions/reportallways/
 ---
 ## OsmXmlOptions.ReportAllWays property
 
-Отмечать все пути как функции, даже если они не имеют важных тегов или узлов.
+Отчитываться обо всех путях как о объектах, даже если у них нет значимых тегов или узлов.
 
 ```csharp
 public bool ReportAllWays { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [OsmXmlOptions](../)
-* пространство имен [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

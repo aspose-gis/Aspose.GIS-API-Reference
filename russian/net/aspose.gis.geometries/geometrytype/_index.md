@@ -1,9 +1,9 @@
 ---
-title: Enum GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.GeometryType перечисление. Тип геометрии в слое.
+title: "Перечисление GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Geometries.GeometryType. Тип геометрии в слое"
 type: docs
-weight: 950
+weight: 2730
 url: /ru/net/aspose.gis.geometries/geometrytype/
 ---
 ## GeometryType enumeration
@@ -14,29 +14,29 @@ url: /ru/net/aspose.gis.geometries/geometrytype/
 public enum GeometryType
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Null | `0` | Тип геометрии не задан. |
+| Null | `0` | Тип геометрии не установлен. |
 | Mixed | `1` | Тип геометрии смешанный. |
-| Point | `2` | Геометрия[`IPoint`](../ipoint/) . |
-| LineString | `3` | Геометрия[`ILineString`](../ilinestring/) . |
-| LinearRing | `4` | Геометрия[`ILinearRing`](../ilinearring/) . |
-| CircularString | `5` | Геометрия[`ICircularString`](../icircularstring/) . |
-| CompoundCurve | `6` | Геометрия[`ICompoundCurve`](../icompoundcurve/) . |
-| CurvePolygon | `7` | Геометрия[`ICurvePolygon`](../icurvepolygon/) . |
-| Polygon | `8` | Геометрия[`IPolygon`](../ipolygon/) . |
-| MultiPoint | `9` | Геометрия[`IMultiPoint`](../imultipoint/) . |
-| MultiCurve | `10` | Геометрия[`IMultiCurve`](../imulticurve/) . |
-| MultiLineString | `11` | Геометрия[`IMultiLineString`](../imultilinestring/) . |
-| MultiSurface | `12` | Геометрия[`IMultiSurface`](../imultisurface/) . |
-| MultiPolygon | `13` | Геометрия[`IMultiPolygon`](../imultipolygon/) . |
-| GeometryCollection | `14` | Геометрия[`IGeometryCollection`](../igeometrycollection/) . |
+| Point | `2` | Геометрия является [`IPoint`](../ipoint/). |
+| LineString | `3` | Геометрия является [`ILineString`](../ilinestring/). |
+| LinearRing | `4` | Геометрия является [`ILinearRing`](../ilinearring/). |
+| CircularString | `5` | Геометрия является [`ICircularString`](../icircularstring/). |
+| CompoundCurve | `6` | Геометрия является [`ICompoundCurve`](../icompoundcurve/). |
+| CurvePolygon | `7` | Геометрия является [`ICurvePolygon`](../icurvepolygon/). |
+| Polygon | `8` | Геометрия является [`IPolygon`](../ipolygon/). |
+| MultiPoint | `9` | Геометрия является [`IMultiPoint`](../imultipoint/). |
+| MultiCurve | `10` | Геометрия является [`IMultiCurve`](../imulticurve/). |
+| MultiLineString | `11` | Геометрия является [`IMultiLineString`](../imultilinestring/). |
+| MultiSurface | `12` | Геометрия является [`IMultiSurface`](../imultisurface/). |
+| MultiPolygon | `13` | Геометрия является [`IMultiPolygon`](../imultipolygon/). |
+| GeometryCollection | `14` | Геометрия является [`IGeometryCollection`](../igeometrycollection/). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

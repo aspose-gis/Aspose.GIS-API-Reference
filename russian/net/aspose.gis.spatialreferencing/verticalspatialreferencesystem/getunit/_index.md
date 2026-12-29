@@ -1,14 +1,14 @@
 ---
-title: VerticalSpatialReferenceSystem.GetUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalSpatialReferenceSystem метод. ПолучитьUnitразмера.
+title: "VerticalSpatialReferenceSystem.GetUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VerticalSpatialReferenceSystem. Получить Unit измерения."
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getunit/
 ---
 ## VerticalSpatialReferenceSystem.GetUnit method
 
-Получить[`Unit`](../../unit/)размера.
+Получить [`Unit`](../../unit/) измерения.
 
 ```csharp
 public override Unit GetUnit(int dimension)
@@ -16,23 +16,23 @@ public override Unit GetUnit(int dimension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dimension | Int32 | Количество измерений. |
+| измерение | Int32 | Количество измерений. |
 
 ### Возвращаемое значение
 
-Единица измерения.
+Unit измерения.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* меньше 0 или больше или равно[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* меньше 0 или больше либо равно [`DimensionsCount`](../dimensionscount/) |
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [VerticalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

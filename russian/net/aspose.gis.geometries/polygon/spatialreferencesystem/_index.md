@@ -1,24 +1,24 @@
 ---
-title: Polygon.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon свойство. Получает SpatialReferenceSystem этого экземпляра. Это свойство может бытьnull  is SpatialReferenceSystem is unknown. Назначение новой SpatialReferenceSystem не будет выполнять никакого преобразования координат изменится только привязка.
+title: "Polygon.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Polygon. Возвращает SpatialReferenceSystem этого экземпляра. Это свойство может быть null, если SpatialReferenceSystem неизвестен. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка."
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geometries/polygon/spatialreferencesystem/
 ---
 ## Polygon.SpatialReferenceSystem property
 
-Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть`null` , is SpatialReferenceSystem is unknown. Назначение новой SpatialReferenceSystem не будет выполнять никакого преобразования координат, изменится только привязка.
+Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть `null`, если SpatialReferenceSystem неизвестна. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка.
 
 ```csharp
 public override SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: Drivers.XyzTiles
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для тайловой вебкарты такой как OpenStreetMaps Google Maps и т. д.
+title: "Drivers.XyzTiles"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для тайловой веб-карты, такой как OpenStreetMaps, Google Maps и др."
 type: docs
-weight: 190
+weight: 260
 url: /ru/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-Драйвер для тайловой веб-карты, такой как OpenStreetMaps, Google Maps и т. д.
+Драйвер для тайловой веб‑карты, такой как OpenStreetMaps, Google Maps и др.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

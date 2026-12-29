@@ -1,14 +1,14 @@
 ---
-title: FileDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "FileDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FileDriver. Определяет, поддерживается ли указанная система координат драйвером"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis/filedriver/supportsspatialreferencesystem/
 ---
 ## FileDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public abstract bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли указанная система пространственной привязки драйвером. `null` считается поддерживаемым любым драйвером.
+Булево значение, указывающее, поддерживается ли указанная система координат драйвером. `null` считается поддерживаемым любым драйвером.
 
-### Примечания
+## Примечания
 
-Если система пространственной привязки не поддерживается, и вы передаете ее в[`CreateLayer`](../createlayer/) метод, аNotSupportedException будет брошен.
+Если система координат не поддерживается, и вы передаете её в метод [`CreateLayer`](../createlayer/), будет выброшено исключение NotSupportedException.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

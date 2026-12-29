@@ -1,24 +1,24 @@
 ---
-title: RasterColorizer.Null
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterColorizer свойство. NullColorizer ничего не рисует и эффективно пропускает рендеринг ячеек к которым он применяется.
+title: "RasterColorizer.Null"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "RasterColorizer свойство. Эта NullColorizer ничего не рисует и эффективно пропускает отрисовку ячеек, к которым она применяется."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.colorizers/rastercolorizer/null/
 ---
 ## RasterColorizer.Null property
 
-[`NullColorizer`](../../nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым он применяется.
+Эта [`NullColorizer`](../../nullcolorizer/) ничего не рисует и эффективно пропускает отрисовку ячеек, к которым она применяется.
 
 ```csharp
 public static NullColorizer Null { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [NullColorizer](../../nullcolorizer/)
 * class [RasterColorizer](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../rastercolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

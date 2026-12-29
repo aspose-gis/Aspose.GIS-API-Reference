@@ -1,24 +1,24 @@
 ---
-title: Surface.Dimension
-second_title: Справочник по Aspose.GIS for .NET API
-description: Surface свойство. Получает топологическую размерность этогоGeometry .
+title: "Surface.Dimension"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Surface. Возвращает топологическое измерение этой Geometry"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/surface/dimension/
 ---
 ## Surface.Dimension property
 
-Получает топологическую размерность этого[`Geometry`](../../geometry/) .
+Возвращает топологическое измерение этой [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Surface](../)
-* пространство имен [Aspose.Gis.Geometries](../../surface/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

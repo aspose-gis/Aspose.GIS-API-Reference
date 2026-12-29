@@ -1,7 +1,7 @@
 ---
-title: Geometry.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry свойство. Получает тип геометрии.
+title: "Geometry.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Geometry. Возвращает тип геометрии."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/geometry/geometrytype/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis.geometries/geometry/geometrytype/
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../geometrytype/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

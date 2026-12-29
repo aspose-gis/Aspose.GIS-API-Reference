@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.ZAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters свойство. Ось геоцентрической SRS описывающая измерение Z ось указывающая на северный или южный полюс. По умолчанию используется ось сNorth направление.
+title: "GeocentricSpatialReferenceSystemParameters.ZAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeocentricSpatialReferenceSystemParameters. Ось геоцентрической ССР, описывающая ось измерения Z, указывающую на северный или южный полюс. По умолчанию — ось с направлением на север"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/zaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.ZAxis property
 
-Ось геоцентрической SRS, описывающая измерение «Z» (ось, указывающая на северный или южный полюс). По умолчанию используется ось сNorth направление.
+Ось геоцентрической СКП, описывающая измерение 'Z' (ось, указывающая на северный или южный полюс). По умолчанию ось с направлением на север.
 
 ```csharp
 public Axis ZAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis ZAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Направление оси неNorth илиSouth . |
+| ArgumentException | Направление оси не северное и не южное. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

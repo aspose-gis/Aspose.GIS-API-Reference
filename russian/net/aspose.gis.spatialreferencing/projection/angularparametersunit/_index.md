@@ -1,7 +1,7 @@
 ---
-title: Projection.AngularParametersUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: Projection свойство. Единица используемая для угловых параметров.
+title: "Projection.AngularParametersUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Projection. Единица, используемая для угловых параметров"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.spatialreferencing/projection/angularparametersunit/
 public Unit AngularParametersUnit { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [Projection](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

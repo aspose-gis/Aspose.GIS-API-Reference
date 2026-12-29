@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence свойство. Получает систему пространственной привязки этой последовательности объектов.
+title: "FeaturesSequence.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeaturesSequence. Получает систему пространственных координат этой последовательности объектов"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/featuressequence/spatialreferencesystem/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis/featuressequence/spatialreferencesystem/
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-Пространственная система отсчета. Возможно`null` если это неизвестно.
+Система пространственных координат. Может быть `null`, если неизвестна.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

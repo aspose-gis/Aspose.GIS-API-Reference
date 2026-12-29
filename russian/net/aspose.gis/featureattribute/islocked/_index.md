@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает значение указывающее заблокирован ли этот атрибут.
+title: "FeatureAttribute.IsLocked"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Получает значение, указывающее, заблокирован ли этот атрибут"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/featureattribute/islocked/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis/featureattribute/islocked/
 public bool IsLocked { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот атрибут заблокирован; в противном случае,`false` .
+`true` если этот атрибут заблокирован; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

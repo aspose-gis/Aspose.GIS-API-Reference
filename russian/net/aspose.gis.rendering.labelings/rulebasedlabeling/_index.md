@@ -1,14 +1,14 @@
 ---
-title: Class RuleBasedLabeling
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.RuleBasedLabeling сорт. Применяет маркировку к объекту в соответствии с определенными пользователем правилами.
+title: "Класс RuleBasedLabeling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Labelings.RuleBasedLabeling. Применяет маркировку к объекту в соответствии с пользовательскими правилами"
 type: docs
-weight: 1690
+weight: 4140
 url: /ru/net/aspose.gis.rendering.labelings/rulebasedlabeling/
 ---
 ## RuleBasedLabeling class
 
-Применяет маркировку к объекту в соответствии с определенными пользователем правилами.
+Применяет маркировку к объекту в соответствии с пользовательскими правилами.
 
 ```csharp
 public class RuleBasedLabeling : Labeling, IReadOnlyList<LabelingRule>
@@ -20,7 +20,7 @@ public class RuleBasedLabeling : Labeling, IReadOnlyList<LabelingRule>
 | --- | --- |
 | [RuleBasedLabeling](rulebasedlabeling/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -32,15 +32,15 @@ public class RuleBasedLabeling : Labeling, IReadOnlyList<LabelingRule>
 | Имя | Описание |
 | --- | --- |
 | [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add)(LabelingRule) | Добавляет правило. |
-| [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add_1)(Func&lt;Feature, bool&gt;, Labeling) | Добавляет новый[`LabelingRule`](../labelingrule/) . |
-| [AddElseRule](../../aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/)(Labeling) | Добавляет метку, которая будет применяться к функциям, которые не соответствуют ни одному правилу фильтрации. |
+| [Add](../../aspose.gis.rendering.labelings/rulebasedlabeling/add/#add_1)(Func&lt;Feature, bool&gt;, Labeling) | Добавляет новый [`LabelingRule`](../labelingrule/). |
+| [AddElseRule](../../aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/)(Labeling) | Добавляет маркировку, которая будет применяться к объектам, не соответствующим ни одному правилу фильтрации. |
 | [GetEnumerator](../../aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/)() | Возвращает перечислитель, который перебирает правила. |
 
-### Смотрите также
+### См. также
 
 * class [Labeling](../labeling/)
 * class [LabelingRule](../labelingrule/)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

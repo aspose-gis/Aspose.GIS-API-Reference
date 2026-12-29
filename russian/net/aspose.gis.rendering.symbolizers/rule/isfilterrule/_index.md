@@ -1,27 +1,27 @@
 ---
-title: Rule.IsFilterRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: Rule свойство. Получает значение указывающее является ли данное правило правиломфильтром.
+title: "Rule.IsFilterRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Rule свойство. Возвращает значение, указывающее, является ли это правило filterrule"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering.symbolizers/rule/isfilterrule/
 ---
 ## Rule.IsFilterRule property
 
-Получает значение, указывающее, является ли данное правило правилом-фильтром.
+Возвращает значение, указывающее, является ли это правило "filter-rule".
 
 ```csharp
 public bool IsFilterRule { get; }
 ```
 
-### Примечания
+## Примечания
 
-«правило фильтра» применяет символизатор к объекту, если[`Filter`](../filter/) возвращается`true` для функции.
+"filter-rule" применяет символизатор к объекту, если [`Filter`](../filter/) возвращает `true` для объекта.
 
-### Смотрите также
+### См. также
 
 * class [Rule](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

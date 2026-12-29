@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.AsInMemory
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Создать клон слоя в формате InMemory.
+title: "VectorLayer.AsInMemory"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Создаёт клон слоя в формате InMemory"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/vectorlayer/asinmemory/
 ---
 ## VectorLayer.AsInMemory method
 
-Создать клон слоя в формате InMemory.
+Создайте клон слоя в формате InMemory.
 
 ```csharp
 public VectorLayer AsInMemory()
@@ -18,10 +18,10 @@ public VectorLayer AsInMemory()
 
 Слой InMemory.
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

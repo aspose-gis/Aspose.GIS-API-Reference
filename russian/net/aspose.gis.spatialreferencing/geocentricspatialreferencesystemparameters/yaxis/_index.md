@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.YAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters свойство. Ось геоцентрической SRS описывающая измерение Y ось указывающая влево или вправо от оси X в экваториальной плоскости. По умолчанию используется ось сEast направление.
+title: "GeocentricSpatialReferenceSystemParameters.YAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeocentricSpatialReferenceSystemParameters. Ось геоцентрической ССР, описывающая ось измерения Y, указывающую влево или вправо от оси X на экваториальной плоскости. По умолчанию — ось с направлением на восток"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/yaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.YAxis property
 
-Ось геоцентрической SRS, описывающая измерение Y (ось, указывающая влево или вправо от оси X в экваториальной плоскости). По умолчанию используется ось сEast направление.
+Ось геоцентрической СКП, описывающая измерение 'Y' (ось, указывающая влево или вправо от оси X на экваториальной плоскости). По умолчанию ось с направлением на восток.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis YAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Направление оси неWest илиEast . |
+| ArgumentException | Направление оси не западное и не восточное. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

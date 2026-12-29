@@ -1,23 +1,23 @@
 ---
-title: KmlIconStyle.Heading
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlIconStyle свойство. Направление север юг восток запад в десятичных градусах. Диапазон значений от 0 север до 360 градусов. Значение по умолчанию  0.
+title: "KmlIconStyle.Heading"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlIconStyle. Направление Север, Юг, Восток, Запад в десятичных градусах. Значения находятся в диапазоне от 0 (Север) до 360 градусов. Значение по умолчанию — 0"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.kml.styles/kmliconstyle/heading/
 ---
 ## KmlIconStyle.Heading property
 
-Направление (север, юг, восток, запад) в десятичных градусах. Диапазон значений от 0 (север) до 360 градусов. Значение по умолчанию — «0».
+Направление (Север, Юг, Восток, Запад) в десятичных градусах. Значения варьируются от 0 (Север) до 360 градусов. Значение по умолчанию — '0'.
 
 ```csharp
 public double Heading { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlIconStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

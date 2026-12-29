@@ -1,14 +1,14 @@
 ---
-title: RuleBasedSymbolizer.Add
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedSymbolizer метод. Добавляет новыйRule .
+title: "RuleBasedSymbolizer.Add"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RuleBasedSymbolizer. Добавляет новое Rule"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/add/
 ---
 ## Add(Func&lt;Feature, bool&gt;, VectorSymbolizer) {#add_1}
 
-Добавляет новый[`Rule`](../../rule/) .
+Добавляет новый [`Rule`](../../rule/).
 
 ```csharp
 public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
@@ -16,16 +16,16 @@ public void Add(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filter | Func`2 | Определяет, когда символизатор следует применять к объекту. |
-| symbolizer | VectorSymbolizer | Символизатор для применения к объекту, когда*filter* возвращает истину. |
+| filter | Func`2 | Определяет, когда символизатор должен применяться к объекту. |
+| symbolizer | VectorSymbolizer | Символизатор, применяемый к объекту, когда *filter* возвращает true. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [RuleBasedSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -39,19 +39,19 @@ public void Add(Rule rule)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rule | Rule | Правило добавить. |
+| правило | Rule | Правило для добавления. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

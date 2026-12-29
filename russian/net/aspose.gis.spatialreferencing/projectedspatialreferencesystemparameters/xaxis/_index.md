@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.XAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystemParameters свойство. Ось описывающая размер X горизонтальный. По умолчанию используется ось с восточным направлением.
+title: "ProjectedSpatialReferenceSystemParameters.XAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. Ось, описывающая горизонтальное измерение X. По умолчанию — ось, направленная на восток."
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/xaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.XAxis property
 
-Ось, описывающая размер X (горизонтальный). По умолчанию используется ось с восточным направлением.
+Ось, описывающая измерение X (горизонтальное). По умолчанию — ось, направленная на восток.
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis XAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Выбрасывается из сеттера, если направление оси не заданоEast илиWest . |
+| ArgumentException | Выбрасывается из сеттера, если направление оси не Восток или Запад. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

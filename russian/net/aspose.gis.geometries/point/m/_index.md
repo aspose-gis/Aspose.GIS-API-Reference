@@ -1,14 +1,14 @@
 ---
-title: Point.M
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point свойство. Получает или задает значение mкоординаты.
+title: "Point.M"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Point свойство. Возвращает или задает значение для координаты m"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/point/m/
 ---
 ## Point.M property
 
-Получает или задает значение m-координаты.
+Получает или задает значение для координаты m.
 
 ```csharp
 public double M { get; set; }
@@ -20,10 +20,10 @@ public double M { get; set; }
 | --- | --- |
 | InvalidOperationException | Геометрия не имеет координаты M. |
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

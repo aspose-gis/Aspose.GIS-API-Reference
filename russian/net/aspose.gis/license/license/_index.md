@@ -1,23 +1,47 @@
 ---
-title: License.License
-second_title: Справочник по Aspose.GIS for .NET API
-description: License строитель. Конструктор по умолчанию.
+title: "License.License"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор License. Инициализирует новый экземпляр этого класса"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/license/license/
 ---
 ## License constructor
 
-Конструктор по умолчанию.
+Инициализирует новый экземпляр этого класса.
 
 ```csharp
 public License()
 ```
 
-### Смотрите также
+## Примеры
+
+В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки и затем во встроенных ресурсах вызывающей сборки.
+
+```csharp
+[C#]
+
+License license = new License();
+license.SetLicense("MyLicense.lic");
+
+
+[Visual Basic]
+
+Dim license As license = New license
+License.SetLicense("MyLicense.lic")
+```
+
+файл jar компонента:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### См. также
 
 * class [License](../)
-* пространство имен [Aspose.Gis](../../license/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

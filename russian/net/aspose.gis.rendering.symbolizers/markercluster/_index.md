@@ -1,14 +1,14 @@
 ---
-title: Class MarkerCluster
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MarkerCluster сорт. Символизатор кластера маркеров.
+title: "Класс MarkerCluster"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.MarkerCluster. Символизатор кластеров маркеров"
 type: docs
-weight: 1840
+weight: 4290
 url: /ru/net/aspose.gis.rendering.symbolizers/markercluster/
 ---
 ## MarkerCluster class
 
-Символизатор кластера маркеров.
+Symbolizer кластеров маркеров.
 
 ```csharp
 public class MarkerCluster : VectorSymbolizer
@@ -18,21 +18,21 @@ public class MarkerCluster : VectorSymbolizer
 
 | Имя | Описание |
 | --- | --- |
-| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Инициализирует новый экземпляр`MarkerCluster` класс. |
-| [MarkerCluster](markercluster/#constructor)(Measurement) | Инициализирует новый экземпляр`MarkerCluster` класс. |
+| [MarkerCluster](markercluster/#constructor_1)(MarkerCluster) | Инициализирует новый экземпляр класса `MarkerCluster`. |
+| [MarkerCluster](markercluster/#constructor)(Measurement) | Инициализирует новый экземпляр класса `MarkerCluster`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Обратный вызов, который используется для настройки этого символизатора перед визуализацией центра кластера. |
+| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | Обратный вызов, используемый для настройки этого символизатора перед рендерингом центра кластера. |
 | [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | Указывает символизатор маркера в центре кластера. |
-| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | Задает символизатор маркера для вложенных точек кластера. По умолчанию[`Null`](../vectorsymbolizer/null/). |
+| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | Указывает символизатор маркера для вложенных точек кластера. По умолчанию используется [`Null`](../vectorsymbolizer/null/). |
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class SpatialReferenceSystemTransformation
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation сорт. Преобразование пространственной системы отсчета преобразует геометрию из исходной системы пространственной привязки в целевую систему пространственной привязки.
+title: "Класс SpatialReferenceSystemTransformation"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.SpatialReferencing.SpatialReferenceSystemTransformation. Преобразование пространственной системы координат преобразует геометрии из исходной пространственной системы координат в целевую."
 type: docs
-weight: 2260
+weight: 4710
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/
 ---
 ## SpatialReferenceSystemTransformation class
 
-Преобразование пространственной системы отсчета преобразует геометрию из исходной системы пространственной привязки в целевую систему пространственной привязки.
+Преобразование системы пространственных ссылок преобразует геометрии из исходной системы пространственных ссылок в целевую систему пространственных ссылок.
 
 ```csharp
 public class SpatialReferenceSystemTransformation
@@ -18,24 +18,24 @@ public class SpatialReferenceSystemTransformation
 
 | Имя | Описание |
 | --- | --- |
-| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Создает новый экземпляр. |
+| [SpatialReferenceSystemTransformation](spatialreferencesystemtransformation/)(SpatialReferenceSystem, SpatialReferenceSystem) | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Исходная система пространственной привязки. |
-| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Целевая система пространственной привязки. |
+| [Source](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/) { get; } | Исходная система пространственных координат. |
+| [Target](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/target/) { get; } | Целевая система пространственных координат. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Преобразует геометрию из исходной системы пространственной привязки в целевую систему пространственной привязки. |
+| [Transform](../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/)(IGeometry) | Преобразует геометрию из исходной системы пространственных координат в целевую систему пространственных координат. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

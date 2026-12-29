@@ -1,14 +1,14 @@
 ---
-title: Class GisException
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GisException сорт. Исключение возникающее при возникновении ошибки при обработке данных ГИС.
+title: "Класс GisException"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GisException. Исключение, которое выбрасывается, когда происходит ошибка при обработке GIS‑данных"
 type: docs
-weight: 1240
+weight: 3020
 url: /ru/net/aspose.gis/gisexception/
 ---
 ## GisException class
 
-Исключение, возникающее при возникновении ошибки при обработке данных ГИС.
+Исключение, которое выбрасывается при возникновении ошибки во время обработки GIS-данных.
 
 ```csharp
 public class GisException : Exception
@@ -18,13 +18,13 @@ public class GisException : Exception
 
 | Имя | Описание |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | Инициализирует новый экземпляр`GisException` класс. |
-| [GisException](gisexception/#constructor_1)(string) | Инициализирует новый экземпляр`GisException` класс. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | Инициализирует новый экземпляр`GisException` класс. |
+| [GisException](gisexception/#constructor)() | Инициализирует новый экземпляр класса `GisException`. |
+| [GisException](gisexception/#constructor_1)(string) | Инициализирует новый экземпляр класса `GisException`. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | Инициализирует новый экземпляр класса `GisException`. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

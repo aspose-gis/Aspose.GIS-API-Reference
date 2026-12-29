@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer свойство. Получает тип геометрии для слоя.
+title: "VectorLayer.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VectorLayer. Возвращает тип геометрии слоя"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis/vectorlayer/geometrytype/
@@ -14,7 +14,7 @@ url: /ru/net/aspose.gis/vectorlayer/geometrytype/
 public abstract GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
@@ -24,11 +24,11 @@ public abstract GeometryType GeometryType { get; }
 | --- | --- |
 | InvalidOperationException | выбрасывается, если слой открыт только для записи. |
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../../aspose.gis.geometries/geometrytype/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

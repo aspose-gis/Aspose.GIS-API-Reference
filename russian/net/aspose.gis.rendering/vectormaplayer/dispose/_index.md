@@ -1,23 +1,23 @@
 ---
-title: VectorMapLayer.Dispose
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorMapLayer метод. Удаляет ресурсы.
+title: "VectorMapLayer.Dispose"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorMapLayer. Освобождает ресурсы"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering/vectormaplayer/dispose/
 ---
 ## VectorMapLayer.Dispose method
 
-Удаляет ресурсы.
+Освобождает ресурсы.
 
 ```csharp
 public override void Dispose()
 ```
 
-### Смотрите также
+### См. также
 
 * class [VectorMapLayer](../)
-* пространство имен [Aspose.Gis.Rendering](../../vectormaplayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

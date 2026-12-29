@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.HasPrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystem свойство. Возвратtrue  так как геоцентрические СКИ всегда имеют нулевой меридиан.
+title: "GeocentricSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeocentricSpatialReferenceSystem свойство. Возвращает true, так как геоцентрическая SRS всегда имеет главный меридиан"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasprimemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.HasPrimeMeridian property
 
-Возврат`true` , так как геоцентрические СКИ всегда имеют нулевой меридиан.
+Возвращает `true`, так как у геоцентрической SRS всегда есть главный меридиан.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeocentricSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.Equals
-second_title: Справочник по Aspose.GIS for .NET API
-description: PrecisionModel метод. Указывает равен ли текущий объект другому объекту того же типа.
+title: "PrecisionModel.Equals"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод PrecisionModel. Указывает, равен ли текущий объект другому объекту того же типа"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis/precisionmodel/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | Object | Объект для сравнения с этим объектом. |
+| другой | Object | Объект для сравнения с этим объектом. |
 
 ### Возвращаемое значение
 
-true, если текущий объект равен*other* параметр; в противном случае ложно.
+true, если текущий объект равен параметру *other*; иначе — false.
 
-### Смотрите также
+### См. также
 
 * class [PrecisionModel](../)
-* пространство имен [Aspose.Gis](../../precisionmodel/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public bool Equals(PrecisionModel other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | PrecisionModel | Объект для сравнения с этим объектом. |
+| другой | PrecisionModel | Объект для сравнения с этим объектом. |
 
 ### Возвращаемое значение
 
-true, если текущий объект равен*other* параметр; в противном случае ложно.
+true, если текущий объект равен параметру *other*; иначе — false.
 
-### Смотрите также
+### См. также
 
 * class [PrecisionModel](../)
-* пространство имен [Aspose.Gis](../../precisionmodel/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

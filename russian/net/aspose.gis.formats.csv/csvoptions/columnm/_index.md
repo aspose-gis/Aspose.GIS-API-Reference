@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnM
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvOptions свойство. Получает или задает имя столбца содержащего значение координаты M. Значение по умолчаниюnull .
+title: "CsvOptions.ColumnM"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CsvOptions. Получает или задаёт имя столбца, содержащего значение координаты M. По умолчанию null"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.csv/csvoptions/columnm/
 ---
 ## CsvOptions.ColumnM property
 
-Получает или задает имя столбца, содержащего значение координаты M. Значение по умолчанию:`null` .
+Получает или задает имя столбца, содержащего значение координаты M. По умолчанию `null`.
 
 ```csharp
 public string ColumnM { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Если значение столбца`null` или`empty string` он будет исключен из геометрии.
+Если значение столбца `null` или `empty string`, оно будет исключено из геометрии.
 
-### Смотрите также
+### См. также
 
 * class [CsvOptions](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

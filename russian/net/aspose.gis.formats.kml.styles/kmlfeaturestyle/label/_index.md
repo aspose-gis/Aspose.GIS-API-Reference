@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Label
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlFeatureStyle свойство. Указывает как отрисовываются метки объекта. Использованиеnull для указания отсутствующего стиля. Значение по умолчаниюnull .
+title: "KmlFeatureStyle.Label"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlFeatureStyle. Указывает, как рисуются подписи объекта. Используйте null, чтобы указать отсутствие стиля. Значение по умолчанию — null"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/label/
 ---
 ## KmlFeatureStyle.Label property
 
-Указывает, как отрисовываются метки объекта. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` .
+Указывает, как рисуются подписи объекта Feature. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`.
 
 ```csharp
 public KmlLabelStyle Label { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlLabelStyle](../../kmllabelstyle/)
 * class [KmlFeatureStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

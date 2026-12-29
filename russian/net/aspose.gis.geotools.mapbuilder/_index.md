@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.GeoTools.MapBuilder
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools namespace содержит классы представляющие геоинструменты.
+title: "Aspose.Gis.GeoTools.MapBuilder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.GeoTools содержит классы, представляющие гео‑инструменты."
 type: docs
-weight: 240
+weight: 520
 url: /ru/net/aspose.gis.geotools.mapbuilder/
 ---
-`Aspose.Gis.GeoTools` namespace содержит классы, представляющие геоинструменты.
+`Aspose.Gis.GeoTools` пространство имен содержит классы, представляющие гео‑инструменты.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | Варианты геометрии производства на поверхности или площади. |
-| [MapLayersGenerator](./maplayersgenerator/) | Генератор слоев карты |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | Опции для создания геометрий на поверхности или в области. |
+| [MapLayersGenerator](./maplayersgenerator/) | Генератор слоёв карты |
 
 

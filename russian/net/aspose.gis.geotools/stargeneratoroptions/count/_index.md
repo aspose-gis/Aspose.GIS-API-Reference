@@ -1,23 +1,23 @@
 ---
-title: StarGeneratorOptions.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions свойство. Количество создаваемых полигонов.
+title: "StarGeneratorOptions.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство StarGeneratorOptions. Количество полигонов для создания"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/count/
 ---
 ## StarGeneratorOptions.Count property
 
-Количество создаваемых полигонов.
+Количество полигонов для создания.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class License
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.License сорт. Предоставляет методы лицензирования компонента.
+title: "Класс License"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.License класс. Предоставляет методы для лицензирования компонента"
 type: docs
-weight: 1270
+weight: 3410
 url: /ru/net/aspose.gis/license/
 ---
 ## License class
 
-Предоставляет методы лицензирования компонента.
+Предоставляет методы для лицензирования компонента.
 
 ```csharp
 public class License
@@ -18,7 +18,7 @@ public class License
 
 | Имя | Описание |
 | --- | --- |
-| [License](license/)() | Конструктор по умолчанию. |
+| [License](license/)() | Инициализирует новый экземпляр этого класса. |
 
 ## Методы
 
@@ -27,9 +27,9 @@ public class License
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | Лицензирует компонент. |
 | [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | Лицензирует компонент. |
 
-### Примеры
+## Примеры
 
-В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки, а затем в встроенные ресурсы вызывающей сборки.
+В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки и затем во встроенных ресурсах вызывающей сборки.
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-### Смотрите также
+файл jar компонента:
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### См. также
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

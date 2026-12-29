@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasGeographicDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Составные SRS имеют географическую датум если какаялибо из базовых SRS имеет географическую датум.
+title: "CompoundSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundSpatialReferenceSystem. Составной SRS имеет географический датум, если любой из базовых SRS имеет географический датум."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasgeographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.HasGeographicDatum property
 
-Составные SRS имеют географическую датум, если какая-либо из базовых SRS имеет географическую датум.
+Составная СК имеет географический датум, если любой из базовых СК имеет географический датум.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

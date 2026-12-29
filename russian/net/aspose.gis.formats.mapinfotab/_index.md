@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.MapInfoTab
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.MapInfoTab namespace предоставляет классы для работы с форматом вкладок MapInfo.
+title: "Aspose.Gis.Formats.MapInfoTab"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Formats.MapInfoTab предоставляет классы для работы с форматом MapInfo Tab"
 type: docs
-weight: 150
+weight: 380
 url: /ru/net/aspose.gis.formats.mapinfotab/
 ---
-`Aspose.Gis.Formats.MapInfoTab` namespace предоставляет классы для работы с форматом вкладок MapInfo.
+`Aspose.Gis.Formats.MapInfoTab` пространство имен предоставляет классы для работы с форматом MapInfo Tab.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [MapInfoTabDriver](./mapinfotabdriver/) | Драйвер для формата вкладки MapInfo. |
-| [MapInfoTabOptions](./mapinfotaboptions/) | Специфичные для драйвера параметры для формата вкладки MapInfo. |
+| [MapInfoTabDriver](./mapinfotabdriver/) | Драйвер для формата MapInfo Tab. |
+| [MapInfoTabOptions](./mapinfotaboptions/) | Параметры драйвера для формата MapInfo Tab. |
 
 

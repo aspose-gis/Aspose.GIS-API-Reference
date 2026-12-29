@@ -1,14 +1,14 @@
 ---
-title: Class SimpleFill
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.SimpleFill сорт. Простой полигональный символ.
+title: "Класс SimpleFill"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.SimpleFill. Символизатор простого полигона"
 type: docs
-weight: 1940
+weight: 4390
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/
 ---
 ## SimpleFill class
 
-Простой полигональный символ.
+Простой символизатор полигонов.
 
 ```csharp
 public class SimpleFill : VectorSymbolizer
@@ -18,35 +18,35 @@ public class SimpleFill : VectorSymbolizer
 
 | Имя | Описание |
 | --- | --- |
-| [SimpleFill](simplefill/#constructor)() | Создает новый экземпляр. |
-| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Инициализирует новый экземпляр`SimpleFill` класс. |
+| [SimpleFill](simplefill/#constructor)() | Создаёт новый экземпляр. |
+| [SimpleFill](simplefill/#constructor_1)(SimpleFill) | Инициализирует новый экземпляр класса `SimpleFill`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Обратный вызов, который используется для настройки этого символизатора перед визуализацией функции. |
-| [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Задает цвет и прозрачность заливки. |
-| [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Определяет стиль заливки. |
-| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Определяет горизонтальное смещение от местоположения точки до визуализируемой формы. |
-| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Определяет цвет и прозрачность линии. |
-| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Определяет расстояние от начала линии до начала штрихового узора. |
-| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Задает массив расстояний, определяющий длину чередующихся дефисов и пробелов в пунктирных линиях. |
-| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Определяет способ отображения линий на пересечении линейных сегментов. |
-| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Указывает, как должны быть нарисованы линии символов. |
-| [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplefill/strokewidth/) { get; set; } | Определяет ширину линии. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Определяет вертикальное смещение от положения многоугольника до визуализируемой формы. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplefill/featurebasedconfiguration/) { get; set; } | Обратный вызов, используемый для настройки этого символизатора перед отрисовкой объекта. |
+| [FillColor](../../aspose.gis.rendering.symbolizers/simplefill/fillcolor/) { get; set; } | Указывает цвет и прозрачность заливки. |
+| [FillStyle](../../aspose.gis.rendering.symbolizers/simplefill/fillstyle/) { get; set; } | Указывает стиль заливки. |
+| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplefill/horizontaloffset/) { get; set; } | Указывает горизонтальное смещение от положения точки до отрисованной формы. |
+| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplefill/strokecolor/) { get; set; } | Указывает цвет и прозрачность, применяемые к линии. |
+| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/) { get; set; } | Указывает расстояние от начала линии до начала шаблона пунктиров. |
+| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplefill/strokedashpattern/) { get; set; } | Указывает массив расстояний, определяющий длину чередующихся штрихов и пробелов в пунктирных линиях. |
+| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/) { get; set; } | Определяет, как линии отрисовываются на пересечении сегментов линии. |
+| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplefill/strokestyle/) { get; set; } | Указывает, как должны быть нарисованы линии символа. |
+| [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplefill/strokewidth/) { get; set; } | Указывает ширину линии. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplefill/verticaloffset/) { get; set; } | Указывает вертикальное смещение от положения полигона до отрисованной формы. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Клонирует этот экземпляр. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simplefill/clone/)() | Создаёт клон этого экземпляра. |
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

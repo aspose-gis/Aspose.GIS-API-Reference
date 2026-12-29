@@ -1,7 +1,7 @@
 ---
-title: ICurve.StartPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: ICurve свойство. Возвращает копию начальной точки кривой.
+title: "ICurve.StartPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ICurve свойство. Возвращает копию начальной точки кривой"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/icurve/startpoint/
@@ -20,11 +20,11 @@ public IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Геометрия пуста. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../icurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

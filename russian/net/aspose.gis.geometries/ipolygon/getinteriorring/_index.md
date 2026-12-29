@@ -1,14 +1,14 @@
 ---
-title: IPolygon.GetInteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: IPolygon метод. Получает внутреннее кольцо по его индексу.
+title: "IPolygon.GetInteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IPolygon. Возвращает внутреннее кольцо по его индексу"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/ipolygon/getinteriorring/
 ---
 ## IPolygon.GetInteriorRing method
 
-Получает внутреннее кольцо по его индексу.
+Возвращает внутреннее кольцо по его индексу.
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
@@ -16,17 +16,17 @@ public ILinearRing GetInteriorRing(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс. |
+| индекс | Int32 | Индекс. |
 
 ### Возвращаемое значение
 
 Внутреннее кольцо.
 
-### Смотрите также
+### См. также
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../ipolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

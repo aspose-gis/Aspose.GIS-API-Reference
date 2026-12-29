@@ -1,24 +1,24 @@
 ---
-title: MultiBandColor.RedBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiBandColor свойство. Определяет красный компонент для нашего растра.
+title: "MultiBandColor.RedBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MultiBandColor. Указывает красный компонент нашего растра"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering.colorizers/multibandcolor/redband/
 ---
 ## MultiBandColor.RedBand property
 
-Определяет красный компонент для нашего растра.
+Задает красный компонент нашего растрового изображения.
 
 ```csharp
 public BandColor RedBand { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

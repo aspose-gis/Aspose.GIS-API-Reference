@@ -1,7 +1,7 @@
 ---
-title: KmlOptions.AutoId
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlOptions свойство. Автоматически генерировать идентификаторы
+title: "KmlOptions.AutoId"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlOptions. Автоматически генерировать идентификаторы"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.kml/kmloptions/autoid/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.formats.kml/kmloptions/autoid/
 public AutoIds AutoId { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [KmlOptions](../)
-* пространство имен [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

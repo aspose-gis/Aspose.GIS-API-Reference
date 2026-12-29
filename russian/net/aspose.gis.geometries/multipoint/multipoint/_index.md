@@ -1,23 +1,23 @@
 ---
-title: MultiPoint.MultiPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiPoint строитель. Инициализирует новый экземплярMultiPoint класс.
+title: "MultiPoint.MultiPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MultiPoint. Инициализирует новый экземпляр класса MultiPoint"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/multipoint/multipoint/
 ---
 ## MultiPoint constructor
 
-Инициализирует новый экземпляр[`MultiPoint`](../) класс.
+Инициализирует новый экземпляр класса [`MultiPoint`](../).
 
 ```csharp
 public MultiPoint()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MultiPoint](../)
-* пространство имен [Aspose.Gis.Geometries](../../multipoint/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

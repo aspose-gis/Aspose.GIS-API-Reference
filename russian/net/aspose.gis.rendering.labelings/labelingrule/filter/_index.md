@@ -1,24 +1,24 @@
 ---
-title: LabelingRule.Filter
-second_title: Справочник по Aspose.GIS for .NET API
-description: LabelingRule свойство. Определяет должно ли правило фильтра применять маркировку к объекту. Если возвращаетсяtrue используется маркировка в противном случае функция пропускается.
+title: "LabelingRule.Filter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LabelingRule. Определяет, должна ли filterrule применять маркировку к объекту. Если возвращает true, маркировка используется, иначе объект пропускается."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.labelings/labelingrule/filter/
 ---
 ## LabelingRule.Filter property
 
-Определяет, должно ли «правило фильтра» применять маркировку к объекту. Если возвращается`true` используется маркировка; в противном случае функция пропускается.
+Определяет, должно ли "filter-rule" применять маркировку к объекту. Если возвращает `true`, маркировка используется; иначе объект пропускается.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [LabelingRule](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

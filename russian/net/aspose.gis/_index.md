@@ -1,56 +1,57 @@
 ---
-title: Aspose.Gis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis пространство имен предоставляет классы для создания преобразования и изменения данных ГИС.
+title: "Aspose.Gis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis предоставляет классы для генерации, преобразования и модификации GIS‑данных."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/
 ---
-`Aspose.Gis` пространство имен предоставляет классы для создания, преобразования и изменения данных ГИС.
+`Aspose.Gis` пространство имён предоставляет классы для создания, конвертации и модификации GIS‑данных.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AbstractPath](./abstractpath/) | Ан`АннотацияПуть` является базовым классом для классов, указывающих уникальное местоположение в среде, похожей на файловую систему, , например, на локальную файловую систему, удаленное файловое хранилище или ZIP-архив и т. д. |
-| [AttributesConverterActions](./attributesconverteractions/) | Дополнительные действия с атрибутами целевого слоя. |
+| [AbstractPath](./abstractpath/) | `AbstractPath` — базовый класс для классов, которые указывают уникальное расположение в среде, похожей на файловую систему, такой как локальная файловая система, удалённое файловое хранилище или ZIP‑архив, среди прочего. |
+| [AttributesConverterActions](./attributesconverteractions/) | Необязательные действия с атрибутами целевого слоя. |
 | [ConversionOptions](./conversionoptions/) | Параметры преобразования данных между форматами. |
-| [DatabaseDriver](./databasedriver/) | Драйвер для определенного формата базы данных. |
-| [DatabaseDriverOptions](./databasedriveroptions/) | Параметры для[`DatabaseDriver`](../aspose.gis/databasedriver/) . |
-| [Dataset](./dataset/) | Набор данных — это набор[`VectorLayer`](../aspose.gis/vectorlayer/) экземпляры. |
-| [Driver](./driver/) | Базовый класс для драйверов к данным ГИС. |
-| [DriverOptions](./driveroptions/) | Параметры для[`Driver`](../aspose.gis/driver/) . |
+| [DatabaseDriver](./databasedriver/) | Драйвер для конкретного формата, основанного на базе данных. |
+| [DatabaseDriverOptions](./databasedriveroptions/) | Параметры для [`DatabaseDriver`](../aspose.gis/databasedriver/). |
+| [Dataset](./dataset/) | Набор данных представляет собой коллекцию экземпляров [`VectorLayer`](../aspose.gis/vectorlayer/). |
+| [Driver](./driver/) | Базовый класс для драйверов GIS‑данных. |
+| [DriverOptions](./driveroptions/) | Параметры для [`Driver`](../aspose.gis/driver/). |
 | [Drivers](./drivers/) | Драйверы для всех поддерживаемых форматов. |
-| [Extent](./extent/) | Двумерная пространственная ограничивающая рамка. |
-| [Feature](./feature/) | Географический объект, состоящий из геометрии и определенных пользователем атрибутов. |
-| [FeatureAttribute](./featureattribute/) | Атрибут[`Feature`](../aspose.gis/feature/) . |
-| [FeatureAttributeCollection](./featureattributecollection/) | А[`FeatureAttributeCollection`](../aspose.gis/featureattributecollection/) определяет, какие атрибуты доступны для[`Feature`](../aspose.gis/feature/) . |
-| [FeaturesSequence](./featuressequence/) | [`FeaturesSequence`](../aspose.gis/featuressequence/) представляет собой набор векторных объектов. |
-| [FeatureStyle](./featurestyle/) | Абстрактный корневой класс иерархии стилей пространственных объектов. |
-| [FileDriver](./filedriver/) | Драйвер для определенного формата файла. |
+| [Extent](./extent/) | Двумерный пространственный ограничивающий прямоугольник. |
+| [Feature](./feature/) | Географический объект, состоящий из геометрии и пользовательских атрибутов. |
+| [FeatureAttribute](./featureattribute/) | Атрибут [`Feature`](../aspose.gis/feature/). |
+| [FeatureAttributeCollection](./featureattributecollection/) | Коллекция [`FeatureAttributeCollection`](../aspose.gis/featureattributecollection/) определяет, какие атрибуты доступны для [`Feature`](../aspose.gis/feature/). |
+| [FeaturesSequence](./featuressequence/) | [`FeaturesSequence`](../aspose.gis/featuressequence/) представляет набор векторных объектов. |
+| [FeatureStyle](./featurestyle/) | Абстрактный корневой класс иерархии стилей объектов. |
+| [FileDriver](./filedriver/) | Драйвер для конкретного формата, основанного на файлах. |
 | [GeoConvert](./geoconvert/) | Преобразует координаты в/из различных форматов. |
-| [GisException](./gisexception/) | Исключение, возникающее при возникновении ошибки при обработке данных ГИС. |
-| [License](./license/) | Предоставляет методы лицензирования компонента. |
-| [Metered](./metered/) | Предоставляет методы для установки измеренного ключа. |
+| [GisException](./gisexception/) | Исключение, которое выбрасывается при возникновении ошибки во время обработки GIS-данных. |
+| [License](./license/) | Предоставляет методы для лицензирования компонента. |
+| [Metered](./metered/) | Предоставляет методы для установки измеряемого ключа. |
+| [MultiStreamPath](./multistreampath/) | Этот класс работает с форматами, содержащими несколько файлов. |
 | [NumericFormat](./numericformat/) | [`NumericFormat`](../aspose.gis/numericformat/) используются для форматирования общих числовых типов в тексте. |
-| [PrecisionModel](./precisionmodel/) | [`PrecisionModel`](../aspose.gis/precisionmodel/) указывает количество значащих цифр в координате. |
-| [RasterDriver](./rasterdriver/) | Драйвер для определенного растрового формата. |
-| [RasterDriverOptions](./rasterdriveroptions/) | Параметры для[`RasterDriver`](../aspose.gis/rasterdriver/) . |
-| [SavingOptions](./savingoptions/) | Варианты сохранения[`FeaturesSequence`](../aspose.gis/featuressequence/) в файл. |
-| [VectorLayer](./vectorlayer/) | Представляет собой векторный слой. Векторный слой представляет собой набор географических объектов, хранящихся в файле. |
+| [PrecisionModel](./precisionmodel/) | [`PrecisionModel`](../aspose.gis/precisionmodel/) указывает количество значимых цифр в координате. |
+| [RasterDriver](./rasterdriver/) | Драйвер для конкретного растрового формата. |
+| [RasterDriverOptions](./rasterdriveroptions/) | Параметры для [`RasterDriver`](../aspose.gis/rasterdriver/). |
+| [SavingOptions](./savingoptions/) | Параметры сохранения [`FeaturesSequence`](../aspose.gis/featuressequence/) в файл. |
+| [VectorLayer](./vectorlayer/) | Представляет векторный слой. Векторный слой — это набор географических объектов, хранящийся в файле. |
 ## Интерфейсы
 
 | Интерфейс | Описание |
 | --- | --- |
-| [IAttributesConverter](./iattributesconverter/) | Пользовательский преобразователь атрибутов слоя. |
+| [IAttributesConverter](./iattributesconverter/) | Пользовательский конвертер атрибутов слоя. |
 | [IFeatureStyle](./ifeaturestyle/) | Корневой класс интерфейса иерархии стилей объектов. |
-## перечисление
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
 | [AttributeDataType](./attributedatatype/) | Тип данных атрибута объекта. |
 | [AutoIds](./autoids/) | Автоматически генерировать идентификаторы. |
-| [PointFormats](./pointformats/) | [`PointFormats`](../aspose.gis/pointformats/) используются для преобразования координат в текст. |
-| [SpatialReferenceSystemMode](./spatialreferencesystemmode/) | Задает режим записи пространственной системы отсчета (SRS) в базу данных , если это неизвестная SRS. |
+| [PointFormats](./pointformats/) | [`PointFormats`](../aspose.gis/pointformats/) используются для преобразования координат в тексте. |
+| [SpatialReferenceSystemMode](./spatialreferencesystemmode/) | Указывает режим записи Spatial Reference System (SRS) в базе данных, если она неизвестна. |
 
 

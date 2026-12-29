@@ -1,7 +1,7 @@
 ---
-title: GdalDriver.CreateLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: GdalDriver метод. Создает слой и открывает его для добавления новых объектов.
+title: "GdalDriver.CreateLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GdalDriver. Создаёт слой и открывает его для добавления новых объектов"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.gdal/gdaldriver/createlayer/
@@ -17,29 +17,29 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
 | InvalidOperationException | Слой уже существует. |
-| NotSupportedException | Пространственная система отсчета не поддерживается драйвером. |
+| NotSupportedException | Система пространственных координат не поддерживается драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GdalDriver](../)
-* пространство имен [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

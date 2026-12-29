@@ -1,29 +1,29 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes перечисление. Управляет отображением или скрытием элемента.
+title: "Перечисление KmlDisplayModes"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes. Управляет тем, отображается элемент или скрыт"
 type: docs
-weight: 460
+weight: 2100
 url: /ru/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
 
-Управляет отображением или скрытием элемента.
+Управляет тем, отображается ли элемент или скрыт.
 
 ```csharp
 public enum KmlDisplayModes
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Show | `0` | Указывает на отображение элемента (известного как «по умолчанию» в спецификации kml). |
-| Hide | `1` | Указывает, чтобы скрыть элемент. |
+| Show | `0` | Указывает отображать элемент (известно как 'default' в спецификации kml). |
+| Hide | `1` | Указывает скрыть элемент. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

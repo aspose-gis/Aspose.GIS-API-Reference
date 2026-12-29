@@ -1,7 +1,7 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: OsmXmlOptions строитель. Создать новый экземпляр.
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор OsmXmlOptions. Создаёт новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
 public OsmXmlOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [OsmXmlOptions](../)
-* пространство имен [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

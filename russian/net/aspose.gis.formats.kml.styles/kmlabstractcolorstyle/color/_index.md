@@ -1,23 +1,23 @@
 ---
-title: KmlAbstractColorStyle.Color
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlAbstractColorStyle свойство. Определяет цвет графического элемента. Значение по умолчаниюWhite .
+title: "KmlAbstractColorStyle.Color"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlAbstractColorStyle. Указывает цвет графического элемента. Значение по умолчанию — White"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/
 ---
 ## KmlAbstractColorStyle.Color property
 
-Определяет цвет графического элемента. Значение по умолчаниюWhite .
+Указывает цвет графического элемента. Значение по умолчанию White.
 
 ```csharp
 public Color Color { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlAbstractColorStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

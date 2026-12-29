@@ -1,7 +1,7 @@
 ---
-title: TransformationException.TransformationException
-second_title: Справочник по Aspose.GIS for .NET API
-description: TransformationException строитель. Создать новый экземпляр.
+title: "TransformationException.TransformationException"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор TransformationException. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/transformationexception/transformationexception/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.spatialreferencing/transformationexception/transformatio
 public TransformationException()
 ```
 
-### Смотрите также
+### См. также
 
 * class [TransformationException](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -34,11 +34,11 @@ public TransformationException(string message)
 | --- | --- | --- |
 | message | String | Сообщение об ошибке. |
 
-### Смотрите также
+### См. также
 
 * class [TransformationException](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,12 +53,12 @@ public TransformationException(string message, Exception inner)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | String | Сообщение об ошибке. |
-| inner | Exception | Внутреннее исключение |
+| inner | Исключение | Внутреннее исключение |
 
-### Смотрите также
+### См. также
 
 * class [TransformationException](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../transformationexception/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../transformationexception/)
+* assembly [Aspose.GIS](../../../)
 
 

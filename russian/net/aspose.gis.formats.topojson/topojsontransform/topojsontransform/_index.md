@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: Справочник по Aspose.GIS for .NET API
-description: TopoJsonTransform строитель. Создать новый экземплярTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор TopoJsonTransform. Создать новый экземпляр TopoJsonTransform"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-Создать новый экземпляр[`TopoJsonTransform`](../) .
+Создать новый экземпляр [`TopoJsonTransform`](../).
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
@@ -16,21 +16,21 @@ public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, do
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xTranslate | Double | Переведите, чтобы применить к координате X. |
-| yTranslate | Double | Переведите, чтобы применить к координате Y. |
-| xScale | Double | Масштаб для применения к координате X. |
-| yScale | Double | Масштаб для применения к координате Y. |
+| xTranslate | Double | Смещение, применяемое к координате X. |
+| yTranslate | Double | Смещение, применяемое к координате Y. |
+| xScale | Double | Масштаб, применяемый к координате X. |
+| yScale | Double | Масштаб, применяемый к координате Y. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Одна из шкал равна 0. |
+| ArgumentException | Один из масштабов равен 0. |
 
-### Смотрите также
+### См. также
 
 * class [TopoJsonTransform](../)
-* пространство имен [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.PrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Возвращает нулевой меридиан этой SRS.
+title: "SpatialReferenceSystem.PrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. Возвращает главный меридиан этой СРС."
 type: docs
 weight: 160
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/
 ---
 ## SpatialReferenceSystem.PrimeMeridian property
 
-Возвращает нулевой меридиан этой SRS.
+Возвращает главный меридиан этой СРС.
 
 ```csharp
 public abstract PrimeMeridian PrimeMeridian { get; }
@@ -18,13 +18,13 @@ public abstract PrimeMeridian PrimeMeridian { get; }
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | Этот SRS не имеет нулевого меридиана.[`HasPrimeMeridian`](../hasprimemeridian/) |
+| InvalidOperationException | У этой СРС нет главного меридиана. [`HasPrimeMeridian`](../hasprimemeridian/) |
 
-### Смотрите также
+### См. также
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

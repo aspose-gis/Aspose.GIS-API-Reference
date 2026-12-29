@@ -1,7 +1,7 @@
 ---
-title: FeatureStyle.Null
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureStyle свойство. Получает экземпляр нулевого стиля.
+title: "FeatureStyle.Null"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureStyle. Возвращает экземпляр стиля null"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/featurestyle/null/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/featurestyle/null/
 public static IFeatureStyle Null { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IFeatureStyle](../../ifeaturestyle/)
 * class [FeatureStyle](../)
-* пространство имен [Aspose.Gis](../../featurestyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featurestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

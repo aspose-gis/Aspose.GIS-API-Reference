@@ -1,7 +1,7 @@
 ---
-title: RasterBand.DataType
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterBand свойство. Получает тип значений хранящихся в каждой ячейке.
+title: "RasterBand.DataType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterBand. Возвращает тип значений, хранящихся в каждой ячейке"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.raster/rasterband/datatype/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.raster/rasterband/datatype/
 public BandTypes DataType { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterband/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

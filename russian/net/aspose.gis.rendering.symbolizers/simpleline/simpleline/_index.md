@@ -1,30 +1,30 @@
 ---
-title: SimpleLine.SimpleLine
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLine строитель. Создает новый экземпляр.
+title: "SimpleLine.SimpleLine"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор SimpleLine. Создает новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/simpleline/simpleline/
 ---
 ## SimpleLine() {#constructor}
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public SimpleLine()
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimpleLine](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLine(SimpleLine) {#constructor_1}
 
-Инициализирует новый экземпляр[`SimpleLine`](../) класс.
+Инициализирует новый экземпляр класса [`SimpleLine`](../).
 
 ```csharp
 public SimpleLine(SimpleLine other)
@@ -32,18 +32,18 @@ public SimpleLine(SimpleLine other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | SimpleLine | Другой[`SimpleLine`](../) для копирования данных. |
+| other | SimpleLine | Другой [`SimpleLine`](../), из которого копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [SimpleLine](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Geometry.Touches
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Определяет соприкасаются ли эта геометрия и указанная геометрия.
+title: "Geometry.Touches"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Определяет, соприкасаются ли эта геометрия и указанная геометрия"
 type: docs
-weight: 420
+weight: 430
 url: /ru/net/aspose.gis.geometries/geometry/touches/
 ---
 ## Geometry.Touches method
@@ -16,33 +16,35 @@ public bool Touches(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия. |
+| другой | IGeometry | Геометрия. |
 
 ### Возвращаемое значение
 
-`true` если эта геометрия «пространственно касается» другой геометрии.`false` иначе.
+`true` если эта геометрия "spatially touches" другую геометрию. `false` в противном случае.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Примечания
+## Примечания
 
-Этот метод проверяет, соприкасаются ли геометрии друг с другом с точки зрения матрицы пересечения DE-9IM. Две геометрии соприкасаются друг с другом, если они имеют хотя бы одну общую граничную точку, но не имеют внутренних точек. То есть: две[`LineString`](../../linestring/)касаются друг друга, если они имеют общую конечную точку, но не имеют общего сегмента, два многоугольника касаются друг друга, если они имеют общую часть внешнего или внутреннего кольца, но их внутренние области не перекрываются. Этот метод эквивалентен: См. спецификацию простых функций OpenGIS для получения более подробной информации о DE-9IM и отношении «пространственное касание».
+Этот метод проверяет, соприкасаются ли геометрии друг с другом с точки зрения матрицы пересечения DE-9IM. Две геометрии соприкасаются, если у них есть хотя бы одна общая граничная точка, но нет внутренних точек. То есть: два [`LineString`](../../linestring/) соприкасаются, если они делят конечную точку, но не делят сегмент; два полигона соприкасаются, если они делят часть внешнего или внутреннего кольца, но их внутренности не перекрываются. Этот метод эквивалентен:
 
 ```csharp
 this.Relate(other, "FT*******") || this.Relate(other, "F**T*****") || this.Relate(other, "F***T****");
 ```
 
-### Смотрите также
+См. спецификацию OpenGIS Simple Features Specification для получения более подробной информации о DE-9IM и отношении "spatially touches".
+
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

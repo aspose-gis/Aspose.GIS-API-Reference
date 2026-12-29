@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.GetEnumerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedLabeling метод. Возвращает перечислитель который перебирает правила.
+title: "RuleBasedLabeling.GetEnumerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RuleBasedLabeling. Возвращает перечислитель, который перебирает правила."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/
@@ -18,11 +18,11 @@ public IEnumerator<LabelingRule> GetEnumerator()
 
 Перечислитель, который можно использовать для перебора правил.
 
-### Смотрите также
+### См. также
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

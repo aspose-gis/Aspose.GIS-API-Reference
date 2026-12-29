@@ -1,23 +1,23 @@
 ---
-title: NullColorizer.Instance
-second_title: Справочник по Aspose.GIS for .NET API
-description: NullColorizer свойство. Получает экземплярNullColorizer .
+title: "NullColorizer.Instance"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "NullColorizer свойство. Получает экземпляр NullColorizer"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-Получает экземпляр`NullColorizer` .
+Получает экземпляр `NullColorizer`.
 
 ```csharp
 public static NullColorizer Instance { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [NullColorizer](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

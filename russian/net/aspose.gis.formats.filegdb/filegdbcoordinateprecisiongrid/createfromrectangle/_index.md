@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.CreateFromRectangle
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbCoordinatePrecisionGrid метод. Создает новыйFileGdbCoordinatePrecisionGrid так что все значения внутри прямоугольника могут быть представлены.
+title: "FileGdbCoordinatePrecisionGrid.CreateFromRectangle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "FileGdbCoordinatePrecisionGrid метод. Создаёт новый FileGdbCoordinatePrecisionGrid так, чтобы все значения внутри прямоугольника были представимы"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/createfromrectangle/
 ---
 ## FileGdbCoordinatePrecisionGrid.CreateFromRectangle method
 
-Создает новый`FileGdbCoordinatePrecisionGrid` так что все значения внутри прямоугольника могут быть представлены.
+Создает новый `FileGdbCoordinatePrecisionGrid`, так чтобы все значения внутри прямоугольника были представимы.
 
 ```csharp
 public static FileGdbCoordinatePrecisionGrid CreateFromRectangle(IPoint p1, IPoint p2)
@@ -17,24 +17,24 @@ public static FileGdbCoordinatePrecisionGrid CreateFromRectangle(IPoint p1, IPoi
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | p1 | IPoint | Один угол прямоугольника. |
-| p2 | IPoint | Противоположный угол прямоугольника. Должен иметь такие же размеры, как*p1*. |
+| p2 | IPoint | Противоположный угол прямоугольника. Должен иметь те же размеры, что и *p1*. |
 
 ### Возвращаемое значение
 
-`FileGdbCoordinatePrecisionGrid`таким образом, что все значения внутри прямоугольника могут быть представлены. Значения вне прямоугольника не могут быть представлены, поэтому все координаты, которые будут записаны в FileGDB layer , должны быть внутри прямоугольника.
+Этот `FileGdbCoordinatePrecisionGrid` так, чтобы все значения внутри прямоугольника были представимы. Значения за пределами прямоугольника не представимы, поэтому все координаты, которые будут записаны в слой FileGDB, должны находиться внутри прямоугольника.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null` . |
-| ArgumentException | *p1* и*p2* не формировать допустимый непустой прямоугольник: *p1* или*p2* пусто. Флаги HasZ*p1* не равно флагу 'HasZ'*p2* Флаги HasM*p1* не равно флагу 'HasM'*p2* X' координата*p1* равен координате 'X'*p2* Y' координата*p1* равно координате 'Y'*p2* Z' координата*p1* равно координате 'Z'*p2* M' координата*p1* равно 'M' координате*p2* Любая координатаNaN или бесконечность. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | *p1* и *p2* не образуют корректный непустой прямоугольник: *p1* или *p2* пусты. Флаг 'HasZ' у *p1* не равен флагу 'HasZ' у *p2*. Флаг 'HasM' у *p1* не равен флагу 'HasM' у *p2*. Координата 'X' у *p1* равна координате 'X' у *p2*. Координата 'Y' у *p1* равна координате 'Y' у *p2*. Координата 'Z' у *p1* равна координате 'Z' у *p2*. Координата 'M' у *p1* равна координате 'M' у *p2*. Любая координата является NaN или бесконечностью. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [FileGdbCoordinatePrecisionGrid](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

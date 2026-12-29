@@ -1,14 +1,14 @@
 ---
-title: Identifier.GetHashCode
-second_title: Справочник по Aspose.GIS for .NET API
-description: Identifier метод. Служит хешфункцией по умолчанию.
+title: "Identifier.GetHashCode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Identifier. Служит в качестве функции хеширования по умолчанию"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/identifier/gethashcode/
 ---
 ## Identifier.GetHashCode method
 
-Служит хеш-функцией по умолчанию.
+Служит функцией хеширования по умолчанию.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Возвращаемое значение
 
-Хэш-код для текущего объекта.
+Хеш‑код текущего объекта.
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../identifier/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

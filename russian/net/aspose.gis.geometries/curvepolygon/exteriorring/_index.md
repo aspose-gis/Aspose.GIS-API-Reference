@@ -1,34 +1,34 @@
 ---
-title: CurvePolygon.ExteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает внешнее кольцо.
+title: "CurvePolygon.ExteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает внешнее кольцо"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/curvepolygon/exteriorring/
 ---
 ## CurvePolygon.ExteriorRing property
 
-Получает внешнее кольцо.
+Возвращает внешнее кольцо.
 
 ```csharp
 public ICurve ExteriorRing { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-Внешнее кольцо.
+Значение внешнего кольца.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и[`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не`null` и не равны друг другу. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и [`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу.` |
 
-### Смотрите также
+### См. также
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

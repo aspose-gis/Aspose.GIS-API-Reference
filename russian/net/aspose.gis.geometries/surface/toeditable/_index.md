@@ -1,7 +1,7 @@
 ---
-title: Surface.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: Surface метод. Получает редактируемую копию этой геометрии.
+title: "Surface.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Surface. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/surface/toeditable/
@@ -18,10 +18,10 @@ public Surface ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [Surface](../)
-* пространство имен [Aspose.Gis.Geometries](../../surface/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../surface/)
+* assembly [Aspose.GIS](../../../)
 
 

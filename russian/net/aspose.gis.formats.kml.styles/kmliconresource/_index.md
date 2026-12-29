@@ -1,14 +1,14 @@
 ---
-title: Class KmlIconResource
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource сорт. Указывает местоположение ресурса значка
+title: "Класс KmlIconResource"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlIconResource. Указывает расположение ресурса значка"
 type: docs
-weight: 480
+weight: 2120
 url: /ru/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
 
-Указывает местоположение ресурса значка
+Указывает расположение ресурса иконки
 
 ```csharp
 public class KmlIconResource
@@ -20,15 +20,15 @@ public class KmlIconResource
 | --- | --- |
 | [KmlIconResource](kmliconresource/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Указывает расположение ресурса в виде URL-адреса. Значение по умолчанию:`null` означает, что href отсутствует. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Указывает расположение ресурса в виде URL. Значение по умолчанию — `null`, что означает отсутствие href. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: Interface IRasterBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.IRasterBand интерфейс. Содержит метаданные о растровой полосе.
+title: "Интерфейс IRasterBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Raster.IRasterBand интерфейс. Содержит метаданные о растровом канале"
 type: docs
-weight: 1330
+weight: 3770
 url: /ru/net/aspose.gis.raster/irasterband/
 ---
 ## IRasterBand interface
 
-Содержит метаданные о растровой полосе.
+Содержит метаданные о растровом канале.
 
 ```csharp
 public interface IRasterBand
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | [DataType](../../aspose.gis.raster/irasterband/datatype/) { get; } | Получает тип значений, хранящихся в каждой ячейке. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

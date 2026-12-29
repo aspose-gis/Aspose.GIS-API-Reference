@@ -1,29 +1,29 @@
 ---
-title: Class NullLabeling
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.NullLabeling сорт. NullLabeling пропускает маркировку геометрии к которой он применяется.
+title: "Класс NullLabeling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Rendering.Labelings.NullLabeling класс. NullLabeling пропускает разметку геометрии, к которой он применяется"
 type: docs
-weight: 1670
+weight: 4120
 url: /ru/net/aspose.gis.rendering.labelings/nulllabeling/
 ---
 ## NullLabeling class
 
-`NullLabeling` пропускает маркировку геометрии, к которой он применяется.
+`NullLabeling` пропускает разметку геометрии, к которой он применяется.
 
 ```csharp
 public class NullLabeling : Labeling
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Получает экземпляр`NullLabeling` . |
+| static [Instance](../../aspose.gis.rendering.labelings/nulllabeling/instance/) { get; } | Получает экземпляр `NullLabeling`. |
 
-### Смотрите также
+### См. также
 
 * class [Labeling](../labeling/)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: EsriAsciiDriver.OpenLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: EsriAsciiDriver метод. Открывает слой для чтения.
+title: "EsriAsciiDriver.OpenLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод EsriAsciiDriver. Открывает слой для чтения"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.esriascii/esriasciidriver/openlayer/
@@ -16,30 +16,30 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | RasterDriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | RasterDriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Экземпляр [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открывать растровые слои (см.[`CanOpenLayers`](../canopenlayers/)). |
+| NotSupportedException | Драйвер не может открыть растровые слои (см. [`CanOpenLayers`](../canopenlayers/)). |
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [RasterDriverOptions](../../../aspose.gis/rasterdriveroptions/)
 * class [EsriAsciiDriver](../)
-* пространство имен [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,20 +53,20 @@ public RasterLayer OpenLayer(string path, EsriAsciiOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| options | EsriAsciiOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к файлу. |
+| параметры | EsriAsciiOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Экземпляр [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* пространство имен [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,20 +80,20 @@ public RasterLayer OpenLayer(AbstractPath path, EsriAsciiOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | EsriAsciiOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | EsriAsciiOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
+Экземпляр [`RasterLayer`](../../../aspose.gis.raster/rasterlayer/).
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [EsriAsciiOptions](../../esriasciioptions/)
 * class [EsriAsciiDriver](../)
-* пространство имен [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

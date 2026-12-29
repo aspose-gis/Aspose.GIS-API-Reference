@@ -1,14 +1,14 @@
 ---
-title: Map.Map
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map строитель. Создает новый экземпляркарта класс.
+title: "Map.Map"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор Map. Создаёт новый экземпляр класса Map"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering/map/map/
 ---
-## Map constructor
+## Map(Measurement, Measurement) {#constructor_1}
 
-Создает новый экземпляр`карта` класс.
+Создаёт новый экземпляр класса `Map`.
 
 ```csharp
 public Map(Measurement width, Measurement height)
@@ -23,14 +23,30 @@ public Map(Measurement width, Measurement height)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Единица ширины или высотыMapUnits . |
-| ArgumentOutOfRangeException | Ширина или высота отрицательны или равны нулю. |
+| ArgumentException | Единица ширины или высоты — MapUnits. |
+| ArgumentOutOfRangeException | Ширина или высота отрицательна или равна нулю. |
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Map() {#constructor}
+
+Создаёт новый экземпляр класса `Map`.
+
+```csharp
+public Map()
+```
+
+### См. также
+
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

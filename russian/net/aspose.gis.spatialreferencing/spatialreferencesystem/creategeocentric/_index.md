@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateGeocentric
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создать геоцентрическую SRS из пользовательских параметров.
+title: "SpatialReferenceSystem.CreateGeocentric"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создать геоцентрическую SRS из пользовательских параметров"
 type: docs
 weight: 350
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeocentric/
@@ -17,20 +17,20 @@ public static GeocentricSpatialReferenceSystem CreateGeocentric(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | GeocentricSpatialReferenceSystemParameters | Параметры для создания. |
-| identifier | Identifier | Идентификатор, который будет прикреплен к SRS. Добавление идентификатора не изменит другие параметры SRS. Вы сами должны обеспечить согласованность идентификатора и параметров SRS. |
+| параметры | GeocentricSpatialReferenceSystemParameters | Параметры для создания. |
+| идентификатор | Идентификатор | Идентификатор, который будет прикреплён к SRS. Прикрепление Идентификатора не изменит другие параметры SRS. От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
 ### Возвращаемое значение
 
-Новая геоцентрическая СИС.
+Новая геоцентрическая SRS.
 
-### Смотрите также
+### См. также
 
 * class [GeocentricSpatialReferenceSystem](../../geocentricspatialreferencesystem/)
 * class [GeocentricSpatialReferenceSystemParameters](../../geocentricspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

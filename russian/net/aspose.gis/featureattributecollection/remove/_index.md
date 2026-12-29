@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Remove
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttributeCollection метод. Удаляет атрибут из коллекции.
+title: "FeatureAttributeCollection.Remove"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeatureAttributeCollection. Удаляет атрибут из коллекции"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/featureattributecollection/remove/
@@ -16,20 +16,20 @@ public void Remove(string name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Имя атрибута. |
+| имя | String | Имя атрибута. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 | InvalidOperationException | Коллекция заблокирована. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttributeCollection](../)
-* пространство имен [Aspose.Gis](../../featureattributecollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -43,19 +43,19 @@ public void Remove(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс атрибута. |
+| индекс | Int32 | Индекс атрибута. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
 | InvalidOperationException | Коллекция заблокирована. |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttributeCollection](../)
-* пространство имен [Aspose.Gis](../../featureattributecollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.Wgs72
-second_title: Справочник по Aspose.GIS for .NET API
-description: Ellipsoid свойство. Эллипсоид WGS 72.
+title: "Ellipsoid.Wgs72"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Ellipsoid свойство. Эллипсоид WGS 72"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/wgs72/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/wgs72/
 public static Ellipsoid Wgs72 { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Ellipsoid](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

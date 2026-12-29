@@ -1,14 +1,14 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions сорт. Варианты удаления точек находящихся слишком близко друг к другу.
+title: "Класс NearPointsCleanerOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoTools.NearPointsCleanerOptions. Параметры для удаления точек, которые находятся слишком близко друг к другу"
 type: docs
-weight: 830
+weight: 2590
 url: /ru/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
 
-Варианты удаления точек, находящихся слишком близко друг к другу.
+Параметры удаления точек, которые находятся слишком близко друг к другу.
 
 ```csharp
 public class NearPointsCleanerOptions
@@ -19,13 +19,13 @@ public class NearPointsCleanerOptions
 | Имя | Описание |
 | --- | --- |
 | [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Создать экземпляр с полями инициализации по умолчанию. |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Создать копию экземпляра`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Создать копию экземпляра `NearPointsCleanerOptions`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Параметр для проверки - точка рядом с другой точкой. Значение по умолчанию: 0. . |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Параметр для проверки, находится ли точка рядом с другой точкой. Значение по умолчанию — 0. |
 
 ## Методы
 
@@ -33,9 +33,9 @@ public class NearPointsCleanerOptions
 | --- | --- |
 | [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Создать копию объекта. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

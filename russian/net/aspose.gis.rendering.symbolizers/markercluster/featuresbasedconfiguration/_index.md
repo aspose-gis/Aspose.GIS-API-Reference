@@ -1,28 +1,28 @@
 ---
-title: MarkerCluster.FeaturesBasedConfiguration
-second_title: Справочник по Aspose.GIS for .NET API
-description: MarkerCluster свойство. Обратный вызов который используется для настройки этого символизатора перед визуализацией центра кластера.
+title: "MarkerCluster.FeaturesBasedConfiguration"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MarkerCluster. Обратный вызов, используемый для настройки этого символизатора перед отрисовкой центра кластера."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/
 ---
 ## MarkerCluster.FeaturesBasedConfiguration property
 
-Обратный вызов, который используется для настройки этого символизатора перед визуализацией центра кластера.
+Обратный вызов, используемый для настройки этого символизатора перед рендерингом центра кластера.
 
 ```csharp
 public Action<IEnumerable<Feature>, MarkerCluster> FeaturesBasedConfiguration { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Этот обратный вызов вызывается перед рендерингом каждого центра кластера. Он принимает объекты, которые должны быть визуализированы, и клон этого символизатора. Изменяя свойства клона, можно обновить поведение символизатора на основе атрибутов функций.
+Этот обратный вызов вызывается перед отрисовкой каждого центра кластера. Он принимает объект features, который собирается отрисовываться, и клон этого символизатора. Изменяя свойства клона, можно обновлять поведение символизатора в зависимости от атрибутов features.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [MarkerCluster](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

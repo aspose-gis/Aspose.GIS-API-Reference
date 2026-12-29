@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.GetUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem метод. ПолучитьUnitразмера.
+title: "CompoundSpatialReferenceSystem.GetUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundSpatialReferenceSystem. Получает единицу измерения измерения."
 type: docs
 weight: 140
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/getunit/
 ---
 ## CompoundSpatialReferenceSystem.GetUnit method
 
-Получить[`Unit`](../../unit/)размера.
+Получить [`Unit`](../../unit/) измерения.
 
 ```csharp
 public override Unit GetUnit(int dimension)
@@ -16,23 +16,23 @@ public override Unit GetUnit(int dimension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dimension | Int32 | Количество измерений. |
+| измерение | Int32 | Количество измерений. |
 
 ### Возвращаемое значение
 
-Единица измерения.
+Unit измерения.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* меньше 0 или больше или равно[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* меньше 0 или больше либо равно [`DimensionsCount`](../dimensionscount/) |
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

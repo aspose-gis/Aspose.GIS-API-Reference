@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.PolygonGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: PolygonGeneratorOptions строитель. Конструктор по умолчанию.
+title: "PolygonGeneratorOptions.PolygonGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор PolygonGeneratorOptions. Создать экземпляр с полями инициализации по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions constructor
 
-Конструктор по умолчанию.
+Создать экземпляр с полями инициализации по умолчанию.
 
 ```csharp
 public PolygonGeneratorOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [PolygonGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

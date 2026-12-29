@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.UpperLeftY
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает координату y верхнего левого угла растра.
+title: "RasterLayer.UpperLeftY"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает координату y верхнего левого угла растра"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.raster/rasterlayer/upperlefty/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.raster/rasterlayer/upperlefty/
 public abstract double UpperLeftY { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

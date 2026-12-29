@@ -1,24 +1,24 @@
 ---
-title: Rule.Filter
-second_title: Справочник по Aspose.GIS for .NET API
-description: Rule свойство. Определяет должно ли правило фильтра применять символизатор к объекту. Если возвращаетсяtrue используется символизатор в противном случае функция пропускается.
+title: "Rule.Filter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Rule свойство. Определяет, следует ли применять символизатор к объекту согласно правилу фильтра. Если возвращает true, символизатор используется, иначе объект пропускается"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/rule/filter/
 ---
 ## Rule.Filter property
 
-Определяет, должно ли «правило фильтра» применять символизатор к объекту. Если возвращается`true` используется символизатор; в противном случае функция пропускается.
+Определяет, должно ли \"filter-rule\" применять символизатор к объекту. Если возвращает `true`, символизатор используется; в противном случае объект пропускается.
 
 ```csharp
 public Func<Feature, bool> Filter { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [Rule](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

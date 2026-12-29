@@ -1,14 +1,14 @@
 ---
-title: FeatureAttributeCollection.IndexOf
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttributeCollection метод. Ищет атрибут и возвращает его индекс начинающийся с нуля.
+title: "FeatureAttributeCollection.IndexOf"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeatureAttributeCollection. Ищет атрибут и возвращает его нулевой индекс."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-Ищет атрибут и возвращает его индекс, начинающийся с нуля.
+Ищет атрибут и возвращает его нулевой индекс.
 
 ```csharp
 public int IndexOf(string name)
@@ -16,22 +16,22 @@ public int IndexOf(string name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Имя атрибута. |
+| имя | String | Имя атрибута. |
 
 ### Возвращаемое значение
 
-Отсчитываемый от нуля индекс атрибута в коллекции, если он найден; в противном случае –1.
+Нулевой индекс атрибута в коллекции, если найден; иначе –1.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttributeCollection](../)
-* пространство имен [Aspose.Gis](../../featureattributecollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

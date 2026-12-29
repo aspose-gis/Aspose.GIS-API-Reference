@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. Возвращает пути расположенные внутри этогоАннотацияПуть  если это каталог.
+title: "AbstractPath.ListDirectory"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Возвращает пути, расположенные внутри этого AbstractPath, если он является каталогом"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-Возвращает пути, расположенные внутри этого`АннотацияПуть` , если это каталог.
+Возвращает пути, расположенные внутри этого `AbstractPath`, если это каталог.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
@@ -16,12 +16,12 @@ public abstract IEnumerable<AbstractPath> ListDirectory()
 
 ### Возвращаемое значение
 
-Пути, расположенные внутри этого`АннотацияПуть` .
+Пути, расположенные внутри этого `AbstractPath`.
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

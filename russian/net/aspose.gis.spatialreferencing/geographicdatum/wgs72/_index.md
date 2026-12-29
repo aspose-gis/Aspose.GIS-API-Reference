@@ -1,7 +1,7 @@
 ---
-title: GeographicDatum.Wgs72
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicDatum свойство. Датум WGS 72.
+title: "GeographicDatum.Wgs72"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeographicDatum. Датум WGS 72"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/geographicdatum/wgs72/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/geographicdatum/wgs72/
 public static GeographicDatum Wgs72 { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

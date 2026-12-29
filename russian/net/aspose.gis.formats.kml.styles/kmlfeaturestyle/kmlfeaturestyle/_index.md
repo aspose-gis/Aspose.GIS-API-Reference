@@ -1,23 +1,23 @@
 ---
-title: KmlFeatureStyle.KmlFeatureStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlFeatureStyle строитель. Конструктор по умолчанию.
+title: "KmlFeatureStyle.KmlFeatureStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор KmlFeatureStyle. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle constructor
 
-Конструктор по умолчанию.
+Создать новый экземпляр.
 
 ```csharp
 public KmlFeatureStyle()
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlFeatureStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

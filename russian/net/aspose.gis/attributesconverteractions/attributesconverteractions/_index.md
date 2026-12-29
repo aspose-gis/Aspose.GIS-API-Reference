@@ -1,7 +1,7 @@
 ---
-title: AttributesConverterActions.AttributesConverterActions
-second_title: Справочник по Aspose.GIS for .NET API
-description: AttributesConverterActions строитель. Конструктор по умолчанию.
+title: "AttributesConverterActions.AttributesConverterActions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор AttributesConverterActions. Конструктор по умолчанию."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/attributesconverteractions/attributesconverteractions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/attributesconverteractions/attributesconverteractions/
 public AttributesConverterActions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [AttributesConverterActions](../)
-* пространство имен [Aspose.Gis](../../attributesconverteractions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

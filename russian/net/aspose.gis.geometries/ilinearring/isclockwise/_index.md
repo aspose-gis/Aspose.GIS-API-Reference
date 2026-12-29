@@ -1,14 +1,14 @@
 ---
-title: ILinearRing.IsClockwise
-second_title: Справочник по Aspose.GIS for .NET API
-description: ILinearRing метод. Определяет имеет ли кольцо обмотку по часовой стрелке
+title: "ILinearRing.IsClockwise"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод ILinearRing. Определяет, имеет ли кольцо обход по часовой стрелке"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/ilinearring/isclockwise/
 ---
 ## ILinearRing.IsClockwise method
 
-Определяет, имеет ли кольцо обмотку по часовой стрелке
+Определяет, имеет ли кольцо обход по часовой стрелке
 
 ```csharp
 public bool IsClockwise()
@@ -16,12 +16,12 @@ public bool IsClockwise()
 
 ### Возвращаемое значение
 
-`true` если по часовой стрелке; в противном случае`false`.
+`true`, если по часовой стрелке; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * interface [ILinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../ilinearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

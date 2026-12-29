@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.AttributesConverter
-second_title: Справочник по Aspose.GIS for .NET API
-description: SavingOptions свойство. Пользовательский преобразователь атрибутов. Если нетnull  он вызывается для каждого атрибута исходного слоя и как ожидается изменит его при необходимости.
+title: "SavingOptions.AttributesConverter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SavingOptions. Пользовательский конвертер атрибутов. Если не null, вызывается для каждого атрибута исходного слоя и при необходимости изменяет его."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/savingoptions/attributesconverter/
 ---
 ## SavingOptions.AttributesConverter property
 
-Пользовательский преобразователь атрибутов. Если нет`null` , он вызывается для каждого атрибута исходного слоя и, как ожидается, изменит его при необходимости.
+Пользовательский конвертер атрибутов. Если не `null`, вызывается для каждого атрибута исходного слоя и при необходимости изменяет его.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Имя атрибута и тип данных изменить нельзя.
+Имя атрибута и тип данных нельзя изменить.
 
-### Смотрите также
+### См. также
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [SavingOptions](../)
-* пространство имен [Aspose.Gis](../../savingoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

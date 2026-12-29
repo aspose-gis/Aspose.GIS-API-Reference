@@ -1,23 +1,23 @@
 ---
-title: Unit.Factor
-second_title: Справочник по Aspose.GIS for .NET API
-description: Unit свойство. Коэффициент в метрах если это единица длины коэффициент в радианах если это единица измерения угла.
+title: "Unit.Factor"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Unit. Коэффициент к метру, если это единица длины, коэффициент к радиану, если это единица угла"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/unit/factor/
 ---
 ## Unit.Factor property
 
-Коэффициент в метрах, если это единица длины, коэффициент в радианах, если это единица измерения угла.
+Коэффициент к метру, если это единица длины, коэффициент к радиану, если это единица угла.
 
 ```csharp
 public double Factor { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Unit](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../unit/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

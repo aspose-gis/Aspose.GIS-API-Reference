@@ -1,9 +1,9 @@
 ---
-title: Class GdalDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.GDAL.GdalDriver сорт. Драйвер для формата GDAL.
+title: "Класс GdalDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.GDAL.GdalDriver. Драйвер для формата GDAL"
 type: docs
-weight: 280
+weight: 1870
 url: /ru/net/aspose.gis.formats.gdal/gdaldriver/
 ---
 ## GdalDriver class
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.formats.gdal/gdaldriver/
 public sealed class GdalDriver : FileDriver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| override [CanCreateDatasets](../../aspose.gis.formats.gdal/gdaldriver/cancreatedatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать наборы данных. |
-| override [CanCreateLayers](../../aspose.gis.formats.gdal/gdaldriver/cancreatelayers/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать векторные слои. |
-| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать наборы данных. |
-| override [CanOpenLayers](../../aspose.gis.formats.gdal/gdaldriver/canopenlayers/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать векторные слои. |
+| override [CanCreateDatasets](../../aspose.gis.formats.gdal/gdaldriver/cancreatedatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| override [CanCreateLayers](../../aspose.gis.formats.gdal/gdaldriver/cancreatelayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| override [CanOpenLayers](../../aspose.gis.formats.gdal/gdaldriver/canopenlayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 
 ## Методы
 
@@ -50,12 +50,12 @@ public sealed class GdalDriver : FileDriver
 | override [OpenLayer](../../aspose.gis.formats.gdal/gdaldriver/openlayer/#openlayer_1)(AbstractPath, DriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/filedriver/openlayer/)(string, DriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis.formats.gdal/gdaldriver/openlayer/#openlayer_4)(string, GdalOptions) | Открывает слой для чтения. |
-| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.gdal/gdaldriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли драйвером указанная система пространственной привязки. |
+| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.gdal/gdaldriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли указанная система координат драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../aspose.gis/filedriver/)
-* пространство имен [Aspose.Gis.Formats.GDAL](../../aspose.gis.formats.gdal/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../aspose.gis.formats.gdal/)
+* assembly [Aspose.GIS](../../)
 
 

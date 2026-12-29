@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineGeneratorOptions метод. Клонировать объекты друг в друга.
+title: "LineGeneratorOptions.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LineGeneratorOptions. Клонировать объект один в другой"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/clone/
 ---
 ## LineGeneratorOptions.Clone method
 
-Клонировать объекты друг в друга.
+Клонировать объект в другой.
 
 ```csharp
 public LineGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public LineGeneratorOptions Clone()
 
 ### Возвращаемое значение
 
-Клонировать объект друг в друга[`LineGeneratorOptions`](../).
+Клонировать объект один в другой [`LineGeneratorOptions`](../).
 
-### Смотрите также
+### См. также
 
 * class [LineGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GeoTiffDriver.CanOpenLayers
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoTiffDriver свойство. Получает значение указывающее может ли этот драйвер открывать растровые слои.
+title: "GeoTiffDriver.CanOpenLayers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeoTiffDriver свойство. Возвращает значение, указывающее, может ли этот драйвер открывать растровые слои"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.formats.geotiff/geotiffdriver/canopenlayers/
 public override bool CanOpenLayers { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может открывать растровые слои; в противном случае,`false` .
+`true`, если этот драйвер может открывать растровые слои; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [GeoTiffDriver](../)
-* пространство имен [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

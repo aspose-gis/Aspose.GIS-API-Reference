@@ -1,7 +1,7 @@
 ---
-title: CsvOptions.CsvOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvOptions строитель. Создать новый экземпляр.
+title: "CsvOptions.CsvOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор CsvOptions. Создает новый экземпляр."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.csv/csvoptions/csvoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.csv/csvoptions/csvoptions/
 public CsvOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [CsvOptions](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

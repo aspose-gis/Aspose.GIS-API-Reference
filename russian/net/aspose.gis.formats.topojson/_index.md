@@ -1,19 +1,19 @@
 ---
-title: Aspose.Gis.Formats.TopoJson
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.TopoJson namespace предоставляет классы для работы с форматом TopoJSON.
+title: "Aspose.Gis.Formats.TopoJson"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Formats.TopoJson предоставляет классы для работы с форматом TopoJSON."
 type: docs
-weight: 200
+weight: 450
 url: /ru/net/aspose.gis.formats.topojson/
 ---
-`Aspose.Gis.Formats.TopoJson` namespace предоставляет классы для работы с форматом TopoJSON.
+`Aspose.Gis.Formats.TopoJson` пространство имен предоставляет классы для работы с форматом TopoJSON.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [TopoJsonDriver](./topojsondriver/) | Драйвер для формата TopoJSON. |
-| [TopoJsonOptions](./topojsonoptions/) | Параметры драйвера для формата TopoJSON. |
-| [TopoJsonTransform](./topojsontransform/) | Объект преобразования, который можно использовать для квантизации координат при записи файла TopoJSON. |
+| [TopoJsonOptions](./topojsonoptions/) | Опции драйвера, специфичные для формата TopoJSON. |
+| [TopoJsonTransform](./topojsontransform/) | Объект преобразования, который может использоваться для квантизации координат при записи файла TopoJSON. |
 
 

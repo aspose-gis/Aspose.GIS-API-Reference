@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.LinearUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystem свойство. Единица которая используется для линейных размеров в этой СГД и для линейных параметровProjection .
+title: "ProjectedSpatialReferenceSystem.LinearUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство ProjectedSpatialReferenceSystem. Единица, используемая для линейных размеров в этой СРС и для линейных параметров проекции"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/
 ---
 ## ProjectedSpatialReferenceSystem.LinearUnit property
 
-Единица, которая используется для линейных размеров в этой СГД и для линейных параметров[`Projection`](../projection/) .
+Единица, используемая для линейных размеров в этой СРС и для линейных параметров [`Projection`](../projection/).
 
 ```csharp
 public abstract Unit LinearUnit { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

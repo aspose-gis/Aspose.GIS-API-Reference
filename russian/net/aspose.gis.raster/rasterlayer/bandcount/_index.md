@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.BandCount
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает количество каналов в растровом слое.
+title: "RasterLayer.BandCount"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает количество полос в растровом слое"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.raster/rasterlayer/bandcount/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.raster/rasterlayer/bandcount/
 public abstract int BandCount { get; }
 ```
 
-### Примечания
+## Примечания
 
-Одноканальный растр всегда возвращает значение «1».
+Однополосный растр всегда возвращает значение '1'.
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

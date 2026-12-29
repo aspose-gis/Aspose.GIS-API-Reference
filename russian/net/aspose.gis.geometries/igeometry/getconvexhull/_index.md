@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetConvexHull
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Вычисляет выпуклую оболочку этой геометрии.
+title: "IGeometry.GetConvexHull"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Вычисляет выпуклую оболочку этой геометрии"
 type: docs
 weight: 220
 url: /ru/net/aspose.gis.geometries/igeometry/getconvexhull/
@@ -16,12 +16,12 @@ public IGeometry GetConvexHull()
 
 ### Возвращаемое значение
 
-Геометрия, представляющая выпуклую оболочку этой геометрии. Если эта геометрия не имеет точек, результатом будет[`Null`](../../geometry/null/) . Если эта геометрия имеет только одну точку, результатом будет эта точка. Если эта геометрия имеет только две точки, результатом будет[`ILineString`](../../ilinestring/) с точками. Если эта геометрия имеет три или более точек, то результат[`ILinearRing`](../../ilinearring/) который представляет собой выпуклую оболочку вокруг всех точек геометрии.
+Геометрия, представляющая выпуклую оболочку этой геометрии. Если у этой геометрии нет точек, результатом будет [`Null`](../../geometry/null/). Если у этой геометрии только одна точка, результатом будет эта точка. Если у этой геометрии только две точки, результатом будет [`ILineString`](../../ilinestring/) с этими точками. Если у этой геометрии три и более точек, результатом будет [`ILinearRing`](../../ilinearring/), представляющий выпуклую оболочку вокруг всех точек геометрии.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

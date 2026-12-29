@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Grs80
-second_title: Справочник по Aspose.GIS for .NET API
-description: Ellipsoid свойство. Эллипсоид GRS 1980 года.
+title: "Ellipsoid.Grs80"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Ellipsoid. Эллипсоид GRS 1980"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/grs80/
 ---
 ## Ellipsoid.Grs80 property
 
-Эллипсоид GRS 1980 года.
+Эллипсоид GRS 1980.
 
 ```csharp
 public static Ellipsoid Grs80 { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Ellipsoid](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

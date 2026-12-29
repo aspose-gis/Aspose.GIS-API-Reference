@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.Add
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection метод. Добавляет указанную геометрию в коллекцию.
+title: "GeometryCollection.Add"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryCollection. Добавляет указанную геометрию в коллекцию"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.geometries/geometrycollection/add/
@@ -16,21 +16,21 @@ public void Add(IGeometry geometry)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Добавляемая геометрия. |
+| геометрия | IGeometry | Геометрия для добавления. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 | ArgumentException | Коллекция не принимает геометрии этого типа. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и[`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и [`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу.` |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

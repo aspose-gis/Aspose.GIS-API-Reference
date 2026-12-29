@@ -1,24 +1,24 @@
 ---
-title: Point.Dimension
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point свойство. Получает топологическую размерность этогоGeometry .
+title: "Point.Dimension"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Point. Возвращает топологическое измерение этой Geometry"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/point/dimension/
 ---
 ## Point.Dimension property
 
-Получает топологическую размерность этого[`Geometry`](../../geometry/) .
+Возвращает топологическое измерение этой [`Geometry`](../../geometry/).
 
 ```csharp
 public override GeometryDimension Dimension { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

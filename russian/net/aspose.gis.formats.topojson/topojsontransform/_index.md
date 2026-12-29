@@ -1,14 +1,14 @@
 ---
-title: Class TopoJsonTransform
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.TopoJson.TopoJsonTransform сорт. Объект преобразования который можно использовать для квантизации координат при записи файла TopoJSON.
+title: "Класс TopoJsonTransform"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.TopoJson.TopoJsonTransform. Объект преобразования, который можно использовать для квантизации координат при записи файла TopoJSON"
 type: docs
-weight: 720
+weight: 2380
 url: /ru/net/aspose.gis.formats.topojson/topojsontransform/
 ---
 ## TopoJsonTransform class
 
-Объект преобразования, который можно использовать для квантизации координат при записи файла TopoJSON.
+Объект преобразования, который может использоваться для квантизации координат при записи файла TopoJSON.
 
 ```csharp
 public class TopoJsonTransform
@@ -18,24 +18,24 @@ public class TopoJsonTransform
 
 | Имя | Описание |
 | --- | --- |
-| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Создать новый экземпляр`TopoJsonTransform` . |
+| [TopoJsonTransform](topojsontransform/)(double, double, double, double) | Создать новый экземпляр `TopoJsonTransform`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Масштаб для применения к координате X. |
-| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Перевести для применения к координате X. |
-| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Масштаб для применения к координате Y. |
-| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Перевести для применения к координате Y. |
+| [XScale](../../aspose.gis.formats.topojson/topojsontransform/xscale/) { get; set; } | Масштаб, применяемый к координате X. |
+| [XTranslate](../../aspose.gis.formats.topojson/topojsontransform/xtranslate/) { get; set; } | Смещение, применяемое к координате X. |
+| [YScale](../../aspose.gis.formats.topojson/topojsontransform/yscale/) { get; set; } | Масштаб, применяемый к координате Y. |
+| [YTranslate](../../aspose.gis.formats.topojson/topojsontransform/ytranslate/) { get; set; } | Смещение, применяемое к координате Y. |
 
-### Примечания
+## Примечания
 
-Дополнительные сведения об объекте преобразования см. в спецификации TopoJSON.
+Обратитесь к спецификации TopoJSON для получения более подробной информации об объекте трансформации.
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../aspose.gis.formats.topojson/)
+* assembly [Aspose.GIS](../../)
 
 

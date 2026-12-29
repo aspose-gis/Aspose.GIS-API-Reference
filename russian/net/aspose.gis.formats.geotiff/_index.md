@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GeoTiff
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.GeoTiff namespace предоставляет классы для работы с форматом GeoTiff.
+title: "Aspose.Gis.Formats.GeoTiff"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Formats.GeoTiff предоставляет классы для работы с форматом GeoTiff"
 type: docs
-weight: 80
+weight: 290
 url: /ru/net/aspose.gis.formats.geotiff/
 ---
-`Aspose.Gis.Formats.GeoTiff` namespace предоставляет классы для работы с форматом GeoTiff.
+`Aspose.Gis.Formats.GeoTiff` пространство имён предоставляет классы для работы с форматом GeoTiff.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [GeoTiffDriver](./geotiffdriver/) | Драйвер для растра Geo TIFF. |
-| [GeoTiffOptions](./geotiffoptions/) | Параметры драйвера для формата GeoTiff. |
+| [GeoTiffDriver](./geotiffdriver/) | Драйвер для растрового формата Geo TIFF. |
+| [GeoTiffOptions](./geotiffoptions/) | Опции драйвера для формата GeoTiff. |
 
 

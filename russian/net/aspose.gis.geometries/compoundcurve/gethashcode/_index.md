@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.GetHashCode
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve метод. Служит хешфункцией по умолчанию.
+title: "CompoundCurve.GetHashCode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundCurve. Служит в качестве функции хеширования по умолчанию."
 type: docs
 weight: 160
 url: /ru/net/aspose.gis.geometries/compoundcurve/gethashcode/
 ---
 ## CompoundCurve.GetHashCode method
 
-Служит хеш-функцией по умолчанию.
+Служит функцией хеширования по умолчанию.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Возвращаемое значение
 
-Хэш-код для текущего объекта.
+Хеш‑код текущего объекта.
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

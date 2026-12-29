@@ -1,9 +1,9 @@
 ---
-title: Class EsriAsciiDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver сорт. Драйвер для Esri ASCII Grid.
+title: "Класс EsriAsciiDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.EsriAscii.EsriAsciiDriver. Драйвер для Esri ASCII Grid"
 type: docs
-weight: 210
+weight: 1800
 url: /ru/net/aspose.gis.formats.esriascii/esriasciidriver/
 ---
 ## EsriAsciiDriver class
@@ -14,7 +14,7 @@ url: /ru/net/aspose.gis.formats.esriascii/esriasciidriver/
 public class EsriAsciiDriver : RasterDriver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -31,10 +31,10 @@ public class EsriAsciiDriver : RasterDriver
 | [OpenLayer](../../aspose.gis.formats.esriascii/esriasciidriver/openlayer/#openlayer_4)(string, EsriAsciiOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | Открывает слой для чтения. |
 
-### Смотрите также
+### См. также
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* пространство имен [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../aspose.gis.formats.esriascii/)
+* assembly [Aspose.GIS](../../)
 
 

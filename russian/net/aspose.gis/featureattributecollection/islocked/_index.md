@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.IsLocked
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttributeCollection свойство. Получает значение указывающее заблокирована ли эта коллекция атрибутов.
+title: "FeatureAttributeCollection.IsLocked"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttributeCollection. Возвращает значение, указывающее, заблокирована ли эта коллекция атрибутов"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/featureattributecollection/islocked/
 ---
 ## FeatureAttributeCollection.IsLocked property
 
-Получает значение, указывающее, заблокирована ли эта коллекция атрибутов.
+Возвращает значение, указывающее, заблокирована ли эта коллекция атрибутов.
 
 ```csharp
 public bool IsLocked { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если эта коллекция атрибутов заблокирована; в противном случае,`false` .
+`true`, если эта коллекция атрибутов заблокирована; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttributeCollection](../)
-* пространство имен [Aspose.Gis](../../featureattributecollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

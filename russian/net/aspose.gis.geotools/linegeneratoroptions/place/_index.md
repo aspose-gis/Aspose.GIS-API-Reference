@@ -1,7 +1,7 @@
 ---
-title: LineGeneratorOptions.Place
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineGeneratorOptions свойство. Режим размещения в сгенерированных ячейках.
+title: "LineGeneratorOptions.Place"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineGeneratorOptions. Режим размещения в сгенерированных ячейках"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/place/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.geotools/linegeneratoroptions/place/
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [LineGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

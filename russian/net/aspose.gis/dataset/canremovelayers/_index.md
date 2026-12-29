@@ -1,7 +1,7 @@
 ---
-title: Dataset.CanRemoveLayers
-second_title: Справочник по Aspose.GIS for .NET API
-description: Dataset свойство. Получает значение указывающее может ли этот набор данных удалять векторные слои.
+title: "Dataset.CanRemoveLayers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Dataset. Возвращает значение, указывающее, может ли этот набор данных удалять векторные слои"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/dataset/canremovelayers/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis/dataset/canremovelayers/
 public virtual bool CanRemoveLayers { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот набор данных может удалять векторные слои; в противном случае,`false` .
+`true`, если этот набор данных может удалять векторные слои; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../)
-* пространство имен [Aspose.Gis](../../dataset/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapLayersGenerator.MapLayersGenerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapLayersGenerator строитель. Конструктор по умолчанию.
+title: "MapLayersGenerator.MapLayersGenerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MapLayersGenerator. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerator/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/maplayersgenerato
 public MapLayersGenerator()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapLayersGenerator](../)
-* пространство имен [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

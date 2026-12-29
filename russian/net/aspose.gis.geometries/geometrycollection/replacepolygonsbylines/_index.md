@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.ReplacePolygonsByLines
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection метод. Получает многоугольники представленные в виде линий этой геометрии.
+title: "GeometryCollection.ReplacePolygonsByLines"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryCollection. Получает полигоны, представленные в виде линий этой геометрии"
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.geometries/geometrycollection/replacepolygonsbylines/
 ---
 ## GeometryCollection.ReplacePolygonsByLines method
 
-Получает многоугольники, представленные в виде линий этой геометрии.
+Получает полигоны, представленные в виде линий этой геометрии.
 
 ```csharp
 public IGeometryCollection ReplacePolygonsByLines()
@@ -16,7 +16,7 @@ public IGeometryCollection ReplacePolygonsByLines()
 
 ### Возвращаемое значение
 
-Геометрия, не имеющая полигональной геометрии. Применяются следующие преобразования: Polygon s линеаризованы (преобразованы вLineStringс)MultiPolygon присоединяются кMultiLineStringс
+Геометрия, не содержащая полигональных геометрий. Применяются следующие преобразования: Полигоны линеаризуются (преобразуются в LineString) MultiPolygon объединяются в MultiLineString
 
 ### Исключения
 
@@ -24,11 +24,11 @@ public IGeometryCollection ReplacePolygonsByLines()
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

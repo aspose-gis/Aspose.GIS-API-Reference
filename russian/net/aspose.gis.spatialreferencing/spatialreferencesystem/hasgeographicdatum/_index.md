@@ -1,23 +1,23 @@
 ---
-title: SpatialReferenceSystem.HasGeographicDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Определяет имеет ли эта SRS географическую датум. Это верно для каждой географической прогнозируемой и геоцентрической SRS.
+title: "SpatialReferenceSystem.HasGeographicDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. Определяет, имеет ли эта SRS географический датум. Это верно для каждой географической проецированной и геоцентрической SRS."
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/hasgeographicdatum/
 ---
 ## SpatialReferenceSystem.HasGeographicDatum property
 
-Определяет, имеет ли эта SRS географическую датум. Это верно для каждой географической, прогнозируемой и геоцентрической SRS.
+Определяет, имеет ли эта SRS географический датум. Это верно для любой географической, проецируемой и геоцентрической SRS.
 
 ```csharp
 public abstract bool HasGeographicDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

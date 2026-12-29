@@ -1,27 +1,27 @@
 ---
-title: Polygon.IsEmpty
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon свойство. Получает значение указывающее является ли этот экземпляр пустым.
+title: "Polygon.IsEmpty"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Polygon. Возвращает значение, указывающее, пуст ли этот экземпляр"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.geometries/polygon/isempty/
 ---
 ## Polygon.IsEmpty property
 
-Получает значение, указывающее, является ли этот экземпляр пустым.
+Получает значение, указывающее, пуст ли этот экземпляр.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр пуст; в противном случае,`false` .
+`true`, если этот экземпляр пуст; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

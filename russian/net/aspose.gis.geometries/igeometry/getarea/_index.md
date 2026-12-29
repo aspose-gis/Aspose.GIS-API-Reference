@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetArea
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Вычисляет площадь этой геометрии.
+title: "IGeometry.GetArea"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Вычисляет площадь этой геометрии"
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.geometries/igeometry/getarea/
@@ -16,12 +16,12 @@ public double GetArea()
 
 ### Возвращаемое значение
 
-Площадь этой геометрии. Сумма площадей элементов этой геометрии, если эта геометрия является[`GeometryCollection`](../../geometrycollection/) .
+Площадь этой геометрии. Сумма площадей элементов этой геометрии, если эта геометрия является [`GeometryCollection`](../../geometrycollection/).
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

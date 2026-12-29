@@ -1,27 +1,27 @@
 ---
-title: IGeometry.HasCurveGeometry
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry свойство. Получает значение указывающее является ли эта геометрия кривой нелинейной или содержит ее.
+title: "IGeometry.HasCurveGeometry"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IGeometry. Возвращает значение, указывающее, является ли эта геометрия или содержит кривую, а не линейную геометрию"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/igeometry/hascurvegeometry/
 ---
 ## IGeometry.HasCurveGeometry property
 
-Получает значение, указывающее, является ли эта геометрия кривой (нелинейной) или содержит ее.
+Получает значение, указывающее, является ли эта геометрия или содержит кривую (не линейную) геометрию.
 
 ```csharp
 public bool HasCurveGeometry { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`false` если эта геометрия и все содержащиеся в ней геометрии линейны; в противном случае,`true` .
+`false`, если эта геометрия и все содержащиеся в ней геометрии линейны; в противном случае, `true`.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

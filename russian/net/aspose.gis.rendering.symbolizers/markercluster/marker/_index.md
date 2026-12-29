@@ -1,7 +1,7 @@
 ---
-title: MarkerCluster.Marker
-second_title: Справочник по Aspose.GIS for .NET API
-description: MarkerCluster свойство. Указывает символизатор маркера в центре кластера.
+title: "MarkerCluster.Marker"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MarkerCluster. Указывает символизатор маркера в центре кластера"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/markercluster/marker/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerCluster](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

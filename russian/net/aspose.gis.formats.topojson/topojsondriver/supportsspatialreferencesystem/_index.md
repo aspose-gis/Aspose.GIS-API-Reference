@@ -1,14 +1,14 @@
 ---
-title: TopoJsonDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: TopoJsonDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "TopoJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод TopoJsonDriver. Определяет, поддерживается ли указанная система пространственных ссылок драйвером"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.topojson/topojsondriver/supportsspatialreferencesystem/
 ---
 ## TopoJsonDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли указанная система пространственной привязки драйвером.
+Булево значение, указывающее, поддерживается ли указанная система пространственных координат драйвером.
 
-### Примечания
+## Примечания
 
-Для TopoJSON единственной поддерживаемой системой пространственной привязки является «нулевая», поскольку нет возможности хранить информацию о системе пространственной привязки в файле TopoJSON, а в спецификации TopoJSON не указано, что является системой пространственной привязки геометрии в файле TopoJSON.
+Для TopoJSON единственной поддерживаемой системой пространственных ссылок является 'null', поскольку нет способа хранить информацию о системе пространственных ссылок в файле TopoJSON, и спецификация TopoJSON не указывает, какая система пространственных ссылок используется для геометрий в файле TopoJSON.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* пространство имен [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

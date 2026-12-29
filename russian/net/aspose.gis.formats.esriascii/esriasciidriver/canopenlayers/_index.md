@@ -1,7 +1,7 @@
 ---
-title: EsriAsciiDriver.CanOpenLayers
-second_title: Справочник по Aspose.GIS for .NET API
-description: EsriAsciiDriver свойство. Получает значение указывающее может ли этот драйвер открывать растровые слои.
+title: "EsriAsciiDriver.CanOpenLayers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство EsriAsciiDriver. Возвращает значение, указывающее, может ли этот драйвер открывать растровые слои"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/
 public override bool CanOpenLayers { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может открывать растровые слои; в противном случае,`false` .
+`true`, если этот драйвер может открывать растровые слои; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [EsriAsciiDriver](../)
-* пространство имен [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

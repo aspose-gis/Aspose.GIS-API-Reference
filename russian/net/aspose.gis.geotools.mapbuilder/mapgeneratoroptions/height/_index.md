@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapGeneratorOptions свойство. Высота карты количество строк.
+title: "MapGeneratorOptions.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MapGeneratorOptions. Высота карты (количество строк)"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
 public int Height { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

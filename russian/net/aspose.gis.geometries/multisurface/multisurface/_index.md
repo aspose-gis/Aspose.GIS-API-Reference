@@ -1,23 +1,23 @@
 ---
-title: MultiSurface.MultiSurface
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiSurface строитель. Инициализирует новый экземплярMultiSurface класс.
+title: "MultiSurface.MultiSurface"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MultiSurface. Инициализирует новый экземпляр класса MultiSurface"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/multisurface/multisurface/
 ---
 ## MultiSurface constructor
 
-Инициализирует новый экземпляр[`MultiSurface`](../) класс.
+Инициализирует новый экземпляр класса [`MultiSurface`](../).
 
 ```csharp
 public MultiSurface()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MultiSurface](../)
-* пространство имен [Aspose.Gis.Geometries](../../multisurface/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

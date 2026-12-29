@@ -1,23 +1,23 @@
 ---
-title: GdalOptions.FileName
-second_title: Справочник по Aspose.GIS for .NET API
-description: GdalOptions свойство. Имя запускаемого приложения
+title: "GdalOptions.FileName"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GdalOptions. Имя приложения для запуска"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.gdal/gdaloptions/filename/
 ---
 ## GdalOptions.FileName property
 
-Имя запускаемого приложения
+Имя приложения для запуска
 
 ```csharp
 public string FileName { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GdalOptions](../)
-* пространство имен [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

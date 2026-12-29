@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoJson
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для формата GeoJSON.
+title: "Drivers.GeoJson"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для формата GeoJSON"
 type: docs
-weight: 60
+weight: 70
 url: /ru/net/aspose.gis/drivers/geojson/
 ---
 ## Drivers.GeoJson property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/geojson/
 public static GeoJsonDriver GeoJson { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonDriver](../../../aspose.gis.formats.geojson/geojsondriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

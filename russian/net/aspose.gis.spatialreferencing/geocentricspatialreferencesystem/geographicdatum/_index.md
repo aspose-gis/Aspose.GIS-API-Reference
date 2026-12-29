@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.GeographicDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystem свойство. Возвращает географические данные этой SRS.
+title: "GeocentricSpatialReferenceSystem.GeographicDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeocentricSpatialReferenceSystem свойство. Возвращает географический датум этой SRS"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/geographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.GeographicDatum property
 
-Возвращает географические данные этой SRS.
+Возвращает географический датум этой SRS.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeocentricSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

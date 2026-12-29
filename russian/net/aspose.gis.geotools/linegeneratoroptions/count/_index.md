@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineGeneratorOptions свойство. Количество строк для создания.
+title: "LineGeneratorOptions.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineGeneratorOptions. Количество линий для создания"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/count/
 ---
 ## LineGeneratorOptions.Count property
 
-Количество строк для создания.
+Количество линий для создания.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [LineGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

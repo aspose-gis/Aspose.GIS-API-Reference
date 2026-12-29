@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает значение указывающее было ли предопределенное значение по умолчанию для этого атрибута переопределено пользовательским значением.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Получает значение, указывающее, было ли предопределённое значение по умолчанию для этого атрибута переопределено пользовательским значением"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Получает значение, указывающее, было ли предопределенное значение по умолчанию для этого атрибута переопределено пользовательским значением.
+Получает значение, указывающее, было ли предопределённое значение по умолчанию для этого атрибута переопределено пользовательским значением.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`истинный` если этот экземпляр имеет пользовательское значение по умолчанию; в противном случае,`ЛОЖЬ` .
+`true` если этот экземпляр имеет пользовательское значение по умолчанию; в противном случае `false`.
 
-### Примечания
+## Примечания
 
-Если толькоObject) был вызван, значение этого свойства равно`ЛОЖЬ` .
+Если метод Object) не был вызван, значение этого свойства — `false`.
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

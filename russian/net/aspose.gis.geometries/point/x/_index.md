@@ -1,23 +1,23 @@
 ---
-title: Point.X
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point свойство. Получает или задает значение координаты x.
+title: "Point.X"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Point свойство. Возвращает или задает значение для координаты x"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geometries/point/x/
 ---
 ## Point.X property
 
-Получает или задает значение координаты x.
+Получает или задает значение для координаты x.
 
 ```csharp
 public double X { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

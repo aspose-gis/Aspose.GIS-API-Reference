@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.PointGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointGeneratorOptions строитель. Конструктор по умолчанию.
+title: "PointGeneratorOptions.PointGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор PointGeneratorOptions. Создать экземпляр, используя параметры по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geotools/pointgeneratoroptions/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions constructor
 
-Конструктор по умолчанию.
+Создать экземпляр, используя параметры по умолчанию.
 
 ```csharp
 public PointGeneratorOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [PointGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

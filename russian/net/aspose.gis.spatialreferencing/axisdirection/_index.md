@@ -1,35 +1,35 @@
 ---
-title: Enum AxisDirection
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.AxisDirection перечисление. Направление оси определяет направление на которое указывает ось.
+title: "Перечисление AxisDirection"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.SpatialReferencing.AxisDirection. Направление оси определяет, в какую сторону она указывает"
 type: docs
-weight: 2040
+weight: 4490
 url: /ru/net/aspose.gis.spatialreferencing/axisdirection/
 ---
 ## AxisDirection enumeration
 
-Направление оси определяет направление, на которое указывает ось.
+Направление оси определяет направление, в котором указывает ось.
 
 ```csharp
 public enum AxisDirection
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
 | Invalid | `0` | Значение по умолчанию. |
-| North | `1` | Ось указывает на север. |
-| South | `2` | Ось указывает на юг. |
-| East | `3` | Ось указывает на восток. |
-| West | `4` | Ось указывает на запад. |
-| Up | `5` | Ось направлена вверх. |
-| Down | `6` | Ось направлена вниз. |
-| Other | `7` | Ось указывает в другом направлении. Это может быть ось «X» в геоцентрической SRS (она указывает на нулевой меридиан). |
+| North | `1` | Ось, указывающая на север. |
+| South | `2` | Ось, указывающая на юг. |
+| East | `3` | Ось, указывающая на восток. |
+| West | `4` | Ось, указывающая на запад. |
+| Up | `5` | Ось, указывающая вверх. |
+| Down | `6` | Ось, указывающая вниз. |
+| Other | `7` | Ось, указывающая в какое‑то другое направление. Это может быть ось 'X' в геоцентрической СК (она указывает на главный меридиан). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

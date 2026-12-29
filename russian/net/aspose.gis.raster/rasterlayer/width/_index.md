@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.Width
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает ширину растра в пикселях. Также это известно как количество столбцов.
+title: "RasterLayer.Width"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Получает ширину растра в пикселях. Также известно как количество столбцов."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.raster/rasterlayer/width/
 ---
 ## RasterLayer.Width property
 
-Получает ширину растра в пикселях. Также это известно как количество столбцов.
+Получает ширину растра в пикселях. Также известна как количество столбцов.
 
 ```csharp
 public abstract int Width { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SimplifySegmentsOptions.Distance
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimplifySegmentsOptions свойство. Параметром для проверки является точка рядом с отрезком. Значение по умолчанию 0. .
+title: "SimplifySegmentsOptions.Distance"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimplifySegmentsOptions. Параметр для проверки, находится ли точка рядом с отрезком линии. Значение по умолчанию — 0"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geotools/simplifysegmentsoptions/distance/
 ---
 ## SimplifySegmentsOptions.Distance property
 
-Параметром для проверки является точка рядом с отрезком. Значение по умолчанию: 0. .
+Параметр для проверки, является ли точка близкой к отрезку линии. Значение по умолчанию — 0.
 
 ```csharp
 public double Distance { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimplifySegmentsOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

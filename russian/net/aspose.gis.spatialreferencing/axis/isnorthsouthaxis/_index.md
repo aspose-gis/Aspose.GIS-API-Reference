@@ -1,23 +1,23 @@
 ---
-title: Axis.IsNorthSouthAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Axis свойство. Определяет является ли направление оси северным или южным.
+title: "Axis.IsNorthSouthAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Axis свойство. Определяет, направлена ли ось на север или юг"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.spatialreferencing/axis/isnorthsouthaxis/
 ---
 ## Axis.IsNorthSouthAxis property
 
-Определяет, является ли направление оси северным или южным.
+Определяет, направлена ли ось на север или юг.
 
 ```csharp
 public bool IsNorthSouthAxis { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Axis](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../axis/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

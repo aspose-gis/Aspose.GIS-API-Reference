@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.AxisesOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystem свойство. Порядок осей в этой SRS. Если эта SRS недействительна и имеет неправильное направление осейInvalid возвращается.
+title: "GeocentricSpatialReferenceSystem.AxisesOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeocentricSpatialReferenceSystem свойство. Порядок осей в этой SRS. Если эта SRS недействительна и имеет неправильные направления осей, возвращается Invalid"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystem.AxisesOrder property
 
-Порядок осей в этой SRS. Если эта SRS недействительна и имеет неправильное направление осей,Invalid возвращается.
+Порядок осей в этой СРС. Если эта СРС недействительна и имеет неправильные направления осей, возвращается Invalid.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

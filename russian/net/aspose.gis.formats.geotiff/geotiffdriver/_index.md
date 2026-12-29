@@ -1,20 +1,20 @@
 ---
-title: Class GeoTiffDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.GeoTiff.GeoTiffDriver сорт. Драйвер для растра Geo TIFF.
+title: "Класс GeoTiffDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Formats.GeoTiff.GeoTiffDriver класс. Драйвер для растрового формата Geo TIFF"
 type: docs
-weight: 320
+weight: 1930
 url: /ru/net/aspose.gis.formats.geotiff/geotiffdriver/
 ---
 ## GeoTiffDriver class
 
-Драйвер для растра Geo TIFF.
+Драйвер для растрового формата Geo TIFF.
 
 ```csharp
 public class GeoTiffDriver : RasterDriver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -31,10 +31,10 @@ public class GeoTiffDriver : RasterDriver
 | [OpenLayer](../../aspose.gis.formats.geotiff/geotiffdriver/openlayer/#openlayer_4)(string, GeoTiffOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | Открывает слой для чтения. |
 
-### Смотрите также
+### См. также
 
 * class [RasterDriver](../../aspose.gis/rasterdriver/)
-* пространство имен [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../aspose.gis.formats.geotiff/)
+* assembly [Aspose.GIS](../../)
 
 

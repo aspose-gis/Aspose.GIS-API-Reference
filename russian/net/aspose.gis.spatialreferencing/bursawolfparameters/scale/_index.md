@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Scale
-second_title: Справочник по Aspose.GIS for .NET API
-description: BursaWolfParameters свойство. Шкала в частях на миллион.
+title: "BursaWolfParameters.Scale"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "BursaWolfParameters свойство. Scale в частях на миллион"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.spatialreferencing/bursawolfparameters/scale/
 ---
 ## BursaWolfParameters.Scale property
 
-Шкала в частях на миллион.
+Масштаб в частях на миллион.
 
 ```csharp
 public double Scale { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BursaWolfParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

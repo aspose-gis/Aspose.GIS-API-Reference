@@ -1,14 +1,14 @@
 ---
-title: Class WarpOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.WarpOptions сорт. Параметры деформации растра.
+title: "Класс WarpOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Raster.WarpOptions. Параметры для растрового искажения"
 type: docs
-weight: 1430
+weight: 3870
 url: /ru/net/aspose.gis.raster/warpoptions/
 ---
 ## WarpOptions class
 
-Параметры деформации растра.
+Опции для растровой деформации.
 
 ```csharp
 public class WarpOptions
@@ -20,21 +20,21 @@ public class WarpOptions
 | --- | --- |
 | [WarpOptions](warpoptions/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [CellHeight](../../aspose.gis.raster/warpoptions/cellheight/) { get; set; } | Определяет новую высоту растровой ячейки (в целевых единицах с географической привязкой). Если установлено значение 0,[`CellHeight`](./cellheight/) вычисляется автоматически. Значение по умолчанию — «0». |
-| [CellWidth](../../aspose.gis.raster/warpoptions/cellwidth/) { get; set; } | Определяет новую ширину растровой ячейки (в целевых единицах с географической привязкой). Если установлено значение 0,[`CellWidth`](./cellwidth/) вычисляется автоматически. Значение по умолчанию — «0». |
-| [DefaultSpatialReferenceSystem](../../aspose.gis.raster/warpoptions/defaultspatialreferencesystem/) { get; set; } | Указывает значение исходной пространственной привязки, если она отсутствует. |
-| [Height](../../aspose.gis.raster/warpoptions/height/) { get; set; } | Определяет высоту выходного растра в пикселях и столбцах. Если установлено значение 0, высота вычисляется автоматически. Значение по умолчанию — «0». |
-| [TargetExtent](../../aspose.gis.raster/warpoptions/targetextent/) { get; set; } | Указывает границы растрового слоя для деформации. Если установлено значение`null` , экстент рассчитывается во время деформации, чтобы включить все ячейки растра. |
-| [TargetSpatialReferenceSystem](../../aspose.gis.raster/warpoptions/targetspatialreferencesystem/) { get; set; } | Указывает целевую пространственную привязку. Если установлено значение`null` , используется стандартная или исходная пространственная привязка. |
-| [Width](../../aspose.gis.raster/warpoptions/width/) { get; set; } | Определяет ширину выходного растра в пикселях и столбцах. Если установлено значение 0, ширина вычисляется автоматически. Значение по умолчанию — «0». |
+| [CellHeight](../../aspose.gis.raster/warpoptions/cellheight/) { get; set; } | Указывает новую высоту растровой ячейки (в целевых геопривязанных единицах). Если значение установлено в 0, [`CellHeight`](./cellheight/) вычисляется автоматически. Значение по умолчанию — "0". |
+| [CellWidth](../../aspose.gis.raster/warpoptions/cellwidth/) { get; set; } | Указывает новую ширину растровой ячейки (в целевых геопривязанных единицах). Если значение установлено в 0, [`CellWidth`](./cellwidth/) вычисляется автоматически. Значение по умолчанию — "0". |
+| [DefaultSpatialReferenceSystem](../../aspose.gis.raster/warpoptions/defaultspatialreferencesystem/) { get; set; } | Указывает значение для исходной пространственной привязки, если оно отсутствует. |
+| [Height](../../aspose.gis.raster/warpoptions/height/) { get; set; } | Указывает высоту выходного растра в пикселях и столбцах. Если значение установлено в 0, высота вычисляется автоматически. Значение по умолчанию — "0". |
+| [TargetExtent](../../aspose.gis.raster/warpoptions/targetextent/) { get; set; } | Указывает границы растрового слоя для деформации. Если установить значение `null`, область рассчитывается во время деформации, чтобы включить все ячейки растрового слоя. |
+| [TargetSpatialReferenceSystem](../../aspose.gis.raster/warpoptions/targetspatialreferencesystem/) { get; set; } | Указывает целевую пространственную привязку. Если установить значение `null`, используется привязка по умолчанию или исходная привязка. |
+| [Width](../../aspose.gis.raster/warpoptions/width/) { get; set; } | Указывает ширину выходного растра в пикселях и столбцах. Если значение установлено в 0, ширина вычисляется автоматически. Значение по умолчанию — "0". |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

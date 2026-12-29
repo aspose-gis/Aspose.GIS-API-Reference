@@ -1,7 +1,7 @@
 ---
-title: Point.op_Inequality
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point метод. Реализует оператор .
+title: "Point.op_Inequality"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Point метод. Реализует оператор"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/point/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(Point a, Point b)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | Point | Экземпляр А. |
-| b | Point | Экземпляр Б. |
+| a | Point | Экземпляр A. |
+| b | Point | Экземпляр B. |
 
 ### Возвращаемое значение
 
 Результат оператора.
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

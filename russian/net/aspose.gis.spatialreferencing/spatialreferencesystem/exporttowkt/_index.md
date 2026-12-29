@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.ExportToWkt
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Возвращает представление этой SRS в виде строки WKT. Результирующая строка WKT будет соответствовать спецификации OGC 01009 обычно именуемой WKT1.
+title: "SpatialReferenceSystem.ExportToWkt"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Возвращает представление этой SRS в виде строки WKT. Полученная строка WKT будет соответствовать спецификации OGC 01009, обычно называемой WKT1."
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/
 ---
 ## SpatialReferenceSystem.ExportToWkt method
 
-Возвращает представление этой SRS в виде строки WKT. Результирующая строка WKT будет соответствовать спецификации OGC 01-009, обычно именуемой "WKT1".
+Возвращает представление этой СРС в виде строки WKT. Полученная строка WKT будет соответствовать спецификации OGC 01-009, обычно называемой "WKT1".
 
 ```csharp
 public string ExportToWkt()
@@ -16,18 +16,18 @@ public string ExportToWkt()
 
 ### Возвращаемое значение
 
-WKT представление этой SRS.
+Представление WKT этой SRS.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | Это представление SRS будет содержатьNaN ,PositiveInfinity илиNegativeInfinity . |
+| InvalidOperationException | Это представление SRS может содержать NaN, PositiveInfinity или NegativeInfinity. |
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterDriver.CanOpenLayers
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterDriver свойство. Получает значение указывающее может ли этот драйвер открывать растровые слои.
+title: "RasterDriver.CanOpenLayers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterDriver. Возвращает значение, указывающее, может ли этот драйвер открывать растровые слои"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/rasterdriver/canopenlayers/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis/rasterdriver/canopenlayers/
 public abstract bool CanOpenLayers { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может открывать растровые слои; в противном случае,`false` .
+`true`, если этот драйвер может открывать растровые слои; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [RasterDriver](../)
-* пространство имен [Aspose.Gis](../../rasterdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../rasterdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

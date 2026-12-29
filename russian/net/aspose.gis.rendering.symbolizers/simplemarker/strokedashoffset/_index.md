@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.StrokeDashOffset
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleMarker свойство. Определяет расстояние от начала линии до начала штрихового узора.
+title: "SimpleMarker.StrokeDashOffset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleMarker. Указывает расстояние от начала линии до начала шаблона штриха"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/
 ---
 ## SimpleMarker.StrokeDashOffset property
 
-Определяет расстояние от начала линии до начала штрихового узора.
+Указывает расстояние от начала линии до начала шаблона пунктиров.
 
 ```csharp
 public Measurement StrokeDashOffset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

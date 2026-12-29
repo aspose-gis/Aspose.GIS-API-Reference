@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: PolygonGeneratorOptions свойство. Количество создаваемых полигонов.
+title: "PolygonGeneratorOptions.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PolygonGeneratorOptions. Количество полигонов для создания"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/count/
 ---
 ## PolygonGeneratorOptions.Count property
 
-Количество создаваемых полигонов.
+Количество полигонов для создания.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PolygonGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

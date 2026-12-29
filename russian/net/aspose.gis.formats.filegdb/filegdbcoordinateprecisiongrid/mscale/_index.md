@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MScale
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbCoordinatePrecisionGrid свойство. Получает или задает масштаб Мкоординаты. Если установленоnull используется значение по умолчанию.
+title: "FileGdbCoordinatePrecisionGrid.MScale"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "FileGdbCoordinatePrecisionGrid свойство. Получает или задает масштаб координаты M. Если установлено в null, используется значение по умолчанию"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-Получает или задает масштаб М-координаты. Если установлено`null` используется значение по умолчанию.
+Получает или задает масштаб координаты M. Если установлено `null`, используется значение по умолчанию.
 
 ```csharp
 public double? MScale { get; set; }
@@ -18,16 +18,16 @@ public double? MScale { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Аргумент не положительный. |
+| ArgumentOutOfRangeException | Аргумент не является положительным. |
 
-### Примечания
+## Примечания
 
-Значение по умолчанию:`MScale = 1 / MTTolerance * 10` .
+Значение по умолчанию `MScale = 1 / MTolerance * 10`.
 
-### Смотрите также
+### См. также
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

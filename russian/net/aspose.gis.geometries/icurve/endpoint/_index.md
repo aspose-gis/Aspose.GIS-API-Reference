@@ -1,7 +1,7 @@
 ---
-title: ICurve.EndPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: ICurve свойство. Возвращает копию конечной точки кривой.
+title: "ICurve.EndPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ICurve свойство. Возвращает копию конечной точки кривой"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/icurve/endpoint/
@@ -20,11 +20,11 @@ public IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | Геометрия пуста. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * interface [ICurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../icurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LineString.StartPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString свойство. Возвращает копию начальной точки кривой.
+title: "LineString.StartPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineString. Возвращает копию начальной точки кривой"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.geometries/linestring/startpoint/
@@ -20,11 +20,11 @@ public override IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Геометрия пуста. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

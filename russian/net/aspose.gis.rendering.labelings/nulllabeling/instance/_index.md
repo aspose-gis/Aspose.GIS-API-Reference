@@ -1,23 +1,23 @@
 ---
-title: NullLabeling.Instance
-second_title: Справочник по Aspose.GIS for .NET API
-description: NullLabeling свойство. Получает экземплярNullLabeling .
+title: "NullLabeling.Instance"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство NullLabeling. Возвращает экземпляр NullLabeling."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/nulllabeling/instance/
 ---
 ## NullLabeling.Instance property
 
-Получает экземпляр[`NullLabeling`](../) .
+Получает экземпляр [`NullLabeling`](../).
 
 ```csharp
 public static NullLabeling Instance { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [NullLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../nulllabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../nulllabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

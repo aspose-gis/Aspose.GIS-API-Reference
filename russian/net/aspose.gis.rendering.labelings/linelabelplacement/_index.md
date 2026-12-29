@@ -1,14 +1,14 @@
 ---
-title: Class LineLabelPlacement
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement сорт. Размещение метки линии размещает метки вдоль линии.
+title: "Класс LineLabelPlacement"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement класс. Размещение меток вдоль линии размещает метки вдоль линии"
 type: docs
-weight: 1650
+weight: 4100
 url: /ru/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-Размещение метки линии размещает метки вдоль линии.
+Размещение меток вдоль линии размещает метки по линии.
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
@@ -18,27 +18,27 @@ public class LineLabelPlacement : LabelPlacement
 
 | Имя | Описание |
 | --- | --- |
-| [LineLabelPlacement](linelabelplacement/#constructor)() | Создает новый экземпляр. |
-| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Создает новый экземпляр. |
+| [LineLabelPlacement](linelabelplacement/#constructor)() | Создаёт новый экземпляр. |
+| [LineLabelPlacement](linelabelplacement/#constructor_1)(LineLabelPlacement) | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Указывает, как метка выравнивается по линейному пути. По умолчаниюParallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | При использовании сCurvedустанавливает максимальный угол в градусах между двумя последующими символами в изогнутой этикетке. По умолчанию 25. |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | Смещение от линейного пути. Положительные значения смещаются влево от линии, отрицательные — вправо. По умолчанию 0. |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | Указывает, как метка выравнивается по линейному пути. По умолчанию — Параллельно. |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | При использовании с Curved задаёт максимальный угол в градусах между двумя последовательными символами в изогнутой метке. По умолчанию — 25. |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | Смещение от линейного пути. Положительные значения смещают влево от линии, отрицательные — вправо. По умолчанию — 0. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | Клонирует этот экземпляр. |
+| override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | Создаёт клон этого экземпляра. |
 
-### Смотрите также
+### См. также
 
 * class [LabelPlacement](../labelplacement/)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

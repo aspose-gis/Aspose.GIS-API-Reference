@@ -1,7 +1,7 @@
 ---
-title: GmlOptions.GmlOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: GmlOptions строитель. Создать новый экземпляр.
+title: "GmlOptions.GmlOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GmlOptions конструктор. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.gml/gmloptions/gmloptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.gml/gmloptions/gmloptions/
 public GmlOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GmlOptions](../)
-* пространство имен [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

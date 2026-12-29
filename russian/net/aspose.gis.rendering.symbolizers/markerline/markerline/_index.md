@@ -1,30 +1,30 @@
 ---
-title: MarkerLine.MarkerLine
-second_title: Справочник по Aspose.GIS for .NET API
-description: MarkerLine строитель. Инициализирует новый экземплярMarkerLine класс.
+title: "MarkerLine.MarkerLine"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MarkerLine. Инициализирует новый экземпляр класса MarkerLine"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-Инициализирует новый экземпляр[`MarkerLine`](../) класс.
+Инициализирует новый экземпляр класса [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MarkerLine](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-Инициализирует новый экземпляр[`MarkerLine`](../) класс.
+Инициализирует новый экземпляр класса [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine(MarkerLine other)
@@ -32,18 +32,18 @@ public MarkerLine(MarkerLine other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | MarkerLine | Другой[`MarkerLine`](../) для копирования данных. |
+| other | MarkerLine | Другой [`MarkerLine`](../) для копирования данных. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [MarkerLine](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

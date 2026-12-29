@@ -1,7 +1,7 @@
 ---
-title: Axis.Direction
-second_title: Справочник по Aspose.GIS for .NET API
-description: Axis свойство. Направление этой оси.
+title: "Axis.Direction"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Axis свойство. Направление этой оси"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/axis/direction/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.spatialreferencing/axis/direction/
 public AxisDirection Direction { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../axis/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

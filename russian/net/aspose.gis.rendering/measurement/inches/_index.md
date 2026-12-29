@@ -1,14 +1,14 @@
 ---
-title: Measurement.Inches
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Возвращает новый экземплярИзмерение который представляет длину в дюймах.
+title: "Measurement.Inches"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Возвращает новый экземпляр Measurement, представляющий длину в дюймах"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering/measurement/inches/
 ---
 ## Measurement.Inches method
 
-Возвращает новый экземпляр`Измерение` который представляет длину в дюймах.
+Возвращает новый экземпляр `Measurement`, представляющий длину в дюймах.
 
 ```csharp
 public static Measurement Inches(double value)
@@ -16,16 +16,16 @@ public static Measurement Inches(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Количество дюймов. |
+| значение | Double | Количество дюймов. |
 
 ### Возвращаемое значение
 
-Новый экземпляр`Измерение` сорт.
+Новый экземпляр класса `Measurement`.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

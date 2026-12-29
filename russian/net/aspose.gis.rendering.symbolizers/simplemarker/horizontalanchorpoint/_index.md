@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.HorizontalAnchorPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleMarker свойство. Указывает какая сторона формы маркера будет выровнена по горизонтали с точкой.
+title: "SimpleMarker.HorizontalAnchorPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleMarker. Указывает, какая сторона формы маркера будет выровнена по горизонтали с местоположением точки."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/
 ---
 ## SimpleMarker.HorizontalAnchorPoint property
 
-Указывает, какая сторона формы маркера будет выровнена по горизонтали с точкой.
+Указывает, какая сторона формы маркера будет выровнена по горизонтали с расположением точки.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [SimpleMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

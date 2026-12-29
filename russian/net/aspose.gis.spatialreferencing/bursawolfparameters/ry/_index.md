@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Ry
-second_title: Справочник по Aspose.GIS for .NET API
-description: BursaWolfParameters свойство. Рай за секунды.
+title: "BursaWolfParameters.Ry"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "BursaWolfParameters свойство. Ry в секундах"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.spatialreferencing/bursawolfparameters/ry/
 ---
 ## BursaWolfParameters.Ry property
 
-Рай за секунды.
+Ry в секундах.
 
 ```csharp
 public double Ry { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BursaWolfParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

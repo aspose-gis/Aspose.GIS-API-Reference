@@ -1,7 +1,7 @@
 ---
-title: RasterRect.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterRect свойство. Получает высоту количество строк.
+title: "RasterRect.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterRect. Возвращает количество строк по высоте"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.raster/rasterrect/height/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.raster/rasterrect/height/
 public int Height { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterRect](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterrect/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

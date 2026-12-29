@@ -1,30 +1,30 @@
 ---
-title: SimpleFill.SimpleFill
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill строитель. Создает новый экземпляр.
+title: "SimpleFill.SimpleFill"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SimpleFill конструктор. Создает новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/simplefill/
 ---
 ## SimpleFill() {#constructor}
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public SimpleFill()
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleFill(SimpleFill) {#constructor_1}
 
-Инициализирует новый экземпляр[`SimpleFill`](../) класс.
+Инициализирует новый экземпляр класса [`SimpleFill`](../).
 
 ```csharp
 public SimpleFill(SimpleFill other)
@@ -32,18 +32,18 @@ public SimpleFill(SimpleFill other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | SimpleFill | Другой[`SimpleFill`](../) для копирования данных. |
+| other | SimpleFill | Другой [`SimpleFill`](../) для копирования данных из. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.Name
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystemParameters свойство. Имя проектируемого SRS. По умолчанию Безымянный.
+title: "ProjectedSpatialReferenceSystemParameters.Name"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. Название проецируемой SRS. По умолчанию — Unnamed."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/name/
 ---
 ## ProjectedSpatialReferenceSystemParameters.Name property
 
-Имя проектируемого SRS. По умолчанию "Безымянный".
+Имя проецируемой СРС. По умолчанию — "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

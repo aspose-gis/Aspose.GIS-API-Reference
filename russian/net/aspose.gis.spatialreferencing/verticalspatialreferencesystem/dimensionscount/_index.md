@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.DimensionsCount
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalSpatialReferenceSystem свойство. Возвращает 1 поскольку вертикальная SRS всегда одномерна.
+title: "VerticalSpatialReferenceSystem.DimensionsCount"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VerticalSpatialReferenceSystem. Возвращает 1, поскольку вертикальная SRS всегда одномерна"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/dimensionscount/
 ---
 ## VerticalSpatialReferenceSystem.DimensionsCount property
 
-Возвращает 1, поскольку вертикальная SRS всегда одномерна.
+Возвращает 1, так как вертикальная СРС всегда одноразмерна.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VerticalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LineString.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString метод. Получает редактируемую копию этой геометрии.
+title: "LineString.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LineString. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 180
 url: /ru/net/aspose.gis.geometries/linestring/toeditable/
@@ -18,10 +18,10 @@ public LineString ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

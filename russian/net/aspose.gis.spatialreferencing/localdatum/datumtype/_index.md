@@ -1,23 +1,23 @@
 ---
-title: LocalDatum.DatumType
-second_title: Справочник по Aspose.GIS for .NET API
-description: LocalDatum свойство. Целое число указывающее на использованный метод измерения.
+title: "LocalDatum.DatumType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LocalDatum. Целое число, указывающее метод измерения, который был использован."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/localdatum/datumtype/
 ---
 ## LocalDatum.DatumType property
 
-Целое число, указывающее на использованный метод измерения.
+Целое число, указывающее использованный метод измерения.
 
 ```csharp
 public int DatumType { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [LocalDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

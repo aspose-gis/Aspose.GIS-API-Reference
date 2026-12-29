@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.FromStream
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. СоздаетAbstractPath изStream .
+title: "AbstractPath.FromStream"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Создает AbstractPath из Stream."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-Создает[`AbstractPath`](../) изStream .
+Создает [`AbstractPath`](../) из Stream.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
@@ -16,20 +16,20 @@ public static AbstractPath FromStream(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для создания[`AbstractPath`](../) от.`Aspose.ГИС` не распоряжается потоком. |
+| stream | Stream | Поток, из которого создается [`AbstractPath`](../). `Aspose.GIS` не освобождает поток. |
 
 ### Возвращаемое значение
 
-Экземпляр[`AbstractPath`](../) с указаннымStream как его содержимое.
+Экземпляр [`AbstractPath`](../) с указанным Stream в качестве содержимого.
 
-### Примечания
+## Примечания
 
-Этот метод полезен для передачи потока данных в формате одного файла (например, GeoJSON или KML) в методы, которые ожидают[`AbstractPath`](../) .
+Этот метод полезен для передачи потока данных в формате одного файла (например, GeoJSON или KML) методам, ожидающим [`AbstractPath`](../).
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

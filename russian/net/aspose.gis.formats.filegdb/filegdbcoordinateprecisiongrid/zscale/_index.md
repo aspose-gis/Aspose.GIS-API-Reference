@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZScale
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbCoordinatePrecisionGrid свойство. Получает или задает масштаб координаты Z. Если установленоnull используется значение по умолчанию.
+title: "FileGdbCoordinatePrecisionGrid.ZScale"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "FileGdbCoordinatePrecisionGrid свойство. Получает или задает масштаб координаты Z. Если установить null, используется значение по умолчанию"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZScale property
 
-Получает или задает масштаб координаты Z. Если установлено`null` используется значение по умолчанию.
+Получает или задает масштаб координаты Z. Если установить `null`, используется значение по умолчанию.
 
 ```csharp
 public double? ZScale { get; set; }
@@ -18,16 +18,16 @@ public double? ZScale { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Аргумент не положительный. |
+| ArgumentOutOfRangeException | Аргумент не является положительным. |
 
-### Примечания
+## Примечания
 
-Значение по умолчанию:`ZМасштаб = 1 / ZДопуск * 10` .
+Значение по умолчанию: `ZScale = 1 / ZTolerance * 10`.
 
-### Смотрите также
+### См. также
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

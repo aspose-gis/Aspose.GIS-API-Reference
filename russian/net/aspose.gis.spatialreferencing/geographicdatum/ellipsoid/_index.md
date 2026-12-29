@@ -1,24 +1,24 @@
 ---
-title: GeographicDatum.Ellipsoid
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicDatum свойство. Эллипсоид используемый в этой системе координат для аппроксимации Земли.
+title: "GeographicDatum.Ellipsoid"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeographicDatum. Эллипсоид, используемый в этом датуме для приближения формы Земли"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/geographicdatum/ellipsoid/
 ---
 ## GeographicDatum.Ellipsoid property
 
-Эллипсоид, используемый в этой системе координат для аппроксимации Земли.
+Эллипсоид, используемый в этом датуме для приближения Земли.
 
 ```csharp
 public Ellipsoid Ellipsoid { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Ellipsoid](../../ellipsoid/)
 * class [GeographicDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

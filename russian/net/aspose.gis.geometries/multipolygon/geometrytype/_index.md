@@ -1,7 +1,7 @@
 ---
-title: MultiPolygon.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiPolygon свойство. Получает тип геометрии.
+title: "MultiPolygon.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MultiPolygon. Возвращает тип геометрии"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/multipolygon/geometrytype/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis.geometries/multipolygon/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiPolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../multipolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

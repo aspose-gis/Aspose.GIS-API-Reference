@@ -1,14 +1,14 @@
 ---
-title: LineLabelPlacement.MaxAngleDelta
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineLabelPlacement свойство. При использовании сCurvedустанавливает максимальный угол в градусах между двумя последующими символами в изогнутой этикетке. По умолчанию 25.
+title: "LineLabelPlacement.MaxAngleDelta"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineLabelPlacement. При использовании с Curved задаёт максимальный угол в градусах между двумя последовательными символами в изогнутой метке. По умолчанию 25."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/
 ---
 ## LineLabelPlacement.MaxAngleDelta property
 
-При использовании сCurvedустанавливает максимальный угол в градусах между двумя последующими символами в изогнутой этикетке. По умолчанию 25.
+При использовании с Curved задаёт максимальный угол в градусах между двумя последовательными символами в изогнутой метке. По умолчанию — 25.
 
 ```csharp
 public double MaxAngleDelta { get; set; }
@@ -20,10 +20,10 @@ public double MaxAngleDelta { get; set; }
 | --- | --- |
 | ArgumentException | Значение отрицательное. |
 
-### Смотрите также
+### См. также
 
 * class [LineLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

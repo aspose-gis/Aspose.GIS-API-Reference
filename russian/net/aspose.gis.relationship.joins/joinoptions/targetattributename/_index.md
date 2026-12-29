@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.TargetAttributeName
-second_title: Справочник по Aspose.GIS for .NET API
-description: JoinOptions свойство. Указывает имя атрибута основного слоя значение которого будет использоваться вConditionComparer.
+title: "JoinOptions.TargetAttributeName"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство JoinOptions. Указывает имя атрибута основного слоя, значение которого будет использовано в ConditionComparer"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.relationship.joins/joinoptions/targetattributename/
 ---
 ## JoinOptions.TargetAttributeName property
 
-Указывает имя атрибута основного слоя, значение которого будет использоваться в[`ConditionComparer`](../conditioncomparer/).
+Указывает имя атрибута основного слоя, значение которого будет использовано в [`ConditionComparer`](../conditioncomparer/).
 
 ```csharp
 public string TargetAttributeName { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [JoinOptions](../)
-* пространство имен [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

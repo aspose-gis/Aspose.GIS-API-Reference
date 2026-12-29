@@ -1,14 +1,14 @@
 ---
-title: Geometry.AsImage
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Экспорт этой геометрии в представление изображения.
+title: "Geometry.AsImage"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Экспортирует эту геометрию в изображение."
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.geometries/geometry/asimage/
 ---
 ## AsImage(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_1}
 
-Экспорт этой геометрии в представление изображения.
+Экспортирует эту геометрию в изображение.
 
 ```csharp
 public void AsImage(AbstractPath outputPath, Measurement width, Measurement height, 
@@ -20,34 +20,34 @@ public void AsImage(AbstractPath outputPath, Measurement width, Measurement heig
 | outputPath | AbstractPath | Путь к выходному изображению. |
 | width | Measurement | Ширина карты. |
 | height | Measurement | Высота карты. |
-| renderer | Renderer | Рендерер для использования. |
-| symbolizer | VectorSymbolizer | Символизатор, используемый для рендеринга. Если`null`, используется символизатор по умолчанию. |
+| renderer | Renderer | Рендерер, который будет использоваться. |
+| symbolizer | VectorSymbolizer | Символизатор для рендеринга. Если `null`, используется символизатор по умолчанию. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой аргумент`null`. |
+| ArgumentNullException | Любой аргумент `null`. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении данных ГИС. |
-| ArgumentException | Единица ширины или высоты!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | Ширина или высота отрицательны или равны нулю. |
+| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении GIS-данных. |
+| ArgumentException | Единица измерения ширины или высоты — !:Unit.MapUnits. |
+| ArgumentOutOfRangeException | Ширина или высота отрицательна или равна нулю. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(string, Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage_2}
 
-Экспорт этой геометрии в представление изображения.
+Экспортирует эту геометрию в изображение.
 
 ```csharp
 public void AsImage(string outputPath, Measurement width, Measurement height, Renderer renderer, 
@@ -59,33 +59,33 @@ public void AsImage(string outputPath, Measurement width, Measurement height, Re
 | outputPath | String | Путь к выходному изображению. |
 | width | Measurement | Ширина карты. |
 | height | Measurement | Высота карты. |
-| renderer | Renderer | Рендерер для использования. |
-| symbolizer | VectorSymbolizer | Символизатор, используемый для рендеринга. Если`null`, используется символизатор по умолчанию. |
+| renderer | Renderer | Рендерер, который будет использоваться. |
+| symbolizer | VectorSymbolizer | Символизатор для рендеринга. Если `null`, используется символизатор по умолчанию. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой аргумент`null`. |
+| ArgumentNullException | Любой аргумент `null`. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении данных ГИС. |
-| ArgumentException | Единица ширины или высоты!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | Ширина или высота отрицательны или равны нулю. |
+| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении GIS-данных. |
+| ArgumentException | Единица измерения ширины или высоты — !:Unit.MapUnits. |
+| ArgumentOutOfRangeException | Ширина или высота отрицательна или равна нулю. |
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsImage(Measurement, Measurement, Renderer, VectorSymbolizer) {#asimage}
 
-Экспорт этой геометрии в представление изображения.
+Экспортирует эту геометрию в изображение.
 
 ```csharp
 public Stream AsImage(Measurement width, Measurement height, Renderer renderer, 
@@ -96,30 +96,30 @@ public Stream AsImage(Measurement width, Measurement height, Renderer renderer,
 | --- | --- | --- |
 | width | Measurement | Ширина карты. |
 | height | Measurement | Высота карты. |
-| renderer | Renderer | Рендерер для использования. |
-| symbolizer | VectorSymbolizer | Символизатор, используемый для рендеринга. Если`null`, используется символизатор по умолчанию. |
+| renderer | Renderer | Рендерер, который будет использоваться. |
+| symbolizer | VectorSymbolizer | Символизатор для рендеринга. Если `null`, используется символизатор по умолчанию. |
 
 ### Возвращаемое значение
 
-Изображение как поток
+Изображение в виде потока
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой аргумент`null`. |
+| ArgumentNullException | Любой аргумент `null`. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении данных ГИС. |
-| ArgumentException | Единица ширины или высоты!:Unit.MapUnits . |
-| ArgumentOutOfRangeException | Ширина или высота отрицательны или равны нулю. |
+| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении GIS-данных. |
+| ArgumentException | Единица измерения ширины или высоты — !:Unit.MapUnits. |
+| ArgumentOutOfRangeException | Ширина или высота отрицательна или равна нулю. |
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [Renderer](../../../aspose.gis.rendering/renderer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

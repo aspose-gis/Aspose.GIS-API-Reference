@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.LineGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineGeneratorOptions строитель. Конструктор по умолчанию.
+title: "LineGeneratorOptions.LineGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор LineGeneratorOptions. Создать экземпляр с инициализационными полями по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/linegeneratoroptions/
 ---
 ## LineGeneratorOptions constructor
 
-Конструктор по умолчанию.
+Создать экземпляр с полями инициализации по умолчанию.
 
 ```csharp
 public LineGeneratorOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [LineGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

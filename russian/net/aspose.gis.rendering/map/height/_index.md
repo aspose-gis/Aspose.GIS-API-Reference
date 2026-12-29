@@ -1,7 +1,7 @@
 ---
-title: Map.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map свойство. Визуальная высота карты.
+title: "Map.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Map. Визуальная высота карты."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering/map/height/
@@ -18,14 +18,14 @@ public Measurement Height { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) значенияMapUnits илиMetersOnEarth . |
+| ArgumentException | [`Unit`](../../measurement/unit/) значения — MapUnits или MetersOnEarth. |
 | ArgumentOutOfRangeException | Значение отрицательное или нулевое. |
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

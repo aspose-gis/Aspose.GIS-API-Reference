@@ -1,7 +1,7 @@
 ---
-title: GeometryGenerator.GeometryGenerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryGenerator строитель. Конструктор по умолчанию.
+title: "GeometryGenerator.GeometryGenerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GeometryGenerator. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerator/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering.symbolizers/geometrygenerator/geometrygenerato
 public GeometryGenerator()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeometryGenerator](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

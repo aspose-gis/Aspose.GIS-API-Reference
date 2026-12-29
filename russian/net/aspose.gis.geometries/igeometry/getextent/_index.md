@@ -1,14 +1,14 @@
 ---
-title: IGeometry.GetExtent
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Вычисляет и возвращает ограничивающий экстент этой геометрии.
+title: "IGeometry.GetExtent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Вычисляет и возвращает ограничивающий охват этой геометрии"
 type: docs
 weight: 240
 url: /ru/net/aspose.gis.geometries/igeometry/getextent/
 ---
 ## IGeometry.GetExtent method
 
-Вычисляет и возвращает ограничивающий экстент этой геометрии.
+Вычисляет и возвращает ограничивающий охват этой геометрии.
 
 ```csharp
 public Extent GetExtent()
@@ -16,13 +16,13 @@ public Extent GetExtent()
 
 ### Возвращаемое значение
 
-Ограничивающий объем этой геометрии.
+Ограничивающий объём этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

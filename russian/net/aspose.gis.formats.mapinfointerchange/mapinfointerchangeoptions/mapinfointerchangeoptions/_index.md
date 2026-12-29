@@ -1,7 +1,7 @@
 ---
-title: MapInfoInterchangeOptions.MapInfoInterchangeOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapInfoInterchangeOptions строитель. Создать новый экземпляр.
+title: "MapInfoInterchangeOptions.MapInfoInterchangeOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MapInfoInterchangeOptions. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/mapinfointerchangeoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangeoptions/map
 public MapInfoInterchangeOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapInfoInterchangeOptions](../)
-* пространство имен [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangeoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

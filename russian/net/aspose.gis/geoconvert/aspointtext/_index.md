@@ -1,14 +1,14 @@
 ---
-title: GeoConvert.AsPointText
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoConvert метод. Возвращает рассчитанную позицию в виде строки в указанном формате.
+title: "GeoConvert.AsPointText"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeoConvert. Возвращает вычисленную позицию в виде строки в указанном формате."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/geoconvert/aspointtext/
 ---
 ## AsPointText(double, double, PointFormats) {#aspointtext_1}
 
-Возвращает рассчитанную позицию в виде строки в указанном формате.
+Возвращает вычисленную позицию в виде строки в указанном формате.
 
 ```csharp
 public static string AsPointText(double latitude, double longitude, PointFormats format)
@@ -16,26 +16,26 @@ public static string AsPointText(double latitude, double longitude, PointFormats
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| latitude | Double | Широта положения. |
-| longitude | Double | Долгота положения. |
-| format | PointFormats | Формат результата. |
+| широта | Double | Широта позиции. |
+| долгота | Double | Долгота позиции. |
+| формат | PointFormats | Формат результата. |
 
 ### Возвращаемое значение
 
 Позиция в виде строки.
 
-### Смотрите также
+### См. также
 
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* пространство имен [Aspose.Gis](../../geoconvert/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsPointText(IPoint, PointFormats) {#aspointtext}
 
-Возвращает рассчитанную позицию в виде строки в указанном формате.
+Возвращает вычисленную позицию в виде строки в указанном формате.
 
 ```csharp
 public static string AsPointText(IPoint point, PointFormats format)
@@ -43,19 +43,19 @@ public static string AsPointText(IPoint point, PointFormats format)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | IPoint | Объект IPoint. |
-| format | PointFormats | Формат результата. |
+| точка | IPoint | Объект IPoint. |
+| формат | PointFormats | Формат результата. |
 
 ### Возвращаемое значение
 
 Позиция в виде строки.
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * enum [PointFormats](../../pointformats/)
 * class [GeoConvert](../)
-* пространство имен [Aspose.Gis](../../geoconvert/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../geoconvert/)
+* assembly [Aspose.GIS](../../../)
 
 

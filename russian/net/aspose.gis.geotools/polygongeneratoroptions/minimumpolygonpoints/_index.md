@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.MinimumPolygonPoints
-second_title: Справочник по Aspose.GIS for .NET API
-description: PolygonGeneratorOptions свойство. Минимальная длина генерируемого полигона.
+title: "PolygonGeneratorOptions.MinimumPolygonPoints"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PolygonGeneratorOptions. Минимальная длина сгенерированного полигона"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/
 ---
 ## PolygonGeneratorOptions.MinimumPolygonPoints property
 
-Минимальная длина генерируемого полигона.
+Минимальная длина сгенерированного полигона.
 
 ```csharp
 public int MinimumPolygonPoints { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PolygonGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

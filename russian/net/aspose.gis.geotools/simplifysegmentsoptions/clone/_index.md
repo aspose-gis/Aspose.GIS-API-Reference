@@ -1,7 +1,7 @@
 ---
-title: SimplifySegmentsOptions.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimplifySegmentsOptions метод. Создать копию объекта.
+title: "SimplifySegmentsOptions.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SimplifySegmentsOptions. Создать копию объекта"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools/simplifysegmentsoptions/clone/
@@ -16,12 +16,12 @@ public SimplifySegmentsOptions Clone()
 
 ### Возвращаемое значение
 
-Варианты клонируются.
+Клон параметров.
 
-### Смотрите также
+### См. также
 
 * class [SimplifySegmentsOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

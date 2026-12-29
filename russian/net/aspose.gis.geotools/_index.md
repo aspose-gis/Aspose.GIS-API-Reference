@@ -1,29 +1,31 @@
 ---
-title: Aspose.Gis.GeoTools
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools namespace содержит классы представляющие геоинструменты.
+title: "Aspose.Gis.GeoTools"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.GeoTools содержит классы, представляющие гео‑инструменты."
 type: docs
-weight: 230
+weight: 490
 url: /ru/net/aspose.gis.geotools/
 ---
-`Aspose.Gis.GeoTools` namespace содержит классы, представляющие геоинструменты.
+`Aspose.Gis.GeoTools` пространство имен содержит классы, представляющие гео‑инструменты.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [GeoGenerator](./geogenerator/) | Генератор случайных точек, линий и многоугольников на заданных плоскостях. |
+| [GeneratorTiles](./generatortiles/) | Генератор тайлов |
+| [GeneratorTilesRenderOptions](./generatortilesrenderoptions/) | Параметры рендеринга тайлов |
+| [GeoGenerator](./geogenerator/) | Генератор случайных точек, линий и полигонов на заданных плоскостях. |
 | [GeometryOperations](./geometryoperations/) | Класс операций с геометрией предоставляет дополнительные алгоритмы геообработки для геометрий. |
-| [LineGeneratorOptions](./linegeneratoroptions/) | Варианты линий производства на поверхности или площади. |
-| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | Варианты удаления точек, находящихся слишком близко друг к другу. |
-| [PointGeneratorOptions](./pointgeneratoroptions/) | Варианты создания точек на поверхности или площади. |
-| [PolygonGeneratorOptions](./polygongeneratoroptions/) | Варианты линий производства на поверхности или площади. |
-| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | Параметры для[`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/) . |
-| [StarGeneratorOptions](./stargeneratoroptions/) | Специальные параметры генератора для[`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/) . |
-## перечисление
+| [LineGeneratorOptions](./linegeneratoroptions/) | Параметры создания линий на поверхности или области. |
+| [NearPointsCleanerOptions](./nearpointscleaneroptions/) | Параметры удаления точек, которые находятся слишком близко друг к другу. |
+| [PointGeneratorOptions](./pointgeneratoroptions/) | Параметры создания точек на поверхности или области. |
+| [PolygonGeneratorOptions](./polygongeneratoroptions/) | Параметры создания линий на поверхности или области. |
+| [SimplifySegmentsOptions](./simplifysegmentsoptions/) | Параметры для [`SimplifySegments`](../aspose.gis.geotools/geometryoperations/simplifysegments/). |
+| [StarGeneratorOptions](./stargeneratoroptions/) | Параметры, специфичные для генератора, для [`ProducePolygons`](../aspose.gis.geotools/geogenerator/producepolygons/). |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [GeneratorPlaces](./generatorplaces/) | Описывает места объектов, используемые[`GeoGenerator`](../aspose.gis.geotools/geogenerator/) . |
+| [GeneratorPlaces](./generatorplaces/) | Описывает размещение объектов, используемое [`GeoGenerator`](../aspose.gis.geotools/geogenerator/). |
 
 

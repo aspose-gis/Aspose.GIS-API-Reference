@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer свойство. Получает количество объектов в этом слое.
+title: "VectorLayer.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VectorLayer. Возвращает количество объектов в этом слое."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/vectorlayer/count/
@@ -14,7 +14,7 @@ url: /ru/net/aspose.gis/vectorlayer/count/
 public virtual int Count { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Количество объектов в этом слое.
 
@@ -24,10 +24,10 @@ public virtual int Count { get; }
 | --- | --- |
 | InvalidOperationException | выбрасывается, если слой открыт только для записи. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

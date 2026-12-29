@@ -1,9 +1,9 @@
 ---
-title: Drivers.PostGis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для базы данных PostGIS.
+title: "Drivers.PostGis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для базы данных PostGIS"
 type: docs
-weight: 150
+weight: 200
 url: /ru/net/aspose.gis/drivers/postgis/
 ---
 ## Drivers.PostGis property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/postgis/
 public static PostGisDriver PostGis { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PostGisDriver](../../../aspose.gis.formats.postgis/postgisdriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

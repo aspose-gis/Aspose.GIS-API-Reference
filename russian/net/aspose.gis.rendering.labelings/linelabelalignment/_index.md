@@ -1,9 +1,9 @@
 ---
-title: Enum LineLabelAlignment
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.LineLabelAlignment перечисление. Указывает как метка выравнивается по линии.
+title: "Перечисление LineLabelAlignment"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.Labelings.LineLabelAlignment. Указывает, как метка выравнивается относительно линии."
 type: docs
-weight: 1640
+weight: 4090
 url: /ru/net/aspose.gis.rendering.labelings/linelabelalignment/
 ---
 ## LineLabelAlignment enumeration
@@ -14,17 +14,17 @@ url: /ru/net/aspose.gis.rendering.labelings/linelabelalignment/
 public enum LineLabelAlignment
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Horizontal | `0` | Нет выравнивания. Метка горизонтальная. |
+| Horizontal | `0` | Без выравнивания. Метка горизонтальна. |
 | Parallel | `1` | Метка параллельна линии. |
-| Curved | `2` | Метка повторяет форму линии. |
+| Curved | `2` | Метка следует форме линии. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

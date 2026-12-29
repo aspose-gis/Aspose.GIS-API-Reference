@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryOperations метод. Удалить точки лежащие на одном отрезке.
+title: "GeometryOperations.SimplifySegments"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryOperations. Удалять точки, лежащие на одном сегменте"
 type: docs
-weight: 50
+weight: 90
 url: /ru/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
 
-Удалить точки, лежащие на одном отрезке.
+Удалить точки, лежащие на одном сегменте.
 
 ```csharp
 public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOptions options)
@@ -16,19 +16,19 @@ public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOpt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Геометрия для удаления лишней точки |
-| options | SimplifySegmentsOptions | Варианты удаления лишней точки |
+| геометрия | IGeometry | Геометрия для удаления лишней точки |
+| параметры | SimplifySegmentsOptions | Опции для удаления лишней точки |
 
 ### Возвращаемое значение
 
 Геометрия после удаления лишней точки
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* пространство имен [Aspose.Gis.GeoTools](../../geometryoperations/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

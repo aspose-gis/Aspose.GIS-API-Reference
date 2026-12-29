@@ -1,14 +1,14 @@
 ---
-title: Measurement.Points
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Возвращает новый экземплярИзмерение который представляет длину в пунктах.
+title: "Measurement.Points"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Возвращает новый экземпляр Measurement, представляющий длину в пунктах"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.rendering/measurement/points/
 ---
 ## Measurement.Points method
 
-Возвращает новый экземпляр`Измерение` который представляет длину в пунктах.
+Возвращает новый экземпляр `Measurement`, представляющий длину в пунктах.
 
 ```csharp
 public static Measurement Points(double value)
@@ -16,16 +16,16 @@ public static Measurement Points(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Количество баллов. |
+| значение | Double | Количество пунктов. |
 
 ### Возвращаемое значение
 
-Новый экземпляр`Измерение` сорт.
+Новый экземпляр класса `Measurement`.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

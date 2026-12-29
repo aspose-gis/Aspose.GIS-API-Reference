@@ -1,22 +1,22 @@
 ---
-title: FeatureAttribute.CanBeNull
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает значение указывающее может ли этот экземпляр быть нулевым.
+title: "FeatureAttribute.CanBeNull"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Возвращает значение, указывающее, может ли этот экземпляр быть null"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/featureattribute/canbenull/
 ---
 ## FeatureAttribute.CanBeNull property
 
-Получает значение, указывающее, может ли этот экземпляр быть нулевым.
+Получает значение, указывающее, может ли этот экземпляр быть null.
 
 ```csharp
 public bool CanBeNull { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр может быть нулевым; в противном случае,`false` .
+`true` если этот экземпляр может быть `null`; в противном случае `false`.
 
 ### Исключения
 
@@ -24,10 +24,10 @@ public bool CanBeNull { get; set; }
 | --- | --- |
 | InvalidOperationException | Атрибут заблокирован. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

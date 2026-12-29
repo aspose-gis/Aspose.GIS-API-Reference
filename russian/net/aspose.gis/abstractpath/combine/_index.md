@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Combine
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. Объединяет этоAbstractPath с указанными компонентами пути.
+title: "AbstractPath.Combine"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Объединяет этот AbstractPath с указанными компонентами пути."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis/abstractpath/combine/
 ---
 ## AbstractPath.Combine method
 
-Объединяет это[`AbstractPath`](../) с указанными компонентами пути.
+Объединяет этот [`AbstractPath`](../) с указанными компонентами пути.
 
 ```csharp
 public virtual AbstractPath Combine(string location)
@@ -16,20 +16,20 @@ public virtual AbstractPath Combine(string location)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Компонент пути для добавления к этому[`AbstractPath`](../). |
+| location | String | Компонент пути, который добавляется к этому [`AbstractPath`](../). |
 
 ### Возвращаемое значение
 
-Новый[`AbstractPath`](../) указывая на[`Location`](../location/) это комбинация местоположений этого[`AbstractPath`](../)и аргумент.
+Новый [`AbstractPath`](../), указывающий на [`Location`](../location/), являющийся комбинацией местоположений этого [`AbstractPath`](../) и аргумента.
 
-### Примечания
+## Примечания
 
-Обычно этот метод не должен переопределяться наследником. Реализация по умолчанию объединяет это[`Location`](../location/) с аргументом и вызывает[`WithLocation`](../withlocation/) с объединенной строкой в качестве аргумента. Результат комбинации определяется следующим образом:  Если аргумент начинается с[`Separator`](../separator/), результат комбинации равен аргументу; В противном случае, если[`Location`](../location/) заканчивается с[`Separator`](../separator/) , результат комбинации равен` +`; В противном случае результат равен` + +`
+Обычно этот метод не должен переопределяться наследником. Реализация по умолчанию конкатенирует этот [`Location`](../location/) с аргументом и вызывает метод [`WithLocation`](../withlocation/) с полученной строкой в качестве аргумента. Результат комбинации определяется следующим образом: если аргумент начинается с [`Separator`](../separator/), результат комбинации равен аргументу; иначе, если [`Location`](../location/) заканчивается на [`Separator`](../separator/), результат комбинации равен ` + `; иначе результат равен ` + + `.
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

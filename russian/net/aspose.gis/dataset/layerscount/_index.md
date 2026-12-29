@@ -1,23 +1,23 @@
 ---
-title: Dataset.LayersCount
-second_title: Справочник по Aspose.GIS for .NET API
-description: Dataset свойство. Получает количество слоев в этом наборе данных.
+title: "Dataset.LayersCount"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Dataset. Возвращает количество слоёв в этом наборе данных"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis/dataset/layerscount/
 ---
 ## Dataset.LayersCount property
 
-Получает количество слоев в этом наборе данных.
+Получает количество слоёв в этом наборе данных.
 
 ```csharp
 public abstract int LayersCount { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../)
-* пространство имен [Aspose.Gis](../../dataset/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Справочник по Aspose.GIS for .NET API
-description: IAttributesConverter метод. РегулируетFeatureAttribute по мере необходимости для целевого слоя.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IAttributesConverter. Корректирует FeatureAttribute по необходимости для целевого слоя"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-Регулирует[`FeatureAttribute`](../../featureattribute/) по мере необходимости для целевого слоя.
+Корректирует [`FeatureAttribute`](../../featureattribute/) по необходимости для целевого слоя.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
@@ -16,15 +16,15 @@ public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Копия атрибута исходного слоя. |
-| actions | AttributesConverterActions | Задает необязательные действия с атрибутами целевого слоя. Например, позволяет исключить наш атрибут. |
+| атрибут | FeatureAttribute | Копия атрибута исходного слоя. |
+| действия | AttributesConverterActions | Указывает необязательные действия с атрибутами целевого слоя. Например, позволяет исключить наш атрибут. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* пространство имен [Aspose.Gis](../../iattributesconverter/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

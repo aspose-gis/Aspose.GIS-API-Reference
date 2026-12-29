@@ -1,7 +1,7 @@
 ---
-title: Measurement.Value
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement свойство. Число указывающее длину измерения.
+title: "Measurement.Value"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Measurement. Число, указывающее длину измерения"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.rendering/measurement/value/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering/measurement/value/
 public double Value { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterBand.RasterBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterBand строитель. Создать экземплярRasterBand .
+title: "RasterBand.RasterBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор RasterBand. Создаёт экземпляр RasterBand"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.raster/rasterband/rasterband/
 ---
 ## RasterBand constructor
 
-Создать экземпляр[`RasterBand`](../) .
+Создайте экземпляр [`RasterBand`](../).
 
 ```csharp
 public RasterBand(BandTypes dataType)
@@ -18,11 +18,11 @@ public RasterBand(BandTypes dataType)
 | --- | --- | --- |
 | dataType | BandTypes | Указывает тип и размер значений, хранящихся в каждом пикселе или ячейке. |
 
-### Смотрите также
+### См. также
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterband/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

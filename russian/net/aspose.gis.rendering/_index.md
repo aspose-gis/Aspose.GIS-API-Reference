@@ -1,37 +1,37 @@
 ---
-title: Aspose.Gis.Rendering
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering namespace предоставляет классы для рендеринга карт.
+title: "Aspose.Gis.Rendering"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Rendering предоставляет классы для рендеринга карт"
 type: docs
-weight: 280
+weight: 660
 url: /ru/net/aspose.gis.rendering/
 ---
-`Aspose.Gis.Rendering` namespace предоставляет классы для рендеринга карт.
+`Aspose.Gis.Rendering` пространство имен предоставляет классы для визуализации карт.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [Map](./map/) | Карта — это набор слоев, которые можно отображать друг поверх друга с помощью[`Renderer`](../aspose.gis.rendering/renderer/) . |
-| [MapLayer](./maplayer/) | А`Слой карты` является базовым классом для слоев внутри[`Map`](../aspose.gis.rendering/map/). |
-| [RasterMapLayer](./rastermaplayer/) | Слой внутри[`Map`](../aspose.gis.rendering/map/) который представляет данные растрового слоя. |
-| [RasterMapResampling](./rastermapresampling/) | Этот класс описывает, как передискретизировать растровый слой при рендеринге карты. |
-| [Renderer](./renderer/) | Базовый класс для визуализаторов. |
+| [Map](./map/) | Карта — это набор слоёв, которые могут быть отрисованы друг над другом с помощью [`Renderer`](../aspose.gis.rendering/renderer/). |
+| [MapLayer](./maplayer/) | Класс `MapLayer` является базовым классом для слоёв внутри [`Map`](../aspose.gis.rendering/map/). |
+| [RasterMapLayer](./rastermaplayer/) | Слой внутри [`Map`](../aspose.gis.rendering/map/), представляющий данные растрового слоя. |
+| [RasterMapResampling](./rastermapresampling/) | Этот класс описывает, как выполнять ресемплирование растрового слоя при рендеринге карты. |
+| [Renderer](./renderer/) | Базовый класс для рендереров. |
 | [Renderers](./renderers/) | Рендереры для всех поддерживаемых форматов. |
-| [VectorMapLayer](./vectormaplayer/) | Слой внутри[`Map`](../aspose.gis.rendering/map/) который представляет данные векторного слоя. |
-## Структуры
+| [VectorMapLayer](./vectormaplayer/) | Слой внутри [`Map`](../aspose.gis.rendering/map/), представляющий данные векторного слоя. |
+## Structures
 
 | Структура | Описание |
 | --- | --- |
 | [Measurement](./measurement/) | Число, указывающее измерение рендеринга. |
-## перечисление
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [CapStyle](./capstyle/) | Указывает, как линии отображаются на концах. |
-| [FillStyle](./fillstyle/) | Задает шаблон заполнения. |
-| [LineJoin](./linejoin/) | Определяет способ отображения линий на пересечениях сегментов линий. |
-| [StrokeStyle](./strokestyle/) | Определяет стиль обводки. |
+| [CapStyle](./capstyle/) | Указывает, как отрисовываются линии на их концах. |
+| [FillStyle](./fillstyle/) | Указывает шаблон заливки. |
+| [LineJoin](./linejoin/) | Определяет, как линии отображаются на пересечениях отрезков. |
+| [StrokeStyle](./strokestyle/) | Указывает стиль штриха. |
 | [Unit](./unit/) | Единица измерения. |
 
 

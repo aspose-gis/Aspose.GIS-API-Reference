@@ -1,24 +1,24 @@
 ---
-title: SavingOptions.DriverOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: SavingOptions свойство. Специфичные для драйвера параметры выходного слоя.
+title: "SavingOptions.DriverOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SavingOptions. Параметры, специфичные для драйвера, для выходного слоя"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis/savingoptions/driveroptions/
 ---
 ## SavingOptions.DriverOptions property
 
-Специфичные для драйвера параметры выходного слоя.
+Опции, специфичные для драйвера, для выходного слоя.
 
 ```csharp
 public DriverOptions DriverOptions { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [DriverOptions](../../driveroptions/)
 * class [SavingOptions](../)
-* пространство имен [Aspose.Gis](../../savingoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

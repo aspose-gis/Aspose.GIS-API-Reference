@@ -1,14 +1,14 @@
 ---
-title: GeographicDatum.IsEquivalent
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicDatum метод. Определяет эквивалентность двух датумов. Одни и те же координаты эквивалентных датумов соответствуют одному и тому же месту на Земле. Некоторые параметры эквивалентных датумов могут быть разными напримерName .
+title: "GeographicDatum.IsEquivalent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeographicDatum. Определяет, являются ли два датума эквивалентными. Одни и те же координаты эквивалентных датумов соответствуют одному и тому же месту на Земле. Некоторые параметры эквивалентных датумов могут различаться, например Name"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/geographicdatum/isequivalent/
 ---
 ## IsEquivalent(GeographicDatum, GeographicDatum)
 
-Определяет эквивалентность двух датумов. Одни и те же координаты эквивалентных датумов соответствуют одному и тому же месту на Земле. Некоторые параметры эквивалентных датумов могут быть разными, например[`Name`](../../identifiableobject/name/) .
+Определяет, являются ли два датума эквивалентными. Одни и те же координаты эквивалентных датумов соответствуют одному и тому же месту на Земле. Некоторые параметры эквивалентных датумов могут различаться, например [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
@@ -16,24 +16,24 @@ public static bool IsEquivalent(GeographicDatum datum1, GeographicDatum datum2)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| datum1 | GeographicDatum | Первое данное. |
-| datum2 | GeographicDatum | Вторая дата. |
+| datum1 | GeographicDatum | Первый датум. |
+| datum2 | GeographicDatum | Второй датум. |
 
 ### Возвращаемое значение
 
-логическое значение, указывающее, эквивалентны ли два данных.
+bool значение, указывающее, являются ли два датума эквивалентными.
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(GeographicDatum)
 
-Определяет эквивалентность двух датумов. Одни и те же координаты эквивалентных датумов соответствуют одному и тому же месту на Земле. Некоторые параметры эквивалентных датумов могут быть разными, например[`Name`](../../identifiableobject/name/) .
+Определяет, являются ли два датума эквивалентными. Одни и те же координаты эквивалентных датумов соответствуют одному и тому же месту на Земле. Некоторые параметры эквивалентных датумов могут различаться, например [`Name`](../../identifiableobject/name/).
 
 ```csharp
 public bool IsEquivalent(GeographicDatum other)
@@ -41,16 +41,16 @@ public bool IsEquivalent(GeographicDatum other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | GeographicDatum | Другие данные. |
+| другой | GeographicDatum | Другой датум. |
 
 ### Возвращаемое значение
 
-логическое значение, указывающее, эквивалентны ли два данных.
+bool значение, указывающее, являются ли два датума эквивалентными.
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

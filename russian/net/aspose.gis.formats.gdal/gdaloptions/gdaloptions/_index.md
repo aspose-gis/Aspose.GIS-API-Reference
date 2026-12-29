@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.GdalOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: GdalOptions строитель. Создать новый экземпляр.
+title: "GdalOptions.GdalOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GdalOptions. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.gdal/gdaloptions/gdaloptions/
@@ -18,10 +18,10 @@ public GdalOptions(string tempDirectory = null)
 | --- | --- | --- |
 | tempDirectory | String | Путь к временным файлам. Временная папка пользователя по умолчанию. |
 
-### Смотрите также
+### См. также
 
 * class [GdalOptions](../)
-* пространство имен [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

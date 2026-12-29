@@ -1,14 +1,14 @@
 ---
-title: Extent.Grow
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Увеличивает этот экстент чтобы он включал аргумент.
+title: "Extent.Grow"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Увеличивает этот экстент так, чтобы он включал аргумент."
 type: docs
 weight: 160
 url: /ru/net/aspose.gis/extent/grow/
 ---
 ## Grow(Extent) {#grow}
 
-Увеличивает этот экстент, чтобы он включал аргумент.
+Увеличивает эту область так, чтобы она включала аргумент.
 
 ```csharp
 public void Grow(Extent extent)
@@ -16,30 +16,30 @@ public void Grow(Extent extent)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| extent | Extent | Другая степень. |
+| область | Область | Другой экстент. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) в этой степени и аргумент оба не`null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) этого extent и аргумента оба не `null` и не равны друг другу. |
 
-### Примечания
+## Примечания
 
-Если[`SpatialReferenceSystem`](../spatialreferencesystem/) этой СГД является`null` затем он обновляется с помощью SRS аргумента.
+Если [`SpatialReferenceSystem`](../spatialreferencesystem/) этой SRS равно `null`, то она обновляется SRS аргумента.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Grow(double, double) {#grow_1}
 
-Увеличивает этот экстент, чтобы он включал указанную точку.
+Увеличивает эту область так, чтобы она включала указанную точку.
 
 ```csharp
 public void Grow(double x, double y)
@@ -50,10 +50,10 @@ public void Grow(double x, double y)
 | x | Double | Координата X для включения. |
 | y | Double | Координата Y для включения. |
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

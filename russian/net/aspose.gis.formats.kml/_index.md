@@ -1,23 +1,23 @@
 ---
-title: Aspose.Gis.Formats.Kml
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml namespace предоставляет классы для работы с форматом KML.
+title: "Aspose.Gis.Formats.Kml"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Formats.Kml предоставляет классы для работы с форматом KML"
 type: docs
-weight: 120
+weight: 350
 url: /ru/net/aspose.gis.formats.kml/
 ---
-`Aspose.Gis.Formats.Kml` namespace предоставляет классы для работы с форматом KML.
+`Aspose.Gis.Formats.Kml` пространство имён предоставляет классы для работы с форматом KML.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [KmlDriver](./kmldriver/) | Драйвер для формата KML |
-| [KmlOptions](./kmloptions/) | Параметры драйвера для формата KML. |
-## перечисление
+| [KmlOptions](./kmloptions/) | Опции драйвера для формата KML. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [AltitudeModes](./altitudemodes/) | Режим высоты для геометрии KML. |
+| [AltitudeModes](./altitudemodes/) | Режим высоты для геометрий KML. |
 
 

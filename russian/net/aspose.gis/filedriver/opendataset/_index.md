@@ -1,7 +1,7 @@
 ---
-title: FileDriver.OpenDataset
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileDriver метод. Открывает набор данных.
+title: "FileDriver.OpenDataset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FileDriver. Открывает набор данных"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis/filedriver/opendataset/
@@ -16,27 +16,27 @@ public Dataset OpenDataset(string path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к набору данных. |
+| путь | String | Путь к набору данных. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
+| ArgumentNullException | Путь равен `null`. |
 | [GisException](../../gisexception/) | Ошибка чтения набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -50,28 +50,28 @@ public Dataset OpenDataset(AbstractPath path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к набору данных. |
+| путь | AbstractPath | Путь к набору данных. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
+| ArgumentNullException | Путь равен `null`. |
 | [GisException](../../gisexception/) | Ошибка чтения набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -85,30 +85,30 @@ public Dataset OpenDataset(string path, DriverOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к набору данных. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к набору данных. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
 | [GisException](../../gisexception/) | Ошибка чтения набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -122,30 +122,30 @@ public virtual Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к набору данных. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к набору данных. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
 | [GisException](../../gisexception/) | Ошибка чтения набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

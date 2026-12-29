@@ -1,38 +1,38 @@
 ---
-title: Class LabelingRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.LabelingRule сорт. Определенное пользователем правило дляRuleBasedLabeling .
+title: "Класс LabelingRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Labelings.LabelingRule. Пользовательское правило для RuleBasedLabeling"
 type: docs
-weight: 1630
+weight: 4080
 url: /ru/net/aspose.gis.rendering.labelings/labelingrule/
 ---
 ## LabelingRule class
 
-Определенное пользователем правило для[`RuleBasedLabeling`](../rulebasedlabeling/) .
+Пользовательское правило для [`RuleBasedLabeling`](../rulebasedlabeling/).
 
 ```csharp
 public class LabelingRule
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Filter](../../aspose.gis.rendering.labelings/labelingrule/filter/) { get; } | Определяет, должно ли «правило фильтра» применять маркировку к объекту. Если возвращается`true` используется маркировка; в противном случае функция пропускается. |
-| [IsElseRule](../../aspose.gis.rendering.labelings/labelingrule/iselserule/) { get; } | Получает значение, указывающее, является ли это правило "другим правилом". |
-| [IsFilterRule](../../aspose.gis.rendering.labelings/labelingrule/isfilterrule/) { get; } | Получает значение, указывающее, является ли данное правило правилом-фильтром. |
-| [Labeling](../../aspose.gis.rendering.labelings/labelingrule/labeling/) { get; } | Маркировка, применяемая к функции. |
+| [Filter](../../aspose.gis.rendering.labelings/labelingrule/filter/) { get; } | Определяет, должно ли "filter-rule" применять маркировку к объекту. Если возвращает `true`, маркировка используется; иначе объект пропускается. |
+| [IsElseRule](../../aspose.gis.rendering.labelings/labelingrule/iselserule/) { get; } | Возвращает значение, указывающее, является ли это правило "else-rule". |
+| [IsFilterRule](../../aspose.gis.rendering.labelings/labelingrule/isfilterrule/) { get; } | Возвращает значение, указывающее, является ли это правило "filter-rule". |
+| [Labeling](../../aspose.gis.rendering.labelings/labelingrule/labeling/) { get; } | Маркировка, применяемая к объекту. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [CreateElseRule](../../aspose.gis.rendering.labelings/labelingrule/createelserule/)(Labeling) | Создает новое правило, которое применяет метку к объекту всякий раз, когда он не соответствует ни одному правилу фильтрации. |
-| static [CreateFilterRule](../../aspose.gis.rendering.labelings/labelingrule/createfilterrule/)(Func&lt;Feature, bool&gt;, Labeling) | Создает новое правило, которое применяет метку к объекту всякий раз, когда он проходит фильтр. |
+| static [CreateElseRule](../../aspose.gis.rendering.labelings/labelingrule/createelserule/)(Labeling) | Создаёт новое правило, которое применяет маркировку к объекту, когда он не соответствует ни одному правилу фильтра. |
+| static [CreateFilterRule](../../aspose.gis.rendering.labelings/labelingrule/createfilterrule/)(Func&lt;Feature, bool&gt;, Labeling) | Создаёт новое правило, которое применяет маркировку к объекту, когда он проходит фильтр. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

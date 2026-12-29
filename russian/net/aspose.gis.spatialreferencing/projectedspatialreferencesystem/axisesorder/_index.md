@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.AxisesOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystem свойство. Порядок осей в этой SRS. Если эта SRS недействительна и имеет неправильное направление осейInvalid возвращается.
+title: "ProjectedSpatialReferenceSystem.AxisesOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство ProjectedSpatialReferenceSystem. Порядок осей в этой СРС. Если эта СРС недействительна и имеет неправильные направления осей, возвращается Invalid"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystem.AxisesOrder property
 
-Порядок осей в этой SRS. Если эта SRS недействительна и имеет неправильное направление осей,Invalid возвращается.
+Порядок осей в этой СРС. Если эта СРС недействительна и имеет неправильные направления осей, возвращается Invalid.
 
 ```csharp
 public abstract ProjectedAxisesOrder AxisesOrder { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

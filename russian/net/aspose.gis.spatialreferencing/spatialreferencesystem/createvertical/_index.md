@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создать вертикальную SRS.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SpatialReferenceSystem метод. Создать вертикальную SRS"
 type: docs
 weight: 390
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
@@ -18,11 +18,11 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Название СРС. Если`null` . |
-| verticalDatum | VerticalDatum | Datum для использования в SRS. |
-| verticalUnit | Unit | Единица, используемая в SRS. Если`null` ,[`Meter`](../../unit/meter/) будет использоваться. |
-| verticalAxis | Axis | Ось с направлением "вверх" или "вниз", для использования в SRS. Если`null` , будет использоваться ось с направлением вверх. |
-| identifier | Identifier | Идентификатор, который будет прикреплен к SRS. Добавление идентификатора не изменит другие параметры SRS. Вы сами должны обеспечить согласованность идентификатора и параметров SRS. |
+| имя | String | Имя SRS. Если `null`. |
+| verticalDatum | VerticalDatum | Datum, используемый в SRS. |
+| verticalUnit | Unit | Единица, используемая в SRS. Если `null`, будет использована [`Meter`](../../unit/meter/). |
+| verticalAxis | Ось | Ось с направлением "up" или "down", используемая в SRS. Если `null`, будет использована ось с направлением вверх. |
+| идентификатор | Идентификатор | Идентификатор, который будет прикреплён к SRS. Прикрепление Идентификатора не изменит другие параметры SRS. От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
 ### Возвращаемое значение
 
@@ -32,10 +32,10 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* направление не вверх или вниз. |
-| ArgumentNullException | Некоторые из обязательных параметров имеют значение null. |
+| InvalidOperationException | *verticalAxis* направление не является up или down. |
+| ArgumentNullException | Некоторые обязательные параметры имеют значение null. |
 
-### Смотрите также
+### См. также
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [VerticalDatum](../../verticaldatum/)
@@ -43,7 +43,7 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

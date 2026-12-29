@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.HasPrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalSpatialReferenceSystem свойство. Возвращаетfalse  поскольку вертикальный SRS не имеет нулевого меридиана.
+title: "VerticalSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VerticalSpatialReferenceSystem. Возвращает false, поскольку у вертикальной SRS нет главного меридиана"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/hasprimemeridian/
 ---
 ## VerticalSpatialReferenceSystem.HasPrimeMeridian property
 
-Возвращает`false` , поскольку вертикальный SRS не имеет нулевого меридиана.
+Возвращает `false`, так как у вертикальной СРС нет главного меридиана.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VerticalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: GisException.GisException
-second_title: Справочник по Aspose.GIS for .NET API
-description: GisException строитель. Инициализирует новый экземплярGisException класс.
+title: "GisException.GisException"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GisException. Инициализирует новый экземпляр класса GisException."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Инициализирует новый экземпляр[`GisException`](../) класс.
+Инициализирует новый экземпляр класса [`GisException`](../).
 
 ```csharp
 public GisException()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GisException](../)
-* пространство имен [Aspose.Gis](../../gisexception/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Инициализирует новый экземпляр[`GisException`](../) класс.
+Инициализирует новый экземпляр класса [`GisException`](../).
 
 ```csharp
 public GisException(string message)
@@ -34,17 +34,17 @@ public GisException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
 * class [GisException](../)
-* пространство имен [Aspose.Gis](../../gisexception/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Инициализирует новый экземпляр[`GisException`](../) класс.
+Инициализирует новый экземпляр класса [`GisException`](../).
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -53,12 +53,12 @@ public GisException(string message, Exception inner)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
-| inner | Exception | Исключение, которое является причиной текущего исключения. |
+| inner | Исключение | Исключение, которое является причиной текущего исключения. |
 
-### Смотрите также
+### См. также
 
 * class [GisException](../)
-* пространство имен [Aspose.Gis](../../gisexception/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

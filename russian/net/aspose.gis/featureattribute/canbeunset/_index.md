@@ -1,22 +1,22 @@
 ---
-title: FeatureAttribute.CanBeUnset
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает или задает значение указывающее можно ли опустить значение для этого атрибута.
+title: "FeatureAttribute.CanBeUnset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Получает или задает значение, указывающее, может ли значение для этого атрибута быть опущено"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis/featureattribute/canbeunset/
 ---
 ## FeatureAttribute.CanBeUnset property
 
-Получает или задает значение, указывающее, можно ли опустить значение для этого атрибута.
+Получает или задает значение, указывающее, может ли значение для этого атрибута быть опущено.
 
 ```csharp
 public bool CanBeUnset { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` можно ли отключить этот экземпляр; в противном случае,`false` .
+`true` если этот экземпляр может быть сброшен; в противном случае `false`.
 
 ### Исключения
 
@@ -24,10 +24,10 @@ public bool CanBeUnset { get; set; }
 | --- | --- |
 | InvalidOperationException | Атрибут заблокирован. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

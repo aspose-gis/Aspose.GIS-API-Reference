@@ -1,14 +1,14 @@
 ---
-title: Class Renderer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Renderer сорт. Базовый класс для визуализаторов.
+title: "Класс Renderer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Renderer. Базовый класс для рендереров"
 type: docs
-weight: 1770
+weight: 4220
 url: /ru/net/aspose.gis.rendering/renderer/
 ---
 ## Renderer class
 
-Базовый класс для визуализаторов.
+Базовый класс для рендереров.
 
 ```csharp
 public abstract class Renderer
@@ -18,12 +18,12 @@ public abstract class Renderer
 
 | Имя | Описание |
 | --- | --- |
-| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Визуализирует карту. |
-| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Визуализирует карту. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render)(Map, AbstractPath) | Рендерит карту. |
+| [Render](../../aspose.gis.rendering/renderer/render/#render_1)(Map, string) | Рендерит карту. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

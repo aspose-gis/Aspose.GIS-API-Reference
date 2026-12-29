@@ -1,14 +1,14 @@
 ---
-title: LinearRing.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: LinearRing метод. Клонирует этот экземпляр.
+title: "LinearRing.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "LinearRing метод. Клонирует этот экземпляр"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/linearring/clone/
 ---
 ## LinearRing.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * class [LinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../linearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

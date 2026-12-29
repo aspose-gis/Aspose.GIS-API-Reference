@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.XAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters свойство. Ось геоцентрической SRS описывающая измерение X ось указывающая на нулевой меридиан.
+title: "GeocentricSpatialReferenceSystemParameters.XAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeocentricSpatialReferenceSystemParameters. Ось геоцентрической СРС, описывающая ось X, указывающую на главный меридиан"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/xaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.XAxis property
 
-Ось геоцентрической SRS, описывающая измерение «X» (ось, указывающая на нулевой меридиан).
+Ось геоцентрической СКП, описывающая измерение 'X' (ось, указывающая на главный меридиан).
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis XAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Направление оси неOther . |
+| ArgumentException | Направление оси не Other. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

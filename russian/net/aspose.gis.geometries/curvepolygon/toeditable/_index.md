@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon метод. Получает редактируемую копию этой геометрии.
+title: "CurvePolygon.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CurvePolygon. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/curvepolygon/toeditable/
@@ -18,10 +18,10 @@ public CurvePolygon ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

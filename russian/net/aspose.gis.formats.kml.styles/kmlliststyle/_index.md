@@ -1,14 +1,14 @@
 ---
-title: Class KmlListStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlListStyle сорт. Указывает как функция отображается в представлении списка.
+title: "Класс KmlListStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlListStyle. Указывает, как объект Feature отображается в представлении списка"
 type: docs
-weight: 550
+weight: 2190
 url: /ru/net/aspose.gis.formats.kml.styles/kmlliststyle/
 ---
 ## KmlListStyle class
 
-Указывает, как функция отображается в представлении списка.
+Указывает, как объект Feature отображается в представлении списка.
 
 ```csharp
 public class KmlListStyle
@@ -20,18 +20,18 @@ public class KmlListStyle
 | --- | --- |
 | [KmlListStyle](kmlliststyle/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/) { get; set; } | Определяет цвет фона графического элемента. Значение по умолчаниюWhite . |
-| [ItemIcons](../../aspose.gis.formats.kml.styles/kmlliststyle/itemicons/) { get; set; } | Значок, используемый в представлении списка и отражающий состояние выборки папки или ссылки. Значение по умолчанию:`null` означает, что значков нет. |
-| [ItemType](../../aspose.gis.formats.kml.styles/kmlliststyle/itemtype/) { get; set; } | Указывает, как kml:Folder и ее содержимое должны отображаться как элементы в представлении списка. Значение по умолчанию:Check . |
-| [MaxSnippetLines](../../aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/) { get; set; } | Указывает максимальное количество строк, отображаемых в представлении списка. Значение по умолчанию — «2». |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlliststyle/backgroundcolor/) { get; set; } | Указывает цвет фона графического элемента. Значение по умолчанию — Белый. |
+| [ItemIcons](../../aspose.gis.formats.kml.styles/kmlliststyle/itemicons/) { get; set; } | Иконка, используемая в представлении списка и отражающая состояние папки или получения ссылки. Значение по умолчанию — `null`, что означает отсутствие иконок. |
+| [ItemType](../../aspose.gis.formats.kml.styles/kmlliststyle/itemtype/) { get; set; } | Указывает, как kml:Folder и его содержимое должны отображаться как элементы в представлении списка. Значение по умолчанию — Check. |
+| [MaxSnippetLines](../../aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/) { get; set; } | Указывает максимальное количество строк для отображения в представлении списка. Значение по умолчанию — '2'. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

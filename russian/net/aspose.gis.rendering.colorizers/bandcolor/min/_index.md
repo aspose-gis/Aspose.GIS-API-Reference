@@ -1,7 +1,7 @@
 ---
-title: BandColor.Min
-second_title: Справочник по Aspose.GIS for .NET API
-description: BandColor свойство. Задает минимальное значение.
+title: "BandColor.Min"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство BandColor. Указывает минимальное значение"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.colorizers/bandcolor/min/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering.colorizers/bandcolor/min/
 public double Min { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BandColor](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

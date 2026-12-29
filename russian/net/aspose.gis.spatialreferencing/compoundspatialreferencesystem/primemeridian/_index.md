@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.PrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Вернуть нулевой меридиан этой SRS. Если обаHead иTail Иметь нулевой меридиан  вернуть нулевой меридиан головы.
+title: "CompoundSpatialReferenceSystem.PrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundSpatialReferenceSystem. Возвращает главный меридиан этого SRS. Если у обоих Head и Tail есть главный меридиан, возвращается главный меридиан Head."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/primemeridian/
 ---
 ## CompoundSpatialReferenceSystem.PrimeMeridian property
 
-Вернуть нулевой меридиан этой SRS. Если оба[`Head`](../head/) и[`Tail`](../tail/) Иметь нулевой меридиан - вернуть нулевой меридиан головы.
+Возвращает главный меридиан этого SRS. Если у обоих [`Head`](../head/) и [`Tail`](../tail/) есть главный меридиан — возвращается главный меридиан Head.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

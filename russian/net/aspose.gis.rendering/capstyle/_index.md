@@ -1,30 +1,30 @@
 ---
-title: Enum CapStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.CapStyle перечисление. Указывает как линии отображаются на концах.
+title: "Перечисление CapStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.CapStyle. Указывает, как отрисовываются концы линий."
 type: docs
-weight: 1490
+weight: 3940
 url: /ru/net/aspose.gis.rendering/capstyle/
 ---
 ## CapStyle enumeration
 
-Указывает, как линии отображаются на концах.
+Указывает, как отрисовываются линии на их концах.
 
 ```csharp
 public enum CapStyle
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Butt | `0` | Острый квадратный край. |
-| Round | `1` | Закругленный край. |
-| Square | `2` | Слегка удлиненный квадратный край. |
+| Butt | `0` | Острая квадратная кромка. |
+| Round | `1` | Скруглённый край. |
+| Square | `2` | Слегка вытянутая квадратная кромка. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Map.Dispose
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map метод. Распоряжается ресурсами.
+title: "Map.Dispose"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Map. Освобождает ресурсы"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.rendering/map/dispose/
 ---
 ## Map.Dispose method
 
-Распоряжается ресурсами.
+Освобождает ресурсы.
 
 ```csharp
 public void Dispose()
 ```
 
-### Смотрите также
+### См. также
 
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

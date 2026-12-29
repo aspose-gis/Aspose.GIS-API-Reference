@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiCurve метод. Получает редактируемую копию этой геометрии.
+title: "MultiCurve.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MultiCurve. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/multicurve/toeditable/
@@ -18,10 +18,10 @@ public MultiCurve ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [MultiCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../multicurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

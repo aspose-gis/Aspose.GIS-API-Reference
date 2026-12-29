@@ -1,14 +1,14 @@
 ---
-title: Extent.GrowY
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Увеличивает этот экстент по оси Y чтобы он включал указанное значение.
+title: "Extent.GrowY"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Увеличивает этот экстент вдоль оси Y так, чтобы он включал указанное значение."
 type: docs
 weight: 180
 url: /ru/net/aspose.gis/extent/growy/
 ---
 ## Extent.GrowY method
 
-Увеличивает этот экстент по оси Y, чтобы он включал указанное значение.
+Увеличивает эту область вдоль оси Y так, чтобы она включала указанное значение.
 
 ```csharp
 public void GrowY(double value)
@@ -16,12 +16,12 @@ public void GrowY(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Значение для включения. |
+| значение | Double | Значение для включения. |
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

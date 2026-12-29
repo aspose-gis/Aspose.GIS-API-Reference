@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.Text
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlBalloonStyle свойство. Задает текст отображаемый во всплывающей подсказке. Значение по умолчаниюnull .
+title: "KmlBalloonStyle.Text"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlBalloonStyle. Указывает текст, отображаемый в баллоне. Значение по умолчанию — null"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.kml.styles/kmlballoonstyle/text/
 ---
 ## KmlBalloonStyle.Text property
 
-Задает текст, отображаемый во всплывающей подсказке. Значение по умолчанию`null` .
+Указывает текст, отображаемый в баллоне. Значение по умолчанию — `null`.
 
 ```csharp
 public string Text { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlBalloonStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

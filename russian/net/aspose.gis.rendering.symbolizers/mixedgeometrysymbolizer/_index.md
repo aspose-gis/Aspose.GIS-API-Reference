@@ -1,14 +1,14 @@
 ---
-title: Class MixedGeometrySymbolizer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer сорт. Применяет правильный символизатор к геометрии объекта в соответствии с его типом геометрии.
+title: "Класс MixedGeometrySymbolizer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.MixedGeometrySymbolizer. Применяет корректный символизатор к геометрии объекта в соответствии с её типом."
 type: docs
-weight: 1880
+weight: 4330
 url: /ru/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer class
 
-Применяет правильный символизатор к геометрии объекта в соответствии с его типом геометрии.
+Применяет правильный symbolizer к геометрии объекта в соответствии с её типом.
 
 ```csharp
 public class MixedGeometrySymbolizer : VectorSymbolizer
@@ -18,24 +18,24 @@ public class MixedGeometrySymbolizer : VectorSymbolizer
 
 | Имя | Описание |
 | --- | --- |
-| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Конструктор по умолчанию. |
+| [MixedGeometrySymbolizer](mixedgeometrysymbolizer/)() | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Задает символ, используемый для геометрии линий в слое. |
-| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Задает символ, используемый для точечной геометрии в слое. |
-| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Определяет символизатор для полигональной геометрии в слое. |
+| [LineSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/linesymbolizer/) { get; set; } | Указывает символизатор, используемый для линейных геометрий в слое. |
+| [PointSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/) { get; set; } | Указывает символизатор, используемый для точечных геометрий в слое. |
+| [PolygonSymbolizer](../../aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/polygonsymbolizer/) { get; set; } | Указывает символизатор, используемый для полигональных геометрий в слое. |
 
-### Примечания
+## Примечания
 
-Это полезно для слоев типа Смешанная геометрия или для слоев, содержащих наборы геометрии.
+Это полезно для слоёв типа Mixed geometry или для слоёв, содержащих коллекции геометрий.
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

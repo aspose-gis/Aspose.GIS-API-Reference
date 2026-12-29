@@ -1,14 +1,14 @@
 ---
-title: Measurement.MapUnits
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Возвращает новый экземплярИзмерение который представляет длину в единицах пространственной привязки карты.
+title: "Measurement.MapUnits"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Возвращает новый экземпляр Measurement, представляющий длину в единицах пространственной привязки карт"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering/measurement/mapunits/
 ---
 ## Measurement.MapUnits method
 
-Возвращает новый экземпляр`Измерение` который представляет длину в единицах пространственной привязки карты.
+Возвращает новый экземпляр `Measurement`, представляющий длину в единицах пространственной привязки карт.
 
 ```csharp
 public static Measurement MapUnits(double value)
@@ -16,16 +16,16 @@ public static Measurement MapUnits(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Количество единиц. |
+| значение | Double | Количество единиц. |
 
 ### Возвращаемое значение
 
-Новый экземпляр`Измерение` сорт.
+Новый экземпляр класса `Measurement`.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

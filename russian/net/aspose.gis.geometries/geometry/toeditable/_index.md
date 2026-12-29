@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Получает редактируемую копию этой геометрии.
+title: "Geometry.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Возвращает редактируемую копию этой геометрии."
 type: docs
 weight: 390
 url: /ru/net/aspose.gis.geometries/geometry/toeditable/
@@ -18,11 +18,11 @@ public Geometry ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -37,7 +37,7 @@ public T ToEditable<T>()
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип получаемой геометрии. Должен быть наследником[`Geometry`](../) класс. |
+| T | Тип получаемой геометрии. Должен быть наследником класса [`Geometry`](../). |
 
 ### Возвращаемое значение
 
@@ -47,12 +47,12 @@ public T ToEditable<T>()
 
 | исключение | условие |
 | --- | --- |
-| InvalidCastException | Невозможно преобразовать редактируемую копию этой геометрии в тип*T* . |
+| InvalidCastException | Не удалось привести редактируемую копию этой геометрии к типу *T*. |
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

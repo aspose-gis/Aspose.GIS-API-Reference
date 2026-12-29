@@ -1,7 +1,7 @@
 ---
-title: KmlBalloonStyle.KmlBalloonStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlBalloonStyle строитель. Конструктор по умолчанию.
+title: "KmlBalloonStyle.KmlBalloonStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор KmlBalloonStyle. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmlballoonstyle/kmlballoonstyle/
 public KmlBalloonStyle()
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlBalloonStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FeatureAttributeCollection.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttributeCollection свойство. Получает количество атрибутов вFeature .
+title: "FeatureAttributeCollection.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttributeCollection. Возвращает количество атрибутов в объекте Feature"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/featureattributecollection/count/
 ---
 ## FeatureAttributeCollection.Count property
 
-Получает количество атрибутов в[`Feature`](../../feature/) .
+Возвращает количество атрибутов в объекте [`Feature`](../../feature/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-Количество атрибутов в[`Feature`](../../feature/) .
+Количество атрибутов в объекте [`Feature`](../../feature/).
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttributeCollection](../)
-* пространство имен [Aspose.Gis](../../featureattributecollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

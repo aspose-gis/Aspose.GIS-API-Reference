@@ -1,14 +1,14 @@
 ---
-title: IGeometry.AsText
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Преобразует эту геометрию в ее общеизвестное текстовое представление.
+title: "IGeometry.AsText"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Преобразует эту геометрию в её представление WellKnown Text"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.geometries/igeometry/astext/
 ---
 ## AsText() {#astext}
 
-Преобразует эту геометрию в ее общеизвестное текстовое представление.
+Преобразует эту геометрию в её представление Well-Known Text.
 
 ```csharp
 public string AsText()
@@ -16,23 +16,23 @@ public string AsText()
 
 ### Возвращаемое значение
 
-Общеизвестное текстовое представление этой геометрии.
+Представление этой геометрии в формате Well-Known Text.
 
-### Примечания
+## Примечания
 
-Вывод этого метода находится вIso вариант ВКТ.
+Вывод этого метода находится в варианте Iso WKT.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant) {#astext_1}
 
-Преобразует эту геометрию в ее общеизвестное текстовое представление.
+Преобразует эту геометрию в её представление Well-Known Text.
 
 ```csharp
 public string AsText(WktVariant variant)
@@ -40,31 +40,31 @@ public string AsText(WktVariant variant)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| variant | WktVariant | Вариант общеизвестного текста для использования. |
+| вариант | WktVariant | Вариант Well-Known Text для использования. |
 
 ### Возвращаемое значение
 
-Общеизвестное текстовое представление этой геометрии.
+Представление этой геометрии в формате Well-Known Text.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| NotSupportedException | Геометрия не поддерживается запрошенным вариантом WKT. Следующие геометрии поддерживаются толькоIsoВариант WKT: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Все остальные геометрии поддерживаются любым вариантом WKT. |
-| ArgumentOutOfRangeException | *variant* не является действительным[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Эта геометрия не поддерживается запрошенным вариантом WKT. Следующие геометрии поддерживаются только вариантом Iso WKT: [`CircularString`](../../circularstring/)[`CompoundCurve`](../../compoundcurve/)[`CurvePolygon`](../../curvepolygon/)[`MultiCurve`](../../multicurve/)[`MultiSurface`](../../multisurface/) Все остальные геометрии поддерживаются любым вариантом WKT. |
+| ArgumentOutOfRangeException | *variant* не является допустимым [`WktVariant`](../../wktvariant/). |
 
-### Смотрите также
+### См. также
 
 * enum [WktVariant](../../wktvariant/)
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AsText(WktVariant, NumericFormat) {#astext_2}
 
-Преобразует эту геометрию в ее общеизвестное текстовое представление.
+Преобразует эту геометрию в её представление Well-Known Text.
 
 ```csharp
 public string AsText(WktVariant variant, NumericFormat format)
@@ -72,26 +72,26 @@ public string AsText(WktVariant variant, NumericFormat format)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| variant | WktVariant | Вариант общеизвестного текста для использования. |
-| format | NumericFormat | Формат координат для преобразования в строку. См.[`NumericFormat`](../../../aspose.gis/numericformat/) чтобы получить это. |
+| вариант | WktVariant | Вариант Well-Known Text для использования. |
+| format | NumericFormat | Формат координат для преобразования в строку. Смотрите [`NumericFormat`](../../../aspose.gis/numericformat/) для получения. |
 
 ### Возвращаемое значение
 
-Общеизвестное текстовое представление этой геометрии.
+Представление этой геометрии в формате Well-Known Text.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| NotSupportedException | Геометрия не может быть представлена в запрошенном варианте WKT. В настоящее время это происходит, когда [`HasCurveGeometry`](../hascurvegeometry/) геометрии`true` и вариант WKT is SimpleFeatureAccessOutdated . |
-| ArgumentOutOfRangeException | *variant* не является действительным[`WktVariant`](../../wktvariant/). |
+| NotSupportedException | Геометрия не может быть представлена в запрошенном варианте WKT. В настоящее время это происходит, когда свойство [`HasCurveGeometry`](../hascurvegeometry/) геометрии равно `true` и вариант WKT — SimpleFeatureAccessOutdated. |
+| ArgumentOutOfRangeException | *variant* не является допустимым [`WktVariant`](../../wktvariant/). |
 
-### Смотрите также
+### См. также
 
 * enum [WktVariant](../../wktvariant/)
 * class [NumericFormat](../../../aspose.gis/numericformat/)
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class Axis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.Axis сорт. Ось описывает одно измерение SRS.
+title: "Класс Axis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.SpatialReferencing.Axis. Ось описывает одно измерение СК"
 type: docs
-weight: 2030
+weight: 4480
 url: /ru/net/aspose.gis.spatialreferencing/axis/
 ---
 ## Axis class
@@ -18,22 +18,22 @@ public class Axis
 
 | Имя | Описание |
 | --- | --- |
-| [Axis](axis/)(string, AxisDirection) | Создает новый экземпляр. |
+| [Axis](axis/)(string, AxisDirection) | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | [Direction](../../aspose.gis.spatialreferencing/axis/direction/) { get; } | Направление этой оси. |
-| [IsEastWestAxis](../../aspose.gis.spatialreferencing/axis/iseastwestaxis/) { get; } | Определяет, является ли направление оси восток или запад. |
-| [IsNorthSouthAxis](../../aspose.gis.spatialreferencing/axis/isnorthsouthaxis/) { get; } | Определяет, является ли направление оси северным или южным. |
-| [IsOtherAxis](../../aspose.gis.spatialreferencing/axis/isotheraxis/) { get; } | Определяет, является ли это направление оси другим. |
-| [IsUpDownAxis](../../aspose.gis.spatialreferencing/axis/isupdownaxis/) { get; } | Определяет, является ли направление оси вверх или вниз. |
+| [IsEastWestAxis](../../aspose.gis.spatialreferencing/axis/iseastwestaxis/) { get; } | Определяет, является ли направление оси восточным или западным. |
+| [IsNorthSouthAxis](../../aspose.gis.spatialreferencing/axis/isnorthsouthaxis/) { get; } | Определяет, направлена ли ось на север или юг. |
+| [IsOtherAxis](../../aspose.gis.spatialreferencing/axis/isotheraxis/) { get; } | Определяет, направлена ли эта ось в другую сторону. |
+| [IsUpDownAxis](../../aspose.gis.spatialreferencing/axis/isupdownaxis/) { get; } | Определяет, направлена ли ось вверх или вниз. |
 | [Name](../../aspose.gis.spatialreferencing/axis/name/) { get; } | Имя этой оси. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

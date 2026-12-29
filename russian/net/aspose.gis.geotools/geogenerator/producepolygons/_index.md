@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePolygons
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoGenerator метод. Создает новый перечислитель IPolygon с заданным количеством случайных элементов все они находятся в заданном экстенте.
+title: "GeoGenerator.ProducePolygons"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeoGenerator. Создает новый перечислитель IPolygon с заданным количеством случайных элементов, все из которых находятся в заданном экстенте"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools/geogenerator/producepolygons/
 ---
 ## GeoGenerator.ProducePolygons method
 
-Создает новый перечислитель IPolygon с заданным количеством случайных элементов, все они находятся в заданном экстенте.
+Создаёт новый перечислитель IPolygon с заданным числом случайных элементов, все они находятся в пределах заданного диапазона.
 
 ```csharp
 public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGeneratorOptions options)
@@ -16,29 +16,29 @@ public static IEnumerable<IPolygon> ProducePolygons(Extent rect, PolygonGenerato
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Extent | указанная площадь (см.[`Степень`](../../../aspose.gis/extent/)) |
-| options | PolygonGeneratorOptions | Параметры создания полигона (см.[`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
+| rect | Extent | Указанная область (см. [`Extent`](../../../aspose.gis/extent/)) |
+| options | PolygonGeneratorOptions | Параметры создания полигонов (см. [`PolygonGeneratorOptions`](../../polygongeneratoroptions/)) |
 
 ### Возвращаемое значение
 
-Массив полигонов (см. перечисление[`IPполигон`](../../../aspose.gis.geometries/ipolygon/))
+Массив полигонов (см. перечисление [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
 | ArgumentOutOfRangeException | Количество полигонов должно быть больше одного. |
-| NullReferenceException | Экстент должен иметь значение (не быть NULL) |
-| ArgumentException | Минимальная и максимальная длина должны быть не равны и больше 0 |
+| NullReferenceException | Extent должен иметь значение (не быть NULL) |
+| ArgumentException | Минимальная и максимальная длина должны быть различны и больше 0 |
 | ArgumentException | Максимальная длина должна быть больше минимальной |
 
-### Смотрите также
+### См. также
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [PolygonGeneratorOptions](../../polygongeneratoroptions/)
 * class [GeoGenerator](../)
-* пространство имен [Aspose.Gis.GeoTools](../../geogenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

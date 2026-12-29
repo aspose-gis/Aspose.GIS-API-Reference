@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.AxisesOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystemParameters свойство. Порядок осей. По умолчаниюXY .
+title: "ProjectedSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. Порядок осей. По умолчанию — XY."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystemParameters.AxisesOrder property
 
-Порядок осей. По умолчаниюXY .
+Порядок осей. По умолчанию XY.
 
 ```csharp
 public ProjectedAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public ProjectedAxisesOrder AxisesOrder { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Брошен в установщик, когда аргумент не является допустимым членом перечисления. |
+| ArgumentException | Выбрасывается в сеттере, когда аргумент не является допустимым членом перечисления. |
 
-### Смотрите также
+### См. также
 
 * enum [ProjectedAxisesOrder](../../projectedaxisesorder/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

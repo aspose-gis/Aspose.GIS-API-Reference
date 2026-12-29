@@ -1,14 +1,14 @@
 ---
-title: Extent.ToPolygon
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Преобразует экстент в прямоугольный многоугольник представляющий его.
+title: "Extent.ToPolygon"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Преобразует этот экстент в прямоугольный полигон, который его представляет."
 type: docs
 weight: 210
 url: /ru/net/aspose.gis/extent/topolygon/
 ---
 ## Extent.ToPolygon method
 
-Преобразует экстент в прямоугольный многоугольник, представляющий его.
+Преобразует эту область в прямоугольный полигон, представляющий её.
 
 ```csharp
 public Polygon ToPolygon()
@@ -16,13 +16,13 @@ public Polygon ToPolygon()
 
 ### Возвращаемое значение
 
-Прямоугольный[`Polygon`](../../../aspose.gis.geometries/polygon/)который представляет эту степень. Для недопустимых экстентов возвращается пустой многоугольник.
+Прямоугольный [`Polygon`](../../../aspose.gis.geometries/polygon/), представляющий этот экстент. Для недопустимых экстентов возвращается пустой полигон.
 
-### Смотрите также
+### См. также
 
 * class [Polygon](../../../aspose.gis.geometries/polygon/)
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

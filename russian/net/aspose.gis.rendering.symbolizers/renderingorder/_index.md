@@ -1,9 +1,9 @@
 ---
-title: Enum RenderingOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.RenderingOrder перечисление. Определяет порядок рендеринга.
+title: "Перечисление RenderingOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.Symbolizers.RenderingOrder. Определяет порядок отрисовки"
 type: docs
-weight: 1910
+weight: 4360
 url: /ru/net/aspose.gis.rendering.symbolizers/renderingorder/
 ---
 ## RenderingOrder enumeration
@@ -14,16 +14,16 @@ url: /ru/net/aspose.gis.rendering.symbolizers/renderingorder/
 public enum RenderingOrder
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| ByFeatures | `0` | Визуализируйте элемент со всеми символизаторами, затем перейдите к следующему элементу. |
-| ByLayers | `1` | Визуализируйте все объекты с помощью символизатора, затем перейдите к следующему символизатору. |
+| ByFeatures | `0` | Отрисовать объект со всеми символизаторами, затем перейти к следующему объекту. |
+| ByLayers | `1` | Отрисовать все объекты с помощью символизатора, затем продолжить отрисовку объектов со следующим символизатором. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

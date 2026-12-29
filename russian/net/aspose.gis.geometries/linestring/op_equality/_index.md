@@ -1,7 +1,7 @@
 ---
-title: LineString.op_Equality
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString метод. Реализует оператор .
+title: "LineString.op_Equality"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LineString. Реализует оператор"
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.geometries/linestring/op_equality/
@@ -16,17 +16,17 @@ public static bool operator ==(LineString a, LineString b)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | LineString | Экземпляр А. |
-| b | LineString | Экземпляр Б. |
+| a | LineString | Экземпляр A. |
+| b | LineString | Экземпляр B. |
 
 ### Возвращаемое значение
 
 Результат оператора.
 
-### Смотрите также
+### См. также
 
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

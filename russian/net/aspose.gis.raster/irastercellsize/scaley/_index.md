@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.ScaleY
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterCellSize свойство. Получает yкомпонент ячейки или высоту пикселя yмасштаб обычно отрицательный.
+title: "IRasterCellSize.ScaleY"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IRasterCellSize. Возвращает y‑компонент высоты ячейки или пикселя yscale, обычно отрицательный"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.raster/irastercellsize/scaley/
 ---
 ## IRasterCellSize.ScaleY property
 
-Получает y-компонент ячейки или высоту пикселя (y-масштаб), обычно отрицательный.
+Возвращает y‑компонент высоты ячейки или пикселя (y‑масштаб), обычно отрицательное значение.
 
 ```csharp
 public double ScaleY { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IRasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../irastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

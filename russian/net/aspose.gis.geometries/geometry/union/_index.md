@@ -1,9 +1,9 @@
 ---
-title: Geometry.Union
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Объединяет эту геометрию и указанную геометрию.
+title: "Geometry.Union"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Объединяет эту геометрию с указанной геометрией"
 type: docs
-weight: 430
+weight: 440
 url: /ru/net/aspose.gis.geometries/geometry/union/
 ---
 ## Geometry.Union method
@@ -16,7 +16,7 @@ public IGeometry Union(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия, с которой можно объединиться. |
+| другой | IGeometry | Геометрия для объединения. |
 
 ### Возвращаемое значение
 
@@ -26,15 +26,15 @@ public IGeometry Union(IGeometry other)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *other* является`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | *other* равно `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

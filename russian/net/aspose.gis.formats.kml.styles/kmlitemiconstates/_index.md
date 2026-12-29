@@ -1,9 +1,9 @@
 ---
-title: Enum KmlItemIconStates
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates перечисление. Указывает текущее состояние kmlNetworkLink или kmlFolder.
+title: "Перечисление KmlItemIconStates"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Formats.Kml.Styles.KmlItemIconStates. Указывает текущее состояние kmlNetworkLink или kmlFolder"
 type: docs
-weight: 510
+weight: 2150
 url: /ru/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 ---
 ## KmlItemIconStates enumeration
@@ -14,21 +14,21 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmlitemiconstates/
 public enum KmlItemIconStates
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| None | `0` | Не определено (нет). |
+| None | `0` | Неопределено (нет). |
 | Open | `1` | Открыть папку. |
 | Closed | `2` | Закрытая папка. |
 | Error | `3` | Ошибка при получении. |
-| Fetching0 | `4` | Получить состояние 0. |
+| Fetching0 | `4` | Состояние получения 0. |
 | Fetching1 | `5` | Получить состояние 1. |
 | Fetching2 | `6` | Получить состояние 2. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

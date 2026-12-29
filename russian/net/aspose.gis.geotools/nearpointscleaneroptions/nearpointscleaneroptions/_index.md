@@ -1,7 +1,7 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: NearPointsCleanerOptions строитель. Создать экземпляр с полями инициализации по умолчанию.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор NearPointsCleanerOptions. Создаёт экземпляр с полями инициализации по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
@@ -14,17 +14,17 @@ url: /ru/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptio
 public NearPointsCleanerOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [NearPointsCleanerOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-Создать копию экземпляра[`NearPointsCleanerOptions`](../) .
+Создать копию экземпляра [`NearPointsCleanerOptions`](../).
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
@@ -32,12 +32,12 @@ public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | Исходный объект. |
+| источник | NearPointsCleanerOptions | Исходный объект. |
 
-### Смотрите также
+### См. также
 
 * class [NearPointsCleanerOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

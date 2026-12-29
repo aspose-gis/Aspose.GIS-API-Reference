@@ -1,23 +1,23 @@
 ---
-title: KmlPolygonStyle.Outline
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlPolygonStyle свойство. Указывает следует ли обводить полигон. Значение по умолчаниюtrue.
+title: "KmlPolygonStyle.Outline"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlPolygonStyle. Указывает, следует ли обводить полигон. Значение по умолчанию — true"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.kml.styles/kmlpolygonstyle/outline/
 ---
 ## KmlPolygonStyle.Outline property
 
-Указывает, следует ли обводить полигон. Значение по умолчанию`true`.
+Указывает, обводить ли полигон. Значение по умолчанию — `true`.
 
 ```csharp
 public bool Outline { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlPolygonStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlpolygonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

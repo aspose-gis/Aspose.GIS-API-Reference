@@ -1,24 +1,24 @@
 ---
-title: Drivers.MapInfoTab
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для формата вкладки MapInfo.
+title: "Drivers.MapInfoTab"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для формата MapInfo Tab"
 type: docs
-weight: 130
+weight: 170
 url: /ru/net/aspose.gis/drivers/mapinfotab/
 ---
 ## Drivers.MapInfoTab property
 
-Драйвер для формата вкладки MapInfo.
+Драйвер для формата MapInfo Tab.
 
 ```csharp
 public static MapInfoTabDriver MapInfoTab { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapInfoTabDriver](../../../aspose.gis.formats.mapinfotab/mapinfotabdriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

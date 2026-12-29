@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.DefaultSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: WarpOptions свойство. Указывает значение исходной пространственной привязки если она отсутствует.
+title: "WarpOptions.DefaultSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство WarpOptions. Указывает значение для исходной пространственной привязки, если она отсутствует."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.raster/warpoptions/defaultspatialreferencesystem/
 ---
 ## WarpOptions.DefaultSpatialReferenceSystem property
 
-Указывает значение исходной пространственной привязки, если она отсутствует.
+Указывает значение для исходной пространственной привязки, если оно отсутствует.
 
 ```csharp
 public SpatialReferenceSystem DefaultSpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* пространство имен [Aspose.Gis.Raster](../../warpoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

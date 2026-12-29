@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.AsGeographic
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Возвращает географическое представление этой SRS. Если эта составная SRS действительно представляет собой географическую SRS результатом будет трехмерная географическая SRS с измерениями долготы широты и высоты. В противном случае будет выдано исключение.
+title: "CompoundSpatialReferenceSystem.AsGeographic"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundSpatialReferenceSystem. Возвращает географическое представление этого SRS. Если данный составной SRS действительно представляет географический SRS, результат будет трехмерным географическим SRS с измерениями долготы, широты и высоты. В противном случае будет выброшено исключение."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asgeographic/
 ---
 ## CompoundSpatialReferenceSystem.AsGeographic property
 
-Возвращает географическое представление этой SRS. Если эта составная SRS действительно представляет собой географическую SRS, результатом будет трехмерная географическая SRS (с измерениями долготы, широты и высоты). В противном случае будет выдано исключение.
+Возвращает географическое представление этой СК. Если эта составная СК действительно представляет географическую СК, результат будет трёхмерной географической СК (с измерениями долготы, широты и высоты). В противном случае будет выброшено исключение.
 
 ```csharp
 public override GeographicSpatialReferenceSystem AsGeographic { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

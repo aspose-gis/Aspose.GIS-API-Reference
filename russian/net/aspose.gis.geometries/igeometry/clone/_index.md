@@ -1,14 +1,14 @@
 ---
-title: IGeometry.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Клонирует этот экземпляр.
+title: "IGeometry.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Клонирует этот экземпляр"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.geometries/igeometry/clone/
 ---
 ## IGeometry.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public Geometry Clone()
@@ -16,13 +16,13 @@ public Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

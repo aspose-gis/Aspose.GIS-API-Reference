@@ -1,7 +1,7 @@
 ---
-title: JoinOptions.JoinOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: JoinOptions строитель. Создать новый экземпляр.
+title: "JoinOptions.JoinOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор JoinOptions. Создаёт новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
 public JoinOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [JoinOptions](../)
-* пространство имен [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

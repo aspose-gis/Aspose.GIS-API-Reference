@@ -1,17 +1,18 @@
 ---
-title: Aspose.Gis.Relationship.Joins
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Relationship.Joins namespace предоставляет классы для соединения слоев.
+title: "Aspose.Gis.Relationship.Joins"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Relationship.Joins предоставляет классы для объединения слоёв"
 type: docs
-weight: 270
+weight: 650
 url: /ru/net/aspose.gis.relationship.joins/
 ---
-`Aspose.Gis.Relationship.Joins` namespace предоставляет классы для соединения слоев.
+`Aspose.Gis.Relationship.Joins` пространство имен предоставляет классы для объединения слоёв.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [JoinOptions](./joinoptions/) | Параметры объединения слоев. |
+| [JoinByGeometryOptions](./joinbygeometryoptions/) | Параметры объединения слоёв. |
+| [JoinOptions](./joinoptions/) | Параметры объединения слоёв. |
 
 

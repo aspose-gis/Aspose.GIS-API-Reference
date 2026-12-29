@@ -1,14 +1,14 @@
 ---
-title: Class AttributesConverterActions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.AttributesConverterActions сорт. Дополнительные действия с атрибутами целевого слоя.
+title: "Класс AttributesConverterActions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.AttributesConverterActions класс. Необязательные действия с атрибутами целевого слоя"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis/attributesconverteractions/
 ---
 ## AttributesConverterActions class
 
-Дополнительные действия с атрибутами целевого слоя.
+Необязательные действия с атрибутами целевого слоя.
 
 ```csharp
 public class AttributesConverterActions
@@ -20,15 +20,15 @@ public class AttributesConverterActions
 | --- | --- |
 | [AttributesConverterActions](attributesconverteractions/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Наборы`true` чтобы исключить атрибут из целевого слоя. Начальное значение`false` . |
+| [Exclude](../../aspose.gis/attributesconverteractions/exclude/) { get; set; } | Устанавливает `true`, чтобы исключить атрибут из целевого слоя. Исходное значение — `false`. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

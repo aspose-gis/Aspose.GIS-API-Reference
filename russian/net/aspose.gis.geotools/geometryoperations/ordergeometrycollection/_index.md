@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.OrderGeometryCollection
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryOperations метод. Упорядочить коллекцию геометрии по типу до четырех коллекций точка линия полигон и другой тип
+title: "GeometryOperations.OrderGeometryCollection"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryOperations. Упорядочить коллекцию геометрии по типу в четыре коллекции: точка, линия, многоугольник и другие типы"
 type: docs
-weight: 40
+weight: 80
 url: /ru/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-Упорядочить коллекцию геометрии по типу до четырех коллекций (точка, линия, полигон и другой тип)
+Упорядочить набор геометрий по типу в четыре коллекции (точка, линия, полигон и другие типы)
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)
@@ -16,17 +16,17 @@ public static IGeometry OrderGeometryCollection(IGeometry geometry)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Коллекция геометрии на заказ |
+| геометрия | IGeometry | Коллекция геометрии для упорядочения |
 
 ### Возвращаемое значение
 
-Коллекция содержит четыре коллекции (точка, линия, полигон и другой тип)
+Коллекция содержит четыре подколлекции (точка, линия, многоугольник и другие типы)
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* пространство имен [Aspose.Gis.GeoTools](../../geometryoperations/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

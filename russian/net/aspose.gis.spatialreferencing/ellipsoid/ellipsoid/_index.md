@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.Ellipsoid
-second_title: Справочник по Aspose.GIS for .NET API
-description: Ellipsoid строитель. Создает новый эллипсоид.
+title: "Ellipsoid.Ellipsoid"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Ellipsoid конструктор. Создает новый эллипсоид"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/ellipsoid/
 ---
 ## Ellipsoid constructor
 
-Создает новый эллипсоид.
+Создаёт новый Ellipsoid.
 
 ```csharp
 public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening, 
@@ -17,16 +17,16 @@ public Ellipsoid(string name, double semiMajorAxis, double inverseFlattening,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Название эллипсоида. |
+| имя | String | Имя эллипсоида. |
 | semiMajorAxis | Double | Большая полуось эллипсоида. |
-| inverseFlattening | Double | Обратное уплощение эллипсоида. Должно быть 0 для создания сфероида. |
-| identifier | Identifier | Идентификатор эллипсоида. |
+| inverseFlattening | Double | Обратное сплющивание эллипсоида. Должно быть 0 для создания сфероиды. |
+| идентификатор | Идентификатор | Идентификатор эллипсоида. |
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../../identifier/)
 * class [Ellipsoid](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

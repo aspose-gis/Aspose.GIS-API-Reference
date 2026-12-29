@@ -1,14 +1,14 @@
 ---
-title: RasterExpressionContext.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterExpressionContext метод. Возвращает полное имя типа этого экземпляра.
+title: "RasterExpressionContext.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterExpressionContext. Возвращает полностью квалифицированное имя типа этого экземпляра"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.raster/rasterexpressioncontext/tostring/
 ---
 ## RasterExpressionContext.ToString method
 
-Возвращает полное имя типа этого экземпляра.
+Возвращает полностью квалифицированное имя типа этого экземпляра.
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### Возвращаемое значение
 
-Полное имя типа.
+Полностью квалифицированное имя типа.
 
-### Смотрите также
+### См. также
 
 * struct [RasterExpressionContext](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.UseAttributesIndex
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Загружает индекс атрибута для ускорения фильтрации по значению атрибута в таких методах фильтрации какWhereGreater. Если индекс не существует сначала создает его. ИспользоватьforceRebuild для принудительного восстановления индекса.
+title: "VectorLayer.UseAttributesIndex"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Загружает индекс атрибутов для ускорения фильтрации по значению атрибутов в методах фильтрации, таких как WhereGreater. Если индекс не существует, создаёт его сначала. Используйте forceRebuild для принудительного воссоздания индекса."
 type: docs
-weight: 180
+weight: 200
 url: /ru/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-Загружает индекс атрибута для ускорения фильтрации по значению атрибута в таких методах фильтрации, как[`WhereGreater`](../../featuressequence/wheregreater/). Если индекс не существует, сначала создает его. Использовать*forceRebuild* для принудительного восстановления индекса.
+Загружает индекс атрибутов, чтобы ускорить фильтрацию по значениям атрибутов в методах фильтрации, таких как [`WhereGreater`](../../featuressequence/wheregreater/). Если индекс не существует, создает его сначала. Используйте *forceRebuild* для принудительного воссоздания индекса.
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
@@ -16,31 +16,31 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| indexPath | String | Путь к индексному файлу. |
-| attributeName | String | Имя атрибута для построения индекса. |
-| forceRebuild | Boolean | Нужно ли пересоздавать индекс, даже если он уже существует. |
+| indexPath | String | Путь к файлу индекса. |
+| attributeName | String | Имя атрибута, по которому будет построен индекс. |
+| forceRebuild | Булево | Определяет, следует ли воссоздавать индекс, даже если он уже существует. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 | ArgumentException | Атрибут с таким именем не существует в слое. |
 | IOException | Произошла ошибка ввода/вывода. |
-| InvalidOperationException | Индекс указанного атрибута уже загружен для этого слоя. |
-| [GisException](../../gisexception/) | Файл существует, и это не файл индекса атрибутов, созданный Aspose.GIS. |
+| InvalidOperationException | Индекс для указанного атрибута уже загружен для этого слоя. |
+| [GisException](../../gisexception/) | Файл существует и не является файлом индекса атрибутов, созданным Aspose.GIS. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-Загружает индекс атрибута для ускорения фильтрации по значению атрибута в таких методах фильтрации, как[`WhereGreater`](../../featuressequence/wheregreater/). Если индекс не существует, сначала создает его. Использовать*forceRebuild* для принудительного восстановления индекса.
+Загружает индекс атрибутов, чтобы ускорить фильтрацию по значениям атрибутов в методах фильтрации, таких как [`WhereGreater`](../../featuressequence/wheregreater/). Если индекс не существует, создает его сначала. Используйте *forceRebuild* для принудительного воссоздания индекса.
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
@@ -49,25 +49,25 @@ public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeN
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| indexPath | AbstractPath | Путь к индексному файлу. |
-| attributeName | String | Имя атрибута для построения индекса. |
-| forceRebuild | Boolean | Нужно ли пересоздавать индекс, даже если он уже существует. |
+| indexPath | AbstractPath | Путь к файлу индекса. |
+| attributeName | String | Имя атрибута, по которому будет построен индекс. |
+| forceRebuild | Булево | Определяет, следует ли воссоздавать индекс, даже если он уже существует. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 | ArgumentException | Атрибут с таким именем не существует в слое. |
 | IOException | Произошла ошибка ввода/вывода. |
-| InvalidOperationException | Индекс указанного атрибута уже загружен для этого слоя. |
-| [GisException](../../gisexception/) | Файл существует, и это не файл индекса атрибутов, созданный Aspose.GIS. |
+| InvalidOperationException | Индекс для указанного атрибута уже загружен для этого слоя. |
+| [GisException](../../gisexception/) | Файл существует и не является файлом индекса атрибутов, созданным Aspose.GIS. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: IGeometry.IsValid
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry свойство. Получает значение указывающее является ли этот экземпляр допустимым.
+title: "IGeometry.IsValid"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IGeometry. Возвращает значение, указывающее, является ли данный экземпляр действительным"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geometries/igeometry/isvalid/
 ---
 ## IGeometry.IsValid property
 
-Получает значение, указывающее, является ли этот экземпляр допустимым.
+Получает значение, указывающее, является ли этот экземпляр действительным.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

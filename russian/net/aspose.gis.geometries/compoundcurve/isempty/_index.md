@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.IsEmpty
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve свойство. Получает значение указывающее является ли этот экземпляр пустым.
+title: "CompoundCurve.IsEmpty"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundCurve. Возвращает значение, указывающее, пуст ли этот объект"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geometries/compoundcurve/isempty/
 ---
 ## CompoundCurve.IsEmpty property
 
-Получает значение, указывающее, является ли этот экземпляр пустым.
+Получает значение, указывающее, пуст ли этот экземпляр.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр пуст; в противном случае,`false` .
+`true`, если этот экземпляр пуст; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

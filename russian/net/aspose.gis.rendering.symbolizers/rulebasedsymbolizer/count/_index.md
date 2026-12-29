@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedSymbolizer свойство. Получает количество правил.
+title: "RuleBasedSymbolizer.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RuleBasedSymbolizer. Возвращает количество правил"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/count/
@@ -18,10 +18,10 @@ public int Count { get; }
 
 Количество правил.
 
-### Смотрите также
+### См. также
 
 * class [RuleBasedSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

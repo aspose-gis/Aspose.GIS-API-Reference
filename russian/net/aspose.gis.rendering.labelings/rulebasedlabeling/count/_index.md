@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedLabeling свойство. Получает количество правил.
+title: "RuleBasedLabeling.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RuleBasedLabeling. Возвращает количество правил."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering.labelings/rulebasedlabeling/count/
@@ -18,10 +18,10 @@ public int Count { get; }
 
 Количество правил.
 
-### Смотрите также
+### См. также
 
 * class [RuleBasedLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

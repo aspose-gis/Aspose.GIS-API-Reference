@@ -1,24 +1,24 @@
 ---
-title: RasterLayer.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает систему пространственной привязки растра. Может бытьnull если неизвестно.
+title: "RasterLayer.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает систему пространственных координат растра. Может быть null, если неизвестна"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.raster/rasterlayer/spatialreferencesystem/
 ---
 ## RasterLayer.SpatialReferenceSystem property
 
-Получает систему пространственной привязки растра. Может быть`null` если неизвестно.
+Получает систему пространственной привязки растра. Может быть `null`, если неизвестна.
 
 ```csharp
 public abstract SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

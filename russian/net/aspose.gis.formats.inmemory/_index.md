@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Formats.InMemory
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.InMemoryLayernamespace предоставляет классы для работы с InMemoryLayer.
+title: "Aspose.Gis.Formats.InMemory"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.Formats.InMemoryLayer предоставляет классы для работы с InMemoryLayer"
 type: docs
-weight: 110
+weight: 330
 url: /ru/net/aspose.gis.formats.inmemory/
 ---
-`Aspose.Gis.Formats.InMemoryLayer`namespace предоставляет классы для работы с InMemoryLayer.
+`Aspose.Gis.Formats.InMemoryLayer` пространство имён предоставляет классы для работы с InMemoryLayer.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [InMemoryDriver](./inmemorydriver/) | Драйвер для работы с данными в памяти. |
 

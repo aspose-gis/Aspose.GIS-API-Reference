@@ -1,14 +1,14 @@
 ---
-title: XyzTiles.GetTiles
-second_title: Справочник по Aspose.GIS for .NET API
-description: XyzTiles метод. Загружает плитки по пространственной ограничивающей рамке и уровню масштабирования.
+title: "XyzTiles.GetTiles"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод XyzTiles. Загружает плитки по пространственной ограничивающей рамке и уровню масштабирования"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.xyztile/xyztiles/gettiles/
 ---
 ## XyzTiles.GetTiles method
 
-Загружает плитки по пространственной ограничивающей рамке и уровню масштабирования.
+Загружает тайлы по пространственному ограничивающему прямоугольнику и уровню масштабирования.
 
 ```csharp
 public IEnumerable<WebTile> GetTiles(int zoom, Extent extent)
@@ -16,19 +16,19 @@ public IEnumerable<WebTile> GetTiles(int zoom, Extent extent)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| zoom | Int32 | Уровень масштабирования для загрузки тайлов. Самый высокий уровень масштабирования равен 0. Большинство поставщиков плиток имеют около 22 максимальных уровней масштабирования. |
-| extent | Extent | Ограничивающая рамка для загрузки тайлов. Пространственная привязка Wgs84 будет использоваться, если она отсутствует. |
+| масштаб | Int32 | Уровень масштабирования для загрузки плиток. Наивысший уровень масштабирования — 0. Большинство поставщиков плиток имеют около 22 максимальных уровней масштабирования. |
+| область | Область | Ограничивающая рамка для загрузки плиток. Если не указано, будет использована пространственная ссылка Wgs84. |
 
 ### Возвращаемое значение
 
-Веб-плитки.
+Веб‑плитки.
 
-### Смотрите также
+### См. также
 
 * class [WebTile](../../../aspose.gis.raster.web/webtile/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [XyzTiles](../)
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

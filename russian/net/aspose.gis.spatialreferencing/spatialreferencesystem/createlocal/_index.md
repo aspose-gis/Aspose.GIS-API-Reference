@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateLocal
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создать локальную SRS.
+title: "SpatialReferenceSystem.CreateLocal"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создать локальную систему пространственных ссылок"
 type: docs
 weight: 370
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/createlocal/
 ---
 ## SpatialReferenceSystem.CreateLocal method
 
-Создать локальную SRS.
+Создать локальную пространственную систему координат.
 
 ```csharp
 public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum datum, Unit unit, 
@@ -17,24 +17,25 @@ public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum da
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Название СРС. |
-| datum | LocalDatum | Datum для использования в SRS. |
-| unit | Unit | Единица, используемая в SRS. |
-| axises | ICollection`1 | Оси для использования в SRS. Должен быть не пустым |
-| identifier | Identifier | Идентификатор, который будет прикреплен к SRS. Добавление идентификатора не изменит другие параметры SRS. Вы сами должны обеспечить согласованность идентификатора и параметров SRS. |
+| имя | String | Имя системы пространственных ссылок. |
+| датум | LocalDatum | Datum, используемый в SRS. |
+| единица | Единица | Единица измерения, используемая в SRS. |
+| оси | ICollection`1 | Оси, используемые в SRS. Должны быть непустыми |
+| идентификатор | Идентификатор | Идентификатор, который будет прикреплён к SRS. Прикрепление Идентификатора не изменит другие параметры SRS. От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
 ### Возвращаемое значение
 
-Новая местная СГД.
+Новая локальная система пространственных ссылок.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | *axises* пусто. |
-| ArgumentNullException | Любой аргумент, кроме*identifier* нулевой. |
+| InvalidOperationException | Должна быть как минимум одна ось. |
+| InvalidOperationException | *axises* пустой. |
+| ArgumentNullException | Любой аргумент, кроме *identifier*, равен null. |
 
-### Смотрите также
+### См. также
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [LocalDatum](../../localdatum/)
@@ -42,7 +43,7 @@ public static LocalSpatialReferenceSystem CreateLocal(string name, LocalDatum da
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

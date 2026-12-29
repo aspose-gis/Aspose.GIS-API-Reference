@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Name
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters свойство. Название геоцентрической СИС. По умолчанию Безымянный.
+title: "GeocentricSpatialReferenceSystemParameters.Name"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeocentricSpatialReferenceSystemParameters. Имя геоцентрической СРС. По умолчанию — Unnamed"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-Название геоцентрической СИС. По умолчанию "Безымянный".
+Название геоцентрической СКП. По умолчанию "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

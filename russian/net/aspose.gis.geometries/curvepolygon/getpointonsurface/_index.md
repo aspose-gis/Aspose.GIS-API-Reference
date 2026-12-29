@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.GetPointOnSurface
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon метод. Находит точку которая гарантированно находится на этом криволинейном многоугольнике.
+title: "CurvePolygon.GetPointOnSurface"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CurvePolygon. Находит точку, гарантированно находящуюся на этом изогнутом полигоне"
 type: docs
 weight: 150
 url: /ru/net/aspose.gis.geometries/curvepolygon/getpointonsurface/
 ---
 ## CurvePolygon.GetPointOnSurface method
 
-Находит точку, которая гарантированно находится на этом криволинейном многоугольнике.
+Находит точку, которая гарантированно находится на этом изогнутом полигоне.
 
 ```csharp
 public override IPoint GetPointOnSurface()
@@ -16,19 +16,19 @@ public override IPoint GetPointOnSurface()
 
 ### Возвращаемое значение
 
-Точка на этом изогнутом многоугольнике. Пустая точка, если этот изогнутый многоугольник не имеет внутренней части.
+Точка на этом изогнутом полигоне. Пустая точка, если у этого изогнутого полигона нет внутренностей.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | криволинейный многоугольник недействителен, так что операция не может быть завершена. |
+| InvalidOperationException | Изогнутый полигон недействителен таким образом, что операция не может быть выполнена. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

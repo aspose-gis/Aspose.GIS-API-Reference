@@ -1,7 +1,7 @@
 ---
-title: ShapefileDriver.EditLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: ShapefileDriver метод. Открывает слой для редактирования.
+title: "ShapefileDriver.EditLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод ShapefileDriver. Открывает слой для редактирования"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
@@ -16,30 +16,30 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [ShapefileDriver](../)
-* пространство имен [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,20 +53,20 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| options | ShapefileOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к файлу. |
+| параметры | ShapefileOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* пространство имен [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,20 +80,20 @@ public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | ShapefileOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | ShapefileOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [ShapefileOptions](../../shapefileoptions/)
 * class [ShapefileDriver](../)
-* пространство имен [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

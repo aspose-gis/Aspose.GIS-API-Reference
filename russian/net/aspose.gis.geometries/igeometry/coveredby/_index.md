@@ -1,7 +1,7 @@
 ---
-title: IGeometry.CoveredBy
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Определяет покрывается ли эта геометрия указанной геометрией.
+title: "IGeometry.CoveredBy"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Определяет, покрывается ли эта геометрия указанной геометрией"
 type: docs
 weight: 140
 url: /ru/net/aspose.gis.geometries/igeometry/coveredby/
@@ -16,21 +16,21 @@ public bool CoveredBy(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия. |
+| другой | IGeometry | Геометрия. |
 
 ### Возвращаемое значение
 
-`true`если эта геометрия «пространственно покрыта» другой геометрией.`false` иначе.
+`true` если эта геометрия "пространственно покрывается" другой геометрией. `false` в противном случае.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Примечания
+## Примечания
 
 Этот метод проверяет, покрывается ли одна геометрия другой с точки зрения матрицы пересечения DE-9IM. Этот метод эквивалентен:
 
@@ -38,12 +38,12 @@ public bool CoveredBy(IGeometry other)
 other.Covers(this);
 ```
 
-### Смотрите также
+### См. также
 
 * method [SpatiallyContains](../spatiallycontains/)
 * method [Covers](../covers/)
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: StarGeneratorOptions.StarGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions строитель. Конструктор по умолчанию.
+title: "StarGeneratorOptions.StarGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор StarGeneratorOptions. Создает экземпляр с полями инициализации по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/stargeneratoroptions/
 ---
 ## StarGeneratorOptions constructor
 
-Конструктор по умолчанию.
+Создать экземпляр с полями инициализации по умолчанию.
 
 ```csharp
 public StarGeneratorOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

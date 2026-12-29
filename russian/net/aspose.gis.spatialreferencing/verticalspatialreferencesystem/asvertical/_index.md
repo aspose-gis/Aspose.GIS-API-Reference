@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.AsVertical
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalSpatialReferenceSystem свойство. Возвращает этот SRS.
+title: "VerticalSpatialReferenceSystem.AsVertical"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VerticalSpatialReferenceSystem. Возвращает эту SRS"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/asvertical/
 ---
 ## VerticalSpatialReferenceSystem.AsVertical property
 
-Возвращает этот SRS.
+Возвращает эту СРС.
 
 ```csharp
 public override VerticalSpatialReferenceSystem AsVertical { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VerticalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

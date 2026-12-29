@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereUnset
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Выбирает объекты для которых указанный атрибут не установлен.
+title: "FeaturesSequence.WhereUnset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Выбирает объекты, у которых указанный атрибут не установлен"
 type: docs
-weight: 170
+weight: 180
 url: /ru/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-Выбирает объекты, для которых указанный атрибут не установлен.
+Выбирает объекты, у которых указанный атрибут не установлен.
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
@@ -22,10 +22,10 @@ public virtual FeaturesSequence WhereUnset(string attributeName)
 
 Объекты с неустановленным значением атрибута.
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

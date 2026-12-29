@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создать географическую SRS из пользовательских параметров.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SpatialReferenceSystem method. Создает географический SRS из пользовательских параметров"
 type: docs
 weight: 360
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
@@ -17,20 +17,20 @@ public static GeographicSpatialReferenceSystem CreateGeographic(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | GeographicSpatialReferenceSystemParameters | Параметры для создания. |
-| identifier | Identifier | Идентификатор, который будет прикреплен к SRS. Добавление идентификатора не изменит другие параметры SRS. Вы сами должны обеспечить согласованность идентификатора и параметров SRS. |
+| параметры | GeographicSpatialReferenceSystemParameters | Параметры для создания. |
+| идентификатор | Идентификатор | Идентификатор, который будет прикреплён к SRS. Прикрепление Идентификатора не изменит другие параметры SRS. От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
 ### Возвращаемое значение
 
-Новая географическая SRS.
+Новый географический SRS.
 
-### Смотрите также
+### См. также
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

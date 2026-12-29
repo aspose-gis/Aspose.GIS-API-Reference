@@ -1,27 +1,27 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon свойство. Получает количество внутренних колец.
+title: "Polygon.InteriorRingsCount"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Polygon. Возвращает количество внутренних колец"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/polygon/interiorringscount/
 ---
 ## Polygon.InteriorRingsCount property
 
-Получает количество внутренних колец.
+Возвращает количество внутренних колец.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Количество внутренних колец.
 
-### Смотрите также
+### См. также
 
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterMapResampling.RasterMapResampling
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterMapResampling строитель. Конструктор по умолчанию.
+title: "RasterMapResampling.RasterMapResampling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор RasterMapResampling. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering/rastermapresampling/rastermapresampling/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering/rastermapresampling/rastermapresampling/
 public RasterMapResampling()
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterMapResampling](../)
-* пространство имен [Aspose.Gis.Rendering](../../rastermapresampling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermapresampling/)
+* assembly [Aspose.GIS](../../../)
 
 

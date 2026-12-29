@@ -1,27 +1,27 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry свойство. Получает значение указывающее является ли этот экземпляр пустым представляет пустой набор точек.
+title: "IGeometry.IsEmpty"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IGeometry. Возвращает значение, указывающее, является ли данный экземпляр пустым, представляющим пустой набор точек"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/igeometry/isempty/
 ---
 ## IGeometry.IsEmpty property
 
-Получает значение, указывающее, является ли этот экземпляр пустым (представляет пустой набор точек).
+Возвращает значение, указывающее, пустой ли этот экземпляр (представляет пустой набор точек).
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр пуст; в противном случае,`false` .
+`true`, если этот экземпляр пуст; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

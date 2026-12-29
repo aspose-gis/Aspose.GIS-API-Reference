@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasM
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает значение указывающее имеет ли данный экземпляр координату M.
+title: "CurvePolygon.HasM"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает значение, указывающее, имеет ли этот экземпляр координату M"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/curvepolygon/hasm/
 ---
 ## CurvePolygon.HasM property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату M.
+Получает значение, указывающее, имеет ли этот экземпляр координату M.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату M; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату M; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

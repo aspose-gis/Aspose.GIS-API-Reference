@@ -1,24 +1,24 @@
 ---
-title: MarkerLine.Interval
-second_title: Справочник по Aspose.GIS for .NET API
-description: MarkerLine свойство. Задает интервал между маркерами вдоль линии.
+title: "MarkerLine.Interval"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MarkerLine. Указывает интервал между маркерами вдоль линии"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/markerline/interval/
 ---
 ## MarkerLine.Interval property
 
-Задает интервал между маркерами вдоль линии.
+Указывает интервал между маркерами вдоль линии.
 
 ```csharp
 public Measurement Interval { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

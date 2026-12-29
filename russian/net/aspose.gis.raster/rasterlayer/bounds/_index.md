@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.Bounds
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает границы растра.
+title: "RasterLayer.Bounds"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает границы растра"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.raster/rasterlayer/bounds/
@@ -18,11 +18,11 @@ public RasterRect Bounds { get; }
 
 Границы растра.
 
-### Смотрите также
+### См. также
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

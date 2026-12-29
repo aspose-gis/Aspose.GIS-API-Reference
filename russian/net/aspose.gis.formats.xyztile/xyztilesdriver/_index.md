@@ -1,14 +1,14 @@
 ---
-title: Class XyzTilesDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver сорт. Драйвер для мозаичных вебкарт XYZ.
+title: "Класс XyzTilesDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver класс. Драйвер для тайловых веб-карт XYZ"
 type: docs
-weight: 750
+weight: 2420
 url: /ru/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
 
-Драйвер для мозаичных веб-карт XYZ.
+Драйвер для веб-карт с тайлами XYZ.
 
 ```csharp
 public class XyzTilesDriver : Driver
@@ -26,10 +26,10 @@ public class XyzTilesDriver : Driver
 | --- | --- |
 | [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | Открывает набор плиток. |
 
-### Смотрите также
+### См. также
 
 * class [Driver](../../aspose.gis/driver/)
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

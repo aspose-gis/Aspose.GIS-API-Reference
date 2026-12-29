@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.Place
-second_title: Справочник по Aspose.GIS for .NET API
-description: PolygonGeneratorOptions свойство. Режим размещения в сгенерированных ячейках.
+title: "PolygonGeneratorOptions.Place"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PolygonGeneratorOptions. Режим размещения в сгенерированных ячейках"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/place/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/place/
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PolygonGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

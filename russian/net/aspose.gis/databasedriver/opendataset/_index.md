@@ -1,7 +1,7 @@
 ---
-title: DatabaseDriver.OpenDataset
-second_title: Справочник по Aspose.GIS for .NET API
-description: DatabaseDriver метод. Открывает набор данных.
+title: "DatabaseDriver.OpenDataset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод DatabaseDriver. Открывает набор данных."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/databasedriver/opendataset/
@@ -16,25 +16,25 @@ public abstract Dataset OpenDataset(IDbConnection connection)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| connection | IDbConnection | Открытое соединение с базой данных. |
+| соединение | IDbConnection | Открыто соединение с базой данных. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Соединение`null`. |
+| ArgumentNullException | Соединение равно `null`. |
 | [GisException](../../gisexception/) | Ошибка чтения набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [DatabaseDriver](../)
-* пространство имен [Aspose.Gis](../../databasedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class RasterBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.RasterBand сорт. Содержит данные о растре Band.
+title: "Класс RasterBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Raster.RasterBand. Содержит данные о растровом канале."
 type: docs
-weight: 1360
+weight: 3800
 url: /ru/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
 
-Содержит данные о растре Band.
+Содержит данные о растровом канале.
 
 ```csharp
 public class RasterBand : IRasterBand
@@ -18,9 +18,9 @@ public class RasterBand : IRasterBand
 
 | Имя | Описание |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Создать экземпляр`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Создайте экземпляр `RasterBand`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -30,12 +30,12 @@ public class RasterBand : IRasterBand
 
 | Имя | Описание |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
 * interface [IRasterBand](../irasterband/)
-* пространство имен [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

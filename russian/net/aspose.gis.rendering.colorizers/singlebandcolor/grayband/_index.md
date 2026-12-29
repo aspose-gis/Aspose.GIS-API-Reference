@@ -1,24 +1,24 @@
 ---
-title: SingleBandColor.GrayBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: SingleBandColor свойство. Определяет серый компонент для нашего растра.
+title: "SingleBandColor.GrayBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SingleBandColor. Указывает серый компонент нашего растра"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
 ---
 ## SingleBandColor.GrayBand property
 
-Определяет серый компонент для нашего растра.
+Задает серый компонент для нашего растра.
 
 ```csharp
 public BandColor GrayBand { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BandColor](../../bandcolor/)
 * class [SingleBandColor](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class KmlAbstractColorStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle сорт. Предоставляет элементы для указания цвета и цветового режима типов стилей производных от него.
+title: "Класс KmlAbstractColorStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlAbstractColorStyle. Предоставляет элементы для указания цвета и режима цвета типов стилей, наследующих его."
 type: docs
-weight: 420
+weight: 2060
 url: /ru/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle class
 
-Предоставляет элементы для указания цвета и цветового режима типов стилей, производных от него.
+Предоставляет элементы для указания цвета и режима цвета типов стилей, наследующих его.
 
 ```csharp
 public class KmlAbstractColorStyle
@@ -20,16 +20,16 @@ public class KmlAbstractColorStyle
 | --- | --- |
 | [KmlAbstractColorStyle](kmlabstractcolorstyle/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Определяет цвет графического элемента. Значение по умолчаниюWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Определяет цветовой режим графического элемента. Значение по умолчанию: обычное. |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Указывает цвет графического элемента. Значение по умолчанию White. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Указывает режим цвета графического элемента. Значение по умолчанию: normal. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

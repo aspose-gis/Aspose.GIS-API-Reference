@@ -1,27 +1,27 @@
 ---
-title: GpxDriver.CanCreateDatasets
-second_title: Справочник по Aspose.GIS for .NET API
-description: GpxDriver свойство. Получает значение указывающее может ли этот драйвер создавать наборы данных.
+title: "GpxDriver.CanCreateDatasets"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GpxDriver. Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.gpx/gpxdriver/cancreatedatasets/
 ---
 ## GpxDriver.CanCreateDatasets property
 
-Получает значение, указывающее, может ли этот драйвер создавать наборы данных.
+Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может создавать наборы данных; в противном случае,`false` .
+`true`, если этот драйвер может создавать наборы данных; иначе, `false`.
 
-### Смотрите также
+### См. также
 
 * class [GpxDriver](../)
-* пространство имен [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterCellSize свойство. Вычислите высоту пикселя.
+title: "RasterCellSize.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterCellSize. Вычисляет высоту пикселя"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.raster/rastercellsize/height/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.raster/rastercellsize/height/
 public double Height { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../rastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterImageMarker.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterImageMarker метод. Клонирует этот экземпляр.
+title: "RasterImageMarker.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterImageMarker. Клонирует этот экземпляр."
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.rendering.symbolizers/rasterimagemarker/clone/
 ---
 ## RasterImageMarker.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public RasterImageMarker Clone()
@@ -18,10 +18,10 @@ public RasterImageMarker Clone()
 
 Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [RasterImageMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

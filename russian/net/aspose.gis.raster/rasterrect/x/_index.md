@@ -1,7 +1,7 @@
 ---
-title: RasterRect.X
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterRect свойство. Получает начальный столбец координата x.
+title: "RasterRect.X"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterRect. Возвращает координату x начального столбца"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.raster/rasterrect/x/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.raster/rasterrect/x/
 public int X { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterRect](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterrect/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GpxOptions.GpxOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: GpxOptions строитель. Создать новый экземпляр.
+title: "GpxOptions.GpxOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GpxOptions. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.gpx/gpxoptions/gpxoptions/
 public GpxOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GpxOptions](../)
-* пространство имен [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

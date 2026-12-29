@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill свойство. Указывает как должны быть нарисованы линии символов.
+title: "SimpleFill.StrokeStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SimpleFill свойство. Указывает, как должны быть нарисованы линии символа"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/
 ---
 ## SimpleFill.StrokeStyle property
 
-Указывает, как должны быть нарисованы линии символов.
+Указывает, как должны быть нарисованы линии символа.
 
 ```csharp
 public StrokeStyle StrokeStyle { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [StrokeStyle](../../../aspose.gis.rendering/strokestyle/)
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Dataset.EditLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Dataset метод. Открывает слой с указанным именем для редактирования.
+title: "Dataset.EditLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Dataset. Открывает слой с указанным именем для редактирования"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/dataset/editlayer/
@@ -17,9 +17,9 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Имя слоя для редактирования. |
-| options | DriverOptions | Открытые варианты. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета для новых геометрий. |
+| имя | String | Имя слоя для редактирования. |
+| параметры | DriverOptions | Параметры открытия. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных ссылок для новых геометрий. |
 
 ### Возвращаемое значение
 
@@ -29,19 +29,19 @@ public abstract VectorLayer EditLayer(string name, DriverOptions options = null,
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Слой с указанным именем не существует; Объект параметров имеет неверный тип для этого набора данных. |
-| ArgumentException | Объект параметров имеет неверный тип для этого набора данных. |
-| ArgumentNullException | Имя`null`. |
+| ArgumentException | Слой с указанным именем не существует; объект Options имеет неверный тип для этого набора данных. |
+| ArgumentException | Объект Options имеет неверный тип для этого набора данных. |
+| ArgumentNullException | Имя равно `null`. |
 | [GisException](../../gisexception/) | Ошибка чтения объекта из слоя. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Dataset](../)
-* пространство имен [Aspose.Gis](../../dataset/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

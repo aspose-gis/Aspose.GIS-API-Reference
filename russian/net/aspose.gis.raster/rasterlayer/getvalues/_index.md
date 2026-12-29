@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetValues
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer метод. Считывает значения в указанной ячейке.
+title: "RasterLayer.GetValues"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterLayer. Считывает значения в указанной ячейке"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.raster/rasterlayer/getvalues/
 ---
 ## RasterLayer.GetValues method
 
-Считывает значения в указанной ячейке.
+Читает значения в указанной ячейке.
 
 ```csharp
 public IRasterValues GetValues(int cellX, int cellY)
@@ -16,18 +16,18 @@ public IRasterValues GetValues(int cellX, int cellY)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| cellX | Int32 | Значение для столбца (координата x). Нумерация начинается с 0. |
-| cellY | Int32 | Значение строки (координата Y). Нумерация начинается с 0. |
+| cellX | Int32 | Значение столбца (x‑координата). Нумерация начинается с 0. |
+| cellY | Int32 | Значение строки (y‑координата). Нумерация начинается с 0. |
 
 ### Возвращаемое значение
 
-Растровые значения.
+Значения растра.
 
-### Смотрите также
+### См. также
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

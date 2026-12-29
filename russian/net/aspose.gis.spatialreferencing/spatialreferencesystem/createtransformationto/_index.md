@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateTransformationTo
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создает преобразование из этогоSpatialReferenceSystem другомуSpatialReferenceSystem .
+title: "SpatialReferenceSystem.CreateTransformationTo"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создаёт преобразование от этой SpatialReferenceSystem к другой SpatialReferenceSystem"
 type: docs
 weight: 180
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/
 ---
 ## SpatialReferenceSystem.CreateTransformationTo method
 
-Создает преобразование из этого`SpatialReferenceSystem` другому`SpatialReferenceSystem` .
+Создаёт преобразование из этой `SpatialReferenceSystem` в другую `SpatialReferenceSystem`.
 
 ```csharp
 public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialReferenceSystem targetSrs)
@@ -16,25 +16,25 @@ public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialRefere
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Другой`SpatialReferenceSystem`. |
+| targetSrs | SpatialReferenceSystem | Другая `SpatialReferenceSystem`. |
 
 ### Возвращаемое значение
 
-Трансформация из этого`SpatialReferenceSystem` другому`SpatialReferenceSystem`.
+Преобразование от этой `SpatialReferenceSystem` к другой `SpatialReferenceSystem`.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| NotSupportedException | Трансформация между этим`SpatialReferenceSystem` и аргумент не поддерживается. Это может произойти из-за того, что одна из проекций не поддерживается, или одна из систем[`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) или [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . |
-| [TransformationException](../../transformationexception/) | Не удалось создать преобразование из-за неверных параметров внутри`SpatialReferenceSystem` . |
+| NotSupportedException | Преобразование между этой `SpatialReferenceSystem` и аргументом не поддерживается. Это может произойти, если одна из проекций не поддерживается, или одна из систем является [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) или [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). |
+| [TransformationException](../../transformationexception/) | Не удалось создать преобразование из‑за неверных параметров внутри `SpatialReferenceSystem`. |
 
-### Смотрите также
+### См. также
 
 * method [TryCreateTransformationTo](../trycreatetransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

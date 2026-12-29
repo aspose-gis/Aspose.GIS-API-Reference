@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает количество внутренних колец.
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает количество внутренних колец"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 ---
 ## CurvePolygon.InteriorRingsCount property
 
-Получает количество внутренних колец.
+Возвращает количество внутренних колец.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Количество внутренних колец.
 
-### Смотрите также
+### См. также
 
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

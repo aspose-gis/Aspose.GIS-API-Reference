@@ -1,24 +1,24 @@
 ---
-title: Drivers.MapInfoInterchange
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для формата обмена MapInfo.
+title: "Drivers.MapInfoInterchange"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для формата обмена MapInfo"
 type: docs
-weight: 120
+weight: 160
 url: /ru/net/aspose.gis/drivers/mapinfointerchange/
 ---
 ## Drivers.MapInfoInterchange property
 
-Драйвер для формата обмена MapInfo.
+Драйвер для формата MapInfo Interchange.
 
 ```csharp
 public static MapInfoInterchangeDriver MapInfoInterchange { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapInfoInterchangeDriver](../../../aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

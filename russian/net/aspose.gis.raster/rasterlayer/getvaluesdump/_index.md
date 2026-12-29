@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetValuesDump
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer метод. Считывает значения в указанном блоке как одномерный массив.
+title: "RasterLayer.GetValuesDump"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterLayer. Считывает значения в указанном блоке как одномерный массив"
 type: docs
 weight: 180
 url: /ru/net/aspose.gis.raster/rasterlayer/getvaluesdump/
 ---
 ## RasterLayer.GetValuesDump method
 
-Считывает значения в указанном блоке как одномерный массив.
+Читает значения в указанном блоке как одномерный массив.
 
 ```csharp
 public IRasterValues[] GetValuesDump(RasterRect rect)
@@ -16,18 +16,18 @@ public IRasterValues[] GetValuesDump(RasterRect rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RasterRect | Блок ячеек растра, где считывается дамп. |
+| rect | RasterRect | Блок ячеек растра, из которого читается дамп. |
 
 ### Возвращаемое значение
 
-Свалка ценностей.
+Дамп значений.
 
-### Смотрите также
+### См. также
 
 * interface [IRasterValues](../../irastervalues/)
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

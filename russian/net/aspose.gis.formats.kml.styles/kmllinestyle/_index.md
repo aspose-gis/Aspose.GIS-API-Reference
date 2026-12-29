@@ -1,9 +1,9 @@
 ---
-title: Class KmlLineStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlLineStyle сорт. Указывает как имя kmlAbstractFeatureGroup отображается в географическом представлении.
+title: "Класс KmlLineStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlLineStyle. Указывает, как отображается имя kmlAbstractFeatureGroup в географическом представлении."
 type: docs
-weight: 540
+weight: 2180
 url: /ru/net/aspose.gis.formats.kml.styles/kmllinestyle/
 ---
 ## KmlLineStyle class
@@ -20,18 +20,18 @@ public class KmlLineStyle : KmlAbstractColorStyle
 | --- | --- |
 | [KmlLineStyle](kmllinestyle/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Определяет цвет графического элемента. Значение по умолчаниюWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Определяет цветовой режим графического элемента. Значение по умолчанию: обычное. |
-| [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | Ширина линии в пикселях. Значение по умолчанию — «1». |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Указывает цвет графического элемента. Значение по умолчанию White. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Указывает режим цвета графического элемента. Значение по умолчанию: normal. |
+| [Width](../../aspose.gis.formats.kml.styles/kmllinestyle/width/) { get; set; } | Ширина линии в пикселях. Значение по умолчанию — '1'. |
 
-### Смотрите также
+### См. также
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

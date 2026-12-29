@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.AsLocal
-second_title: Справочник по Aspose.GIS for .NET API
-description: LocalSpatialReferenceSystem свойство. Вернуть это.
+title: "LocalSpatialReferenceSystem.AsLocal"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LocalSpatialReferenceSystem. Возвращает this"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/
 public override LocalSpatialReferenceSystem AsLocal { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [LocalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

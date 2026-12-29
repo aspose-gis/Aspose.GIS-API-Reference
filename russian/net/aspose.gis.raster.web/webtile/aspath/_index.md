@@ -1,14 +1,14 @@
 ---
-title: WebTile.AsPath
-second_title: Справочник по Aspose.GIS for .NET API
-description: WebTile метод. Представляет содержимое плитки в виде URLадреса или пути к файлу.
+title: "WebTile.AsPath"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод WebTile. Представляет содержимое плитки в виде URL или пути к файлу"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.raster.web/webtile/aspath/
 ---
 ## WebTile.AsPath method
 
-Представляет содержимое плитки в виде URL-адреса или пути к файлу.
+Представляет содержимое плитки как URL или путь к файлу.
 
 ```csharp
 public abstract string AsPath()
@@ -18,10 +18,10 @@ public abstract string AsPath()
 
 URL или путь к файлу
 
-### Смотрите также
+### См. также
 
 * class [WebTile](../)
-* пространство имен [Aspose.Gis.Raster.Web](../../webtile/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.IsNull
-second_title: Справочник по Aspose.GIS for .NET API
-description: BursaWolfParameters свойство. Определить является ли этот экземплярNull .
+title: "BursaWolfParameters.IsNull"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "BursaWolfParameters свойство. Определить, является ли этот экземпляр Null"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/bursawolfparameters/isnull/
 ---
 ## BursaWolfParameters.IsNull property
 
-Определить, является ли этот экземпляр[`Null`](../null/) .
+Определить, является ли этот экземпляр [`Null`](../null/).
 
 ```csharp
 public bool IsNull { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BursaWolfParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

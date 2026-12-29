@@ -1,27 +1,27 @@
 ---
-title: IGeometry.HasZ
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry свойство. Получает значение указывающее имеет ли данный экземпляр координату Z.
+title: "IGeometry.HasZ"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IGeometry. Возвращает значение, указывающее, имеет ли этот экземпляр координату Z"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/igeometry/hasz/
 ---
 ## IGeometry.HasZ property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату Z.
+Получает значение, указывающее, имеет ли этот экземпляр координату Z.
 
 ```csharp
 public bool HasZ { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату Z; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату Z; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

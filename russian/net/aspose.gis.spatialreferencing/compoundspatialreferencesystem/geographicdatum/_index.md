@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.GeographicDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Возвращает географические данные этой SRS. Если обаHead иTail иметь географические данные  вернуть географические данные головы.
+title: "CompoundSpatialReferenceSystem.GeographicDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "CompoundSpatialReferenceSystem свойство. Возвращает географический датум этой SRS. Если у обоих Head и Tail есть географический датум, возвращает географический датум Head."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/geographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.GeographicDatum property
 
-Возвращает географические данные этой SRS. Если оба[`Head`](../head/) и[`Tail`](../tail/) иметь географические данные - вернуть географические данные головы.
+Возвращает географический датум этой SRS. Если у обоих [`Head`](../head/) и [`Tail`](../tail/) есть географический датум — возвращает географический датум Head.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

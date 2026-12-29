@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystem.HasGeographicDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystem свойство. Возвращаетtrue  так как географические СКИ всегда имеют нулевой меридиан.
+title: "GeographicSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeographicSpatialReferenceSystem свойство. Возвращает true, поскольку географическая SRS всегда имеет главный меридиан"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/hasgeographicdatum/
 ---
 ## GeographicSpatialReferenceSystem.HasGeographicDatum property
 
-Возвращает`true` , так как географические СКИ всегда имеют нулевой меридиан.
+Возвращает `true`, поскольку у географической СКП всегда есть основной меридиан.
 
 ```csharp
 public bool HasGeographicDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CompoundCurve.Reverse
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve метод. Отменяет этоCompoundCurve . То есть  обратный порядок кривых и каждой кривой внутри этой составной кривой.
+title: "CompoundCurve.Reverse"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundCurve. Обращает этот CompoundCurve. То есть меняет порядок кривых на обратный и каждую кривую внутри этого составного контура."
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/compoundcurve/reverse/
 ---
 ## CompoundCurve.Reverse method
 
-Отменяет это[`CompoundCurve`](../) . То есть - обратный порядок кривых и каждой кривой внутри этой составной кривой.
+Обращает этот [`CompoundCurve`](../). То есть — меняет порядок кривых и каждую кривую внутри этой составной кривой.
 
 ```csharp
 public override void Reverse()
 ```
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: LabelingRule.CreateElseRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: LabelingRule метод. Создает новое правило которое применяет метку к объекту всякий раз когда он не соответствует ни одному правилу фильтрации.
+title: "LabelingRule.CreateElseRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LabelingRule. Создает новое правило, которое применяет маркировку к объекту, когда он не соответствует ни одному правилу фильтра."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/labelingrule/createelserule/
 ---
 ## LabelingRule.CreateElseRule method
 
-Создает новое правило, которое применяет метку к объекту всякий раз, когда он не соответствует ни одному правилу фильтрации.
+Создаёт новое правило, которое применяет маркировку к объекту, когда он не соответствует ни одному правилу фильтра.
 
 ```csharp
 public static LabelingRule CreateElseRule(Labeling labeling)
@@ -22,11 +22,11 @@ public static LabelingRule CreateElseRule(Labeling labeling)
 
 Новый объект LabelingRule.
 
-### Смотрите также
+### См. также
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

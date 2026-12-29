@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry свойство. Получает количество координатных измерений для этогоGeometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Geometry. Возвращает количество координатных измерений для этой Geometry"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-Получает количество координатных измерений для этого[`Geometry`](../) .
+Возвращает количество координатных измерений для этой [`Geometry`](../).
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Количество координатных измерений.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

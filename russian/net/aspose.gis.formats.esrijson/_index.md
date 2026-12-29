@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.EsriJson
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.EsriJson namespace предоставляет классы для работы с форматом EsriJson.
+title: "Aspose.Gis.Formats.EsriJson"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.Formats.EsriJson предоставляет классы для работы с форматом EsriJson."
 type: docs
-weight: 40
+weight: 240
 url: /ru/net/aspose.gis.formats.esrijson/
 ---
-`Aspose.Gis.Formats.EsriJson` namespace предоставляет классы для работы с форматом EsriJson.
+`Aspose.Gis.Formats.EsriJson` пространство имён предоставляет классы для работы с форматом EsriJson.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [EsriJsonDriver](./esrijsondriver/) | Драйвер для формата EsriJson. |
-| [EsriJsonOptions](./esrijsonoptions/) | Параметры драйвера для формата EsriJson. |
+| [EsriJsonOptions](./esrijsonoptions/) | Опции драйвера, специфичные для формата EsriJson. |
 
 

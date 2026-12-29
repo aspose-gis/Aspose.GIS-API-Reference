@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.MTolerance
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbOptions свойство. Допуск привязки M.
+title: "FileGdbOptions.MTolerance"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FileGdbOptions. Допуск привязки M"
 type: docs
-weight: 50
+weight: 80
 url: /ru/net/aspose.gis.formats.filegdb/filegdboptions/mtolerance/
 ---
 ## FileGdbOptions.MTolerance property
 
-Допуск привязки M.
+Допуск привязки по M.
 
 ```csharp
 public double? MTolerance { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это параметр создания, и он не влияет на чтение. Этот параметр управляет допуском привязки, используемым для расширенных функций ArcGIS. Он не влияет на поведение Aspose.GIS, но может использоваться ArcGIS. Единица параметра единица пространственной системы отсчета. Если установлено значение`null` , используется значение по умолчанию. По умолчанию 0.001.
+Это параметр создания и он не влияет на чтение и редактирование. Этот параметр управляет допуском привязки, используемым в расширенных функциях ArcGIS. Он не влияет на поведение Aspose.GIS, но может использоваться ArcGIS. Единица измерения параметра — единица системы пространственных ссылок. Если установлено `null`, используется значение по умолчанию. По умолчанию — 0.001.
 
-### Смотрите также
+### См. также
 
 * class [FileGdbOptions](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.Name
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает имя атрибута.
+title: "FeatureAttribute.Name"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Получает имя атрибута"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis/featureattribute/name/
@@ -14,7 +14,7 @@ url: /ru/net/aspose.gis/featureattribute/name/
 public string Name { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Имя атрибута.
 
@@ -22,13 +22,13 @@ public string Name { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 | InvalidOperationException | Атрибут заблокирован. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

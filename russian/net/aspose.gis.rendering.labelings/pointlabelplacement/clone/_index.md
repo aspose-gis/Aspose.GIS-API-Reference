@@ -1,14 +1,14 @@
 ---
-title: PointLabelPlacement.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointLabelPlacement метод. Клонирует этот экземпляр.
+title: "PointLabelPlacement.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод PointLabelPlacement. Клонирует этот экземпляр."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.rendering.labelings/pointlabelplacement/clone/
 ---
 ## PointLabelPlacement.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override LabelPlacement Clone()
@@ -18,11 +18,11 @@ public override LabelPlacement Clone()
 
 Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [LabelPlacement](../../labelplacement/)
 * class [PointLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

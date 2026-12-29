@@ -1,14 +1,14 @@
 ---
-title: Polygon.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon метод. Клонирует этот экземпляр.
+title: "Polygon.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Polygon. Клонирует этот экземпляр"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.geometries/polygon/clone/
 ---
 ## Polygon.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Enum SpatialReferenceSystemMode
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferenceSystemMode перечисление. Задает режим записи пространственной системы отсчета SRS в базу данных  если это неизвестная SRS.
+title: "Перечисление SpatialReferenceSystemMode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.SpatialReferenceSystemMode enum. Указывает режим записи системы пространственных ссылок SRS в базе данных, если это неизвестная SRS"
 type: docs
-weight: 2020
+weight: 4470
 url: /ru/net/aspose.gis/spatialreferencesystemmode/
 ---
 ## SpatialReferenceSystemMode enumeration
 
-Задает режим записи пространственной системы отсчета (SRS) в базу данных , если это неизвестная SRS.
+Указывает режим записи Spatial Reference System (SRS) в базе данных, если она неизвестна.
 
 ```csharp
 public enum SpatialReferenceSystemMode
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| ThrowException | `0` | Генерируйте исключения, если это неизвестная служба SRS для базы данных. |
-| WriteInSystemTable | `1` | Запишите информацию SRS в системную таблицу, если это неизвестная SRS для базы данных. |
-| SetupToZero | `2` | Установите SRID геометрии на «ноль», если это неизвестная SRS для базы данных. |
+| ThrowException | `0` | Выбрасывать исключения, если это неизвестная SRS для базы данных. |
+| WriteInSystemTable | `1` | Записывать информацию SRS в системную таблицу, если это неизвестная SRS для базы данных. |
+| SetupToZero | `2` | Устанавливать SRID геометрии в 'zero', если это неизвестная SRS для базы данных. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

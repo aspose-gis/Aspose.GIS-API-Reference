@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.WriteUnsetAttribute
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions свойство. Нужно ли записывать неустановленные атрибуты добавляя нулевое значение
+title: "GeoJsonOptions.WriteUnsetAttribute"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeoJsonOptions. Определяет, записывать ли неустановленные атрибуты, добавляя значение null."
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/writeunsetattribute/
 ---
 ## GeoJsonOptions.WriteUnsetAttribute property
 
-Нужно ли записывать неустановленные атрибуты, добавляя «нулевое» значение
+Определяет, записывать ли неустановленные атрибуты, добавляя значение 'null'
 
 ```csharp
 public bool WriteUnsetAttribute { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

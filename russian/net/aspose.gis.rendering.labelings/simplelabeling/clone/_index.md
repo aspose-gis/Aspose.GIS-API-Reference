@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLabeling метод. Клонирует этот экземпляр.
+title: "SimpleLabeling.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SimpleLabeling. Создаёт клон этого экземпляра."
 type: docs
 weight: 150
 url: /ru/net/aspose.gis.rendering.labelings/simplelabeling/clone/
 ---
 ## SimpleLabeling.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public SimpleLabeling Clone()
@@ -18,10 +18,10 @@ public SimpleLabeling Clone()
 
 Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

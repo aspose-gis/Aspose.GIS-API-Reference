@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.GetAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. ПолучитьAxis который описывает размерность.
+title: "SpatialReferenceSystem.GetAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Получить ось, описывающую измерение"
 type: docs
 weight: 200
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/
 ---
 ## SpatialReferenceSystem.GetAxis method
 
-Получить[`Axis`](../../axis/) который описывает размерность.
+Получить [`Axis`](../../axis/) который описывает измерение.
 
 ```csharp
 public abstract Axis GetAxis(int dimension)
@@ -16,23 +16,23 @@ public abstract Axis GetAxis(int dimension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dimension | Int32 | Количество измерений. |
+| измерение | Int32 | Количество измерений. |
 
 ### Возвращаемое значение
 
-Ось, описывающая измерение.
+Axis, описывающая измерение.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* меньше 0 или больше или равно[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* меньше 0 или больше либо равно [`DimensionsCount`](../dimensionscount/) |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

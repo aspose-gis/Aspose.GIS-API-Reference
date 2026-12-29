@@ -1,7 +1,7 @@
 ---
-title: Dataset.CanCreateLayers
-second_title: Справочник по Aspose.GIS for .NET API
-description: Dataset свойство. Получает значение указывающее может ли этот набор данных создавать векторные слои.
+title: "Dataset.CanCreateLayers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Dataset. Возвращает значение, указывающее, может ли этот набор данных создавать векторные слои"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis/dataset/cancreatelayers/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis/dataset/cancreatelayers/
 public virtual bool CanCreateLayers { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот набор данных может создавать векторные слои; в противном случае,`false` .
+`true`, если этот набор данных может создавать векторные слои; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../)
-* пространство имен [Aspose.Gis](../../dataset/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

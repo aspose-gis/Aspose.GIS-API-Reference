@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromText
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Создает геометрию из ее общеизвестного текстового представления.
+title: "Geometry.FromText"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Создаёт геометрию из её представления WellKnown Text"
 type: docs
-weight: 470
+weight: 480
 url: /ru/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-Создает геометрию из ее общеизвестного текстового представления.
+Создает геометрию из её представления Well-Known Text.
 
 ```csharp
 public static IGeometry FromText(string wkt)
@@ -16,32 +16,32 @@ public static IGeometry FromText(string wkt)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| wkt | String | Общеизвестное текстовое представление геометрии. |
+| wkt | String | Представление Well-Known Text геометрии. |
 
 ### Возвращаемое значение
 
-Геометрия, представленная аргументом.
+Геометрия, представляемая аргументом.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент нулевой. |
+| ArgumentNullException | Аргумент равен null. |
 | NotSupportedException | Аргумент представляет геометрию неподдерживаемого типа. |
-| FormatException | Аргумент не является допустимым общеизвестным текстом. |
+| FormatException | Аргумент не является корректным Well-Known Text. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-Создает геометрию из ее общеизвестного текстового представления.
+Создает геометрию из её представления Well-Known Text.
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,27 +49,27 @@ public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialRefer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| wkt | String | Общеизвестное текстовое представление геометрии. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета, которая будет назначена геометрии. |
+| wkt | String | Представление Well-Known Text геометрии. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных ссылок, которая будет назначена геометрии. |
 
 ### Возвращаемое значение
 
-Геометрия, представленная аргументом.
+Геометрия, представляемая аргументом.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент нулевой. |
+| ArgumentNullException | Аргумент равен null. |
 | NotSupportedException | Аргумент представляет геометрию неподдерживаемого типа. |
-| FormatException | Аргумент не является допустимым общеизвестным текстом. |
+| FormatException | Аргумент не является корректным Well-Known Text. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

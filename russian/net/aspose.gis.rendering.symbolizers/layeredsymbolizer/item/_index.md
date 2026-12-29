@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Item
-second_title: Справочник по Aspose.GIS for .NET API
-description: LayeredSymbolizer свойство. Получает символизатор по указанному индексу.
+title: "LayeredSymbolizer.Item"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "LayeredSymbolizer свойство. Возвращает символизатор по указанному индексу"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/item/
@@ -16,17 +16,17 @@ public VectorSymbolizer this[int index] { get; }
 
 | Параметр | Описание |
 | --- | --- |
-| index | Отсчитываемый от нуля индекс символизатора, который необходимо получить. |
+| индекс | Нулевой индекс символизатора для получения. |
 
 ### Возвращаемое значение
 
 Символизатор по указанному индексу.
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

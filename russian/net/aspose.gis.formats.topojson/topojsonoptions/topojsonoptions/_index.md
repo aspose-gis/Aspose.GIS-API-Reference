@@ -1,7 +1,7 @@
 ---
-title: TopoJsonOptions.TopoJsonOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: TopoJsonOptions строитель. Создать новый экземпляр.
+title: "TopoJsonOptions.TopoJsonOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор TopoJsonOptions. Создает новый экземпляр."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.topojson/topojsonoptions/topojsonoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.topojson/topojsonoptions/topojsonoptions/
 public TopoJsonOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [TopoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SldImportOptions.SldImportOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: SldImportOptions строитель. Конструктор по умолчанию.
+title: "SldImportOptions.SldImportOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SldImportOptions конструктор. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
 public SldImportOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [SldImportOptions](../)
-* пространство имен [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: LineString.LineString
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString строитель. Инициализирует новый экземплярLineString класс.
+title: "LineString.LineString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор LineString. Инициализирует новый экземпляр класса LineString"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/linestring/linestring/
 ---
 ## LineString() {#constructor}
 
-Инициализирует новый экземпляр[`LineString`](../) класс.
+Инициализирует новый экземпляр класса [`LineString`](../).
 
 ```csharp
 public LineString()
 ```
 
-### Смотрите также
+### См. также
 
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Инициализирует новый экземпляр[`LineString`](../) класс.
+Инициализирует новый экземпляр класса [`LineString`](../).
 
 ```csharp
 public LineString(IEnumerable<IPoint> collection)
@@ -32,27 +32,27 @@ public LineString(IEnumerable<IPoint> collection)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Сбор очков. |
+| коллекция | IEnumerable`1 | Коллекция точек. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Любая точка пуста (ее[`IsEmpty`](../../igeometry/isempty/) является`true`). |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Любая точка пуста (ее [`IsEmpty`](../../igeometry/isempty/) равно `true`). |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(ILineString) {#constructor_1}
 
-Инициализирует новый экземпляр[`LineString`](../) класс.
+Инициализирует новый экземпляр класса [`LineString`](../).
 
 ```csharp
 public LineString(ILineString other)
@@ -60,19 +60,19 @@ public LineString(ILineString other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | ILineString | Другая строка для копирования данных. |
+| другой | ILineString | Другая линия, из которой копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

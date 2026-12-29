@@ -1,7 +1,7 @@
 ---
-title: MapLayer.Opacity
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapLayer свойство. Непрозрачность слоя.
+title: "MapLayer.Opacity"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MapLayer. Прозрачность слоя"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering/maplayer/opacity/
@@ -20,10 +20,10 @@ public double Opacity { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Аргумент меньше 0 или больше 1. |
 
-### Смотрите также
+### См. также
 
 * class [MapLayer](../)
-* пространство имен [Aspose.Gis.Rendering](../../maplayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

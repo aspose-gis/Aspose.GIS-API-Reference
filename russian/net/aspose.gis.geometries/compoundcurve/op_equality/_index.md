@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.op_Equality
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve метод. Реализует оператор .
+title: "CompoundCurve.op_Equality"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundCurve. Реализует оператор"
 type: docs
 weight: 200
 url: /ru/net/aspose.gis.geometries/compoundcurve/op_equality/
@@ -16,17 +16,17 @@ public static bool operator ==(CompoundCurve a, CompoundCurve b)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | CompoundCurve | Экземпляр А. |
-| b | CompoundCurve | Экземпляр Б. |
+| a | CompoundCurve | Экземпляр A. |
+| b | CompoundCurve | Экземпляр B. |
 
 ### Возвращаемое значение
 
 Результат оператора.
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CircularString.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: CircularString свойство. Получает тип геометрии.
+title: "CircularString.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CircularString. Возвращает тип геометрии"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/circularstring/geometrytype/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis.geometries/circularstring/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../geometrytype/)
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

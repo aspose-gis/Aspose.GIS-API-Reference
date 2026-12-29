@@ -1,14 +1,14 @@
 ---
-title: EsriJsonDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: EsriJsonDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "EsriJsonDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод EsriJsonDriver. Определяет, поддерживается ли указанная пространственная система координат драйвером"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.esrijson/esrijsondriver/supportsspatialreferencesystem/
 ---
 ## EsriJsonDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли драйвером указанная система пространственной привязки.
+Булево значение, указывающее, поддерживается ли указанная система пространственных координат драйвером.
 
-### Примечания
+## Примечания
 
-Для EsriJson единственная поддерживаемая система пространственной привязки — WGS84.
+Для EsriJson единственной поддерживаемой пространственной системой координат является WGS84.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [EsriJsonDriver](../)
-* пространство имен [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

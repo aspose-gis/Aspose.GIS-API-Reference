@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanOpenLayers
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileDriver свойство. Получает значение указывающее может ли этот драйвер открывать векторные слои.
+title: "FileDriver.CanOpenLayers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FileDriver. Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/filedriver/canopenlayers/
 ---
 ## FileDriver.CanOpenLayers property
 
-Получает значение, указывающее, может ли этот драйвер открывать векторные слои.
+Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои.
 
 ```csharp
 public abstract bool CanOpenLayers { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может открывать векторные слои; в противном случае,`false` .
+`true`, если этот драйвер может открывать векторные слои; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

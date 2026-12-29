@@ -1,7 +1,7 @@
 ---
-title: MultiSurface.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiSurface метод. Получает редактируемую копию этой геометрии.
+title: "MultiSurface.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MultiSurface. Получает редактируемую копию этой геометрии"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/multisurface/toeditable/
@@ -18,10 +18,10 @@ public MultiSurface ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [MultiSurface](../)
-* пространство имен [Aspose.Gis.Geometries](../../multisurface/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

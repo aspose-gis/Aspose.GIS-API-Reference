@@ -1,7 +1,7 @@
 ---
-title: XyzTilesDriver.OpenLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: XyzTilesDriver метод. Открывает набор плиток.
+title: "XyzTilesDriver.OpenLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод XyzTilesDriver. Открывает набор плиток"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.xyztile/xyztilesdriver/openlayer/
@@ -16,24 +16,24 @@ public XyzTiles OpenLayer(XyzConnection connection)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| connection | XyzConnection | Соединение для формата XyzTiles. |
+| соединение | XyzConnection | Подключение для формата XyzTiles. |
 
 ### Возвращаемое значение
 
-Экземпляр[`XyzTiles`](../../xyztiles/).
+Экземпляр [`XyzTiles`](../../xyztiles/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Соединение`null`. |
+| ArgumentNullException | Соединение равно `null`. |
 
-### Смотрите также
+### См. также
 
 * class [XyzTiles](../../xyztiles/)
 * class [XyzConnection](../../xyzconnection/)
 * class [XyzTilesDriver](../)
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

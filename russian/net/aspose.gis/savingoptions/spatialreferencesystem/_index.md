@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: SavingOptions свойство. Специфичные для драйвера параметры выходного слоя.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SavingOptions. Параметры, специфичные для драйвера, для выходного слоя"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/savingoptions/spatialreferencesystem/
 ---
 ## SavingOptions.SpatialReferenceSystem property
 
-Специфичные для драйвера параметры выходного слоя.
+Опции, специфичные для драйвера, для выходного слоя.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Если не указано`SpatialReferenceSystem` используется последовательность входных признаков.
+Если не указано, используется `SpatialReferenceSystem` последовательности входных объектов.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* пространство имен [Aspose.Gis](../../savingoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

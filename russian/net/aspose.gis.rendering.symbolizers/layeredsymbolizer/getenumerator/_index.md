@@ -1,14 +1,14 @@
 ---
-title: LayeredSymbolizer.GetEnumerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: LayeredSymbolizer метод. Возвращает перечислитель который выполняет итерацию по коллекции.
+title: "LayeredSymbolizer.GetEnumerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "LayeredSymbolizer метод. Возвращает перечислитель, который перебирает коллекцию"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/getenumerator/
 ---
 ## LayeredSymbolizer.GetEnumerator method
 
-Возвращает перечислитель, который выполняет итерацию по коллекции.
+Возвращает перечислитель, который проходит по элементам коллекции.
 
 ```csharp
 public IEnumerator<VectorSymbolizer> GetEnumerator()
@@ -16,13 +16,13 @@ public IEnumerator<VectorSymbolizer> GetEnumerator()
 
 ### Возвращаемое значение
 
-Перечислитель, который можно использовать для перебора коллекции.
+Перечислитель, который можно использовать для перебора элементов коллекции.
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

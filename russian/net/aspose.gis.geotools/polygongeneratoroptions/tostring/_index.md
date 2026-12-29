@@ -1,14 +1,14 @@
 ---
-title: PolygonGeneratorOptions.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: PolygonGeneratorOptions метод. Возвращает строку которая представляет текущий объект.
+title: "PolygonGeneratorOptions.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод PolygonGeneratorOptions. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
 ---
 ## PolygonGeneratorOptions.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [PolygonGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

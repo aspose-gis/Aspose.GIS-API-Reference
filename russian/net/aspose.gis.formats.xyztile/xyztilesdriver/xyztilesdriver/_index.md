@@ -1,7 +1,7 @@
 ---
-title: XyzTilesDriver.XyzTilesDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: XyzTilesDriver строитель. Конструктор по умолчанию.
+title: "XyzTilesDriver.XyzTilesDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор XyzTilesDriver. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.xyztile/xyztilesdriver/xyztilesdriver/
 public XyzTilesDriver()
 ```
 
-### Смотрите также
+### См. также
 
 * class [XyzTilesDriver](../)
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztilesdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

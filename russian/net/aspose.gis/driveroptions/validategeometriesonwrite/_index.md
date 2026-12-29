@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.ValidateGeometriesOnWrite
-second_title: Справочник по Aspose.GIS for .NET API
-description: DriverOptions свойство. Определяет следует ли проверять геометрию при добавлении в слой. Если установлено значениеtrue IsValid вызывается для геометрии each  когда она добавляется к слою и если проверка не пройдена IsValid являетсяfalse GisException брошен.
+title: "DriverOptions.ValidateGeometriesOnWrite"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство DriverOptions. Определяет, должны ли геометрии проверяться при добавлении их в слой. Если установлено true, вызывается IsValid для каждой геометрии при её добавлении в слой, и если проверка не проходит (IsValid равно false), выбрасывается GisException."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/driveroptions/validategeometriesonwrite/
 ---
 ## DriverOptions.ValidateGeometriesOnWrite property
 
-Определяет, следует ли проверять геометрию при добавлении в слой. Если установлено значение`true` ,[`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) вызывается для геометрии each , когда она добавляется к слою, и если проверка не пройдена ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) является`false` ),[`GisException`](../../gisexception/) брошен.
+Определяет, должны ли геометрии проверяться при добавлении их в слой. Если установлено `true`, вызывается [`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) для каждой геометрии при её добавлении в слой, и если проверка не проходит ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) равно `false`), выбрасывается [`GisException`](../../gisexception/).
 
 ```csharp
 public bool ValidateGeometriesOnWrite { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это вариант создания - не влияет на открытие.
+Это параметр создания — он не влияет на открытие.
 
-### Смотрите также
+### См. также
 
 * class [DriverOptions](../)
-* пространство имен [Aspose.Gis](../../driveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterExpressionContext.RasterExpressionContext
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterExpressionContext строитель. Создать экземплярRasterExpressionContext
+title: "RasterExpressionContext.RasterExpressionContext"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор RasterExpressionContext. Создайте экземпляр RasterExpressionContext"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.raster/rasterexpressioncontext/rasterexpressioncontext/
 ---
 ## RasterExpressionContext constructor
 
-Создать экземпляр[`RasterExpressionContext`](../)
+Создайте экземпляр [`RasterExpressionContext`](../)
 
 ```csharp
 public RasterExpressionContext(int cellX, int cellY)
@@ -16,13 +16,13 @@ public RasterExpressionContext(int cellX, int cellY)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| cellX | Int32 | Значение столбца (координата x). |
-| cellY | Int32 | Значение строки (координата Y). |
+| cellX | Int32 | Значение столбца (x‑координата). |
+| cellY | Int32 | Значение строки (y‑координата). |
 
-### Смотрите также
+### См. также
 
 * struct [RasterExpressionContext](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

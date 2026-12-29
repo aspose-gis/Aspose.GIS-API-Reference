@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereGreaterOrEqual
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Выбирает объекты со значением атрибута большим или равным указанному значению.
+title: "FeaturesSequence.WhereGreaterOrEqual"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Выбирает объекты, у которых значение атрибута больше или равно заданному значению"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/featuressequence/wheregreaterorequal/
 ---
 ## FeaturesSequence.WhereGreaterOrEqual&lt;T&gt; method
 
-Выбирает объекты со значением атрибута, большим или равным указанному значению.
+Выбирает объекты, у которых значение атрибута больше или равно указанному значению.
 
 ```csharp
 public virtual FeaturesSequence WhereGreaterOrEqual<T>(string attributeName, T value)
@@ -18,22 +18,22 @@ public virtual FeaturesSequence WhereGreaterOrEqual<T>(string attributeName, T v
 | --- | --- |
 | T | Тип значения для сравнения. |
 | attributeName | Атрибут для фильтрации. |
-| value | Значение для сравнения. |
+| значение | Значение для сравнения. |
 
 ### Возвращаемое значение
 
-Функции со значением атрибута, большим или равным указанному значению.
+Объекты с значением атрибута, большим или равным заданному значению.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | В этой последовательности признаков нет атрибута с таким именем. |
+| ArgumentException | Атрибут с таким именем не существует в этой последовательности объектов. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

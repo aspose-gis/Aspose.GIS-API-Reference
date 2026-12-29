@@ -1,14 +1,14 @@
 ---
-title: Point.Z
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point свойство. Получает или задает значение координаты z.
+title: "Point.Z"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Point свойство. Возвращает или задает значение для координаты z"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.geometries/point/z/
 ---
 ## Point.Z property
 
-Получает или задает значение координаты z.
+Получает или задает значение для координаты z.
 
 ```csharp
 public double Z { get; set; }
@@ -20,10 +20,10 @@ public double Z { get; set; }
 | --- | --- |
 | InvalidOperationException | Геометрия не имеет координаты Z. |
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

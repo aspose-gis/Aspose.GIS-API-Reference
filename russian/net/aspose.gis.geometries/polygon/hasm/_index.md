@@ -1,27 +1,27 @@
 ---
-title: Polygon.HasM
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon свойство. Получает значение указывающее имеет ли данный экземпляр координату M.
+title: "Polygon.HasM"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Polygon. Возвращает значение, указывающее, имеет ли данный экземпляр координату M"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/polygon/hasm/
 ---
 ## Polygon.HasM property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату M.
+Получает значение, указывающее, имеет ли этот экземпляр координату M.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату M; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату M; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

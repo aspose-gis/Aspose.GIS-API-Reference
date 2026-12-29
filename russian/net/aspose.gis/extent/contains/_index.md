@@ -1,14 +1,14 @@
 ---
-title: Extent.Contains
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Определяет содержит ли этот экстент координату определенную аргументами.
+title: "Extent.Contains"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Определяет, содержит ли этот экстент координату, определённую аргументами."
 type: docs
 weight: 120
 url: /ru/net/aspose.gis/extent/contains/
 ---
 ## Contains(double, double) {#contains_2}
 
-Определяет, содержит ли этот экстент координату, определенную аргументами.
+Определяет, содержит ли эта область координату, определённую аргументами.
 
 ```csharp
 public bool Contains(double x, double y)
@@ -21,23 +21,23 @@ public bool Contains(double x, double y)
 
 ### Возвращаемое значение
 
-Значение, указывающее, находится ли координата внутри ограничивающей рамки.
+Значение, указывающее, находится ли координата внутри ограничивающего прямоугольника.
 
-### Примечания
+## Примечания
 
-Координаты, расположенные на границах этого[`Extent`](../) are считается содержащимся в этом[`Extent`](../) .
+Координаты, расположенные на границах этого [`Extent`](../), считаются содержащимися в этом [`Extent`](../).
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(Extent) {#contains}
 
-Определяет, содержит ли этот экстент аргумент.
+Определяет, содержит ли эта область аргумент.
 
 ```csharp
 public bool Contains(Extent extent)
@@ -45,34 +45,34 @@ public bool Contains(Extent extent)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| extent | Extent | Другая степень. |
+| область | Область | Другой extent. |
 
 ### Возвращаемое значение
 
-Значение, указывающее, содержит ли этот экстент аргумент.
+Значение, указывающее, содержит ли эта область аргумент.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) в этой степени и аргумент оба не`null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) этого extent и аргумента оба не `null` и не равны друг другу. |
 
-### Примечания
+## Примечания
 
-Координаты, расположенные на границах этого[`Extent`](../) are считается содержащимся в этом[`Extent`](../) . По этой причине считается, что равные экстенты содержат друг друга.
+Координаты, расположенные на границах этого [`Extent`](../), считаются содержащимися в этом [`Extent`](../). По этой причине равные области считаются содержащими друг друга.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(IGeometry) {#contains_1}
 
-Определяет, содержит ли этот экстент аргумент.
+Определяет, содержит ли эта область аргумент.
 
 ```csharp
 public bool Contains(IGeometry geometry)
@@ -80,28 +80,28 @@ public bool Contains(IGeometry geometry)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Геометрия для проверки на сдерживание. |
+| геометрия | IGeometry | Геометрия для проверки включения. |
 
 ### Возвращаемое значение
 
-Значение, указывающее, содержит ли этот экстент аргумент.
+Значение, указывающее, содержит ли эта область аргумент.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) в этой степени и аргумент оба не`null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) этого extent и аргумента оба не `null` и не равны друг другу. |
 
-### Примечания
+## Примечания
 
-Координаты, расположенные на границах этого[`Extent`](../) are считается содержащимся в этом[`Extent`](../) .
+Координаты, расположенные на границах этого [`Extent`](../), считаются содержащимися в этом [`Extent`](../).
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

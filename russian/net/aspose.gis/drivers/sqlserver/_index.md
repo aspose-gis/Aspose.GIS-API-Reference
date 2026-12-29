@@ -1,9 +1,9 @@
 ---
-title: Drivers.SqlServer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для базы данных SQL Server.
+title: "Drivers.SqlServer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для базы данных SQL Server"
 type: docs
-weight: 170
+weight: 220
 url: /ru/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/sqlserver/
 public static SqlServerDriver SqlServer { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

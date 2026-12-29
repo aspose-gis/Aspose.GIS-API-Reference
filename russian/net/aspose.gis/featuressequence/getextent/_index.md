@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Получает пространственный экстент этого слоя.
+title: "FeaturesSequence.GetExtent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Возвращает пространственное покрытие этого слоя"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-Получает пространственный экстент этого слоя.
+Получает пространственное покрытие этого слоя.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,7 +16,7 @@ public virtual Extent GetExtent()
 
 ### Возвращаемое значение
 
-Пространственная протяженность этого слоя.
+Пространственное покрытие этого слоя.
 
 ### Исключения
 
@@ -24,11 +24,11 @@ public virtual Extent GetExtent()
 | --- | --- |
 | InvalidOperationException | выбрасывается, если слой открыт только для записи. |
 
-### Смотрите также
+### См. также
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

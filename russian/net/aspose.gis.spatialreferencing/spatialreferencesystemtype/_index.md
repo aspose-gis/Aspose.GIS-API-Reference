@@ -1,33 +1,33 @@
 ---
-title: Enum SpatialReferenceSystemType
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType перечисление. Представляет тип системы пространственной привязки.
+title: "Перечисление SpatialReferenceSystemType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType enum. Представляет тип пространственной системы координат"
 type: docs
-weight: 2270
+weight: 4720
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystemtype/
 ---
 ## SpatialReferenceSystemType enumeration
 
-Представляет тип системы пространственной привязки.
+Представляет тип пространственной системы координат.
 
 ```csharp
 public enum SpatialReferenceSystemType
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Unknown | `0` | Значение по умолчанию. Может быть возвращено из[`Type`](../spatialreferencesystem/type/) если это составная SRS с недопустимой комбинацией базовых SRS . Видеть[`IsCompound`](../spatialreferencesystem/iscompound/) . |
-| Geographic | `1` | Географическая SRS основана на угловой долготе и угловой широте. Географическая SRS может быть преобразована в[`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) через[`AsGeographic`](../spatialreferencesystem/asgeographic/) метод. |
-| Geocentric | `2` | Геоцентрическая SRS представляет собой трехмерную декартову SRS с началом в центре Земли. Геоцентрическая SRS может быть преобразована в[`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) через[`AsGeocentric`](../spatialreferencesystem/asgeocentric/) метод. |
-| Projected | `3` | Прогнозируемый SRS основан на линейном X и линейном Y. Это результат применения проекции наGeographic SRS. Прогнозируемая SRS может быть преобразована в[`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) через[`AsProjected`](../spatialreferencesystem/asprojected/) метод. |
-| Vertical | `4` | Вертикальная SRS описывает линейную координату высоты. Вертикальная SRS может быть преобразована в[`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) через[`AsVertical`](../spatialreferencesystem/asvertical/) метод. |
-| Local | `5` | Локальная SRS связывает координаты с одним объектом, другим с Землей. Локальная SRS может быть преобразована в[`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) через[`AsLocal`](../spatialreferencesystem/aslocal/) метод. |
+| Unknown | `0` | Значение по умолчанию. Может быть возвращено из [`Type`](../spatialreferencesystem/type/), если это составная СК с недопустимой комбинацией базовых СК. См. [`IsCompound`](../spatialreferencesystem/iscompound/). |
+| Geographic | `1` | Географическая СК основана на угловой долготе и угловой широте. Географическую СК можно преобразовать в [`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) с помощью метода [`AsGeographic`](../spatialreferencesystem/asgeographic/). |
+| Geocentric | `2` | Геоцентрическая СК — это трёхмерная декартова СК с началом в центре Земли. Геоцентрическую СК можно преобразовать в [`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) с помощью метода [`AsGeocentric`](../spatialreferencesystem/asgeocentric/). |
+| Projected | `3` | Проекционная СК основана на линейных X и Y. Это результат применения проекции к географической СК. Проекционную СК можно преобразовать в [`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) с помощью метода [`AsProjected`](../spatialreferencesystem/asprojected/). |
+| Vertical | `4` | Вертикальная СК описывает линейную координату высоты. Вертикальную СК можно преобразовать в [`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) с помощью метода [`AsVertical`](../spatialreferencesystem/asvertical/). |
+| Local | `5` | Локальная СК связывает координаты с некоторым объектом, отличным от Земли. Локальную СК можно преобразовать в [`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) с помощью метода [`AsLocal`](../spatialreferencesystem/aslocal/). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

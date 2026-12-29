@@ -1,14 +1,14 @@
 ---
-title: Class GeometryGenerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.GeometryGenerator сорт. Украсьте символизатор чтобы изменить геометрию объекта перед рендерингом.
+title: "Класс GeometryGenerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.GeometryGenerator. Декорировать символизатор для изменения геометрии объектов перед отрисовкой"
 type: docs
-weight: 1810
+weight: 4260
 url: /ru/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-Украсьте символизатор, чтобы изменить геометрию объекта перед рендерингом.
+Украсьте symbolizer, чтобы изменить геометрию объекта перед визуализацией.
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
@@ -20,17 +20,17 @@ public class GeometryGenerator : VectorSymbolizer
 | --- | --- |
 | [GeometryGenerator](geometrygenerator/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Позволяет заменить геометрию объекта на геометрию, модифицированную для символизатора. Значение по умолчанию:`null` (использовать геометрию объекта как есть). |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Указывает символизатор для применения к измененной геометрии. Значение по умолчанию:`NullVectorSymbolizer` . |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Предоставляет способ заменить геометрию объекта на изменённую для символизатора. По умолчанию `null` (использовать геометрию объекта как есть). |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Указывает символизатор, применяемый к изменённой геометрии. По умолчанию `NullVectorSymbolizer`. |
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

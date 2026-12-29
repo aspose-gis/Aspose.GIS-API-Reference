@@ -1,7 +1,7 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoTiffOptions строитель. Создать новый экземпляр.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeoTiffOptions конструктор. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
 public GeoTiffOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoTiffOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

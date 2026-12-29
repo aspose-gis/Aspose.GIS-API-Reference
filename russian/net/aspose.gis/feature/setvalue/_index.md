@@ -1,7 +1,7 @@
 ---
-title: Feature.SetValue
-second_title: Справочник по Aspose.GIS for .NET API
-description: Feature метод. Устанавливает новое значение атрибута.
+title: "Feature.SetValue"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Feature. Устанавливает новое значение атрибута."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis/feature/setvalue/
@@ -18,27 +18,27 @@ public void SetValue<T>(string attributeName, T value)
 | --- | --- |
 | T | Тип значения. |
 | attributeName | Имя атрибута. |
-| value | Значение атрибута. |
+| значение | Значение атрибута. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 | ArgumentException | Атрибут с таким именем не существует в этом слое. |
 | InvalidOperationException | Атрибут не заблокирован. |
-| InvalidCastException | Тип значения не реализуетсяIConvertible. |
-| FormatException | Не удалось выполнить преобразование, поскольку значение имеет неверный формат. |
-| OverflowException | Преобразование не выполнено из-за переполнения. |
+| InvalidCastException | Тип значения не реализует IConvertible. |
+| FormatException | Преобразование не удалось, потому что значение имеет неверный формат. |
+| OverflowException | Преобразование не удалось из‑за переполнения. |
 
-### Примечания
+## Примечания
 
-Этот метод автоматически преобразует значение в тип атрибута.
+Этот метод автоматически преобразует значение к типу атрибута.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../)
-* пространство имен [Aspose.Gis](../../feature/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

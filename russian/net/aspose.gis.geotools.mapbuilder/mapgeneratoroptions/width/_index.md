@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Width
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapGeneratorOptions свойство. Ширина карты количество столбцов.
+title: "MapGeneratorOptions.Width"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MapGeneratorOptions. Ширина карты (количество столбцов)"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
 public int Width { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

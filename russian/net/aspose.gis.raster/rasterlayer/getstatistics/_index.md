@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetStatistics
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer метод. Вычислить сводную статистику состоящую из количества суммы среднего минимума максимума.
+title: "RasterLayer.GetStatistics"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterLayer. Вычисляет сводную статистику, включающую количество, сумму, среднее, минимум, максимум."
 type: docs
 weight: 160
 url: /ru/net/aspose.gis.raster/rasterlayer/getstatistics/
 ---
 ## RasterLayer.GetStatistics method
 
-Вычислить сводную статистику, состоящую из количества, суммы, среднего, минимума, максимума.
+Вычисляет сводную статистику, включающую количество, сумму, среднее, минимум, максимум.
 
 ```csharp
 public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue = true)
@@ -16,18 +16,18 @@ public RasterStatistics GetStatistics(int bandIndex = 0, bool excludeNodataValue
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| bandIndex | Int32 | Индекс группы. Нумерация начинается с 0. |
-| excludeNodataValue | Boolean | Позволяет исключить значения 'nodata'. Если для excludeNodataValue задано значение false, учитываются все пиксели. |
+| bandIndex | Int32 | Индекс полосы. Нумерация начинается с 0. |
+| excludeNodataValue | Булево | Позволяет исключать значения 'nodata'. Если 'excludeNodataValue' установлено в false, то учитываются все пиксели. |
 
 ### Возвращаемое значение
 
 Сводная статистика.
 
-### Смотрите также
+### См. также
 
 * class [RasterStatistics](../../rasterstatistics/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.GetEnumerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedSymbolizer метод. Возвращает перечислитель который перебирает правила.
+title: "RuleBasedSymbolizer.GetEnumerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RuleBasedSymbolizer. Возвращает перечислитель, который перебирает правила"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/getenumerator/
@@ -18,11 +18,11 @@ public IEnumerator<Rule> GetEnumerator()
 
 Перечислитель, который можно использовать для перебора правил.
 
-### Смотрите также
+### См. также
 
 * class [Rule](../../rule/)
 * class [RuleBasedSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.DateAsString
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions свойство. Отображать ли дату/время/датувремя JSon в виде строки.
+title: "GeoJsonOptions.DateAsString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeoJsonOptions. Определяет, следует ли представлять дату/время/датавремя JSon как строку"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/dateasstring/
 ---
 ## GeoJsonOptions.DateAsString property
 
-Отображать ли дату/время/дату-время JSon в виде строки.
+Определяет, раскрывать ли даты/время/дата‑время JSon как строку.
 
 ```csharp
 public bool DateAsString { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: BursaWolfParameters.Rz
-second_title: Справочник по Aspose.GIS for .NET API
-description: BursaWolfParameters свойство. Rz в секундах.
+title: "BursaWolfParameters.Rz"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "BursaWolfParameters свойство. Rz в секундах"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/bursawolfparameters/rz/
@@ -14,10 +14,10 @@ Rz в секундах.
 public double Rz { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BursaWolfParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

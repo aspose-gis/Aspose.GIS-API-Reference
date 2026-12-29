@@ -1,9 +1,9 @@
 ---
-title: Drivers.TopoJson
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для формата TopoJSON.
+title: "Drivers.TopoJson"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для формата TopoJSON"
 type: docs
-weight: 180
+weight: 240
 url: /ru/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/topojson/
 public static TopoJsonDriver TopoJson { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

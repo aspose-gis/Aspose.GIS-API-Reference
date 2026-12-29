@@ -1,23 +1,23 @@
 ---
-title: IPoint.X
-second_title: Справочник по Aspose.GIS for .NET API
-description: IPoint свойство. Получает координату x.
+title: "IPoint.X"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IPoint. Возвращает координату x."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/ipoint/x/
 ---
 ## IPoint.X property
 
-Получает координату x.
+Получает x‑координату.
 
 ```csharp
 public double X { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../)
-* пространство имен [Aspose.Gis.Geometries](../../ipoint/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

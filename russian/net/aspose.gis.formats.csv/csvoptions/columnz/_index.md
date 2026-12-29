@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnZ
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvOptions свойство. Получает или задает имя столбца содержащего значение координаты Z. Значение по умолчаниюnull .
+title: "CsvOptions.ColumnZ"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CsvOptions. Получает или задает имя столбца, содержащего значение координаты Z. По умолчанию null."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.csv/csvoptions/columnz/
 ---
 ## CsvOptions.ColumnZ property
 
-Получает или задает имя столбца, содержащего значение координаты Z. Значение по умолчанию:`null` .
+Получает или задает имя столбца, содержащего значение координаты Z. По умолчанию `null`.
 
 ```csharp
 public string ColumnZ { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Если значение столбца`null` или`empty string` он будет исключен из геометрии.
+Если значение столбца `null` или `empty string`, оно будет исключено из геометрии.
 
-### Смотрите также
+### См. также
 
 * class [CsvOptions](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MultiSurface.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiSurface метод. Клонирует этот экземпляр.
+title: "MultiSurface.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MultiSurface. Клонирует этот экземпляр"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/multisurface/clone/
 ---
 ## MultiSurface.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * class [MultiSurface](../)
-* пространство имен [Aspose.Gis.Geometries](../../multisurface/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

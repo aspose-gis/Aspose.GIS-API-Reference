@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает тип геометрии.
+title: "CurvePolygon.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает тип геометрии"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/curvepolygon/geometrytype/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis.geometries/curvepolygon/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../geometrytype/)
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

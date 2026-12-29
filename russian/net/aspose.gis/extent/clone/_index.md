@@ -1,14 +1,14 @@
 ---
-title: Extent.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Клонирует этот экземпляр.
+title: "Extent.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Клонирует этот экземпляр."
 type: docs
 weight: 110
 url: /ru/net/aspose.gis/extent/clone/
 ---
 ## Extent.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public Extent Clone()
@@ -16,12 +16,12 @@ public Extent Clone()
 
 ### Возвращаемое значение
 
-Клон данного экземпляра.
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

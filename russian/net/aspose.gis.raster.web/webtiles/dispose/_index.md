@@ -1,23 +1,23 @@
 ---
-title: WebTiles.Dispose
-second_title: Справочник по Aspose.GIS for .NET API
-description: WebTiles метод. Выполняет определяемые приложением задачи связанные с освобождением высвобождением или сбросом неуправляемых ресурсов.
+title: "WebTiles.Dispose"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод WebTiles. Выполняет задачи, определяемые приложением, связанные со освобождением, высвобождением или сбросом неуправляемых ресурсов"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.raster.web/webtiles/dispose/
 ---
 ## WebTiles.Dispose method
 
-Выполняет определяемые приложением задачи, связанные с освобождением, высвобождением или сбросом неуправляемых ресурсов.
+Выполняет задачи, определённые приложением, связанные со освобождением, выпуском или сбросом неуправляемых ресурсов.
 
 ```csharp
 public abstract void Dispose()
 ```
 
-### Смотрите также
+### См. также
 
 * class [WebTiles](../)
-* пространство имен [Aspose.Gis.Raster.Web](../../webtiles/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtiles/)
+* assembly [Aspose.GIS](../../../)
 
 

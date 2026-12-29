@@ -1,9 +1,9 @@
 ---
-title: Dataset.GetLayerName
-second_title: Справочник по Aspose.GIS for .NET API
-description: Dataset метод. Получает имя слоя по указанному индексу.
+title: "Dataset.GetLayerName"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Dataset. Возвращает имя слоя по указанному индексу"
 type: docs
-weight: 100
+weight: 110
 url: /ru/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
@@ -16,7 +16,7 @@ public abstract string GetLayerName(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс слоя. |
+| индекс | Int32 | Индекс слоя. |
 
 ### Возвращаемое значение
 
@@ -26,12 +26,12 @@ public abstract string GetLayerName(int index)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../)
-* пространство имен [Aspose.Gis](../../dataset/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

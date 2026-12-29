@@ -1,14 +1,14 @@
 ---
-title: Class KmlBalloonStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle сорт. Указывает как отображается всплывающая подсказка с описанием.
+title: "Класс KmlBalloonStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlBalloonStyle. Указывает, как рисуется баллон описания"
 type: docs
-weight: 430
+weight: 2070
 url: /ru/net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ---
 ## KmlBalloonStyle class
 
-Указывает, как отображается всплывающая подсказка с описанием.
+Указывает, как рисуется баллон описания.
 
 ```csharp
 public class KmlBalloonStyle
@@ -20,18 +20,18 @@ public class KmlBalloonStyle
 | --- | --- |
 | [KmlBalloonStyle](kmlballoonstyle/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Определяет цвет фона графического элемента. Значение по умолчаниюWhite . |
-| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Определяет, отображается ли всплывающая подсказка или скрывается. Значение по умолчаниюShow |
-| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Задает текст, отображаемый во всплывающей подсказке. Значение по умолчанию`null` . |
-| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Определяет цвет переднего плана текста. Значение по умолчаниюBlack . |
+| [BackgroundColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/backgroundcolor/) { get; set; } | Указывает цвет фона графического элемента. Значение по умолчанию — Белый. |
+| [DisplayMode](../../aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/) { get; set; } | Управляет тем, отображается ли баллон или скрыт. Значение по умолчанию — Show |
+| [Text](../../aspose.gis.formats.kml.styles/kmlballoonstyle/text/) { get; set; } | Указывает текст, отображаемый в баллоне. Значение по умолчанию — `null`. |
+| [TextColor](../../aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/) { get; set; } | Указывает цвет переднего плана текста. Значение по умолчанию — Черный. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

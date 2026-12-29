@@ -1,14 +1,14 @@
 ---
-title: MapInfoTabDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapInfoTabDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "MapInfoTabDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MapInfoTabDriver. Определяет, поддерживается ли указанная система пространственных ссылок драйвером"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/supportsspatialreferencesystem/
 ---
 ## MapInfoTabDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,17 +16,17 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли драйвером указанная система пространственной привязки.
+Булево значение, указывающее, поддерживается ли указанная система пространственных координат драйвером.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoTabDriver](../)
-* пространство имен [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

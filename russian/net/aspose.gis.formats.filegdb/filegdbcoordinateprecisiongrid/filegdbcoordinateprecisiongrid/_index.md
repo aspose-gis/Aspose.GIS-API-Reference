@@ -1,7 +1,7 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbCoordinatePrecisionGrid строитель. Конструктор по умолчанию.
+title: "FileGdbCoordinatePrecisionGrid.FileGdbCoordinatePrecisionGrid"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "FileGdbCoordinatePrecisionGrid конструктор. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbcoordinateprecisiongrid/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/filegdbco
 public FileGdbCoordinatePrecisionGrid()
 ```
 
-### Смотрите также
+### См. также
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

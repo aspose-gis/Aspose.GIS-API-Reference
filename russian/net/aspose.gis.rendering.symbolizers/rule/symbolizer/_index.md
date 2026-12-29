@@ -1,24 +1,24 @@
 ---
-title: Rule.Symbolizer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Rule свойство. Символизатор для применения к функции.
+title: "Rule.Symbolizer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Rule свойство. Символизатор, применяемый к объекту"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.symbolizers/rule/symbolizer/
 ---
 ## Rule.Symbolizer property
 
-Символизатор для применения к функции.
+Символизатор, применяемый к объекту.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

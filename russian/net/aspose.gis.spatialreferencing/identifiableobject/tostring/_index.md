@@ -1,14 +1,14 @@
 ---
-title: IdentifiableObject.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: IdentifiableObject метод. Возвращает строку которая представляет текущий объект.
+title: "IdentifiableObject.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IdentifiableObject. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.spatialreferencing/identifiableobject/tostring/
 ---
 ## IdentifiableObject.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [IdentifiableObject](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

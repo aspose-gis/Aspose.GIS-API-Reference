@@ -1,14 +1,14 @@
 ---
-title: Feature.IsValueSet
-second_title: Справочник по Aspose.GIS for .NET API
-description: Feature метод. Проверяет установлено ли значение атрибута в этой функции.
+title: "Feature.IsValueSet"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Feature. Проверяет, установлено ли значение атрибута в этом объекте."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/feature/isvalueset/
 ---
 ## Feature.IsValueSet method
 
-Проверяет, установлено ли значение атрибута в этой функции.
+Проверяет, установлено ли значение атрибута в этом объекте.
 
 ```csharp
 public bool IsValueSet(string attributeName)
@@ -20,7 +20,7 @@ public bool IsValueSet(string attributeName)
 
 ### Возвращаемое значение
 
-`true`если установлено значение для указанного атрибута; в противном случае,`false` .
+`true` если значение указанного атрибута установлено; иначе `false`.
 
 ### Исключения
 
@@ -28,12 +28,12 @@ public bool IsValueSet(string attributeName)
 | --- | --- |
 | InvalidOperationException | Атрибут не заблокирован. |
 | ArgumentException | Атрибут с таким именем не существует в этом слое. |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../)
-* пространство имен [Aspose.Gis](../../feature/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

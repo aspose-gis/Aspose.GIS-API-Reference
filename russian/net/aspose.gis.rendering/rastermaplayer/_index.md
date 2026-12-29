@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.RasterMapLayer сорт. Слой внутриMap который представляет данные растрового слоя.
+title: "Класс RasterMapLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.RasterMapLayer. Слой внутри Map, представляющий растровые данные слоя"
 type: docs
-weight: 1750
+weight: 4200
 url: /ru/net/aspose.gis.rendering/rastermaplayer/
 ---
 ## RasterMapLayer class
 
-Слой внутри[`Map`](../map/) который представляет данные растрового слоя.
+Слой внутри [`Map`](../map/), представляющий растровые данные слоя.
 
 ```csharp
 public class RasterMapLayer : MapLayer
@@ -18,26 +18,26 @@ public class RasterMapLayer : MapLayer
 
 | Имя | Описание |
 | --- | --- |
-| [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | Создает новый экземпляр. |
+| [RasterMapLayer](rastermaplayer/)(RasterLayer, RasterColorizer, bool) | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Colorizer для рендеринга ячеек растра. |
+| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Колоризатор, используемый для отрисовки ячеек растра. |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Непрозрачность слоя. |
-| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Задает параметры деформации слоя на карте. |
+| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Указывает параметры искажения слоя на карте. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Распоряжается ресурсами. |
+| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Освобождает ресурсы. |
 
-### Смотрите также
+### См. также
 
 * class [MapLayer](../maplayer/)
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class XyzConnection
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.XyzTile.XyzConnection сорт. Соединение для формата XyzTiles.
+title: "Класс XyzConnection"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.XyzTile.XyzConnection. Соединение для формата XyzTiles"
 type: docs
-weight: 730
+weight: 2400
 url: /ru/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
 
-Соединение для формата XyzTiles.
+Подключение для формата XyzTiles.
 
 ```csharp
 public class XyzConnection
@@ -18,17 +18,17 @@ public class XyzConnection
 
 | Имя | Описание |
 | --- | --- |
-| [XyzConnection](xyzconnection/)(string) | Создать новый экземпляр`XyzConnection` . |
+| [XyzConnection](xyzconnection/)(string) | Создайте новый экземпляр `XyzConnection`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | Шаблон URL-адреса. |
+| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | Шаблон URL. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Extent.XMin
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. Минимальное значение координаты X.
+title: "Extent.XMin"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. Минимальное значение координаты X"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis/extent/xmin/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/extent/xmin/
 public double XMin { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

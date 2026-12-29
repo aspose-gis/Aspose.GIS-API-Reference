@@ -1,7 +1,7 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystemParameters метод. Получает параметр проекции с указанным именем.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод ProjectedSpatialReferenceSystemParameters. Получает параметр проекции с указанным именем"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
@@ -26,13 +26,13 @@ public double GetProjectionParameter(string parameterName)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя параметра пустое. |
-| InvalidOperationException | Параметр с таким названием не задан. |
+| ArgumentNullException | Имя параметра равно null. |
+| InvalidOperationException | Параметр с таким именем не установлен. |
 
-### Смотрите также
+### См. также
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

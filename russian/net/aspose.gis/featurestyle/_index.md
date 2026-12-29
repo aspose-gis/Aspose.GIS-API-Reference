@@ -1,29 +1,29 @@
 ---
-title: Class FeatureStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.FeatureStyle сорт. Абстрактный корневой класс иерархии стилей пространственных объектов.
+title: "Класс FeatureStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.FeatureStyle класс. Абстрактный корневой класс иерархии стилей объектов"
 type: docs
-weight: 160
+weight: 1650
 url: /ru/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-Абстрактный корневой класс иерархии стилей пространственных объектов.
+Абстрактный корневой класс иерархии стилей объектов.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | static [Null](../../aspose.gis/featurestyle/null/) { get; } | Получает экземпляр нулевого стиля. |
 
-### Смотрите также
+### См. также
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

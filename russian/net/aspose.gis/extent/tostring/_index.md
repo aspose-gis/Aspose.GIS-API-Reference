@@ -1,14 +1,14 @@
 ---
-title: Extent.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Возвращает строку которая представляет текущий объект.
+title: "Extent.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Возвращает строку, представляющую текущий объект."
 type: docs
 weight: 220
 url: /ru/net/aspose.gis/extent/tostring/
 ---
 ## Extent.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

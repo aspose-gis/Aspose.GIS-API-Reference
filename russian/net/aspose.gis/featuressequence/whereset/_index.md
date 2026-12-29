@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSet
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Выбирает объекты с установленным атрибутом.
+title: "FeaturesSequence.WhereSet"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Выбирает объекты, у которых атрибут установлен"
 type: docs
-weight: 140
+weight: 150
 url: /ru/net/aspose.gis/featuressequence/whereset/
 ---
 ## FeaturesSequence.WhereSet method
 
-Выбирает объекты с установленным атрибутом.
+Выбирает объекты, у которых атрибут установлен.
 
 ```csharp
 public virtual FeaturesSequence WhereSet(string attributeName)
@@ -26,12 +26,12 @@ public virtual FeaturesSequence WhereSet(string attributeName)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | В этой последовательности признаков нет атрибута с таким именем. |
+| ArgumentException | Атрибут с таким именем не существует в этой последовательности объектов. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

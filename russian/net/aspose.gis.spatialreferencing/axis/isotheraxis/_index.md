@@ -1,23 +1,23 @@
 ---
-title: Axis.IsOtherAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Axis свойство. Определяет является ли это направление оси другим.
+title: "Axis.IsOtherAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Axis свойство. Определяет, является ли направление этой оси Другим"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/axis/isotheraxis/
 ---
 ## Axis.IsOtherAxis property
 
-Определяет, является ли это направление оси другим.
+Определяет, направлена ли эта ось в другую сторону.
 
 ```csharp
 public bool IsOtherAxis { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Axis](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../axis/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

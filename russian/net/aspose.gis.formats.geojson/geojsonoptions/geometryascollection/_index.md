@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.GeometryAsCollection
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions свойство. управлять трансляцией геометрий да  обертывать геометрии с помощью GeometryCollection type
+title: "GeoJsonOptions.GeometryAsCollection"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeoJsonOptions. контролирует перевод геометрий, да, оборачивает геометрии типом GeometryCollection"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/geometryascollection/
 ---
 ## GeoJsonOptions.GeometryAsCollection property
 
-управлять трансляцией геометрий: да - обертывать геометрии с помощью GeometryCollection type
+управление переводом геометрий: yes - wrap geometries with GeometryCollection type
 
 ```csharp
 public bool GeometryAsCollection { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

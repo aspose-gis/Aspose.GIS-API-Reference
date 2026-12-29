@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystem.Wgs72
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Система пространственной привязки WGS 72 EPSG4322.
+title: "SpatialReferenceSystem.Wgs72"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. WGS 72 EPSG4322 система пространственных ссылок"
 type: docs
 weight: 320
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/wgs72/
 ---
 ## SpatialReferenceSystem.Wgs72 property
 
-Система пространственной привязки WGS 72 (EPSG:4322).
+WGS 72 (EPSG:4322) пространственная система координат.
 
 ```csharp
 public static GeographicSpatialReferenceSystem Wgs72 { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

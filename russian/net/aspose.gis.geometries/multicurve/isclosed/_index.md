@@ -1,7 +1,7 @@
 ---
-title: MultiCurve.IsClosed
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiCurve свойство. Определяет замкнута ли эта кривая.
+title: "MultiCurve.IsClosed"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MultiCurve. Определяет, замкнута ли эта кривая"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/multicurve/isclosed/
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.geometries/multicurve/isclosed/
 public virtual bool IsClosed { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр закрыт; в противном случае,`false` .
+`true`, если данный экземпляр замкнут; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [MultiCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../multicurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

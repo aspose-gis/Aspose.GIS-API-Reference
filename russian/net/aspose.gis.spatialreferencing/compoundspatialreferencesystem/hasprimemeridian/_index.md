@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasPrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Составной SRS имеет нулевой меридиан если какойлибо из базовых SRS имеет нулевой меридиан.
+title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "CompoundSpatialReferenceSystem свойство. Составная SRS имеет главный меридиан, если любой из базовых SRS имеет главный меридиан."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
 ---
 ## CompoundSpatialReferenceSystem.HasPrimeMeridian property
 
-Составной SRS имеет нулевой меридиан, если какой-либо из базовых SRS имеет нулевой меридиан.
+Составная СК имеет главный меридиан, если любой из базовых СК имеет главный меридиан.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

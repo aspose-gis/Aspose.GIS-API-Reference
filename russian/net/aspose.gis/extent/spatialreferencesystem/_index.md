@@ -1,24 +1,24 @@
 ---
-title: Extent.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. SpatialReferenceSystem связанный с этим экстентом. Может бытьnull еслиSpatialReferenceSystem неизвестно. ИспользоватьGetTransformed для преобразования экстента между разностными системами пространственной привязки.
+title: "Extent.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. SpatialReferenceSystem, связанная с этим extent. Может быть null, если SpatialReferenceSystem неизвестна. Используйте GetTransformed для преобразования extent между различными системами пространственных ссылок"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis/extent/spatialreferencesystem/
 ---
 ## Extent.SpatialReferenceSystem property
 
-[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) связанный с этим экстентом. Может быть`null` если`SpatialReferenceSystem` неизвестно. Использовать[`GetTransformed`](../gettransformed/) для преобразования экстента между разностными системами пространственной привязки.
+[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associated with this extent. Can be `null` if `SpatialReferenceSystem` is unknown. Use [`GetTransformed`](../gettransformed/) in order to transform extent between difference spatial reference systems.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

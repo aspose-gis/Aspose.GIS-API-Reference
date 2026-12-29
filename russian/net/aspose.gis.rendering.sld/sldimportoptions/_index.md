@@ -1,14 +1,14 @@
 ---
-title: Class SldImportOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Sld.SldImportOptions сорт. Параметры для импорта файла дескриптора стилизованного слоя Sld.
+title: "Класс SldImportOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Sld.SldImportOptions. Параметры импорта файла Styled Layer Descriptor (Sld)."
 type: docs
-weight: 1790
+weight: 4240
 url: /ru/net/aspose.gis.rendering.sld/sldimportoptions/
 ---
 ## SldImportOptions class
 
-Параметры для импорта файла дескриптора стилизованного слоя (Sld).
+Параметры импорта файла Styled Layer Descriptor (Sld).
 
 ```csharp
 public class SldImportOptions
@@ -20,15 +20,15 @@ public class SldImportOptions
 | --- | --- |
 | [SldImportOptions](sldimportoptions/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Определяет, разрешено ли Aspose.GIS загружать источники из Интернета. Если установлено значение`false` схемы с абсолютными URI, которые не начинаются с 'file://', не будут загружены. Значение по умолчанию:`false` . |
+| [LoadInternetResources](../../aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/) { get; set; } | Определяет, разрешено ли Aspose.GIS загружать источники из Интернета. Если установлено `false`, схемы с абсолютными URI, которые не начинаются с 'file://', не будут загружаться. По умолчанию `false`. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../aspose.gis.rendering.sld/)
+* assembly [Aspose.GIS](../../)
 
 

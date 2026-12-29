@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions метод. Возвращает строку которая представляет текущий объект.
+title: "StarGeneratorOptions.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод StarGeneratorOptions. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/tostring/
 ---
 ## StarGeneratorOptions.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

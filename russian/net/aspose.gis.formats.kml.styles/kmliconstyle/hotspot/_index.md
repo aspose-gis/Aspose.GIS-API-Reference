@@ -1,24 +1,24 @@
 ---
-title: KmlIconStyle.HotSpot
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlIconStyle свойство. Указывает положение контрольной точки на значке привязанном к точке указанной в метке. Значение по умолчаниюnull означает что HotSpot пропущен.
+title: "KmlIconStyle.HotSpot"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlIconStyle. Указывает позицию опорной точки на значке, которая привязана к точке, указанной в Placemark. Значение по умолчанию — null, означает, что HotSpot отсутствует"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.kml.styles/kmliconstyle/hotspot/
 ---
 ## KmlIconStyle.HotSpot property
 
-Указывает положение контрольной точки на значке, привязанном к точке, указанной в метке. Значение по умолчанию:`null` означает, что HotSpot пропущен.
+Указывает позицию опорной точки на значке, привязанной к точке, указанной в Placemark. Значение по умолчанию — `null`, что означает отсутствие HotSpot.
 
 ```csharp
 public KmlCoordinate HotSpot { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlCoordinate](../../kmlcoordinate/)
 * class [KmlIconStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

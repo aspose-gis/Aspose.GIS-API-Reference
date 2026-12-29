@@ -1,14 +1,14 @@
 ---
-title: LineGeneratorOptions.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineGeneratorOptions метод. Возвращает строку которая представляет текущий объект.
+title: "LineGeneratorOptions.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LineGeneratorOptions. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/tostring/
 ---
 ## LineGeneratorOptions.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [LineGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

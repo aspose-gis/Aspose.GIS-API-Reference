@@ -1,7 +1,7 @@
 ---
-title: LocalDatum.LocalDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: LocalDatum строитель. Создать новый экземпляр.
+title: "LocalDatum.LocalDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор LocalDatum. Создаёт новый экземпляр."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/localdatum/localdatum/
@@ -16,15 +16,15 @@ public LocalDatum(string name, int datumType, Identifier identifier = null)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | имя датума. |
-| datumType | Int32 | целое число, представляющее тип данных. |
-| identifier | Identifier | идентификатор данных. |
+| имя | String | имя датумa. |
+| datumType | Int32 | целое число, представляющее тип датумa. |
+| идентификатор | Идентификатор | идентификатор датумa. |
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../../identifier/)
 * class [LocalDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../localdatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localdatum/)
+* assembly [Aspose.GIS](../../../)
 
 
