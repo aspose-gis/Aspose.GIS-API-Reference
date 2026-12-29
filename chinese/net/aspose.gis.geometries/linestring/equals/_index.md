@@ -1,6 +1,6 @@
 ---
 title: "LineString.Equals"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LineString 方法。确定指定的对象是否等于当前对象"
 type: docs
 weight: 130

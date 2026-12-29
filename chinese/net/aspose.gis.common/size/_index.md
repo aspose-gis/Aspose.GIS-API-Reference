@@ -1,6 +1,6 @@
 ---
-title: "结构体 Size"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "Size 结构体"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.Size 结构体。"
 type: docs
 weight: 1380

@@ -1,6 +1,6 @@
 ---
 title: "枚举 BufferJoinStyle"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Topology.Buffer.BufferJoinStyle 枚举。"
 type: docs
 weight: 4790

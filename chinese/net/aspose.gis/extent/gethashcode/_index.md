@@ -1,6 +1,6 @@
 ---
 title: "Extent.GetHashCode"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Extent 方法。用作默认的哈希函数"
 type: docs
 weight: 140
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/extent/gethashcode/
 ---
 ## Extent.GetHashCode method
 
-用作默认的哈希函数。
+作为默认的哈希函数。
 
 ```csharp
 public override int GetHashCode()

@@ -1,6 +1,6 @@
 ---
 title: "GeometryOperations.OrderGeometryCollection"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeometryOperations 方法。按类型对几何集合进行排序，分为点、线、多边形和其他类型四个集合"
 type: docs
 weight: 80
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geotools/geometryoperations/ordergeometrycollection/
 ---
 ## GeometryOperations.OrderGeometryCollection method
 
-按类型将几何集合排序为四个集合（点、线、多边形和其他类型）
+按类型将几何集合排序为四个集合（点、线、多边形和其他类型）。
 
 ```csharp
 public static IGeometry OrderGeometryCollection(IGeometry geometry)

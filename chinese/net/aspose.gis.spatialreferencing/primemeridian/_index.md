@@ -1,6 +1,6 @@
 ---
 title: "类 PrimeMeridian"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.SpatialReferencing.PrimeMeridian 类。PrimeMeridian 表示经度定义为 0 的子午线。"
 type: docs
 weight: 4650
@@ -25,7 +25,7 @@ public class PrimeMeridian : IdentifiableObject
 | 名称 | 描述 |
 | --- | --- |
 | static [Greenwich](../../aspose.gis.spatialreferencing/primemeridian/greenwich/) { get; } | 格林威治子午线。 |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | 如果此对象的标识符是 EPSG 标识符，则返回其代码；否则返回 -1。 |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | 如果此对象的标识符是 EPSG 标识符，则返回其代码。否则返回 -1。 |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | 此可识别对象的标识符。 |
 | [Longitude](../../aspose.gis.spatialreferencing/primemeridian/longitude/) { get; } | 从格林威治子午线到本初子午线的距离（单位：度）。 |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | 此对象的名称。 |

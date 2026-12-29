@@ -1,14 +1,14 @@
 ---
 title: "IRasterValues.AsFloat"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterValues 方法。将指定波段数据转换为浮点值"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterValues 方法。将指定波段的数据转换为 float 值"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.raster/irastervalues/asfloat/
 ---
 ## IRasterValues.AsFloat method
 
-将指定波段数据转换为 `float` 值。
+将指定的波段数据转换为 `float` 值。
 
 ```csharp
 public float AsFloat(int bandIndex = 0)

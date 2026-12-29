@@ -1,6 +1,6 @@
 ---
-title: "DBase.编码"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "DBase.Encoding"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DBase 属性。"
 type: docs
 weight: 40

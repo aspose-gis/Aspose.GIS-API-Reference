@@ -1,7 +1,7 @@
 ---
 title: "CircularString.Equals"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "CircularString 方法。确定指定对象是否等于当前对象"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "CircularString 方法。确定指定的对象是否等于当前对象"
 type: docs
 weight: 140
 url: /zh/net/aspose.gis.geometries/circularstring/equals/

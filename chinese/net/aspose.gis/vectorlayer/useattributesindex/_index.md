@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.UseAttributesIndex"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorLayer 方法。加载属性索引以加快在诸如 WhereGreater 等过滤方法中按属性值进行过滤的速度。如果索引不存在，则先创建。使用 forceRebuild 强制重新创建索引"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorLayer 方法。加载属性索引以加快在诸如 WhereGreater 等过滤方法中按属性值进行过滤的速度。如果索引不存在，则先创建它。使用 forceRebuild 强制重新创建索引。"
 type: docs
 weight: 200
 url: /zh/net/aspose.gis/vectorlayer/useattributesindex/
 ---
 ## UseAttributesIndex(string, string, bool) {#useattributesindex_1}
 
-加载属性索引以加快在诸如 [`WhereGreater`](../../featuressequence/wheregreater/) 等过滤方法中按属性值进行过滤的速度。如果索引不存在，则先创建。使用 *forceRebuild* 强制重新创建索引。
+加载属性索引以加快在诸如 [`WhereGreater`](../../featuressequence/wheregreater/) 等过滤方法中按属性值进行过滤的速度。如果索引不存在，则先创建它。使用 *forceRebuild* 强制重新创建索引。
 
 ```csharp
 public void UseAttributesIndex(string indexPath, string attributeName, bool forceRebuild = false)
@@ -18,7 +18,7 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 | --- | --- | --- |
 | indexPath | 字符串 | 索引文件的路径。 |
 | attributeName | 字符串 | 用于构建索引的属性名称。 |
-| forceRebuild | Boolean | 即使索引已存在，是否仍重新创建。 |
+| forceRebuild | Boolean | 即使索引已存在，是否仍重新创建索引。 |
 
 ### 异常
 
@@ -40,7 +40,7 @@ public void UseAttributesIndex(string indexPath, string attributeName, bool forc
 
 ## UseAttributesIndex(AbstractPath, string, bool) {#useattributesindex}
 
-加载属性索引以加快在诸如 [`WhereGreater`](../../featuressequence/wheregreater/) 等过滤方法中按属性值进行过滤的速度。如果索引不存在，则先创建。使用 *forceRebuild* 强制重新创建索引。
+加载属性索引以加快在诸如 [`WhereGreater`](../../featuressequence/wheregreater/) 等过滤方法中按属性值进行过滤的速度。如果索引不存在，则先创建它。使用 *forceRebuild* 强制重新创建索引。
 
 ```csharp
 public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeName, 
@@ -51,7 +51,7 @@ public virtual void UseAttributesIndex(AbstractPath indexPath, string attributeN
 | --- | --- | --- |
 | indexPath | AbstractPath | 索引文件的路径。 |
 | attributeName | 字符串 | 用于构建索引的属性名称。 |
-| forceRebuild | Boolean | 即使索引已存在，是否仍重新创建。 |
+| forceRebuild | Boolean | 即使索引已存在，是否仍重新创建索引。 |
 
 ### 异常
 

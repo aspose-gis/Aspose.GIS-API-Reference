@@ -1,7 +1,7 @@
 ---
 title: "类 RasterImageMarker"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Rendering.Symbolizers.RasterImageMarker 类。此符号渲染提供的栅格图像"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Rendering.Symbolizers.RasterImageMarker 类。 此符号器渲染提供的栅格图像"
 type: docs
 weight: 4350
 url: /zh/net/aspose.gis.rendering.symbolizers/rasterimagemarker/
@@ -26,7 +26,7 @@ public class RasterImageMarker : VectorSymbolizer
 
 | 名称 | 描述 |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | 用于在渲染要素之前配置此符号器的回调。 |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | 在渲染要素之前用于配置此符号器的回调函数。 |
 | [Height](../../aspose.gis.rendering.symbolizers/rasterimagemarker/height/) { get; set; } | 指定标记的高度。 |
 | [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/) { get; set; } | 指定标记形状的哪一侧将在水平上与点位置对齐。 |
 | [HorizontalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/) { get; set; } | 指定从点位置到形状锚点的水平偏移。 |

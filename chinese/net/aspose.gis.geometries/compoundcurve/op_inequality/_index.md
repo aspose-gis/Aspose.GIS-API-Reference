@@ -1,7 +1,7 @@
 ---
 title: "CompoundCurve.op_Inequality"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "CompoundCurve 方法。实现该运算符"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "CompoundCurve 方法。实现运算符"
 type: docs
 weight: 210
 url: /zh/net/aspose.gis.geometries/compoundcurve/op_inequality/

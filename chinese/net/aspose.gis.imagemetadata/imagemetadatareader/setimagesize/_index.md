@@ -1,7 +1,7 @@
 ---
 title: "ImageMetadataReader.SetImageSize"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ImageMetadataReader 方法。保存 EXIF ImageWidth 和 ImageHeight 标签，添加或覆盖数据"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ImageMetadataReader 方法。保存 EXIF ImageWidth 和 ImageHeight 标记，添加或覆盖数据"
 type: docs
 weight: 80
 url: /zh/net/aspose.gis.imagemetadata/imagemetadatareader/setimagesize/

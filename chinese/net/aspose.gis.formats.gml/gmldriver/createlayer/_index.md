@@ -1,7 +1,7 @@
 ---
 title: "GmlDriver.CreateLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GmlDriver 方法。创建一个图层并打开以添加新要素。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GmlDriver 方法。创建一个图层并打开以添加新要素"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.formats.gml/gmldriver/createlayer/
@@ -16,18 +16,18 @@ public VectorLayer CreateLayer(string path, GmlOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | GmlOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | GmlOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 
 ### 另见
 
@@ -50,19 +50,19 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 
 ### 另见
 
@@ -87,19 +87,19 @@ public VectorLayer CreateLayer(string path, GmlOptions options,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | GmlOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | GmlOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 图层已存在。 |
+| InvalidOperationException | 该图层已存在。 |
 | NotSupportedException | 驱动程序不支持空间参考系统。 |
 
 ### 另见

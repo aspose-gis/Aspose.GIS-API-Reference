@@ -1,6 +1,6 @@
 ---
 title: "DriverOptions.SimplifySegmentsDistance"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DriverOptions 属性。确定 SimplifySegments 的距离。默认值为 0。"
 type: docs
 weight: 80

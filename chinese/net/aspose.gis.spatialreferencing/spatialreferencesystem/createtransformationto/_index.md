@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.CreateTransformationTo"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 方法。创建从此 SpatialReferenceSystem 到另一个 SpatialReferenceSystem 的转换"
 type: docs
 weight: 180
@@ -26,7 +26,7 @@ public SpatialReferenceSystemTransformation CreateTransformationTo(SpatialRefere
 
 | 异常 | 条件 |
 | --- | --- |
-| NotSupportedException | 不支持此 `SpatialReferenceSystem` 与参数之间的转换。这可能是因为某个投影不受支持，或某个系统是 [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) 或 [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/)。 |
+| NotSupportedException | 不支持此 `SpatialReferenceSystem` 与参数之间的转换。可能的原因是某个投影不受支持，或某个系统是 [`VerticalSpatialReferenceSystem`](../../verticalspatialreferencesystem/) 或 [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/)。 |
 | [TransformationException](../../transformationexception/) | 由于 `SpatialReferenceSystem` 中的参数错误，转换创建失败。 |
 
 ### 另见

@@ -1,6 +1,6 @@
 ---
 title: "类 BezierCurve"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.BezierCurve 类。"
 type: docs
 weight: 70

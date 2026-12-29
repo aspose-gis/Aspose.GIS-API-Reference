@@ -1,14 +1,14 @@
 ---
 title: "GeometryOperations.MakeVoronoiGraph"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeometryOperations 方法。为点集合（sites）构建 Voronoi 图"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeometryOperations 方法。为点集合（站点）构建 Voronoi 图"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.geotools/geometryoperations/makevoronoigraph/
 ---
 ## GeometryOperations.MakeVoronoiGraph method
 
-为点集合（站点）构建 "Voronoi" 图
+为点集合（站点）构建“Voronoi”图。
 
 ```csharp
 public static List<LineString> MakeVoronoiGraph(IEnumerable<IPoint> sites)
@@ -16,7 +16,7 @@ public static List<LineString> MakeVoronoiGraph(IEnumerable<IPoint> sites)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 站点 | IEnumerable`1 | 点集合（站点） |
+| 站点 | IEnumerable`1 | 点的集合（站点） |
 
 ### 返回值
 

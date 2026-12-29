@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.TryCreateTransformationTo"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 方法。创建从此 SpatialReferenceSystem 到另一个 SpatialReferenceSystem 的转换"
 type: docs
 weight: 230
@@ -24,7 +24,7 @@ public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs,
 
 从此 `SpatialReferenceSystem` 到另一个 `SpatialReferenceSystem` 的转换。
 
-`true` 表示转换成功创建；`false` 表示未成功。
+`true` 表示转换创建成功；`false` 表示失败。
 
 ### 另见
 

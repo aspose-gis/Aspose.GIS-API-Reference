@@ -1,14 +1,14 @@
 ---
 title: "类 WebTile"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Raster.Web.WebTile 类。抽象的网络瓦片模型"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Raster.Web.WebTile class. 抽象的 Web Tile 模型"
 type: docs
 weight: 3880
 url: /zh/net/aspose.gis.raster.web/webtile/
 ---
 ## WebTile class
 
-抽象的网络瓦片模型。
+抽象的 Web 瓦片模型。
 
 ```csharp
 public abstract class WebTile
@@ -25,8 +25,8 @@ public abstract class WebTile
 
 | 名称 | 描述 |
 | --- | --- |
-| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | 以 URL 或文件路径的形式呈现瓦片内容。 |
-| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | 以栅格图层的形式呈现瓦片内容。 |
+| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | 将瓦片内容呈现为 Url 或文件路径。 |
+| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | 将瓦片内容呈现为栅格图层。 |
 | abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | 呈现此图层的空间范围。 |
 
 ### 另见

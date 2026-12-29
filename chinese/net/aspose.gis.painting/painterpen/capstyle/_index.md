@@ -1,7 +1,7 @@
 ---
 title: "PainterPen.CapStyle"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PainterPen 属性。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PainterPen 属性."
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.painting/painterpen/capstyle/

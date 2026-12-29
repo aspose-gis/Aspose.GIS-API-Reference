@@ -1,6 +1,6 @@
 ---
 title: "Geometry.FromBinary"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Geometry 方法。从其 WellKnown Binary 表示创建几何体"
 type: docs
 weight: 470
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-从其已知二进制（Well-Known Binary）表示创建几何体。
+从其 Well-Known Binary 表示创建几何体。
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -41,7 +41,7 @@ public static IGeometry FromBinary(byte[] wkb)
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-从其已知二进制（Well-Known Binary）表示创建几何体。
+从其 Well-Known Binary 表示创建几何体。
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)

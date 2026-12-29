@@ -1,7 +1,7 @@
 ---
 title: "WebTile.CellY"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "WebTile 属性。瓦片的 YRow"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "WebTile 属性。瓦片的 Y 行"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.raster.web/webtile/celly/

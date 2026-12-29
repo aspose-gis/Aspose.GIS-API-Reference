@@ -1,7 +1,7 @@
 ---
 title: "LocalSpatialReferenceSystem.AsLocal"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "LocalSpatialReferenceSystem 属性。返回自身"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "LocalSpatialReferenceSystem 属性。返回 this"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.spatialreferencing/localspatialreferencesystem/aslocal/

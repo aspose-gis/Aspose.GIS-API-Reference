@@ -1,6 +1,6 @@
 ---
 title: "枚举 BandTypes"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Raster.BandTypes 枚举。栅格波段的类型"
 type: docs
 weight: 3760
@@ -19,7 +19,7 @@ public enum BandTypes
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | RawBits | `0` | 未知波段类型。请参阅 [`AsRawBits`](../irastervalues/asrawbits/) 获取值。 |
-| Bit | `1` | 1 位。它被称为 Boolean。 |
+| Bit | `1` | 1 位。它被称为布尔。 |
 | SByte | `2` | 8 位有符号整数。它被称为 SByte。 |
 | Byte | `3` | 8 位无符号整数。它被称为 Byte。 |
 | Short | `4` | 16 位有符号整数。它被称为 Int16。 |

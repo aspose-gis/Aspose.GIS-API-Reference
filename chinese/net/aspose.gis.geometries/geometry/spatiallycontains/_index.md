@@ -1,14 +1,14 @@
 ---
 title: "Geometry.SpatiallyContains"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Geometry 方法。确定此几何体是否在空间上包含指定的几何体"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 方法。确定此几何体是否在空间上包含指定的几何体。"
 type: docs
 weight: 360
 url: /zh/net/aspose.gis.geometries/geometry/spatiallycontains/
 ---
 ## Geometry.SpatiallyContains method
 
-确定此几何体在空间上是否包含指定的几何体。
+确定此几何体在空间上是否包含指定几何体。
 
 ```csharp
 public bool SpatiallyContains(IGeometry other)
@@ -28,7 +28,7 @@ public bool SpatiallyContains(IGeometry other)
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
 | ArgumentException | 其中一个几何体无效，导致操作无法完成。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 的几何体空间参考系统不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
 
 ## 备注
 

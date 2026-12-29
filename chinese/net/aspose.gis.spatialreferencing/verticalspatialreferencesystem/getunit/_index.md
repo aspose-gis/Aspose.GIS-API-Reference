@@ -1,7 +1,7 @@
 ---
 title: "VerticalSpatialReferenceSystem.GetUnit"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VerticalSpatialReferenceSystem 方法。获取维度的单位"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VerticalSpatialReferenceSystem 方法。获取维度的单位。"
 type: docs
 weight: 110
 url: /zh/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/getunit/
@@ -16,7 +16,7 @@ public override Unit GetUnit(int dimension)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 维度 | Int32 | 维度的数量。 |
+| dimension | Int32 | 维度的数量。 |
 
 ### 返回值
 
@@ -26,7 +26,7 @@ public override Unit GetUnit(int dimension)
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 小于 0 或大于或等于 [`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* 小于 0 或大于或等于 [`DimensionsCount`](../dimensionscount/)。 |
 
 ### 另见
 

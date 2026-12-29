@@ -1,14 +1,14 @@
 ---
 title: "Geometry.SymDifference"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "几何方法。构建此几何与指定几何之间的对称差"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 方法。构建此几何与指定几何之间的对称差"
 type: docs
 weight: 380
 url: /zh/net/aspose.gis.geometries/geometry/symdifference/
 ---
 ## Geometry.SymDifference method
 
-构建此几何体与指定几何体的对称差。
+构建此几何体与指定几何体之间的对称差。
 
 ```csharp
 public IGeometry SymDifference(IGeometry other)
@@ -28,7 +28,7 @@ public IGeometry SymDifference(IGeometry other)
 | --- | --- |
 | ArgumentNullException | *other* 为 `null`。 |
 | ArgumentException | 其中一个几何体无效，导致操作无法完成。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 的几何体空间参考系统不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
 
 ### 另见
 

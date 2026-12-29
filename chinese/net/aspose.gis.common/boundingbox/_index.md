@@ -1,6 +1,6 @@
 ---
-title: "类 BoundingBox"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "BoundingBox 类"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.BoundingBox 类。"
 type: docs
 weight: 90

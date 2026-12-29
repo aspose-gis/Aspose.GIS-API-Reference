@@ -1,7 +1,7 @@
 ---
-title: "LineGeneratorOptions 类"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.GeoTools.LineGeneratorOptions 类。用于在表面或区域上生成线条的选项"
+title: "类 LineGeneratorOptions"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.GeoTools.LineGeneratorOptions 类。用于在表面或区域上生成线的选项。"
 type: docs
 weight: 2560
 url: /zh/net/aspose.gis.geotools/linegeneratoroptions/
@@ -18,13 +18,13 @@ public class LineGeneratorOptions
 
 | 名称 | 描述 |
 | --- | --- |
-| [LineGeneratorOptions](linegeneratoroptions/)() | 默认使用初始化字段创建实例。 |
+| [LineGeneratorOptions](linegeneratoroptions/)() | 默认创建一个带有初始化字段的实例。 |
 
 ## 属性
 
 | 名称 | 描述 |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | 要创建的线条数量。 |
+| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | 要创建的线数。 |
 | [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | 生成单元格中的放置模式。 |
 | [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | 用于计算伪随机数序列种子值的数字。 |
 

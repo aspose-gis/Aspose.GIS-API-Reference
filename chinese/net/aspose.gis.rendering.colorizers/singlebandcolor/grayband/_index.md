@@ -1,6 +1,6 @@
 ---
 title: "SingleBandColor.GrayBand"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SingleBandColor 属性。指定我们栅格的灰色分量"
 type: docs
 weight: 20
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
 ---
 ## SingleBandColor.GrayBand property
 
-指定我们栅格的灰度分量。
+为我们的栅格指定灰度分量。
 
 ```csharp
 public BandColor GrayBand { get; set; }

@@ -1,14 +1,14 @@
 ---
 title: "NumericFormat.Flat"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "NumericFormat method. 将数字转换为固定点文本，不使用科学计数法。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "NumericFormat 方法。将数字转换为固定点文本，且不使用科学计数法"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis/numericformat/flat/
 ---
 ## NumericFormat.Flat method
 
-将数字转换为不使用科学计数法的定点文本。
+将数字转换为固定点文本，且不使用科学计数法。
 
 ```csharp
 public static NumericFormat Flat(int significantDigits)
@@ -16,7 +16,7 @@ public static NumericFormat Flat(int significantDigits)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| significantDigits | Int32 | 有效数字位数。可用的最大精度为 \"308\"。 |
+| significantDigits | Int32 | 有效数字的位数。最大可用精度为 \"308\" |
 
 ### 返回值
 
@@ -26,7 +26,7 @@ public static NumericFormat Flat(int significantDigits)
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 有效数字位数小于 0 或大于 308。 |
+| ArgumentOutOfRangeException | 有效数字的位数小于 0 或大于 308。 |
 
 ## 备注
 

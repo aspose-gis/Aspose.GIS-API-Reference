@@ -1,14 +1,14 @@
 ---
 title: "GdalDriver.OpenLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GdalDriver 方法。打开图层以进行读取"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GdalDriver 方法。打开一个图层进行读取"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.formats.gdal/gdaldriver/openlayer/
 ---
 ## OpenLayer(string, GdalOptions) {#openlayer_4}
 
-以读取模式打开图层。
+打开图层进行读取。
 
 ```csharp
 public VectorLayer OpenLayer(string path, GdalOptions options)
@@ -16,12 +16,12 @@ public VectorLayer OpenLayer(string path, GdalOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | GdalOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | GdalOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 另见
 
@@ -35,7 +35,7 @@ public VectorLayer OpenLayer(string path, GdalOptions options)
 
 ## OpenLayer(AbstractPath, DriverOptions) {#openlayer_1}
 
-以读取模式打开图层。
+打开图层进行读取。
 
 ```csharp
 public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
@@ -43,12 +43,12 @@ public override VectorLayer OpenLayer(AbstractPath path, DriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 另见
 

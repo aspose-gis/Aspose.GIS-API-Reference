@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystemTransformation.SpatialReferenceSystemTransformation"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystemTransformation 构造函数。创建新实例"
 type: docs
 weight: 10
@@ -24,8 +24,8 @@ public SpatialReferenceSystemTransformation(SpatialReferenceSystem sourceSrs,
 
 | 异常 | 条件 |
 | --- | --- |
-| NotSupportedException | 不支持给定空间参考系统之间的转换。 |
-| [TransformationException](../../transformationexception/) | 由于 SRS 中的参数错误，转换创建失败。 |
+| NotSupportedException | 不支持在给定空间参考系统之间的转换。 |
+| [TransformationException](../../transformationexception/) | 由于 SRS 内部参数错误，转换创建失败。 |
 
 ### 另见
 

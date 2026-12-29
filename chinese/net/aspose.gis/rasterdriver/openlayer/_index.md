@@ -1,6 +1,6 @@
 ---
 title: "RasterDriver.OpenLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "RasterDriver 方法。打开图层进行读取"
 type: docs
 weight: 20
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/rasterdriver/openlayer/
 ---
 ## OpenLayer(AbstractPath, RasterDriverOptions) {#openlayer_1}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
@@ -16,8 +16,8 @@ public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | RasterDriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | RasterDriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
@@ -45,7 +45,7 @@ public abstract RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 ## OpenLayer(string) {#openlayer_2}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public RasterLayer OpenLayer(string path)
@@ -53,7 +53,7 @@ public RasterLayer OpenLayer(string path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 
 ### 返回值
 
@@ -78,7 +78,7 @@ public RasterLayer OpenLayer(string path)
 
 ## OpenLayer(AbstractPath) {#openlayer}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public RasterLayer OpenLayer(AbstractPath path)
@@ -86,7 +86,7 @@ public RasterLayer OpenLayer(AbstractPath path)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 
 ### 返回值
 
@@ -112,7 +112,7 @@ public RasterLayer OpenLayer(AbstractPath path)
 
 ## OpenLayer(string, RasterDriverOptions) {#openlayer_3}
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public RasterLayer OpenLayer(string path, RasterDriverOptions options)
@@ -120,8 +120,8 @@ public RasterLayer OpenLayer(string path, RasterDriverOptions options)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | RasterDriverOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | RasterDriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 

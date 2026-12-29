@@ -1,6 +1,6 @@
 ---
 title: "CircularString.GetEnumerator"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "CircularString 方法。返回一个遍历集合的枚举器"
 type: docs
 weight: 150

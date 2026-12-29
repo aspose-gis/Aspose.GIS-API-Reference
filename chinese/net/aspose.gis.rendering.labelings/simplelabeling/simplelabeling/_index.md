@@ -1,6 +1,6 @@
 ---
 title: "SimpleLabeling.SimpleLabeling"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SimpleLabeling 构造函数。初始化 SimpleLabeling 类的新实例"
 type: docs
 weight: 10
@@ -52,7 +52,7 @@ public SimpleLabeling(SimpleLabeling other)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | SimpleLabeling | 另一个用于复制数据的 [`SimpleLabeling`](../)。 |
+| other | SimpleLabeling | 要复制数据的另一个 [`SimpleLabeling`](../) 。 |
 
 ### 异常
 

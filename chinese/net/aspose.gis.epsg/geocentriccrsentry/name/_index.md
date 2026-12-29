@@ -1,7 +1,7 @@
 ---
-title: "GeocentricCrsEntry.名称"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeocentricCrsEntry 属性。"
+title: "GeocentricCrsEntry.Name"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeocentricCrsEntry 属性."
 type: docs
 weight: 40
 url: /zh/net/aspose.gis.epsg/geocentriccrsentry/name/

@@ -1,7 +1,7 @@
 ---
 title: "Ellipsoid.Airy"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Ellipsoid 属性。Airy 椭球体"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "椭球属性。Airy 椭球"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.spatialreferencing/ellipsoid/airy/

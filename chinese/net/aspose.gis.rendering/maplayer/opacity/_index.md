@@ -1,7 +1,7 @@
 ---
 title: "MapLayer.Opacity"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "MapLayer 属性。图层的不透明度"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "MapLayer 属性。 图层的不透明度"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.rendering/maplayer/opacity/

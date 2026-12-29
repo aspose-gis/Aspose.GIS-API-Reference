@@ -1,6 +1,6 @@
 ---
 title: "Feature.CopyValues"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Feature 方法。复制另一个要素的属性值"
 type: docs
 weight: 20
@@ -16,7 +16,7 @@ public void CopyValues(Feature inputFeature)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| inputFeature | Feature | 要从中复制值的要素。 |
+| inputFeature | Feature | 要复制值的要素。 |
 
 ### 异常
 
@@ -24,9 +24,9 @@ public void CopyValues(Feature inputFeature)
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
 | ArgumentException | 此图层中不存在具有此名称的属性。 |
-| InvalidOperationException | 该属性未锁定。 |
+| InvalidOperationException | 属性未被锁定。 |
 | InvalidOperationException | 输入值为 null，而此要素中的属性不能为 null。 |
-| [GisException](../../gisexception/) | 属性在特性中具有相同的名称但不同的数据类型。 |
+| [GisException](../../gisexception/) | 属性在要素中具有相同名称但数据类型不同。 |
 
 ## 备注
 

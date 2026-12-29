@@ -1,6 +1,6 @@
 ---
 title: "FeaturesSequence.WhereSmallerOrEqual"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FeaturesSequence 方法。选择属性值小于或等于提供的值的要素"
 type: docs
 weight: 170

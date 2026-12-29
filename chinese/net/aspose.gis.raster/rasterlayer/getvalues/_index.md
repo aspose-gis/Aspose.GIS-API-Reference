@@ -1,6 +1,6 @@
 ---
 title: "RasterLayer.GetValues"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "RasterLayer 方法。读取指定单元格中的值"
 type: docs
 weight: 170

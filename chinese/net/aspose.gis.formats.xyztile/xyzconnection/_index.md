@@ -1,14 +1,14 @@
 ---
 title: "类 XyzConnection"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Formats.XyzTile.XyzConnection 类。用于 XyzTiles 格式的连接"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Formats.XyzTile.XyzConnection 类。用于 XyzTiles 格式的连接。"
 type: docs
 weight: 2400
 url: /zh/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
 
-XyzTiles 格式的连接。
+用于 XyzTiles 格式的连接。
 
 ```csharp
 public class XyzConnection
@@ -24,7 +24,7 @@ public class XyzConnection
 
 | 名称 | 描述 |
 | --- | --- |
-| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | Url 模板。 |
+| [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | URL 模板。 |
 
 ### 另见
 

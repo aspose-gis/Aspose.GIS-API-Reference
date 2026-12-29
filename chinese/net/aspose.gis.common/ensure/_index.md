@@ -1,6 +1,6 @@
 ---
-title: "类 Ensure"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "Ensure 类"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.Ensure 类。"
 type: docs
 weight: 250

@@ -1,6 +1,6 @@
 ---
 title: "Renderer.Render"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Renderer 方法。渲染地图"
 type: docs
 weight: 10
@@ -23,7 +23,7 @@ public void Render(Map map, string outputPath)
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意参数为 `null`。 |
+| ArgumentNullException | 任何参数为 `null`。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -52,7 +52,7 @@ public void Render(Map map, AbstractPath outputPath)
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | 任意参数为 `null`。 |
+| ArgumentNullException | 任何参数为 `null`。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见

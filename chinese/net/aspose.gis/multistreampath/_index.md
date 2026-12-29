@@ -1,6 +1,6 @@
 ---
 title: "类 MultiStreamPath"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.MultiStreamPath 类。此类用于处理包含多个文件的格式。"
 type: docs
 weight: 3430
@@ -25,8 +25,8 @@ public class MultiStreamPath : AbstractPath, IDisposable
 | 名称 | 描述 |
 | --- | --- |
 | override [Location](../../aspose.gis/multistreampath/location/) { get; } | 获取此 `AbstractPath` 位置的字符串表示。 |
-| override [Separator](../../aspose.gis/multistreampath/separator/) { get; } | 获取用于分隔 [`Location`](./location/) 字符串目录层级的分隔符字符。 |
-| [StreamSet](../../aspose.gis/multistreampath/streamset/) { get; } | 一组映射到文件名的实际流。 |
+| override [Separator](../../aspose.gis/multistreampath/separator/) { get; } | 获取用于分隔 [`Location`](./location/) 字符串中目录层级的分隔符字符。 |
+| [StreamSet](../../aspose.gis/multistreampath/streamset/) { get; } | 一组实际的流，这些流映射到文件名。 |
 
 ## 方法
 

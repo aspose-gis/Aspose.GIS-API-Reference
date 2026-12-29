@@ -1,6 +1,6 @@
 ---
-title: "类 LocalFilePath"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "LocalFilePath 类"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.LocalFilePath 类。"
 type: docs
 weight: 1310

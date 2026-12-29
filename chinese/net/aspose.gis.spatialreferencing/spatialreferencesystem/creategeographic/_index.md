@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.CreateGeographic"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 方法。使用自定义参数创建地理 SRS"
 type: docs
 weight: 360
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeograph
 ---
 ## SpatialReferenceSystem.CreateGeographic method
 
-使用自定义参数创建地理 SRS。
+从自定义参数创建地理 SRS。
 
 ```csharp
 public static GeographicSpatialReferenceSystem CreateGeographic(

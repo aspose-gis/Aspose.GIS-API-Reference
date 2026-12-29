@@ -1,7 +1,7 @@
 ---
 title: "GeographicSpatialReferenceSystemParameters.Name"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicSpatialReferenceSystemParameters 属性。地理 SRS 的名称。默认值为 Unnamed。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicSpatialReferenceSystemParameters 属性。地理 SRS 的名称。默认是 Unnamed"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/

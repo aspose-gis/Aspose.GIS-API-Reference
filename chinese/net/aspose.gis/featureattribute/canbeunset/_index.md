@@ -1,6 +1,6 @@
 ---
 title: "FeatureAttribute.CanBeUnset"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FeatureAttribute 属性。获取或设置一个值，指示此属性的值是否可以省略"
 type: docs
 weight: 30
@@ -16,7 +16,7 @@ public bool CanBeUnset { get; set; }
 
 ### Property Value
 
-`true` 如果此实例可以被取消设置；否则为 `false`。
+`true` 如果此实例可以取消设置；否则为 `false`。
 
 ### 异常
 

@@ -1,6 +1,6 @@
 ---
-title: "MapReader.CommonGraphicalObjectsType"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapReader.通用图形对象类型"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapReader 属性。"
 type: docs
 weight: 20

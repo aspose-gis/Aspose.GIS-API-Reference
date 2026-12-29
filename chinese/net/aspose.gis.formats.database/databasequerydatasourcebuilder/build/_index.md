@@ -1,6 +1,6 @@
 ---
 title: "DatabaseQueryDataSourceBuilder.Build"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DatabaseQueryDataSourceBuilder 方法。该方法检索 IDatabaseDataSource 的实现。"
 type: docs
 weight: 30
@@ -16,7 +16,7 @@ public IDatabaseDataSource Build()
 
 ### 返回值
 
-对 [`IDatabaseDataSource`](../../idatabasedatasource/) 的实现。
+[`IDatabaseDataSource`](../../idatabasedatasource/) 的实现
 
 ### 另见
 

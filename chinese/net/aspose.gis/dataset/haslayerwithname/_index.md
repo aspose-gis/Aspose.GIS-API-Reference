@@ -1,14 +1,14 @@
 ---
 title: "Dataset.HasLayerWithName"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Dataset 方法。检查当前数据集是否具有具有特定名称的图层"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Dataset 方法。检查当前数据集是否拥有具有特定名称的图层"
 type: docs
 weight: 120
 url: /zh/net/aspose.gis/dataset/haslayerwithname/
 ---
 ## Dataset.HasLayerWithName method
 
-检查当前数据集是否拥有具有特定名称的图层
+检查当前数据集是否包含具有特定名称的图层。
 
 ```csharp
 public virtual bool HasLayerWithName(string name)

@@ -1,6 +1,6 @@
 ---
 title: "VectorLayer.CopyAttributes"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "VectorLayer 方法。将其他 VectorLayer 的属性复制到此对象"
 type: docs
 weight: 110

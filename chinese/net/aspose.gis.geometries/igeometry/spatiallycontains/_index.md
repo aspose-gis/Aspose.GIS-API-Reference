@@ -1,6 +1,6 @@
 ---
 title: "IGeometry.SpatiallyContains"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "IGeometry 方法。确定此几何体在空间上是否包含指定几何体"
 type: docs
 weight: 310
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geometries/igeometry/spatiallycontains/
 ---
 ## IGeometry.SpatiallyContains method
 
-确定此几何体在空间上是否包含指定的几何体。
+确定此几何体在空间上是否包含指定几何体。
 
 ```csharp
 public bool SpatiallyContains(IGeometry other)

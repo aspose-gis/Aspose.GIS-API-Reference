@@ -1,6 +1,6 @@
 ---
 title: "Extent.Equals"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Extent 方法。指示当前对象是否等于同类型的另一个对象"
 type: docs
 weight: 130

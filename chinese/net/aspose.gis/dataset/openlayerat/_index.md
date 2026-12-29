@@ -1,14 +1,14 @@
 ---
 title: "Dataset.OpenLayerAt"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Dataset 方法。打开指定索引处的图层以进行读取"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Dataset 方法。打开指定索引处的图层进行读取"
 type: docs
 weight: 140
 url: /zh/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-以读取模式打开指定索引处的图层。
+在指定索引处打开图层以进行读取。
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
@@ -17,7 +17,7 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 索引 | Int32 | 要打开的图层索引。 |
-| options | DriverOptions | 打开选项。 |
+| 选项 | DriverOptions | 打开选项。 |
 
 ### 返回值
 
@@ -27,10 +27,10 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 
 | 异常 | 条件 |
 | --- | --- |
-| ArgumentException | Options 对象对该 Dataset 的类型不正确。 |
+| ArgumentException | Options 对象对该数据集的类型不正确。 |
 | ArgumentOutOfRangeException | 索引超出范围 |
-| ArgumentException | Options 对象对该 Dataset 的类型不正确。 |
-| [GisException](../../gisexception/) | 读取图层要素时出错。 |
+| ArgumentException | Options 对象对该数据集的类型不正确。 |
+| [GisException](../../gisexception/) | 读取图层中的要素时出错。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见

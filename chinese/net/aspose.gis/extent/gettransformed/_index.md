@@ -1,7 +1,7 @@
 ---
 title: "Extent.GetTransformed"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Extent 方法。返回在指定 SpatialReferenceSystem 中包含此范围的新范围"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Extent 方法。返回在指定的 SpatialReferenceSystem 中包含此范围的新范围。"
 type: docs
 weight: 150
 url: /zh/net/aspose.gis/extent/gettransformed/
@@ -16,7 +16,7 @@ public Extent GetTransformed(SpatialReferenceSystem targetSrs)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | 要转换到的 [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)。 |
+| targetSrs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) 用于转换为。 |
 
 ### 返回值
 

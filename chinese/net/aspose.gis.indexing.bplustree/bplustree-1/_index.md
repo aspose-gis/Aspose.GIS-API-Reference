@@ -1,6 +1,6 @@
 ---
 title: "类 BPlusTreeTValue"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Indexing.BPlusTree.BPlusTree1TValue 类。"
 type: docs
 weight: 3110

@@ -1,6 +1,6 @@
 ---
 title: "XyzConnection.XyzConnection"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "XyzConnection 构造函数。创建 XyzConnection 的新实例"
 type: docs
 weight: 10

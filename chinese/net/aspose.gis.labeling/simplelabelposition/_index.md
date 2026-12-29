@@ -1,6 +1,6 @@
 ---
 title: "类 SimpleLabelPosition"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Labeling.SimpleLabelPosition 类。"
 type: docs
 weight: 3390

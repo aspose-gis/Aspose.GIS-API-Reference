@@ -1,6 +1,6 @@
 ---
 title: "DBaseField.DBaseField"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DBaseField 构造函数。"
 type: docs
 weight: 10

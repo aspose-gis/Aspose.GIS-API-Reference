@@ -1,6 +1,6 @@
 ---
-title: "MapHeader.笔计数"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapHeader.笔数"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapHeader 属性。"
 type: docs
 weight: 200

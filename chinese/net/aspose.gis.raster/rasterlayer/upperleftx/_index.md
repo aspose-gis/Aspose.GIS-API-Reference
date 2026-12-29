@@ -1,7 +1,7 @@
 ---
 title: "RasterLayer.UpperLeftX"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "RasterLayer 属性。获取栅格左上角的 x 坐标"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "RasterLayer 属性。获取栅格左上角的 x 坐标。"
 type: docs
 weight: 80
 url: /zh/net/aspose.gis.raster/rasterlayer/upperleftx/

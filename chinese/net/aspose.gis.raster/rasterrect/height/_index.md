@@ -1,6 +1,6 @@
 ---
 title: "RasterRect.Height"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "RasterRect 属性。获取高度行数"
 type: docs
 weight: 20

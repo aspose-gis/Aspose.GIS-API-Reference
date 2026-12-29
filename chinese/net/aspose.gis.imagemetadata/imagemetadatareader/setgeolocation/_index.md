@@ -1,7 +1,7 @@
 ---
 title: "ImageMetadataReader.SetGeoLocation"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ImageMetadataReader 方法。保存 EXIF 的 GPSLatitudeRef、GPSLongitudeRef、GPSLatitude 和 GPSLongitude 标签，添加或覆盖数据"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ImageMetadataReader 方法。保存 EXIF GPSLatitudeRef GPSLongitudeRef GPSLatitude 和 GPSLongitude 标签，添加或覆盖数据"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.imagemetadata/imagemetadatareader/setgeolocation/

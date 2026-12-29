@@ -1,14 +1,14 @@
 ---
 title: "枚举 HorizontalAnchor"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor 枚举。指定水平对齐的侧面"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor 枚举。 指定水平对齐的侧边"
 type: docs
 weight: 4270
 url: /zh/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
 
-指定水平对齐的侧面。
+指定水平对齐的侧边。
 
 ```csharp
 public enum HorizontalAnchor
@@ -18,9 +18,9 @@ public enum HorizontalAnchor
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Center | `0` | 指定中心将被对齐。 |
-| Left | `1` | 指定左侧将被对齐。 |
-| Right | `2` | 指定右侧将被对齐。 |
+| Center | `0` | 指定中心对齐。 |
+| Left | `1` | 指定左侧对齐。 |
+| Right | `2` | 指定右侧对齐。 |
 
 ### 另见
 

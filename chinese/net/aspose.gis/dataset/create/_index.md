@@ -1,6 +1,6 @@
 ---
 title: "Dataset.Create"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Dataset 方法。创建数据集"
 type: docs
 weight: 10
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/dataset/create/
 ---
 ## Create(string, FileDriver) {#create_2}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public static Dataset Create(string path, FileDriver driver)
@@ -16,12 +16,12 @@ public static Dataset Create(string path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
+| 路径 | 字符串 | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
@@ -45,7 +45,7 @@ public static Dataset Create(string path, FileDriver driver)
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public static Dataset Create(AbstractPath path, FileDriver driver)
@@ -53,12 +53,12 @@ public static Dataset Create(AbstractPath path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
+| 路径 | AbstractPath | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
@@ -83,7 +83,7 @@ public static Dataset Create(AbstractPath path, FileDriver driver)
 
 ## Create(string, FileDriver, DriverOptions) {#create_3}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public static Dataset Create(string path, FileDriver driver, DriverOptions options)
@@ -91,13 +91,13 @@ public static Dataset Create(string path, FileDriver driver, DriverOptions optio
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
+| 路径 | 字符串 | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
@@ -122,7 +122,7 @@ public static Dataset Create(string path, FileDriver driver, DriverOptions optio
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-创建一个数据集。
+创建数据集。
 
 ```csharp
 public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -130,13 +130,13 @@ public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
+| 路径 | AbstractPath | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 

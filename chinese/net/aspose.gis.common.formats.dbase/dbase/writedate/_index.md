@@ -1,6 +1,6 @@
 ---
-title: "DBase.写入日期"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "DBase.WriteDate"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DBase 方法。"
 type: docs
 weight: 260

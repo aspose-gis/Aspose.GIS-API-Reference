@@ -1,6 +1,6 @@
 ---
 title: "类 WayOptions"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.GeoTools.WayAnalyzer.WayOptions 类。用于在地图上寻找路径的选项"
 type: docs
 weight: 2650

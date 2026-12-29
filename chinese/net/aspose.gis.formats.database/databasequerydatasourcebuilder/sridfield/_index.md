@@ -1,7 +1,7 @@
 ---
 title: "DatabaseQueryDataSourceBuilder.SridField"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "DatabaseQueryDataSourceBuilder 方法。配置将包含空间参考系统标识符 srid 的查询字段名称。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "DatabaseQueryDataSourceBuilder 方法。配置查询字段的名称，该字段将包含空间参考系统标识符 srid"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.formats.database/databasequerydatasourcebuilder/sridfield/

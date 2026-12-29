@@ -1,7 +1,7 @@
 ---
 title: "Dataset.CreateLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Dataset 方法。创建一个新的矢量图层并以追加方式打开它"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Dataset 方法。创建一个新的矢量图层并以追加模式打开它"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis/dataset/createlayer/
@@ -16,7 +16,7 @@ public virtual VectorLayer CreateLayer()
 
 ### 返回值
 
-已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
+一个已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
 
 ### 另见
 
@@ -41,7 +41,7 @@ public virtual VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSy
 
 ### 返回值
 
-已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
+一个已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
 
 ### 另见
 
@@ -64,18 +64,18 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| options | DriverOptions | 打开选项。 |
+| 选项 | DriverOptions | 打开选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 新图层的空间参考系统。 |
 
 ### 返回值
 
-已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
+一个已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| NotSupportedException | 此数据集不支持创建图层。 |
+| NotSupportedException | 此数据集不支持图层创建。 |
 | IOException | 发生了 I/O 错误。 |
 | [GisException](../../gisexception/) | 创建图层时出错。 |
 
@@ -92,7 +92,7 @@ public virtual VectorLayer CreateLayer(DriverOptions options,
 
 ## CreateLayer(string, SpatialReferenceSystem) {#createlayer_4}
 
-创建一个具有指定名称的新矢量图层并以追加模式打开它。
+创建一个具有指定名称的新的矢量图层并以追加模式打开它。
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, 
@@ -106,13 +106,13 @@ public virtual VectorLayer CreateLayer(string name,
 
 ### 返回值
 
-已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
+一个已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| NotSupportedException | 此数据集不支持创建图层。 |
+| NotSupportedException | 此数据集不支持图层创建。 |
 | IOException | 发生了 I/O 错误。 |
 | [GisException](../../gisexception/) | 创建图层时出错。 |
 
@@ -128,7 +128,7 @@ public virtual VectorLayer CreateLayer(string name,
 
 ## CreateLayer(string, DriverOptions, SpatialReferenceSystem) {#createlayer_3}
 
-创建一个具有指定名称的新矢量图层并以追加模式打开它。
+创建一个具有指定名称的新的矢量图层并以追加模式打开它。
 
 ```csharp
 public virtual VectorLayer CreateLayer(string name, DriverOptions options, 
@@ -138,18 +138,18 @@ public virtual VectorLayer CreateLayer(string name, DriverOptions options,
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 名称 | 字符串 | 图层的名称。 |
-| options | DriverOptions | 打开选项。 |
+| 选项 | DriverOptions | 打开选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 新图层的空间参考系统。 |
 
 ### 返回值
 
-已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
+一个已打开用于写入的 [`VectorLayer`](../../vectorlayer/)。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
-| NotSupportedException | 此数据集不支持创建图层。 |
+| NotSupportedException | 此数据集不支持图层创建。 |
 | IOException | 发生了 I/O 错误。 |
 | [GisException](../../gisexception/) | 创建图层时出错。 |
 

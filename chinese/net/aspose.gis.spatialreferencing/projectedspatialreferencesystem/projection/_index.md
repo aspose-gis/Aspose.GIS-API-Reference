@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.Projection"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystem 属性。投影已应用于 Base 以获得此 SRS。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystem 属性。对 Base 应用的投影以获得此 SRS"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-投影已应用于 [`Base`](../base/) 以获得此 SRS。
+投影，是对 [`Base`](../base/) 应用以获得此 SRS。
 
 ```csharp
 public abstract Projection Projection { get; }

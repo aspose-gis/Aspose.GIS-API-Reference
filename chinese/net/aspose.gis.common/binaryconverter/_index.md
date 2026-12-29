@@ -1,6 +1,6 @@
 ---
-title: "类 BinaryConverter"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "BinaryConverter 类"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.BinaryConverter 类。"
 type: docs
 weight: 80

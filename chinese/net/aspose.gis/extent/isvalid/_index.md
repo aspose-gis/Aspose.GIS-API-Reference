@@ -1,7 +1,7 @@
 ---
 title: "Extent.IsValid"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Extent 属性。确定此 Extent 是否有效。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Extent 属性。确定此 Extent 是否有效"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis/extent/isvalid/

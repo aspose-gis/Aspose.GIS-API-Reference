@@ -1,14 +1,14 @@
 ---
 title: "PointGeneratorOptions.Count"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PointGeneratorOptions property. 要创建的点的数量"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PointGeneratorOptions 属性。要创建的点数"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.geotools/pointgeneratoroptions/count/
 ---
 ## PointGeneratorOptions.Count property
 
-要创建的点数量。
+要创建的点数。
 
 ```csharp
 public int Count { get; set; }

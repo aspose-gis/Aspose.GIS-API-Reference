@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.CreateFromEpsg"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SpatialReferenceSystem 方法。基于指定的 EPSG 代码创建空间参考系统"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SpatialReferenceSystem 方法。创建基于指定 EPSG 代码的空间参考系统。"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
@@ -20,7 +20,7 @@ public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 
 ### 返回值
 
-使用指定 EPSG 代码的新空间参考系统。
+具有指定 EPSG 代码的新空间参考系统。
 
 ### 异常
 

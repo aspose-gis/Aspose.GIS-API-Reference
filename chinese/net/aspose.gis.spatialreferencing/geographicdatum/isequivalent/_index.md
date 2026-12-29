@@ -1,6 +1,6 @@
 ---
 title: "GeographicDatum.IsEquivalent"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeographicDatum 方法。确定两个基准是否等价。等价基准的相同坐标对应地球上的同一位置。等价基准的某些参数可能不同，例如 Name"
 type: docs
 weight: 90

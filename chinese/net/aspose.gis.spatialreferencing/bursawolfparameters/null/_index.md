@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.Null"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "BursaWolfParameters 属性。表示参数未知的特殊值"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "BursaWolfParameters 属性。 表示参数未知的特殊值"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.spatialreferencing/bursawolfparameters/null/

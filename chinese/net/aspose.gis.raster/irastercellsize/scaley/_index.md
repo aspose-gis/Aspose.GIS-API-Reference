@@ -1,7 +1,7 @@
 ---
 title: "IRasterCellSize.ScaleY"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IRasterCellSize 属性。获取单元格或像素高度的 y 分量 yscale，通常为负"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IRasterCellSize 属性。获取单元格或像素高度的 y 分量 yscale（通常为负）"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.raster/irastercellsize/scaley/

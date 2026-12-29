@@ -1,6 +1,6 @@
 ---
 title: "GeometryOperations.BuildCenterline"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeometryOperations 方法。为点集合构建中心线图"
 type: docs
 weight: 10
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geotools/geometryoperations/buildcenterline/
 ---
 ## BuildCenterline(IEnumerable&lt;Point&gt;) {#buildcenterline_1}
 
-为点集合（站点）构建中心线图
+为点集合（站点）构建中心线图。
 
 ```csharp
 public static List<LineString> BuildCenterline(IEnumerable<Point> sites)
@@ -16,11 +16,11 @@ public static List<LineString> BuildCenterline(IEnumerable<Point> sites)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 站点 | IEnumerable`1 | 点集合（站点） |
+| 站点 | IEnumerable`1 | 点的集合（站点） |
 
 ### 返回值
 
-中心线边的集合
+中心线边缘集合
 
 ### 另见
 
@@ -34,7 +34,7 @@ public static List<LineString> BuildCenterline(IEnumerable<Point> sites)
 
 ## BuildCenterline(Polygon) {#buildcenterline}
 
-为多边形构建中心线图
+为多边形构建中心线图。
 
 ```csharp
 public static List<LineString> BuildCenterline(Polygon polygon)
@@ -46,7 +46,7 @@ public static List<LineString> BuildCenterline(Polygon polygon)
 
 ### 返回值
 
-中心线边的集合
+中心线边缘集合
 
 ### 另见
 

@@ -1,6 +1,6 @@
 ---
 title: "IGeometry.Disjoint"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "IGeometry 方法。确定此几何体是否与指定几何体不相交"
 type: docs
 weight: 180
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geometries/igeometry/disjoint/
 ---
 ## IGeometry.Disjoint method
 
-确定此几何体是否与指定的几何体不相交。
+确定此几何体是否与指定几何体不相交。
 
 ```csharp
 public bool Disjoint(IGeometry other)
@@ -20,7 +20,7 @@ public bool Disjoint(IGeometry other)
 
 ### 返回值
 
-`true` 如果此几何体在空间上与另一个几何体不相交。`false` 否则。
+`true` 如果此几何体在空间上“未相交”另一个几何体。`false` 否则。
 
 ### 异常
 

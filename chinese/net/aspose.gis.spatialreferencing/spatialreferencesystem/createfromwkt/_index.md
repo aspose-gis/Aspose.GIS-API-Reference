@@ -1,7 +1,7 @@
 ---
 title: "SpatialReferenceSystem.CreateFromWkt"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SpatialReferenceSystem 方法。基于 WKT WellKnown Text 字符串创建一个新的 SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SpatialReferenceSystem 方法。基于 WKT WellKnown Text 字符串创建新的 SpatialReferenceSystem"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromwkt/
@@ -20,7 +20,7 @@ public static SpatialReferenceSystem CreateFromWkt(string wkt)
 
 ### 返回值
 
-新 `SpatialReferenceSystem`。
+新的 `SpatialReferenceSystem`。
 
 ### 异常
 
@@ -28,7 +28,7 @@ public static SpatialReferenceSystem CreateFromWkt(string wkt)
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
 | FormatException | wkt 值的层次结构、顺序或类型错误。 |
-| NotSupportedException | 不支持 WKT 根元素（例如它是 FITTED_CS）。 |
+| NotSupportedException | 不支持 WKT 根元素（例如为 FITTED_CS）。 |
 
 ### 另见
 

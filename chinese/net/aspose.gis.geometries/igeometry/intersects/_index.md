@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.Intersects"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。确定此几何是否与指定范围相交"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。确定此几何体是否与指定范围相交。"
 type: docs
 weight: 270
 url: /zh/net/aspose.gis.geometries/igeometry/intersects/
@@ -40,7 +40,7 @@ public bool Intersects(Extent extent)
 
 ## Intersects(IGeometry) {#intersects_1}
 
-确定此几何体和指定几何体是否相交。
+确定此几何体与指定几何体是否相交。
 
 ```csharp
 public bool Intersects(IGeometry other)

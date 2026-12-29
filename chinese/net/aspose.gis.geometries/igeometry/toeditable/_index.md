@@ -1,6 +1,6 @@
 ---
 title: "IGeometry.ToEditable"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "IGeometry 方法。获取此几何体的可编辑副本"
 type: docs
 weight: 340
@@ -48,7 +48,7 @@ public T ToEditable<T>()
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidCastException | 无法将此几何体的可编辑副本强制转换为类型 *T*。 |
+| InvalidCastException | 无法将此几何体的可编辑副本强制转换为 *T* 类型。 |
 
 ### 另见
 

@@ -1,7 +1,7 @@
 ---
 title: "PrecisionModel.IsRounding"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PrecisionModel 属性。获取一个值，指示此精度模型是否为四舍五入模型"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PrecisionModel 属性。获取一个值，指示此精度模型是否进行四舍五入"
 type: docs
 weight: 40
 url: /zh/net/aspose.gis/precisionmodel/isrounding/
@@ -16,7 +16,7 @@ public bool IsRounding { get; }
 
 ### Property Value
 
-如果此精度模型是四舍五入的，则为 `true`；否则为 `false`。
+`true` 如果此精度模型正在四舍五入；`false` 否则。
 
 ### 另见
 

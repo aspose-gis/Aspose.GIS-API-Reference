@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.CoveredBy"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。确定此几何是否被指定几何覆盖"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。确定此几何体是否被指定几何体覆盖。"
 type: docs
 weight: 140
 url: /zh/net/aspose.gis.geometries/igeometry/coveredby/
 ---
 ## IGeometry.CoveredBy method
 
-确定此几何体是否被指定的几何体覆盖。
+确定此几何体是否被指定几何体覆盖。
 
 ```csharp
 public bool CoveredBy(IGeometry other)

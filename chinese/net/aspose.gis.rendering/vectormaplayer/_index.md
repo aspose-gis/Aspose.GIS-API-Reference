@@ -1,6 +1,6 @@
 ---
 title: "类 VectorMapLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Rendering.VectorMapLayer 类。Map 中表示矢量图层数据的图层"
 type: docs
 weight: 4450
@@ -18,11 +18,11 @@ public class VectorMapLayer : MapLayer
 
 | 名称 | 描述 |
 | --- | --- |
-| [VectorMapLayer](vectormaplayer/#constructor)(FeaturesSequence) | 使用默认符号器创建新实例。 |
-| [VectorMapLayer](vectormaplayer/#constructor_1)(FeaturesSequence, VectorSymbolizer) | 使用默认符号器创建新实例。 |
-| [VectorMapLayer](vectormaplayer/#constructor_6)(VectorLayer, bool) | 使用默认符号器创建新实例。 |
+| [VectorMapLayer](vectormaplayer/#constructor)(FeaturesSequence) | 使用默认符号化器创建新实例。 |
+| [VectorMapLayer](vectormaplayer/#constructor_1)(FeaturesSequence, VectorSymbolizer) | 使用默认符号化器创建新实例。 |
+| [VectorMapLayer](vectormaplayer/#constructor_6)(VectorLayer, bool) | 使用默认符号化器创建新实例。 |
 | [VectorMapLayer](vectormaplayer/#constructor_5)(VectorLayer, VectorSymbolizer, bool) | 创建新实例。 |
-| [VectorMapLayer](vectormaplayer/#constructor_2)(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) | 使用默认符号器创建新实例。 |
+| [VectorMapLayer](vectormaplayer/#constructor_2)(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) | 使用默认符号化器创建新实例。 |
 | [VectorMapLayer](vectormaplayer/#constructor_4)(VectorLayer, VectorSymbolizer, Labeling, bool) | 创建新实例。 |
 | [VectorMapLayer](vectormaplayer/#constructor_3)(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) | 创建新实例。 |
 
@@ -33,7 +33,7 @@ public class VectorMapLayer : MapLayer
 | [FeaturesSequence](../../aspose.gis.rendering/vectormaplayer/featuressequence/) { get; } | 此 `VectorMapLayer` 所表示的要素序列。 |
 | [Labeling](../../aspose.gis.rendering/vectormaplayer/labeling/) { get; set; } | 指定地图图层的扭曲选项。 |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | 图层的不透明度。 |
-| [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | 用于渲染图层要素的符号器。 |
+| [Symbolizer](../../aspose.gis.rendering/vectormaplayer/symbolizer/) { get; set; } | 用于渲染图层要素的符号化器。 |
 
 ## 方法
 

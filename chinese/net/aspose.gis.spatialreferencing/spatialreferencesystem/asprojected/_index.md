@@ -1,14 +1,14 @@
 ---
 title: "SpatialReferenceSystem.AsProjected"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SpatialReferenceSystem 属性。返回此 SRS 转换为 ProjectedSpatialReferenceSystem。使用 Type 来判断是否可以转换"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SpatialReferenceSystem 属性。返回此 SRS 转换为 ProjectedSpatialReferenceSystem 的结果。使用 Type 检查是否可以进行转换"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/asprojected/
 ---
 ## SpatialReferenceSystem.AsProjected property
 
-返回此 SRS 转换为 [`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/)。使用 [`Type`](../type/) 来判断是否可以转换。
+返回此 SRS 转换为 [`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/) 的结果。使用 [`Type`](../type/) 检查是否可以进行转换。
 
 ```csharp
 public virtual ProjectedSpatialReferenceSystem AsProjected { get; }

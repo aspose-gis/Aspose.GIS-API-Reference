@@ -1,6 +1,6 @@
 ---
 title: "ICurve.EndPoint"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "ICurve 属性。返回曲线终点的副本"
 type: docs
 weight: 10
@@ -18,7 +18,7 @@ public IPoint EndPoint { get; }
 
 | 异常 | 条件 |
 | --- | --- |
-| InvalidOperationException | 几何为空。 |
+| InvalidOperationException | 该几何为空。 |
 
 ### 另见
 

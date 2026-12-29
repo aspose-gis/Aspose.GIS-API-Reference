@@ -1,6 +1,6 @@
 ---
 title: "枚举 AutoIds"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.AutoIds 枚举。自动生成 ID"
 type: docs
 weight: 40
@@ -18,9 +18,9 @@ public enum AutoIds
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| None | `0` | 隐藏自动 ID。 |
-| Number | `1` | 递增数字 ID。 |
-| Guid | `2` | 生成 Guid ID。 |
+| None | `0` | 隐藏 Auto Ids。 |
+| Number | `1` | 递增 Number Ids。 |
+| Guid | `2` | 生成 Guid Ids。 |
 
 ### 另见
 

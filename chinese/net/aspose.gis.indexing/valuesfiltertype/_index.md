@@ -1,6 +1,6 @@
 ---
 title: "枚举 ValuesFilterType"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Indexing.ValuesFilterType 枚举。"
 type: docs
 weight: 3180

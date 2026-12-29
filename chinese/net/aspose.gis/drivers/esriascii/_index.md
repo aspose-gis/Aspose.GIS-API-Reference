@@ -1,7 +1,7 @@
 ---
 title: "Drivers.EsriAscii"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Drivers 属性。Esri ASCII 栅格格式的驱动程序"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Drivers 属性。用于 Esri AscII 栅格格式的驱动程序"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis/drivers/esriascii/

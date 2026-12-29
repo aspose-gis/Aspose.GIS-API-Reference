@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.SpatialReferenceSystem"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 属性。获取此实例的 SpatialReferenceSystem。如果 SpatialReferenceSystem 未知，则此属性可以为 null。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 属性。获取此实例的 SpatialReferenceSystem。如果 SpatialReferenceSystem 未知，此属性可能为 null"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis.geometries/igeometry/spatialreferencesystem/

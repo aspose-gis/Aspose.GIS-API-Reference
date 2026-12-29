@@ -1,6 +1,6 @@
 ---
 title: "VectorLayer.FindIndex"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "VectorLayer 方法。根据条件搜索 Feature 索引"
 type: docs
 weight: 140
@@ -20,7 +20,7 @@ public virtual int FindIndex(Func<Feature, bool> match)
 
 ### 返回值
 
-如果找到，则返回符合 *match* 定义的条件的第一个 [`Feature`](../../feature/) 出现的零基索引；否则返回 -1。
+如果找到，则返回第一个满足 *match* 定义条件的 [`Feature`](../../feature/) 的零基索引；否则返回 -1。
 
 ### 异常
 

@@ -1,7 +1,7 @@
 ---
 title: "结构体 RasterExpressionContext"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Raster.RasterExpressionContext 结构体。此类描述读取栅格波段时的值上下文"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Raster.RasterExpressionContext 结构体。此类描述读取栅格波段时的值上下文。"
 type: docs
 weight: 3820
 url: /zh/net/aspose.gis.raster/rasterexpressioncontext/

@@ -1,7 +1,7 @@
 ---
 title: "GeoJsonDriver.CanOpenLayers"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeoJsonDriver 属性。获取一个值，指示此驱动程序是否可以打开矢量图层"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeoJsonDriver 属性。 获取一个值，指示此驱动程序是否可以打开矢量图层"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.formats.geojson/geojsondriver/canopenlayers/

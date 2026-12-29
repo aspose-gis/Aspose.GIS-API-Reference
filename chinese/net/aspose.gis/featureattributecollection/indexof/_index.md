@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.IndexOf"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeatureAttributeCollection 方法。搜索属性并返回其零基索引"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeatureAttributeCollection 方法。搜索属性并返回其零基索引。"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis/featureattributecollection/indexof/
 ---
 ## FeatureAttributeCollection.IndexOf method
 
-搜索属性并返回其基于零的索引。
+搜索属性并返回其零基索引。
 
 ```csharp
 public int IndexOf(string name)
@@ -20,7 +20,7 @@ public int IndexOf(string name)
 
 ### 返回值
 
-属性在集合中的零基索引，如果找到；否则为 –1。
+如果找到，则返回属性在集合中的零基索引；否则为 –1。
 
 ### 异常
 

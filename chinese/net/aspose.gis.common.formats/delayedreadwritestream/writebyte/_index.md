@@ -1,7 +1,7 @@
 ---
 title: "DelayedReadWriteStream.WriteByte"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "DelayedReadWriteStream 方法。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "DelayedReadWriteStream 方法."
 type: docs
 weight: 130
 url: /zh/net/aspose.gis.common.formats/delayedreadwritestream/writebyte/

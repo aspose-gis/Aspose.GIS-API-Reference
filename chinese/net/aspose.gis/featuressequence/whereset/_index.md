@@ -1,7 +1,7 @@
 ---
 title: "FeaturesSequence.WhereSet"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeaturesSequence 方法。选择已设置属性的要素"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeaturesSequence 方法。选择属性已设置的要素"
 type: docs
 weight: 150
 url: /zh/net/aspose.gis/featuressequence/whereset/
@@ -20,7 +20,7 @@ public virtual FeaturesSequence WhereSet(string attributeName)
 
 ### 返回值
 
-已设置属性值的要素。
+属性已设置的要素。
 
 ### 异常
 

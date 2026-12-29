@@ -1,7 +1,7 @@
 ---
 title: "BursaWolfParameters.Rz"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "BursaWolfParameters 属性。Rz 以秒为单位"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "BursaWolfParameters 属性。 Rz（秒）"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis.spatialreferencing/bursawolfparameters/rz/

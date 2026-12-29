@@ -1,6 +1,6 @@
 ---
 title: "FeatureAttribute.TypeName"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FeatureAttribute 属性。属性的类型名称"
 type: docs
 weight: 100

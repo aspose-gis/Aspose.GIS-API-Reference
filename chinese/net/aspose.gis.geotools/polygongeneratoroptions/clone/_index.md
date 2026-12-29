@@ -1,7 +1,7 @@
 ---
 title: "PolygonGeneratorOptions.Clone"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "PolygonGeneratorOptions method. 将对象克隆到另一个对象"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "PolygonGeneratorOptions 方法。将对象克隆到另一个对象"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.geotools/polygongeneratoroptions/clone/

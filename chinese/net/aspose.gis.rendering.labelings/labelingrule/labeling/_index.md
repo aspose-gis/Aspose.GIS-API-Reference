@@ -1,6 +1,6 @@
 ---
 title: "LabelingRule.Labeling"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LabelingRule 属性。要对要素应用的标注"
 type: docs
 weight: 60
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.labelings/labelingrule/labeling/
 ---
 ## LabelingRule.Labeling property
 
-要应用于要素的标注。
+要对要素应用的标注。
 
 ```csharp
 public Labeling Labeling { get; }

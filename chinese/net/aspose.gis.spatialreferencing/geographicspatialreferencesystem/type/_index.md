@@ -1,6 +1,6 @@
 ---
 title: "GeographicSpatialReferenceSystem.Type"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeographicSpatialReferenceSystem 属性。返回 Geographic"
 type: docs
 weight: 70

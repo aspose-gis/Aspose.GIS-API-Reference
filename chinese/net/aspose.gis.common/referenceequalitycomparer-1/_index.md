@@ -1,6 +1,6 @@
 ---
-title: "类 ReferenceEqualityComparerT"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "ReferenceEqualityComparerT 类"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Common.ReferenceEqualityComparer1T 类。"
 type: docs
 weight: 1360

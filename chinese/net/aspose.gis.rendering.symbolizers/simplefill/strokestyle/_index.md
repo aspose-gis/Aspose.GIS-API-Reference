@@ -1,7 +1,7 @@
 ---
 title: "SimpleFill.StrokeStyle"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "SimpleFill 属性。指定符号线的绘制方式"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "SimpleFill 属性。 指定符号线应如何绘制"
 type: docs
 weight: 100
 url: /zh/net/aspose.gis.rendering.symbolizers/simplefill/strokestyle/

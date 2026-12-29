@@ -1,6 +1,6 @@
 ---
 title: "ImageMetadataReader.SetDescription"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "ImageMetadataReader 方法。保存 EXIF ImageDescription 标签，添加或覆盖数据"
 type: docs
 weight: 60

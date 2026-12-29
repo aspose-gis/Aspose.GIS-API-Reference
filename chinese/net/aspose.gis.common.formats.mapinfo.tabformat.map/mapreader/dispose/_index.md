@@ -1,6 +1,6 @@
 ---
-title: "MapReader.Dispose"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapReader.释放"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapReader 方法。"
 type: docs
 weight: 60

@@ -1,6 +1,6 @@
 ---
 title: "ImageData.GeoLocation"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "ImageData 属性。EXIF 标签 GPSLatitude GPSLongitude"
 type: docs
 weight: 30

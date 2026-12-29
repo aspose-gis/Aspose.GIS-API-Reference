@@ -1,6 +1,6 @@
 ---
 title: "Dataset.Open"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Dataset 方法。打开数据集"
 type: docs
 weight: 20
@@ -16,19 +16,19 @@ public static Dataset Open(string path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
+| 路径 | 字符串 | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 读取数据集时出错。 |
+| [GisException](../../gisexception/) | Feature.GetValues |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -50,19 +50,19 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
+| 路径 | AbstractPath | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 读取数据集时出错。 |
+| [GisException](../../gisexception/) | Feature.GetValues |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -85,13 +85,13 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 数据集的路径。 |
+| 路径 | 字符串 | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
@@ -99,7 +99,7 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 | --- | --- |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 读取数据集时出错。 |
+| [GisException](../../gisexception/) | Feature.GetValues |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -122,13 +122,13 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 数据集的路径。 |
+| 路径 | AbstractPath | 数据集的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
@@ -136,7 +136,7 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 | --- | --- |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 读取数据集时出错。 |
+| [GisException](../../gisexception/) | Feature.GetValues |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -165,7 +165,7 @@ public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 
 ### 返回值
 
-一个 [`Dataset`](../) 实例。
+[`Dataset`](../) 的实例。
 
 ### 异常
 
@@ -173,7 +173,7 @@ public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 | --- | --- |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
 | ArgumentNullException | 路径为 `null`。 |
-| [GisException](../../gisexception/) | 读取数据集时出错。 |
+| [GisException](../../gisexception/) | Feature.GetValues |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见

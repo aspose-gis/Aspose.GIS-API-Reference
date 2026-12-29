@@ -1,14 +1,14 @@
 ---
 title: "ProjectedSpatialReferenceSystem.AxisesOrder"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystem 属性。此 SRS 中轴的顺序。如果此 SRS 无效且轴方向错误，则返回 Invalid"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystem property. 此 SRS 中轴的顺序。如果此 SRS 无效且轴方向错误，则返回 Invalid。"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/
 ---
 ## ProjectedSpatialReferenceSystem.AxisesOrder property
 
-此 SRS 中轴的顺序。如果此 SRS 无效且轴方向错误，将返回 Invalid。
+此 SRS 中轴的顺序。如果此 SRS 无效且轴方向错误，则返回 Invalid。
 
 ```csharp
 public abstract ProjectedAxisesOrder AxisesOrder { get; }

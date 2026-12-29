@@ -1,6 +1,6 @@
 ---
 title: "GeocentricSpatialReferenceSystem.AsGeocentric"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeocentricSpatialReferenceSystem 属性。返回此"
 type: docs
 weight: 10

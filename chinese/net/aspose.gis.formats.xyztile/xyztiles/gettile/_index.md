@@ -1,6 +1,6 @@
 ---
 title: "XyzTiles.GetTile"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "XyzTiles 方法。加载指定的瓦片"
 type: docs
 weight: 30
@@ -16,7 +16,7 @@ public WebTile GetTile(int zoom, int x, int y)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 缩放 | Int32 | 用于加载瓦片的缩放级别。最高缩放级别为 0。大多数瓦片提供商的最大缩放级别约为 22。 |
+| 缩放 | Int32 | 加载瓦片的缩放级别。最高缩放级别为 0。大多数瓦片提供商的最大缩放级别约为 22。 |
 | x | Int32 | 瓦片的 x 列。 |
 | y | Int32 | 瓦片的 y 行。 |
 

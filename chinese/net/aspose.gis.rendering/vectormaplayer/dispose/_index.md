@@ -1,7 +1,7 @@
 ---
 title: "VectorMapLayer.Dispose"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorMapLayer 方法。释放资源"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorMapLayer 方法。 释放资源"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.rendering/vectormaplayer/dispose/

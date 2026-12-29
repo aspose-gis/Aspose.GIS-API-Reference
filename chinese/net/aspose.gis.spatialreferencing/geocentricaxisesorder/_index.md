@@ -1,6 +1,6 @@
 ---
 title: "枚举 GeocentricAxisesOrder"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.SpatialReferencing.GeocentricAxisesOrder 枚举。表示地心坐标系中轴的顺序"
 type: docs
 weight: 4530
@@ -19,12 +19,12 @@ public enum GeocentricAxisesOrder
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 | Invalid | `-1` | 地心坐标系无效，无法确定轴的顺序。 |
-| XYZ | `0` | 顺序为 X, Y, Z。 |
-| XZY | `1` | 顺序为 X, Z, Y。 |
-| YXZ | `2` | 顺序为 Y, X, Z。 |
-| YZX | `3` | 顺序为 Y, Z, X。 |
-| ZXY | `4` | 顺序为 Z, X, Y。 |
-| ZYX | `5` | 顺序为 Z, Y, X。 |
+| XYZ | `0` | 顺序是 X, Y, Z。 |
+| XZY | `1` | 顺序是 X, Z, Y。 |
+| YXZ | `2` | 顺序是 Y, X, Z。 |
+| YZX | `3` | 顺序是 Y, Z, X。 |
+| ZXY | `4` | 顺序是 Z, X, Y。 |
+| ZYX | `5` | 顺序是 Z, Y, X。 |
 
 ### 另见
 

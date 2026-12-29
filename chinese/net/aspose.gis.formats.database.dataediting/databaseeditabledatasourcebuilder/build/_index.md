@@ -1,6 +1,6 @@
 ---
 title: "DatabaseEditableDataSourceBuilder.Build"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DatabaseEditableDataSourceBuilder 方法。配置并构建 IDatabaseEditableDataSource"
 type: docs
 weight: 10

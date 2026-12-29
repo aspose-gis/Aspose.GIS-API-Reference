@@ -1,7 +1,7 @@
 ---
 title: "GeocentricSpatialReferenceSystem.LinearUnit"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeocentricSpatialReferenceSystem 属性。此 SRS 使用的单位"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeocentricSpatialReferenceSystem 属性。此 SRS 中使用的单位"
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/

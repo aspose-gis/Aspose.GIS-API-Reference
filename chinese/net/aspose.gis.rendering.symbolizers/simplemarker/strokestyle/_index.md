@@ -1,6 +1,6 @@
 ---
 title: "SimpleMarker.StrokeStyle"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SimpleMarker 属性。指定符号线的绘制方式。"
 type: docs
 weight: 130

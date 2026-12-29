@@ -1,7 +1,7 @@
 ---
 title: "Geometry.SetEmpty"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Geometry 方法。使此几何对象为空"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 方法。使此几何对象为空。"
 type: docs
 weight: 350
 url: /zh/net/aspose.gis.geometries/geometry/setempty/

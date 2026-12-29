@@ -1,6 +1,6 @@
 ---
 title: "Metered.SetMeteredKey"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Metered 方法。设置计量的公钥和私钥"
 type: docs
 weight: 40
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-设置计量公共密钥和私有密钥
+设置计量公钥和私钥
 
 ```csharp
 public static void SetMeteredKey(string publicKey, string privateKey)

@@ -1,7 +1,7 @@
 ---
 title: "FeaturesSequence.WhereNotEqual"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeaturesSequence 方法。选择属性值不等于提供值的特征"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeaturesSequence 方法。选择属性值不等于提供的值的要素"
 type: docs
 weight: 120
 url: /zh/net/aspose.gis/featuressequence/wherenotequal/
@@ -22,7 +22,7 @@ public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
 
 ### 返回值
 
-属性值不等于提供值的特征。
+属性值不等于提供的值的要素。
 
 ### 异常
 

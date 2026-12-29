@@ -1,7 +1,7 @@
 ---
 title: "WayOptions.Clone"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "WayOptions 方法. 将对象克隆到另一个对象"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "WayOptions 方法。将对象克隆到另一个"
 type: docs
 weight: 80
 url: /zh/net/aspose.gis.geotools.wayanalyzer/wayoptions/clone/

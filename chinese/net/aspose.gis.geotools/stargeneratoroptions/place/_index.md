@@ -1,7 +1,7 @@
 ---
 title: "StarGeneratorOptions.Place"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "StarGeneratorOptions 属性。生成单元格中的放置模式"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "StarGeneratorOptions 属性。生成单元格中的放置模式。"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.geotools/stargeneratoroptions/place/

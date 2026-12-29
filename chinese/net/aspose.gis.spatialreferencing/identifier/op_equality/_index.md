@@ -1,6 +1,6 @@
 ---
 title: "Identifier.op_Equality"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Identifier 方法。实现该运算符"
 type: docs
 weight: 80

@@ -1,6 +1,6 @@
 ---
 title: "枚举 LineLabelAlignment"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.Rendering.Labelings.LineLabelAlignment 枚举。指定标签相对于线的对齐方式"
 type: docs
 weight: 4090
@@ -20,7 +20,7 @@ public enum LineLabelAlignment
 | --- | --- | --- |
 | Horizontal | `0` | 无对齐。标签为水平。 |
 | Parallel | `1` | 标签与线平行。 |
-| Curved | `2` | 标签遵循线的形状。 |
+| Curved | `2` | 标签沿线的形状排列。 |
 
 ### 另见
 

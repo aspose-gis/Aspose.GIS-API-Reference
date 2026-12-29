@@ -1,6 +1,6 @@
 ---
 title: "StarGeneratorOptions.Clone"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "StarGeneratorOptions 方法。将对象克隆到另一个对象"
 type: docs
 weight: 70

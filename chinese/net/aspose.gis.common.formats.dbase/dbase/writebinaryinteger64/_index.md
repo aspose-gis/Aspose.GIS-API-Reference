@@ -1,6 +1,6 @@
 ---
-title: "DBase.写入二进制整数64"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "DBase.WriteBinaryInteger64"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DBase 方法。"
 type: docs
 weight: 240

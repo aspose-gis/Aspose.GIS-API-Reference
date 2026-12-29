@@ -1,6 +1,6 @@
 ---
 title: "SpatialReferenceSystem.CreateProjected"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SpatialReferenceSystem 方法。根据自定义参数创建投影 SRS"
 type: docs
 weight: 380
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojecte
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-使用自定义参数创建投影 SRS。
+从自定义参数创建投影 SRS。
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(

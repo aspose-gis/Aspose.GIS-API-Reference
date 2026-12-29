@@ -1,7 +1,7 @@
 ---
 title: "GeoJsonOptions.Name"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeoJsonOptions 属性。用于图层创建的要素集合级别的名称"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeoJsonOptions 属性。 在要素集合层级用于图层创建的名称"
 type: docs
 weight: 80
 url: /zh/net/aspose.gis.formats.geojson/geojsonoptions/name/

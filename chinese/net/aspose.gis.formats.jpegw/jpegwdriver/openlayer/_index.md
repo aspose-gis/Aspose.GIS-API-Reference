@@ -1,14 +1,14 @@
 ---
 title: "JpegWDriver.OpenLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "JpegWDriver 方法。打开该图层进行读取"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "JpegWDriver 方法。打开图层进行读取"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.formats.jpegw/jpegwdriver/openlayer/
 ---
 ## JpegWDriver.OpenLayer method
 
-打开该图层进行读取。
+打开图层进行读取。
 
 ```csharp
 public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions options)
@@ -16,8 +16,8 @@ public override RasterLayer OpenLayer(AbstractPath path, RasterDriverOptions opt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | RasterDriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | RasterDriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 

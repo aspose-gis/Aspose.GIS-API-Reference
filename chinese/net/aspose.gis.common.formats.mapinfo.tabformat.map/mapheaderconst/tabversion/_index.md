@@ -1,6 +1,6 @@
 ---
-title: "MapHeaderConst.TabVersion"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapHeaderConst.表格版本"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapHeaderConst 字段。"
 type: docs
 weight: 40

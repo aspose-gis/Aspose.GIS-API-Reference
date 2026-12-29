@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.Union"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。将此几何与指定几何合并"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。将此几何体与指定几何体合并。"
 type: docs
 weight: 370
 url: /zh/net/aspose.gis.geometries/igeometry/union/
 ---
 ## IGeometry.Union method
 
-合并此几何体和指定几何体。
+合并此几何体与指定几何体。
 
 ```csharp
 public IGeometry Union(IGeometry other)

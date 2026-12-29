@@ -1,14 +1,14 @@
 ---
 title: "VectorLayer.Create"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorLayer 方法。创建图层并打开以添加新要素。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorLayer 方法。创建图层并打开以添加新要素"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis/vectorlayer/create/
 ---
 ## Create(string, FileDriver) {#create_4}
 
-创建图层并打开以添加新特征。
+创建图层并打开以添加新要素。
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver)
@@ -16,7 +16,7 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
@@ -29,7 +29,7 @@ public static VectorLayer Create(string path, FileDriver driver)
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -43,7 +43,7 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 ## Create(string, FileDriver, DriverOptions) {#create_5}
 
-创建图层并打开以添加新特征。
+创建图层并打开以添加新要素。
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
@@ -51,9 +51,9 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
@@ -65,7 +65,7 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -80,7 +80,7 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-创建图层并打开以添加新特征。
+创建图层并打开以添加新要素。
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
@@ -88,7 +88,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 
 ### 返回值
@@ -101,7 +101,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -116,7 +116,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-创建图层并打开以添加新特征。
+创建图层并打开以添加新要素。
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -124,9 +124,9 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
@@ -138,7 +138,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 | --- | --- |
 | ArgumentNullException | 路径为 `null`。 |
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
-| [GisException](../../gisexception/) | 写入要素到文件时出错。 |
+| [GisException](../../gisexception/) | 将要素写入文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
 
 ### 另见
@@ -163,7 +163,7 @@ public static VectorLayer Create(string path, FileDriver driver,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
@@ -178,7 +178,7 @@ public static VectorLayer Create(string path, FileDriver driver,
 | ArgumentNullException | 路径为 `null`。 |
 | [GisException](../../gisexception/) | 读取或写入要素到/从文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
-| NotSupportedException | 驱动程序不支持该空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查空间参考系统是否受支持。 |
+| NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 
 ### 另见
 
@@ -201,7 +201,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver,
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
@@ -216,7 +216,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver,
 | ArgumentNullException | 路径为 `null`。 |
 | [GisException](../../gisexception/) | 读取或写入要素到/从文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
-| NotSupportedException | 驱动程序不支持该空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查空间参考系统是否受支持。 |
+| NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 
 ### 另见
 
@@ -240,9 +240,9 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
+| 路径 | 字符串 | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
@@ -257,7 +257,7 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
 | [GisException](../../gisexception/) | 读取或写入要素到/从文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
-| NotSupportedException | 驱动程序不支持该空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查空间参考系统是否受支持。 |
+| NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 
 ### 另见
 
@@ -281,9 +281,9 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
+| 路径 | AbstractPath | 文件的路径。 |
 | 驱动程序 | FileDriver | 要使用的驱动程序。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 | spatialReferenceSystem | SpatialReferenceSystem | 空间参考系统。 |
 
 ### 返回值
@@ -298,7 +298,7 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 | ArgumentException | Options 对象的类型对该驱动程序不正确。 |
 | [GisException](../../gisexception/) | 读取或写入要素到/从文件时出错。 |
 | IOException | 发生了 I/O 错误。 |
-| NotSupportedException | 驱动程序不支持该空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查空间参考系统是否受支持。 |
+| NotSupportedException | 驱动程序不支持空间参考系统。使用 [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) 检查是否支持空间参考系统。 |
 
 ### 另见
 

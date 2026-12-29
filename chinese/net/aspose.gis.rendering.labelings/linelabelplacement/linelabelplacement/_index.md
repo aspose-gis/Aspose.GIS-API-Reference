@@ -1,6 +1,6 @@
 ---
 title: "LineLabelPlacement.LineLabelPlacement"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LineLabelPlacement 构造函数。创建新实例"
 type: docs
 weight: 10
@@ -32,7 +32,7 @@ public LineLabelPlacement(LineLabelPlacement other)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| other | LineLabelPlacement | 另一个用于复制数据的 [`LineLabelPlacement`](../)。 |
+| other | LineLabelPlacement | 要复制数据的另一个 [`LineLabelPlacement`](../)。 |
 
 ### 异常
 

@@ -1,14 +1,14 @@
 ---
 title: "FeatureAttributeCollection.Item"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeatureAttributeCollection 属性。获取或设置指定索引处的 FeatureAttribute"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeatureAttributeCollection 属性。获取或设置指定索引处的 FeatureAttribute。"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis/featureattributecollection/item/
 ---
 ## FeatureAttributeCollection indexer (1 of 2)
 
-获取或设置指定索引处的 [`FeatureAttribute`](../../featureattribute/)。
+获取或设置位于指定索引的 [`FeatureAttribute`](../../featureattribute/)。
 
 ```csharp
 public FeatureAttribute this[int index] { get; set; }

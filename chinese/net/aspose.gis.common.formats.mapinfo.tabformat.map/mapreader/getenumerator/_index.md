@@ -1,6 +1,6 @@
 ---
-title: "MapReader.GetEnumerator"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapReader.获取枚举器"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapReader 方法。"
 type: docs
 weight: 70

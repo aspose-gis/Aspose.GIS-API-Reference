@@ -1,6 +1,6 @@
 ---
 title: "FeatureAttribute.Lock"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "FeatureAttribute 方法。锁定此属性"
 type: docs
 weight: 120

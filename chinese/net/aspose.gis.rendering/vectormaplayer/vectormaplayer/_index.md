@@ -1,14 +1,14 @@
 ---
 title: "VectorMapLayer.VectorMapLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VectorMapLayer 构造函数。创建具有默认符号器的新实例"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VectorMapLayer 构造函数。 创建具有默认 Symbolizer 的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis.rendering/vectormaplayer/vectormaplayer/
 ---
 ## VectorMapLayer(FeaturesSequence) {#constructor}
 
-使用默认符号器创建新实例。
+使用默认符号化器创建新实例。
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence)
@@ -35,7 +35,7 @@ public VectorMapLayer(FeaturesSequence featuresSequence)
 
 ## VectorMapLayer(FeaturesSequence, VectorSymbolizer) {#constructor_1}
 
-使用默认符号器创建新实例。
+使用默认符号化器创建新实例。
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
@@ -44,7 +44,7 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | 要素序列。 |
-| 符号化器 | VectorSymbolizer | 用于渲染图层的符号器。如果 `null`，将使用默认符号器。 |
+| symbolizer | VectorSymbolizer | 用于渲染图层的 Symbolizer。如果 `null`，将使用默认 Symbolizer。 |
 
 ### 异常
 
@@ -64,7 +64,7 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 
 ## VectorMapLayer(FeaturesSequence, VectorSymbolizer, Labeling, SpatialReferenceSystem) {#constructor_2}
 
-使用默认符号器创建新实例。
+使用默认符号化器创建新实例。
 
 ```csharp
 public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, 
@@ -74,9 +74,9 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | featuresSequence | FeaturesSequence | 要素序列。 |
-| 符号化器 | VectorSymbolizer | 用于渲染图层的符号器。如果 `null`，将使用默认符号器。 |
-| labeling | Labeling | 用于标记图层中要素的标签方式。如果 `null`，将使用默认的 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)。 |
-| defaultReferenceSystem | SpatialReferenceSystem | 如果缺少源空间参考（layer\sequence），则指定其值。默认使用 **null**。 |
+| symbolizer | VectorSymbolizer | 用于渲染图层的 Symbolizer。如果 `null`，将使用默认 Symbolizer。 |
+| labeling | Labeling | 用于为图层中的要素标注的标注。如果 `null`，将使用默认的 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)。 |
+| defaultReferenceSystem | SpatialReferenceSystem | 如果缺少源空间参考（layer\\sequence），则指定其值。默认使用 **null**。 |
 
 ### 异常
 
@@ -98,7 +98,7 @@ public VectorMapLayer(FeaturesSequence featuresSequence, VectorSymbolizer symbol
 
 ## VectorMapLayer(VectorLayer, bool) {#constructor_6}
 
-使用默认符号器创建新实例。
+使用默认符号化器创建新实例。
 
 ```csharp
 public VectorMapLayer(VectorLayer layer, bool keepOpen = true)
@@ -135,7 +135,7 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, bool keepO
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图层 | VectorLayer | 矢量图层。 |
-| 符号化器 | VectorSymbolizer | 用于渲染图层的符号器。如果 `null`，将使用默认符号器。 |
+| symbolizer | VectorSymbolizer | 用于渲染图层的 Symbolizer。如果 `null`，将使用默认 Symbolizer。 |
 | keepOpen | Boolean | `true` 表示在 [`VectorMapLayer`](../) 对象被释放后保持图层打开；否则为 `false`。 |
 
 ### 异常
@@ -166,8 +166,8 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图层 | VectorLayer | 矢量图层。 |
-| 符号化器 | VectorSymbolizer | 用于渲染图层的符号器。如果 `null`，将使用默认符号器。 |
-| labeling | Labeling | 用于标记图层中要素的标签方式。如果 `null`，将使用默认的 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)。 |
+| symbolizer | VectorSymbolizer | 用于渲染图层的 Symbolizer。如果 `null`，将使用默认 Symbolizer。 |
+| labeling | Labeling | 用于为图层中的要素标注的标注。如果 `null`，将使用默认的 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)。 |
 | keepOpen | Boolean | `true` 表示在 [`VectorMapLayer`](../) 对象被释放后保持图层打开；否则为 `false`。 |
 
 ### 异常
@@ -199,9 +199,9 @@ public VectorMapLayer(VectorLayer layer, VectorSymbolizer symbolizer, Labeling l
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | 图层 | VectorLayer | 矢量图层。 |
-| 符号化器 | VectorSymbolizer | 用于渲染图层的符号器。如果 `null`，将使用默认符号器。 |
-| labeling | Labeling | 用于标记图层中要素的标签方式。如果 `null`，将使用默认的 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)。 |
-| defaultReferenceSystem | SpatialReferenceSystem | 如果缺少源空间参考（layer\sequence），则指定其值。默认使用 **null**。 |
+| symbolizer | VectorSymbolizer | 用于渲染图层的 Symbolizer。如果 `null`，将使用默认 Symbolizer。 |
+| labeling | Labeling | 用于为图层中的要素标注的标注。如果 `null`，将使用默认的 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)。 |
+| defaultReferenceSystem | SpatialReferenceSystem | 如果缺少源空间参考（layer\\sequence），则指定其值。默认使用 **null**。 |
 | keepOpen | Boolean | `true` 表示在 [`VectorMapLayer`](../) 对象被释放后保持图层打开；否则为 `false`。 |
 
 ### 异常

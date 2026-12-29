@@ -1,7 +1,7 @@
 ---
-title: "GeographicCrsEntry.ToWgs84EntryIndex"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicCrsEntry 属性。"
+title: "GeographicCrsEntry.转Wgs84条目索引"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicCrsEntry 属性."
 type: docs
 weight: 70
 url: /zh/net/aspose.gis.epsg/geographiccrsentry/towgs84entryindex/

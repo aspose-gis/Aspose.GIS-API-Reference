@@ -1,6 +1,6 @@
 ---
 title: "ICompoundCurve.Item"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "ICompoundCurve 属性。获取指定索引处的 ICurve"
 type: docs
 weight: 20
@@ -16,11 +16,11 @@ public ICurve this[int index] { get; }
 
 | 参数 | 描述 |
 | --- | --- |
-| 索引 | 索引。 |
+| 索引 | 该索引。 |
 
 ### Property Value
 
-[`ICurve`](../../icurve/)。
+该 [`ICurve`](../../icurve/)。
 
 ### 另见
 

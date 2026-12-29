@@ -1,7 +1,7 @@
 ---
 title: "GeographicSpatialReferenceSystem.AsGeographic"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicSpatialReferenceSystem 属性。返回此对象"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicSpatialReferenceSystem 属性。 返回 this"
 type: docs
 weight: 20
 url: /zh/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/

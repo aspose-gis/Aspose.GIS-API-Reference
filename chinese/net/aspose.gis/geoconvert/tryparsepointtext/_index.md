@@ -1,7 +1,7 @@
 ---
 title: "GeoConvert.TryParsePointText"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeoConvert 方法。将包含坐标的字符串转换为 IPoint 对象。返回值指示转换是成功还是失败"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeoConvert 方法。将包含坐标的字符串转换为 IPoint 对象。返回值指示转换是成功还是失败。"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis/geoconvert/tryparsepointtext/

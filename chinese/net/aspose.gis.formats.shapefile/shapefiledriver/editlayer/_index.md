@@ -1,14 +1,14 @@
 ---
 title: "ShapefileDriver.EditLayer"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ShapefileDriver 方法。打开图层进行编辑"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ShapefileDriver method. 打开图层进行编辑"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.formats.shapefile/shapefiledriver/editlayer/
 ---
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-以编辑模式打开图层。
+以编辑方式打开图层。
 
 ```csharp
 public override VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
@@ -16,12 +16,12 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | DriverOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | DriverOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 异常
 
@@ -45,7 +45,7 @@ public override VectorLayer EditLayer(AbstractPath path, DriverOptions options =
 
 ## EditLayer(string, ShapefileOptions) {#editlayer_3}
 
-以编辑模式打开图层。
+以编辑方式打开图层。
 
 ```csharp
 public VectorLayer EditLayer(string path, ShapefileOptions options = null)
@@ -53,12 +53,12 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | 字符串 | 文件的路径。 |
-| options | ShapefileOptions | 驱动程序特定的选项。 |
+| 路径 | 字符串 | 文件的路径。 |
+| 选项 | ShapefileOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 另见
 
@@ -72,7 +72,7 @@ public VectorLayer EditLayer(string path, ShapefileOptions options = null)
 
 ## EditLayer(AbstractPath, ShapefileOptions) {#editlayer_1}
 
-以编辑模式打开图层。
+以编辑方式打开图层。
 
 ```csharp
 public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
@@ -80,12 +80,12 @@ public VectorLayer EditLayer(AbstractPath path, ShapefileOptions options = null)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| path | AbstractPath | 文件的路径。 |
-| options | ShapefileOptions | 驱动程序特定的选项。 |
+| 路径 | AbstractPath | 文件的路径。 |
+| 选项 | ShapefileOptions | 特定于驱动程序的选项。 |
 
 ### 返回值
 
-[`VectorLayer`](../../../aspose.gis/vectorlayer/) 的实例。
+一个实例 [`VectorLayer`](../../../aspose.gis/vectorlayer/)。
 
 ### 另见
 

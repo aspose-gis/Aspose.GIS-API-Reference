@@ -1,7 +1,7 @@
 ---
 title: "VerticalSpatialReferenceSystem.VerticalUnit"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "VerticalSpatialReferenceSystem 属性。此 SRS 使用的单位"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "VerticalSpatialReferenceSystem 属性。此 SRS 中使用的单位"
 type: docs
 weight: 90
 url: /zh/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticalunit/

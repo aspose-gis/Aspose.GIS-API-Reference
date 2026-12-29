@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.SymDifference"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。构建此几何对象与指定几何对象之间的对称差。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。构建此几何体与指定几何体之间的对称差"
 type: docs
 weight: 330
 url: /zh/net/aspose.gis.geometries/igeometry/symdifference/
 ---
 ## IGeometry.SymDifference method
 
-构建此几何体与指定几何体的对称差。
+构建此几何体与指定几何体之间的对称差。
 
 ```csharp
 public IGeometry SymDifference(IGeometry other)

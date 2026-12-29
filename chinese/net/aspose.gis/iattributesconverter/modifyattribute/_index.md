@@ -1,14 +1,14 @@
 ---
 title: "IAttributesConverter.ModifyAttribute"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IAttributesConverter 方法。根据目标图层的需要调整 FeatureAttribute"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IAttributesConverter 方法。根据目标图层的需要调整 FeatureAttribute。"
 type: docs
 weight: 10
 url: /zh/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-根据目标图层的需要调整一个[`FeatureAttribute`](../../featureattribute/)。
+根据目标图层的需要调整 [`FeatureAttribute`](../../featureattribute/)。
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)

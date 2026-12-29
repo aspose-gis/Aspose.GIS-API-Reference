@@ -1,7 +1,7 @@
 ---
 title: "类 License"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.License 类。提供对组件授权的方法"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.License 类。提供对组件授权的方法。"
 type: docs
 weight: 3410
 url: /zh/net/aspose.gis/license/

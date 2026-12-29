@@ -1,14 +1,14 @@
 ---
 title: "Geometry.FromText"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Geometry 方法。根据其 WellKnown Text 表示创建几何体"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 方法。从其 WellKnown Text 表示创建几何体。"
 type: docs
 weight: 480
 url: /zh/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
 
-从其已知文本（Well-Known Text）表示创建几何体。
+从其 Well-Known Text 表示创建几何体。
 
 ```csharp
 public static IGeometry FromText(string wkt)
@@ -41,7 +41,7 @@ public static IGeometry FromText(string wkt)
 
 ## FromText(string, SpatialReferenceSystem) {#fromtext_1}
 
-从其已知文本（Well-Known Text）表示创建几何体。
+从其 Well-Known Text 表示创建几何体。
 
 ```csharp
 public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialReferenceSystem)

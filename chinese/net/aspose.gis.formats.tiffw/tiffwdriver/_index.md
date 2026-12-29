@@ -1,7 +1,7 @@
 ---
 title: "类 TiffWDriver"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Formats.TiffW.TiffWDriver 类. 用于 TiffW 栅格的驱动程序"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Formats.TiffW.TiffWDriver 类。TiffW 栅格的驱动程序"
 type: docs
 weight: 2350
 url: /zh/net/aspose.gis.formats.tiffw/tiffwdriver/
@@ -24,10 +24,10 @@ public class TiffWDriver : WorldRasterDriver
 
 | 名称 | 描述 |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.worldfile/worldrasterdriver/openlayer/)(AbstractPath) | 打开一个图层进行读取。（2 种方法） |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | 打开该图层进行读取。 |
-| override [OpenLayer](../../aspose.gis.formats.tiffw/tiffwdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | 打开该图层进行读取。 |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | 打开该图层进行读取。 |
+| [OpenLayer](../../aspose.gis.formats.worldfile/worldrasterdriver/openlayer/)(AbstractPath) | 打开一个图层进行读取。（2 个方法） |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | 打开图层进行读取。 |
+| override [OpenLayer](../../aspose.gis.formats.tiffw/tiffwdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | 打开图层进行读取。 |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | 打开图层进行读取。 |
 
 ### 另见
 

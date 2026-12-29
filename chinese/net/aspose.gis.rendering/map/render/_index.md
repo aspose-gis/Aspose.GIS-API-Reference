@@ -1,7 +1,7 @@
 ---
 title: "Map.Render"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Map 方法。将地图渲染到文件中"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Map 方法。将地图渲染到文件中。"
 type: docs
 weight: 140
 url: /zh/net/aspose.gis.rendering/map/render/
@@ -17,7 +17,7 @@ public void Render(string outputPath, Renderer renderer)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | outputPath | 字符串 | 输出文件的路径。 |
-| 渲染器 | 渲染器 | 要使用的渲染器。 |
+| renderer | Renderer | 要使用的渲染器。 |
 
 ### 另见
 
@@ -39,7 +39,7 @@ public void Render(AbstractPath outputPath, Renderer renderer)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | outputPath | AbstractPath | 输出文件的路径。 |
-| 渲染器 | 渲染器 | 要使用的渲染器。 |
+| renderer | Renderer | 要使用的渲染器。 |
 
 ### 异常
 

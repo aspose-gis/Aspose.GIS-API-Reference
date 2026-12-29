@@ -1,7 +1,7 @@
 ---
 title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "GeographicSpatialReferenceSystemParameters 属性。描述纬度的轴。默认是指向北方的轴。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "GeographicSpatialReferenceSystemParameters 属性。描述纬度的轴。默认是指向北方的轴"
 type: docs
 weight: 50
 url: /zh/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/

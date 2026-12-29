@@ -1,6 +1,6 @@
 ---
 title: "MarkerCluster.Marker"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MarkerCluster 属性。指定聚类中心的标记符号化器"
 type: docs
 weight: 30
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.rendering.symbolizers/markercluster/marker/
 ---
 ## MarkerCluster.Marker property
 
-指定簇中心中的标记符号器。
+指定聚类中心中的标记符号化器。
 
 ```csharp
 public VectorSymbolizer Marker { get; set; }

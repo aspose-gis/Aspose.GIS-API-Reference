@@ -1,7 +1,7 @@
 ---
 title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "ProjectedSpatialReferenceSystemParameters 方法。获取具有指定名称的投影参数。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "ProjectedSpatialReferenceSystemParameters 方法。获取具有指定名称的投影参数"
 type: docs
 weight: 110
 url: /zh/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
@@ -27,7 +27,7 @@ public double GetProjectionParameter(string parameterName)
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 参数名称为 null。 |
-| InvalidOperationException | 未设置具有该名称的参数。 |
+| InvalidOperationException | 具有此名称的参数未设置。 |
 
 ### 另见
 

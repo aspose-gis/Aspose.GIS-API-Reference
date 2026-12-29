@@ -1,14 +1,14 @@
 ---
 title: "类 WorldRasterDriver"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Formats.WorldFile.WorldRasterDriver 类。用于带世界文件的栅格格式的驱动程序"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Formats.WorldFile.WorldRasterDriver 类。用于带有世界文件的栅格格式的驱动程序"
 type: docs
 weight: 2390
 url: /zh/net/aspose.gis.formats.worldfile/worldrasterdriver/
 ---
 ## WorldRasterDriver class
 
-用于带有世界文件的栅格格式的驱动程序。
+用于带有 world file 的栅格格式的驱动程序
 
 ```csharp
 public class WorldRasterDriver : RasterDriver
@@ -24,10 +24,10 @@ public class WorldRasterDriver : RasterDriver
 
 | 名称 | 描述 |
 | --- | --- |
-| [OpenLayer](../../aspose.gis.formats.worldfile/worldrasterdriver/openlayer/#openlayer)(AbstractPath) | 打开一个图层进行读取。（2 种方法） |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | 打开该图层进行读取。 |
-| override [OpenLayer](../../aspose.gis.formats.worldfile/worldrasterdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | 打开该图层进行读取。 |
-| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | 打开该图层进行读取。 |
+| [OpenLayer](../../aspose.gis.formats.worldfile/worldrasterdriver/openlayer/#openlayer)(AbstractPath) | 打开一个图层进行读取。（2 个方法） |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string) | 打开图层进行读取。 |
+| override [OpenLayer](../../aspose.gis.formats.worldfile/worldrasterdriver/openlayer/#openlayer_2)(AbstractPath, RasterDriverOptions) | 打开图层进行读取。 |
+| [OpenLayer](../../aspose.gis/rasterdriver/openlayer/)(string, RasterDriverOptions) | 打开图层进行读取。 |
 
 ### 另见
 

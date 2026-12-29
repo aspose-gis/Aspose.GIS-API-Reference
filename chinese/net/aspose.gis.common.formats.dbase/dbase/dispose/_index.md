@@ -1,6 +1,6 @@
 ---
-title: "DBase.释放"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "DBase.Dispose"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "DBase 方法。"
 type: docs
 weight: 100

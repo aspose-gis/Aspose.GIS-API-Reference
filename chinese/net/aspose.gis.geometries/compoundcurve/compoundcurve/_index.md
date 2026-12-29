@@ -1,6 +1,6 @@
 ---
 title: "CompoundCurve.CompoundCurve"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "CompoundCurve 构造函数。初始化 CompoundCurve 类的新实例"
 type: docs
 weight: 10
@@ -39,7 +39,7 @@ public CompoundCurve(IEnumerable<ICurve> curves)
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentNullException | 参数或其任何元素为 `null`。 |
-| ArgumentException | 至少存在两个非空的空间参考系统且它们不相等。 |
+| ArgumentException | 至少存在两个非空的空间参考系统且它们彼此不相等。 |
 
 ### 另见
 

@@ -1,6 +1,6 @@
 ---
 title: "InFileOptions.ArrayAsString"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "InFileOptions 属性。是否将 JSON 字符串、整数或实数数组暴露为字符串"
 type: docs
 weight: 20

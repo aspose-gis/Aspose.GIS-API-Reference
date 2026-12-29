@@ -1,6 +1,6 @@
 ---
 title: "CurveBuilder.ArcTo"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "CurveBuilder 方法。"
 type: docs
 weight: 40

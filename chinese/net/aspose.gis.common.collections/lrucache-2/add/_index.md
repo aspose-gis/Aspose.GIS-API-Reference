@@ -1,6 +1,6 @@
 ---
 title: "LruCache2.Add"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "LruCache 方法。"
 type: docs
 weight: 40

@@ -1,6 +1,6 @@
 ---
-title: "MapHeader.距离单位代码"
-second_title: "Aspose.GIS for .NET API 参考文档"
+title: "MapHeader.DistanceUnitsCode"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "MapHeader 属性。"
 type: docs
 weight: 90

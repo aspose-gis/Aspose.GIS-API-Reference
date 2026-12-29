@@ -1,14 +1,14 @@
 ---
 title: "Unit.Meter"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Unit 属性。获取表示米的 Unit"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Unit 属性。获取表示米的单位"
 type: docs
 weight: 30
 url: /zh/net/aspose.gis.spatialreferencing/unit/meter/
 ---
 ## Unit.Meter property
 
-获取表示米的 Unit。
+获取表示米的单位。
 
 ```csharp
 public static Unit Meter { get; }

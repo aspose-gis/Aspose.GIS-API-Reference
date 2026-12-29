@@ -1,7 +1,7 @@
 ---
 title: "IGeometry.GetLength"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。计算此几何对象的长度。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。计算此几何体的长度"
 type: docs
 weight: 250
 url: /zh/net/aspose.gis.geometries/igeometry/getlength/

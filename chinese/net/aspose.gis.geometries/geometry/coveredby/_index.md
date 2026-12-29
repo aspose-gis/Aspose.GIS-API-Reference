@@ -1,14 +1,14 @@
 ---
 title: "Geometry.CoveredBy"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "几何方法。确定此几何是否被指定的几何覆盖"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Geometry 方法。确定此几何是否被指定的几何覆盖"
 type: docs
 weight: 150
 url: /zh/net/aspose.gis.geometries/geometry/coveredby/
 ---
 ## Geometry.CoveredBy method
 
-确定此几何体是否被指定的几何体覆盖。
+确定此几何体是否被指定几何体覆盖。
 
 ```csharp
 public bool CoveredBy(IGeometry other)
@@ -28,7 +28,7 @@ public bool CoveredBy(IGeometry other)
 | --- | --- |
 | ArgumentNullException | 参数为 `null`。 |
 | ArgumentException | 其中一个几何体无效，导致操作无法完成。 |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 的几何体空间参考系统不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 不等价。您可以使用 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 将几何体转换为相同的空间参考系统。 |
 
 ## 备注
 

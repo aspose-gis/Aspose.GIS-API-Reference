@@ -1,6 +1,6 @@
 ---
 title: "SimpleLabeling.LabelExpression"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SimpleLabeling 属性。提供自定义和格式化标签文本的方法。如果设置，将覆盖 LabelAttribute。必须在渲染前设置 LabelAttribute 或 LabelExpression，否则会抛出 InvalidOperationException。"
 type: docs
 weight: 110

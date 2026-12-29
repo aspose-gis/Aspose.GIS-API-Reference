@@ -1,6 +1,6 @@
 ---
 title: "Dataset.RemoveLayerAt"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Dataset 方法。移除指定索引处的矢量图层"
 type: docs
 weight: 160
@@ -23,7 +23,7 @@ public virtual void RemoveLayerAt(int index)
 | 异常 | 条件 |
 | --- | --- |
 | ArgumentOutOfRangeException | 索引超出范围。 |
-| NotSupportedException | 不支持删除图层。 |
+| NotSupportedException | 不支持移除图层。 |
 | IOException | 发生了 I/O 错误。 |
 | [GisException](../../gisexception/) | 删除图层时出错。 |
 

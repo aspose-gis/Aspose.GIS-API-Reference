@@ -1,6 +1,6 @@
 ---
 title: "枚举 MapSizeModes"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "Aspose.Gis.GeoTools.LayersMap.MapSizeModes 枚举。LayersMapBuilder 的地图大小模式"
 type: docs
 weight: 2540
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geotools.layersmap/mapsizemodes/
 ---
 ## MapSizeModes enumeration
 
-[`LayersMapBuilder`](../layersmapbuilder/) 的地图大小模式。
+用于[`LayersMapBuilder`](../layersmapbuilder/)的地图尺寸模式。
 
 ```csharp
 public enum MapSizeModes
@@ -18,9 +18,9 @@ public enum MapSizeModes
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| None | `0` | 未知的大小模式。 |
-| Auto | `1` | 自动地图大小。 |
-| Custom | `2` | 使用选项 [`Width`](../mapoptions/width/) 和 [`Height`](../mapoptions/height/) 的尺寸。 |
+| None | `0` | 未知的尺寸模式。 |
+| Auto | `1` | 自动地图尺寸。 |
+| Custom | `2` | 使用选项[`Width`](../mapoptions/width/)和[`Height`](../mapoptions/height/)中的尺寸。 |
 
 ### 另见
 

@@ -1,6 +1,6 @@
 ---
 title: "SystemDrawingAdapter.GetCellDescent"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "SystemDrawingAdapter 方法。"
 type: docs
 weight: 90

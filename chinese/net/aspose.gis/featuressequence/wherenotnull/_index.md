@@ -1,7 +1,7 @@
 ---
 title: "FeaturesSequence.WhereNotNull"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeaturesSequence 方法。选择属性不等于 null 的特征"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeaturesSequence 方法。选择属性不等于 null 的要素"
 type: docs
 weight: 130
 url: /zh/net/aspose.gis/featuressequence/wherenotnull/
@@ -20,7 +20,7 @@ public virtual FeaturesSequence WhereNotNull(string attributeName)
 
 ### 返回值
 
-属性值不等于 null 的特征。
+属性值不等于 null 的要素。
 
 ### 异常
 

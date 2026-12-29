@@ -1,14 +1,14 @@
 ---
 title: "IGeometry.SpatiallyEquals"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "IGeometry 方法。确定此几何对象是否在空间上等于指定的几何对象。"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "IGeometry 方法。确定此几何体是否在空间上等于指定几何体"
 type: docs
 weight: 320
 url: /zh/net/aspose.gis.geometries/igeometry/spatiallyequals/
 ---
 ## IGeometry.SpatiallyEquals method
 
-确定此几何体在空间上是否等于指定的几何体。
+确定此几何体在空间上是否等于指定几何体。
 
 ```csharp
 public bool SpatiallyEquals(IGeometry other)

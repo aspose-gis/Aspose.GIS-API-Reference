@@ -1,7 +1,7 @@
 ---
 title: "类 MarkerCluster"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "Aspose.Gis.Rendering.Symbolizers.MarkerCluster 类。标记簇符号器"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerCluster 类。标记聚类符号化器"
 type: docs
 weight: 4290
 url: /zh/net/aspose.gis.rendering.symbolizers/markercluster/
@@ -25,9 +25,9 @@ public class MarkerCluster : VectorSymbolizer
 
 | 名称 | 描述 |
 | --- | --- |
-| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | 在渲染簇中心之前，用于配置此符号器的回调。 |
-| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | 指定簇中心中的标记符号器。 |
-| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | 指定嵌套簇点的标记符号器。默认是 [`Null`](../vectorsymbolizer/null/)。 |
+| [FeaturesBasedConfiguration](../../aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/) { get; set; } | 一个回调，用于在渲染聚类中心之前配置此符号化器。 |
+| [Marker](../../aspose.gis.rendering.symbolizers/markercluster/marker/) { get; set; } | 指定聚类中心中的标记符号化器。 |
+| [NestedMarker](../../aspose.gis.rendering.symbolizers/markercluster/nestedmarker/) { get; set; } | 指定嵌套聚类点的标记符号化器。默认是 [`Null`](../vectorsymbolizer/null/)。 |
 
 ### 另见
 

@@ -1,6 +1,6 @@
 ---
 title: "GeometryOperations.GetCenterlineLength"
-second_title: "Aspose.GIS for .NET API 参考文档"
+second_title: "Aspose.GIS for .NET API 参考"
 description: "GeometryOperations 方法。获取中心线长度"
 type: docs
 weight: 60
@@ -8,7 +8,7 @@ url: /zh/net/aspose.gis.geotools/geometryoperations/getcenterlinelength/
 ---
 ## GetCenterlineLength(IEnumerable&lt;Point&gt;) {#getcenterlinelength_1}
 
-获取中心线长度
+获取中心线长度。
 
 ```csharp
 public static double GetCenterlineLength(IEnumerable<Point> sites)
@@ -16,11 +16,11 @@ public static double GetCenterlineLength(IEnumerable<Point> sites)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 站点 | IEnumerable`1 | 点集合（站点） |
+| 站点 | IEnumerable`1 | 点的集合（站点） |
 
 ### 返回值
 
-中心线边的长度
+中心线边缘的长度
 
 ### 另见
 
@@ -33,7 +33,7 @@ public static double GetCenterlineLength(IEnumerable<Point> sites)
 
 ## GetCenterlineLength(Polygon) {#getcenterlinelength}
 
-获取中心线长度
+获取中心线长度。
 
 ```csharp
 public static double GetCenterlineLength(Polygon polygon)
@@ -45,7 +45,7 @@ public static double GetCenterlineLength(Polygon polygon)
 
 ### 返回值
 
-中心线边的长度
+中心线边缘的长度
 
 ### 另见
 

@@ -1,14 +1,14 @@
 ---
 title: "FeaturesSequence.WhereUnset"
-second_title: "Aspose.GIS for .NET API 参考文档"
-description: "FeaturesSequence 方法。选择指定属性未设置的特征"
+second_title: "Aspose.GIS for .NET API 参考"
+description: "FeaturesSequence 方法。选择指定属性未设置的要素"
 type: docs
 weight: 180
 url: /zh/net/aspose.gis/featuressequence/whereunset/
 ---
 ## FeaturesSequence.WhereUnset method
 
-选择指定属性未设置的要素。
+选择未设置指定属性的要素。
 
 ```csharp
 public virtual FeaturesSequence WhereUnset(string attributeName)
@@ -20,7 +20,7 @@ public virtual FeaturesSequence WhereUnset(string attributeName)
 
 ### 返回值
 
-属性值未设置的特征。
+属性值未设置的要素。
 
 ### 另见
 
