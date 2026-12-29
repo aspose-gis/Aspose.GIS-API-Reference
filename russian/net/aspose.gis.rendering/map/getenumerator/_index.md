@@ -1,7 +1,7 @@
 ---
-title: Map.GetEnumerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map метод. Возвращает перечислитель который перебирает слои на карте.
+title: "Map.GetEnumerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Map. Возвращает перечислитель, который проходит по слоям карты"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.rendering/map/getenumerator/
@@ -16,13 +16,13 @@ public IEnumerator<MapLayer> GetEnumerator()
 
 ### Возвращаемое значение
 
-Перечислитель, который можно использовать для перебора слоев на карте.
+Перечислитель, который можно использовать для обхода слоёв карты.
 
-### Смотрите также
+### См. также
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

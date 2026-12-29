@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.DataType
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает тип данных атрибута.
+title: "FeatureAttribute.DataType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Получает тип данных атрибута."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/featureattribute/datatype/
@@ -14,7 +14,7 @@ url: /ru/net/aspose.gis/featureattribute/datatype/
 public AttributeDataType DataType { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип данных атрибута.
 
@@ -24,11 +24,11 @@ public AttributeDataType DataType { get; set; }
 | --- | --- |
 | InvalidOperationException | Атрибут заблокирован. |
 
-### Смотрите также
+### См. также
 
 * enum [AttributeDataType](../../attributedatatype/)
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

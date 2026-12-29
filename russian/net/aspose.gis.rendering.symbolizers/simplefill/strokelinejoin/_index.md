@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeLineJoin
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill свойство. Определяет способ отображения линий на пересечении линейных сегментов.
+title: "SimpleFill.StrokeLineJoin"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SimpleFill свойство. Определяет, как линии отображаются при пересечении отрезков"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/strokelinejoin/
 ---
 ## SimpleFill.StrokeLineJoin property
 
-Определяет способ отображения линий на пересечении линейных сегментов.
+Определяет, как линии отрисовываются на пересечении сегментов линии.
 
 ```csharp
 public LineJoin StrokeLineJoin { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [LineJoin](../../../aspose.gis.rendering/linejoin/)
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointGeneratorOptions метод. Возвращает строку которая представляет текущий объект.
+title: "PointGeneratorOptions.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод PointGeneratorOptions. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geotools/pointgeneratoroptions/tostring/
 ---
 ## PointGeneratorOptions.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [PointGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

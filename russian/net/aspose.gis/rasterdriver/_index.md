@@ -1,20 +1,20 @@
 ---
-title: Class RasterDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.RasterDriver сорт. Драйвер для определенного растрового формата.
+title: "Класс RasterDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.RasterDriver. Драйвер для определённого растрового формата"
 type: docs
-weight: 1460
+weight: 3900
 url: /ru/net/aspose.gis/rasterdriver/
 ---
 ## RasterDriver class
 
-Драйвер для определенного растрового формата.
+Драйвер для конкретного растрового формата.
 
 ```csharp
 public abstract class RasterDriver : Driver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -29,10 +29,10 @@ public abstract class RasterDriver : Driver
 | abstract [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_1)(AbstractPath, RasterDriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/rasterdriver/openlayer/#openlayer_3)(string, RasterDriverOptions) | Открывает слой для чтения. |
 
-### Смотрите также
+### См. также
 
 * class [Driver](../driver/)
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

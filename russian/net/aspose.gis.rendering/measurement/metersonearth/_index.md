@@ -1,14 +1,14 @@
 ---
-title: Measurement.MetersOnEarth
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Возвращает новый экземплярИзмерение что представляет длину в метрах на Земле.
+title: "Measurement.MetersOnEarth"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Возвращает новый экземпляр Measurement, представляющий длину в метрах на Земле"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering/measurement/metersonearth/
 ---
 ## Measurement.MetersOnEarth method
 
-Возвращает новый экземпляр`Измерение` что представляет длину в метрах на Земле.
+Возвращает новый экземпляр `Measurement`, представляющий длину в метрах на Земле.
 
 ```csharp
 public static Measurement MetersOnEarth(double value)
@@ -16,16 +16,16 @@ public static Measurement MetersOnEarth(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Количество метров. |
+| значение | Double | Количество метров. |
 
 ### Возвращаемое значение
 
-Новый экземпляр`Измерение` сорт.
+Новый экземпляр класса `Measurement`.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

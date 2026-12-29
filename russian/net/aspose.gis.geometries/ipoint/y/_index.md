@@ -1,23 +1,23 @@
 ---
-title: IPoint.Y
-second_title: Справочник по Aspose.GIS for .NET API
-description: IPoint свойство. Получает координату y.
+title: "IPoint.Y"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IPoint. Возвращает координату y."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/ipoint/y/
 ---
 ## IPoint.Y property
 
-Получает координату y.
+Получает y‑координату.
 
 ```csharp
 public double Y { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../)
-* пространство имен [Aspose.Gis.Geometries](../../ipoint/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

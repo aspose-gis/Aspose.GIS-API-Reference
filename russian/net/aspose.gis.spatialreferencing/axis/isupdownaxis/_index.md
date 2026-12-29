@@ -1,23 +1,23 @@
 ---
-title: Axis.IsUpDownAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Axis свойство. Определяет является ли направление оси вверх или вниз.
+title: "Axis.IsUpDownAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Axis свойство. Определяет, является ли направление оси Вверх или Вниз"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/axis/isupdownaxis/
 ---
 ## Axis.IsUpDownAxis property
 
-Определяет, является ли направление оси вверх или вниз.
+Определяет, направлена ли ось вверх или вниз.
 
 ```csharp
 public bool IsUpDownAxis { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Axis](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../axis/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

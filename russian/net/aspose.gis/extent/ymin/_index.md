@@ -1,7 +1,7 @@
 ---
-title: Extent.YMin
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. Минимальное значение координаты Y.
+title: "Extent.YMin"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. Минимальное значение координаты Y."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis/extent/ymin/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/extent/ymin/
 public double YMin { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

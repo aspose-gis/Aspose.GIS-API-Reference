@@ -1,9 +1,9 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: Справочник по Aspose.GIS for .NET API
-description: Dataset метод. Открывает слой по указанному индексу для чтения.
+title: "Dataset.OpenLayerAt"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Dataset. Открывает слой по указанному индексу для чтения"
 type: docs
-weight: 120
+weight: 140
 url: /ru/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
@@ -16,8 +16,8 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс слоя, который нужно открыть. |
-| options | DriverOptions | Открытые варианты. |
+| индекс | Int32 | Индекс слоя для открытия. |
+| параметры | DriverOptions | Параметры открытия. |
 
 ### Возвращаемое значение
 
@@ -27,18 +27,18 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого набора данных. |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона |
-| ArgumentException | Объект параметров имеет неверный тип для этого набора данных. |
+| ArgumentException | Объект Options имеет неверный тип для этого набора данных. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона |
+| ArgumentException | Объект Options имеет неверный тип для этого набора данных. |
 | [GisException](../../gisexception/) | Ошибка чтения объекта из слоя. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* пространство имен [Aspose.Gis](../../dataset/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

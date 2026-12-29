@@ -1,7 +1,7 @@
 ---
-title: CircularString.StartPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: CircularString свойство. Возвращает копию начальной точки кривой.
+title: "CircularString.StartPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CircularString. Возвращает копию начальной точки кривой"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.geometries/circularstring/startpoint/
@@ -20,11 +20,11 @@ public override IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Геометрия пуста. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

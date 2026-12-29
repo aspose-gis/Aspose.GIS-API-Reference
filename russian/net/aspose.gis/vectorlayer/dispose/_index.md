@@ -1,23 +1,23 @@
 ---
-title: VectorLayer.Dispose
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Освобождает ресурсы используемыеVectorLayer .
+title: "VectorLayer.Dispose"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Освобождает ресурсы, используемые VectorLayer."
 type: docs
 weight: 120
 url: /ru/net/aspose.gis/vectorlayer/dispose/
 ---
 ## VectorLayer.Dispose method
 
-Освобождает ресурсы, используемые[`VectorLayer`](../) .
+Освобождает ресурсы, используемые [`VectorLayer`](../).
 
 ```csharp
 public void Dispose()
 ```
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

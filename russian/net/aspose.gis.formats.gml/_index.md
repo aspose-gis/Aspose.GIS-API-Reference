@@ -1,16 +1,16 @@
 ---
-title: Aspose.Gis.Formats.Gml
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Gml namespace предоставляет классы для работы с форматом GML.
+title: "Aspose.Gis.Formats.Gml"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Formats.Gml предоставляет классы для работы с форматом GML"
 type: docs
-weight: 90
+weight: 300
 url: /ru/net/aspose.gis.formats.gml/
 ---
-`Aspose.Gis.Formats.Gml` namespace предоставляет классы для работы с форматом GML.
+`Aspose.Gis.Formats.Gml` пространство имён предоставляет классы для работы с форматом GML.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [GmlDriver](./gmldriver/) | Драйвер для формата GML. |
 | [GmlOptions](./gmloptions/) | Параметры драйвера для формата GML. |

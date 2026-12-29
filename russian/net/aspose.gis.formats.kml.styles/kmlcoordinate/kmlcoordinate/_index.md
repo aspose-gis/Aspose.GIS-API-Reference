@@ -1,7 +1,7 @@
 ---
-title: KmlCoordinate.KmlCoordinate
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlCoordinate строитель. Конструктор по умолчанию.
+title: "KmlCoordinate.KmlCoordinate"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор KmlCoordinate. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/kmlcoordinate/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/kmlcoordinate/
 public KmlCoordinate()
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlCoordinate](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

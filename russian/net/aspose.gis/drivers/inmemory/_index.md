@@ -1,9 +1,9 @@
 ---
-title: Drivers.InMemory
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для работы с данными в памяти.
+title: "Drivers.InMemory"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для работы с данными в памяти"
 type: docs
-weight: 100
+weight: 130
 url: /ru/net/aspose.gis/drivers/inmemory/
 ---
 ## Drivers.InMemory property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/inmemory/
 public static InMemoryDriver InMemory { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [InMemoryDriver](../../../aspose.gis.formats.inmemory/inmemorydriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

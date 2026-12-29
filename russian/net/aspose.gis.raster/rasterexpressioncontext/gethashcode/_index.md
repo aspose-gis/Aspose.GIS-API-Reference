@@ -1,14 +1,14 @@
 ---
-title: RasterExpressionContext.GetHashCode
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterExpressionContext метод. Возвращает хэшкод для этого экземпляра.
+title: "RasterExpressionContext.GetHashCode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterExpressionContext. Возвращает хеш‑код для этого экземпляра"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.raster/rasterexpressioncontext/gethashcode/
 ---
 ## RasterExpressionContext.GetHashCode method
 
-Возвращает хэш-код для этого экземпляра.
+Возвращает хеш‑код этого экземпляра.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Возвращаемое значение
 
-32-битное целое число со знаком, которое является хэш-кодом для этого экземпляра.
+32‑разрядное знаковое целое, которое является хеш‑кодом для этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * struct [RasterExpressionContext](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

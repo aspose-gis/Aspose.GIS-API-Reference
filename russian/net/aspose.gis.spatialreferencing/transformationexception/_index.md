@@ -1,14 +1,14 @@
 ---
-title: Class TransformationException
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.TransformationException сорт. Исключение преобразования возникает когда возникает ошибка во время преобразования координат или во время создания преобразования.
+title: "Класс TransformationException"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.SpatialReferencing.TransformationException. Исключение трансформации выбрасывается, когда происходит ошибка при преобразовании координаты или при создании трансформации"
 type: docs
-weight: 2280
+weight: 4730
 url: /ru/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
 
-Исключение преобразования возникает, когда возникает ошибка во время преобразования координат или во время создания преобразования.
+Исключение трансформации выбрасывается, когда происходит ошибка во время преобразования координаты или создания трансформации.
 
 ```csharp
 public class TransformationException : Exception
@@ -22,9 +22,9 @@ public class TransformationException : Exception
 | [TransformationException](transformationexception/#constructor_1)(string) | Создать новый экземпляр. |
 | [TransformationException](transformationexception/#constructor_2)(string, Exception) | Создать новый экземпляр. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

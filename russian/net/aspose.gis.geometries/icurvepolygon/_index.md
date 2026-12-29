@@ -1,9 +1,9 @@
 ---
-title: Interface ICurvePolygon
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.ICurvePolygon интерфейс. Плоская поверхность определяемая 1 внешней границей и 0 или более внутренними границами.
+title: "Интерфейс ICurvePolygon"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Geometries.ICurvePolygon интерфейс. Плоская поверхность, определяемая 1 внешней границей и 0 или более внутренними границами"
 type: docs
-weight: 990
+weight: 2770
 url: /ru/net/aspose.gis.geometries/icurvepolygon/
 ---
 ## ICurvePolygon interface
@@ -14,23 +14,23 @@ url: /ru/net/aspose.gis.geometries/icurvepolygon/
 public interface ICurvePolygon : IEquatable<ICurvePolygon>, ISurface
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [ExteriorRing](../../aspose.gis.geometries/icurvepolygon/exteriorring/) { get; } | Получает внешнее кольцо. |
-| [InteriorRingsCount](../../aspose.gis.geometries/icurvepolygon/interiorringscount/) { get; } | Получает количество внутренних колец. |
+| [ExteriorRing](../../aspose.gis.geometries/icurvepolygon/exteriorring/) { get; } | Возвращает внешнее кольцо. |
+| [InteriorRingsCount](../../aspose.gis.geometries/icurvepolygon/interiorringscount/) { get; } | Возвращает количество внутренних колец. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [GetInteriorRing](../../aspose.gis.geometries/icurvepolygon/getinteriorring/)(int) | Получает внутреннее кольцо по его индексу. |
+| [GetInteriorRing](../../aspose.gis.geometries/icurvepolygon/getinteriorring/)(int) | Возвращает внутреннее кольцо по его индексу. |
 
-### Смотрите также
+### См. также
 
 * interface [ISurface](../isurface/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

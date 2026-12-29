@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.PrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystem свойство. Возврат нулевого меридиана этой SRS.
+title: "GeocentricSpatialReferenceSystem.PrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeocentricSpatialReferenceSystem свойство. Возвращает главный меридиан этой SRS"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/primemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.PrimeMeridian property
 
-Возврат нулевого меридиана этой SRS.
+Возвращает главный меридиан этой SRS.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeocentricSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

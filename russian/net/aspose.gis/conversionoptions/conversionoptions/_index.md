@@ -1,7 +1,7 @@
 ---
-title: ConversionOptions.ConversionOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: ConversionOptions строитель. Конструктор по умолчанию.
+title: "ConversionOptions.ConversionOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор ConversionOptions. Конструктор по умолчанию."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/conversionoptions/conversionoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/conversionoptions/conversionoptions/
 public ConversionOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [ConversionOptions](../)
-* пространство имен [Aspose.Gis](../../conversionoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

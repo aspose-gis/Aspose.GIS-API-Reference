@@ -1,23 +1,23 @@
 ---
-title: XyzConnection.Url
-second_title: Справочник по Aspose.GIS for .NET API
-description: XyzConnection свойство. Шаблон URLадреса.
+title: "XyzConnection.Url"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство XyzConnection. Шаблон URL"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.xyztile/xyzconnection/url/
 ---
 ## XyzConnection.Url property
 
-Шаблон URL-адреса.
+Шаблон URL.
 
 ```csharp
 public string Url { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [XyzConnection](../)
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

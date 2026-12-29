@@ -1,23 +1,23 @@
 ---
-title: CompoundCurve.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve свойство. Получает количество кривых вICompoundCurve .
+title: "CompoundCurve.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundCurve. Возвращает количество кривых в ICompoundCurve"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/compoundcurve/count/
 ---
 ## CompoundCurve.Count property
 
-Получает количество кривых в[`ICompoundCurve`](../../icompoundcurve/) .
+Возвращает количество кривых в [`ICompoundCurve`](../../icompoundcurve/).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

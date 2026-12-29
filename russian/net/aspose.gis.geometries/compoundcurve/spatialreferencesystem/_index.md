@@ -1,24 +1,24 @@
 ---
-title: CompoundCurve.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve свойство. Получает SpatialReferenceSystem этого экземпляра. Это свойство может бытьnull  если SpatialReferenceSystem не задана. Назначение новой SpatialReferenceSystem не приведет к преобразованию координат изменится только привязка.
+title: "CompoundCurve.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundCurve. Возвращает SpatialReferenceSystem этого объекта. Это свойство может быть null, если SpatialReferenceSystem не установлен. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.geometries/compoundcurve/spatialreferencesystem/
 ---
 ## CompoundCurve.SpatialReferenceSystem property
 
-Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть`null` , если SpatialReferenceSystem не задана. Назначение новой SpatialReferenceSystem не приведет к преобразованию координат, изменится только привязка.
+Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть `null`, если SpatialReferenceSystem не установлен. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

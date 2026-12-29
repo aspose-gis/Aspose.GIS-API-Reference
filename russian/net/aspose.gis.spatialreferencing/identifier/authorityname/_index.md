@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityName
-second_title: Справочник по Aspose.GIS for .NET API
-description: Identifier свойство. Имя органа давшегоAuthorityUniqueIdentifier .
+title: "Identifier.AuthorityName"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Identifier. Имя органа, который выдал AuthorityUniqueIdentifier"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/identifier/authorityname/
 ---
 ## Identifier.AuthorityName property
 
-Имя органа, давшего[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) .
+Имя органа, который выдал [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/).
 
 ```csharp
 public string AuthorityName { get; }
 ```
 
-### Примеры
+## Примеры
 
 EPSG
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../identifier/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CsvDriver.CreateLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvDriver метод. Создает слой и открывает его для добавления новых объектов.
+title: "CsvDriver.CreateLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CsvDriver. Создает слой и открывает его для добавления новых объектов."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.formats.csv/csvdriver/createlayer/
@@ -16,12 +16,12 @@ public VectorLayer CreateLayer(string path, CsvOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| options | CsvOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к файлу. |
+| параметры | CsvOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
@@ -29,13 +29,13 @@ public VectorLayer CreateLayer(string path, CsvOptions options)
 | --- | --- |
 | InvalidOperationException | Слой уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,12 +49,12 @@ public VectorLayer CreateLayer(AbstractPath path, CsvOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | CsvOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | CsvOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
@@ -62,14 +62,14 @@ public VectorLayer CreateLayer(AbstractPath path, CsvOptions options)
 | --- | --- |
 | InvalidOperationException | Слой уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [CsvDriver](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -84,13 +84,13 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
@@ -98,15 +98,15 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 | --- | --- |
 | InvalidOperationException | Слой уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -121,29 +121,29 @@ public VectorLayer CreateLayer(AbstractPath path, CsvOptions options,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | CsvOptions | Параметры, зависящие от драйвера. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | CsvOptions | Параметры, специфичные для драйвера. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
 | InvalidOperationException | Слой уже существует. |
-| NotSupportedException | Пространственная система отсчета не поддерживается драйвером. |
+| NotSupportedException | Система пространственных координат не поддерживается драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [CsvOptions](../../csvoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CsvDriver](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

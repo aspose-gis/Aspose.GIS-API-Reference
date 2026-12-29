@@ -1,7 +1,7 @@
 ---
-title: EsriAsciiOptions.EsriAsciiOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: EsriAsciiOptions строитель. Создать новый экземпляр.
+title: "EsriAsciiOptions.EsriAsciiOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор EsriAsciiOptions. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.esriascii/esriasciioptions/esriasciioptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.esriascii/esriasciioptions/esriasciioptions/
 public EsriAsciiOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [EsriAsciiOptions](../)
-* пространство имен [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciioptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: MarkerCluster.MarkerCluster
-second_title: Справочник по Aspose.GIS for .NET API
-description: MarkerCluster строитель. Инициализирует новый экземплярMarkerCluster класс.
+title: "MarkerCluster.MarkerCluster"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MarkerCluster. Инициализирует новый экземпляр класса MarkerCluster"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/markercluster/markercluster/
 ---
 ## MarkerCluster(Measurement) {#constructor}
 
-Инициализирует новый экземпляр[`MarkerCluster`](../) класс.
+Инициализирует новый экземпляр класса [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(Measurement distance)
@@ -16,7 +16,7 @@ public MarkerCluster(Measurement distance)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| distance | Measurement | Указывает расстояние, которое собирает ближайшие точки. |
+| distance | Measurement | Указывает расстояние, собирающее ближайшие точки. |
 
 ### Исключения
 
@@ -24,18 +24,18 @@ public MarkerCluster(Measurement distance)
 | --- | --- |
 | ArgumentOutOfRangeException | Аргумент меньше или равен нулю. |
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerCluster](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerCluster(MarkerCluster) {#constructor_1}
 
-Инициализирует новый экземпляр[`MarkerCluster`](../) класс.
+Инициализирует новый экземпляр класса [`MarkerCluster`](../).
 
 ```csharp
 public MarkerCluster(MarkerCluster other)
@@ -43,18 +43,18 @@ public MarkerCluster(MarkerCluster other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | MarkerCluster | Другой[`MarkerCluster`](../) для копирования данных. |
+| other | MarkerCluster | Другой [`MarkerCluster`](../), из которого копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [MarkerCluster](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

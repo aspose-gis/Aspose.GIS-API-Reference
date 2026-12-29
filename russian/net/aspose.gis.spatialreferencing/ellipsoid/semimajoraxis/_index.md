@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.SemiMajorAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Ellipsoid свойство. Большая полуось эллипсоида.
+title: "Ellipsoid.SemiMajorAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Ellipsoid свойство. Большая полуось эллипсоида"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/
 public double SemiMajorAxis { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Ellipsoid](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SavingOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: SavingOptions строитель. Конструктор по умолчанию.
+title: "SavingOptions.SavingOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор SavingOptions. Конструктор по умолчанию."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/savingoptions/savingoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/savingoptions/savingoptions/
 public SavingOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [SavingOptions](../)
-* пространство имен [Aspose.Gis](../../savingoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

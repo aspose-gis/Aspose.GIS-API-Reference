@@ -1,14 +1,14 @@
 ---
-title: LabelPlacement.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: LabelPlacement метод. Клонирует этот экземпляр.
+title: "LabelPlacement.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LabelPlacement. Создаёт клон этого экземпляра."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/labelplacement/clone/
 ---
 ## LabelPlacement.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public abstract LabelPlacement Clone()
@@ -18,10 +18,10 @@ public abstract LabelPlacement Clone()
 
 Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [LabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

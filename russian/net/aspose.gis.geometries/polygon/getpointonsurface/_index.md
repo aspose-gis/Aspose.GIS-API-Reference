@@ -1,14 +1,14 @@
 ---
-title: Polygon.GetPointOnSurface
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon метод. Находит точку которая гарантированно находится на этом многоугольнике.
+title: "Polygon.GetPointOnSurface"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Polygon. Находит точку, которая гарантированно находится на этом полигоне"
 type: docs
 weight: 140
 url: /ru/net/aspose.gis.geometries/polygon/getpointonsurface/
 ---
 ## Polygon.GetPointOnSurface method
 
-Находит точку, которая гарантированно находится на этом многоугольнике.
+Находит точку, которая гарантированно находится на этом полигоне.
 
 ```csharp
 public override IPoint GetPointOnSurface()
@@ -16,19 +16,19 @@ public override IPoint GetPointOnSurface()
 
 ### Возвращаемое значение
 
-Точка на этом многоугольнике. Пустая точка, если у этого многоугольника нет внутренней части.
+Точка на этом полигоне. Пустая точка, если у этого полигона нет внутренней части.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | Многоугольник недействителен, так что операция не может быть завершена. |
+| InvalidOperationException | Polygon недействителен таким образом, что операция не может быть выполнена. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

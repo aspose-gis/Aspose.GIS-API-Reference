@@ -1,30 +1,30 @@
 ---
-title: LinearRing.LinearRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: LinearRing строитель. Инициализирует новый экземплярLinearRing класс.
+title: "LinearRing.LinearRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "LinearRing конструктор. Инициализирует новый экземпляр класса LinearRing"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/linearring/linearring/
 ---
 ## LinearRing() {#constructor}
 
-Инициализирует новый экземпляр[`LinearRing`](../) класс.
+Инициализирует новый экземпляр класса [`LinearRing`](../).
 
 ```csharp
 public LinearRing()
 ```
 
-### Смотрите также
+### См. также
 
 * class [LinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../linearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(ILineString) {#constructor_1}
 
-Инициализирует новый экземпляр[`LinearRing`](../) класс.
+Инициализирует новый экземпляр класса [`LinearRing`](../).
 
 ```csharp
 public LinearRing(ILineString other)
@@ -32,26 +32,26 @@ public LinearRing(ILineString other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | ILineString | Другая строка для копирования данных. |
+| другой | ILineString | Другая линия, из которой копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * interface [ILineString](../../ilinestring/)
 * class [LinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../linearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LinearRing(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Инициализирует новый экземпляр[`LinearRing`](../) класс.
+Инициализирует новый экземпляр класса [`LinearRing`](../).
 
 ```csharp
 public LinearRing(IEnumerable<IPoint> collection)
@@ -59,19 +59,19 @@ public LinearRing(IEnumerable<IPoint> collection)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Сбор очков. |
+| коллекция | IEnumerable`1 | Коллекция точек. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [LinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../linearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

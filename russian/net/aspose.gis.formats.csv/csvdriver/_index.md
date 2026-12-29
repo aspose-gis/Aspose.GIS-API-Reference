@@ -1,9 +1,9 @@
 ---
-title: Class CsvDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Csv.CsvDriver сорт. Драйвер для формата CSV.
+title: "Класс CsvDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Csv.CsvDriver. Драйвер для формата CSV"
 type: docs
-weight: 190
+weight: 1690
 url: /ru/net/aspose.gis.formats.csv/csvdriver/
 ---
 ## CsvDriver class
@@ -20,14 +20,14 @@ public class CsvDriver : FileDriver
 | --- | --- |
 | [CsvDriver](csvdriver/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| override [CanCreateDatasets](../../aspose.gis.formats.csv/csvdriver/cancreatedatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать наборы данных. |
-| override [CanCreateLayers](../../aspose.gis.formats.csv/csvdriver/cancreatelayers/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать векторные слои. |
-| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать наборы данных. |
-| override [CanOpenLayers](../../aspose.gis.formats.csv/csvdriver/canopenlayers/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать векторные слои. |
+| override [CanCreateDatasets](../../aspose.gis.formats.csv/csvdriver/cancreatedatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| override [CanCreateLayers](../../aspose.gis.formats.csv/csvdriver/cancreatelayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| override [CanOpenLayers](../../aspose.gis.formats.csv/csvdriver/canopenlayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 
 ## Методы
 
@@ -60,12 +60,12 @@ public class CsvDriver : FileDriver
 | override [OpenLayer](../../aspose.gis.formats.csv/csvdriver/openlayer/#openlayer_1)(AbstractPath, DriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis.formats.csv/csvdriver/openlayer/#openlayer_5)(string, CsvOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/filedriver/openlayer/)(string, DriverOptions) | Открывает слой для чтения. |
-| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.csv/csvdriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли драйвером указанная система пространственной привязки. |
+| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.csv/csvdriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли указанная система координат драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../aspose.gis/filedriver/)
-* пространство имен [Aspose.Gis.Formats.Csv](../../aspose.gis.formats.csv/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Csv](../../aspose.gis.formats.csv/)
+* assembly [Aspose.GIS](../../)
 
 

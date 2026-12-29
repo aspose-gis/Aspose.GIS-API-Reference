@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystem.AsGeographic
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystem свойство. Возвращает это.
+title: "GeographicSpatialReferenceSystem.AsGeographic"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeographicSpatialReferenceSystem свойство. Возвращает this"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/asgeographic/
 ---
 ## GeographicSpatialReferenceSystem.AsGeographic property
 
-Возвращает это.
+Возвращает текущий объект.
 
 ```csharp
 public GeographicSpatialReferenceSystem AsGeographic { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

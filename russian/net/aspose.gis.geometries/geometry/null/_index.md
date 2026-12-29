@@ -1,24 +1,24 @@
 ---
-title: Geometry.Null
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry свойство. Получает экземпляр нулевой геометрии.
+title: "Geometry.Null"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Geometry. Возвращает экземпляр пустой (null) геометрии."
 type: docs
-weight: 450
+weight: 460
 url: /ru/net/aspose.gis.geometries/geometry/null/
 ---
 ## Geometry.Null property
 
-Получает экземпляр нулевой геометрии.
+Возвращает экземпляр пустой (null) геометрии.
 
 ```csharp
 public static IGeometry Null { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

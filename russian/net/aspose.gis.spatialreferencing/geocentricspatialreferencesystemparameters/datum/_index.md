@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Datum
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters свойство. Датам геоцентрической SRS. По умолчаниюWgs84 .
+title: "GeocentricSpatialReferenceSystemParameters.Datum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeocentricSpatialReferenceSystemParameters. Датум геоцентрической ССР. По умолчанию — Wgs84"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/datum/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Datum property
 
-Датам геоцентрической SRS. По умолчанию[`Wgs84`](../../geographicdatum/wgs84/) .
+Датум геоцентрической ССР. По умолчанию — [`Wgs84`](../../geographicdatum/wgs84/).
 
 ```csharp
 public GeographicDatum Datum { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

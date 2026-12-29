@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.HaloColor
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLabeling свойство. Цвет ореола обводки вокруг текста.
+title: "SimpleLabeling.HaloColor"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleLabeling. Цвет ореола вокруг текста"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.rendering.labelings/simplelabeling/halocolor/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering.labelings/simplelabeling/halocolor/
 public Color HaloColor { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: PointLabelPlacement.VerticalOffset
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointLabelPlacement свойство. Задает смещение по вертикали от местоположения точки до точки привязки меток.
+title: "PointLabelPlacement.VerticalOffset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PointLabelPlacement. Указывает вертикальное смещение от положения точки до точки привязки метки."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.labelings/pointlabelplacement/verticaloffset/
 ---
 ## PointLabelPlacement.VerticalOffset property
 
-Задает смещение по вертикали от местоположения точки до точки привязки меток.
+Указывает вертикальное смещение от положения точки до точки привязки метки.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [PointLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.DefaultValue
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает или задает значение атрибута указывающее на отсутствующие данные.
+title: "FeatureAttribute.DefaultValue"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Получает или задает значение атрибута, указывающее на отсутствие данных"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis/featureattribute/defaultvalue/
 ---
 ## FeatureAttribute.DefaultValue property
 
-Получает или задает значение атрибута, указывающее на отсутствующие данные.
+Получает или задает значение атрибута, указывающее на отсутствие данных.
 
 ```csharp
 public object DefaultValue { get; set; }
@@ -19,16 +19,16 @@ public object DefaultValue { get; set; }
 | исключение | условие |
 | --- | --- |
 | InvalidOperationException | Атрибут заблокирован. |
-| InvalidOperationException | Атрибут не позволяет`нулевой` ценности. |
+| InvalidOperationException | Атрибут не допускает значения `null`. |
 
-### Примечания
+## Примечания
 
-Это значение, представляющее отсутствующую часть информации, когда атрибут не позволяет`нулевой`value. Для атрибутов, которые позволяют`нулевой` ценности ([`CanBeNull`](../canbenull/) ==`истинный` ),`DefaultValue` является`нулевой` если явно не изменено.
+Это значение представляет отсутствующую информацию, когда атрибут не допускает значение `null`. Для атрибутов, которые допускают значение `null` ([`CanBeNull`](../canbenull/) == `true`), `DefaultValue` равно `null`, если явно не изменено.
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

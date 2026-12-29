@@ -1,9 +1,9 @@
 ---
-title: FileGdbOptions.ObjectIdFieldName
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbOptions свойство. Имя поля идентификатора объекта.
+title: "FileGdbOptions.ObjectIdFieldName"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FileGdbOptions. Имя поля идентификатора объекта"
 type: docs
-weight: 60
+weight: 90
 url: /ru/net/aspose.gis.formats.filegdb/filegdboptions/objectidfieldname/
 ---
 ## FileGdbOptions.ObjectIdFieldName property
@@ -18,16 +18,16 @@ public string ObjectIdFieldName { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Значение не является допустимым именем поля. Допустимое имя поля должно быть:  Будь не`null` и не пустойНачинайте с латинской буквы или символа подчеркиванияСодержат только латинские буквы, цифры или символы подчеркивания |
+| ArgumentException | Значение не является допустимым именем поля. Допустимое имя поля должно: Не быть `null` и не быть пустым; начинаться с латинской буквы или подчёркивания; содержать только латинские буквы, цифры или подчёркивания. |
 
-### Примечания
+## Примечания
 
-Это параметр создания, и он не влияет на чтение. Определяет имя поля идентификатора объекта (столбца). По умолчанию "OBJECTID". Если какой-либо атрибут в[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) имеет имя, равное значению этого свойства, то этот атрибут переименовывается.
+Это параметр создания и он не влияет на чтение и редактирование. Определяет имя поля идентификатора объекта (столбца). По умолчанию — "OBJECTID". Если любой атрибут в [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) имеет имя, равное значению этого свойства, то этот атрибут будет переименован.
 
-### Смотрите также
+### См. также
 
 * class [FileGdbOptions](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

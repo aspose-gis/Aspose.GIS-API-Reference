@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve метод. Клонирует этот экземпляр.
+title: "CompoundCurve.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundCurve. Клонирует этот экземпляр."
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.geometries/compoundcurve/clone/
 ---
 ## CompoundCurve.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

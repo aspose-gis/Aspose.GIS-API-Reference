@@ -1,7 +1,7 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: SqlServerOptions строитель. Создать новый экземпляр.
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор SqlServerOptions. Создаёт новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
 public SqlServerOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [SqlServerOptions](../)
-* пространство имен [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

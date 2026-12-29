@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.IMultiPoint интерфейс. АIMultiPoint является одномернымIGeometryCollection  элементы которогоIPoint с.
+title: "Интерфейс IMultiPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.Geometries.IMultiPoint. IMultiPoint — это одномерный IGeometryCollection, элементы которого являются IPoints"
 type: docs
-weight: 1060
+weight: 2840
 url: /ru/net/aspose.gis.geometries/imultipoint/
 ---
 ## IMultiPoint interface
 
-А`IMultiPoint` является одномерным[`IGeometryCollection`](../igeometrycollection/) , элементы которого[`IPoint`](../ipoint/) с.
+`IMultiPoint` — это одномерный [`IGeometryCollection`](../igeometrycollection/), элементы которого являются [`IPoint`](../ipoint/).
 
 ```csharp
 public interface IMultiPoint : IGeometryCollection
@@ -20,10 +20,10 @@ public interface IMultiPoint : IGeometryCollection
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultipoint/toeditable/)() | Получает редактируемую копию этой геометрии. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

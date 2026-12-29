@@ -1,30 +1,30 @@
 ---
-title: Enum VerticalAnchor
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.VerticalAnchor перечисление. Указывает сторону для выравнивания по вертикали.
+title: "Перечисление VerticalAnchor"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Указывает сторону, которую следует выравнивать по вертикали"
 type: docs
-weight: 1980
+weight: 4430
 url: /ru/net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 ## VerticalAnchor enumeration
 
-Указывает сторону для выравнивания по вертикали.
+Указывает сторону для вертикального выравнивания.
 
 ```csharp
 public enum VerticalAnchor
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
 | Center | `0` | Указывает, что центры будут выровнены. |
-| Top | `1` | Указывает, что верхние стороны будут выровнены. |
-| Bottom | `2` | Указывает, что нижние стороны будут выровнены |
+| Top | `1` | Указывает, что верхние стороны будут выравнены. |
+| Bottom | `2` | Указывает, что нижние стороны будут выравнены |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

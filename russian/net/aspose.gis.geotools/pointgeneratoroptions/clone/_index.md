@@ -1,14 +1,14 @@
 ---
-title: PointGeneratorOptions.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointGeneratorOptions метод. Клонировать объекты друг в друга.
+title: "PointGeneratorOptions.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод PointGeneratorOptions. Клонировать объект в другой"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geotools/pointgeneratoroptions/clone/
 ---
 ## PointGeneratorOptions.Clone method
 
-Клонировать объекты друг в друга.
+Клонировать объект в другой.
 
 ```csharp
 public PointGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public PointGeneratorOptions Clone()
 
 ### Возвращаемое значение
 
-Клонировать объект друг в друга[`PointGeneratorOptions`](../).
+Клонировать объект в другой [`PointGeneratorOptions`](../).
 
-### Смотрите также
+### См. также
 
 * class [PointGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

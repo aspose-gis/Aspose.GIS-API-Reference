@@ -1,14 +1,14 @@
 ---
-title: Class KmlLabelStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle сорт. Определяет способ отображения метки в географическом представлении.
+title: "Класс KmlLabelStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlLabelStyle. Указывает, как метка отображается в географическом представлении"
 type: docs
-weight: 530
+weight: 2170
 url: /ru/net/aspose.gis.formats.kml.styles/kmllabelstyle/
 ---
 ## KmlLabelStyle class
 
-Определяет способ отображения метки в географическом представлении.
+Указывает, как метка отображается в географическом представлении.
 
 ```csharp
 public class KmlLabelStyle : KmlAbstractColorStyle
@@ -20,18 +20,18 @@ public class KmlLabelStyle : KmlAbstractColorStyle
 | --- | --- |
 | [KmlLabelStyle](kmllabelstyle/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Определяет цвет графического элемента. Значение по умолчаниюWhite . |
-| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Определяет цветовой режим графического элемента. Значение по умолчанию: обычное. |
-| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Определяет масштабный коэффициент, применяемый к этикетке. Значение по умолчанию — «1». |
+| [Color](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/color/) { get; set; } | Указывает цвет графического элемента. Значение по умолчанию White. |
+| [ColorMode](../../aspose.gis.formats.kml.styles/kmlabstractcolorstyle/colormode/) { get; set; } | Указывает режим цвета графического элемента. Значение по умолчанию: normal. |
+| [Scale](../../aspose.gis.formats.kml.styles/kmllabelstyle/scale/) { get; set; } | Указывает коэффициент масштабирования, применяемый к метке. Значение по умолчанию — '1'. |
 
-### Смотрите также
+### См. также
 
 * class [KmlAbstractColorStyle](../kmlabstractcolorstyle/)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

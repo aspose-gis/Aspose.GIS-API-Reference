@@ -1,14 +1,14 @@
 ---
-title: StarGeneratorOptions.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions метод. Клонировать объекты друг в друга.
+title: "StarGeneratorOptions.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод StarGeneratorOptions. Клонировать объект в другой"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/clone/
 ---
 ## StarGeneratorOptions.Clone method
 
-Клонировать объекты друг в друга.
+Клонировать объект в другой.
 
 ```csharp
 public StarGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public StarGeneratorOptions Clone()
 
 ### Возвращаемое значение
 
-Клонировать объект друг в друга[`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
+Клонировать объект в другой [`PolygonGeneratorOptions`](../../polygongeneratoroptions/).
 
-### Смотрите также
+### См. также
 
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: DriverOptions.LinearizationTolerance
-second_title: Справочник по Aspose.GIS for .NET API
-description: DriverOptions свойство. Допуск используемый для линеаризации геометрии кривой.
+title: "DriverOptions.LinearizationTolerance"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство DriverOptions. Допуск, используемый для линеаризации криволинейных геометрий."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis/driveroptions/linearizationtolerance/
 ---
 ## DriverOptions.LinearizationTolerance property
 
-Допуск, используемый для линеаризации геометрии кривой.
+Допуск, используемый для линеаризации криволинейных геометрий.
 
 ```csharp
 public double LinearizationTolerance { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-Допуск для перехода к[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) перед добавлением геометрии.
+Допуск, передаваемый в [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) перед добавлением геометрий.
 
-### Примечания
+## Примечания
 
-Это параметры создания - не влияет на открытие. Если драйвер не поддерживает нелинейные геометрии, они автоматически линеаризуются. Это свойство задает аргумент для[`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/) метод, который используется для линеаризации.
+Это параметры создания — они не влияют на открытие. Если драйвер не поддерживает нелинейные геометрии, они автоматически линейзируются. Это свойство задает аргумент для метода [`ToLinearGeometry`](../../../aspose.gis.geometries/geometry/tolineargeometry/), который используется для линейзации.
 
-### Смотрите также
+### См. также
 
 * class [DriverOptions](../)
-* пространство имен [Aspose.Gis](../../driveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

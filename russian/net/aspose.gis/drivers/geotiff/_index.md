@@ -1,9 +1,9 @@
 ---
-title: Drivers.GeoTiff
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для растрового формата GeoTIFF или TIFF.
+title: "Drivers.GeoTiff"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для растрового формата GeoTIFF или TIFF"
 type: docs
-weight: 70
+weight: 90
 url: /ru/net/aspose.gis/drivers/geotiff/
 ---
 ## Drivers.GeoTiff property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/geotiff/
 public static GeoTiffDriver GeoTiff { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoTiffDriver](../../../aspose.gis.formats.geotiff/geotiffdriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

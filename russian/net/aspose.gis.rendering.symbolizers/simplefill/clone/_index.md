@@ -1,14 +1,14 @@
 ---
-title: SimpleFill.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill метод. Клонирует этот экземпляр.
+title: "SimpleFill.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SimpleFill. Клонирует этот экземпляр"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/clone/
 ---
 ## SimpleFill.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public SimpleFill Clone()
@@ -18,10 +18,10 @@ public SimpleFill Clone()
 
 Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

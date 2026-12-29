@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.ReplaceAt
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. ЗаменитьFeature по указанному индексу.
+title: "VectorLayer.ReplaceAt"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Заменяет объект Feature по указанному индексу."
 type: docs
-weight: 170
+weight: 190
 url: /ru/net/aspose.gis/vectorlayer/replaceat/
 ---
 ## VectorLayer.ReplaceAt method
 
-Заменить[`Feature`](../../feature/) по указанному индексу.
+Заменяет [`Feature`](../../feature/) по указанному индексу.
 
 ```csharp
 public virtual void ReplaceAt(int index, Feature feature)
@@ -16,22 +16,22 @@ public virtual void ReplaceAt(int index, Feature feature)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс функции. |
-| feature | Feature | Функция, которую необходимо установить. |
+| индекс | Int32 | Индекс объекта. |
+| feature | Feature | Функция для установки. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | выбрасывается, если слой недоступен для редактирования. |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| InvalidOperationException | выбрасывается, если слой не редактируем. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.Delimiter
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvOptions свойство. Получает или задает символ который используется в качестве разделителя для разделения значений. Значение по умолчанию .
+title: "CsvOptions.Delimiter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CsvOptions. Получает или задаёт символ, используемый в качестве разделителя для разделения значений. По умолчанию"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.formats.csv/csvoptions/delimiter/
 ---
 ## CsvOptions.Delimiter property
 
-Получает или задает символ, который используется в качестве разделителя для разделения значений. Значение по умолчанию: ','.
+Получает или задает символ, используемый в качестве разделителя для разделения значений. По умолчанию ','.
 
 ```csharp
 public char Delimiter { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [CsvOptions](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

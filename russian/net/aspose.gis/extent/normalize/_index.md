@@ -1,23 +1,23 @@
 ---
-title: Extent.Normalize
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. СвопыXMin сXMax еслиWidth отрицательно и YMin сYMax еслиHeight отрицательно.
+title: "Extent.Normalize"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Меняет местами XMin и XMax, если ширина отрицательная, и YMin и YMax, если высота отрицательная."
 type: docs
 weight: 200
 url: /ru/net/aspose.gis/extent/normalize/
 ---
 ## Extent.Normalize method
 
-Свопы[`XMin`](../xmin/) с[`XMax`](../xmax/) если[`Width`](../width/) отрицательно и [`YMin`](../ymin/) с[`YMax`](../ymax/) если[`Height`](../height/) отрицательно.
+Меняет местами [`XMin`](../xmin/) и [`XMax`](../xmax/), если [`Width`](../width/) отрицательная, и [`YMin`](../ymin/) и [`YMax`](../ymax/), если [`Height`](../height/) отрицательная.
 
 ```csharp
 public void Normalize()
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

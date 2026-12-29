@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon метод. Добавляет внутреннее кольцо.
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CurvePolygon. Добавляет внутреннее кольцо"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -16,20 +16,20 @@ public void AddInteriorRing(ICurve ring)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ring | ICurve | Кольцо добавить. |
+| кольцо | ICurve | Кольцо для добавления. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и[`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и [`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу.` |
 
-### Смотрите также
+### См. также
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

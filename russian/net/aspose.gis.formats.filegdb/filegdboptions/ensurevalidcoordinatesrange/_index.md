@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.EnsureValidCoordinatesRange
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbOptions свойство. Должны ли координаты быть в допустимом диапазоне.
+title: "FileGdbOptions.EnsureValidCoordinatesRange"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FileGdbOptions. Должны ли координаты находиться в допустимом диапазоне"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesrange/
 ---
 ## FileGdbOptions.EnsureValidCoordinatesRange property
 
-Должны ли координаты быть в допустимом диапазоне.
+Определяет, должны ли координаты находиться в допустимом диапазоне.
 
 ```csharp
 public bool EnsureValidCoordinatesRange { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это параметр создания, и он не влияет на чтение. Если установлено значение`true` исключение будет вызвано при попытке записать координату с values вне допустимого диапазона. Если установлено`false` такая координата будет записана молча. Допустимый диапазон определяется[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) . Ссылаться на[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) документацию, чтобы прочитать о том, как допустимый диапазон определяется по координатной сетке точности. Значение по умолчанию:`false` .
+Это параметр создания и он не влияет на чтение и редактирование. Если установить `true`, при попытке записать координату со значениями вне допустимого диапазона будет выброшено исключение. Если установить `false`, такая координата будет записана без сообщений. Допустимый диапазон определяется [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/). Обратитесь к документации [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) для чтения о том, как определяется допустимый диапазон из сетки точности координат. По умолчанию `false`.
 
-### Смотрите также
+### См. также
 
 * class [FileGdbOptions](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

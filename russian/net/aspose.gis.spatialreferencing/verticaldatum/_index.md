@@ -1,9 +1,9 @@
 ---
-title: Class VerticalDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.VerticalDatum сорт. Указывает метод используемый для вертикальных измерений.
+title: "Класс VerticalDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.SpatialReferencing.VerticalDatum. Указывает метод, используемый для вертикальных измерений"
 type: docs
-weight: 2300
+weight: 4750
 url: /ru/net/aspose.gis.spatialreferencing/verticaldatum/
 ---
 ## VerticalDatum class
@@ -20,12 +20,12 @@ public class VerticalDatum : IdentifiableObject
 | --- | --- |
 | [VerticalDatum](verticaldatum/)(string, int, Identifier) | Создать новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | Целое число, указывающее на использованный метод. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Если этот идентификатор объекта является идентификатором EPSG - вернуть его код. В противном случае - вернуть -1. |
+| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | Целое число, указывающее использованный метод. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Если идентификатор этого объекта является EPSG‑идентификатором, возвращает его код. В противном случае возвращает -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Идентификатор этого идентифицируемого объекта. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Имя этого объекта. |
 
@@ -33,12 +33,12 @@ public class VerticalDatum : IdentifiableObject
 
 | Имя | Описание |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
 * class [IdentifiableObject](../identifiableobject/)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

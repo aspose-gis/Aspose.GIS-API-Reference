@@ -1,24 +1,24 @@
 ---
-title: VectorMapLayer.FeaturesSequence
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorMapLayer свойство. Последовательность функций представленная этимВекторКартаСлой .
+title: "VectorMapLayer.FeaturesSequence"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VectorMapLayer. Последовательность объектов, представляемая этим VectorMapLayer"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering/vectormaplayer/featuressequence/
 ---
 ## VectorMapLayer.FeaturesSequence property
 
-Последовательность функций, представленная этим`ВекторКартаСлой` .
+Последовательность объектов, представляемая этим `VectorMapLayer`.
 
 ```csharp
 public FeaturesSequence FeaturesSequence { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* пространство имен [Aspose.Gis.Rendering](../../vectormaplayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: LineString.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString свойство. Получает SpatialReferenceSystem этого экземпляра. Это свойство может бытьnull  если SpatialReferenceSystem не задана. Назначение новой SpatialReferenceSystem не приведет к преобразованию координат изменится только привязка.
+title: "LineString.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineString. Возвращает SpatialReferenceSystem этого экземпляра. Это свойство может быть null, если SpatialReferenceSystem не установлен. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.geometries/linestring/spatialreferencesystem/
 ---
 ## LineString.SpatialReferenceSystem property
 
-Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть`null` , если SpatialReferenceSystem не задана. Назначение новой SpatialReferenceSystem не приведет к преобразованию координат, изменится только привязка.
+Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть `null`, если SpatialReferenceSystem не установлен. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

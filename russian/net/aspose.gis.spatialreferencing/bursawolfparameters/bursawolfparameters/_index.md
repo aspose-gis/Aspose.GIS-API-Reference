@@ -1,14 +1,14 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: Справочник по Aspose.GIS for .NET API
-description: BursaWolfParameters строитель. Создает новый экземплярBursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "BursaWolfParameters конструктор. Создаёт новый экземпляр BursaWolfParameters"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-Создает новый экземпляр[`BursaWolfParameters`](../) .
+Создаёт новый экземпляр [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
@@ -16,21 +16,21 @@ public BursaWolfParameters(double dx, double dy, double dz)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dx | Double | Дх в метрах. |
-| dy | Double | Ды в метрах. |
-| dz | Double | Дз в метрах. |
+| dx | Double | Dx в метрах. |
+| dy | Double | Dy в метрах. |
+| dz | Double | Dz в метрах. |
 
-### Смотрите также
+### См. также
 
 * class [BursaWolfParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-Создает новый экземпляр[`BursaWolfParameters`](../) .
+Создаёт новый экземпляр [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
@@ -39,18 +39,18 @@ public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dx | Double | Дх в метрах. |
-| dy | Double | Ды в метрах. |
-| dz | Double | Дз в метрах. |
+| dx | Double | Dx в метрах. |
+| dy | Double | Dy в метрах. |
+| dz | Double | Dz в метрах. |
 | rx | Double | Rx в секундах. |
-| ry | Double | Рай за секунды. |
+| ry | Double | Ry в секундах. |
 | rz | Double | Rz в секундах. |
-| scale | Double | Шкала в частях на миллион. |
+| scale | Double | Масштаб в частях на миллион. |
 
-### Смотрите также
+### См. также
 
 * class [BursaWolfParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Geometry.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Возвращает строку которая представляет текущий объект.
+title: "Geometry.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 410
 url: /ru/net/aspose.gis.geometries/geometry/tostring/
 ---
 ## Geometry.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

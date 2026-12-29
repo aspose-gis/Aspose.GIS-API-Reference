@@ -1,27 +1,27 @@
 ---
-title: EsriJsonOptions.NestedPropertiesSeparator
-second_title: Справочник по Aspose.GIS for .NET API
-description: EsriJsonOptions свойство. Получает или задает строку используемую для разделения компонентов вложенных атрибутов. Значение по умолчанию _.
+title: "EsriJsonOptions.NestedPropertiesSeparator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство EsriJsonOptions. Получает или задает строку, используемую для разделения компонентов вложенных атрибутов. По умолчанию — _"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.esrijson/esrijsonoptions/nestedpropertiesseparator/
 ---
 ## EsriJsonOptions.NestedPropertiesSeparator property
 
-Получает или задает строку, используемую для разделения компонентов вложенных атрибутов. Значение по умолчанию: "_".
+Получает или задает строку, используемую для разделения компонентов вложенных атрибутов. По умолчанию "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это опция чтения - не влияет на запись.
+Это параметр чтения — он не влияет на запись.
 
-### Смотрите также
+### См. также
 
 * class [EsriJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

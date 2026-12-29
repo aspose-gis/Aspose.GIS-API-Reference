@@ -1,9 +1,9 @@
 ---
-title: Interface IFeatureStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.IFeatureStyle интерфейс. Корневой класс интерфейса иерархии стилей объектов.
+title: "Интерфейс IFeatureStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.IFeatureStyle. Корневой класс интерфейса иерархии стилей объектов."
 type: docs
-weight: 1260
+weight: 3040
 url: /ru/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
@@ -14,9 +14,9 @@ url: /ru/net/aspose.gis/ifeaturestyle/
 public interface IFeatureStyle
 ```
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: VerticalDatum.VerticalDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalDatum строитель. Создать новый экземпляр.
+title: "VerticalDatum.VerticalDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор VerticalDatum. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/verticaldatum/verticaldatum/
@@ -16,15 +16,15 @@ public VerticalDatum(string name, int datumType, Identifier identifier = null)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | имя датума. |
-| datumType | Int32 | целое число, представляющее тип данных. |
-| identifier | Identifier | идентификатор данных. |
+| имя | String | имя датумa. |
+| datumType | Int32 | целое число, представляющее тип датумa. |
+| идентификатор | Идентификатор | идентификатор датумa. |
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../../identifier/)
 * class [VerticalDatum](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

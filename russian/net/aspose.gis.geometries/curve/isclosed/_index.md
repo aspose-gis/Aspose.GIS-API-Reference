@@ -1,23 +1,23 @@
 ---
-title: Curve.IsClosed
-second_title: Справочник по Aspose.GIS for .NET API
-description: Curve свойство. Получает значения указывающие замкнута ли кривая. Кривая замкнута если ее начальная точка совпадает с конечной точкой.
+title: "Curve.IsClosed"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Curve. Возвращает значение, указывающее, замкнута ли кривая. Кривая считается замкнутой, если её начальная точка равна конечной точке."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/curve/isclosed/
 ---
 ## Curve.IsClosed property
 
-Получает значения, указывающие, замкнута ли кривая. Кривая замкнута, если ее начальная точка совпадает с конечной точкой.
+Возвращает значение, указывающее, замкнута ли кривая. Кривая считается замкнутой, если её начальная точка равна конечной.
 
 ```csharp
 public bool IsClosed { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Curve](../)
-* пространство имен [Aspose.Gis.Geometries](../../curve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

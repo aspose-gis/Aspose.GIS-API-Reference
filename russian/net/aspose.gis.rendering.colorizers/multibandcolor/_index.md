@@ -1,14 +1,14 @@
 ---
-title: Class MultiBandColor
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Colorizers.MultiBandColor сорт. Многоканальный колоризатор определяет красный зеленый и синий компоненты для растра.
+title: "Класс MultiBandColor"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Colorizers.MultiBandColor. Мультиполосный колоризатор задает красные, зеленые и синие компоненты растрового изображения."
 type: docs
-weight: 1510
+weight: 3960
 url: /ru/net/aspose.gis.rendering.colorizers/multibandcolor/
 ---
 ## MultiBandColor class
 
-Многоканальный колоризатор определяет красный, зеленый и синий компоненты для растра.
+Мультиполосный колоризатор задаёт красный, зелёный и синий компоненты для растра.
 
 ```csharp
 public class MultiBandColor : RasterColorizer
@@ -18,21 +18,21 @@ public class MultiBandColor : RasterColorizer
 
 | Имя | Описание |
 | --- | --- |
-| [MultiBandColor](multibandcolor/)() | Конструктор по умолчанию. |
+| [MultiBandColor](multibandcolor/)() | Инициализирует новый экземпляр класса `MultiBandColor`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Определяет альфа-компонент для нашего растра. |
-| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Определяет синий компонент для нашего растра. |
-| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Определяет зеленый компонент для нашего растра. |
-| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Определяет красный компонент для нашего растра. |
+| [AlphaBand](../../aspose.gis.rendering.colorizers/multibandcolor/alphaband/) { get; set; } | Задает альфа‑компонент нашего растрового изображения. |
+| [BlueBand](../../aspose.gis.rendering.colorizers/multibandcolor/blueband/) { get; set; } | Задает синий компонент нашего растрового изображения. |
+| [GreenBand](../../aspose.gis.rendering.colorizers/multibandcolor/greenband/) { get; set; } | Задает зеленый компонент нашего растрового изображения. |
+| [RedBand](../../aspose.gis.rendering.colorizers/multibandcolor/redband/) { get; set; } | Задает красный компонент нашего растрового изображения. |
 
-### Смотрите также
+### См. также
 
 * class [RasterColorizer](../rastercolorizer/)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

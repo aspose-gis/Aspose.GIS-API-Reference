@@ -1,0 +1,22 @@
+---
+title: "GdbShape.BoundingBox"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GdbShape свойство."
+type: docs
+weight: 10
+url: /ru/net/aspose.gis.common.formats.gdbtable/gdbshape/boundingbox/
+---
+## GdbShape.BoundingBox property
+
+```csharp
+public BoundingBox BoundingBox { get; set; }
+```
+
+### См. также
+
+* class [BoundingBox](../../../aspose.gis.common/boundingbox/)
+* class [GdbShape](../)
+* namespace [Aspose.Gis.Common.Formats.GdbTable](../../gdbshape/)
+* assembly [Aspose.GIS](../../../)
+
+

@@ -1,14 +1,14 @@
 ---
-title: Class SimpleMarker
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.SimpleMarker сорт. Простой символ точки.
+title: "Класс SimpleMarker"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.SimpleMarker. Простой точечный символизатор."
 type: docs
-weight: 1960
+weight: 4410
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/
 ---
 ## SimpleMarker class
 
-Простой символ точки.
+Простой символизатор точек.
 
 ```csharp
 public class SimpleMarker : VectorSymbolizer
@@ -18,39 +18,39 @@ public class SimpleMarker : VectorSymbolizer
 
 | Имя | Описание |
 | --- | --- |
-| [SimpleMarker](simplemarker/#constructor)() | Инициализирует новый экземпляр`SimpleMarker` класс. |
-| [SimpleMarker](simplemarker/#constructor_1)(SimpleMarker) | Инициализирует новый экземпляр`SimpleMarker` класс. |
+| [SimpleMarker](simplemarker/#constructor)() | Инициализирует новый экземпляр класса `SimpleMarker`. |
+| [SimpleMarker](simplemarker/#constructor_1)(SimpleMarker) | Инициализирует новый экземпляр класса `SimpleMarker`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplemarker/featurebasedconfiguration/) { get; set; } | Обратный вызов, который используется для настройки этого символизатора перед визуализацией функции. |
-| [FillColor](../../aspose.gis.rendering.symbolizers/simplemarker/fillcolor/) { get; set; } | Задает цвет и прозрачность заливки. |
-| [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/) { get; set; } | Указывает, какая сторона формы маркера будет выровнена по горизонтали с точкой. |
-| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplemarker/horizontaloffset/) { get; set; } | Задает горизонтальное смещение от точки до точки привязки формы. |
-| [Rotation](../../aspose.gis.rendering.symbolizers/simplemarker/rotation/) { get; set; } | Задает поворот символа относительно его центральной точки в десятичных градусах. Положительные значения указывают на вращение по часовой стрелке, отрицательные значения указывают на вращение против часовой стрелки. |
-| [ShapeType](../../aspose.gis.rendering.symbolizers/simplemarker/shapetype/) { get; set; } | Определяет форму маркера. |
-| [Size](../../aspose.gis.rendering.symbolizers/simplemarker/size/) { get; set; } | Задает размер маркера. |
-| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplemarker/strokecolor/) { get; set; } | Определяет цвет и прозрачность линии. |
-| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/) { get; set; } | Определяет расстояние от начала линии до начала штрихового узора. |
-| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplemarker/strokedashpattern/) { get; set; } | Задает массив расстояний, определяющий длину чередующихся дефисов и пробелов в пунктирных линиях. |
-| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplemarker/strokelinejoin/) { get; set; } | Определяет способ отображения линий на пересечении линейных сегментов. |
-| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplemarker/strokestyle/) { get; set; } | Указывает, как должны быть нарисованы линии символов. |
-| [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplemarker/strokewidth/) { get; set; } | Определяет ширину линии. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/simplemarker/verticalanchorpoint/) { get; set; } | Указывает, какая сторона формы маркера будет выровнена по вертикали с точкой. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/) { get; set; } | Задает смещение по вертикали от местоположения точки до точки привязки формы. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simplemarker/featurebasedconfiguration/) { get; set; } | Обратный вызов, используемый для настройки этого символизатора перед отрисовкой объекта. |
+| [FillColor](../../aspose.gis.rendering.symbolizers/simplemarker/fillcolor/) { get; set; } | Указывает цвет и прозрачность заливки. |
+| [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/simplemarker/horizontalanchorpoint/) { get; set; } | Указывает, какая сторона формы маркера будет выровнена по горизонтали с расположением точки. |
+| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/simplemarker/horizontaloffset/) { get; set; } | Указывает горизонтальное смещение от положения точки до точки привязки формы. |
+| [Rotation](../../aspose.gis.rendering.symbolizers/simplemarker/rotation/) { get; set; } | Указывает вращение символа вокруг его центральной точки в десятичных градусах. Положительные значения означают вращение по часовой стрелке, отрицательные — против часовой стрелки. |
+| [ShapeType](../../aspose.gis.rendering.symbolizers/simplemarker/shapetype/) { get; set; } | Указывает форму маркера. |
+| [Size](../../aspose.gis.rendering.symbolizers/simplemarker/size/) { get; set; } | Указывает размер маркера. |
+| [StrokeColor](../../aspose.gis.rendering.symbolizers/simplemarker/strokecolor/) { get; set; } | Указывает цвет и прозрачность, применяемые к линии. |
+| [StrokeDashOffset](../../aspose.gis.rendering.symbolizers/simplemarker/strokedashoffset/) { get; set; } | Указывает расстояние от начала линии до начала шаблона пунктиров. |
+| [StrokeDashPattern](../../aspose.gis.rendering.symbolizers/simplemarker/strokedashpattern/) { get; set; } | Указывает массив расстояний, определяющий длину чередующихся штрихов и пробелов в пунктирных линиях. |
+| [StrokeLineJoin](../../aspose.gis.rendering.symbolizers/simplemarker/strokelinejoin/) { get; set; } | Определяет, как линии отрисовываются на пересечении сегментов линии. |
+| [StrokeStyle](../../aspose.gis.rendering.symbolizers/simplemarker/strokestyle/) { get; set; } | Указывает, как должны быть нарисованы линии символа. |
+| [StrokeWidth](../../aspose.gis.rendering.symbolizers/simplemarker/strokewidth/) { get; set; } | Указывает ширину линии. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/simplemarker/verticalanchorpoint/) { get; set; } | Указывает, какая сторона формы маркера будет выровнена вертикально с расположением точки. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/) { get; set; } | Указывает вертикальное смещение от расположения точки до точки привязки формы. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/simplemarker/clone/)() | Клонирует этот экземпляр. |
+| [Clone](../../aspose.gis.rendering.symbolizers/simplemarker/clone/)() | Создаёт клон этого экземпляра. |
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

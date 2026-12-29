@@ -1,30 +1,30 @@
 ---
-title: Enum ProjectedAxisesOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder перечисление. Представляет порядок осей в географической SRS.
+title: "Перечисление ProjectedAxisesOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.SpatialReferencing.ProjectedAxisesOrder перечисление. Представляет порядок осей в географической СРС"
 type: docs
-weight: 2210
+weight: 4660
 url: /ru/net/aspose.gis.spatialreferencing/projectedaxisesorder/
 ---
 ## ProjectedAxisesOrder enumeration
 
-Представляет порядок осей в географической SRS.
+Представляет порядок осей в географической СРС.
 
 ```csharp
 public enum ProjectedAxisesOrder
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Invalid | `-1` | Спроецированная SRS недействительна, и порядок осей не может быть определен. |
-| XY | `0` | Порядок (X, Y). (X горизонтально (восток, запад), Y вертикально (север, юг)). |
-| YX | `1` | Порядок (Y, X). (X — горизонтальная ось (восток, запад), Y — вертикальная ось (север, юг)). |
+| Invalid | `-1` | Проецируемая СРС недействительна, и порядок осей нельзя определить. |
+| XY | `0` | Порядок — (X, Y). (X — горизонтальная (Восток, Запад), Y — вертикальная (Север, Юг)). |
+| YX | `1` | Порядок — (Y, X). (X — горизонтальная ось (Восток, Запад), Y — вертикальная ось (Север, Юг)). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

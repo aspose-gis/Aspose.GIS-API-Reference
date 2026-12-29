@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.TryCreateTransformationTo
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создает преобразование из этогоSpatialReferenceSystem другомуSpatialReferenceSystem .
+title: "SpatialReferenceSystem.TryCreateTransformationTo"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создаёт преобразование от этой SpatialReferenceSystem к другой SpatialReferenceSystem"
 type: docs
 weight: 230
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/
 ---
 ## SpatialReferenceSystem.TryCreateTransformationTo method
 
-Создает преобразование из этого`SpatialReferenceSystem` другому`SpatialReferenceSystem` .
+Создаёт преобразование из этой `SpatialReferenceSystem` в другую `SpatialReferenceSystem`.
 
 ```csharp
 public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs, 
@@ -17,21 +17,21 @@ public bool TryCreateTransformationTo(SpatialReferenceSystem targetSrs,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| targetSrs | SpatialReferenceSystem | Другой`SpatialReferenceSystem`. |
-| value | SpatialReferenceSystemTransformation& | Когда этот метод возвращает`true` , содержит преобразование; в противном случае содержит`null` . |
+| targetSrs | SpatialReferenceSystem | Другая `SpatialReferenceSystem`. |
+| значение | SpatialReferenceSystemTransformation& | Когда этот метод возвращает `true`, содержит преобразование; в противном случае содержит `null`. |
 
 ### Возвращаемое значение
 
-Трансформация из этого`SpatialReferenceSystem` другому`SpatialReferenceSystem`.
+Преобразование от этой `SpatialReferenceSystem` к другой `SpatialReferenceSystem`.
 
-`true` если преобразование было создано успешно;`false` в противном случае.
+`true`, если преобразование было успешно создано; `false` в противном случае.
 
-### Смотрите также
+### См. также
 
 * method [CreateTransformationTo](../createtransformationto/)
 * class [SpatialReferenceSystemTransformation](../../spatialreferencesystemtransformation/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

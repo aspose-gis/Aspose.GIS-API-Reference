@@ -1,7 +1,7 @@
 ---
-title: LineString.EndPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString свойство. Возвращает копию конечной точки кривой.
+title: "LineString.EndPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineString. Возвращает копию конечной точки кривой"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/linestring/endpoint/
@@ -20,11 +20,11 @@ public override IPoint EndPoint { get; }
 | --- | --- |
 | InvalidOperationException | Геометрия пуста. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

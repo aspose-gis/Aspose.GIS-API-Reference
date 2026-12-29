@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer свойство. ПолучаетFeature по указанному индексу.
+title: "VectorLayer.Item"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VectorLayer. Возвращает объект Feature по указанному индексу."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Получает[`Feature`](../../feature/) по указанному индексу.
+Возвращает [`Feature`](../../feature/) по указанному индексу.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,26 +16,26 @@ public virtual Feature this[int index] { get; }
 
 | Параметр | Описание |
 | --- | --- |
-| index | Индекс функции. |
+| индекс | Индекс объекта. |
 
-### Стоимость имущества
+### Property Value
 
-[`Feature`](../../feature/) .
+Объект [`Feature`](../../feature/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
 | InvalidOperationException | выбрасывается, если слой открыт только для записи. |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

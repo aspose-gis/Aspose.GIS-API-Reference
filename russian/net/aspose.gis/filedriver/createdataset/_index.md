@@ -1,7 +1,7 @@
 ---
-title: FileDriver.CreateDataset
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileDriver метод. Создает набор данных.
+title: "FileDriver.CreateDataset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FileDriver. Создаёт набор данных"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis/filedriver/createdataset/
@@ -16,28 +16,28 @@ public Dataset CreateDataset(string path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к набору данных. |
+| путь | String | Путь к набору данных. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка при создании набора данных. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка создания набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Набор данных уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -51,29 +51,29 @@ public Dataset CreateDataset(AbstractPath path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к набору данных. |
+| путь | AbstractPath | Путь к набору данных. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка при создании набора данных. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка создания набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Набор данных уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -87,31 +87,31 @@ public Dataset CreateDataset(string path, DriverOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к набору данных. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к набору данных. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка при создании набора данных. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка создания набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Набор данных уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -125,31 +125,31 @@ public virtual Dataset CreateDataset(AbstractPath path, DriverOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к набору данных. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к набору данных. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`Dataset`](../../dataset/).
+Экземпляр [`Dataset`](../../dataset/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка при создании набора данных. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка создания набора данных. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Драйвер не может открыть наборы данных (см.[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Драйвер не может открыть наборы данных (см. [`CanOpenDatasets`](../canopendatasets/)). |
 | InvalidOperationException | Набор данных уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [Dataset](../../dataset/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

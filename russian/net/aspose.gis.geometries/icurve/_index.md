@@ -1,25 +1,25 @@
 ---
-title: Interface ICurve
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.ICurve интерфейс. АICurve представляет собой последовательность точек.
+title: "Интерфейс ICurve"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Geometries.ICurve интерфейс. Интерфейс для типа ICurve представляет собой последовательность точек"
 type: docs
-weight: 980
+weight: 2760
 url: /ru/net/aspose.gis.geometries/icurve/
 ---
 ## ICurve interface
 
-А`ICurve` представляет собой последовательность точек.
+Интерфейс для типа ICurve `ICurve` представляет собой последовательность точек.
 
 ```csharp
 public interface ICurve : IGeometry
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | [EndPoint](../../aspose.gis.geometries/icurve/endpoint/) { get; } | Возвращает копию конечной точки кривой. |
-| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Получает значения, указывающие, замкнута ли кривая. Кривая замкнута, если ее начальная точка совпадает с конечной точкой. |
+| [IsClosed](../../aspose.gis.geometries/icurve/isclosed/) { get; } | Возвращает значение, указывающее, замкнута ли кривая. Кривая считается замкнутой, если её начальная точка равна конечной. |
 | [StartPoint](../../aspose.gis.geometries/icurve/startpoint/) { get; } | Возвращает копию начальной точки кривой. |
 
 ## Методы
@@ -27,13 +27,13 @@ public interface ICurve : IGeometry
 | Имя | Описание |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/icurve/toeditable/)() | Получает редактируемую копию этой геометрии. |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Получает приблизительную или эквивалентную некривую версию этой геометрии, используя значение по умолчанию.`толерантность` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Получает приблизительную или эквивалентную некривую версию этой геометрии, используя указанный`толерантность` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry)() | Возвращает приближённую или эквивалентную не‑криволинейную версию этой геометрии, используя значение `tolerance` по умолчанию. |
+| [ToLinearGeometry](../../aspose.gis.geometries/icurve/tolineargeometry/#tolineargeometry_1)(double) | Возвращает приближённую или эквивалентную не‑криволинейную версию этой геометрии, используя указанное значение `tolerance`. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../igeometry/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

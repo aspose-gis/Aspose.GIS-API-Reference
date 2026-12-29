@@ -1,14 +1,14 @@
 ---
-title: MultiLineString.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiLineString метод. Клонирует этот экземпляр.
+title: "MultiLineString.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MultiLineString. Клонирует этот экземпляр"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/multilinestring/clone/
 ---
 ## MultiLineString.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * class [MultiLineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../multilinestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

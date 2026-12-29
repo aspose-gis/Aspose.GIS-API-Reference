@@ -1,9 +1,9 @@
 ---
-title: Class KmlDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.KmlDriver сорт. Драйвер для формата KML
+title: "Класс KmlDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.KmlDriver. Драйвер для формата KML"
 type: docs
-weight: 400
+weight: 2040
 url: /ru/net/aspose.gis.formats.kml/kmldriver/
 ---
 ## KmlDriver class
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.formats.kml/kmldriver/
 public class KmlDriver : FileDriver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| override [CanCreateDatasets](../../aspose.gis.formats.kml/kmldriver/cancreatedatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать наборы данных. |
-| override [CanCreateLayers](../../aspose.gis.formats.kml/kmldriver/cancreatelayers/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать векторные слои. |
-| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать наборы данных. |
-| override [CanOpenLayers](../../aspose.gis.formats.kml/kmldriver/canopenlayers/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать векторные слои. |
+| override [CanCreateDatasets](../../aspose.gis.formats.kml/kmldriver/cancreatedatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| override [CanCreateLayers](../../aspose.gis.formats.kml/kmldriver/cancreatelayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| override [CanOpenLayers](../../aspose.gis.formats.kml/kmldriver/canopenlayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 
 ## Методы
 
@@ -54,12 +54,12 @@ public class KmlDriver : FileDriver
 | [OpenLayer](../../aspose.gis.formats.kml/kmldriver/openlayer/#openlayer_2)(AbstractPath, KmlOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/filedriver/openlayer/)(string, DriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis.formats.kml/kmldriver/openlayer/#openlayer_5)(string, KmlOptions) | Открывает слой для чтения. |
-| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли драйвером указанная система пространственной привязки. |
+| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли указанная система координат драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../aspose.gis/filedriver/)
-* пространство имен [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml](../../aspose.gis.formats.kml/)
+* assembly [Aspose.GIS](../../)
 
 

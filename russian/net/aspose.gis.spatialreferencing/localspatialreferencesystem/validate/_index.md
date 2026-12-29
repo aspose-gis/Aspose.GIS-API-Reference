@@ -1,14 +1,14 @@
 ---
-title: LocalSpatialReferenceSystem.Validate
-second_title: Справочник по Aspose.GIS for .NET API
-description: LocalSpatialReferenceSystem метод. Определите действительна ли эта SRS. ВидетьValidate для описания действительности.
+title: "LocalSpatialReferenceSystem.Validate"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод LocalSpatialReferenceSystem. Определяет, является ли эта СРС действительной. Смотрите Validate для описания валидности."
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.spatialreferencing/localspatialreferencesystem/validate/
 ---
 ## LocalSpatialReferenceSystem.Validate method
 
-Определите, действительна ли эта SRS. Видеть[`Validate`](../../spatialreferencesystem/validate/) для описания действительности.
+Определить, является ли эта SRS действительной. См. [`Validate`](../../spatialreferencesystem/validate/) для описания валидности.
 
 ```csharp
 public override bool Validate(out string errorMessage)
@@ -16,16 +16,16 @@ public override bool Validate(out string errorMessage)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| errorMessage | String& | Описание недействительности (если результат`false`) |
+| errorMessage | String& | Описание недействительности (если результат `false`) |
 
 ### Возвращаемое значение
 
-Если эта SRS действительна -`true` , в противном случае -`false`.
+Если эта SRS действительна - `true`, иначе - `false`.
 
-### Смотрите также
+### См. также
 
 * class [LocalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

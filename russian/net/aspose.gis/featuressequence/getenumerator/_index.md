@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.GetEnumerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Возвращает перечислитель который выполняет итерацию по коллекции.
+title: "FeaturesSequence.GetEnumerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Возвращает перечислитель, который проходит по коллекции"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis/featuressequence/getenumerator/
 ---
 ## FeaturesSequence.GetEnumerator method
 
-Возвращает перечислитель, который выполняет итерацию по коллекции.
+Возвращает перечислитель, который проходит по элементам коллекции.
 
 ```csharp
 public abstract IEnumerator<Feature> GetEnumerator()
@@ -16,7 +16,7 @@ public abstract IEnumerator<Feature> GetEnumerator()
 
 ### Возвращаемое значение
 
-Перечислитель, который можно использовать для перебора коллекции.
+Перечислитель, который можно использовать для перебора элементов коллекции.
 
 ### Исключения
 
@@ -24,11 +24,11 @@ public abstract IEnumerator<Feature> GetEnumerator()
 | --- | --- |
 | InvalidOperationException | выбрасывается, если операция не поддерживается слоем. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../feature/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

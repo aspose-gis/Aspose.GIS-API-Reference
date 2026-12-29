@@ -1,14 +1,14 @@
 ---
-title: Class Extent
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Extent сорт. Двумерная пространственная ограничивающая рамка.
+title: "Класс Extent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Extent. Двумерный пространственный ограничивающий прямоугольник"
 type: docs
-weight: 120
+weight: 1610
 url: /ru/net/aspose.gis/extent/
 ---
 ## Extent class
 
-Двумерная пространственная ограничивающая рамка.
+Двумерный пространственный ограничивающий прямоугольник.
 
 ```csharp
 public class Extent : IEquatable<Extent>
@@ -18,19 +18,19 @@ public class Extent : IEquatable<Extent>
 
 | Имя | Описание |
 | --- | --- |
-| [Extent](extent/#constructor)() | Создает новый экземпляр. |
-| [Extent](extent/#constructor_1)(SpatialReferenceSystem) | Создает новый экземпляр. |
-| [Extent](extent/#constructor_2)(double, double, double, double, SpatialReferenceSystem) | Создает новый экземпляр. |
+| [Extent](extent/#constructor)() | Создаёт новый экземпляр. |
+| [Extent](extent/#constructor_1)(SpatialReferenceSystem) | Создаёт новый экземпляр. |
+| [Extent](extent/#constructor_2)(double, double, double, double, SpatialReferenceSystem) | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Center](../../aspose.gis/extent/center/) { get; } | Центр экстента. |
-| [Height](../../aspose.gis/extent/height/) { get; } | Высота экстента. |
-| [IsValid](../../aspose.gis/extent/isvalid/) { get; } | Определяет, является ли это`Extent` действителен. |
-| [SpatialReferenceSystem](../../aspose.gis/extent/spatialreferencesystem/) { get; set; } | [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) связанный с этим экстентом. Может быть`null` если[`SpatialReferenceSystem`](./spatialreferencesystem/) неизвестно. Использовать[`GetTransformed`](./gettransformed/) для преобразования экстента между разностными системами пространственной привязки. |
-| [Width](../../aspose.gis/extent/width/) { get; } | Ширина экстента. |
+| [Center](../../aspose.gis/extent/center/) { get; } | Центр ограничивающего прямоугольника. |
+| [Height](../../aspose.gis/extent/height/) { get; } | Высота ограничивающего прямоугольника. |
+| [IsValid](../../aspose.gis/extent/isvalid/) { get; } | Определяет, является ли этот `Extent` действительным. |
+| [SpatialReferenceSystem](../../aspose.gis/extent/spatialreferencesystem/) { get; set; } | [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) связанная с этим ограничивающим прямоугольником. Может быть `null`, если [`SpatialReferenceSystem`](./spatialreferencesystem/) неизвестна. Используйте [`GetTransformed`](./gettransformed/) для преобразования ограничивающего прямоугольника между различными системами пространственных ссылок. |
+| [Width](../../aspose.gis/extent/width/) { get; } | Ширина области. |
 | [XMax](../../aspose.gis/extent/xmax/) { get; set; } | Максимальное значение координаты X. |
 | [XMin](../../aspose.gis/extent/xmin/) { get; set; } | Минимальное значение координаты X. |
 | [YMax](../../aspose.gis/extent/ymax/) { get; set; } | Максимальное значение координаты Y. |
@@ -40,29 +40,29 @@ public class Extent : IEquatable<Extent>
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis/extent/clone/)() | Клонирует этот экземпляр. |
-| [Contains](../../aspose.gis/extent/contains/#contains)(Extent) | Определяет, содержит ли этот экстент аргумент. |
-| [Contains](../../aspose.gis/extent/contains/#contains_1)(IGeometry) | Определяет, содержит ли этот экстент аргумент. |
-| [Contains](../../aspose.gis/extent/contains/#contains_2)(double, double) | Определяет, содержит ли этот экстент координату, определенную аргументами. |
+| [Clone](../../aspose.gis/extent/clone/)() | Создаёт клон этого экземпляра. |
+| [Contains](../../aspose.gis/extent/contains/#contains)(Extent) | Определяет, содержит ли эта область аргумент. |
+| [Contains](../../aspose.gis/extent/contains/#contains_1)(IGeometry) | Определяет, содержит ли эта область аргумент. |
+| [Contains](../../aspose.gis/extent/contains/#contains_2)(double, double) | Определяет, содержит ли эта область координату, определённую аргументами. |
 | [Equals](../../aspose.gis/extent/equals/#equals)(Extent) | Указывает, равен ли текущий объект другому объекту того же типа. |
 | override [Equals](../../aspose.gis/extent/equals/#equals_1)(object) | Определяет, равен ли указанный объект текущему объекту. |
-| override [GetHashCode](../../aspose.gis/extent/gethashcode/)() | Служит хеш-функцией по умолчанию. |
-| [GetTransformed](../../aspose.gis/extent/gettransformed/)(SpatialReferenceSystem) | Возвращает новый экстент в указанном[`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/) который содержит этот экстент. |
-| [Grow](../../aspose.gis/extent/grow/#grow)(Extent) | Увеличивает этот экстент, чтобы он включал аргумент. |
-| [Grow](../../aspose.gis/extent/grow/#grow_1)(double, double) | Увеличивает этот экстент, чтобы он включал указанную точку. |
-| [GrowX](../../aspose.gis/extent/growx/)(double) | Увеличивает этот экстент вдоль оси X, чтобы он включал указанное значение. |
-| [GrowY](../../aspose.gis/extent/growy/)(double) | Увеличивает этот экстент по оси Y, чтобы он включал указанное значение. |
-| [Intersects](../../aspose.gis/extent/intersects/#intersects)(Extent) | Определяет, пересекается ли этот экстент с аргументом. |
-| [Intersects](../../aspose.gis/extent/intersects/#intersects_1)(IGeometry) | Определяет, пересекается ли этот экстент с аргументом. |
-| [Normalize](../../aspose.gis/extent/normalize/)() | Свопы[`XMin`](./xmin/) с[`XMax`](./xmax/) если[`Width`](./width/) отрицательно и [`YMin`](./ymin/) с[`YMax`](./ymax/) если[`Height`](./height/) отрицательно. |
-| [ToPolygon](../../aspose.gis/extent/topolygon/)() | Преобразует экстент в прямоугольный многоугольник, представляющий его. |
-| override [ToString](../../aspose.gis/extent/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| override [GetHashCode](../../aspose.gis/extent/gethashcode/)() | Служит функцией хеширования по умолчанию. |
+| [GetTransformed](../../aspose.gis/extent/gettransformed/)(SpatialReferenceSystem) | Возвращает новую область в указанной [`SpatialReferenceSystem`](../../aspose.gis.spatialreferencing/spatialreferencesystem/), содержащую эту область. |
+| [Grow](../../aspose.gis/extent/grow/#grow)(Extent) | Увеличивает эту область так, чтобы она включала аргумент. |
+| [Grow](../../aspose.gis/extent/grow/#grow_1)(double, double) | Увеличивает эту область так, чтобы она включала указанную точку. |
+| [GrowX](../../aspose.gis/extent/growx/)(double) | Увеличивает эту область вдоль оси X так, чтобы она включала указанное значение. |
+| [GrowY](../../aspose.gis/extent/growy/)(double) | Увеличивает эту область вдоль оси Y так, чтобы она включала указанное значение. |
+| [Intersects](../../aspose.gis/extent/intersects/#intersects)(Extent) | Определяет, пересекается ли эта область с аргументом. |
+| [Intersects](../../aspose.gis/extent/intersects/#intersects_1)(IGeometry) | Определяет, пересекается ли эта область с аргументом. |
+| [Normalize](../../aspose.gis/extent/normalize/)() | Меняет местами [`XMin`](./xmin/) и [`XMax`](./xmax/), если [`Width`](./width/) отрицательна, и [`YMin`](./ymin/) и [`YMax`](./ymax/), если [`Height`](./height/) отрицательна. |
+| [ToPolygon](../../aspose.gis/extent/topolygon/)() | Преобразует эту область в прямоугольный полигон, представляющий её. |
+| override [ToString](../../aspose.gis/extent/tostring/)() | Возвращает строку, представляющую текущий объект. |
 | [operator ==](../../aspose.gis/extent/op_equality/) | Реализует оператор '=='. |
 | [operator !=](../../aspose.gis/extent/op_inequality/) | Реализует оператор '!='. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

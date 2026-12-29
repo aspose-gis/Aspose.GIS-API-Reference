@@ -1,9 +1,9 @@
 ---
-title: Enum Unit
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Unit перечисление. Единица измерения.
+title: "Перечисление Unit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.Unit. Единица измерения"
 type: docs
-weight: 1990
+weight: 4440
 url: /ru/net/aspose.gis.rendering/unit/
 ---
 ## Unit enumeration
@@ -14,20 +14,20 @@ url: /ru/net/aspose.gis.rendering/unit/
 public enum Unit
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Pixels | `0` | Определяет пиксели. |
-| Points | `1` | Указывает точки. В дюймах 72 точки. |
+| Pixels | `0` | Указывает пиксели. |
+| Points | `1` | Указывает пункты. В дюйме 72 пункта. |
 | Millimeters | `2` | Указывает миллиметры. |
 | Inches | `3` | Указывает дюймы. Один дюйм равен 25,4 миллиметра. |
-| MapUnits | `4` | Определяет единицы карты для пространственной привязки. |
-| MetersOnEarth | `5` | Указывает длину в фактических метрах на Земле независимо от[`SpatialReferenceSystem`](../map/spatialreferencesystem/) . |
+| MapUnits | `4` | Указывает единицы карты, специфичные для пространственной ссылки. |
+| MetersOnEarth | `5` | Указывает длину в реальных метрах на Земле, независимо от того, что такое [`SpatialReferenceSystem`](../map/spatialreferencesystem/). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

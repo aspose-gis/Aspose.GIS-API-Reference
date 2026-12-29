@@ -1,7 +1,7 @@
 ---
-title: InMemoryDriver.CreateLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: InMemoryDriver метод. Создает слой и открывает его для добавления новых объектов.
+title: "InMemoryDriver.CreateLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод InMemoryDriver. Создает слой и открывает его для добавления новых объектов"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.inmemory/inmemorydriver/createlayer/
@@ -17,13 +17,13 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Исключения
 
@@ -31,15 +31,67 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 | --- | --- |
 | InvalidOperationException | Слой уже существует. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [InMemoryDriver](../)
-* пространство имен [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(FeaturesSequence) {#createlayer_5}
+
+Создаёт слой из последовательности объектов и открывает его для добавления новых объектов.
+
+```csharp
+public VectorLayer CreateLayer(FeaturesSequence featuresSequence)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| featuresSequence | FeaturesSequence | Последовательность объектов. |
+
+### Возвращаемое значение
+
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### См. также
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [FeaturesSequence](../../../aspose.gis/featuressequence/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## CreateLayer(SpatialReferenceSystem) {#createlayer_6}
+
+Создает слой и открывает его для добавления новых объектов.
+
+```csharp
+public VectorLayer CreateLayer(SpatialReferenceSystem spatialReferenceSystem)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
+
+### Возвращаемое значение
+
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
+
+### См. также
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [InMemoryDriver](../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,13 +105,13 @@ public VectorLayer CreateLayer()
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Экземпляр [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [InMemoryDriver](../)
-* пространство имен [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.AxisesOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters свойство. Порядок осей. По умолчаниюXYZ .
+title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeocentricSpatialReferenceSystemParameters. Порядок осей. По умолчанию — XYZ"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystemParameters.AxisesOrder property
 
-Порядок осей. По умолчаниюXYZ .
+Порядок осей. По умолчанию XYZ.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public GeocentricAxisesOrder AxisesOrder { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Брошен в установщик, когда аргумент не является допустимым членом перечисления. |
+| ArgumentException | Выбрасывается в сеттере, когда аргумент не является допустимым членом перечисления. |
 
-### Смотрите также
+### См. также
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

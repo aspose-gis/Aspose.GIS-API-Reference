@@ -1,9 +1,9 @@
 ---
-title: Drivers.EsriJson
-second_title: Справочник по Aspose.GIS for .NET API
-description: Drivers свойство. Драйвер для формата EsriJson.
+title: "Drivers.EsriJson"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Drivers. Драйвер для формата EsriJson"
 type: docs
-weight: 30
+weight: 40
 url: /ru/net/aspose.gis/drivers/esrijson/
 ---
 ## Drivers.EsriJson property
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis/drivers/esrijson/
 public static EsriJsonDriver EsriJson { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [EsriJsonDriver](../../../aspose.gis.formats.esrijson/esrijsondriver/)
 * class [Drivers](../)
-* пространство имен [Aspose.Gis](../../drivers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

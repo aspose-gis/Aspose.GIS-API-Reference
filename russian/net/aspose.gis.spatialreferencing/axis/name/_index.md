@@ -1,7 +1,7 @@
 ---
-title: Axis.Name
-second_title: Справочник по Aspose.GIS for .NET API
-description: Axis свойство. Имя этой оси.
+title: "Axis.Name"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Axis свойство. Имя этой оси"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/axis/name/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/axis/name/
 public string Name { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Axis](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../axis/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

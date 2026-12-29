@@ -1,9 +1,9 @@
 ---
-title: Class RasterRect
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.RasterRect сорт. Блок растровых ячеек.
+title: "Класс RasterRect"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Raster.RasterRect. Блок растровых ячеек"
 type: docs
-weight: 1410
+weight: 3850
 url: /ru/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
@@ -18,26 +18,26 @@ public class RasterRect
 
 | Имя | Описание |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | Создать экземпляр`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | Создать экземпляр `RasterRect`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | Получает высоту (количество строк). |
 | [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | Получает ширину (количество столбцов). |
 | [X](../../aspose.gis.raster/rasterrect/x/) { get; } | Получает начальный столбец (координата x). |
-| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Получает начальную строку (координата Y). |
+| [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | Получает начальную строку (координата y). |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

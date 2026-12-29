@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetValuesOnExpression
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer метод. Читает и обрабатывает значения бэнда в выражении.
+title: "RasterLayer.GetValuesOnExpression"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterLayer. Считывает и обрабатывает значения полос в выражении"
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.raster/rasterlayer/getvaluesonexpression/
 ---
 ## RasterLayer.GetValuesOnExpression method
 
-Читает и обрабатывает значения бэнда в выражении.
+Читает и обрабатывает значения каналов в выражении.
 
 ```csharp
 public void GetValuesOnExpression(RasterRect rect, RasterReadExpression expression)
@@ -16,15 +16,15 @@ public void GetValuesOnExpression(RasterRect rect, RasterReadExpression expressi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | RasterRect | Блок ячеек растра, в который считываются значения. |
-| expression | RasterReadExpression | Предоставляет способ обработки значения диапазона. |
+| rect | RasterRect | Блок растровых ячеек, из которых считываются значения. |
+| expression | RasterReadExpression | Предоставляет способ обработки значения полосы. |
 
-### Смотрите также
+### См. также
 
 * class [RasterRect](../../rasterrect/)
 * delegate [RasterReadExpression](../../rasterreadexpression/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

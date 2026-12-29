@@ -1,7 +1,7 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map свойство. SpatialReferenceSystem карты.
+title: "Map.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Map. SpatialReferenceSystem карты"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.rendering/map/spatialreferencesystem/
@@ -18,14 +18,14 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Значение неProjected илиGeographic . |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Значение не является проекционным или географическим. |
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

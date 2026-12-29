@@ -1,14 +1,14 @@
 ---
-title: Class SavingOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SavingOptions сорт. Варианты сохраненияFeaturesSequence в файл.
+title: "Класс SavingOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.SavingOptions. Параметры сохранения FeaturesSequence в файл"
 type: docs
-weight: 2010
+weight: 4460
 url: /ru/net/aspose.gis/savingoptions/
 ---
 ## SavingOptions class
 
-Варианты сохранения[`FeaturesSequence`](../featuressequence/) в файл.
+Параметры сохранения [`FeaturesSequence`](../featuressequence/) в файл.
 
 ```csharp
 public class SavingOptions
@@ -20,17 +20,17 @@ public class SavingOptions
 | --- | --- |
 | [SavingOptions](savingoptions/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Пользовательский преобразователь атрибутов. Если нет`null` , он вызывается для каждого атрибута исходного слоя и, как ожидается, изменит его при необходимости. |
-| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Специфичные для драйвера параметры выходного слоя. |
-| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Специфичные для драйвера параметры выходного слоя. |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Пользовательский конвертер атрибутов. Если не `null`, вызывается для каждого атрибута исходного слоя и при необходимости изменяет его. |
+| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Опции, специфичные для драйвера, для выходного слоя. |
+| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Опции, специфичные для драйвера, для выходного слоя. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystem.AngularUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystem свойство. Единица используемая для угловых размеров в этой SRS.
+title: "GeographicSpatialReferenceSystem.AngularUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeographicSpatialReferenceSystem свойство. Единица, используемая для угловых измерений в этой SRS"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/angularunit/
 ---
 ## GeographicSpatialReferenceSystem.AngularUnit property
 
-Единица, используемая для угловых размеров в этой SRS.
+Единица, используемая для угловых измерений, в этой СКП.
 
 ```csharp
 public abstract Unit AngularUnit { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

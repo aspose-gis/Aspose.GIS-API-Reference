@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Difference
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Вычитает указанную геометрию из этой геометрии.
+title: "IGeometry.Difference"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Вычитает указанную геометрию из этой геометрии"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/igeometry/difference/
@@ -16,24 +16,24 @@ public IGeometry Difference(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия для вычитания. |
+| другой | IGeometry | Геометрия для вычитания. |
 
 ### Возвращаемое значение
 
-Геометрия, представляющая разницу между этой геометрией и аргументом. Результирующая геометрия содержит набор точек, которые присутствуют в этой геометрии, но не присутствуют в аргументе.
+Геометрия, представляющая разность этой геометрии и аргумента. Полученная геометрия содержит набор точек, присутствующих в этой геометрии, но отсутствующих в аргументе.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *other* является`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | *other* равно `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

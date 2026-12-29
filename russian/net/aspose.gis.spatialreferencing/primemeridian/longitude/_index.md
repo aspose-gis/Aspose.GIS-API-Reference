@@ -1,23 +1,23 @@
 ---
-title: PrimeMeridian.Longitude
-second_title: Справочник по Aspose.GIS for .NET API
-description: PrimeMeridian свойство. Расстояние от Гринвичского меридиана до нулевого меридиана в градусах.
+title: "PrimeMeridian.Longitude"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PrimeMeridian. Расстояние от меридиана Гринвича до главного меридиана в градусах"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/primemeridian/longitude/
 ---
 ## PrimeMeridian.Longitude property
 
-Расстояние от Гринвичского меридиана до нулевого меридиана в градусах.
+Расстояние от гринвичского меридиана до главного меридиана в градусах.
 
 ```csharp
 public double Longitude { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrimeMeridian](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

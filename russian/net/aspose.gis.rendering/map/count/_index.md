@@ -1,14 +1,14 @@
 ---
-title: Map.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map свойство. Получает количество слоев на карте.
+title: "Map.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Map. Возвращает количество слоёв в карте"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering/map/count/
 ---
 ## Map.Count property
 
-Получает количество слоев на карте.
+Возвращает количество слоёв в карте.
 
 ```csharp
 public int Count { get; }
@@ -16,12 +16,12 @@ public int Count { get; }
 
 ### Возвращаемое значение
 
-Количество слоев на карте.
+Количество слоёв в карте.
 
-### Смотрите также
+### См. также
 
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

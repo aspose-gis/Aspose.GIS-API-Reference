@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.AsByte
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterValues метод. Преобразует данные указанного диапазона вbyte значение.
+title: "IRasterValues.AsByte"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IRasterValues. Преобразует данные указанной полосы в значение типа byte"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.raster/irastervalues/asbyte/
 ---
 ## IRasterValues.AsByte method
 
-Преобразует данные указанного диапазона в`byte` значение.
+Преобразует указанные данные полосы в значение `byte`.
 
 ```csharp
 public byte AsByte(int bandIndex = 0)
@@ -16,16 +16,16 @@ public byte AsByte(int bandIndex = 0)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| bandIndex | Int32 | Индекс группы. Нумерация начинается с 0. |
+| bandIndex | Int32 | Индекс полосы. Нумерация начинается с 0. |
 
 ### Возвращаемое значение
 
 Преобразованное значение.
 
-### Смотрите также
+### См. также
 
 * interface [IRasterValues](../)
-* пространство имен [Aspose.Gis.Raster](../../irastervalues/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Enum GeographicAxisesOrder
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.GeographicAxisesOrder перечисление. Представляет порядок осей в географической SRS.
+title: "Перечисление GeographicAxisesOrder"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.SpatialReferencing.GeographicAxisesOrder перечисление. Представляет порядок осей в географической СРС"
 type: docs
-weight: 2110
+weight: 4560
 url: /ru/net/aspose.gis.spatialreferencing/geographicaxisesorder/
 ---
 ## GeographicAxisesOrder enumeration
 
-Представляет порядок осей в географической SRS.
+Представляет порядок осей в географической СРС.
 
 ```csharp
 public enum GeographicAxisesOrder
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Invalid | `-1` | Географический SRS недействителен и порядок осей не может быть определен. |
-| LongitudeLatitude | `0` | Порядок (долгота, широта). |
-| LatitudeLongitude | `1` | Порядок (широта, долгота). |
+| Invalid | `-1` | Географическая СРС недействительна, и порядок осей нельзя определить. |
+| LongitudeLatitude | `0` | Порядок: (Longitude, Latitude). |
+| LatitudeLongitude | `1` | Порядок: (Latitude, Longitude). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

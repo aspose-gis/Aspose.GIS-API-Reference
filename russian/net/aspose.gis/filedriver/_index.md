@@ -1,27 +1,27 @@
 ---
-title: Class FileDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.FileDriver сорт. Драйвер для определенного формата файла.
+title: "Класс FileDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.FileDriver. Драйвер для определённого файлового формата"
 type: docs
-weight: 180
+weight: 1670
 url: /ru/net/aspose.gis/filedriver/
 ---
 ## FileDriver class
 
-Драйвер для определенного формата файла.
+Драйвер для конкретного формата, основанного на файлах.
 
 ```csharp
 public abstract class FileDriver : Driver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| abstract [CanCreateDatasets](../../aspose.gis/filedriver/cancreatedatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать наборы данных. |
-| abstract [CanCreateLayers](../../aspose.gis/filedriver/cancreatelayers/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать векторные слои. |
-| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать наборы данных. |
-| abstract [CanOpenLayers](../../aspose.gis/filedriver/canopenlayers/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать векторные слои. |
+| abstract [CanCreateDatasets](../../aspose.gis/filedriver/cancreatedatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| abstract [CanCreateLayers](../../aspose.gis/filedriver/cancreatelayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| abstract [CanOpenLayers](../../aspose.gis/filedriver/canopenlayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 
 ## Методы
 
@@ -49,12 +49,12 @@ public abstract class FileDriver : Driver
 | [OpenLayer](../../aspose.gis/filedriver/openlayer/#openlayer_2)(string) | Открывает слой для чтения. |
 | abstract [OpenLayer](../../aspose.gis/filedriver/openlayer/#openlayer_1)(AbstractPath, DriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/filedriver/openlayer/#openlayer_3)(string, DriverOptions) | Открывает слой для чтения. |
-| abstract [SupportsSpatialReferenceSystem](../../aspose.gis/filedriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли драйвером указанная система пространственной привязки. |
+| abstract [SupportsSpatialReferenceSystem](../../aspose.gis/filedriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли указанная система координат драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [Driver](../driver/)
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

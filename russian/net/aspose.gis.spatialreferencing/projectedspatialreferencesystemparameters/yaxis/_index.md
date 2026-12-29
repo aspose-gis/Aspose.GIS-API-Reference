@@ -1,14 +1,14 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.YAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystemParameters свойство. Ось описывающая размер Y вертикальный. По умолчанию используется ось с северным направлением.
+title: "ProjectedSpatialReferenceSystemParameters.YAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. Ось, описывающая вертикальное измерение Y. По умолчанию — ось, направленная на север."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/yaxis/
 ---
 ## ProjectedSpatialReferenceSystemParameters.YAxis property
 
-Ось, описывающая размер Y (вертикальный). По умолчанию используется ось с северным направлением.
+Ось, описывающая измерение Y (вертикальное). По умолчанию — ось, направленная на север.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis YAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Выбрасывается из сеттера, если направление оси не заданоNorth илиSouth . |
+| ArgumentException | Выбрасывается из сеттера, если направление оси не Север или Юг. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

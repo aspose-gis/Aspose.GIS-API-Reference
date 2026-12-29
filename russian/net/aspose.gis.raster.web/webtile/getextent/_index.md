@@ -1,14 +1,14 @@
 ---
-title: WebTile.GetExtent
-second_title: Справочник по Aspose.GIS for .NET API
-description: WebTile метод. Представляет пространственную протяженность этого слоя.
+title: "WebTile.GetExtent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод WebTile. Представляет пространственное покрытие этого слоя"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.raster.web/webtile/getextent/
 ---
 ## WebTile.GetExtent method
 
-Представляет пространственную протяженность этого слоя.
+Представляет пространственное покрытие этого слоя.
 
 ```csharp
 public abstract Extent GetExtent()
@@ -16,13 +16,13 @@ public abstract Extent GetExtent()
 
 ### Возвращаемое значение
 
-Пространственная протяженность этого слоя.
+Пространственное покрытие этого слоя.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WebTile](../)
-* пространство имен [Aspose.Gis.Raster.Web](../../webtile/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster.Web](../../webtile/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SpatialReferenceSystem.DimensionsCount
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Возвращает количество измерений в этом SRS.
+title: "SpatialReferenceSystem.DimensionsCount"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. Возвращает количество измерений в этой СРС."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/dimensionscount/
 ---
 ## SpatialReferenceSystem.DimensionsCount property
 
-Возвращает количество измерений в этом SRS.
+Возвращает количество измерений в этой SRS.
 
 ```csharp
 public abstract int DimensionsCount { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

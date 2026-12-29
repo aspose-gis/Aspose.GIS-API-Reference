@@ -1,14 +1,14 @@
 ---
-title: IGeometry.SpatiallyEquals
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometry метод. Определяет является ли эта геометрия пространственно равной указанной геометрии.
+title: "IGeometry.SpatiallyEquals"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometry. Определяет, является ли эта геометрия пространственно равной указанной геометрии"
 type: docs
 weight: 320
 url: /ru/net/aspose.gis.geometries/igeometry/spatiallyequals/
 ---
 ## IGeometry.SpatiallyEquals method
 
-Определяет, является ли эта геометрия пространственно равной указанной геометрии.
+Определяет, равна ли эта геометрия пространственно указанной геометрии.
 
 ```csharp
 public bool SpatiallyEquals(IGeometry other)
@@ -16,32 +16,34 @@ public bool SpatiallyEquals(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия. |
+| другой | IGeometry | Геометрия. |
 
 ### Возвращаемое значение
 
-`true` если эта геометрия "пространственно равна" указанной геометрии.`false` иначе.
+`true` если эта геометрия "spatially equals" указанной геометрии. `false` в противном случае.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Примечания
+## Примечания
 
-Этот метод проверяет равенство с точки зрения матрицы пересечения DE-9IM. Это не зависит от порядка компонентов (например, порядка внутренних колец в многоугольнике), значений Z и M. По сути, он проверяет , что две геометрии занимают одно и то же «пространство» при проецировании на двумерное пространство. Этот метод эквивалентен: Дополнительные сведения о DE-9IM см. в Спецификации простых функций OpenGIS.
+Этот метод проверяет равенство с точки зрения матрицы пересечения DE-9IM. Он не зависит от порядка компонентов (например, порядка внутренних колец в полигоне), значений Z и M. По сути, он проверяет, что две геометрии занимают одно и то же "пространство" при проекции на двумерное пространство. Этот метод эквивалентен:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
-### Смотрите также
+Смотрите спецификацию OpenGIS Simple Features Specification для получения более подробной информации о DE-9IM.
+
+### См. также
 
 * interface [IGeometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

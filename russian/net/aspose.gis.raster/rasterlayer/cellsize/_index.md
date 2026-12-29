@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.CellSize
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает размер ячейки или пикселя растра.
+title: "RasterLayer.CellSize"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает размер ячейки или пикселя растра"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.raster/rasterlayer/cellsize/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.raster/rasterlayer/cellsize/
 public abstract IRasterCellSize CellSize { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IRasterCellSize](../../irastercellsize/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

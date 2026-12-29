@@ -1,23 +1,23 @@
 ---
-title: KmlOptions.DocumentId
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlOptions свойство. Используется для указания идентификатора корневого Документа node
+title: "KmlOptions.DocumentId"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlOptions. Используется для указания идентификатора корневого узла Document"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.kml/kmloptions/documentid/
 ---
 ## KmlOptions.DocumentId property
 
-Используется для указания идентификатора корневого «Документа» node
+Используется для указания идентификатора корневого узла 'Document'
 
 ```csharp
 public string DocumentId { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlOptions](../)
-* пространство имен [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

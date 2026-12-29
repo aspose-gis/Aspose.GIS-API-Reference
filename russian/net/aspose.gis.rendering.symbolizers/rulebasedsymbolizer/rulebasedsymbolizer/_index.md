@@ -1,7 +1,7 @@
 ---
-title: RuleBasedSymbolizer.RuleBasedSymbolizer
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedSymbolizer строитель. Конструктор по умолчанию.
+title: "RuleBasedSymbolizer.RuleBasedSymbolizer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор RuleBasedSymbolizer. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/rulebasedsymbolizer/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/rulebasedsymbo
 public RuleBasedSymbolizer()
 ```
 
-### Смотрите также
+### См. также
 
 * class [RuleBasedSymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rulebasedsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

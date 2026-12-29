@@ -1,9 +1,9 @@
 ---
-title: Interface ILinearRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.ILinearRing интерфейс. Многовершинное кольцо.
+title: "Интерфейс ILinearRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.Geometries.ILinearRing. Многовершинное кольцо"
 type: docs
-weight: 1030
+weight: 2810
 url: /ru/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
@@ -18,13 +18,13 @@ public interface ILinearRing : ILineString
 
 | Имя | Описание |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Определяет, имеет ли кольцо обмотку по часовой стрелке |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | Определяет, имеет ли кольцо обход по часовой стрелке |
 | [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | Получает редактируемую копию этой геометрии. |
 
-### Смотрите также
+### См. также
 
 * interface [ILineString](../ilinestring/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

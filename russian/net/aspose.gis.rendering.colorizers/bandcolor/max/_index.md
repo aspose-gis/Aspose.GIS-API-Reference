@@ -1,23 +1,23 @@
 ---
-title: BandColor.Max
-second_title: Справочник по Aspose.GIS for .NET API
-description: BandColor свойство. Указывает максимальное значение.
+title: "BandColor.Max"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство BandColor. Указывает максимальное значение"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.colorizers/bandcolor/max/
 ---
 ## BandColor.Max property
 
-Указывает максимальное значение.
+Задает максимальное значение.
 
 ```csharp
 public double Max { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BandColor](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

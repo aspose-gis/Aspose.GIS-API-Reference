@@ -1,9 +1,9 @@
 ---
-title: Class ConversionOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.ConversionOptions сорт. Параметры преобразования данных между форматами.
+title: "Класс ConversionOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.ConversionOptions class. Параметры для преобразования данных между форматами"
 type: docs
-weight: 50
+weight: 1400
 url: /ru/net/aspose.gis/conversionoptions/
 ---
 ## ConversionOptions class
@@ -20,18 +20,18 @@ public class ConversionOptions
 | --- | --- |
 | [ConversionOptions](conversionoptions/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Пользовательский преобразователь атрибутов. Это позволяет нам переименовывать или исключать атрибуты назначения. Если нет`null` он вызывается для каждого атрибута исходного слоя и, как ожидается, изменит его при необходимости. |
-| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Параметры драйвера для целевого слоя. |
-| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Пространственная система отсчета для назначения целевому слою. |
-| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Параметры исходного слоя, зависящие от драйвера. |
+| [AttributesConverter](../../aspose.gis/conversionoptions/attributesconverter/) { get; set; } | Пользовательский конвертер атрибутов. Он позволяет переименовывать или исключать атрибуты назначения. Если не `null`, вызывается для каждого атрибута исходного слоя и, при необходимости, должен изменить его. |
+| [DestinationDriverOptions](../../aspose.gis/conversionoptions/destinationdriveroptions/) { get; set; } | Опции, специфичные для драйвера, для слоя назначения. |
+| [DestinationSpatialReferenceSystem](../../aspose.gis/conversionoptions/destinationspatialreferencesystem/) { get; set; } | Система пространственных ссылок, назначаемая слою назначения. |
+| [SourceDriverOptions](../../aspose.gis/conversionoptions/sourcedriveroptions/) { get; set; } | Опции, специфичные для драйвера, для исходного слоя. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

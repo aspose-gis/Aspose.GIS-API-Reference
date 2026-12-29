@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создать систему пространственной привязки на основе указанного кода EPSG.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создаёт систему пространственных ссылок на основе указанного кода EPSG"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
 ---
 ## SpatialReferenceSystem.CreateFromEpsg method
 
-Создать систему пространственной привязки на основе указанного кода EPSG.
+Создать пространственную систему координат на основе указанного кода EPSG.
 
 ```csharp
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
@@ -16,24 +16,24 @@ public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| epsg | Int32 | Код EPSG системы пространственной отсчета. |
+| epsg | Int32 | Код EPSG системы пространственных ссылок. |
 
 ### Возвращаемое значение
 
-Новая система пространственной привязки с указанным кодом EPSG.
+Новая система пространственных ссылок с указанным кодом EPSG.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Аргумент не положительный. |
+| ArgumentOutOfRangeException | Аргумент не является положительным. |
 | NotSupportedException | Указанный код EPSG неизвестен. |
 
-### Смотрите также
+### См. также
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

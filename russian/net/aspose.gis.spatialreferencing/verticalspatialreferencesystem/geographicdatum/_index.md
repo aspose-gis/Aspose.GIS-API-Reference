@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalSpatialReferenceSystem свойство. ВыбрасываетInvalidOperationException  так как вертикальная SRS не имеет географической системы отсчета.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VerticalSpatialReferenceSystem. Выбрасывает InvalidOperationException, поскольку у вертикальной SRS нет географической датум"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-ВыбрасываетInvalidOperationException , так как вертикальная SRS не имеет географической системы отсчета.
+Выбрасывает InvalidOperationException, так как у вертикальной СРС нет географической датум.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.MaximumPolygonPoints
-second_title: Справочник по Aspose.GIS for .NET API
-description: PolygonGeneratorOptions свойство. Максимальная длина сгенерированного полигона.
+title: "PolygonGeneratorOptions.MaximumPolygonPoints"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PolygonGeneratorOptions. Максимальная длина сгенерированного полигона"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/
 public int MaximumPolygonPoints { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PolygonGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

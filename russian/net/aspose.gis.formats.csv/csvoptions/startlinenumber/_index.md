@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.StartLineNumber
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvOptions свойство. Получает или задает отсчитываемый от нуля номер строки которая будет первой при чтении данных. Значение по умолчанию 0.
+title: "CsvOptions.StartLineNumber"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CsvOptions. Получает или задаёт нулевой индекс строки, которая будет первой при чтении данных. По умолчанию 0"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.formats.csv/csvoptions/startlinenumber/
 ---
 ## CsvOptions.StartLineNumber property
 
-Получает или задает отсчитываемый от нуля номер строки, которая будет первой при чтении данных. Значение по умолчанию: 0.
+Получает или задает нулевой номер строки, которая будет первой при чтении данных. По умолчанию 0.
 
 ```csharp
 public int StartLineNumber { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [CsvOptions](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

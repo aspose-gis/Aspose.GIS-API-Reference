@@ -1,14 +1,14 @@
 ---
-title: RasterRect.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterRect метод. Возвращает строку которая представляет текущий объект.
+title: "RasterRect.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterRect. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.raster/rasterrect/tostring/
 ---
 ## RasterRect.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [RasterRect](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterrect/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: Enum WkbVariant
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.WkbVariant перечисление. Вариант известного двоичного файла
+title: "Перечисление WkbVariant"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Geometries.WkbVariant перечисление. Вариант WellKnown Binary"
 type: docs
-weight: 1220
+weight: 3000
 url: /ru/net/aspose.gis.geometries/wkbvariant/
 ---
 ## WkbVariant enumeration
 
-Вариант известного двоичного файла
+Вариант Well-Known Binary
 
 ```csharp
 public enum WkbVariant
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Общеизвестный двоичный файл, совместимый со спецификацией Simple Feature Access, версия 1.1. |
-| Iso | `1` | Общеизвестный двоичный файл, соответствующий стандарту ISO «SQL Multimedia and application packages — Part 3: Spatial» и Спецификация Simple Feature Access, версия 1.2. |
-| ExtendedPostGis | `2` | Расширенный общеизвестный двоичный вариант, разработанный PostGIS, который экспортирует идентификатор пространственной системы отсчета (код EPSG). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Binary, соответствующий спецификации Simple Feature Access, версия 1.1. |
+| Iso | `1` | Well-Known Binary, соответствующий ISO‑стандарту "SQL Multimedia and application packages - Part 3: Spatial" и спецификации Simple Feature Access, версия 1.2. |
+| ExtendedPostGis | `2` | Расширенный вариант Well-Known Binary, разработанный PostGIS, который экспортирует идентификатор системы координат (EPSG код). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

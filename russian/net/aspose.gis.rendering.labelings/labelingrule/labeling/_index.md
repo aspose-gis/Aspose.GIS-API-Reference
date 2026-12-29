@@ -1,24 +1,24 @@
 ---
-title: LabelingRule.Labeling
-second_title: Справочник по Aspose.GIS for .NET API
-description: LabelingRule свойство. Маркировка применяемая к функции.
+title: "LabelingRule.Labeling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LabelingRule. Маркировка, применяемая к объекту."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.labelings/labelingrule/labeling/
 ---
 ## LabelingRule.Labeling property
 
-Маркировка, применяемая к функции.
+Маркировка, применяемая к объекту.
 
 ```csharp
 public Labeling Labeling { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Labeling](../../labeling/)
 * class [LabelingRule](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

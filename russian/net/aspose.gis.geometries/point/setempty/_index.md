@@ -1,23 +1,23 @@
 ---
-title: Point.SetEmpty
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point метод. Делает этоGeometry пустой.
+title: "Point.SetEmpty"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Point метод. Делает эту геометрию пустой"
 type: docs
 weight: 140
 url: /ru/net/aspose.gis.geometries/point/setempty/
 ---
 ## Point.SetEmpty method
 
-Делает это[`Geometry`](../../geometry/) пустой.
+Делает эту [`Geometry`](../../geometry/) пустой.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: Справочник по Aspose.GIS for .NET API
-description: AttributesConverterActions свойство. Наборыtrue чтобы исключить атрибут из целевого слоя. Начальное значениеfalse .
+title: "AttributesConverterActions.Exclude"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство AttributesConverterActions. Устанавливает true, чтобы исключить атрибут из целевого слоя. Исходное значение — false."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-Наборы`true` чтобы исключить атрибут из целевого слоя. Начальное значение`false` .
+Устанавливает `true`, чтобы исключить атрибут из целевого слоя. Исходное значение — `false`.
 
 ```csharp
 public bool Exclude { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [AttributesConverterActions](../)
-* пространство имен [Aspose.Gis](../../attributesconverteractions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

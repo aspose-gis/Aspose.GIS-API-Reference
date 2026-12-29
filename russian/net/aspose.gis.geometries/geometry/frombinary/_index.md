@@ -1,14 +1,14 @@
 ---
-title: Geometry.FromBinary
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Создает геометрию из общеизвестного двоичного представления.
+title: "Geometry.FromBinary"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Создаёт геометрию из её представления WellKnown Binary"
 type: docs
-weight: 460
+weight: 470
 url: /ru/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Создает геометрию из общеизвестного двоичного представления.
+Создает геометрию из её представления Well-Known Binary.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
@@ -16,32 +16,32 @@ public static IGeometry FromBinary(byte[] wkb)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| wkb | Byte[] | Хорошо известное двоичное представление геометрии. |
+| wkb | Byte[] | Представление Well-Known Binary геометрии. |
 
 ### Возвращаемое значение
 
-Геометрия, представленная аргументом.
+Геометрия, представляемая аргументом.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент нулевой. |
+| ArgumentNullException | Аргумент равен null. |
 | NotSupportedException | Аргумент представляет геометрию неподдерживаемого типа. |
-| FormatException | Аргумент не является допустимым общеизвестным двоичным файлом. |
+| FormatException | Аргумент не является корректным Well-Known Binary. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Создает геометрию из общеизвестного двоичного представления.
+Создает геометрию из её представления Well-Known Binary.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
@@ -49,31 +49,31 @@ public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialRef
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| wkb | Byte[] | Хорошо известное двоичное представление геометрии. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета, которая будет назначена геометрии. |
+| wkb | Byte[] | Представление Well-Known Binary геометрии. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных ссылок, которая будет назначена геометрии. |
 
 ### Возвращаемое значение
 
-Геометрия, представленная аргументом.
+Геометрия, представляемая аргументом.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент нулевой. |
+| ArgumentNullException | Аргумент равен null. |
 | NotSupportedException | Аргумент представляет геометрию неподдерживаемого типа. |
-| FormatException | Аргумент не является допустимым общеизвестным двоичным файлом. |
+| FormatException | Аргумент не является корректным Well-Known Binary. |
 
-### Примечания
+## Примечания
 
-Если после геометрии есть лишние байтыFormatException выдается исключение.
+Если после геометрии есть лишние байты, генерируется исключение FormatException.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

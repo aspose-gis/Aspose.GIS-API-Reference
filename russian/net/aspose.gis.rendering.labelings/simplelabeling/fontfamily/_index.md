@@ -1,14 +1,14 @@
 ---
-title: SimpleLabeling.FontFamily
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLabeling свойство. Семейство шрифтов для отображения текста. Значение по умолчанию зависит от системы.
+title: "SimpleLabeling.FontFamily"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleLabeling. Семейство шрифтов, используемое для отображения текста. По умолчанию — значение, зависящее от системы"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.labelings/simplelabeling/fontfamily/
 ---
 ## SimpleLabeling.FontFamily property
 
-Семейство шрифтов для отображения текста. Значение по умолчанию зависит от системы.
+Семейство шрифтов, используемое для отображения текста. Значение по умолчанию зависит от системы.
 
 ```csharp
 public string FontFamily { get; set; }
@@ -18,12 +18,12 @@ public string FontFamily { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

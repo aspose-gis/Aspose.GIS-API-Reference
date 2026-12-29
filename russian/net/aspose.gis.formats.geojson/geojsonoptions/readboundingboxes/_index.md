@@ -1,27 +1,27 @@
 ---
-title: GeoJsonOptions.ReadBoundingBoxes
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions свойство. Определяет должны ли ограничивающие рамки bbox считываться как атрибуты с именем bbox_0 bbox_1 и т. д. Значение по умолчаниюfalse . NestedPropertiesSeparator строка используется в bbox_0 bbox_1.. именах.
+title: "GeoJsonOptions.ReadBoundingBoxes"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeoJsonOptions. Определяет, следует ли читать ограничивающие коробки (bbox) как атрибуты с именами bbox_0, bbox_1 и т.д. Значение по умолчанию — false. Строка NestedPropertiesSeparator используется в именах bbox_0, bbox_1.."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/readboundingboxes/
 ---
 ## GeoJsonOptions.ReadBoundingBoxes property
 
-Определяет, должны ли ограничивающие рамки («bbox») считываться как атрибуты с именем «bbox_0», «bbox_1» и т. д. Значение по умолчанию:`false` . [`NestedPropertiesSeparator`](../nestedpropertiesseparator/) строка используется в bbox_0, bbox_1,.. именах.
+Определяет, следует ли читать ограничивающие коробки ('bbox') как атрибуты с именами 'bbox_0', 'bbox_1' и т.д. Значение по умолчанию — `false`. Строка [`NestedPropertiesSeparator`](../nestedpropertiesseparator/) используется в именах bbox_0, bbox_1,..
 
 ```csharp
 public bool ReadBoundingBoxes { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это опция чтения - не влияет на запись.
+Это параметр чтения — он не влияет на запись.
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

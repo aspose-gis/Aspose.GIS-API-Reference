@@ -1,23 +1,23 @@
 ---
-title: Extent.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. Высота экстента.
+title: "Extent.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. Высота экстента."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis/extent/height/
 ---
 ## Extent.Height property
 
-Высота экстента.
+Высота ограничивающего прямоугольника.
 
 ```csharp
 public double Height { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

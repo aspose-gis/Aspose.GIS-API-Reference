@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.op_Inequality
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon метод. Реализует оператор .
+title: "CurvePolygon.op_Inequality"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CurvePolygon. Реализует оператор"
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.geometries/curvepolygon/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(CurvePolygon a, CurvePolygon b)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | CurvePolygon | Экземпляр А. |
-| b | CurvePolygon | Экземпляр Б. |
+| a | CurvePolygon | Экземпляр A. |
+| b | CurvePolygon | Экземпляр B. |
 
 ### Возвращаемое значение
 
 Результат оператора.
 
-### Смотрите также
+### См. также
 
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

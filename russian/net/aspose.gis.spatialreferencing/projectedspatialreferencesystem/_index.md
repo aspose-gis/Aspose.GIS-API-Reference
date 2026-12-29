@@ -1,64 +1,64 @@
 ---
-title: Class ProjectedSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.ProjectedSpatialReferenceSystem сорт. Спроецированная SRS является результатом применения проекции к географической SRS. Спроецированная SRS может быть двухмерной или трехмерной. Если спроецированная SRS трехмерна то она на самом деле является составной SRS двухмерной проекции SRS и одномерной вертикальной SRS.
+title: "Класс ProjectedSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.SpatialReferencing.ProjectedSpatialReferenceSystem класс. Проецируемая СРС является результатом применения проекции к географической СРС. Проецируемая СРС может быть двумерной или трехмерной. Если проецируемая СРС трехмерна, то она фактически представляет собой составную СРС, состоящую из двумерной проецируемой СРС и одномерной вертикальной СРС."
 type: docs
-weight: 2220
+weight: 4670
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/
 ---
 ## ProjectedSpatialReferenceSystem class
 
-Спроецированная SRS является результатом применения проекции к географической SRS. Спроецированная SRS может быть двухмерной или трехмерной. Если спроецированная SRS трехмерна, то она на самом деле является составной SRS двухмерной проекции SRS и одномерной вертикальной SRS.
+Проектированная SRS является результатом применения проекции к географической SRS. Проектированная SRS может быть двумерной или трехмерной. Если проектированная SRS трехмерна, то она фактически является составной SRS, состоящей из двумерной проектированной SRS и одномерной вертикальной SRS.
 
 ```csharp
 public abstract class ProjectedSpatialReferenceSystem : SpatialReferenceSystem
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| abstract [AngularUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/) { get; } | Единица, которая используется для угловых значений в этой SRS и для угловых параметров[`Projection`](./projection/) . Соответствует угловой единице[`Base`](./base/) . |
-| virtual [AsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/) { get; } | Возвращает этот SRS, преобразованный в[`CompoundSpatialReferenceSystem`](../compoundspatialreferencesystem/) . Использовать[`IsCompound`](../spatialreferencesystem/iscompound/) чтобы узнать, возможно ли преобразование. |
-| virtual [AsGeocentric](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/) { get; } | Возвращает этот SRS, преобразованный в[`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) . Использовать[`Type`](../spatialreferencesystem/type/) чтобы узнать, возможно ли преобразование. |
-| virtual [AsGeographic](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/) { get; } | Возвращает этот SRS, преобразованный в[`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) . Использовать[`Type`](../spatialreferencesystem/type/) чтобы узнать, возможно ли преобразование. |
-| virtual [AsLocal](../../aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/) { get; } | Возвращает этот SRS, преобразованный в[`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) . Использовать[`Type`](../spatialreferencesystem/type/) чтобы узнать, возможно ли преобразование. |
+| abstract [AngularUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/) { get; } | Единица, используемая для угловых значений в этой СРС и для угловых параметров [`Projection`](./projection/). Соответствует угловой единице [`Base`](./base/). |
+| virtual [AsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/) { get; } | Возвращает эту СРС, преобразованную в [`CompoundSpatialReferenceSystem`](../compoundspatialreferencesystem/). Используйте [`IsCompound`](../spatialreferencesystem/iscompound/), чтобы узнать, возможна ли конверсия. |
+| virtual [AsGeocentric](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeocentric/) { get; } | Возвращает эту СРС, преобразованную в [`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/). Используйте [`Type`](../spatialreferencesystem/type/), чтобы узнать, возможна ли конверсия. |
+| virtual [AsGeographic](../../aspose.gis.spatialreferencing/spatialreferencesystem/asgeographic/) { get; } | Возвращает эту СРС, преобразованную в [`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/). Используйте [`Type`](../spatialreferencesystem/type/), чтобы узнать, возможна ли конверсия. |
+| virtual [AsLocal](../../aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/) { get; } | Возвращает эту СРС, преобразованную в [`LocalSpatialReferenceSystem`](../localspatialreferencesystem/). Используйте [`Type`](../spatialreferencesystem/type/), чтобы узнать, возможна ли конверсия. |
 | [AsProjected](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/) { get; } | Вернуть это. |
-| virtual [AsVertical](../../aspose.gis.spatialreferencing/spatialreferencesystem/asvertical/) { get; } | Возвращает этот SRS, преобразованный в[`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) . Использовать[`Type`](../spatialreferencesystem/type/) чтобы узнать, возможно ли преобразование. |
-| abstract [AxisesOrder](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/) { get; } | Порядок осей в этой SRS. Если эта SRS недействительна и имеет неправильное направление осей,Invalid возвращается. |
-| abstract [Base](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/) { get; } | Географическая СГД, к которой[`Projection`](./projection/) был применен для получения этого SRS. |
-| abstract [DimensionsCount](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/dimensionscount/) { get; } | Возвращает количество измерений в этой SRS. Для проекционной СКР это может быть: два - если это одиночная проекционная СКР. три - если это составная СКР, которая состоит из одинарной, двумерной, спроецированной ССО и вертикальной ССО, добавляющей третье измерение. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Если этот идентификатор объекта является идентификатором EPSG - вернуть его код. В противном случае - вернуть -1. |
-| abstract [GeographicDatum](../../aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/) { get; } | Возвращает географические данные этой SRS. |
-| [HasGeographicDatum](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/) { get; } | Возвращает значение true, так как проекция SRS всегда имеет нулевой меридиан. |
-| [HasPrimeMeridian](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/) { get; } | Возвращает значение true, так как проекция SRS всегда имеет нулевой меридиан. |
+| virtual [AsVertical](../../aspose.gis.spatialreferencing/spatialreferencesystem/asvertical/) { get; } | Возвращает эту СРС, преобразованную в [`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/). Используйте [`Type`](../spatialreferencesystem/type/), чтобы узнать, возможна ли конверсия. |
+| abstract [AxisesOrder](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/axisesorder/) { get; } | Порядок осей в этой СРС. Если эта СРС недействительна и имеет неправильные направления осей, возвращается Invalid. |
+| abstract [Base](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/) { get; } | Географическая СРС, к которой была применена [`Projection`](./projection/) для получения этой СРС. |
+| abstract [DimensionsCount](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/dimensionscount/) { get; } | Возвращает количество измерений в этой СРС. Для проецируемой СРС это может быть: два — если это одиночная проецируемая СРС. три — если это составная СРС, которая состоит из одиночной двумерной проецируемой СРС и вертикальной СРС, добавляющей третье измерение. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Если идентификатор этого объекта является EPSG‑идентификатором, возвращает его код. В противном случае возвращает -1. |
+| abstract [GeographicDatum](../../aspose.gis.spatialreferencing/spatialreferencesystem/geographicdatum/) { get; } | Возвращает географический датум этой СРС. |
+| [HasGeographicDatum](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasgeographicdatum/) { get; } | Возвращает true, поскольку у проецируемой СРС всегда есть главный меридиан. |
+| [HasPrimeMeridian](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/) { get; } | Возвращает true, поскольку у проецируемой СРС всегда есть главный меридиан. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Идентификатор этого идентифицируемого объекта. |
-| virtual [IsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/) { get; } | Возвращает, является ли эта SRS составной (объединение двух SRS). Допустимыми считаются следующие комбинации SRS в составной SRS: Географическая SRS + Вертикальная SRS, в этом случае тип составной SRS будетGeographic . Проекционная SRS + Вертикальная SRS, в этом случае тип составной SRS будетProjected . Если комбинация SRS различается, тип составной SRS будетUnknown . |
-| [IsSingle](../../aspose.gis.spatialreferencing/spatialreferencesystem/issingle/) { get; } | Возвращает, является ли эта SRS одиночной (не объединением двух SRS). |
-| [IsValid](../../aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/) { get; } | То же, что и[`Validate`](../spatialreferencesystem/validate/) , но не возвращать сообщение об ошибке. |
-| abstract [LinearUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/) { get; } | Единица, которая используется для линейных размеров в этой СГД и для линейных параметров[`Projection`](./projection/) . |
+| virtual [IsCompound](../../aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/) { get; } | Возвращает, является ли эта СРС составной (объединением двух СРС). Следующие комбинации СРС в составной СРС считаются допустимыми: Geographic SRS + Vertical SRS, в этом случае тип составной СРС будет Geographic. Projected SRS + Vertical SRS, в этом случае тип составной СРС будет Projected. Если комбинация СРС отличается, тип составной СРС будет Unknown. |
+| [IsSingle](../../aspose.gis.spatialreferencing/spatialreferencesystem/issingle/) { get; } | Возвращает, является ли эта СРС одиночной (не объединением двух СРС). |
+| [IsValid](../../aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/) { get; } | То же, что и [`Validate`](../spatialreferencesystem/validate/), но не возвращает сообщение об ошибке. |
+| abstract [LinearUnit](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/linearunit/) { get; } | Единица, используемая для линейных размеров в этой СРС и для линейных параметров [`Projection`](./projection/). |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Имя этого объекта. |
-| abstract [PrimeMeridian](../../aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/) { get; } | Возвращает нулевой меридиан этой SRS. |
-| abstract [Projection](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/) { get; } | Проекция, примененная к[`Base`](./base/) чтобы получить этот SRS. |
-| [Type](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/) { get; } | ВозвращаетProjected . |
+| abstract [PrimeMeridian](../../aspose.gis.spatialreferencing/spatialreferencesystem/primemeridian/) { get; } | Возвращает главный меридиан этой СРС. |
+| abstract [Projection](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/) { get; } | Проекция, применённая к [`Base`](./base/) для получения этой СРС. |
+| [Type](../../aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/) { get; } | Возвращает Projected. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [CreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/)(SpatialReferenceSystem) | Создает преобразование из этого`SpatialReferenceSystem` другому`SpatialReferenceSystem` . |
-| [ExportToWkt](../../aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/)() | Возвращает представление этой SRS в виде строки WKT. Результирующая строка WKT будет соответствовать спецификации OGC 01-009, обычно именуемой "WKT1". |
-| abstract [GetAxis](../../aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/)(int) | Получить[`Axis`](../axis/) который описывает размерность. |
-| abstract [GetUnit](../../aspose.gis.spatialreferencing/spatialreferencesystem/getunit/)(int) | Получить[`Unit`](../unit/)размера. |
-| virtual [IsEquivalent](../../aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/)(SpatialReferenceSystem) | Определяет, эквивалентен ли этот SRS другим SRS. . |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Возвращает строку, которая представляет текущий объект. |
-| [TryCreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/)(SpatialReferenceSystem, out SpatialReferenceSystemTransformation) | Создает преобразование из этого`SpatialReferenceSystem` другому`SpatialReferenceSystem` . |
-| abstract [Validate](../../aspose.gis.spatialreferencing/spatialreferencesystem/validate/)(out string) | Определите, действительна ли эта SRS. |
+| [CreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/createtransformationto/)(SpatialReferenceSystem) | Создаёт преобразование из этой `SpatialReferenceSystem` в другую `SpatialReferenceSystem`. |
+| [ExportToWkt](../../aspose.gis.spatialreferencing/spatialreferencesystem/exporttowkt/)() | Возвращает представление этой СРС в виде строки WKT. Полученная строка WKT будет соответствовать спецификации OGC 01-009, обычно называемой "WKT1". |
+| abstract [GetAxis](../../aspose.gis.spatialreferencing/spatialreferencesystem/getaxis/)(int) | Получить [`Axis`](../axis/), описывающий измерение. |
+| abstract [GetUnit](../../aspose.gis.spatialreferencing/spatialreferencesystem/getunit/)(int) | Получить [`Unit`](../unit/) измерения. |
+| virtual [IsEquivalent](../../aspose.gis.spatialreferencing/spatialreferencesystem/isequivalent/)(SpatialReferenceSystem) | Определяет, эквивалентна ли эта СРС другой СРС. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Возвращает строку, представляющую текущий объект. |
+| [TryCreateTransformationTo](../../aspose.gis.spatialreferencing/spatialreferencesystem/trycreatetransformationto/)(SpatialReferenceSystem, out SpatialReferenceSystemTransformation) | Создаёт преобразование из этой `SpatialReferenceSystem` в другую `SpatialReferenceSystem`. |
+| abstract [Validate](../../aspose.gis.spatialreferencing/spatialreferencesystem/validate/)(out string) | Определить, является ли эта СРС действительной. |
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../spatialreferencesystem/)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ShapefileOptions.ShapefileOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: ShapefileOptions строитель. Создать новый экземпляр.
+title: "ShapefileOptions.ShapefileOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор ShapefileOptions. Создаёт новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.shapefile/shapefileoptions/shapefileoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.shapefile/shapefileoptions/shapefileoptions/
 public ShapefileOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [ShapefileOptions](../)
-* пространство имен [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefileoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

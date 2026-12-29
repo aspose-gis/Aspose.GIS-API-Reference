@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.FromLocalPath
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. СоздаетAbstractPath который представляет местоположение в локальной файловой системе.
+title: "AbstractPath.FromLocalPath"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Создаёт AbstractPath, представляющий расположение в локальной файловой системе"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/abstractpath/fromlocalpath/
 ---
 ## AbstractPath.FromLocalPath method
 
-Создает[`AbstractPath`](../) который представляет местоположение в локальной файловой системе.
+Создаёт [`AbstractPath`](../), представляющий расположение в локальной файловой системе.
 
 ```csharp
 public static AbstractPath FromLocalPath(string path)
@@ -16,22 +16,22 @@ public static AbstractPath FromLocalPath(string path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь в локальной файловой системе, например`"C:\\file.shp"` или`"D:\\каталог\\"`. |
+| путь | String | Путь в локальной файловой системе, например `"C:\\file.shp"` или `"D:\\directory\\"`. |
 
 ### Возвращаемое значение
 
-Ан[`AbstractPath`](../) который представляет местоположение, определенное*path* .
+[`AbstractPath`](../) представляет расположение, определённое *path*.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

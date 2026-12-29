@@ -1,9 +1,9 @@
 ---
-title: Class LabelPlacement
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.LabelPlacement сорт. Размещение меток указывает как метки размещаются относительно геометрии объекта.
+title: "Класс LabelPlacement"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Labelings.LabelPlacement. Размещение меток указывает, как метки располагаются относительно геометрии объектов."
 type: docs
-weight: 1610
+weight: 4060
 url: /ru/net/aspose.gis.rendering.labelings/labelplacement/
 ---
 ## LabelPlacement class
@@ -18,11 +18,11 @@ public abstract class LabelPlacement
 
 | Имя | Описание |
 | --- | --- |
-| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Клонирует этот экземпляр. |
+| abstract [Clone](../../aspose.gis.rendering.labelings/labelplacement/clone/)() | Создаёт клон этого экземпляра. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

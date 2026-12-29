@@ -1,14 +1,14 @@
 ---
-title: Point.GetHashCode
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point метод. Служит хешфункцией по умолчанию.
+title: "Point.GetHashCode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Point. Служит функцией хеширования по умолчанию"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.geometries/point/gethashcode/
 ---
 ## Point.GetHashCode method
 
-Служит хеш-функцией по умолчанию.
+Служит функцией хеширования по умолчанию.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Возвращаемое значение
 
-Хэш-код для текущего объекта.
+Хеш‑код текущего объекта.
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

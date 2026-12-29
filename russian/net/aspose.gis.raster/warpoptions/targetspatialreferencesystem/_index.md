@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.TargetSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: WarpOptions свойство. Указывает целевую пространственную привязку. Если установлено значениеnull  используется стандартная или исходная пространственная привязка.
+title: "WarpOptions.TargetSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство WarpOptions. Указывает целевую пространственную привязку. Если установлено в null, используется привязка по умолчанию или исходная привязка."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.raster/warpoptions/targetspatialreferencesystem/
 ---
 ## WarpOptions.TargetSpatialReferenceSystem property
 
-Указывает целевую пространственную привязку. Если установлено значение`null` , используется стандартная или исходная пространственная привязка.
+Указывает целевую пространственную привязку. Если установить значение `null`, используется привязка по умолчанию или исходная привязка.
 
 ```csharp
 public SpatialReferenceSystem TargetSpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [WarpOptions](../)
-* пространство имен [Aspose.Gis.Raster](../../warpoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

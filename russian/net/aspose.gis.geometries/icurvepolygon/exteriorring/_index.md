@@ -1,28 +1,32 @@
 ---
-title: ICurvePolygon.ExteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: ICurvePolygon свойство. Получает внешнее кольцо.
+title: "ICurvePolygon.ExteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ICurvePolygon свойство. Возвращает внешнее кольцо"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/icurvepolygon/exteriorring/
 ---
 ## ICurvePolygon.ExteriorRing property
 
-Получает внешнее кольцо.
+Возвращает внешнее кольцо.
 
 ```csharp
 public ICurve ExteriorRing { get; }
 ```
 
-### Стоимость имущества
+### Возвращаемое значение
 
 Внешнее кольцо.
 
-### Смотрите также
+### Property Value
+
+Внешнее кольцо.
+
+### См. также
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../icurvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

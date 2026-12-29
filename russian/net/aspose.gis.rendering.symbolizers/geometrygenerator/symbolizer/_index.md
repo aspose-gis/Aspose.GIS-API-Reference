@@ -1,24 +1,24 @@
 ---
-title: GeometryGenerator.Symbolizer
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryGenerator свойство. Указывает символизатор для применения к измененной геометрии. Значение по умолчаниюNullVectorSymbolizer .
+title: "GeometryGenerator.Symbolizer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeometryGenerator. Указывает символизатор, применяемый к измененной геометрии. По умолчанию NullVectorSymbolizer"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/
 ---
 ## GeometryGenerator.Symbolizer property
 
-Указывает символизатор для применения к измененной геометрии. Значение по умолчанию:`NullVectorSymbolizer` .
+Указывает символизатор, применяемый к изменённой геометрии. По умолчанию `NullVectorSymbolizer`.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [GeometryGenerator](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../geometrygenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

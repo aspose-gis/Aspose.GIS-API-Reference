@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.Equals
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterExpressionContext метод. Указывает равен ли текущий объект другому объекту того же типа.
+title: "RasterExpressionContext.Equals"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterExpressionContext. Указывает, равен ли текущий объект другому объекту того же типа"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.raster/rasterexpressioncontext/equals/
@@ -16,17 +16,17 @@ public bool Equals(RasterExpressionContext other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | RasterExpressionContext | Объект для сравнения с этим объектом. |
+| другой | RasterExpressionContext | Объект для сравнения с этим объектом. |
 
 ### Возвращаемое значение
 
-true, если текущий объект равен*other* параметр; в противном случае ложно.
+true, если текущий объект равен параметру *other*; иначе — false.
 
-### Смотрите также
+### См. также
 
 * struct [RasterExpressionContext](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -44,12 +44,12 @@ public override bool Equals(object obj)
 
 ### Возвращаемое значение
 
-верно, если*obj* и этот экземпляр одного типа и представляет одно и то же значение; в противном случае ложно.
+true, если *obj* и этот экземпляр имеют один и тот же тип и представляют одинаковое значение; иначе — false.
 
-### Смотрите также
+### См. также
 
 * struct [RasterExpressionContext](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: LinearRing.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: LinearRing метод. Получает редактируемую копию этой геометрии.
+title: "LinearRing.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "LinearRing метод. Получает редактируемую копию этой геометрии"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/linearring/toeditable/
@@ -18,10 +18,10 @@ public LinearRing ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [LinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../linearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.ScaleX
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterCellSize свойство. Получает xкомпонент ширины ячейки или пикселя xмасштаб.
+title: "IRasterCellSize.ScaleX"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IRasterCellSize. Возвращает x‑компонент ширины ячейки или пикселя xscale"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.raster/irastercellsize/scalex/
 ---
 ## IRasterCellSize.ScaleX property
 
-Получает x-компонент ширины ячейки или пикселя (x-масштаб).
+Возвращает x‑компонент ширины ячейки или пикселя (x‑масштаб).
 
 ```csharp
 public double ScaleX { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IRasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../irastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

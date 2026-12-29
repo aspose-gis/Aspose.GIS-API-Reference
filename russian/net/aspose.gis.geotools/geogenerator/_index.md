@@ -1,14 +1,14 @@
 ---
-title: Class GeoGenerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.GeoGenerator сорт. Генератор случайных точек линий и многоугольников на заданных плоскостях.
+title: "Класс GeoGenerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoTools.GeoGenerator. Генератор случайных точек, линий и полигонов на заданных плоскостях"
 type: docs
-weight: 780
+weight: 2480
 url: /ru/net/aspose.gis.geotools/geogenerator/
 ---
 ## GeoGenerator class
 
-Генератор случайных точек, линий и многоугольников на заданных плоскостях.
+Генератор случайных точек, линий и полигонов на заданных плоскостях.
 
 ```csharp
 public static class GeoGenerator
@@ -18,14 +18,14 @@ public static class GeoGenerator
 
 | Имя | Описание |
 | --- | --- |
-| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | Создает новый перечислитель ILineString с заданным количеством случайных элементов, все они находятся в заданном экстенте. |
-| static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | Создает массив точек, принадлежащих указанной области. |
-| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | Создает новый перечислитель IPolygon с заданным количеством случайных элементов, все они находятся в заданном экстенте. |
-| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | Создает массив звезд, все они находятся в заданном экстенте. |
+| static [ProduceLines](../../aspose.gis.geotools/geogenerator/producelines/)(Extent, LineGeneratorOptions) | Создаёт новый перечислитель ILineString с заданным числом случайных элементов, все они находятся в пределах заданного диапазона. |
+| static [ProducePoints](../../aspose.gis.geotools/geogenerator/producepoints/)(Extent, PointGeneratorOptions) | Создаёт массив точек, принадлежащих указанной области. |
+| static [ProducePolygons](../../aspose.gis.geotools/geogenerator/producepolygons/)(Extent, PolygonGeneratorOptions) | Создаёт новый перечислитель IPolygon с заданным числом случайных элементов, все они находятся в пределах заданного диапазона. |
+| static [ProduceStars](../../aspose.gis.geotools/geogenerator/producestars/)(Extent, StarGeneratorOptions) | Создаёт массив звёзд, все они находятся в пределах заданного диапазона. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

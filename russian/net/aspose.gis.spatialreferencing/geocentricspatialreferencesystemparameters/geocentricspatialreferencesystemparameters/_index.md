@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.GeocentricSpatialReferenceSystemParameters
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystemParameters строитель. Конструктор по умолчанию.
+title: "GeocentricSpatialReferenceSystemParameters.GeocentricSpatialReferenceSystemParameters"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GeocentricSpatialReferenceSystemParameters. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/geocentricspatialreferencesystemparameters/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparam
 public GeocentricSpatialReferenceSystemParameters()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

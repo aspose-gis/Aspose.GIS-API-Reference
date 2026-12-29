@@ -1,23 +1,23 @@
 ---
-title: Unit.Meter
-second_title: Справочник по Aspose.GIS for .NET API
-description: Unit свойство. Получите Unit который представляет метры.
+title: "Unit.Meter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Unit. Получить Unit, представляющий метры"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/unit/meter/
 ---
 ## Unit.Meter property
 
-Получите Unit, который представляет метры.
+Получить единицу, представляющую метры.
 
 ```csharp
 public static Unit Meter { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Unit](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../unit/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

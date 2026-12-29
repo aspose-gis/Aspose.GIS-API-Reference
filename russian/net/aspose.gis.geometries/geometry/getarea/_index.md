@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetArea
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Вычисляет площадь этой геометрии.
+title: "Geometry.GetArea"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Вычисляет площадь этой геометрии"
 type: docs
 weight: 200
 url: /ru/net/aspose.gis.geometries/geometry/getarea/
@@ -16,12 +16,12 @@ public double GetArea()
 
 ### Возвращаемое значение
 
-Площадь этой геометрии. Сумма площадей элементов этой геометрии, если эта геометрия является[`GeometryCollection`](../../geometrycollection/) .
+Площадь этой геометрии. Сумма площадей элементов этой геометрии, если эта геометрия является [`GeometryCollection`](../../geometrycollection/).
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

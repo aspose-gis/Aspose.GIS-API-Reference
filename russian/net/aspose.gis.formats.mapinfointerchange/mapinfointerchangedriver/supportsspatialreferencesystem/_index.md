@@ -1,14 +1,14 @@
 ---
-title: MapInfoInterchangeDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapInfoInterchangeDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "MapInfoInterchangeDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MapInfoInterchangeDriver. Определяет, поддерживается ли указанная система пространственных ссылок драйвером"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.mapinfointerchange/mapinfointerchangedriver/supportsspatialreferencesystem/
 ---
 ## MapInfoInterchangeDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,17 +16,17 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли драйвером указанная система пространственной привязки.
+Булево значение, указывающее, поддерживается ли указанная система пространственных координат драйвером.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [MapInfoInterchangeDriver](../)
-* пространство имен [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoInterchange](../../mapinfointerchangedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

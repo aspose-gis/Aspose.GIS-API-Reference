@@ -1,23 +1,23 @@
 ---
-title: DriverOptions.CreateMidpoints
-second_title: Справочник по Aspose.GIS for .NET API
-description: DriverOptions свойство. Определяет добавлять ли новую точку посередине к каждому сегменту геометрии. По умолчаниюfalse .
+title: "DriverOptions.CreateMidpoints"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство DriverOptions. Определяет, добавлять ли новую точку посередине каждого сегмента геометрии. По умолчанию false."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/driveroptions/createmidpoints/
 ---
 ## DriverOptions.CreateMidpoints property
 
-Определяет, добавлять ли новую точку посередине к каждому сегменту геометрии. По умолчанию`false` .
+Определяет, добавлять ли новую точку посередине каждого сегмента геометрии. По умолчанию `false`.
 
 ```csharp
 public bool CreateMidpoints { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [DriverOptions](../)
-* пространство имен [Aspose.Gis](../../driveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

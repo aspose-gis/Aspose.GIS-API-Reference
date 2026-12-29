@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.ToLinearGeometry
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection метод. Получает приблизительную или эквивалентную некривую версию этой геометрии используя значение по умолчанию.толерантность .
+title: "GeometryCollection.ToLinearGeometry"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryCollection. Возвращает приближённую или эквивалентную некривую версию этой геометрии, используя допуск по умолчанию"
 type: docs
 weight: 220
 url: /ru/net/aspose.gis.geometries/geometrycollection/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry_2}
 
-Получает приблизительную или эквивалентную некривую версию этой геометрии, используя значение по умолчанию.`толерантность` .
+Возвращает приближённую или эквивалентную не‑криволинейную версию этой геометрии, используя значение `tolerance` по умолчанию.
 
 ```csharp
 public IGeometryCollection ToLinearGeometry()
@@ -16,26 +16,26 @@ public IGeometryCollection ToLinearGeometry()
 
 ### Возвращаемое значение
 
-Геометрия без кривых. Это эквивалент[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) с по умолчанию`толерантность` . По умолчанию`толерантность` значение s зависит от[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) этой геометрии:  Для проектируемого SRS Допуск составляет 0,001 метра (в единицах SRS) Для географического SRS допуск равен`1е-5` градусы (в единицах SRS) Для неизвестного SRS Допуск равен`1е-5` Подробнее о применяемых преобразованиях см.[`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) спецификация.
+Геометрия, не содержащая кривых геометрий. Это эквивалент [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/) с допуском по умолчанию `tolerance`. Значение `tolerance` по умолчанию зависит от [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) этой геометрии:  Для проецируемой СРС допуск составляет 0.001 метра (в единицах СРС)  Для географической СРС допуск — `1e-5` градусов (в единицах СРС)  Для неизвестной СРС допуск — `1e-5`  Подробнее о применяемых преобразованиях см. спецификацию [`ToLinearGeometry`](../../igeometrycollection/tolineargeometry/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | Эта геометрия недействительна, поэтому операция не может быть завершена. |
+| InvalidOperationException | Эта геометрия недействительна таким образом, что операция не может быть выполнена. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_3}
 
-Получает приблизительную или эквивалентную некривую версию этой геометрии, используя указанный`толерантность` .
+Возвращает приближённую или эквивалентную не‑криволинейную версию этой геометрии, используя указанное значение `tolerance`.
 
 ```csharp
 public IGeometryCollection ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IGeometryCollection ToLinearGeometry(double tolerance)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tolerance | Double | `толерантность`использовать. Результат гарантированно будет меньше`толерантность` вдали от изогнутой геометрии . |
+| допуск | Double | Параметр `tolerance`, который следует использовать. Результат гарантировано отличается от кривой геометрии менее чем на `tolerance`. |
 
 ### Возвращаемое значение
 
-Геометрия без кривых. Применяются следующие преобразования: CircularString s линеаризованы (преобразованы вLineString с указанным*tolerance* )CompoundCurve присоединяются к`LineString` сCurvePolygon s превращаются вPolygon сMultiCurve s превращаются вMultiCurve сMultiSurface s превращаются вMultiPolygon с В результате[`HasCurveGeometry`](../../igeometry/hascurvegeometry/) выходной геометрии`false` .
+Геометрия, не содержащая кривых геометрий. Применяются следующие преобразования: CircularStrings линейризуются (преобразуются в LineString с указанным *tolerance*), CompoundCurves объединяются в `LineString`s, CurvePolygons преобразуются в Polygons, MultiCurves преобразуются в MultiCurves, MultiSurfaces преобразуются в MultiPolygons. В результате свойство [`HasCurveGeometry`](../../igeometry/hascurvegeometry/) выходной геометрии равно `false`.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | `толерантность` меньше или равно`0` . |
-| InvalidOperationException | Эта геометрия недействительна, поэтому операция не может быть завершена. |
+| ArgumentOutOfRangeException | `tolerance` меньше или равен `0`. |
+| InvalidOperationException | Эта геометрия недействительна таким образом, что операция не может быть выполнена. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

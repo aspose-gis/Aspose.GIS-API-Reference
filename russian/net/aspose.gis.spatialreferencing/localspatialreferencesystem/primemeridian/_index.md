@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.PrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: LocalSpatialReferenceSystem свойство. ВыбрасываетInvalidOperationException  так как местный SRS не имеет нулевого меридиана.
+title: "LocalSpatialReferenceSystem.PrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LocalSpatialReferenceSystem. Выбрасывает InvalidOperationException, поскольку у локальной СРС нет главного меридиана."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/localspatialreferencesystem/primemeridian/
 ---
 ## LocalSpatialReferenceSystem.PrimeMeridian property
 
-ВыбрасываетInvalidOperationException , так как местный SRS не имеет нулевого меридиана.
+Выбрасывает InvalidOperationException, поскольку у Local SRS нет главного меридиана.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [LocalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

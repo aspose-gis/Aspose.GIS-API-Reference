@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Копирует атрибуты другихVectorLayer к этому.
+title: "VectorLayer.CopyAttributes"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Копирует атрибуты другого VectorLayer в текущий"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-Копирует атрибуты других[`VectorLayer`](../) к этому.
+Копирует атрибуты другого [`VectorLayer`](../) в текущий.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
@@ -16,26 +16,26 @@ public void CopyAttributes(FeaturesSequence featuresSequence)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Последовательность объектов, из которой копируются атрибуты. |
+| featuresSequence | FeaturesSequence | Последовательность объектов, из которой копировать атрибуты. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Входной слой`null`. |
+| ArgumentNullException | Входной слой равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-Копирует атрибуты других[`VectorLayer`](../) к этому.
+Копирует атрибуты другого [`VectorLayer`](../) в текущий.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
@@ -43,21 +43,21 @@ public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConvert
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | Последовательность объектов, из которой копируются атрибуты. |
-| converter | IAttributesConverter | Экземпляр пользовательского[`IAttributesConverter`](../../iattributesconverter/) который будет обрабатывать атрибуты один за другим. |
+| featuresSequence | FeaturesSequence | Последовательность объектов, из которой копировать атрибуты. |
+| converter | IAttributesConverter | Экземпляр пользовательского [`IAttributesConverter`](../../iattributesconverter/), который будет обрабатывать атрибуты по одному. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Входной слой`null`. |
+| ArgumentNullException | Входной слой равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

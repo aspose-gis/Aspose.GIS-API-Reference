@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLabeling свойство. Стиль для применения к тексту.
+title: "SimpleLabeling.FontStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleLabeling. Стиль, применяемый к тексту"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
 ---
 ## SimpleLabeling.FontStyle property
 
-Стиль для применения к тексту.
+Стиль, применяемый к тексту.
 
 ```csharp
 public FontStyle FontStyle { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

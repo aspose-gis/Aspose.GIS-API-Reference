@@ -1,22 +1,22 @@
 ---
-title: Class Driver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Driver сорт. Базовый класс для драйверов к данным ГИС.
+title: "Класс Driver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Driver класс. Базовый класс для драйверов GIS‑данных"
 type: docs
-weight: 90
+weight: 1440
 url: /ru/net/aspose.gis/driver/
 ---
 ## Driver class
 
-Базовый класс для драйверов к данным ГИС.
+Базовый класс для драйверов GIS‑данных.
 
 ```csharp
 public abstract class Driver
 ```
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

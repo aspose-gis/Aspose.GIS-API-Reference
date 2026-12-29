@@ -1,24 +1,24 @@
 ---
-title: Extent.Center
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. Центр экстента.
+title: "Extent.Center"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. Центр области"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/extent/center/
 ---
 ## Extent.Center property
 
-Центр экстента.
+Центр ограничивающего прямоугольника.
 
 ```csharp
 public IPoint Center { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

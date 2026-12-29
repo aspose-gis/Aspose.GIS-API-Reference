@@ -1,23 +1,23 @@
 ---
-title: PrecisionModel.Exact
-second_title: Справочник по Aspose.GIS for .NET API
-description: PrecisionModel свойство. Возвращает модель точной точности. В соответствии с моделью точной точности все цифры в двойном значении являются значащими.
+title: "PrecisionModel.Exact"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PrecisionModel. Возвращает точную модель точности. Согласно точной модели точности все цифры в значении double являются значимыми"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/precisionmodel/exact/
 ---
 ## PrecisionModel.Exact property
 
-Возвращает модель точной точности. В соответствии с моделью точной точности все цифры в двойном значении являются значащими.
+Возвращает точную модель точности. Согласно точной модели точности все цифры в значении типа double являются значимыми.
 
 ```csharp
 public static PrecisionModel Exact { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrecisionModel](../)
-* пространство имен [Aspose.Gis](../../precisionmodel/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

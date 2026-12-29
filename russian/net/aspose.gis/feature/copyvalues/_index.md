@@ -1,7 +1,7 @@
 ---
-title: Feature.CopyValues
-second_title: Справочник по Aspose.GIS for .NET API
-description: Feature метод. Копирует значения атрибутов из другого объекта.
+title: "Feature.CopyValues"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Feature. Копирует значения атрибутов из другого объекта"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/feature/copyvalues/
@@ -16,26 +16,26 @@ public void CopyValues(Feature inputFeature)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputFeature | Feature | Функция, из которой копируются значения. |
+| inputFeature | Feature | Объект, из которого копируются значения. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 | ArgumentException | Атрибут с таким именем не существует в этом слое. |
 | InvalidOperationException | Атрибут не заблокирован. |
-| InvalidOperationException | Входное значение равно null, и атрибут в этой функции не может быть нулевым. |
-| [GisException](../../gisexception/) | Атрибут имеет одинаковое имя, но разные типы данных в функциях. |
+| InvalidOperationException | Входное значение равно null, а атрибут в этом объекте не может быть null. |
+| [GisException](../../gisexception/) | У атрибута одинаковое имя, но разные типы данных в объектах. |
 
-### Примечания
+## Примечания
 
 Этот метод копирует только атрибуты с совпадающими именами.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../)
-* пространство имен [Aspose.Gis](../../feature/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

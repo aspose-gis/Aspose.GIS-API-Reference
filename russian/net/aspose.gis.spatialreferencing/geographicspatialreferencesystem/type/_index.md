@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystem.Type
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystem свойство. ВозвращаетGeographic .
+title: "GeographicSpatialReferenceSystem.Type"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeographicSpatialReferenceSystem свойство. Возвращает Geographic"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/type/
 ---
 ## GeographicSpatialReferenceSystem.Type property
 
-ВозвращаетGeographic .
+Возвращает Geographic.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeographicSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

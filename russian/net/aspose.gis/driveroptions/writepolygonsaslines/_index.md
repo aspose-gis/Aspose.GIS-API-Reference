@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.WritePolygonsAsLines
-second_title: Справочник по Aspose.GIS for .NET API
-description: DriverOptions свойство. Определяет разрешено ли преобразование полигона или мультиполигона в линию. По умолчаниюfalse .
+title: "DriverOptions.WritePolygonsAsLines"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство DriverOptions. Определяет, разрешена ли трансформация полигонa или мультиполигона в линию. По умолчанию false."
 type: docs
 weight: 100
 url: /ru/net/aspose.gis/driveroptions/writepolygonsaslines/
 ---
 ## DriverOptions.WritePolygonsAsLines property
 
-Определяет, разрешено ли преобразование полигона или мультиполигона в линию. По умолчанию`false` .
+Определяет, разрешено ли преобразование полигонов или мультиполигонов в линию. По умолчанию `false`.
 
 ```csharp
 public bool WritePolygonsAsLines { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это вариант создания - не влияет на открытие.
+Это параметр создания — он не влияет на открытие.
 
-### Смотрите также
+### См. также
 
 * class [DriverOptions](../)
-* пространство имен [Aspose.Gis](../../driveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

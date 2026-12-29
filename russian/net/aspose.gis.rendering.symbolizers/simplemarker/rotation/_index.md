@@ -1,23 +1,23 @@
 ---
-title: SimpleMarker.Rotation
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleMarker свойство. Задает поворот символа относительно его центральной точки в десятичных градусах. Положительные значения указывают на вращение по часовой стрелке отрицательные значения указывают на вращение против часовой стрелки.
+title: "SimpleMarker.Rotation"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleMarker. Указывает вращение символа вокруг его центральной точки в десятичных градусах. Положительные значения означают вращение по часовой стрелке, отрицательные — против часовой стрелки."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/rotation/
 ---
 ## SimpleMarker.Rotation property
 
-Задает поворот символа относительно его центральной точки в десятичных градусах. Положительные значения указывают на вращение по часовой стрелке, отрицательные значения указывают на вращение против часовой стрелки.
+Указывает вращение символа вокруг его центральной точки в десятичных градусах. Положительные значения означают вращение по часовой стрелке, отрицательные — против часовой стрелки.
 
 ```csharp
 public double Rotation { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimpleMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

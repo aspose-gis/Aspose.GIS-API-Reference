@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoGenerator метод. Создает массив звезд все они находятся в заданном экстенте.
+title: "GeoGenerator.ProduceStars"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeoGenerator. Создаёт массив звёзд, все они находятся внутри заданного экстента"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Создает массив звезд, все они находятся в заданном экстенте.
+Создаёт массив звёзд, все они находятся в пределах заданного диапазона.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
@@ -16,29 +16,29 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Extent | указанная площадь (см.[`Степень`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Параметры создания полигона (см.[`StarGeneratorOptions`](../../stargeneratoroptions/)) |
+| rect | Extent | Указанная область (см. [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Параметры создания полигонов (см. [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
 ### Возвращаемое значение
 
-Массив звезд (см. перечисление[`IPполигон`](../../../aspose.gis.geometries/ipolygon/))
+Массив звёзд (см. перечисление [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Количество звезд должно быть больше одной. |
-| NullReferenceException | Экстент должен иметь значение (не быть NULL) |
-| ArgumentException | Минимальная и максимальная длина должны быть неравны и превышать 3 |
+| ArgumentOutOfRangeException | Количество звёзд должно быть больше одного. |
+| NullReferenceException | Extent должен иметь значение (не быть NULL) |
+| ArgumentException | Минимальная и максимальная длины должны быть различны и больше 3 |
 | ArgumentException | Максимальная длина должна быть больше минимальной |
 
-### Смотрите также
+### См. также
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* пространство имен [Aspose.Gis.GeoTools](../../geogenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

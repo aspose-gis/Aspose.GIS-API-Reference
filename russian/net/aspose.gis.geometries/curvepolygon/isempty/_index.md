@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.IsEmpty
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает значение указывающее является ли этот экземпляр пустым.
+title: "CurvePolygon.IsEmpty"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает значение, указывающее, пустой ли этот экземпляр"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.geometries/curvepolygon/isempty/
 ---
 ## CurvePolygon.IsEmpty property
 
-Получает значение, указывающее, является ли этот экземпляр пустым.
+Получает значение, указывающее, пуст ли этот экземпляр.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр пуст; в противном случае,`false` .
+`true`, если этот экземпляр пуст; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

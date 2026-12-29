@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.AsProjected
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Возвращает спроецированное представление этой SRS. Если эта составная SRS действительно представляет спроецированную SRS результатом будет трехмерная спроецированная SRS с размерами X Y высоты. В противном случае будет выдано исключение.
+title: "CompoundSpatialReferenceSystem.AsProjected"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundSpatialReferenceSystem. Возвращает проекционное представление этого SRS. Если данный составной SRS действительно представляет проекционный SRS, результат будет трехмерным проекционным SRS с измерениями X, Y и высоты. В противном случае будет выброшено исключение."
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/asprojected/
 ---
 ## CompoundSpatialReferenceSystem.AsProjected property
 
-Возвращает спроецированное представление этой SRS. Если эта составная SRS действительно представляет спроецированную SRS, результатом будет трехмерная спроецированная SRS (с размерами X, Y, высоты). В противном случае будет выдано исключение.
+Возвращает проекционное представление этой СК. Если эта составная СК действительно представляет проекционную СК, результат будет трёхмерной проекционной СК (с измерениями X, Y и высоты). В противном случае будет выброшено исключение.
 
 ```csharp
 public override ProjectedSpatialReferenceSystem AsProjected { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

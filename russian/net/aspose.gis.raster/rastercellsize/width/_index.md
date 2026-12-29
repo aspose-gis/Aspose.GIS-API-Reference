@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.Width
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterCellSize свойство. Вычислите ширину пикселя.
+title: "RasterCellSize.Width"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterCellSize. Вычисляет ширину пикселя"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.raster/rastercellsize/width/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.raster/rastercellsize/width/
 public double Width { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../rastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

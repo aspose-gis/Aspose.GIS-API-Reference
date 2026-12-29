@@ -1,9 +1,9 @@
 ---
-title: Class Renderers
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Renderers сорт. Рендереры для всех поддерживаемых форматов.
+title: "Класс Renderers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Renderers. Рендереры для всех поддерживаемых форматов."
 type: docs
-weight: 1780
+weight: 4230
 url: /ru/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
@@ -14,18 +14,18 @@ url: /ru/net/aspose.gis.rendering/renderers/
 public static class Renderers
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Средство визуализации, которое выполняет рендеринг в формате BMP. |
-| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Средство визуализации, которое выполняет рендеринг в формате JPEG. |
-| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Средство визуализации, которое выполняет рендеринг в формате PNG. |
-| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Средство визуализации, которое выполняет рендеринг в формате SVG. |
+| static [Bmp](../../aspose.gis.rendering/renderers/bmp/) { get; } | Рендерер, который выводит в формат BMP. |
+| static [Jpeg](../../aspose.gis.rendering/renderers/jpeg/) { get; } | Рендерер, который выводит в формат JPEG. |
+| static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | Рендерер, который выводит в формат PNG. |
+| static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | Рендерер, который выводит в формат SVG. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class PointGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.PointGeneratorOptions сорт. Варианты создания точек на поверхности или площади.
+title: "Класс PointGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoTools.PointGeneratorOptions. Параметры для генерации точек на поверхности или в области"
 type: docs
-weight: 840
+weight: 2600
 url: /ru/net/aspose.gis.geotools/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions class
 
-Варианты создания точек на поверхности или площади.
+Параметры создания точек на поверхности или области.
 
 ```csharp
 public class PointGeneratorOptions
@@ -18,26 +18,26 @@ public class PointGeneratorOptions
 
 | Имя | Описание |
 | --- | --- |
-| [PointGeneratorOptions](pointgeneratoroptions/)() | Конструктор по умолчанию. |
+| [PointGeneratorOptions](pointgeneratoroptions/)() | Создать экземпляр, используя параметры по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/pointgeneratoroptions/count/) { get; set; } | Количество точек для создания. |
 | [Place](../../aspose.gis.geotools/pointgeneratoroptions/place/) { get; set; } | Режим размещения в сгенерированных ячейках. |
-| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | Число, используемое для вычисления начального значения для последовательности псевдослучайных чисел. |
+| [Seed](../../aspose.gis.geotools/pointgeneratoroptions/seed/) { get; set; } | Число, используемое для вычисления значения seed для последовательности псевдослучайных чисел. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/pointgeneratoroptions/clone/)() | Клонировать объекты друг в друга. |
-| override [ToString](../../aspose.gis.geotools/pointgeneratoroptions/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| [Clone](../../aspose.gis.geotools/pointgeneratoroptions/clone/)() | Клонировать объект в другой. |
+| override [ToString](../../aspose.gis.geotools/pointgeneratoroptions/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

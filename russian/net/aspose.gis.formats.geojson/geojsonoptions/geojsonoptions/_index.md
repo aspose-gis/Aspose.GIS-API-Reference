@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.GeoJsonOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions строитель. Создать новый экземпляр.
+title: "GeoJsonOptions.GeoJsonOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GeoJsonOptions. Создать новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/geojsonoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/geojsonoptions/
 public GeoJsonOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

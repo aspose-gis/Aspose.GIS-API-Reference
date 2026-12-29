@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.DoubleQuoteEscape
-second_title: Справочник по Aspose.GIS for .NET API
-description: CsvOptions свойство. Получает или задает символ который используется в качестве управляющей буквы для двойных кавычек. Значение по умолчанию .
+title: "CsvOptions.DoubleQuoteEscape"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CsvOptions. Получает или задает символ, используемый в качестве экранирующего символа для двойных кавычек. По умолчанию "
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.formats.csv/csvoptions/doublequoteescape/
 ---
 ## CsvOptions.DoubleQuoteEscape property
 
-Получает или задает символ, который используется в качестве управляющей буквы для двойных кавычек. Значение по умолчанию: '"'.
+Получает или задает символ, используемый как экранирующий символ для двойных кавычек. По умолчанию '"'.
 
 ```csharp
 public char DoubleQuoteEscape { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [CsvOptions](../)
-* пространство имен [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

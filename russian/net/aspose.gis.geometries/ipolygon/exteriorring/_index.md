@@ -1,28 +1,32 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: IPolygon свойство. Получает внешнее кольцо.
+title: "IPolygon.ExteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IPolygon. Возвращает внешнее кольцо"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/ipolygon/exteriorring/
 ---
 ## IPolygon.ExteriorRing property
 
-Получает внешнее кольцо.
+Возвращает внешнее кольцо.
 
 ```csharp
 public ILinearRing ExteriorRing { get; }
 ```
 
-### Стоимость имущества
+### Возвращаемое значение
 
 Внешнее кольцо.
 
-### Смотрите также
+### Property Value
+
+Внешнее кольцо.
+
+### См. также
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../ipolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

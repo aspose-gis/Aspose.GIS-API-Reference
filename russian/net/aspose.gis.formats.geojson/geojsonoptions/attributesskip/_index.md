@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.AttributesSkip
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions свойство. управляет переводом атрибутов да  пропустить все атрибуты
+title: "GeoJsonOptions.AttributesSkip"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeoJsonOptions. контролирует перевод атрибутов, да, пропускает все атрибуты"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/attributesskip/
 ---
 ## GeoJsonOptions.AttributesSkip property
 
-управляет переводом атрибутов: да - пропустить все атрибуты
+управляет переводом атрибутов: yes - skip all attributes
 
 ```csharp
 public bool AttributesSkip { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

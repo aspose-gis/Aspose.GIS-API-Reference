@@ -1,30 +1,30 @@
 ---
-title: SimpleLabeling.SimpleLabeling
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLabeling строитель. Инициализирует новый экземплярSimpleLabeling класс.
+title: "SimpleLabeling.SimpleLabeling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор SimpleLabeling. Инициализирует новый экземпляр класса SimpleLabeling."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/simplelabeling/simplelabeling/
 ---
 ## SimpleLabeling() {#constructor}
 
-Инициализирует новый экземпляр[`SimpleLabeling`](../) класс.
+Инициализирует новый экземпляр класса [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling()
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`SimpleLabeling`](../) класс.
+Инициализирует новый экземпляр класса [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(string labelAttribute)
@@ -32,19 +32,19 @@ public SimpleLabeling(string labelAttribute)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| labelAttribute | String | Имя атрибута для использования в качестве источника меток. |
+| labelAttribute | String | Имя атрибута, используемого в качестве источника меток. |
 
-### Смотрите также
+### См. также
 
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleLabeling(SimpleLabeling) {#constructor_1}
 
-Инициализирует новый экземпляр[`SimpleLabeling`](../) класс.
+Инициализирует новый экземпляр класса [`SimpleLabeling`](../).
 
 ```csharp
 public SimpleLabeling(SimpleLabeling other)
@@ -52,18 +52,18 @@ public SimpleLabeling(SimpleLabeling other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | SimpleLabeling | Другой[`SimpleLabeling`](../) для копирования данных. |
+| other | SimpleLabeling | Другой [`SimpleLabeling`](../), из которого копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [SimpleLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

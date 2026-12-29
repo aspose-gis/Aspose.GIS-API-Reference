@@ -1,14 +1,14 @@
 ---
-title: TopoJsonOptions.QuantizationNumber
-second_title: Справочник по Aspose.GIS for .NET API
-description: TopoJsonOptions свойство. Определяет номер квантования используемый для квантования координат и дельтакодирования дуг в выходных данных TopoJSON.
+title: "TopoJsonOptions.QuantizationNumber"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство TopoJsonOptions. Указывает число квантования, используемое для квантования координат и дельта‑кодирования дуг в результирующем TopoJSON."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.formats.topojson/topojsonoptions/quantizationnumber/
 ---
 ## TopoJsonOptions.QuantizationNumber property
 
-Определяет номер квантования, используемый для квантования координат и дельта-кодирования дуг в выходных данных TopoJSON.
+Указывает число квантизации, используемое для квантизации координат и дельта‑кодирования дуг в выходном TopoJSON.
 
 ```csharp
 public int? QuantizationNumber { get; set; }
@@ -20,14 +20,14 @@ public int? QuantizationNumber { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Аргумент меньше двух. |
 
-### Примечания
+## Примечания
 
-Это опция записи - не влияет на чтение. Эта опция взаимоисключающая с[`Transform`](../transform/) - только один из этих двух вариантов может быть не`null` . Если это не так`null` - выходные координаты TopoJSON квантуются, а дуги дельта-кодируются с указанным номером квантования . Число квантования определяет максимальное количество выражаемых значений на размерность в результирующих квантованных координатах; обычно выбирается степень десяти. По умолчанию`null` .
+Это параметр записи — он не влияет на чтение. Этот параметр взаимно исключает [`Transform`](../transform/) — только один из этих двух параметров может быть не `null`. Если он не `null`, координаты выходного TopoJSON квантируются, а дуги дельта‑кодируются с указанным числом квантования. Число квантования определяет максимальное количество представимых значений на измерение в полученных квантованных координатах; обычно выбирается степень десяти. Значение по умолчанию — `null`.
 
-### Смотрите также
+### См. также
 
 * class [TopoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

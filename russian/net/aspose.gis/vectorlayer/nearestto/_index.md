@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.NearestTo
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Получает ближайший объект к предоставленным координатам.
+title: "VectorLayer.NearestTo"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Получает ближайший объект к указанной координате."
 type: docs
-weight: 150
+weight: 170
 url: /ru/net/aspose.gis/vectorlayer/nearestto/
 ---
 ## NearestTo(double, double) {#nearestto_1}
 
-Получает ближайший объект к предоставленным координатам.
+Получает ближайший объект к указанной координате.
 
 ```csharp
 public Feature NearestTo(double x, double y)
@@ -21,14 +21,14 @@ public Feature NearestTo(double x, double y)
 
 ### Возвращаемое значение
 
-Ближайший объект к предоставленным координатам.
+Ближайший объект к указанной координате.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -42,7 +42,7 @@ public Feature NearestTo(IPoint point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | IPoint | Смысл. |
+| точка | IPoint | Точка. |
 
 ### Возвращаемое значение
 
@@ -52,15 +52,15 @@ public Feature NearestTo(IPoint point)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Точка`null`. |
+| ArgumentNullException | Точка равна `null`. |
 | ArgumentException | Точка пуста или недействительна. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../feature/)
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

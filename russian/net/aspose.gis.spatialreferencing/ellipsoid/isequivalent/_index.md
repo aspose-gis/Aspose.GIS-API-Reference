@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Справочник по Aspose.GIS for .NET API
-description: Ellipsoid метод. Определяет эквивалентность двух эллипсоидов. Если эллипсоид A эквивалентен эллипсоиду B то они имеют одинаковую большую полуось и обратное сглаживание.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Ellipsoid. Определяет, эквивалентны ли два эллипсоида. Если эллипсоид A эквивалентен эллипсоиду B, то они имеют одинаковую большую полуось и обратное сплющивание"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-Определяет эквивалентность двух эллипсоидов. Если эллипсоид A эквивалентен эллипсоиду B, то они имеют одинаковую большую полуось и обратное сглаживание.
+Определяет, эквивалентны ли два эллипсоида. Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая большая полуось и обратное сплющивание.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
@@ -21,19 +21,19 @@ public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 
 ### Возвращаемое значение
 
-логическое значение, указывающее, эквивалентны ли два эллипсоида.
+bool значение, указывающее, эквивалентны ли два эллипсоида.
 
-### Смотрите также
+### См. также
 
 * class [Ellipsoid](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-Определяет эквивалентность двух эллипсоидов. Если эллипсоид A эквивалентен эллипсоиду B, то они имеют одинаковую большую полуось и обратное сглаживание.
+Определяет, эквивалентны ли два эллипсоида. Если эллипсоид A эквивалентен эллипсоиду B, то у них одинаковая большая полуось и обратное сплющивание.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
@@ -41,16 +41,16 @@ public bool IsEquivalent(Ellipsoid other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | Ellipsoid | Другой эллипсоид. |
+| другой | Ellipsoid | Другой эллипсоид. |
 
 ### Возвращаемое значение
 
-логическое значение, указывающее, эквивалентны ли два эллипсоида.
+bool значение, указывающее, эквивалентны ли два эллипсоида.
 
-### Смотрите также
+### См. также
 
 * class [Ellipsoid](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

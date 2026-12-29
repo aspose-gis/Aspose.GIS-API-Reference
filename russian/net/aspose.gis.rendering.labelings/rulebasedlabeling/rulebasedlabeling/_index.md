@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.RuleBasedLabeling
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedLabeling строитель. Конструктор по умолчанию.
+title: "RuleBasedLabeling.RuleBasedLabeling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор RuleBasedLabeling. Конструктор по умолчанию."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.rendering.labelings/rulebasedlabeling/rulebasedlabeling/
 public RuleBasedLabeling()
 ```
 
-### Смотрите также
+### См. также
 
 * class [RuleBasedLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

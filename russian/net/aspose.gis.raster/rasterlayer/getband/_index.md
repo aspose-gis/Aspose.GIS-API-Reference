@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.GetBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer метод. Получает бэнд по указанному индексу.
+title: "RasterLayer.GetBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterLayer. Возвращает полосу по указанному индексу"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.raster/rasterlayer/getband/
 ---
 ## RasterLayer.GetBand method
 
-Получает бэнд по указанному индексу.
+Получает канал по указанному индексу.
 
 ```csharp
 public abstract IRasterBand GetBand(int index = 0)
@@ -16,21 +16,21 @@ public abstract IRasterBand GetBand(int index = 0)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Номера полос начинаются с 0, и полоса считается равной 0, если она не указана. |
+| индекс | Int32 | Номера полос начинаются с 0, и если полоса не указана, считается, что она равна 0. |
 
 ### Возвращаемое значение
 
-Возвращает основные метаданные о растровой полосе.
+Возвращает базовые метаданные о растровой полосе.
 
-### Примечания
+## Примечания
 
-Если растр не содержит каналов, выдается ошибка.
+Если растр не содержит полос, генерируется ошибка.
 
-### Смотрите также
+### См. также
 
 * interface [IRasterBand](../../irasterband/)
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

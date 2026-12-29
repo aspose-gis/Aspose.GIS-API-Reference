@@ -1,38 +1,38 @@
 ---
-title: Class Rule
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.Rule сорт. Определенное пользователем правило дляRuleBasedSymbolizer .
+title: "Класс Rule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.Rule. Пользовательское правило для RuleBasedSymbolizer."
 type: docs
-weight: 1920
+weight: 4370
 url: /ru/net/aspose.gis.rendering.symbolizers/rule/
 ---
 ## Rule class
 
-Определенное пользователем правило для[`RuleBasedSymbolizer`](../rulebasedsymbolizer/) .
+Пользовательское правило для [`RuleBasedSymbolizer`](../rulebasedsymbolizer/).
 
 ```csharp
 public class Rule
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Filter](../../aspose.gis.rendering.symbolizers/rule/filter/) { get; } | Определяет, должно ли «правило фильтра» применять символизатор к объекту. Если возвращается`true` используется символизатор; в противном случае функция пропускается. |
-| [IsElseRule](../../aspose.gis.rendering.symbolizers/rule/iselserule/) { get; } | Получает значение, указывающее, является ли это правило "другим правилом". |
-| [IsFilterRule](../../aspose.gis.rendering.symbolizers/rule/isfilterrule/) { get; } | Получает значение, указывающее, является ли данное правило правилом-фильтром. |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/rule/symbolizer/) { get; } | Символизатор для применения к функции. |
+| [Filter](../../aspose.gis.rendering.symbolizers/rule/filter/) { get; } | Определяет, должно ли \"filter-rule\" применять символизатор к объекту. Если возвращает `true`, символизатор используется; в противном случае объект пропускается. |
+| [IsElseRule](../../aspose.gis.rendering.symbolizers/rule/iselserule/) { get; } | Возвращает значение, указывающее, является ли это правило "else-rule". |
+| [IsFilterRule](../../aspose.gis.rendering.symbolizers/rule/isfilterrule/) { get; } | Возвращает значение, указывающее, является ли это правило "filter-rule". |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/rule/symbolizer/) { get; } | Символизатор, применяемый к объекту. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [CreateElseRule](../../aspose.gis.rendering.symbolizers/rule/createelserule/)(VectorSymbolizer) | Создает новое правило, которое применяет символизатор к объекту всякий раз, когда он не соответствует ни одному правилу фильтрации. |
-| static [CreateFilterRule](../../aspose.gis.rendering.symbolizers/rule/createfilterrule/)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Создает новое правило, которое применяет символизатор к объекту всякий раз, когда он проходит фильтр. |
+| static [CreateElseRule](../../aspose.gis.rendering.symbolizers/rule/createelserule/)(VectorSymbolizer) | Создаёт новое правило, которое применяет символизатор к объекту, когда он не соответствует ни одному правилу фильтра. |
+| static [CreateFilterRule](../../aspose.gis.rendering.symbolizers/rule/createfilterrule/)(Func&lt;Feature, bool&gt;, VectorSymbolizer) | Создаёт новое правило, которое применяет символизатор к объекту, когда он проходит фильтр. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

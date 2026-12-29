@@ -1,7 +1,7 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon метод. Добавляет внутреннее кольцо.
+title: "Polygon.AddInteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Polygon. Добавляет внутреннее кольцо"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.geometries/polygon/addinteriorring/
@@ -16,20 +16,20 @@ public void AddInteriorRing(ILinearRing ring)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ring | ILinearRing | Кольцо добавить. |
+| кольцо | ILinearRing | Кольцо для добавления. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и[`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | `[`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) этой геометрии и [`SpatialReferenceSystem`](../spatialreferencesystem/) аргумента оба не `null` и не равны друг другу.` |
 
-### Смотрите также
+### См. также
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

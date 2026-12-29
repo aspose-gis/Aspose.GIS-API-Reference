@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.PathToTempFile
-second_title: Справочник по Aspose.GIS for .NET API
-description: GdalOptions свойство. Путь к временным файлам.
+title: "GdalOptions.PathToTempFile"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GdalOptions. Путь к временным файлам"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.gdal/gdaloptions/pathtotempfile/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.gdal/gdaloptions/pathtotempfile/
 public string PathToTempFile { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GdalOptions](../)
-* пространство имен [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

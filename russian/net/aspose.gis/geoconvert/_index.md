@@ -1,9 +1,9 @@
 ---
-title: Class GeoConvert
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoConvert сорт. Преобразует координаты в/из различных форматов.
+title: "Класс GeoConvert"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoConvert. Преобразует координаты в/из различных форматов"
 type: docs
-weight: 760
+weight: 2430
 url: /ru/net/aspose.gis/geoconvert/
 ---
 ## GeoConvert class
@@ -18,14 +18,14 @@ public static class GeoConvert
 
 | Имя | Описание |
 | --- | --- |
-| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext)(IPoint, PointFormats) | Возвращает рассчитанную позицию в виде строки в указанном формате. |
-| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext_1)(double, double, PointFormats) | Возвращает рассчитанную позицию в виде строки в указанном формате. |
+| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext)(IPoint, PointFormats) | Возвращает вычисленную позицию в виде строки в указанном формате. |
+| static [AsPointText](../../aspose.gis/geoconvert/aspointtext/#aspointtext_1)(double, double, PointFormats) | Возвращает вычисленную позицию в виде строки в указанном формате. |
 | static [ParsePointText](../../aspose.gis/geoconvert/parsepointtext/)(string) | Преобразует строку, содержащую координаты, в объект IPoint. |
-| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Преобразует строку, содержащую координаты, в объект IPoint. Возвращаемое значение указывает, успешно ли выполнено преобразование. |
+| static [TryParsePointText](../../aspose.gis/geoconvert/tryparsepointtext/)(string, out IPoint) | Преобразует строку, содержащую координаты, в объект IPoint. Возвращаемое значение указывает, удалось ли преобразование. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

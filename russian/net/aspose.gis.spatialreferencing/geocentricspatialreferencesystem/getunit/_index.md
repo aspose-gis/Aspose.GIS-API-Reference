@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystem.GetUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeocentricSpatialReferenceSystem метод. ПолучитьUnitразмера.
+title: "GeocentricSpatialReferenceSystem.GetUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeocentricSpatialReferenceSystem метод. Получить единицу измерения"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/getunit/
 ---
 ## GeocentricSpatialReferenceSystem.GetUnit method
 
-Получить[`Unit`](../../unit/)размера.
+Получить [`Unit`](../../unit/) измерения.
 
 ```csharp
 public override Unit GetUnit(int dimension)
@@ -16,23 +16,23 @@ public override Unit GetUnit(int dimension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dimension | Int32 | Количество измерений. |
+| измерение | Int32 | Количество измерений. |
 
 ### Возвращаемое значение
 
-Единица измерения.
+Unit измерения.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* меньше 0 или больше или равно[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* меньше 0 или больше либо равно [`DimensionsCount`](../dimensionscount/) |
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

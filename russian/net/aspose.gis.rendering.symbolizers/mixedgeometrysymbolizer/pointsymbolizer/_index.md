@@ -1,24 +1,24 @@
 ---
-title: MixedGeometrySymbolizer.PointSymbolizer
-second_title: Справочник по Aspose.GIS for .NET API
-description: MixedGeometrySymbolizer свойство. Задает символ используемый для точечной геометрии в слое.
+title: "MixedGeometrySymbolizer.PointSymbolizer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "MixedGeometrySymbolizer свойство. Указывает символизатор, который следует использовать для точечных геометрий в слое"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/pointsymbolizer/
 ---
 ## MixedGeometrySymbolizer.PointSymbolizer property
 
-Задает символ, используемый для точечной геометрии в слое.
+Указывает символизатор, используемый для точечных геометрий в слое.
 
 ```csharp
 public VectorSymbolizer PointSymbolizer { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MixedGeometrySymbolizer](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

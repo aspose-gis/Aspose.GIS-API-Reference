@@ -1,24 +1,24 @@
 ---
-title: LineLabelPlacement.Offset
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineLabelPlacement свойство. Смещение от линейного пути. Положительные значения смещаются влево от линии отрицательные  вправо. По умолчанию 0.
+title: "LineLabelPlacement.Offset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineLabelPlacement. Смещение от линейного пути. Положительные значения смещают влево от линии, отрицательные — вправо. По умолчанию 0."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.labelings/linelabelplacement/offset/
 ---
 ## LineLabelPlacement.Offset property
 
-Смещение от линейного пути. Положительные значения смещаются влево от линии, отрицательные — вправо. По умолчанию 0.
+Смещение от линейного пути. Положительные значения смещают влево от линии, отрицательные — вправо. По умолчанию — 0.
 
 ```csharp
 public Measurement Offset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [LineLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

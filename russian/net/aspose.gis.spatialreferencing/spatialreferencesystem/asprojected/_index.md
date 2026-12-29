@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsProjected
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Возвращает этот SRS преобразованный вProjectedSpatialReferenceSystem . ИспользоватьType чтобы узнать возможно ли преобразование.
+title: "SpatialReferenceSystem.AsProjected"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. Возвращает эту СРС, преобразованную в ProjectedSpatialReferenceSystem. Используйте Type, чтобы узнать, возможна ли конверсия."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/asprojected/
 ---
 ## SpatialReferenceSystem.AsProjected property
 
-Возвращает этот SRS, преобразованный в[`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/) . Использовать[`Type`](../type/) чтобы узнать, возможно ли преобразование.
+Возвращает эту СРС, преобразованную в [`ProjectedSpatialReferenceSystem`](../../projectedspatialreferencesystem/). Используйте [`Type`](../type/), чтобы узнать, возможна ли конверсия.
 
 ```csharp
 public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
@@ -18,13 +18,13 @@ public virtual ProjectedSpatialReferenceSystem AsProjected { get; }
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | Преобразование невозможно. |
+| InvalidOperationException | Конверсия невозможна. |
 
-### Смотрите также
+### См. также
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

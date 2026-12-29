@@ -1,14 +1,14 @@
 ---
-title: Class BursaWolfParameters
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.SpatialReferencing.BursaWolfParameters сорт. Класс содержащий параметры формулы БурсыВольфа для преобразования в другие данные.
+title: "Класс BursaWolfParameters"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.SpatialReferencing.BursaWolfParameters. Класс, содержащий параметры формулы BursaWolf для преобразования в другую датум"
 type: docs
-weight: 2050
+weight: 4500
 url: /ru/net/aspose.gis.spatialreferencing/bursawolfparameters/
 ---
 ## BursaWolfParameters class
 
-Класс, содержащий параметры формулы Бурсы-Вольфа для преобразования в другие данные.
+Класс, содержащий параметры формулы Бурса-Вольфа для преобразования к другому датуму.
 
 ```csharp
 public class BursaWolfParameters : IEquatable<BursaWolfParameters>
@@ -18,22 +18,22 @@ public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 
 | Имя | Описание |
 | --- | --- |
-| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Создает новый экземпляр`BursaWolfParameters` . |
-| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Создает новый экземпляр`BursaWolfParameters` . |
+| [BursaWolfParameters](bursawolfparameters/#constructor)(double, double, double) | Создаёт новый экземпляр `BursaWolfParameters`. |
+| [BursaWolfParameters](bursawolfparameters/#constructor_1)(double, double, double, double, double, double, double) | Создаёт новый экземпляр `BursaWolfParameters`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | static [Null](../../aspose.gis.spatialreferencing/bursawolfparameters/null/) { get; } | Специальное значение, указывающее, что параметры неизвестны. |
-| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Дх в метрах. |
-| [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Ды в метрах. |
-| [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Дз в метрах. |
-| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Определить, является ли этот экземпляр[`Null`](./null/) . |
+| [Dx](../../aspose.gis.spatialreferencing/bursawolfparameters/dx/) { get; } | Dx в метрах. |
+| [Dy](../../aspose.gis.spatialreferencing/bursawolfparameters/dy/) { get; } | Dy в метрах. |
+| [Dz](../../aspose.gis.spatialreferencing/bursawolfparameters/dz/) { get; } | Dz в метрах. |
+| [IsNull](../../aspose.gis.spatialreferencing/bursawolfparameters/isnull/) { get; } | Определите, является ли этот экземпляр [`Null`](./null/). |
 | [Rx](../../aspose.gis.spatialreferencing/bursawolfparameters/rx/) { get; } | Rx в секундах. |
-| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Рай за секунды. |
+| [Ry](../../aspose.gis.spatialreferencing/bursawolfparameters/ry/) { get; } | Ry в секундах. |
 | [Rz](../../aspose.gis.spatialreferencing/bursawolfparameters/rz/) { get; } | Rz в секундах. |
-| [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | Шкала в частях на миллион. |
+| [Scale](../../aspose.gis.spatialreferencing/bursawolfparameters/scale/) { get; } | Масштаб в частях на миллион. |
 
 ## Методы
 
@@ -41,13 +41,13 @@ public class BursaWolfParameters : IEquatable<BursaWolfParameters>
 | --- | --- |
 | [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals)(BursaWolfParameters) | Указывает, равен ли текущий объект другому объекту того же типа. |
 | override [Equals](../../aspose.gis.spatialreferencing/bursawolfparameters/equals/#equals_1)(object) | Определяет, равен ли указанный объект текущему объекту. |
-| override [GetHashCode](../../aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/)() | Служит хеш-функцией по умолчанию. |
+| override [GetHashCode](../../aspose.gis.spatialreferencing/bursawolfparameters/gethashcode/)() | Служит функцией хеширования по умолчанию. |
 | [operator ==](../../aspose.gis.spatialreferencing/bursawolfparameters/op_equality/) | Реализует оператор ==. |
 | [operator !=](../../aspose.gis.spatialreferencing/bursawolfparameters/op_inequality/) | Реализует оператор !=. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

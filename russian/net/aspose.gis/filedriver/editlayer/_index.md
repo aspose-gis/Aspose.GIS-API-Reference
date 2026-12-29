@@ -1,7 +1,7 @@
 ---
-title: FileDriver.EditLayer
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileDriver метод. Открывает слой для редактирования.
+title: "FileDriver.EditLayer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FileDriver. Открывает слой для редактирования"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/filedriver/editlayer/
@@ -16,29 +16,29 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к файлу. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../vectorlayer/).
+Экземпляр [`VectorLayer`](../../vectorlayer/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -52,34 +52,34 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../../vectorlayer/).
+Экземпляр [`VectorLayer`](../../vectorlayer/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | NotSupportedException | Драйвер не может редактировать слои. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Примечания
+## Примечания
 
-Драйвер создает внутренний слой со всеми функциями. Но у нас есть возможность использовать дисковое пространство вместо оперативной памяти. Существуют драйверы для более оптимального использования ресурсов (см. документацию конкретного драйвера). Также драйвер может редактировать слой, если он может создавать и открывать слои.
+Драйвер создаёт внутренний слой со всеми объектами. Но у нас есть возможность использовать дисковое пространство вместо ОЗУ. Существуют драйверы для более оптимального использования ресурсов (см. документацию конкретного драйвера). Также драйвер может редактировать слой, если он может создавать и открывать слои.
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* пространство имен [Aspose.Gis](../../filedriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

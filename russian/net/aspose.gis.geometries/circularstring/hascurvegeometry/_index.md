@@ -1,27 +1,27 @@
 ---
-title: CircularString.HasCurveGeometry
-second_title: Справочник по Aspose.GIS for .NET API
-description: CircularString свойство. Получает значение указывающее является ли эта геометрия кривой нелинейной или содержит ее.
+title: "CircularString.HasCurveGeometry"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CircularString. Возвращает значение, указывающее, является ли эта геометрия кривой или содержит кривую, а не линейную геометрию"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/circularstring/hascurvegeometry/
 ---
 ## CircularString.HasCurveGeometry property
 
-Получает значение, указывающее, является ли эта геометрия кривой (нелинейной) или содержит ее.
+Получает значение, указывающее, является ли эта геометрия или содержит кривую (не линейную) геометрию.
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`false` если эта геометрия и все содержащиеся в ней геометрии линейны; в противном случае,`true` .
+`false`, если эта геометрия и все содержащиеся в ней геометрии линейны; в противном случае, `true`.
 
-### Смотрите также
+### См. также
 
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

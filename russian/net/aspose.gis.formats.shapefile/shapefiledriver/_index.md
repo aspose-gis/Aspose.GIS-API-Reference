@@ -1,9 +1,9 @@
 ---
-title: Class ShapefileDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Shapefile.ShapefileDriver сорт. Драйвер для формата Shapefile.
+title: "Класс ShapefileDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Shapefile.ShapefileDriver. Драйвер для формата Shapefile"
 type: docs
-weight: 660
+weight: 2310
 url: /ru/net/aspose.gis.formats.shapefile/shapefiledriver/
 ---
 ## ShapefileDriver class
@@ -14,14 +14,14 @@ url: /ru/net/aspose.gis.formats.shapefile/shapefiledriver/
 public class ShapefileDriver : FileDriver
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| override [CanCreateDatasets](../../aspose.gis.formats.shapefile/shapefiledriver/cancreatedatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать наборы данных. |
-| override [CanCreateLayers](../../aspose.gis.formats.shapefile/shapefiledriver/cancreatelayers/) { get; } | Получает значение, указывающее, может ли этот драйвер создавать векторные слои. |
-| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать наборы данных. |
-| override [CanOpenLayers](../../aspose.gis.formats.shapefile/shapefiledriver/canopenlayers/) { get; } | Получает значение, указывающее, может ли этот драйвер открывать векторные слои. |
+| override [CanCreateDatasets](../../aspose.gis.formats.shapefile/shapefiledriver/cancreatedatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных. |
+| override [CanCreateLayers](../../aspose.gis.formats.shapefile/shapefiledriver/cancreatelayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер создавать векторные слои. |
+| virtual [CanOpenDatasets](../../aspose.gis/filedriver/canopendatasets/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать наборы данных. |
+| override [CanOpenLayers](../../aspose.gis.formats.shapefile/shapefiledriver/canopenlayers/) { get; } | Возвращает значение, указывающее, может ли этот драйвер открывать векторные слои. |
 
 ## Методы
 
@@ -42,10 +42,8 @@ public class ShapefileDriver : FileDriver
 | override [CreateLayer](../../aspose.gis.formats.shapefile/shapefiledriver/createlayer/#createlayer_2)(AbstractPath, DriverOptions, SpatialReferenceSystem) | Создает слой и открывает его для добавления новых объектов. |
 | [CreateLayer](../../aspose.gis.formats.shapefile/shapefiledriver/createlayer/#createlayer_4)(AbstractPath, ShapefileOptions, SpatialReferenceSystem) | Создает слой и открывает его для добавления новых объектов. |
 | [CreateLayer](../../aspose.gis/filedriver/createlayer/)(string, DriverOptions, SpatialReferenceSystem) | Создает слой и открывает его для добавления. |
-| override [EditLayer](../../aspose.gis.formats.shapefile/shapefiledriver/editlayer/#editlayer)(AbstractPath, DriverOptions) | Открывает слой для редактирования. |
-| [EditLayer](../../aspose.gis.formats.shapefile/shapefiledriver/editlayer/#editlayer_1)(AbstractPath, ShapefileOptions) | Открывает слой для редактирования. |
+| virtual [EditLayer](../../aspose.gis/filedriver/editlayer/)(AbstractPath, DriverOptions) | Открывает слой для редактирования. |
 | [EditLayer](../../aspose.gis/filedriver/editlayer/)(string, DriverOptions) | Открывает слой для редактирования. |
-| [EditLayer](../../aspose.gis.formats.shapefile/shapefiledriver/editlayer/#editlayer_3)(string, ShapefileOptions) | Открывает слой для редактирования. |
 | [OpenDataset](../../aspose.gis/filedriver/opendataset/)(AbstractPath) | Открывает набор данных. |
 | [OpenDataset](../../aspose.gis/filedriver/opendataset/)(string) | Открывает набор данных. |
 | virtual [OpenDataset](../../aspose.gis/filedriver/opendataset/)(AbstractPath, DriverOptions) | Открывает набор данных. |
@@ -56,12 +54,12 @@ public class ShapefileDriver : FileDriver
 | [OpenLayer](../../aspose.gis.formats.shapefile/shapefiledriver/openlayer/#openlayer_2)(AbstractPath, ShapefileOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis/filedriver/openlayer/)(string, DriverOptions) | Открывает слой для чтения. |
 | [OpenLayer](../../aspose.gis.formats.shapefile/shapefiledriver/openlayer/#openlayer_5)(string, ShapefileOptions) | Открывает слой для чтения. |
-| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли драйвером указанная система пространственной привязки. |
+| override [SupportsSpatialReferenceSystem](../../aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/)(SpatialReferenceSystem) | Определяет, поддерживается ли указанная система координат драйвером. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../aspose.gis/filedriver/)
-* пространство имен [Aspose.Gis.Formats.Shapefile](../../aspose.gis.formats.shapefile/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../aspose.gis.formats.shapefile/)
+* assembly [Aspose.GIS](../../)
 
 

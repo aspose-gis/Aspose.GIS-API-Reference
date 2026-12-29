@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.Shapefile
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Shapefile namespace предоставляет классы для работы с форматом Shapefile.
+title: "Aspose.Gis.Formats.Shapefile"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имен Aspose.Gis.Formats.Shapefile предоставляет классы для работы с форматом Shapefile"
 type: docs
-weight: 180
+weight: 420
 url: /ru/net/aspose.gis.formats.shapefile/
 ---
-`Aspose.Gis.Formats.Shapefile` namespace предоставляет классы для работы с форматом Shapefile.
+`Aspose.Gis.Formats.Shapefile` пространство имен предоставляет классы для работы с форматом Shapefile.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [ShapefileDriver](./shapefiledriver/) | Драйвер для формата Shapefile. |
-| [ShapefileOptions](./shapefileoptions/) | Специфичные для драйвера параметры для формата Shapefile. На данный момент драйвер не предоставляет настраиваемых параметров. |
+| [ShapefileOptions](./shapefileoptions/) | Параметры драйвера для формата Shapefile. В данный момент драйвер не предоставляет настраиваемых параметров. |
 
 

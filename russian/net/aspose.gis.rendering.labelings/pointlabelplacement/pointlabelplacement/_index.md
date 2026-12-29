@@ -1,30 +1,30 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointLabelPlacement строитель. Создает новый экземпляр.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор PointLabelPlacement. Создаёт новый экземпляр."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
 ---
 ## PointLabelPlacement() {#constructor}
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public PointLabelPlacement()
 ```
 
-### Смотрите также
+### См. также
 
 * class [PointLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## PointLabelPlacement(PointLabelPlacement) {#constructor_1}
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public PointLabelPlacement(PointLabelPlacement other)
@@ -32,18 +32,18 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | PointLabelPlacement | Другой[`PointLabelPlacement`](../) для копирования данных. |
+| other | PointLabelPlacement | Другой [`PointLabelPlacement`](../), из которого копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [PointLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

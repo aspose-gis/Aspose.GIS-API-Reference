@@ -1,7 +1,7 @@
 ---
-title: KmlLineStyle.KmlLineStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlLineStyle строитель. Конструктор по умолчанию.
+title: "KmlLineStyle.KmlLineStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор KmlLineStyle. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.kml.styles/kmllinestyle/kmllinestyle/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmllinestyle/kmllinestyle/
 public KmlLineStyle()
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlLineStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllinestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

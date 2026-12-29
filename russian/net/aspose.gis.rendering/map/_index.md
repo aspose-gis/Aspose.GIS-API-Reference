@@ -1,14 +1,14 @@
 ---
-title: Class Map
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Map сорт. Карта  это набор слоев которые можно отображать друг поверх друга с помощьюRenderer .
+title: "Класс Map"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Map. Map — это набор слоёв, которые могут быть отрисованы друг над другом с помощью Renderer"
 type: docs
-weight: 1720
+weight: 4170
 url: /ru/net/aspose.gis.rendering/map/
 ---
 ## Map class
 
-Карта — это набор слоев, которые можно отображать друг поверх друга с помощью[`Renderer`](../renderer/) .
+Map — это набор слоёв, которые могут быть отрисованы друг над другом через [`Renderer`](../renderer/).
 
 ```csharp
 public class Map : IDisposable, IReadOnlyList<MapLayer>
@@ -18,19 +18,20 @@ public class Map : IDisposable, IReadOnlyList<MapLayer>
 
 | Имя | Описание |
 | --- | --- |
-| [Map](map/)(Measurement, Measurement) | Создает новый экземпляр`карта` класс. |
+| [Map](map/#constructor)() | Создаёт новый экземпляр класса `Map`. |
+| [Map](map/#constructor_1)(Measurement, Measurement) | Создаёт новый экземпляр класса `Map`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [BackgroundColor](../../aspose.gis.rendering/map/backgroundcolor/) { get; set; } | Цвет фона карты. По умолчаниюTransparent . |
-| [Count](../../aspose.gis.rendering/map/count/) { get; } | Получает количество слоев на карте. |
-| [Extent](../../aspose.gis.rendering/map/extent/) { get; set; } | Указывает границы карты для визуализации. Если установлено значение`null` , экстент вычисляется во время рендеринга, чтобы включить всю геометрию во всех слоях. |
+| [BackgroundColor](../../aspose.gis.rendering/map/backgroundcolor/) { get; set; } | Цвет фона карты. По умолчанию — Transparent. |
+| [Count](../../aspose.gis.rendering/map/count/) { get; } | Возвращает количество слоёв в карте. |
+| [Extent](../../aspose.gis.rendering/map/extent/) { get; set; } | Указывает границы карты для отрисовки. Если установлено `null`, область вычисляется во время отрисовки, чтобы включить все геометрии во всех слоях. |
 | [Height](../../aspose.gis.rendering/map/height/) { get; set; } | Визуальная высота карты. |
-| [Item](../../aspose.gis.rendering/map/item/) { get; } | Получает слой по указанному индексу. |
-| [Padding](../../aspose.gis.rendering/map/padding/) { get; set; } | Указывает заполнение для добавления к экстенту. |
-| [Resolution](../../aspose.gis.rendering/map/resolution/) { get; set; } | Разрешение, которое будет использоваться для рендеринга этой карты и преобразования между[`Measurement`](../measurement/) . По умолчанию 96. |
+| [Item](../../aspose.gis.rendering/map/item/) { get; } | Возвращает слой по указанному индексу. |
+| [Padding](../../aspose.gis.rendering/map/padding/) { get; set; } | Указывает отступ, добавляемый к области. |
+| [Resolution](../../aspose.gis.rendering/map/resolution/) { get; set; } | Разрешение, используемое для отрисовки этой карты и преобразования между [`Measurement`](../measurement/). По умолчанию — 96. |
 | [SpatialReferenceSystem](../../aspose.gis.rendering/map/spatialreferencesystem/) { get; set; } | [`SpatialReferenceSystem`](./spatialreferencesystem/) карты. |
 | [Width](../../aspose.gis.rendering/map/width/) { get; set; } | Визуальная ширина карты. |
 
@@ -38,23 +39,24 @@ public class Map : IDisposable, IReadOnlyList<MapLayer>
 
 | Имя | Описание |
 | --- | --- |
-| [Add](../../aspose.gis.rendering/map/add/#add)(FeaturesSequence) | Создает и добавляет[`VectorMapLayer`](../vectormaplayer/) к карте. Слои рендерятся в порядке добавления. |
-| [Add](../../aspose.gis.rendering/map/add/#add_4)(MapLayer) | Добавляет слой на карту. Слои рендерятся в порядке добавления. |
-| [Add](../../aspose.gis.rendering/map/add/#add_1)(FeaturesSequence, VectorSymbolizer) | Создает и добавляет[`VectorMapLayer`](../vectormaplayer/) к карте. Слои рендерятся в порядке добавления. |
-| [Add](../../aspose.gis.rendering/map/add/#add_7)(VectorLayer, bool) | Создает[`VectorMapLayer`](../vectormaplayer/) с символизатором по умолчанию и добавляет его на карту. Слои рендерятся в порядке добавления. |
-| [Add](../../aspose.gis.rendering/map/add/#add_2)(FeaturesSequence, VectorSymbolizer, Labeling) | Создает и добавляет[`VectorMapLayer`](../vectormaplayer/) к карте. Слои рендерятся в порядке добавления. |
-| [Add](../../aspose.gis.rendering/map/add/#add_3)(RasterLayer, RasterColorizer, bool) | Создает[`RasterMapLayer`](../rastermaplayer/) с колоризатором по умолчанию и добавляет его на карту. |
-| [Add](../../aspose.gis.rendering/map/add/#add_6)(VectorLayer, VectorSymbolizer, bool) | Создает и добавляет[`VectorMapLayer`](../vectormaplayer/) к карте. Слои рендерятся в порядке добавления. |
-| [Add](../../aspose.gis.rendering/map/add/#add_5)(VectorLayer, VectorSymbolizer, Labeling, bool) | Создает и добавляет[`VectorMapLayer`](../vectormaplayer/) к карте. Слои рендерятся в порядке добавления. |
-| [Dispose](../../aspose.gis.rendering/map/dispose/)() | Распоряжается ресурсами. |
+| [Add](../../aspose.gis.rendering/map/add/#add)(FeaturesSequence) | Создаёт и добавляет [`VectorMapLayer`](../vectormaplayer/) на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_4)(MapLayer) | Добавляет слой на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_1)(FeaturesSequence, VectorSymbolizer) | Создаёт и добавляет [`VectorMapLayer`](../vectormaplayer/) на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_8)(VectorLayer, bool) | Создаёт [`VectorMapLayer`](../vectormaplayer/) с символизатором по умолчанию и добавляет его на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_2)(FeaturesSequence, VectorSymbolizer, Labeling) | Создаёт и добавляет [`VectorMapLayer`](../vectormaplayer/) на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_3)(RasterLayer, RasterColorizer, bool) | Создаёт [`RasterMapLayer`](../rastermaplayer/) с колоризатором по умолчанию и добавляет его на карту. |
+| [Add](../../aspose.gis.rendering/map/add/#add_7)(VectorLayer, VectorSymbolizer, bool) | Создаёт и добавляет [`VectorMapLayer`](../vectormaplayer/) на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_6)(VectorLayer, VectorSymbolizer, Labeling, bool) | Создаёт и добавляет [`VectorMapLayer`](../vectormaplayer/) на карту. Слои отображаются в порядке добавления. |
+| [Add](../../aspose.gis.rendering/map/add/#add_5)(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) | Создаёт и добавляет [`VectorMapLayer`](../vectormaplayer/) на карту. Слои отображаются в порядке добавления. |
+| [Dispose](../../aspose.gis.rendering/map/dispose/)() | Освобождает ресурсы. |
 | [GetEnumerator](../../aspose.gis.rendering/map/getenumerator/)() | Возвращает перечислитель, который перебирает слои на карте. |
-| [Render](../../aspose.gis.rendering/map/render/#render)(AbstractPath, Renderer) | Визуализирует карту в файл. |
-| [Render](../../aspose.gis.rendering/map/render/#render_1)(string, Renderer) | Визуализирует карту в файл. |
+| [Render](../../aspose.gis.rendering/map/render/#render)(AbstractPath, Renderer) | Отрисовывает карту в файл. |
+| [Render](../../aspose.gis.rendering/map/render/#render_1)(string, Renderer) | Отрисовывает карту в файл. |
 
-### Смотрите также
+### См. также
 
 * class [MapLayer](../maplayer/)
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

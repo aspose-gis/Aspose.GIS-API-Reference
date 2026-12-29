@@ -1,30 +1,30 @@
 ---
-title: Enum HorizontalAnchor
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor перечисление. Указывает сторону для выравнивания по горизонтали.
+title: "Перечисление HorizontalAnchor"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.Symbolizers.HorizontalAnchor. Указывает сторону, которую следует выровнять по горизонтали"
 type: docs
-weight: 1820
+weight: 4270
 url: /ru/net/aspose.gis.rendering.symbolizers/horizontalanchor/
 ---
 ## HorizontalAnchor enumeration
 
-Указывает сторону для выравнивания по горизонтали.
+Указывает сторону для горизонтального выравнивания.
 
 ```csharp
 public enum HorizontalAnchor
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
 | Center | `0` | Указывает, что центры будут выровнены. |
 | Left | `1` | Указывает, что левые стороны будут выровнены. |
 | Right | `2` | Указывает, что правые стороны будут выровнены. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: KmlCoordinate.X
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlCoordinate свойство. Компонент X точки. Значение по умолчанию  05.
+title: "KmlCoordinate.X"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlCoordinate. Компонент X точки. Значение по умолчанию — 0.5"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/x/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/x/
 public double X { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlCoordinate](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

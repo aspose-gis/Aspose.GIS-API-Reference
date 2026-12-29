@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystemTransformation.Source
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystemTransformation свойство. Исходная система пространственной привязки.
+title: "SpatialReferenceSystemTransformation.Source"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystemTransformation. Исходная система пространственных ссылок"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/source/
 ---
 ## SpatialReferenceSystemTransformation.Source property
 
-Исходная система пространственной привязки.
+Исходная система пространственных координат.
 
 ```csharp
 public SpatialReferenceSystem Source { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [SpatialReferenceSystemTransformation](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

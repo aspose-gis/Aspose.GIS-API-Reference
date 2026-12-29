@@ -1,28 +1,28 @@
 ---
-title: DatabaseDriverOptions.SpatialReferenceSystemMode
-second_title: Справочник по Aspose.GIS for .NET API
-description: DatabaseDriverOptions свойство. Определяет как следует обрабатывать SRS неизвестных геометрий для базы данных при их добавлении в слой. Значение по умолчаниюThrowException .
+title: "DatabaseDriverOptions.SpatialReferenceSystemMode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство DatabaseDriverOptions. Определяет, как следует обрабатывать неизвестные SRS геометрий для базы данных при их добавлении в слой. Значение по умолчанию — ThrowException."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/databasedriveroptions/spatialreferencesystemmode/
 ---
 ## DatabaseDriverOptions.SpatialReferenceSystemMode property
 
-Определяет, как следует обрабатывать SRS неизвестных геометрий для базы данных при их добавлении в слой. Значение по умолчанию:ThrowException .
+Определяет, как следует обрабатывать SRS неизвестных геометрий для базы данных при их добавлении в слой. Значение по умолчанию — ThrowException.
 
 ```csharp
 public SpatialReferenceSystemMode SpatialReferenceSystemMode { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это вариант создания - не влияет на открытие.
+Это параметр создания — он не влияет на открытие.
 
-### Смотрите также
+### См. также
 
 * enum [SpatialReferenceSystemMode](../../spatialreferencesystemmode/)
 * class [DatabaseDriverOptions](../)
-* пространство имен [Aspose.Gis](../../databasedriveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

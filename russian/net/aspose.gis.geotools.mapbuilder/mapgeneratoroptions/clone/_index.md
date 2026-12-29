@@ -1,14 +1,14 @@
 ---
-title: MapGeneratorOptions.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapGeneratorOptions метод. Клонировать объекты друг в друга.
+title: "MapGeneratorOptions.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MapGeneratorOptions. Клонировать объект в другой"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/
 ---
 ## MapGeneratorOptions.Clone method
 
-Клонировать объекты друг в друга.
+Клонировать объект в другой.
 
 ```csharp
 public MapGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public MapGeneratorOptions Clone()
 
 ### Возвращаемое значение
 
-Клонировать объект друг в друга[`MapGeneratorOptions`](../).
+Клонировать объект в другой [`MapGeneratorOptions`](../).
 
-### Смотрите также
+### См. также
 
 * class [MapGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

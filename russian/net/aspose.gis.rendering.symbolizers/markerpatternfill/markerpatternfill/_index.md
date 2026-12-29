@@ -1,30 +1,30 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: Справочник по Aspose.GIS for .NET API
-description: MarkerPatternFill строитель. Инициализирует новый экземплярMarkerPatternFill класс.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MarkerPatternFill. Инициализирует новый экземпляр класса MarkerPatternFill."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-Инициализирует новый экземпляр[`MarkerPatternFill`](../) класс.
+Инициализирует новый экземпляр класса [`MarkerPatternFill`](../).
 
 ```csharp
 public MarkerPatternFill()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MarkerPatternFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-Инициализирует новый экземпляр[`MarkerPatternFill`](../) класс.
+Инициализирует новый экземпляр класса [`MarkerPatternFill`](../).
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
@@ -32,18 +32,18 @@ public MarkerPatternFill(MarkerPatternFill other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | MarkerPatternFill | Другой[`MarkerPatternFill`](../) для копирования данных. |
+| other | MarkerPatternFill | Другой [`MarkerPatternFill`](../), из которого копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [MarkerPatternFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

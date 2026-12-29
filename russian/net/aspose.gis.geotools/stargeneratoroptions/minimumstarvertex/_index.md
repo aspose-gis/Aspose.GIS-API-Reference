@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.MinimumStarVertex
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions свойство. Минимальная внешняя вершина сгенерированной стороны.
+title: "StarGeneratorOptions.MinimumStarVertex"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство StarGeneratorOptions. Минимальная внешняя вершина генерируемой стороны"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/
 public int MinimumStarVertex { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

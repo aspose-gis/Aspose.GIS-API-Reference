@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.EqualsNoData
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterValues метод. Проверяет представляет ли значение фон или нет данных в указанном диапазоне.
+title: "IRasterValues.EqualsNoData"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IRasterValues. Проверяет, представляет ли значение фон или отсутствие данных в указанной полосе"
 type: docs
 weight: 100
 url: /ru/net/aspose.gis.raster/irastervalues/equalsnodata/
 ---
 ## IRasterValues.EqualsNoData method
 
-Проверяет, представляет ли значение фон или «нет данных» в указанном диапазоне.
+Проверяет, представляет ли значение фон или «нет данных» в указанной полосе.
 
 ```csharp
 public bool EqualsNoData(int bandIndex = 0)
@@ -16,16 +16,16 @@ public bool EqualsNoData(int bandIndex = 0)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| bandIndex | Int32 | Индекс группы. Нумерация начинается с 0. |
+| bandIndex | Int32 | Индекс полосы. Нумерация начинается с 0. |
 
 ### Возвращаемое значение
 
-Возвратите 'true', если представляет фон или 'нет данных'.
+Возвращает 'true', если представляет фон или 'отсутствие данных'.
 
-### Смотрите также
+### См. также
 
 * interface [IRasterValues](../)
-* пространство имен [Aspose.Gis.Raster](../../irastervalues/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

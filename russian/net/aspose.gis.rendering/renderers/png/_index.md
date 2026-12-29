@@ -1,24 +1,24 @@
 ---
-title: Renderers.Png
-second_title: Справочник по Aspose.GIS for .NET API
-description: Renderers свойство. Средство визуализации которое выполняет рендеринг в формате PNG.
+title: "Renderers.Png"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Renderers. Рендерер, который выводит в формат PNG"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering/renderers/png/
 ---
 ## Renderers.Png property
 
-Средство визуализации, которое выполняет рендеринг в формате PNG.
+Рендерер, который выводит в формат PNG.
 
 ```csharp
 public static PngRenderer Png { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PngRenderer](../../../aspose.gis.rendering.formats.png/pngrenderer/)
 * class [Renderers](../)
-* пространство имен [Aspose.Gis.Rendering](../../renderers/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

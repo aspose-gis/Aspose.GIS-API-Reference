@@ -1,24 +1,24 @@
 ---
-title: RasterImageMarker.HorizontalAnchorPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterImageMarker свойство. указывает какая сторона формы маркера будет выровнена по горизонтали с точкой.
+title: "RasterImageMarker.HorizontalAnchorPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterImageMarker. Указывает, какая сторона формы маркера будет выровнена по горизонтали с точкой расположения."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/
 ---
 ## RasterImageMarker.HorizontalAnchorPoint property
 
-указывает, какая сторона формы маркера будет выровнена по горизонтали с точкой.
+указывает, какая сторона формы маркера будет выровнена по горизонтали с положением точки.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [RasterImageMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

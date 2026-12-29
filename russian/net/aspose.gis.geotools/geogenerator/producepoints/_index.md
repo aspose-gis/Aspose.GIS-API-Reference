@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProducePoints
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoGenerator метод. Создает массив точек принадлежащих указанной области.
+title: "GeoGenerator.ProducePoints"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeoGenerator. Создаёт массив точек, принадлежащих указанной области"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geotools/geogenerator/producepoints/
 ---
 ## GeoGenerator.ProducePoints method
 
-Создает массив точек, принадлежащих указанной области.
+Создаёт массив точек, принадлежащих указанной области.
 
 ```csharp
 public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOptions options)
@@ -16,27 +16,27 @@ public static IEnumerable<IGeometry> ProducePoints(Extent rect, PointGeneratorOp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | Extent | указанная площадь (см.[`Степень`](../../../aspose.gis/extent/)). |
-| options | PointGeneratorOptions | Параметры создания точки (см.[`Параметры генератора точек`](../../pointgeneratoroptions/)). |
+| rect | Extent | Указанная область (см. [`Extent`](../../../aspose.gis/extent/)). |
+| options | PointGeneratorOptions | Параметры создания точек (см. [`PointGeneratorOptions`](../../pointgeneratoroptions/)). |
 
 ### Возвращаемое значение
 
-Массив точек (см. перечисление[`ИГеометрия`](../../../aspose.gis.geometries/igeometry/)).
+Массив точек (см. перечисление [`IGeometry`](../../../aspose.gis.geometries/igeometry/)).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Количество баллов должно быть больше одного. |
-| NullReferenceException | Экстент должен иметь значение (не быть NULL). |
+| ArgumentOutOfRangeException | Количество точек должно быть больше одного. |
+| NullReferenceException | Extent должен иметь значение (не быть NULL). |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [PointGeneratorOptions](../../pointgeneratoroptions/)
 * class [GeoGenerator](../)
-* пространство имен [Aspose.Gis.GeoTools](../../geogenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

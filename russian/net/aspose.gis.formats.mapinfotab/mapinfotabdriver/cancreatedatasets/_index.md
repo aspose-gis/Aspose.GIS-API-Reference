@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabDriver.CanCreateDatasets
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapInfoTabDriver свойство. Получает значение указывающее может ли этот драйвер создавать наборы данных.
+title: "MapInfoTabDriver.CanCreateDatasets"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MapInfoTabDriver. Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.mapinfotab/mapinfotabdriver/cancreatedatasets/
 ---
 ## MapInfoTabDriver.CanCreateDatasets property
 
-Получает значение, указывающее, может ли этот драйвер создавать наборы данных.
+Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может создавать наборы данных; в противном случае,`false` .
+`true`, если этот драйвер может создавать наборы данных; иначе, `false`.
 
-### Смотрите также
+### См. также
 
 * class [MapInfoTabDriver](../)
-* пространство имен [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotabdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

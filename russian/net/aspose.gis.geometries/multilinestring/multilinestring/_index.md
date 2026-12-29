@@ -1,23 +1,23 @@
 ---
-title: MultiLineString.MultiLineString
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiLineString строитель. Инициализирует новый экземплярMultiLineString класс.
+title: "MultiLineString.MultiLineString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MultiLineString. Инициализирует новый экземпляр класса MultiLineString"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/multilinestring/multilinestring/
 ---
 ## MultiLineString constructor
 
-Инициализирует новый экземпляр[`MultiLineString`](../) класс.
+Инициализирует новый экземпляр класса [`MultiLineString`](../).
 
 ```csharp
 public MultiLineString()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MultiLineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../multilinestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multilinestring/)
+* assembly [Aspose.GIS](../../../)
 
 

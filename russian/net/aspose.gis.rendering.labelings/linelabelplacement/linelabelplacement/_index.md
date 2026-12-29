@@ -1,30 +1,30 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineLabelPlacement строитель. Создает новый экземпляр.
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор LineLabelPlacement. Создает новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
 ---
 ## LineLabelPlacement() {#constructor}
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public LineLabelPlacement()
 ```
 
-### Смотрите также
+### См. также
 
 * class [LineLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineLabelPlacement(LineLabelPlacement) {#constructor_1}
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public LineLabelPlacement(LineLabelPlacement other)
@@ -32,18 +32,18 @@ public LineLabelPlacement(LineLabelPlacement other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | LineLabelPlacement | Другой[`LineLabelPlacement`](../) для копирования данных. |
+| other | LineLabelPlacement | Другой [`LineLabelPlacement`](../) для копирования данных. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [LineLabelPlacement](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

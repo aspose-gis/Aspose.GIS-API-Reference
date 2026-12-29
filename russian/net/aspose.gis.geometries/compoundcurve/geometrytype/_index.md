@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve свойство. Получает тип геометрии.
+title: "CompoundCurve.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundCurve. Возвращает тип геометрии."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/compoundcurve/geometrytype/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis.geometries/compoundcurve/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../geometrytype/)
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

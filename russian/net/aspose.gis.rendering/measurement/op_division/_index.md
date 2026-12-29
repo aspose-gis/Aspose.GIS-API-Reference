@@ -1,7 +1,7 @@
 ---
-title: Measurement.op_Division
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Разделить измерение на коэффициент.
+title: "Measurement.op_Division"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Разделить измерение на фактор"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.rendering/measurement/op_division/
@@ -17,16 +17,16 @@ public static Measurement operator /(Measurement measurement, double factor)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | measurement | Measurement | Измерение для умножения. |
-| factor | Double | Коэффициент для деления. |
+| factor | Double | Фактор, на который делить. |
 
 ### Возвращаемое значение
 
-Измерение с[`Value`](../value/) разделить на коэффициент.
+Измерение с [`Value`](../value/) разделённое на фактор.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

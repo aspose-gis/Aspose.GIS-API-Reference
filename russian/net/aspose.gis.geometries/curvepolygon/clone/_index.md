@@ -1,14 +1,14 @@
 ---
-title: CurvePolygon.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon метод. Клонирует этот экземпляр.
+title: "CurvePolygon.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CurvePolygon. Клонирует этот экземпляр"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.geometries/curvepolygon/clone/
 ---
 ## CurvePolygon.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public override Geometry Clone()
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../geometry/)
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

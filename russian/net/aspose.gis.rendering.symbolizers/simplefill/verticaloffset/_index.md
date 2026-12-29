@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.VerticalOffset
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill свойство. Определяет вертикальное смещение от положения многоугольника до визуализируемой формы.
+title: "SimpleFill.VerticalOffset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "SimpleFill свойство. Указывает вертикальное смещение от местоположения полигона до отрисованной формы"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/verticaloffset/
 ---
 ## SimpleFill.VerticalOffset property
 
-Определяет вертикальное смещение от положения многоугольника до визуализируемой формы.
+Указывает вертикальное смещение от положения полигона до отрисованной формы.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

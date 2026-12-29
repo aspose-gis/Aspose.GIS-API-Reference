@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleMarker метод. Клонирует этот экземпляр.
+title: "SimpleMarker.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SimpleMarker. Клонирует этот экземпляр"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/clone/
 ---
 ## SimpleMarker.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public SimpleMarker Clone()
@@ -18,10 +18,10 @@ public SimpleMarker Clone()
 
 Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [SimpleMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

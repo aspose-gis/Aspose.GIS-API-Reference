@@ -1,14 +1,14 @@
 ---
-title: PrimeMeridian.PrimeMeridian
-second_title: Справочник по Aspose.GIS for .NET API
-description: PrimeMeridian строитель. Создает новый экземпляр.
+title: "PrimeMeridian.PrimeMeridian"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор PrimeMeridian. Создает новый экземпляр."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/primemeridian/primemeridian/
 ---
 ## PrimeMeridian constructor
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public PrimeMeridian(string name, double longitude, Identifier identifier = null)
@@ -16,15 +16,15 @@ public PrimeMeridian(string name, double longitude, Identifier identifier = null
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Название этого нулевого меридиана. |
-| longitude | Double | Долгота нулевого меридиана относительно Гринвича в градусах. |
-| identifier | Identifier | Идентификатор нулевого меридиана. |
+| имя | String | Имя этого главного меридиана. |
+| долгота | Double | Долгота главного меридиана относительно Гринвича в градусах. |
+| идентификатор | Идентификатор | Идентификатор главного меридиана. |
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../../identifier/)
 * class [PrimeMeridian](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

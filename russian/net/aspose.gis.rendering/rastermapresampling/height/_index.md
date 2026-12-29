@@ -1,23 +1,23 @@
 ---
-title: RasterMapResampling.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterMapResampling свойство. Определяет высоту растра на карте в пикселях и столбцах. Если установлено значение 0 высота вычисляется автоматически. Значение по умолчанию  0.
+title: "RasterMapResampling.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterMapResampling. Указывает высоту растра на карте в пикселях и столбцах. Если значение установлено в 0, высота вычисляется автоматически. Значение по умолчанию — 0"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering/rastermapresampling/height/
 ---
 ## RasterMapResampling.Height property
 
-Определяет высоту растра на карте в пикселях и столбцах. Если установлено значение 0, высота вычисляется автоматически. Значение по умолчанию — «0».
+Указывает высоту растра на карте в пикселях и колонках. Если значение установлено в 0, высота вычисляется автоматически. Значение по умолчанию — "0".
 
 ```csharp
 public int Height { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterMapResampling](../)
-* пространство имен [Aspose.Gis.Rendering](../../rastermapresampling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../rastermapresampling/)
+* assembly [Aspose.GIS](../../../)
 
 

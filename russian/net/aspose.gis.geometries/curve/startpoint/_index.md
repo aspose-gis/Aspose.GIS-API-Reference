@@ -1,7 +1,7 @@
 ---
-title: Curve.StartPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: Curve свойство. Возвращает копию начальной точки кривой.
+title: "Curve.StartPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Curve. Возвращает копию начальной точки кривой."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/curve/startpoint/
@@ -20,11 +20,11 @@ public abstract IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | Геометрия пуста. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [Curve](../)
-* пространство имен [Aspose.Gis.Geometries](../../curve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

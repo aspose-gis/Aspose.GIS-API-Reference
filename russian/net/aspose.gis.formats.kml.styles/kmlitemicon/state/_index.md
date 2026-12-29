@@ -1,24 +1,24 @@
 ---
-title: KmlItemIcon.State
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlItemIcon свойство. Указывает текущее состояние NetworkLink или папки. Значение по умолчаниюNone .
+title: "KmlItemIcon.State"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlItemIcon. Указывает текущее состояние NetworkLink или Folder. Значение по умолчанию — None"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.kml.styles/kmlitemicon/state/
 ---
 ## KmlItemIcon.State property
 
-Указывает текущее состояние NetworkLink или папки. Значение по умолчанию:None .
+Указывает текущее состояние NetworkLink или Folder. Значение по умолчанию — None.
 
 ```csharp
 public KmlItemIconStates State { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [KmlItemIconStates](../../kmlitemiconstates/)
 * class [KmlItemIcon](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

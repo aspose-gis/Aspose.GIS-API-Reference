@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Projection
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystem свойство. Проекция примененная кBase чтобы получить этот SRS.
+title: "ProjectedSpatialReferenceSystem.Projection"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство ProjectedSpatialReferenceSystem. Проекция, применённая к Base для получения этой СРС"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/projection/
 ---
 ## ProjectedSpatialReferenceSystem.Projection property
 
-Проекция, примененная к[`Base`](../base/) чтобы получить этот SRS.
+Проекция, применённая к [`Base`](../base/) для получения этой СРС.
 
 ```csharp
 public abstract Projection Projection { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Projection](../../projection/)
 * class [ProjectedSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

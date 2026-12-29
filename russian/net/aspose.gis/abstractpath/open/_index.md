@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.Open
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. Открывает этоАннотацияПутьв виде файла.
+title: "AbstractPath.Open"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Открывает этот AbstractPath как файл"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-Открывает это`АннотацияПуть`в виде файла.
+Открывает этот `AbstractPath` как файл.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
@@ -16,20 +16,20 @@ public abstract Stream Open(FileAccess access)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| access | FileAccess | Определяет подмножество операций, которые могут быть выполнены наStream. |
+| доступ | FileAccess | Указывает подмножество операций, которые могут быть выполнены над Stream. |
 
 ### Возвращаемое значение
 
-АStream открывается с указаннымFileAccess .
+Поток, открытый с указанным FileAccess.
 
-### Примечания
+## Примечания
 
-Если*access* имеет флагWrite установлен, а файл не существует, его должен создать наследник. Ан`АннотацияПуть` можно открывать несколько раз`Aspose.ГИС` . Это необходимо для независимого чтения файла file несколькими потоками. Вы не должны кэшировать результат, а скорее возвращать новыйStream каждый раз вызывается этот метод.
+Если у *access* установлен флаг Write и файл не существует, наследник должен создать его. `AbstractPath` может быть открыт несколько раз библиотекой `Aspose.GIS`. Это необходимо для независимого чтения файла несколькими потоками. Не следует кэшировать результат, а вместо этого возвращать новый Stream каждый раз при вызове этого метода.
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Interface ILineString
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.ILineString интерфейс. Многовершинная кривая с линейной интерполяцией между точками.
+title: "Интерфейс ILineString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.Geometries.ILineString. Кривая с несколькими вершинами с линейной интерполяцией между точками"
 type: docs
-weight: 1020
+weight: 2800
 url: /ru/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
@@ -20,11 +20,11 @@ public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IP
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | Получает редактируемую копию этой геометрии. |
 
-### Смотрите также
+### См. также
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

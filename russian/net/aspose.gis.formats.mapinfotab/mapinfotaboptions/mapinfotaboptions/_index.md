@@ -1,7 +1,7 @@
 ---
-title: MapInfoTabOptions.MapInfoTabOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapInfoTabOptions строитель. Создать новый экземпляр.
+title: "MapInfoTabOptions.MapInfoTabOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор MapInfoTabOptions. Создаёт новый экземпляр."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/mapinfotaboptions/
 public MapInfoTabOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [MapInfoTabOptions](../)
-* пространство имен [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

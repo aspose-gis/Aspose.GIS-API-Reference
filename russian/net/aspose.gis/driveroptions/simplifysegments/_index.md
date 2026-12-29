@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegments
-second_title: Справочник по Aspose.GIS for .NET API
-description: DriverOptions свойство. Определяет удаляются ли точки лежащие на одном и том же сегменте в каждой геометрии. По умолчаниюfalse .
+title: "DriverOptions.SimplifySegments"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство DriverOptions. Определяет, удалять ли точки, лежащие на одном сегменте в каждой геометрии. По умолчанию false."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/driveroptions/simplifysegments/
 ---
 ## DriverOptions.SimplifySegments property
 
-Определяет, удаляются ли точки, лежащие на одном и том же сегменте в каждой геометрии. По умолчанию`false` .
+Определяет, удалять ли точки, лежащие на одном сегменте в каждой геометрии. По умолчанию `false`.
 
 ```csharp
 public bool SimplifySegments { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Это вариант открытия - не влияет на создание.
+Это открывающая опция — она не влияет на создание.
 
-### Смотрите также
+### См. также
 
 * class [DriverOptions](../)
-* пространство имен [Aspose.Gis](../../driveroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection свойство. Получает тип геометрии.
+title: "GeometryCollection.GeometryType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeometryCollection. Возвращает тип геометрии"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/geometrycollection/geometrytype/
@@ -14,15 +14,15 @@ url: /ru/net/aspose.gis.geometries/geometrycollection/geometrytype/
 public override GeometryType GeometryType { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Тип геометрии.
 
-### Смотрите также
+### См. также
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

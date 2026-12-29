@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "FileGdbDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FileGdbDriver. Определяет, поддерживается ли указанная система пространственных ссылок драйвером"
 type: docs
-weight: 90
+weight: 100
 url: /ru/net/aspose.gis.formats.filegdb/filegdbdriver/supportsspatialreferencesystem/
 ---
 ## FileGdbDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли драйвером указанная система пространственной привязки.
+Булево значение, указывающее, поддерживается ли указанная система пространственных координат драйвером.
 
-### Примечания
+## Примечания
 
-Файловая база геоданных ESRI поддерживает все системы пространственной привязки.
+ESRI File Geodatabase поддерживает все системы пространственных ссылок.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [FileGdbDriver](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

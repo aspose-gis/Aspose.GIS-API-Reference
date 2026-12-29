@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection метод. Удаляет указанную геометрию из коллекции.
+title: "GeometryCollection.RemoveAt"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryCollection. Удаляет указанную геометрию из коллекции"
 type: docs
 weight: 180
 url: /ru/net/aspose.gis.geometries/geometrycollection/removeat/
@@ -16,18 +16,18 @@ public void RemoveAt(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс удаляемой геометрии. |
+| индекс | Int32 | Индекс геометрии для удаления. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 
-### Смотрите также
+### См. также
 
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

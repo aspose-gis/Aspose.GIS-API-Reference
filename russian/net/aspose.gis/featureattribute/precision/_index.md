@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Precision
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute свойство. Получает или задает максимальное количество десятичных цифр для хранения.
+title: "FeatureAttribute.Precision"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство FeatureAttribute. Возвращает или задает максимальное количество десятичных знаков для хранения"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/featureattribute/precision/
 ---
 ## FeatureAttribute.Precision property
 
-Получает или задает максимальное количество десятичных цифр для хранения.
+Получает или задает максимальное количество десятичных знаков для хранения.
 
 ```csharp
 public int? Precision { get; set; }
@@ -20,10 +20,10 @@ public int? Precision { get; set; }
 | --- | --- |
 | InvalidOperationException | Атрибут заблокирован. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

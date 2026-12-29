@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Open
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Открыть слой для чтения.
+title: "VectorLayer.Open"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Откройте слой для чтения"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/vectorlayer/open/
 ---
 ## Open(string, FileDriver) {#open_2}
 
-Открыть слой для чтения.
+Откройте слой для чтения.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver)
@@ -16,8 +16,8 @@ public static VectorLayer Open(string path, FileDriver driver)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
+| путь | String | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
 
 ### Возвращаемое значение
 
@@ -27,23 +27,23 @@ public static VectorLayer Open(string path, FileDriver driver)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-Открыть слой для чтения.
+Откройте слой для чтения.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver)
@@ -51,8 +51,8 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
+| путь | AbstractPath | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
 
 ### Возвращаемое значение
 
@@ -62,24 +62,24 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_3}
 
-Открыть слой для чтения.
+Откройте слой для чтения.
 
 ```csharp
 public static VectorLayer Open(string path, FileDriver driver, DriverOptions options)
@@ -87,9 +87,9 @@ public static VectorLayer Open(string path, FileDriver driver, DriverOptions opt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
@@ -99,24 +99,24 @@ public static VectorLayer Open(string path, FileDriver driver, DriverOptions opt
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-Открыть слой для чтения.
+Откройте слой для чтения.
 
 ```csharp
 public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -124,9 +124,9 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
@@ -136,18 +136,18 @@ public static VectorLayer Open(AbstractPath path, FileDriver driver, DriverOptio
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения функции из файла. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения объекта из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

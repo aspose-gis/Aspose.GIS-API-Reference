@@ -1,28 +1,28 @@
 ---
-title: Class RasterColorizer
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Colorizers.RasterColorizer сорт. Абстрактный корневой класс для колоризатора отображающего растр.
+title: "Класс RasterColorizer"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Colorizers.RasterColorizer. Абстрактный корневой класс для колоризатора, который рендерит растр."
 type: docs
-weight: 1530
+weight: 3980
 url: /ru/net/aspose.gis.rendering.colorizers/rastercolorizer/
 ---
 ## RasterColorizer class
 
-Абстрактный корневой класс для колоризатора, отображающего растр.
+Абстрактный базовый класс для колоризатора, который рендерит растр.
 
 ```csharp
 public abstract class RasterColorizer
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | [`NullColorizer`](../nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым он применяется. |
+| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | Элемент [`NullColorizer`](../nullcolorizer/) ничего не рисует и эффективно пропускает рендеринг ячеек, к которым он применяется. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

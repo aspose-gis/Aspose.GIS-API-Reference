@@ -1,14 +1,14 @@
 ---
-title: Class PolygonGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.PolygonGeneratorOptions сорт. Варианты линий производства на поверхности или площади.
+title: "Класс PolygonGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoTools.PolygonGeneratorOptions. Параметры для генерации линий на поверхности или в области"
 type: docs
-weight: 850
+weight: 2610
 url: /ru/net/aspose.gis.geotools/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions class
 
-Варианты линий производства на поверхности или площади.
+Параметры создания линий на поверхности или области.
 
 ```csharp
 public class PolygonGeneratorOptions
@@ -18,28 +18,28 @@ public class PolygonGeneratorOptions
 
 | Имя | Описание |
 | --- | --- |
-| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Конструктор по умолчанию. |
+| [PolygonGeneratorOptions](polygongeneratoroptions/)() | Создать экземпляр с полями инициализации по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | Количество создаваемых полигонов. |
+| [Count](../../aspose.gis.geotools/polygongeneratoroptions/count/) { get; set; } | Количество полигонов для создания. |
 | [MaximumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/maximumpolygonpoints/) { get; set; } | Максимальная длина сгенерированного полигона. |
-| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Минимальная длина генерируемого полигона. |
+| [MinimumPolygonPoints](../../aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/) { get; set; } | Минимальная длина сгенерированного полигона. |
 | [Place](../../aspose.gis.geotools/polygongeneratoroptions/place/) { get; set; } | Режим размещения в сгенерированных ячейках. |
-| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Число, используемое для вычисления начального значения для последовательности псевдослучайных чисел. |
+| [Seed](../../aspose.gis.geotools/polygongeneratoroptions/seed/) { get; set; } | Число, используемое для вычисления значения seed для последовательности псевдослучайных чисел. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Клонировать объекты друг в друга. |
-| override [ToString](../../aspose.gis.geotools/polygongeneratoroptions/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| [Clone](../../aspose.gis.geotools/polygongeneratoroptions/clone/)() | Клонировать объект в другой. |
+| override [ToString](../../aspose.gis.geotools/polygongeneratoroptions/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

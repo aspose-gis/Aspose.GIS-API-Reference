@@ -1,24 +1,24 @@
 ---
-title: RasterImageMarker.HorizontalOffset
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterImageMarker свойство. Задает горизонтальное смещение от точки до точки привязки формы.
+title: "RasterImageMarker.HorizontalOffset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterImageMarker. Указывает горизонтальное смещение от расположения точки до точки привязки формы."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/
 ---
 ## RasterImageMarker.HorizontalOffset property
 
-Задает горизонтальное смещение от точки до точки привязки формы.
+Указывает горизонтальное смещение от положения точки до точки привязки формы.
 
 ```csharp
 public Measurement HorizontalOffset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [RasterImageMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

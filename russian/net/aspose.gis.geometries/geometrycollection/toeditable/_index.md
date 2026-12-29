@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection метод. Получает редактируемую копию этой геометрии.
+title: "GeometryCollection.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryCollection. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 210
 url: /ru/net/aspose.gis.geometries/geometrycollection/toeditable/
@@ -18,10 +18,10 @@ public GeometryCollection ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

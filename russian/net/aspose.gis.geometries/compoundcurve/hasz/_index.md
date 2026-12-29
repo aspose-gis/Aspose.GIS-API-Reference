@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasZ
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve свойство. Получает значение указывающее имеет ли данный экземпляр координату Z.
+title: "CompoundCurve.HasZ"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundCurve. Возвращает значение, указывающее, имеет ли этот экземпляр координату Z"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.geometries/compoundcurve/hasz/
 ---
 ## CompoundCurve.HasZ property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату Z.
+Получает значение, указывающее, имеет ли этот экземпляр координату Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату Z; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату Z; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

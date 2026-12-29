@@ -1,14 +1,14 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions сорт. Параметры дляSimplifySegments .
+title: "Класс SimplifySegmentsOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoTools.SimplifySegmentsOptions. Параметры для SimplifySegments"
 type: docs
-weight: 860
+weight: 2620
 url: /ru/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-Параметры для[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+Параметры для [`SimplifySegments`](../geometryoperations/simplifysegments/).
 
 ```csharp
 public class SimplifySegmentsOptions
@@ -19,13 +19,13 @@ public class SimplifySegmentsOptions
 | Имя | Описание |
 | --- | --- |
 | [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Создать экземпляр с полями инициализации по умолчанию. |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Создать копию экземпляра`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Создать копию экземпляра `SimplifySegmentsOptions`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Параметром для проверки является точка рядом с отрезком. Значение по умолчанию: 0. . |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Параметр для проверки, является ли точка близкой к отрезку линии. Значение по умолчанию — 0. |
 
 ## Методы
 
@@ -33,9 +33,9 @@ public class SimplifySegmentsOptions
 | --- | --- |
 | [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Создать копию объекта. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

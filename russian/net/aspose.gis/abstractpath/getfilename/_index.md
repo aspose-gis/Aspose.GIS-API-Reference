@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetFileName
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. Возвращает имя файла и расширение этогоAbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Возвращает имя файла и расширение этого AbstractPath"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-Возвращает имя файла и расширение этого[`AbstractPath`](../) .
+Возвращает имя файла и расширение этого [`AbstractPath`](../).
 
 ```csharp
 public string GetFileName()
@@ -16,16 +16,16 @@ public string GetFileName()
 
 ### Возвращаемое значение
 
-Символы после последнего[`Separator`](../separator/) характер в[`Location`](../location/) . Если последний символ является[`Separator`](../separator/) символ, возвращается пустая строка. Если нет [`Separator`](../separator/) персонажи в[`Location`](../location/) ,[`Location`](../location/) возвращается сам .
+Символы после последнего символа [`Separator`](../separator/) в [`Location`](../location/). Если последний символ является символом [`Separator`](../separator/), возвращается пустая строка. Если в [`Location`](../location/) нет символов [`Separator`](../separator/), возвращается сама [`Location`](../location/).
 
-### Примеры
+## Примеры
 
-Для`АннотацияПуть` с[`Location`](../location/) равно`"/каталог/файл.txt"` и[`Separator`](../separator/) равно`/'` , этот метод возвращает`"файл.txt"` .
+Для `AbstractPath` с [`Location`](../location/) равным `"/directory/file.txt"` и [`Separator`](../separator/) равным `'/'`, этот метод возвращает `"file.txt"`.
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

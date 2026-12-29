@@ -1,23 +1,23 @@
 ---
-title: RasterStatistics.Max
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterStatistics свойство. Максимальное значение подсчитанных ячеек или значений пикселей.
+title: "RasterStatistics.Max"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterStatistics. Максимальное значение подсчитанных ячеек или пикселей"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.raster/rasterstatistics/max/
 ---
 ## RasterStatistics.Max property
 
-Максимальное значение подсчитанных ячеек или значений пикселей.
+Максимальное значение учтённых ячеек или пикселей.
 
 ```csharp
 public double? Max { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterStatistics](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterstatistics/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

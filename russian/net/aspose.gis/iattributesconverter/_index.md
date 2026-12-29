@@ -1,14 +1,14 @@
 ---
-title: Interface IAttributesConverter
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.IAttributesConverter интерфейс. Пользовательский преобразователь атрибутов слоя.
+title: "Интерфейс IAttributesConverter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.IAttributesConverter. Пользовательский конвертер атрибутов слоя"
 type: docs
-weight: 1250
+weight: 3030
 url: /ru/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-Пользовательский преобразователь атрибутов слоя.
+Пользовательский конвертер атрибутов слоя.
 
 ```csharp
 public interface IAttributesConverter
@@ -18,11 +18,11 @@ public interface IAttributesConverter
 
 | Имя | Описание |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Регулирует[`FeatureAttribute`](../featureattribute/) по мере необходимости для целевого слоя. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | Корректирует [`FeatureAttribute`](../featureattribute/) по необходимости для целевого слоя. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

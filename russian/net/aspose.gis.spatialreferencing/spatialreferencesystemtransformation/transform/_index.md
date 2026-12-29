@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystemTransformation.Transform
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystemTransformation метод. Преобразует геометрию из исходной системы пространственной привязки в целевую систему пространственной привязки.
+title: "SpatialReferenceSystemTransformation.Transform"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystemTransformation. Преобразует геометрию из исходной системы пространственных ссылок в целевую систему пространственных ссылок"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystemtransformation/transform/
 ---
 ## SpatialReferenceSystemTransformation.Transform method
 
-Преобразует геометрию из исходной системы пространственной привязки в целевую систему пространственной привязки.
+Преобразует геометрию из исходной системы пространственных координат в целевую систему пространственных координат.
 
 ```csharp
 public Geometry Transform(IGeometry geometry)
@@ -16,26 +16,26 @@ public Geometry Transform(IGeometry geometry)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Геометрия для трансформации. |
+| геометрия | IGeometry | Геометрия для преобразования. |
 
 ### Возвращаемое значение
 
-Новая геометрия в целевой системе пространственной привязки.
+Новая геометрия в целевой системе пространственных ссылок.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Геометрия`null` . |
-| ArgumentException | Геометрии[`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) не является`null` и не эквивалентно [`Source`](../source/) |
+| ArgumentNullException | Геометрия равна `null`. |
+| ArgumentException | Геометрия [`SpatialReferenceSystem`](../../../aspose.gis.geometries/igeometry/spatialreferencesystem/) не `null` и не эквивалентна [`Source`](../source/) |
 | [TransformationException](../../transformationexception/) | Преобразование не удалось. |
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../../../aspose.gis.geometries/geometry/)
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SpatialReferenceSystemTransformation](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystemtransformation/)
+* assembly [Aspose.GIS](../../../)
 
 

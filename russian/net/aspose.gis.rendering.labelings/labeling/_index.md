@@ -1,28 +1,28 @@
 ---
-title: Class Labeling
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Labelings.Labeling сорт. Абстрактный корневой класс для надписей классов которые описывают как размещать подписи на объектах.
+title: "Класс Labeling"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Rendering.Labelings.Labeling класс. Абстрактный базовый класс для классов маркировок, описывающих, как размещать метки на объектах"
 type: docs
-weight: 1620
+weight: 4070
 url: /ru/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
 
-Абстрактный корневой класс для надписей, классов, которые описывают, как размещать подписи на объектах.
+Абстрактный базовый класс для маркировок, классы которого описывают, как размещать метки на объектах.
 
 ```csharp
 public abstract class Labeling
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Получает экземпляр[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | Получает экземпляр [`NullLabeling`](../nulllabeling/). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

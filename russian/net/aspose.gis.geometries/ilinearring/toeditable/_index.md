@@ -1,7 +1,7 @@
 ---
-title: ILinearRing.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: ILinearRing метод. Получает редактируемую копию этой геометрии.
+title: "ILinearRing.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ILinearRing метод. Получает редактируемую копию этой геометрии"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/ilinearring/toeditable/
@@ -18,11 +18,11 @@ public LinearRing ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [LinearRing](../../linearring/)
 * interface [ILinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../ilinearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

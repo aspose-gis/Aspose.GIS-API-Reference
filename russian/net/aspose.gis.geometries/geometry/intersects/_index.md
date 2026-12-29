@@ -1,14 +1,14 @@
 ---
-title: Geometry.Intersects
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Определяет пересекает ли эта геометрия заданный экстент.
+title: "Geometry.Intersects"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Определяет, пересекает ли эта геометрия указанную область"
 type: docs
 weight: 280
 url: /ru/net/aspose.gis.geometries/geometry/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Определяет, пересекает ли эта геометрия заданный экстент.
+Определяет, пересекает ли эта геометрия указанную область.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,25 +16,25 @@ public bool Intersects(Extent extent)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| extent | Extent | Степень. |
+| область | Область | Область. |
 
 ### Возвращаемое значение
 
-`true` если эта геометрия пересекает экстент;`false` иначе.
+`true` если эта геометрия пересекает область; `false` в противном случае.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * method [Intersects](../../../aspose.gis/extent/intersects/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -48,33 +48,35 @@ public bool Intersects(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия. |
+| другой | IGeometry | Геометрия. |
 
 ### Возвращаемое значение
 
-`true` если эта геометрия «пространственно пересекает» другую геометрию.`false` иначе.
+`true` если эта геометрия "пространственно пересекает" другую геометрию. `false` в противном случае.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Примечания
+## Примечания
 
-Этот метод эквивалентен: Это отрицание[`Disjoint`](../../igeometry/disjoint/) . Видеть[`Disjoint`](../../igeometry/disjoint/) для более подробной информации.
+Этот метод эквивалентен:
 
 ```csharp
 !this.Disjoint(other);
 ```
 
-### Смотрите также
+Это отрицание [`Disjoint`](../../igeometry/disjoint/). См. [`Disjoint`](../../igeometry/disjoint/) для получения более подробной информации.
+
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

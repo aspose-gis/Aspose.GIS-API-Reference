@@ -1,25 +1,25 @@
 ---
-title: Interface ICompoundCurve
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.ICompoundCurve интерфейс. Кривая представляющая собой последовательность смежных кривых так что соседние кривые соединяются в своих конечных точках.
+title: "Интерфейс ICompoundCurve"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.Geometries.ICompoundCurve. Кривая, представляющая последовательность смежных кривых, так что соседние кривые соединяются в их конечных точках"
 type: docs
-weight: 970
+weight: 2750
 url: /ru/net/aspose.gis.geometries/icompoundcurve/
 ---
 ## ICompoundCurve interface
 
-Кривая, представляющая собой последовательность смежных кривых, так что соседние кривые соединяются в своих конечных точках.
+Кривая, представляющая последовательность смежных кривых, при этом соседние кривые соединяются в конечных точках.
 
 ```csharp
 public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompoundCurve>
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Получает количество кривых в`ICompoundCurve` . |
-| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Получает[`ICurve`](../icurve/) по указанному индексу. |
+| [Count](../../aspose.gis.geometries/icompoundcurve/count/) { get; } | Получает количество кривых в `ICompoundCurve`. |
+| [Item](../../aspose.gis.geometries/icompoundcurve/item/) { get; } | Возвращает [`ICurve`](../icurve/) по указанному индексу. |
 
 ## Методы
 
@@ -27,10 +27,10 @@ public interface ICompoundCurve : ICurve, IEnumerable<ICurve>, IEquatable<ICompo
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/icompoundcurve/toeditable/)() | Получает редактируемую копию этой геометрии. |
 
-### Смотрите также
+### См. также
 
 * interface [ICurve](../icurve/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

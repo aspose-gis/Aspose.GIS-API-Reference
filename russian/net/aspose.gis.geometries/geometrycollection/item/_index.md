@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.Item
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection свойство. ПолучаетIGeometry по указанному индексу.
+title: "GeometryCollection.Item"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeometryCollection свойство. Возвращает IGeometry по указанному индексу"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.geometries/geometrycollection/item/
 ---
 ## GeometryCollection indexer
 
-Получает[`IGeometry`](../../igeometry/) по указанному индексу.
+Возвращает [`IGeometry`](../../igeometry/) по указанному индексу.
 
 ```csharp
 public IGeometry this[int index] { get; }
@@ -16,23 +16,23 @@ public IGeometry this[int index] { get; }
 
 | Параметр | Описание |
 | --- | --- |
-| index | Индекс. |
+| индекс | Индекс. |
 
-### Стоимость имущества
+### Property Value
 
-[`IGeometry`](../../igeometry/) .
+Элемент [`IGeometry`](../../igeometry/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

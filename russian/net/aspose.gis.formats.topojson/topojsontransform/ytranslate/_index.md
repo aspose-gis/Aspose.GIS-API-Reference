@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.YTranslate
-second_title: Справочник по Aspose.GIS for .NET API
-description: TopoJsonTransform свойство. Перевести для применения к координате Y.
+title: "TopoJsonTransform.YTranslate"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство TopoJsonTransform. Перевод, применяемый к координате Y"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.formats.topojson/topojsontransform/ytranslate/
 ---
 ## TopoJsonTransform.YTranslate property
 
-Перевести для применения к координате Y.
+Смещение, применяемое к координате Y.
 
 ```csharp
 public double YTranslate { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [TopoJsonTransform](../)
-* пространство имен [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

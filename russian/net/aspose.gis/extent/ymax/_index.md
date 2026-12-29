@@ -1,7 +1,7 @@
 ---
-title: Extent.YMax
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. Максимальное значение координаты Y.
+title: "Extent.YMax"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. Максимальное значение координаты Y."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis/extent/ymax/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/extent/ymax/
 public double YMax { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

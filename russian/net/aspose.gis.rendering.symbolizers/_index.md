@@ -1,38 +1,38 @@
 ---
-title: Aspose.Gis.Rendering.Symbolizers
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers пространство имен предоставляет классы для настройки векторных функций рендеринга.
+title: "Aspose.Gis.Rendering.Symbolizers"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.Rendering.Symbolizers предоставляет классы для настройки визуализации векторных объектов."
 type: docs
-weight: 360
+weight: 740
 url: /ru/net/aspose.gis.rendering.symbolizers/
 ---
-`Aspose.Gis.Rendering.Symbolizers` пространство имен предоставляет классы для настройки векторных функций рендеринга.
+`Aspose.Gis.Rendering.Symbolizers` пространство имен предоставляет классы для настройки визуализации векторных объектов.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [GeometryGenerator](./geometrygenerator/) | Украсьте символизатор, чтобы изменить геометрию объекта перед рендерингом. |
-| [LayeredSymbolizer](./layeredsymbolizer/) | Символизатор, отображающий несколько других символизаторов. |
-| [MarkerCluster](./markercluster/) | Символизатор кластера маркеров. |
-| [MarkerLine](./markerline/) | Символизатор линии маркера. |
-| [MarkerPatternFill](./markerpatternfill/) | Символ заполнения шаблона маркера. |
-| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Применяет правильный символизатор к геометрии объекта в соответствии с его типом геометрии. |
-| [NullVectorSymbolizer](./nullvectorsymbolizer/) | `NullSymbolizer` ничего не рисует и эффективно пропускает рендеринг геометрии, к которой он применяется. |
-| [RasterImageMarker](./rasterimagemarker/) | Этот символизатор визуализирует предоставленное растровое изображение. |
-| [Rule](./rule/) | Определенное пользователем правило для[`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/) . |
-| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Применяет символизатор к геометрии объектов в соответствии с определенными пользователем правилами. |
-| [SimpleFill](./simplefill/) | Простой полигональный символ. |
-| [SimpleLine](./simpleline/) | Простой символ линии. |
-| [SimpleMarker](./simplemarker/) | Простой символ точки. |
-| [VectorSymbolizer](./vectorsymbolizer/) | Абстрактный корневой класс для символизаторов, отображающих векторные объекты. |
-## перечисление
+| [GeometryGenerator](./geometrygenerator/) | Украсьте symbolizer, чтобы изменить геометрию объекта перед визуализацией. |
+| [LayeredSymbolizer](./layeredsymbolizer/) | Symbolizer, который отображает несколько других symbolizer'ов. |
+| [MarkerCluster](./markercluster/) | Symbolizer кластеров маркеров. |
+| [MarkerLine](./markerline/) | Symbolizer линий маркеров. |
+| [MarkerPatternFill](./markerpatternfill/) | Symbolizer заполнения узором маркеров. |
+| [MixedGeometrySymbolizer](./mixedgeometrysymbolizer/) | Применяет правильный symbolizer к геометрии объекта в соответствии с её типом. |
+| [NullVectorSymbolizer](./nullvectorsymbolizer/) | Эта `NullSymbolizer` ничего не рисует и эффективно пропускает рендеринг геометрии, к которой она применяется. |
+| [RasterImageMarker](./rasterimagemarker/) | Этот символизатор рендерит предоставленное растровое изображение. |
+| [Rule](./rule/) | Пользовательское правило для [`RuleBasedSymbolizer`](../aspose.gis.rendering.symbolizers/rulebasedsymbolizer/). |
+| [RuleBasedSymbolizer](./rulebasedsymbolizer/) | Применяет символизатор к геометриям объектов в соответствии с пользовательскими правилами. |
+| [SimpleFill](./simplefill/) | Простой символизатор полигонов. |
+| [SimpleLine](./simpleline/) | Простой символизатор линий. |
+| [SimpleMarker](./simplemarker/) | Простой символизатор точек. |
+| [VectorSymbolizer](./vectorsymbolizer/) | Абстрактный корневой класс для символизаторов, которые рендерят векторные объекты. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [HorizontalAnchor](./horizontalanchor/) | Указывает сторону для выравнивания по горизонтали. |
+| [HorizontalAnchor](./horizontalanchor/) | Указывает сторону для горизонтального выравнивания. |
 | [MarkerShapeType](./markershapetype/) | Тип формы маркера. |
 | [RenderingOrder](./renderingorder/) | Определяет порядок рендеринга. |
-| [VerticalAnchor](./verticalanchor/) | Указывает сторону для выравнивания по вертикали. |
+| [VerticalAnchor](./verticalanchor/) | Указывает сторону для вертикального выравнивания. |
 
 

@@ -1,7 +1,7 @@
 ---
-title: PrimeMeridian.Greenwich
-second_title: Справочник по Aspose.GIS for .NET API
-description: PrimeMeridian свойство. Гринвичский меридиан.
+title: "PrimeMeridian.Greenwich"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PrimeMeridian. Меридиан Гринвича"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/primemeridian/greenwich/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.spatialreferencing/primemeridian/greenwich/
 public static PrimeMeridian Greenwich { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrimeMeridian](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

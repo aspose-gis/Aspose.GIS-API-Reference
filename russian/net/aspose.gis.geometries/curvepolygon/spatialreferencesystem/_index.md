@@ -1,24 +1,24 @@
 ---
-title: CurvePolygon.SpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает SpatialReferenceSystem этого экземпляра. Это свойство может бытьnull  is SpatialReferenceSystem is unknown. Назначение новой SpatialReferenceSystem не будет выполнять никакого преобразования координат изменится только привязка.
+title: "CurvePolygon.SpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает SpatialReferenceSystem этого экземпляра. Это свойство может быть null, если SpatialReferenceSystem неизвестен. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка."
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.geometries/curvepolygon/spatialreferencesystem/
 ---
 ## CurvePolygon.SpatialReferenceSystem property
 
-Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть`null` , is SpatialReferenceSystem is unknown. Назначение новой SpatialReferenceSystem не будет выполнять никакого преобразования координат, изменится только привязка.
+Получает SpatialReferenceSystem этого экземпляра. Это свойство может быть `null`, если SpatialReferenceSystem неизвестна. Присвоение нового SpatialReferenceSystem не выполнит преобразование координат, изменится только ссылка.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

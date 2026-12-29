@@ -1,7 +1,7 @@
 ---
-title: License.SetLicense
-second_title: Справочник по Aspose.GIS for .NET API
-description: License метод. Лицензирует компонент.
+title: "License.SetLicense"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод License. Лицензирует компонент"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/license/setlicense/
@@ -14,7 +14,7 @@ url: /ru/net/aspose.gis/license/setlicense/
 public void SetLicense(string licenseName)
 ```
 
-### Примечания
+## Примечания
 
 Пытается найти лицензию в следующих местах:
 
@@ -24,19 +24,23 @@ public void SetLicense(string licenseName)
 
 3. Папка, содержащая вызывающую сборку клиента.
 
-4. Папка, содержащая входную (загрузочную) сборку.
+4. Папка, содержащая входную (запускаемую) сборку.
 
-5. Встроенный ресурс в вызывающей сборке клиента.
+5. Встроенный ресурс во вызывающей сборке клиента.
 
-**Примечание:**В .NET Compact Framework пытается найти лицензию только в следующих местах:
+**Note:**On the .NET Compact Framework, tries to find the license only in these locations:
 
 1. Явный путь.
 
-2. Встроенный ресурс в вызывающей сборке клиента.
+2. Встроенный ресурс во вызывающей сборке клиента.
 
-### Примеры
+2. Папка, содержащая JAR‑файл компонента Aspose.
 
-В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки, а затем в встроенные ресурсы вызывающей сборки. Может быть полным или коротким именем файла или именем внедренного ресурса. Используйте пустую строку для переключения в режим оценки.
+3. Папка, содержащая JAR‑файл вызывающего клиента.
+
+## Примеры
+
+В этом примере будет предпринята попытка найти файл лицензии с именем MyLicense.lic в папке, содержащей компонент, в папке, содержащей вызывающую сборку, в папке входной сборки и затем во встроенных ресурсах вызывающей сборки.
 
 ```csharp
 [C#]
@@ -51,11 +55,20 @@ Dim license As License = New License
 license.SetLicense("MyLicense.lic")
 ```
 
-### Смотрите также
+файл jar компонента:
+
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+Может быть полным или коротким именем файла или именем встроенного ресурса. Используйте пустую строку, чтобы переключиться в режим оценки.
+
+### См. также
 
 * class [License](../)
-* пространство имен [Aspose.Gis](../../license/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -71,11 +84,11 @@ public void SetLicense(Stream stream)
 | --- | --- | --- |
 | stream | Stream | Поток, содержащий лицензию. |
 
-### Примечания
+## Примечания
 
-Используйте этот метод для загрузки лицензии из потока.
+Используйте этот метод, чтобы загрузить лицензию из потока.
 
-### Примеры
+## Примеры
 
 ```csharp
 [C#]
@@ -88,12 +101,15 @@ license.SetLicense(myStream);
 
 Dim license as License = new License
 license.SetLicense(myStream)
+
+License license = new License();
+license.setLicense(myStream);
 ```
 
-### Смотрите также
+### См. также
 
 * class [License](../)
-* пространство имен [Aspose.Gis](../../license/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../license/)
+* assembly [Aspose.GIS](../../../)
 
 

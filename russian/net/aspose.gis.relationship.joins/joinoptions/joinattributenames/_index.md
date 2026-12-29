@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinAttributeNames
-second_title: Справочник по Aspose.GIS for .NET API
-description: JoinOptions свойство. Задает список имен атрибутов которые необходимо объединить. Если этоnullили пусто будут объединены все атрибуты присоединяемого слоя.
+title: "JoinOptions.JoinAttributeNames"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство JoinOptions. Указывает список имён атрибутов для объединения. Если значение null или пусто, будут объединены все атрибуты присоединённого слоя"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.relationship.joins/joinoptions/joinattributenames/
 ---
 ## JoinOptions.JoinAttributeNames property
 
-Задает список имен атрибутов, которые необходимо объединить. Если это`null`или пусто, будут объединены все атрибуты присоединяемого слоя.
+Указывает список имён атрибутов для объединения. Если он `null` или пуст, будут объединены все атрибуты присоединённого слоя.
 
 ```csharp
 public List<string> JoinAttributeNames { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [JoinOptions](../)
-* пространство имен [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

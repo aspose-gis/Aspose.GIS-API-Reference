@@ -1,37 +1,37 @@
 ---
-title: Class WebTile
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.Web.WebTile сорт. Абстрактная вебмодель плитки.
+title: "Класс WebTile"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Raster.Web.WebTile. Абстрактная модель веб‑плитки"
 type: docs
-weight: 1440
+weight: 3880
 url: /ru/net/aspose.gis.raster.web/webtile/
 ---
 ## WebTile class
 
-Абстрактная веб-модель плитки.
+Абстрактная модель веб‑тайлов.
 
 ```csharp
 public abstract class WebTile
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | X-столбец плитки. |
-| abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | Y-ряд плитки. |
+| abstract [CellX](../../aspose.gis.raster.web/webtile/cellx/) { get; } | Колонка X плитки. |
+| abstract [CellY](../../aspose.gis.raster.web/webtile/celly/) { get; } | Строка Y плитки. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Представляет содержимое плитки в виде URL-адреса или пути к файлу. |
-| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Представляет содержимое тайла как растровый слой. |
-| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Представляет пространственную протяженность этого слоя. |
+| abstract [AsPath](../../aspose.gis.raster.web/webtile/aspath/)() | Представляет содержимое плитки как URL или путь к файлу. |
+| abstract [AsRaster](../../aspose.gis.raster.web/webtile/asraster/)() | Представляет содержимое плитки как растровый слой. |
+| abstract [GetExtent](../../aspose.gis.raster.web/webtile/getextent/)() | Представляет пространственное покрытие этого слоя. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.IsValid
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. То же что иValidate  но не возвращать сообщение об ошибке.
+title: "SpatialReferenceSystem.IsValid"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. То же, что Validate, но не возвращает сообщение об ошибке."
 type: docs
 weight: 150
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/isvalid/
 ---
 ## SpatialReferenceSystem.IsValid property
 
-То же, что и[`Validate`](../validate/) , но не возвращать сообщение об ошибке.
+То же, что [`Validate`](../validate/), но не возвращает сообщение об ошибке.
 
 ```csharp
 public bool IsValid { get; }
@@ -16,12 +16,12 @@ public bool IsValid { get; }
 
 ### Возвращаемое значение
 
-`true` если SRS действителен,`false` в противном случае.
+`true`, если SRS действительна, `false` в противном случае.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

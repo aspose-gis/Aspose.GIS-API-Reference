@@ -1,14 +1,14 @@
 ---
-title: Unit.Apply
-second_title: Справочник по Aspose.GIS for .NET API
-description: Unit метод. Преобразует аргумент в единицу измерения описанную данным экземпляром.
+title: "Unit.Apply"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Unit. Преобразует аргумент в единицу, описанную этим экземпляром"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/unit/apply/
 ---
 ## Unit.Apply method
 
-Преобразует аргумент в единицу измерения, описанную данным экземпляром.
+Преобразует аргумент в единицу, описанную этим экземпляром.
 
 ```csharp
 public double Apply(double value)
@@ -16,16 +16,16 @@ public double Apply(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | Double | Значение для преобразования. Должен быть указан в радианах или метрах. |
+| значение | Double | Значение для преобразования. Должно быть в радианах или метрах. |
 
 ### Возвращаемое значение
 
-Значение, переведенное в эту единицу.
+Значение, преобразованное в эту единицу.
 
-### Смотрите также
+### См. также
 
 * class [Unit](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../unit/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../unit/)
+* assembly [Aspose.GIS](../../../)
 
 

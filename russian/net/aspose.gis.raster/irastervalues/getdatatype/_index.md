@@ -1,7 +1,7 @@
 ---
-title: IRasterValues.GetDataType
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterValues метод. Получает тип значений.
+title: "IRasterValues.GetDataType"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IRasterValues. Получает тип значений"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.raster/irastervalues/getdatatype/
@@ -16,17 +16,17 @@ public BandTypes GetDataType(int bandIndex = 0)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| bandIndex | Int32 | Индекс группы. Нумерация начинается с 0. |
+| bandIndex | Int32 | Индекс полосы. Нумерация начинается с 0. |
 
 ### Возвращаемое значение
 
 Тип значений.
 
-### Смотрите также
+### См. также
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterValues](../)
-* пространство имен [Aspose.Gis.Raster](../../irastervalues/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Map.Padding
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map свойство. Указывает заполнение для добавления к экстенту.
+title: "Map.Padding"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Map. Указывает отступ, добавляемый к области."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.rendering/map/padding/
 ---
 ## Map.Padding property
 
-Указывает заполнение для добавления к экстенту.
+Указывает отступ, добавляемый к области.
 
 ```csharp
 public Measurement Padding { get; set; }
@@ -20,11 +20,11 @@ public Measurement Padding { get; set; }
 | --- | --- |
 | ArgumentOutOfRangeException | Значение отрицательное. |
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

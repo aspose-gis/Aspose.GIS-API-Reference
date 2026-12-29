@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereSmaller
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Выбирает объекты со значением атрибута меньше предоставленного значения.
+title: "FeaturesSequence.WhereSmaller"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Выбирает объекты, у которых значение атрибута меньше предоставленного значения"
 type: docs
-weight: 150
+weight: 160
 url: /ru/net/aspose.gis/featuressequence/wheresmaller/
 ---
 ## FeaturesSequence.WhereSmaller&lt;T&gt; method
 
-Выбирает объекты со значением атрибута меньше предоставленного значения.
+Выбирает объекты, у которых значение атрибута меньше указанного значения.
 
 ```csharp
 public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
@@ -18,22 +18,22 @@ public virtual FeaturesSequence WhereSmaller<T>(string attributeName, T value)
 | --- | --- |
 | T | Тип значения для сравнения. |
 | attributeName | Атрибут для фильтрации. |
-| value | Значение для сравнения. |
+| значение | Значение для сравнения. |
 
 ### Возвращаемое значение
 
-Объекты со значением атрибута меньше предоставленного значения.
+Объекты, у которых значение атрибута меньше предоставленного значения.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | В этой последовательности признаков нет атрибута с таким именем. |
+| ArgumentException | Атрибут с таким именем не существует в этой последовательности объектов. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

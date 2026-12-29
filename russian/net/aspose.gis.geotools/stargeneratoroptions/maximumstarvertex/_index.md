@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.MaximumStarVertex
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions свойство. Максимальная внешняя вершина сгенерированной стороны.
+title: "StarGeneratorOptions.MaximumStarVertex"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство StarGeneratorOptions. Максимальная внешняя вершина сгенерированной стороны"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/
 public int MaximumStarVertex { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

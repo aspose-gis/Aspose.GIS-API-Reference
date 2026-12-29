@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.VerticalOffset
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleMarker свойство. Задает смещение по вертикали от местоположения точки до точки привязки формы.
+title: "SimpleMarker.VerticalOffset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleMarker. Указывает вертикальное смещение от местоположения точки до точки привязки фигуры."
 type: docs
 weight: 160
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/verticaloffset/
 ---
 ## SimpleMarker.VerticalOffset property
 
-Задает смещение по вертикали от местоположения точки до точки привязки формы.
+Указывает вертикальное смещение от расположения точки до точки привязки формы.
 
 ```csharp
 public Measurement VerticalOffset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

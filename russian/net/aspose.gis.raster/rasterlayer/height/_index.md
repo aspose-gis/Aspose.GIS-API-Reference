@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.Height
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает высоту растра в пикселях. Также это известно как количество строк.
+title: "RasterLayer.Height"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает высоту растра в пикселях. Также известна как количество строк"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.raster/rasterlayer/height/
 ---
 ## RasterLayer.Height property
 
-Получает высоту растра в пикселях. Также это известно как количество строк.
+Получает высоту растра в пикселях. Также известна как количество строк.
 
 ```csharp
 public abstract int Height { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

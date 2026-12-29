@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve метод. Получает редактируемую копию этой геометрии.
+title: "CompoundCurve.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundCurve. Возвращает редактируемую копию этой геометрии."
 type: docs
 weight: 190
 url: /ru/net/aspose.gis.geometries/compoundcurve/toeditable/
@@ -18,10 +18,10 @@ public CompoundCurve ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

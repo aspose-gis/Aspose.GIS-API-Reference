@@ -1,30 +1,30 @@
 ---
-title: Enum LineJoin
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.LineJoin перечисление. Определяет способ отображения линий на пересечениях сегментов линий.
+title: "Перечисление LineJoin"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.LineJoin. Определяет, как линии рендерятся на пересечениях сегментов линии"
 type: docs
-weight: 1710
+weight: 4160
 url: /ru/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-Определяет способ отображения линий на пересечениях сегментов линий.
+Определяет, как линии отображаются на пересечениях отрезков.
 
 ```csharp
 public enum LineJoin
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
 | Miter | `0` | Острый угол. |
-| Round | `1` | Закругленный угол. |
+| Round | `1` | Скруглённый угол. |
 | Bevel | `2` | Диагональный угол. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: RasterStatistics.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterStatistics метод. Возвращает строку которая представляет текущий объект.
+title: "RasterStatistics.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterStatistics. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.raster/rasterstatistics/tostring/
 ---
 ## RasterStatistics.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [RasterStatistics](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterstatistics/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterstatistics/)
+* assembly [Aspose.GIS](../../../)
 
 

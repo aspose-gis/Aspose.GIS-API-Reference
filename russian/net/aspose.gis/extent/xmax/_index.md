@@ -1,7 +1,7 @@
 ---
-title: Extent.XMax
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent свойство. Максимальное значение координаты X.
+title: "Extent.XMax"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Extent. Максимальное значение координаты X"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/extent/xmax/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis/extent/xmax/
 public double XMax { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

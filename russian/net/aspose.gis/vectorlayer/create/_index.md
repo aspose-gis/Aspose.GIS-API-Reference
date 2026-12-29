@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Create
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Создает слой и открывает его для добавления новых объектов.
+title: "VectorLayer.Create"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Создаёт слой и открывает его для добавления новых объектов."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/vectorlayer/create/
 ---
 ## Create(string, FileDriver) {#create_4}
 
-Создает слой и открывает его для добавления новых объектов.
+Создаёт слой и открывает его для добавления новых объектов.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver)
@@ -16,8 +16,8 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
+| путь | String | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
 
 ### Возвращаемое значение
 
@@ -27,23 +27,23 @@ public static VectorLayer Create(string path, FileDriver driver)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка записи функции в файл. |
+| ArgumentNullException | Путь равен `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка записи объекта в файл. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions) {#create_5}
 
-Создает слой и открывает его для добавления новых объектов.
+Создаёт слой и открывает его для добавления новых объектов.
 
 ```csharp
 public static VectorLayer Create(string path, FileDriver driver, DriverOptions options)
@@ -51,9 +51,9 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | String | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
@@ -63,24 +63,24 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка записи функции в файл. |
+| ArgumentNullException | Путь равен `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка записи объекта в файл. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-Создает слой и открывает его для добавления новых объектов.
+Создаёт слой и открывает его для добавления новых объектов.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver)
@@ -88,8 +88,8 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
+| путь | AbstractPath | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
 
 ### Возвращаемое значение
 
@@ -99,24 +99,24 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка записи функции в файл. |
+| ArgumentNullException | Путь равен `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка записи объекта в файл. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-Создает слой и открывает его для добавления новых объектов.
+Создаёт слой и открывает его для добавления новых объектов.
 
 ```csharp
 public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -124,9 +124,9 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
+| путь | AbstractPath | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
 
 ### Возвращаемое значение
 
@@ -136,19 +136,19 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка записи функции в файл. |
+| ArgumentNullException | Путь равен `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка записи объекта в файл. |
 | IOException | Произошла ошибка ввода/вывода. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -163,30 +163,30 @@ public static VectorLayer Create(string path, FileDriver driver,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | String | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../).
+Экземпляр [`VectorLayer`](../).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Пространственная система отсчета не поддерживается драйвером. Использование[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) чтобы проверить, поддерживается ли система пространственной привязки. |
+| NotSupportedException | Система пространственных ссылок не поддерживается драйвером. Используйте [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), чтобы проверить, поддерживается ли система пространственных ссылок. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -201,31 +201,31 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | AbstractPath | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../).
+Экземпляр [`VectorLayer`](../).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Путь равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Пространственная система отсчета не поддерживается драйвером. Использование[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) чтобы проверить, поддерживается ли система пространственной привязки. |
+| NotSupportedException | Система пространственных ссылок не поддерживается драйвером. Используйте [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), чтобы проверить, поддерживается ли система пространственных ссылок. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -240,33 +240,33 @@ public static VectorLayer Create(string path, FileDriver driver, DriverOptions o
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | String | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../).
+Экземпляр [`VectorLayer`](../).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Путь равен `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Пространственная система отсчета не поддерживается драйвером. Использование[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) чтобы проверить, поддерживается ли система пространственной привязки. |
+| NotSupportedException | Система пространственных ссылок не поддерживается драйвером. Используйте [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), чтобы проверить, поддерживается ли система пространственных ссылок. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -281,33 +281,33 @@ public static VectorLayer Create(AbstractPath path, FileDriver driver, DriverOpt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | AbstractPath | Путь к файлу. |
-| driver | FileDriver | Драйвер для использования. |
-| options | DriverOptions | Параметры, зависящие от драйвера. |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| путь | AbstractPath | Путь к файлу. |
+| драйвер | FileDriver | Драйвер для использования. |
+| параметры | DriverOptions | Параметры, специфичные для драйвера. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Экземпляр[`VectorLayer`](../).
+Экземпляр [`VectorLayer`](../).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Путь`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Путь равен `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Пространственная система отсчета не поддерживается драйвером. Использование[`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/) чтобы проверить, поддерживается ли система пространственной привязки. |
+| NotSupportedException | Система пространственных ссылок не поддерживается драйвером. Используйте [`SupportsSpatialReferenceSystem`](../../filedriver/supportsspatialreferencesystem/), чтобы проверить, поддерживается ли система пространственных ссылок. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

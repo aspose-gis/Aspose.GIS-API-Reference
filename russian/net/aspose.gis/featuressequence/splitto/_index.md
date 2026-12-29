@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SplitTo
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Разделить объекты по типу геометрии.
+title: "FeaturesSequence.SplitTo"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Разделить объекты по типу геометрии"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis/featuressequence/splitto/
@@ -22,13 +22,13 @@ public VectorLayer[] SplitTo()
 
 | исключение | условие |
 | --- | --- |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 
-### Смотрите также
+### См. также
 
 * class [VectorLayer](../../vectorlayer/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

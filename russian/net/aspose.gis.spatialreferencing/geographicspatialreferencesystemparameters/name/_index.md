@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Name
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystemParameters свойство. Название географической СГД. По умолчанию Безымянный.
+title: "GeographicSpatialReferenceSystemParameters.Name"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeographicSpatialReferenceSystemParameters. Имя географической СРС. По умолчанию — Unnamed"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/
 ---
 ## GeographicSpatialReferenceSystemParameters.Name property
 
-Название географической СГД. По умолчанию "Безымянный".
+Имя географической СРС. По умолчанию — "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

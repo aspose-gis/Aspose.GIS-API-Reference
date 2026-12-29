@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.Width
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterCellSize свойство. Получает ширину ячейки или пикселя всегда положительную.
+title: "IRasterCellSize.Width"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IRasterCellSize. Возвращает ширину ячейки или пикселя, всегда положительную"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.raster/irastercellsize/width/
 ---
 ## IRasterCellSize.Width property
 
-Получает ширину ячейки или пикселя, всегда положительную.
+Возвращает ширину ячейки или пикселя, всегда положительное значение.
 
 ```csharp
 public double Width { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IRasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../irastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

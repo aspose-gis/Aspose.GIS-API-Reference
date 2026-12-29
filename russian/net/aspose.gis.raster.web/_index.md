@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Raster.Web
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.Webпространство имен предоставляет классы для работы с вебдеформацией.
+title: "Aspose.Gis.Raster.Web"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.Raster.Web предоставляет классы для работы с веб‑искажением."
 type: docs
-weight: 260
+weight: 640
 url: /ru/net/aspose.gis.raster.web/
 ---
-`Aspose.Gis.Raster.Web`пространство имен предоставляет классы для работы с веб-деформацией.
+`Aspose.Gis.Raster.Web` пространство имен предоставляет классы для работы с веб‑искажением.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [WebTile](./webtile/) | Абстрактная веб-модель плитки. |
-| [WebTiles](./webtiles/) | Предоставляет доступ к веб-плиткам. |
+| [WebTile](./webtile/) | Абстрактная модель веб‑тайлов. |
+| [WebTiles](./webtiles/) | Обеспечивает доступ к веб‑тайлам. |
 
 

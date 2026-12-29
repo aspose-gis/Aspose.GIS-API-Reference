@@ -1,24 +1,24 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlBalloonStyle свойство. Определяет отображается ли всплывающая подсказка или скрывается. Значение по умолчаниюShow
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlBalloonStyle. Управляет тем, отображается баллон или скрыт. Значение по умолчанию — Show"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-Определяет, отображается ли всплывающая подсказка или скрывается. Значение по умолчаниюShow
+Управляет тем, отображается ли баллон или скрыт. Значение по умолчанию — Show
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

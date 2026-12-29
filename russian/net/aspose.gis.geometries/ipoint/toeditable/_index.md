@@ -1,7 +1,7 @@
 ---
-title: IPoint.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: IPoint метод. Получает редактируемую копию этой геометрии.
+title: "IPoint.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IPoint. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/ipoint/toeditable/
@@ -18,11 +18,11 @@ public Point ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [Point](../../point/)
 * interface [IPoint](../)
-* пространство имен [Aspose.Gis.Geometries](../../ipoint/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

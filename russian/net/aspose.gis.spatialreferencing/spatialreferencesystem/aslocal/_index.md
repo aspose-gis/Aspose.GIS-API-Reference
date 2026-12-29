@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsLocal
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Возвращает этот SRS преобразованный вLocalSpatialReferenceSystem . ИспользоватьType чтобы узнать возможно ли преобразование.
+title: "SpatialReferenceSystem.AsLocal"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. Возвращает эту SRS, преобразованную в LocalSpatialReferenceSystem. Используйте Type, чтобы узнать, возможна ли конверсия"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/
 ---
 ## SpatialReferenceSystem.AsLocal property
 
-Возвращает этот SRS, преобразованный в[`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . Использовать[`Type`](../type/) чтобы узнать, возможно ли преобразование.
+Возвращает эту SRS, преобразованную в [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/). Используйте [`Type`](../type/), чтобы узнать, возможна ли конверсия.
 
 ```csharp
 public virtual LocalSpatialReferenceSystem AsLocal { get; }
@@ -18,13 +18,13 @@ public virtual LocalSpatialReferenceSystem AsLocal { get; }
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | Преобразование невозможно. |
+| InvalidOperationException | Конверсия невозможна. |
 
-### Смотрите также
+### См. также
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

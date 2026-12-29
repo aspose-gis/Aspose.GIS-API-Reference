@@ -1,14 +1,14 @@
 ---
-title: CompoundSpatialReferenceSystem.GetAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem метод. ПолучитьAxis который описывает размерность.
+title: "CompoundSpatialReferenceSystem.GetAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "CompoundSpatialReferenceSystem метод. Получить ось, описывающую измерение"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/getaxis/
 ---
 ## CompoundSpatialReferenceSystem.GetAxis method
 
-Получить[`Axis`](../../axis/) который описывает размерность.
+Получить [`Axis`](../../axis/) который описывает измерение.
 
 ```csharp
 public override Axis GetAxis(int dimension)
@@ -16,23 +16,23 @@ public override Axis GetAxis(int dimension)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| dimension | Int32 | Количество измерений. |
+| измерение | Int32 | Количество измерений. |
 
 ### Возвращаемое значение
 
-Ось, описывающая измерение.
+Axis, описывающая измерение.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* меньше 0 или больше или равно[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension* меньше 0 или больше либо равно [`DimensionsCount`](../dimensionscount/) |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

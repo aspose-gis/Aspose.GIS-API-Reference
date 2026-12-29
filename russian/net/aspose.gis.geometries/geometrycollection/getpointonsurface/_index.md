@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.GetPointOnSurface
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection метод. Находит точку которая гарантированно находится на одной из поверхностей в этой коллекции.
+title: "GeometryCollection.GetPointOnSurface"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryCollection. Находит точку, гарантированно находящуюся на одной из поверхностей в этой коллекции"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/geometrycollection/getpointonsurface/
 ---
 ## GeometryCollection.GetPointOnSurface method
 
-Находит точку, которая гарантированно находится на одной из поверхностей в этой коллекции.
+Находит точку, гарантированно лежащую на одной из поверхностей этой коллекции.
 
 ```csharp
 public IPoint GetPointOnSurface()
@@ -18,11 +18,11 @@ public IPoint GetPointOnSurface()
 
 Точка на одной из поверхностей. Пустая точка, если эта коллекция не содержит поверхностей или все поверхности пусты.
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

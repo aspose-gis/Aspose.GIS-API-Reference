@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Y
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterRect свойство. Получает начальную строку координата Y.
+title: "RasterRect.Y"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterRect. Возвращает координату y начальной строки"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.raster/rasterrect/y/
 ---
 ## RasterRect.Y property
 
-Получает начальную строку (координата Y).
+Получает начальную строку (координата y).
 
 ```csharp
 public int Y { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterRect](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterrect/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

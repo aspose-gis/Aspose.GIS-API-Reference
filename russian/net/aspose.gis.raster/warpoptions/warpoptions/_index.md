@@ -1,7 +1,7 @@
 ---
-title: WarpOptions.WarpOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: WarpOptions строитель. Конструктор по умолчанию.
+title: "WarpOptions.WarpOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор WarpOptions. Конструктор по умолчанию."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.raster/warpoptions/warpoptions/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.raster/warpoptions/warpoptions/
 public WarpOptions()
 ```
 
-### Смотрите также
+### См. также
 
 * class [WarpOptions](../)
-* пространство имен [Aspose.Gis.Raster](../../warpoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.ZOrigin
-second_title: Справочник по Aspose.GIS for .NET API
-description: FileGdbCoordinatePrecisionGrid свойство. Получает или задает начало координаты Z. Если установленоnull используется значение по умолчанию.
+title: "FileGdbCoordinatePrecisionGrid.ZOrigin"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "FileGdbCoordinatePrecisionGrid свойство. Получает или задает начало координаты Z. Если установить null, используется значение по умолчанию"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/zorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.ZOrigin property
 
-Получает или задает начало координаты Z. Если установлено`null` используется значение по умолчанию.
+Получает или задает начало координаты Z. Если установить `null`, используется значение по умолчанию.
 
 ```csharp
 public double? ZOrigin { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Значение по умолчанию -1e5.
+Значение по умолчанию: -1e5.
 
-### Смотрите также
+### См. также
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* пространство имен [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

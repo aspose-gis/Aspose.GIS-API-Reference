@@ -1,30 +1,30 @@
 ---
-title: CircularString.CircularString
-second_title: Справочник по Aspose.GIS for .NET API
-description: CircularString строитель. Инициализирует новый экземплярCircularString класс.
+title: "CircularString.CircularString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор CircularString. Инициализирует новый экземпляр класса CircularString"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/circularstring/circularstring/
 ---
 ## CircularString() {#constructor}
 
-Инициализирует новый экземпляр[`CircularString`](../) класс.
+Инициализирует новый экземпляр класса [`CircularString`](../).
 
 ```csharp
 public CircularString()
 ```
 
-### Смотрите также
+### См. также
 
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-Инициализирует новый экземпляр[`CircularString`](../) класс.
+Инициализирует новый экземпляр класса [`CircularString`](../).
 
 ```csharp
 public CircularString(IEnumerable<IPoint> collection)
@@ -32,27 +32,27 @@ public CircularString(IEnumerable<IPoint> collection)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| collection | IEnumerable`1 | Сбор очков. |
+| коллекция | IEnumerable`1 | Коллекция точек. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| InvalidOperationException | Любая точка пуста (ее[`IsEmpty`](../../igeometry/isempty/) является`true`). |
+| ArgumentNullException | Аргумент равен `null`. |
+| InvalidOperationException | Любая точка пуста (ее [`IsEmpty`](../../igeometry/isempty/) равно `true`). |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CircularString(ICircularString) {#constructor_1}
 
-Инициализирует новый экземпляр[`CircularString`](../) класс.
+Инициализирует новый экземпляр класса [`CircularString`](../).
 
 ```csharp
 public CircularString(ICircularString other)
@@ -60,19 +60,19 @@ public CircularString(ICircularString other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | ICircularString | Другая строка, из которой копируются данные. |
+| другой | ICircularString | Другая строка, из которой копируются данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * interface [ICircularString](../../icircularstring/)
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

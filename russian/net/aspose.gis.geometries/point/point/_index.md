@@ -1,30 +1,30 @@
 ---
-title: Point.Point
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point строитель. Инициализирует новый экземплярPoint класс.
+title: "Point.Point"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор Point. Инициализирует новый экземпляр класса Point"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/point/point/
 ---
 ## Point() {#constructor}
 
-Инициализирует новый экземпляр[`Point`](../) класс.
+Инициализирует новый экземпляр класса [`Point`](../).
 
 ```csharp
 public Point()
 ```
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double) {#constructor_2}
 
-Инициализирует новый экземпляр[`Point`](../) класс.
+Инициализирует новый экземпляр класса [`Point`](../).
 
 ```csharp
 public Point(double x, double y)
@@ -35,17 +35,17 @@ public Point(double x, double y)
 | x | Double | Значение координаты X. |
 | y | Double | Значение координаты Y. |
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double) {#constructor_3}
 
-Инициализирует новый экземпляр[`Point`](../) класс.
+Инициализирует новый экземпляр класса [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z)
@@ -57,17 +57,17 @@ public Point(double x, double y, double z)
 | y | Double | Значение координаты Y. |
 | z | Double | Значение координаты Z. |
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(double, double, double, double) {#constructor_4}
 
-Инициализирует новый экземпляр[`Point`](../) класс.
+Инициализирует новый экземпляр класса [`Point`](../).
 
 ```csharp
 public Point(double x, double y, double z, double m)
@@ -78,19 +78,19 @@ public Point(double x, double y, double z, double m)
 | x | Double | Значение координаты X. |
 | y | Double | Значение координаты Y. |
 | z | Double | Значение координаты Z. |
-| m | Double | Значение координаты М. |
+| m | Double | Значение координаты M. |
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Point(IPoint) {#constructor_1}
 
-Инициализирует новый экземпляр[`Point`](../) класс.
+Инициализирует новый экземпляр класса [`Point`](../).
 
 ```csharp
 public Point(IPoint other)
@@ -98,19 +98,19 @@ public Point(IPoint other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IPoint | Другой[`IPoint`](../../ipoint/) для копирования данных. |
+| other | IPoint | Другой [`IPoint`](../../ipoint/) для копирования данных. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

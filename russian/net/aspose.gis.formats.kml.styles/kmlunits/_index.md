@@ -1,9 +1,9 @@
 ---
-title: Enum KmlUnits
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlUnits перечисление. Указывает единицы измерения системы координат изображения.
+title: "Перечисление KmlUnits"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Formats.Kml.Styles.KmlUnits. Указывает единицы системы координат изображения"
 type: docs
-weight: 570
+weight: 2210
 url: /ru/net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 ## KmlUnits enumeration
@@ -14,17 +14,17 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmlunits/
 public enum KmlUnits
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
 | Pixels | `0` | Указывает значение x в пикселях. |
-| Fraction | `1` | Указывает, что значение x является частью значка. |
+| Fraction | `1` | Указывает, что значение x является долей значка. |
 | InsetPixels | `2` | Указывает отступ от правого края значка. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

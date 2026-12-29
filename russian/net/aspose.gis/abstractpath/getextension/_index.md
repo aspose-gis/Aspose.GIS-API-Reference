@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetExtension
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. Возвращает расширение этогоAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Возвращает расширение этого AbstractPath."
 type: docs
 weight: 70
 url: /ru/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-Возвращает расширение этого[`AbstractPath`](../) .
+Возвращает расширение этого [`AbstractPath`](../).
 
 ```csharp
 public string GetExtension()
@@ -16,16 +16,16 @@ public string GetExtension()
 
 ### Возвращаемое значение
 
-Расширение этого[`AbstractPath`](../) (включая точку ".") или пустая строка, если[`AbstractPath`](../) не имеет расширения.
+Расширение этого [`AbstractPath`](../) (включая точку \".\") или пустая строка, если у [`AbstractPath`](../) нет расширения.
 
-### Примеры
+## Примеры
 
-Для`АннотацияПуть` с[`Location`](../location/) равно`"/каталог/файл.txt"` this свойство возвращает`".текст"` .
+Для `AbstractPath` с [`Location`](../location/) равным `"/directory/file.txt"` это свойство возвращает `".txt"`.
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

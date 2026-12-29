@@ -1,7 +1,7 @@
 ---
-title: Extent.Equals
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Указывает равен ли текущий объект другому объекту того же типа.
+title: "Extent.Equals"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Указывает, является ли текущий объект равным другому объекту того же типа"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis/extent/equals/
@@ -16,17 +16,17 @@ public bool Equals(Extent other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | Extent | Объект для сравнения с этим объектом. |
+| другой | Область | Объект для сравнения с этим объектом. |
 
 ### Возвращаемое значение
 
-`true` если текущий объект равен*other* параметр; в противном случае,`false`.
+`true`, если текущий объект равен параметру *other*; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public override bool Equals(object obj)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | Object | Объект для сравнения с текущим объектом. |
+| obj | Object | Объект, с которым сравнивается текущий объект. |
 
 ### Возвращаемое значение
 
-`true` если указанный объект равен текущему объекту; в противном случае,`false`.
+`true`, если указанный объект равен текущему объекту; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SimpleFill.FillColor
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill свойство. Задает цвет и прозрачность заливки.
+title: "SimpleFill.FillColor"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleFill. Указывает цвет и прозрачность для заполнения"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/fillcolor/
 ---
 ## SimpleFill.FillColor property
 
-Задает цвет и прозрачность заливки.
+Указывает цвет и прозрачность заливки.
 
 ```csharp
 public Color FillColor { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

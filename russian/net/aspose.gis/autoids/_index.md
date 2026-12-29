@@ -1,7 +1,7 @@
 ---
-title: Enum AutoIds
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.AutoIds перечисление. Автоматически генерировать идентификаторы.
+title: "Перечисление AutoIds"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.AutoIds. Автогенерация идентификаторов"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/autoids/
@@ -14,17 +14,17 @@ url: /ru/net/aspose.gis/autoids/
 public enum AutoIds
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
 | None | `0` | Скрыть автоматические идентификаторы. |
-| Number | `1` | Увеличение числовых идентификаторов. |
-| Guid | `2` | Создание идентификаторов GUID. |
+| Number | `1` | Увеличивать числовые идентификаторы. |
+| Guid | `2` | Генерировать Guid‑идентификаторы. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

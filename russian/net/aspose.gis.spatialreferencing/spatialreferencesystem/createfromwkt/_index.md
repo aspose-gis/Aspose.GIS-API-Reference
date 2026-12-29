@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateFromWkt
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создает новыйSpatialReferenceSystem на основе строки WKT общеизвестный текст.
+title: "SpatialReferenceSystem.CreateFromWkt"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создаёт новый SpatialReferenceSystem на основе строки WKT WellKnown Text."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromwkt/
 ---
 ## SpatialReferenceSystem.CreateFromWkt method
 
-Создает новый`SpatialReferenceSystem` на основе строки WKT (общеизвестный текст).
+Создает новый `SpatialReferenceSystem` на основе строки WKT (Well-Known Text).
 
 ```csharp
 public static SpatialReferenceSystem CreateFromWkt(string wkt)
@@ -16,25 +16,25 @@ public static SpatialReferenceSystem CreateFromWkt(string wkt)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| wkt | String | Строка ВКТ. |
+| wkt | String | Строка WKT. |
 
 ### Возвращаемое значение
 
-Новый`SpatialReferenceSystem` .
+Новый `SpatialReferenceSystem`.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null` . |
+| ArgumentNullException | Аргумент равен `null`. |
 | FormatException | Иерархия значений wkt, их порядок или типы неверны. |
-| NotSupportedException | Корневой элемент WKT не поддерживается (например, FITTED_CS). |
+| NotSupportedException | Корневой элемент WKT не поддерживается (например, это FITTED_CS). |
 
-### Смотрите также
+### См. также
 
 * method [TryCreateFromWkt](../trycreatefromwkt/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

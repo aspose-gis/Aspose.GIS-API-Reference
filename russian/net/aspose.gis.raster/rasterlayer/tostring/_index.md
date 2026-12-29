@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer метод. Возвращает строку которая представляет текущий объект.
+title: "RasterLayer.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RasterLayer. Возвращает строку, представляющую текущий объект"
 type: docs
 weight: 200
 url: /ru/net/aspose.gis.raster/rasterlayer/tostring/
 ---
 ## RasterLayer.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

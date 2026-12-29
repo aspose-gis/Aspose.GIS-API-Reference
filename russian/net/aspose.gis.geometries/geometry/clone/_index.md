@@ -1,14 +1,14 @@
 ---
-title: Geometry.Clone
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Клонирует этот экземпляр.
+title: "Geometry.Clone"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Клонирует этот экземпляр"
 type: docs
 weight: 140
 url: /ru/net/aspose.gis.geometries/geometry/clone/
 ---
 ## Geometry.Clone method
 
-Клонирует этот экземпляр.
+Создаёт клон этого экземпляра.
 
 ```csharp
 public abstract Geometry Clone()
@@ -16,12 +16,12 @@ public abstract Geometry Clone()
 
 ### Возвращаемое значение
 
-Клон этого экземпляра
+Клон этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

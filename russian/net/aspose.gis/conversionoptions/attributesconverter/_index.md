@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Справочник по Aspose.GIS for .NET API
-description: ConversionOptions свойство. Пользовательский преобразователь атрибутов. Это позволяет нам переименовывать или исключать атрибуты назначения. Если нетnull он вызывается для каждого атрибута исходного слоя и как ожидается изменит его при необходимости.
+title: "ConversionOptions.AttributesConverter"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство ConversionOptions. Пользовательский конвертер атрибутов. Позволяет переименовывать или исключать атрибуты назначения. Если не null, вызывается для каждого атрибута исходного слоя и при необходимости изменяет его."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-Пользовательский преобразователь атрибутов. Это позволяет нам переименовывать или исключать атрибуты назначения. Если нет`null` он вызывается для каждого атрибута исходного слоя и, как ожидается, изменит его при необходимости.
+Пользовательский конвертер атрибутов. Он позволяет переименовывать или исключать атрибуты назначения. Если не `null`, вызывается для каждого атрибута исходного слоя и, при необходимости, должен изменить его.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Также можно изменить тип данных атрибута.
+Тип данных атрибута также может быть изменён.
 
-### Смотрите также
+### См. также
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* пространство имен [Aspose.Gis](../../conversionoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

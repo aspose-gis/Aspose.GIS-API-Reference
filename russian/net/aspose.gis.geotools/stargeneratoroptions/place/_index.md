@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.Place
-second_title: Справочник по Aspose.GIS for .NET API
-description: StarGeneratorOptions свойство. Режим размещения в сгенерированных ячейках.
+title: "StarGeneratorOptions.Place"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство StarGeneratorOptions. Режим размещения в сгенерированных ячейках"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geotools/stargeneratoroptions/place/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.geotools/stargeneratoroptions/place/
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [StarGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

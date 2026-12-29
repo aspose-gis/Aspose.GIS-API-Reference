@@ -1,7 +1,7 @@
 ---
-title: Measurement.Unit
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement свойство. Единица измерения.
+title: "Measurement.Unit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Measurement. Единица измерения"
 type: docs
 weight: 90
 url: /ru/net/aspose.gis.rendering/measurement/unit/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.rendering/measurement/unit/
 public Unit Unit { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [Unit](../../unit/)
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

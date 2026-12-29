@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GeoJson
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.GeoJson namespace предоставляет классы для работы с форматом GeoJSON.
+title: "Aspose.Gis.Formats.GeoJson"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.Formats.GeoJson предоставляет классы для работы с форматом GeoJSON"
 type: docs
-weight: 70
+weight: 270
 url: /ru/net/aspose.gis.formats.geojson/
 ---
-`Aspose.Gis.Formats.GeoJson` namespace предоставляет классы для работы с форматом GeoJSON.
+`Aspose.Gis.Formats.GeoJson` пространство имён предоставляет классы для работы с форматом GeoJSON.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [GeoJsonDriver](./geojsondriver/) | Драйвер для формата GeoJSON. |
-| [GeoJsonOptions](./geojsonoptions/) | Параметры драйвера для формата GeoJSON. |
+| [GeoJsonOptions](./geojsonoptions/) | Опции драйвера для формата GeoJSON. |
 
 

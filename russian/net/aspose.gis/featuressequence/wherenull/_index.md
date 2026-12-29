@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNull
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Выбирает объекты с атрибутом равным нулю.
+title: "FeaturesSequence.WhereNull"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Выбирает объекты с атрибутом, равным null"
 type: docs
-weight: 130
+weight: 140
 url: /ru/net/aspose.gis/featuressequence/wherenull/
 ---
 ## FeaturesSequence.WhereNull method
 
-Выбирает объекты с атрибутом, равным нулю.
+Выбирает объекты, у которых атрибут равен null.
 
 ```csharp
 public virtual FeaturesSequence WhereNull(string attributeName)
@@ -20,18 +20,18 @@ public virtual FeaturesSequence WhereNull(string attributeName)
 
 ### Возвращаемое значение
 
-Объекты со значением атрибута, равным нулю.
+Объекты, у которых значение атрибута равно null.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | В этой последовательности признаков нет атрибута с таким именем. |
+| ArgumentException | Атрибут с таким именем не существует в этой последовательности объектов. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

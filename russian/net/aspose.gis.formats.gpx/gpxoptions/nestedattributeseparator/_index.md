@@ -1,23 +1,23 @@
 ---
-title: GpxOptions.NestedAttributeSeparator
-second_title: Справочник по Aspose.GIS for .NET API
-description: GpxOptions свойство. Строка для разделения имени вложенного атрибута и его индексов. По умолчанию используется двойное подчеркивание __.
+title: "GpxOptions.NestedAttributeSeparator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GpxOptions. Строка, используемая для разделения имени вложенного атрибута и его индексов. По умолчанию двойное подчеркивание __"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.formats.gpx/gpxoptions/nestedattributeseparator/
 ---
 ## GpxOptions.NestedAttributeSeparator property
 
-Строка для разделения имени вложенного атрибута и его индексов. По умолчанию используется двойное подчеркивание "__".
+Строка для разделения вложенного имени атрибута и его индексов. По умолчанию двойное подчеркивание "__".
 
 ```csharp
 public string NestedAttributeSeparator { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GpxOptions](../)
-* пространство имен [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

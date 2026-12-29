@@ -1,24 +1,24 @@
 ---
-title: CompoundSpatialReferenceSystem.Tail
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundSpatialReferenceSystem свойство. Второй базовый SRS.
+title: "CompoundSpatialReferenceSystem.Tail"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundSpatialReferenceSystem. Второй базовый SRS."
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/tail/
 ---
 ## CompoundSpatialReferenceSystem.Tail property
 
-Второй базовый SRS.
+Вторая базовая СК.
 
 ```csharp
 public SpatialReferenceSystem Tail { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.Seed
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineGeneratorOptions свойство. Число используемое для вычисления начального значения для последовательности псевдослучайных чисел.
+title: "LineGeneratorOptions.Seed"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineGeneratorOptions. Число, используемое для вычисления значения семени для последовательности псевдослучайных чисел"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/seed/
 ---
 ## LineGeneratorOptions.Seed property
 
-Число, используемое для вычисления начального значения для последовательности псевдослучайных чисел.
+Число, используемое для вычисления значения seed для последовательности псевдослучайных чисел.
 
 ```csharp
 public int Seed { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [LineGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

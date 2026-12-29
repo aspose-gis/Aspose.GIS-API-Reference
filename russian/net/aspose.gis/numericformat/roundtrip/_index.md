@@ -1,27 +1,27 @@
 ---
-title: NumericFormat.RoundTrip
-second_title: Справочник по Aspose.GIS for .NET API
-description: NumericFormat свойство. Преобразует и пытается гарантировать что числовое значение преобразованное в строку анализируется обратно в то же числовое значение.
+title: "NumericFormat.RoundTrip"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство NumericFormat. Преобразует и пытается гарантировать, что числовое значение, преобразованное в строку, будет обратно разобрано в то же числовое значение."
 type: docs
 weight: 10
 url: /ru/net/aspose.gis/numericformat/roundtrip/
 ---
 ## NumericFormat.RoundTrip property
 
-Преобразует и пытается гарантировать, что числовое значение, преобразованное в строку, анализируется обратно в то же числовое значение.
+Преобразует и пытается гарантировать, что числовое значение, преобразованное в строку, будет обратно разобрано в то же числовое значение.
 
 ```csharp
 public static NumericFormat RoundTrip { get; }
 ```
 
-### Примечания
+## Примечания
 
-Внутренний код генерирует числовые строки для WKT с помощью: координаты.ToString("R", CultureInfo.InvariantCulture) решения.
+Внутренний код генерирует строковые представления чисел для WKT с помощью: coordinate.ToString("R", CultureInfo.InvariantCulture) decision.
 
-### Смотрите также
+### См. также
 
 * class [NumericFormat](../)
-* пространство имен [Aspose.Gis](../../numericformat/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../numericformat/)
+* assembly [Aspose.GIS](../../../)
 
 

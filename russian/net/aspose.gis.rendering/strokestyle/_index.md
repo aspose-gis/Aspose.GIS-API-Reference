@@ -1,34 +1,34 @@
 ---
-title: Enum StrokeStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.StrokeStyle перечисление. Определяет стиль обводки.
+title: "Перечисление StrokeStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Rendering.StrokeStyle. Указывает стиль линии."
 type: docs
-weight: 1800
+weight: 4250
 url: /ru/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
 
-Определяет стиль обводки.
+Указывает стиль штриха.
 
 ```csharp
 public enum StrokeStyle
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| Solid | `0` | Определяет прямую линию. |
+| Solid | `0` | Указывает простую линию. |
 | None | `1` | Указывает, что линия не должна быть нарисована. |
-| Dash | `2` | Задает пунктирную линию. |
-| Dot | `3` | Указывает пунктирную линию. |
-| DashDot | `4` | Задает чередующиеся точки и тире. |
-| DashDotDot | `5` | Определяет штрихпунктирную линию. |
-| Custom | `6` | Пользовательская штриховая линия. |
+| Dash | `2` | Указывает пунктирную линию. |
+| Dot | `3` | Указывает точечную линию. |
+| DashDot | `4` | Указывает чередующиеся точки и тире. |
+| DashDotDot | `5` | Указывает линию тире-точка-точка. |
+| Custom | `6` | Линия с пользовательским шаблоном пунктиров. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

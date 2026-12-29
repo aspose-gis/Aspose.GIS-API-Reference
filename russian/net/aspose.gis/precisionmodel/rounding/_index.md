@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.Rounding
-second_title: Справочник по Aspose.GIS for .NET API
-description: PrecisionModel метод. Возвращает модель точности округления. В соответствии с моделью точности округления имеет значение только ограниченное число цифр.
+title: "PrecisionModel.Rounding"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод PrecisionModel. Возвращает модель точности округления. Согласно модели точности округления только ограниченное количество цифр является значимым"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis/precisionmodel/rounding/
 ---
 ## PrecisionModel.Rounding method
 
-Возвращает модель точности округления. В соответствии с моделью точности округления имеет значение только ограниченное число цифр.
+Возвращает модель точности с округлением. Согласно модели точности с округлением только ограниченное количество цифр является значимым.
 
 ```csharp
 public static PrecisionModel Rounding(int significantDigits)
@@ -16,7 +16,7 @@ public static PrecisionModel Rounding(int significantDigits)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| significantDigits | Int32 | Количество значащих цифр. |
+| significantDigits | Int32 | Количество значимых цифр. |
 
 ### Возвращаемое значение
 
@@ -26,20 +26,20 @@ public static PrecisionModel Rounding(int significantDigits)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Количество значащих цифр меньше 0 или больше 15. |
+| ArgumentOutOfRangeException | Количество значимых цифр меньше 0 или больше 15. |
 
-### Примечания
+## Примечания
 
-При применении к координате для уменьшения точности используется следующий код:
+При применении к координате используется следующий код для уменьшения точности:
 
 ```csharp
 double rounded = Math.Round(value, significantDigits);
 ```
 
-### Смотрите также
+### См. также
 
 * class [PrecisionModel](../)
-* пространство имен [Aspose.Gis](../../precisionmodel/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

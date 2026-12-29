@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.CreateMidpoints
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryOperations метод. Создайте средние точки добавив новую точку в середине каждого сегмента.
+title: "GeometryOperations.CreateMidpoints"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод GeometryOperations. Создавать средние точки, добавляя новую точку посередине к каждому сегменту"
 type: docs
-weight: 20
+weight: 30
 url: /ru/net/aspose.gis.geotools/geometryoperations/createmidpoints/
 ---
 ## GeometryOperations.CreateMidpoints method
 
-Создайте средние точки, добавив новую точку в середине каждого сегмента.
+Создать середины, добавив новую точку посередине к каждому сегменту.
 
 ```csharp
 public static IGeometry CreateMidpoints(IGeometry geometry)
@@ -16,17 +16,17 @@ public static IGeometry CreateMidpoints(IGeometry geometry)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Геометрия для обработки. |
+| геометрия | IGeometry | Геометрия для обработки. |
 
 ### Возвращаемое значение
 
 Геометрия после обработки.
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [GeometryOperations](../)
-* пространство имен [Aspose.Gis.GeoTools](../../geometryoperations/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

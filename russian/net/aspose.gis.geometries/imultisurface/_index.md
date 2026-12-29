@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiSurface
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.IMultiSurface интерфейс. АIMultiPolygon является одномернымIGeometryCollection чьи элементыISurface с.
+title: "Интерфейс IMultiSurface"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.Geometries.IMultiSurface интерфейс. IMultiPolygon — это одномерный IGeometryCollection, элементы которого — ISurfaces."
 type: docs
-weight: 1080
+weight: 2860
 url: /ru/net/aspose.gis.geometries/imultisurface/
 ---
 ## IMultiSurface interface
 
-А[`IMultiPolygon`](../imultipolygon/) является одномерным[`IGeometryCollection`](../igeometrycollection/) чьи элементы[`ISurface`](../isurface/) с.
+Это [`IMultiPolygon`](../imultipolygon/) — одномерный [`IGeometryCollection`](../igeometrycollection/), элементы которого — [`ISurface`](../isurface/)s.
 
 ```csharp
 public interface IMultiSurface : IGeometryCollection
@@ -19,13 +19,13 @@ public interface IMultiSurface : IGeometryCollection
 | Имя | Описание |
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultisurface/toeditable/)() | Получает редактируемую копию этой геометрии. |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | Получает приблизительную или эквивалентную некривую версию этой геометрии, используя значение по умолчанию.`толерантность` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | Получает приблизительную или эквивалентную некривую версию этой геометрии, используя указанный`толерантность` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry)() | Возвращает приближённую или эквивалентную не‑криволинейную версию этой геометрии, используя значение `tolerance` по умолчанию. |
+| [ToLinearGeometry](../../aspose.gis.geometries/imultisurface/tolineargeometry/#tolineargeometry_1)(double) | Возвращает приближённую или эквивалентную не‑криволинейную версию этой геометрии, используя указанное значение `tolerance`. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometryCollection](../igeometrycollection/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class LineGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.LineGeneratorOptions сорт. Варианты линий производства на поверхности или площади.
+title: "Класс LineGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.GeoTools.LineGeneratorOptions. Параметры для создания линий на поверхности или в области"
 type: docs
-weight: 800
+weight: 2560
 url: /ru/net/aspose.gis.geotools/linegeneratoroptions/
 ---
 ## LineGeneratorOptions class
 
-Варианты линий производства на поверхности или площади.
+Параметры создания линий на поверхности или области.
 
 ```csharp
 public class LineGeneratorOptions
@@ -18,26 +18,26 @@ public class LineGeneratorOptions
 
 | Имя | Описание |
 | --- | --- |
-| [LineGeneratorOptions](linegeneratoroptions/)() | Конструктор по умолчанию. |
+| [LineGeneratorOptions](linegeneratoroptions/)() | Создать экземпляр с полями инициализации по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | Количество строк для создания. |
+| [Count](../../aspose.gis.geotools/linegeneratoroptions/count/) { get; set; } | Количество линий для создания. |
 | [Place](../../aspose.gis.geotools/linegeneratoroptions/place/) { get; set; } | Режим размещения в сгенерированных ячейках. |
-| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | Число, используемое для вычисления начального значения для последовательности псевдослучайных чисел. |
+| [Seed](../../aspose.gis.geotools/linegeneratoroptions/seed/) { get; set; } | Число, используемое для вычисления значения seed для последовательности псевдослучайных чисел. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/linegeneratoroptions/clone/)() | Клонировать объекты друг в друга. |
-| override [ToString](../../aspose.gis.geotools/linegeneratoroptions/tostring/)() | Возвращает строку, которая представляет текущий объект. |
+| [Clone](../../aspose.gis.geotools/linegeneratoroptions/clone/)() | Клонировать объект в другой. |
+| override [ToString](../../aspose.gis.geotools/linegeneratoroptions/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

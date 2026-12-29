@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.VerticalDatum
-second_title: Справочник по Aspose.GIS for .NET API
-description: VerticalSpatialReferenceSystem свойство. Datum который используется в этом SRS.
+title: "VerticalSpatialReferenceSystem.VerticalDatum"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство VerticalSpatialReferenceSystem. Датум, используемый в этой SRS"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/verticaldatum/
 ---
 ## VerticalSpatialReferenceSystem.VerticalDatum property
 
-Datum, который используется в этом SRS.
+Датум, используемый в этой СРС.
 
 ```csharp
 public VerticalDatum VerticalDatum { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [VerticalDatum](../../verticaldatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

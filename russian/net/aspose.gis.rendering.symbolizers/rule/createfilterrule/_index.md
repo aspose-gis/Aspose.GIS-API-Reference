@@ -1,14 +1,14 @@
 ---
-title: Rule.CreateFilterRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: Rule метод. Создает новое правило которое применяет символизатор к объекту всякий раз когда он проходит фильтр.
+title: "Rule.CreateFilterRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Rule метод. Создаёт новое правило, которое применяет символизатор к объекту, когда он проходит фильтр"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering.symbolizers/rule/createfilterrule/
 ---
 ## Rule.CreateFilterRule method
 
-Создает новое правило, которое применяет символизатор к объекту всякий раз, когда он проходит фильтр.
+Создаёт новое правило, которое применяет символизатор к объекту, когда он проходит фильтр.
 
 ```csharp
 public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
@@ -21,20 +21,20 @@ public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer
 
 ### Возвращаемое значение
 
-Новый объект правила.
+Новый объект Rule.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Фильтр есть`null`. |
+| ArgumentNullException | Filter равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

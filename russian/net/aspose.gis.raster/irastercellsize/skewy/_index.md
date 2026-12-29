@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.SkewY
-second_title: Справочник по Aspose.GIS for .NET API
-description: IRasterCellSize свойство. Получает yкомпонент ширины ячейки или пикселя yперекос.
+title: "IRasterCellSize.SkewY"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство IRasterCellSize. Возвращает y‑компонент ширины ячейки или пикселя yskew"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.raster/irastercellsize/skewy/
 ---
 ## IRasterCellSize.SkewY property
 
-Получает y-компонент ширины ячейки или пикселя (y-перекос).
+Возвращает y‑компонент ширины ячейки или пикселя (y‑искривление).
 
 ```csharp
 public double SkewY { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * interface [IRasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../irastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

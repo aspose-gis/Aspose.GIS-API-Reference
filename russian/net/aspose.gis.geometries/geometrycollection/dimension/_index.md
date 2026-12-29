@@ -1,24 +1,24 @@
 ---
-title: GeometryCollection.Dimension
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection свойство. Получает топологическую размерность этогоGeometry . Если коллекция пустаPoint возвращается.
+title: "GeometryCollection.Dimension"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "GeometryCollection свойство. Возвращает топологическое измерение этой Geometry. Если коллекция пуста, возвращается Point"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geometries/geometrycollection/dimension/
 ---
 ## GeometryCollection.Dimension property
 
-Получает топологическую размерность этого[`Geometry`](../../geometry/) . Если коллекция пуста,Point возвращается.
+Возвращает топологическое измерение этой [`Geometry`](../../geometry/). Если коллекция пуста, возвращается Point.
 
 ```csharp
 public override GeometryDimension Dimension { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

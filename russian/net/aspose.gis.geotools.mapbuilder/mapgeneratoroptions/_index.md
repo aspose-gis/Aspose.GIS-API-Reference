@@ -1,14 +1,14 @@
 ---
-title: Class MapGeneratorOptions
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions сорт. Варианты геометрии производства на поверхности или площади.
+title: "Класс MapGeneratorOptions"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Aspose.Gis.GeoTools.MapBuilder.MapGeneratorOptions класс. Параметры для создания геометрий на поверхности или в области."
 type: docs
-weight: 810
+weight: 2570
 url: /ru/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions class
 
-Варианты геометрии производства на поверхности или площади.
+Опции для создания геометрий на поверхности или в области.
 
 ```csharp
 public class MapGeneratorOptions
@@ -18,9 +18,9 @@ public class MapGeneratorOptions
 
 | Имя | Описание |
 | --- | --- |
-| [MapGeneratorOptions](mapgeneratoroptions/)() | Конструктор по умолчанию. |
+| [MapGeneratorOptions](mapgeneratoroptions/)() | Создать экземпляр, используя параметры по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -31,11 +31,11 @@ public class MapGeneratorOptions
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Клонировать объекты друг в друга. |
+| [Clone](../../aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/)() | Клонировать объект в другой. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../aspose.gis.geotools.mapbuilder/)
+* assembly [Aspose.GIS](../../)
 
 

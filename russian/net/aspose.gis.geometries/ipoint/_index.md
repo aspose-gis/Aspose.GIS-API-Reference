@@ -1,27 +1,27 @@
 ---
-title: Interface IPoint
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.IPoint интерфейс. Одно место в координатном пространстве.
+title: "Интерфейс IPoint"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.Geometries.IPoint. Одна точка в координатном пространстве"
 type: docs
-weight: 1090
+weight: 2870
 url: /ru/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
 
-Одно место в координатном пространстве.
+Одна точка в координатном пространстве.
 
 ```csharp
 public interface IPoint : IEquatable<IPoint>, IGeometry
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Получает m-координату. |
-| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Получает координату x. |
-| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Получает координату y. |
-| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Получает координату z. |
+| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Получает m‑координату. |
+| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Получает x‑координату. |
+| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Получает y‑координату. |
+| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Получает z‑координату. |
 
 ## Методы
 
@@ -29,10 +29,10 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Получает редактируемую копию этой геометрии. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../igeometry/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

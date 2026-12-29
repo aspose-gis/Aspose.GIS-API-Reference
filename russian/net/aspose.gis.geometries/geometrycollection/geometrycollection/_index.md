@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection строитель. Инициализирует новый экземплярGeometryCollection класс.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор GeometryCollection. Инициализирует новый экземпляр класса GeometryCollection"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-Инициализирует новый экземпляр[`GeometryCollection`](../) класс.
+Инициализирует новый экземпляр класса [`GeometryCollection`](../).
 
 ```csharp
 public GeometryCollection()
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

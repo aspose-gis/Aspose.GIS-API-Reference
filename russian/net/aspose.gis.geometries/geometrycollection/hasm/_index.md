@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasM
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection свойство. Получает значение указывающее имеет ли данный экземпляр координату M.
+title: "GeometryCollection.HasM"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeometryCollection. Возвращает значение, указывающее, содержит ли данный экземпляр координату M"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/geometrycollection/hasm/
 ---
 ## GeometryCollection.HasM property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату M.
+Получает значение, указывающее, имеет ли этот экземпляр координату M.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату M; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату M; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

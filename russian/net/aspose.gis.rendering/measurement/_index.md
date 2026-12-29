@@ -1,9 +1,9 @@
 ---
-title: Struct Measurement
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Measurement структура. Число указывающее измерение рендеринга.
+title: "Структура Measurement"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Структура Aspose.Gis.Rendering.Measurement. Число, указывающее измерение рендеринга"
 type: docs
-weight: 1740
+weight: 4190
 url: /ru/net/aspose.gis.rendering/measurement/
 ---
 ## Measurement structure
@@ -18,9 +18,9 @@ public struct Measurement
 
 | Имя | Описание |
 | --- | --- |
-| [Measurement](measurement/)(double, Unit) | Создает новый экземпляр. |
+| [Measurement](measurement/)(double, Unit) | Создаёт новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
@@ -32,20 +32,20 @@ public struct Measurement
 
 | Имя | Описание |
 | --- | --- |
-| static [Inches](../../aspose.gis.rendering/measurement/inches/)(double) | Возвращает новый экземпляр`Измерение` который представляет длину в дюймах. |
-| static [MapUnits](../../aspose.gis.rendering/measurement/mapunits/)(double) | Возвращает новый экземпляр`Измерение` который представляет длину в единицах пространственной привязки карты. |
-| static [MetersOnEarth](../../aspose.gis.rendering/measurement/metersonearth/)(double) | Возвращает новый экземпляр`Измерение` что представляет длину в метрах на Земле. |
-| static [Millimeters](../../aspose.gis.rendering/measurement/millimeters/)(double) | Возвращает новый экземпляр`Измерение` который представляет длину в миллиметрах. |
-| static [Pixels](../../aspose.gis.rendering/measurement/pixels/)(double) | Возвращает новый экземпляр`Измерение` который представляет длину в пикселях. |
-| static [Points](../../aspose.gis.rendering/measurement/points/)(double) | Возвращает новый экземпляр`Измерение` который представляет длину в пунктах. |
+| static [Inches](../../aspose.gis.rendering/measurement/inches/)(double) | Возвращает новый экземпляр `Measurement`, представляющий длину в дюймах. |
+| static [MapUnits](../../aspose.gis.rendering/measurement/mapunits/)(double) | Возвращает новый экземпляр `Measurement`, представляющий длину в единицах пространственной привязки карт. |
+| static [MetersOnEarth](../../aspose.gis.rendering/measurement/metersonearth/)(double) | Возвращает новый экземпляр `Measurement`, представляющий длину в метрах на Земле. |
+| static [Millimeters](../../aspose.gis.rendering/measurement/millimeters/)(double) | Возвращает новый экземпляр `Measurement`, представляющий длину в миллиметрах. |
+| static [Pixels](../../aspose.gis.rendering/measurement/pixels/)(double) | Возвращает новый экземпляр `Measurement`, представляющий длину в пикселях. |
+| static [Points](../../aspose.gis.rendering/measurement/points/)(double) | Возвращает новый экземпляр `Measurement`, представляющий длину в пунктах. |
 | override [ToString](../../aspose.gis.rendering/measurement/tostring/)() | Возвращает этот экземпляр, преобразованный в строку. |
 | [operator /](../../aspose.gis.rendering/measurement/op_division/) | Разделить измерение на коэффициент. |
-| [implicit operator](../../aspose.gis.rendering/measurement/op_implicit/) | Возвращает новый экземпляр`Измерение` который представляет длину в пикселях. |
-| [operator *](../../aspose.gis.rendering/measurement/op_multiply/) | Умножает измерение на коэффициент. |
+| [implicit operator](../../aspose.gis.rendering/measurement/op_implicit/) | Возвращает новый экземпляр `Measurement`, представляющий длину в пикселях. |
+| [operator *](../../aspose.gis.rendering/measurement/op_multiply/) | Умножить измерение на коэффициент. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

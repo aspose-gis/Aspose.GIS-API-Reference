@@ -1,28 +1,28 @@
 ---
-title: SimpleMarker.FeatureBasedConfiguration
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleMarker свойство. Обратный вызов который используется для настройки этого символизатора перед визуализацией функции.
+title: "SimpleMarker.FeatureBasedConfiguration"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleMarker. Обратный вызов, используемый для настройки этого символизатора перед отрисовкой объекта."
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.rendering.symbolizers/simplemarker/featurebasedconfiguration/
 ---
 ## SimpleMarker.FeatureBasedConfiguration property
 
-Обратный вызов, который используется для настройки этого символизатора перед визуализацией функции.
+Обратный вызов, используемый для настройки этого символизатора перед отрисовкой объекта.
 
 ```csharp
 public Action<Feature, SimpleMarker> FeatureBasedConfiguration { get; set; }
 ```
 
-### Примечания
+## Примечания
 
-Этот обратный вызов вызывается перед рендерингом каждой функции. Он принимает функцию, которая должна быть визуализирована, и клон этого символизатора. Изменяя свойства клона, можно обновить поведение символизатора на основе атрибутов функции.
+Этот обратный вызов вызывается перед отрисовкой каждого объекта. Он принимает объект, который собирается быть отрисован, и клон этого символизатора. Изменяя свойства клона, можно обновить поведение символизатора на основе атрибутов объекта.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleMarker](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

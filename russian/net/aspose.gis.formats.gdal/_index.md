@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.Formats.GDAL
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.GDAL namespace предоставляет классы для работы с форматом GDAL.
+title: "Aspose.Gis.Formats.GDAL"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Пространство имён Aspose.Gis.Formats.GDAL предоставляет классы для работы с форматом GDAL."
 type: docs
-weight: 60
+weight: 260
 url: /ru/net/aspose.gis.formats.gdal/
 ---
-`Aspose.Gis.Formats.GDAL` namespace предоставляет классы для работы с форматом GDAL.
+`Aspose.Gis.Formats.GDAL` пространство имён предоставляет классы для работы с форматом GDAL.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
 | [GdalDriver](./gdaldriver/) | Драйвер для формата GDAL. |
-| [GdalOptions](./gdaloptions/) | Параметры драйвера для формата GDAL. |
+| [GdalOptions](./gdaloptions/) | Опции, специфичные для драйвера формата GDAL. |
 
 

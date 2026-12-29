@@ -1,24 +1,24 @@
 ---
-title: WarpOptions.TargetExtent
-second_title: Справочник по Aspose.GIS for .NET API
-description: WarpOptions свойство. Указывает границы растрового слоя для деформации. Если установлено значениеnull  экстент рассчитывается во время деформации чтобы включить все ячейки растра.
+title: "WarpOptions.TargetExtent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство WarpOptions. Указывает границы растрового слоя для преобразования. Если установлено в null, область рассчитывается во время преобразования так, чтобы включать все ячейки растра."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.raster/warpoptions/targetextent/
 ---
 ## WarpOptions.TargetExtent property
 
-Указывает границы растрового слоя для деформации. Если установлено значение`null` , экстент рассчитывается во время деформации, чтобы включить все ячейки растра.
+Указывает границы растрового слоя для деформации. Если установить значение `null`, область рассчитывается во время деформации, чтобы включить все ячейки растрового слоя.
 
 ```csharp
 public Extent TargetExtent { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [WarpOptions](../)
-* пространство имен [Aspose.Gis.Raster](../../warpoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Map.Render
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map метод. Визуализирует карту в файл.
+title: "Map.Render"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Map. Отрисовывает карту в файл"
 type: docs
 weight: 140
 url: /ru/net/aspose.gis.rendering/map/render/
 ---
 ## Render(string, Renderer) {#render_1}
 
-Визуализирует карту в файл.
+Отрисовывает карту в файл.
 
 ```csharp
 public void Render(string outputPath, Renderer renderer)
@@ -17,20 +17,20 @@ public void Render(string outputPath, Renderer renderer)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | outputPath | String | Путь к выходному файлу. |
-| renderer | Renderer | Рендерер для использования. |
+| renderer | Renderer | Рендерер, который будет использоваться. |
 
-### Смотрите также
+### См. также
 
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Render(AbstractPath, Renderer) {#render}
 
-Визуализирует карту в файл.
+Отрисовывает карту в файл.
 
 ```csharp
 public void Render(AbstractPath outputPath, Renderer renderer)
@@ -39,22 +39,22 @@ public void Render(AbstractPath outputPath, Renderer renderer)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | outputPath | AbstractPath | Путь к выходному файлу. |
-| renderer | Renderer | Рендерер для использования. |
+| renderer | Renderer | Рендерер, который будет использоваться. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой аргумент`null`. |
+| ArgumentNullException | Любой аргумент `null`. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении данных ГИС. |
+| [GisException](../../../aspose.gis/gisexception/) | Ошибка при обработке или чтении GIS-данных. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [Renderer](../../renderer/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

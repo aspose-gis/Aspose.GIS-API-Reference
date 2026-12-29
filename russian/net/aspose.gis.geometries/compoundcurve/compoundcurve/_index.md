@@ -1,30 +1,30 @@
 ---
-title: CompoundCurve.CompoundCurve
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve строитель. Инициализирует новый экземплярCompoundCurve класс.
+title: "CompoundCurve.CompoundCurve"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор CompoundCurve. Инициализирует новый экземпляр класса CompoundCurve"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.geometries/compoundcurve/compoundcurve/
 ---
 ## CompoundCurve() {#constructor}
 
-Инициализирует новый экземпляр[`CompoundCurve`](../) класс.
+Инициализирует новый экземпляр класса [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve()
 ```
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(IEnumerable&lt;ICurve&gt;) {#constructor_2}
 
-Инициализирует новый экземпляр[`CompoundCurve`](../) класс.
+Инициализирует новый экземпляр класса [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(IEnumerable<ICurve> curves)
@@ -32,27 +32,27 @@ public CompoundCurve(IEnumerable<ICurve> curves)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| curves | IEnumerable`1 | Коллекция кривых. |
+| кривые | IEnumerable`1 | Коллекция кривых. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент или любой из его элементов`null`. |
-| ArgumentException | Существуют как минимум две ненулевые системы пространственной привязки, которые не равны друг другу. |
+| ArgumentNullException | Аргумент или любой из его элементов равен `null`. |
+| ArgumentException | Существует как минимум две ненулевые системы пространственных ссылок, которые не равны друг другу. |
 
-### Смотрите также
+### См. также
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CompoundCurve(ICompoundCurve) {#constructor_1}
 
-Инициализирует новый экземпляр[`CompoundCurve`](../) класс.
+Инициализирует новый экземпляр класса [`CompoundCurve`](../).
 
 ```csharp
 public CompoundCurve(ICompoundCurve other)
@@ -60,19 +60,19 @@ public CompoundCurve(ICompoundCurve other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | ICompoundCurve | Другая строка для копирования данных. |
+| другой | ICompoundCurve | Другая линия, из которой копировать данные. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

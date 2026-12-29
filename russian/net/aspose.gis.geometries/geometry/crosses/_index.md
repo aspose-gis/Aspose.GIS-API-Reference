@@ -1,7 +1,7 @@
 ---
-title: Geometry.Crosses
-second_title: Справочник по Aspose.GIS for .NET API
-description: Geometry метод. Определяет пересекаются ли эта геометрия и указанная геометрия.
+title: "Geometry.Crosses"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Geometry. Определяет, пересекаются ли эта геометрия и указанная геометрия."
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/geometry/crosses/
@@ -16,29 +16,29 @@ public bool Crosses(IGeometry other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IGeometry | Геометрия. |
+| другой | IGeometry | Геометрия. |
 
 ### Возвращаемое значение
 
-`true` если эта геометрия «пространственно пересекает» другую геометрию.`false` иначе.
+`true`, если эта геометрия "пространственно пересекает" другую геометрию. `false` в противном случае.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | Одна из геометрий недействительна, поэтому операция не может быть завершена. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрии в одну и ту же систему отсчета пространственного . |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | Одна из геометрий недействительна таким образом, что операцию нельзя завершить. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) геометрий не эквивалентны. Вы можете использовать [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) для преобразования геометрий к одной системе пространственных ссылок. |
 
-### Примечания
+## Примечания
 
-Этот метод проверяет, являются ли геометрии пересечениями с точки зрения матрицы пересечения DE-9IM. Две геометрии пересекаются, если они имеют некоторые, но не все общие внутренние точки и размер пересечения меньше, чем размер хотя бы одного из геометрии. То есть: два[`LineString`](../../linestring/) s крест, если они образуют букву «X», LineString и[`Polygon`](../../polygon/) cross, если LineString проходит через внутреннюю часть полигона. См. спецификацию простых функций OpenGIS для получения более подробной информации о DE-9IM и отношении «пространственно пересекает».
+Этот метод проверяет, пересекаются ли геометрии с точки зрения матрицы пересечения DE-9IM. Две геометрии пересекаются, если у них есть некоторые, но не все внутренние точки общие, и размерность пересечения меньше размерности хотя бы одной из геометрий. То есть: два [`LineString`](../../linestring/) пересекаются, если они образуют букву 'X', а `LineString` и [`Polygon`](../../polygon/) пересекаются, если `LineString` проходит через внутренность `Polygon`. См. спецификацию OpenGIS Simple Features для получения более подробной информации о DE-9IM и отношении "пространственно пересекает".
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometry/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

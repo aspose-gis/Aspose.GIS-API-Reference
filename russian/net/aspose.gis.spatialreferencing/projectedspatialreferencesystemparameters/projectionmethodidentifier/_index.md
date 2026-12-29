@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystemParameters свойство. Идентификатор метода проецирования. Значение по умолчанию отсутствует вы можете установить этот параметр неnull value если вы хотите прикрепить идентификатор к проекции. Если вы это сделаете вы должны убедиться что идентификатор в проекции согласован с именем method имя метода проекции не изменится когда вы установите это свойство.
+title: "ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "ProjectedSpatialReferenceSystemParameters property. Идентификатор метода проекции. Нет значения по умолчанию; вы можете установить этот параметр в ненулевое значение, если хотите присоединить идентификатор к проекции. Если вы сделаете это, вам необходимо обеспечить, чтобы идентификатор в согласованном названии метода проекции не менялся при установке этого свойства"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/projectionmethodidentifier/
 ---
 ## ProjectedSpatialReferenceSystemParameters.ProjectionMethodIdentifier property
 
-Идентификатор метода проецирования. Значение по умолчанию отсутствует, вы можете установить этот параметр не`null` value, если вы хотите прикрепить идентификатор к проекции. Если вы это сделаете, вы должны убедиться, что идентификатор в проекции согласован с именем method (имя метода проекции не изменится, когда вы установите это свойство).
+Идентификатор метода проекции. Нет значения по умолчанию, вы можете установить этот параметр в ненулевое значение, если хотите привязать идентификатор к проекции. Если вы сделаете это, вам следует убедиться, что идентификатор соответствует имени метода проекции (имя метода проекции не изменится при установке этого свойства).
 
 ```csharp
 public Identifier ProjectionMethodIdentifier { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../../identifier/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

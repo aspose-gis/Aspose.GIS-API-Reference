@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasM
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve свойство. Получает значение указывающее имеет ли данный экземпляр координату M.
+title: "CompoundCurve.HasM"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CompoundCurve. Возвращает значение, указывающее, имеет ли этот экземпляр координату M."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/compoundcurve/hasm/
 ---
 ## CompoundCurve.HasM property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату M.
+Получает значение, указывающее, имеет ли этот экземпляр координату M.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату M; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату M; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

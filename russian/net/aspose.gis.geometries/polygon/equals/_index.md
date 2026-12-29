@@ -1,7 +1,7 @@
 ---
-title: Polygon.Equals
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon метод. Определяет равен ли указанный объект текущему объекту.
+title: "Polygon.Equals"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Polygon. Определяет, равен ли указанный объект текущему объекту"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.geometries/polygon/equals/
@@ -16,18 +16,18 @@ public bool Equals(ICurvePolygon other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | ICurvePolygon | Объект для сравнения с текущим объектом. |
+| другой | ICurvePolygon | Объект, с которым сравнивается текущий объект. |
 
 ### Возвращаемое значение
 
-true, если указанный объект равен текущему объекту; в противном случае ложно.
+true, если указанный объект равен текущему объекту; иначе — false.
 
-### Смотрите также
+### См. также
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -41,18 +41,18 @@ public bool Equals(IPolygon other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IPolygon | Объект для сравнения с текущим объектом. |
+| другой | IPolygon | Объект, с которым сравнивается текущий объект. |
 
 ### Возвращаемое значение
 
-true, если указанный объект равен текущему объекту; в противном случае ложно.
+true, если указанный объект равен текущему объекту; иначе — false.
 
-### Смотрите также
+### См. также
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -66,16 +66,16 @@ public override bool Equals(object obj)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | Object | Объект для сравнения с текущим объектом. |
+| obj | Object | Объект, с которым сравнивается текущий объект. |
 
 ### Возвращаемое значение
 
-true, если указанный объект равен текущему объекту; в противном случае ложно.
+true, если указанный объект равен текущему объекту; иначе — false.
 
-### Смотрите также
+### См. также
 
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

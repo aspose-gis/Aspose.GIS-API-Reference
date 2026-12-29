@@ -1,14 +1,14 @@
 ---
-title: Map.Item
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map свойство. Получает слой по указанному индексу.
+title: "Map.Item"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Map. Возвращает слой по указанному индексу."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.rendering/map/item/
 ---
 ## Map indexer
 
-Получает слой по указанному индексу.
+Возвращает слой по указанному индексу.
 
 ```csharp
 public MapLayer this[int index] { get; }
@@ -16,7 +16,7 @@ public MapLayer this[int index] { get; }
 
 | Параметр | Описание |
 | --- | --- |
-| index | Индекс слоя, который необходимо получить. |
+| индекс | Индекс слоя, который нужно получить. |
 
 ### Возвращаемое значение
 
@@ -26,13 +26,13 @@ public MapLayer this[int index] { get; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 
-### Смотрите также
+### См. также
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

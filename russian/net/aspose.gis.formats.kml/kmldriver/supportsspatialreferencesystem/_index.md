@@ -1,14 +1,14 @@
 ---
-title: KmlDriver.SupportsSpatialReferenceSystem
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlDriver метод. Определяет поддерживается ли драйвером указанная система пространственной привязки.
+title: "KmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод KmlDriver. Определяет, поддерживается ли указанная система пространственных ссылок драйвером"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
 ---
 ## KmlDriver.SupportsSpatialReferenceSystem method
 
-Определяет, поддерживается ли драйвером указанная система пространственной привязки.
+Определяет, поддерживается ли указанная система координат драйвером.
 
 ```csharp
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
@@ -16,21 +16,21 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| spatialReferenceSystem | SpatialReferenceSystem | Пространственная система отсчета. |
+| spatialReferenceSystem | SpatialReferenceSystem | Система пространственных координат. |
 
 ### Возвращаемое значение
 
-Логическое значение, указывающее, поддерживается ли драйвером указанная система пространственной привязки.
+Булево значение, указывающее, поддерживается ли указанная система пространственных координат драйвером.
 
-### Примечания
+## Примечания
 
-Для KML поддерживается только система пространственной привязки WGS84.
+Для KML единственной поддерживаемой системой пространственных координат является WGS84.
 
-### Смотрите также
+### См. также
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* пространство имен [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Class Dataset
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Dataset сорт. Набор данных  это наборVectorLayer экземпляры.
+title: "Класс Dataset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Dataset. Набор данных — это коллекция экземпляров VectorLayer."
 type: docs
-weight: 80
+weight: 1430
 url: /ru/net/aspose.gis/dataset/
 ---
 ## Dataset class
 
-Набор данных — это набор[`VectorLayer`](../vectorlayer/) экземпляры.
+Набор данных — это коллекция экземпляров [`VectorLayer`](../vectorlayer/).
 
 ```csharp
 public abstract class Dataset : IDisposable
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | virtual [CanCreateLayers](../../aspose.gis/dataset/cancreatelayers/) { get; } | Получает значение, указывающее, может ли этот набор данных создавать векторные слои. |
 | virtual [CanRemoveLayers](../../aspose.gis/dataset/canremovelayers/) { get; } | Получает значение, указывающее, может ли этот набор данных удалять векторные слои. |
-| abstract [Driver](../../aspose.gis/dataset/driver/) { get; } | Получает[`Driver`](./driver/) который создал этот набор данных. |
-| abstract [LayersCount](../../aspose.gis/dataset/layerscount/) { get; } | Получает количество слоев в этом наборе данных. |
+| abstract [Driver](../../aspose.gis/dataset/driver/) { get; } | Получает [`Driver`](./driver/), который создал этот набор данных. |
+| abstract [LayersCount](../../aspose.gis/dataset/layerscount/) { get; } | Получает количество слоёв в этом наборе данных. |
 
 ## Методы
 
@@ -36,22 +36,25 @@ public abstract class Dataset : IDisposable
 | static [Open](../../aspose.gis/dataset/open/#open_3)(string, FileDriver) | Открывает набор данных. |
 | static [Open](../../aspose.gis/dataset/open/#open_1)(AbstractPath, FileDriver, DriverOptions) | Открывает набор данных. |
 | static [Open](../../aspose.gis/dataset/open/#open_4)(string, FileDriver, DriverOptions) | Открывает набор данных. |
-| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer)() | Создает новый векторный слой и открывает его для добавления. |
-| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_2)(SpatialReferenceSystem) | Создает новый векторный слой и открывает его для добавления. |
-| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_1)(DriverOptions, SpatialReferenceSystem) | Создает новый векторный слой и открывает его для добавления. |
-| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_4)(string, SpatialReferenceSystem) | Создает новый векторный слой с указанным именем и открывает его для добавления. |
-| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_3)(string, DriverOptions, SpatialReferenceSystem) | Создает новый векторный слой с указанным именем и открывает его для добавления. |
-| [Dispose](../../aspose.gis/dataset/dispose/)() | Освобождает ресурсы, используемые`Dataset` . |
+| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer)() | Создаёт новый векторный слой и открывает его для добавления. |
+| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_2)(SpatialReferenceSystem) | Создаёт новый векторный слой и открывает его для добавления. |
+| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_1)(DriverOptions, SpatialReferenceSystem) | Создаёт новый векторный слой и открывает его для добавления. |
+| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_4)(string, SpatialReferenceSystem) | Создаёт новый векторный слой с указанным именем и открывает его для добавления. |
+| virtual [CreateLayer](../../aspose.gis/dataset/createlayer/#createlayer_3)(string, DriverOptions, SpatialReferenceSystem) | Создаёт новый векторный слой с указанным именем и открывает его для добавления. |
+| [Dispose](../../aspose.gis/dataset/dispose/)() | Освобождает ресурсы, используемые `Dataset`. |
 | abstract [EditLayer](../../aspose.gis/dataset/editlayer/)(string, DriverOptions, SpatialReferenceSystem) | Открывает слой с указанным именем для редактирования. |
+| abstract [EditLayerAt](../../aspose.gis/dataset/editlayerat/)(int, DriverOptions, SpatialReferenceSystem) | Открывает слой с указанным именем для редактирования. |
 | abstract [GetLayerName](../../aspose.gis/dataset/getlayername/)(int) | Получает имя слоя по указанному индексу. |
-| abstract [OpenLayer](../../aspose.gis/dataset/openlayer/)(string, DriverOptions) | Открывает для чтения слой с указанным именем. |
+| virtual [HasLayerWithName](../../aspose.gis/dataset/haslayerwithname/)(string) | Проверьте, имеет ли текущий набор данных слой с конкретным именем. |
+| abstract [OpenLayer](../../aspose.gis/dataset/openlayer/)(string, DriverOptions) | Открывает слой с указанным именем для чтения. |
 | abstract [OpenLayerAt](../../aspose.gis/dataset/openlayerat/)(int, DriverOptions) | Открывает слой по указанному индексу для чтения. |
 | virtual [RemoveLayer](../../aspose.gis/dataset/removelayer/)(string) | Удаляет векторный слой с указанным именем. |
 | virtual [RemoveLayerAt](../../aspose.gis/dataset/removelayerat/)(int) | Удаляет векторный слой по указанному индексу. |
+| virtual [RenameLayer](../../aspose.gis/dataset/renamelayer/)(string, string) | Переименовать слой в наборе данных |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

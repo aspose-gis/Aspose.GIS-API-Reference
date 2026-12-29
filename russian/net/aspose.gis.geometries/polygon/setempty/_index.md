@@ -1,23 +1,23 @@
 ---
-title: Polygon.SetEmpty
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon метод. Делает этоGeometry пустой.
+title: "Polygon.SetEmpty"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Polygon. Делает эту геометрию пустой"
 type: docs
 weight: 150
 url: /ru/net/aspose.gis.geometries/polygon/setempty/
 ---
 ## Polygon.SetEmpty method
 
-Делает это[`Geometry`](../../geometry/) пустой.
+Делает эту [`Geometry`](../../geometry/) пустой.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Смотрите также
+### См. также
 
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

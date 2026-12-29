@@ -1,7 +1,7 @@
 ---
-title: MultiPoint.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiPoint метод. Получает редактируемую копию этой геометрии.
+title: "MultiPoint.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MultiPoint. Получает редактируемую копию этой геометрии"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/multipoint/toeditable/
@@ -18,10 +18,10 @@ public MultiPoint ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [MultiPoint](../)
-* пространство имен [Aspose.Gis.Geometries](../../multipoint/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

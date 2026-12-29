@@ -1,7 +1,7 @@
 ---
-title: Point.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point метод. Получает редактируемую копию этой геометрии.
+title: "Point.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Point. Возвращает редактируемую копию этой геометрии"
 type: docs
 weight: 150
 url: /ru/net/aspose.gis.geometries/point/toeditable/
@@ -18,10 +18,10 @@ public Point ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

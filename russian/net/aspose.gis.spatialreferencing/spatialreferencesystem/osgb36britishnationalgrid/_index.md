@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystem.Osgb36BritishNationalGrid
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem свойство. Система пространственной привязки OSGB 36 / British National Grid EPSG 27700.
+title: "SpatialReferenceSystem.Osgb36BritishNationalGrid"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SpatialReferenceSystem. OSGB 36 / British National Grid EPSG27700 система пространственных ссылок"
 type: docs
 weight: 300
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/osgb36britishnationalgrid/
 ---
 ## SpatialReferenceSystem.Osgb36BritishNationalGrid property
 
-Система пространственной привязки OSGB 36 / British National Grid (EPSG: 27700).
+OSGB 36 / British National Grid (EPSG:27700) пространственная система координат.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem Osgb36BritishNationalGrid { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

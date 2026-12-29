@@ -1,27 +1,27 @@
 ---
-title: LabelingRule.IsElseRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: LabelingRule свойство. Получает значение указывающее является ли это правило другим правилом.
+title: "LabelingRule.IsElseRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LabelingRule. Возвращает значение, указывающее, является ли это правило elserule"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering.labelings/labelingrule/iselserule/
 ---
 ## LabelingRule.IsElseRule property
 
-Получает значение, указывающее, является ли это правило "другим правилом".
+Возвращает значение, указывающее, является ли это правило "else-rule".
 
 ```csharp
 public bool IsElseRule { get; }
 ```
 
-### Примечания
+## Примечания
 
-«Другое правило» применяет метку к функции, если функция не соответствует ни одному правилу фильтрации.
+"Else-rule" применяет маркировку к объекту, если объект не соответствует ни одному правилу фильтра.
 
-### Смотрите также
+### См. также
 
 * class [LabelingRule](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

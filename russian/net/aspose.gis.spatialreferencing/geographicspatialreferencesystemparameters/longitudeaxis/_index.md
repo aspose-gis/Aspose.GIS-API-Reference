@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LongitudeAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystemParameters свойство. Ось описывающая долготу. По умолчанию используется ось с восточным направлением.
+title: "GeographicSpatialReferenceSystemParameters.LongitudeAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeographicSpatialReferenceSystemParameters. Ось, описывающая долготу. По умолчанию — ось, направленная на восток."
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/longitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LongitudeAxis property
 
-Ось, описывающая долготу. По умолчанию используется ось с восточным направлением.
+Ось, описывающая долготу. По умолчанию — ось, направленная на восток.
 
 ```csharp
 public Axis LongitudeAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis LongitudeAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Выбрасывается из сеттера, если направление оси не заданоEast илиWest . |
+| ArgumentException | Выбрасывается из сеттера, если направление оси не Восток или Запад. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

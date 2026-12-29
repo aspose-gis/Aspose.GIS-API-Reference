@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.CreateProjected
-second_title: Справочник по Aspose.GIS for .NET API
-description: SpatialReferenceSystem метод. Создать проекцию SRS из пользовательских параметров.
+title: "SpatialReferenceSystem.CreateProjected"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод SpatialReferenceSystem. Создать проецированную SRS из пользовательских параметров"
 type: docs
 weight: 380
 url: /ru/net/aspose.gis.spatialreferencing/spatialreferencesystem/createprojected/
 ---
 ## SpatialReferenceSystem.CreateProjected method
 
-Создать проекцию SRS из пользовательских параметров.
+Создать проекционную SRS из пользовательских параметров.
 
 ```csharp
 public static ProjectedSpatialReferenceSystem CreateProjected(
@@ -17,26 +17,26 @@ public static ProjectedSpatialReferenceSystem CreateProjected(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parameters | ProjectedSpatialReferenceSystemParameters | Параметры для создания. |
-| identifier | Identifier | Идентификатор, который будет прикреплен к SRS. Добавление идентификатора не изменит другие параметры SRS. Вы сами должны обеспечить согласованность идентификатора и параметров SRS. |
+| параметры | ProjectedSpatialReferenceSystemParameters | Параметры для создания. |
+| идентификатор | Идентификатор | Идентификатор, который будет прикреплён к SRS. Прикрепление Идентификатора не изменит другие параметры SRS. От вас зависит обеспечить согласованность идентификатора и параметров SRS. |
 
 ### Возвращаемое значение
 
-Новая проектируемая СГД.
+Новая проецированная SRS.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| InvalidOperationException | База SRS в параметрах есть`null` . Метод проекции в параметрах есть`null` . |
+| InvalidOperationException | Базовая SRS в параметрах имеет значение `null`. Метод проекции в параметрах имеет значение `null`. |
 
-### Смотрите также
+### См. также
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystemParameters](../../projectedspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

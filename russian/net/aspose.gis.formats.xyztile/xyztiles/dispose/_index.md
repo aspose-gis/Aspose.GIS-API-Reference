@@ -1,23 +1,23 @@
 ---
-title: XyzTiles.Dispose
-second_title: Справочник по Aspose.GIS for .NET API
-description: XyzTiles метод. Выполняет определяемые приложением задачи связанные с освобождением высвобождением или сбросом неуправляемых ресурсов.
+title: "XyzTiles.Dispose"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод XyzTiles. Выполняет задачи, определённые приложением, связанные со освобождением, высвобождением или сбросом неуправляемых ресурсов"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.formats.xyztile/xyztiles/dispose/
 ---
 ## XyzTiles.Dispose method
 
-Выполняет определяемые приложением задачи, связанные с освобождением, высвобождением или сбросом неуправляемых ресурсов.
+Выполняет задачи, определённые приложением, связанные со освобождением, выпуском или сбросом неуправляемых ресурсов.
 
 ```csharp
 public override void Dispose()
 ```
 
-### Смотрите также
+### См. также
 
 * class [XyzTiles](../)
-* пространство имен [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyztiles/)
+* assembly [Aspose.GIS](../../../)
 
 

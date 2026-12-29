@@ -1,14 +1,14 @@
 ---
-title: LinearRing.IsClockwise
-second_title: Справочник по Aspose.GIS for .NET API
-description: LinearRing метод. Определяет имеет ли кольцо обмотку по часовой стрелке.
+title: "LinearRing.IsClockwise"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "LinearRing метод. Определяет, имеет ли кольцо обход по часовой стрелке"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/linearring/isclockwise/
 ---
 ## LinearRing.IsClockwise method
 
-Определяет, имеет ли кольцо обмотку по часовой стрелке.
+Определяет, имеет ли кольцо вращение по часовой стрелке.
 
 ```csharp
 public bool IsClockwise()
@@ -16,16 +16,16 @@ public bool IsClockwise()
 
 ### Возвращаемое значение
 
-`true` если по часовой стрелке; в противном случае`false`.
+`true`, если по часовой стрелке; иначе `false`.
 
-### Примечания
+## Примечания
 
-Если линейное кольцо неверно (например, самопересекающееся), то результат функции не определен.
+Если линейное кольцо недействительно (например, оно самопересекается), то результат функции не определён.
 
-### Смотрите также
+### См. также
 
 * class [LinearRing](../)
-* пространство имен [Aspose.Gis.Geometries](../../linearring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

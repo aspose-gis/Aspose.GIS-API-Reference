@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiPolygon
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.IMultiPolygon интерфейс. АIMultiPolygon является одномерным IGeometryCollection чьи элементыIPolygon с.
+title: "Интерфейс IMultiPolygon"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Интерфейс Aspose.Gis.Geometries.IMultiPolygon. IMultiPolygon представляет собой одномерную IGeometryCollection, элементы которой — IPolygons."
 type: docs
-weight: 1070
+weight: 2850
 url: /ru/net/aspose.gis.geometries/imultipolygon/
 ---
 ## IMultiPolygon interface
 
-А`IMultiPolygon` является одномерным [`IGeometryCollection`](../igeometrycollection/) чьи элементы[`IPolygon`](../ipolygon/) с.
+`IMultiPolygon` — это одномерный [`IGeometryCollection`](../igeometrycollection/), элементы которого — [`IPolygon`](../ipolygon/)s.
 
 ```csharp
 public interface IMultiPolygon : IMultiSurface
@@ -20,10 +20,10 @@ public interface IMultiPolygon : IMultiSurface
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultipolygon/toeditable/)() | Получает редактируемую копию этой геометрии. |
 
-### Смотрите также
+### См. также
 
 * interface [IMultiSurface](../imultisurface/)
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

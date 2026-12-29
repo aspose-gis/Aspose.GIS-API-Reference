@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinedAttributesPrefix
-second_title: Справочник по Aspose.GIS for .NET API
-description: JoinOptions свойство. Задает строку префикса для имен объединенных атрибутов. По умолчанию присоединился_.
+title: "JoinOptions.JoinedAttributesPrefix"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство JoinOptions. Указывает строку префикса для имён объединённых атрибутов. По умолчанию — joined_"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.relationship.joins/joinoptions/joinedattributesprefix/
 ---
 ## JoinOptions.JoinedAttributesPrefix property
 
-Задает строку префикса для имен объединенных атрибутов. По умолчанию "присоединился_".
+Указывает префикс для имён объединённых атрибутов. По умолчанию "joined_".
 
 ```csharp
 public string JoinedAttributesPrefix { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [JoinOptions](../)
-* пространство имен [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

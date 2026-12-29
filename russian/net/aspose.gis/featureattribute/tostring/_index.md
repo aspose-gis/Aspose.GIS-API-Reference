@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeatureAttribute метод. Возвращает строку которая представляет текущий объект.
+title: "FeatureAttribute.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeatureAttribute. Возвращает строку, представляющую текущий объект"
 type: docs
-weight: 120
+weight: 130
 url: /ru/net/aspose.gis/featureattribute/tostring/
 ---
 ## FeatureAttribute.ToString method
 
-Возвращает строку, которая представляет текущий объект.
+Возвращает строку, представляющую текущий объект.
 
 ```csharp
 public override string ToString()
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строка, представляющая текущий объект.
 
-### Смотрите также
+### См. также
 
 * class [FeatureAttribute](../)
-* пространство имен [Aspose.Gis](../../featureattribute/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

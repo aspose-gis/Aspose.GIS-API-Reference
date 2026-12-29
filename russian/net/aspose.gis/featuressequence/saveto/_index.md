@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SaveTo
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Сохраняет последовательность объектов в слой.
+title: "FeaturesSequence.SaveTo"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Сохраняет последовательность объектов в слой"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis/featuressequence/saveto/
@@ -23,17 +23,17 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой аргумент`null`. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Любой аргумент равен `null`. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ошибка преобразования геометрии объектов из исходной системы пространственной привязки в целевую систему пространственной привязки. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Преобразование геометрии объектов из исходной системы координат в целевую систему координат не удалось. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -54,17 +54,17 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 
 | исключение | условие |
 | --- | --- |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ошибка преобразования геометрии объектов из исходной системы пространственной привязки в целевую систему пространственной привязки. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Преобразование геометрии объектов из исходной системы координат в целевую систему координат не удалось. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -80,24 +80,24 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingO
 | --- | --- | --- |
 | destinationPath | String | Путь к выходному слою. |
 | destinationDriver | FileDriver | Драйвер формата для выходного слоя. |
-| options | SavingOptions | Варианты процедуры сохранения. |
+| параметры | SavingOptions | Параметры процедуры сохранения. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ошибка преобразования геометрии объектов из исходной системы пространственной привязки в целевую систему пространственной привязки. |
-| NotSupportedException | Пространственная система отсчета, указанная в*options* не поддерживается*destinationDriver* . |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Преобразование геометрии объектов из исходной системы координат в целевую систему координат не удалось. |
+| NotSupportedException | Система координат, указанная в *options*, не поддерживается *destinationDriver*. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -114,24 +114,24 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
 | --- | --- | --- |
 | destinationPath | AbstractPath | Путь к выходному слою. |
 | destinationDriver | FileDriver | Драйвер формата для выходного слоя. |
-| options | SavingOptions | Варианты процедуры сохранения. |
+| параметры | SavingOptions | Параметры процедуры сохранения. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ошибка преобразования геометрии объектов из исходной системы пространственной привязки в целевую систему пространственной привязки. |
-| NotSupportedException | Пространственная система отсчета, указанная в*options* не поддерживается*destinationDriver* . |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Преобразование геометрии объектов из исходной системы координат в целевую систему координат не удалось. |
+| NotSupportedException | Система координат, указанная в *options*, не поддерживается *destinationDriver*. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

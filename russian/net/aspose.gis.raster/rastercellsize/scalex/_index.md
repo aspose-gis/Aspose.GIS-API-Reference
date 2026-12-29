@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.ScaleX
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterCellSize свойство. Получает или задает xкомпонент ширины в пикселях xмасштаб.
+title: "RasterCellSize.ScaleX"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterCellSize. Возвращает или задает x‑компонент ширины пикселя xscale"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.raster/rastercellsize/scalex/
 ---
 ## RasterCellSize.ScaleX property
 
-Получает или задает x-компонент ширины в пикселях (x-масштаб).
+Получает или задаёт x‑компонент ширины пикселя (x‑масштаб).
 
 ```csharp
 public double ScaleX { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterCellSize](../)
-* пространство имен [Aspose.Gis.Raster](../../rastercellsize/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

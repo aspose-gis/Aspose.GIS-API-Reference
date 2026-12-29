@@ -1,14 +1,14 @@
 ---
-title: Axis.Axis
-second_title: Справочник по Aspose.GIS for .NET API
-description: Axis строитель. Создает новый экземпляр.
+title: "Axis.Axis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Axis конструктор. Создаёт новый экземпляр"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/axis/axis/
 ---
 ## Axis constructor
 
-Создает новый экземпляр.
+Создаёт новый экземпляр.
 
 ```csharp
 public Axis(string name, AxisDirection direction)
@@ -16,14 +16,14 @@ public Axis(string name, AxisDirection direction)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Имя оси. |
-| direction | AxisDirection | Направление оси. |
+| имя | String | Имя оси. |
+| направление | AxisDirection | Направление оси. |
 
-### Смотрите также
+### См. также
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../axis/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

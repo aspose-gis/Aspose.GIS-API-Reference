@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasZ
-second_title: Справочник по Aspose.GIS for .NET API
-description: CurvePolygon свойство. Получает значение указывающее имеет ли данный экземпляр координату Z.
+title: "CurvePolygon.HasZ"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство CurvePolygon. Возвращает значение, указывающее, имеет ли этот экземпляр координату Z"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/curvepolygon/hasz/
 ---
 ## CurvePolygon.HasZ property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату Z.
+Получает значение, указывающее, имеет ли этот экземпляр координату Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату Z; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату Z; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [CurvePolygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../curvepolygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

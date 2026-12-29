@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.WhereNotEqual
-second_title: Справочник по Aspose.GIS for .NET API
-description: FeaturesSequence метод. Выбирает объекты со значением атрибута не равным предоставленному значению.
+title: "FeaturesSequence.WhereNotEqual"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод FeaturesSequence. Выбирает объекты, у которых значение атрибута не равно предоставленному значению"
 type: docs
-weight: 110
+weight: 120
 url: /ru/net/aspose.gis/featuressequence/wherenotequal/
 ---
 ## FeaturesSequence.WhereNotEqual&lt;T&gt; method
 
-Выбирает объекты со значением атрибута, не равным предоставленному значению.
+Выбирает объекты, у которых значение атрибута не равно указанному значению.
 
 ```csharp
 public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
@@ -18,22 +18,22 @@ public virtual FeaturesSequence WhereNotEqual<T>(string attributeName, T value)
 | --- | --- |
 | T | Тип значения для сравнения. |
 | attributeName | Атрибут для фильтрации. |
-| value | Значение для сравнения. |
+| значение | Значение для сравнения. |
 
 ### Возвращаемое значение
 
-Функции со значением атрибута, не равным предоставленному значению.
+Объекты с значением атрибута, не равным заданному значению.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | В этой последовательности признаков нет атрибута с таким именем. |
+| ArgumentException | Атрибут с таким именем не существует в этой последовательности объектов. |
 
-### Смотрите также
+### См. также
 
 * class [FeaturesSequence](../)
-* пространство имен [Aspose.Gis](../../featuressequence/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

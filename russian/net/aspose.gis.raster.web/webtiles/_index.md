@@ -1,14 +1,14 @@
 ---
-title: Class WebTiles
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Raster.Web.WebTiles сорт. Предоставляет доступ к вебплиткам.
+title: "Класс WebTiles"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Raster.Web.WebTiles. Обеспечивает доступ к веб‑плиткам"
 type: docs
-weight: 1450
+weight: 3890
 url: /ru/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-Предоставляет доступ к веб-плиткам.
+Обеспечивает доступ к веб‑тайлам.
 
 ```csharp
 public abstract class WebTiles : IDisposable
@@ -18,11 +18,11 @@ public abstract class WebTiles : IDisposable
 
 | Имя | Описание |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Выполняет определяемые приложением задачи, связанные с освобождением, высвобождением или сбросом неуправляемых ресурсов. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Выполняет задачи, определённые приложением, связанные со освобождением, выпуском или сбросом неуправляемых ресурсов. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

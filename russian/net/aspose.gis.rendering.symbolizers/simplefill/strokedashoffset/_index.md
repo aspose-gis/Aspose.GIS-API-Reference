@@ -1,24 +1,24 @@
 ---
-title: SimpleFill.StrokeDashOffset
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleFill свойство. Определяет расстояние от начала линии до начала штрихового узора.
+title: "SimpleFill.StrokeDashOffset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleFill. Указывает расстояние от начала линии до начала шаблона тире"
 type: docs
 weight: 70
 url: /ru/net/aspose.gis.rendering.symbolizers/simplefill/strokedashoffset/
 ---
 ## SimpleFill.StrokeDashOffset property
 
-Определяет расстояние от начала линии до начала штрихового узора.
+Указывает расстояние от начала линии до начала шаблона пунктиров.
 
 ```csharp
 public Measurement StrokeDashOffset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleFill](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

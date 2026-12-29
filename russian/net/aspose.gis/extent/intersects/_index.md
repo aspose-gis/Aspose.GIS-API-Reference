@@ -1,14 +1,14 @@
 ---
-title: Extent.Intersects
-second_title: Справочник по Aspose.GIS for .NET API
-description: Extent метод. Определяет пересекается ли этот экстент с аргументом.
+title: "Extent.Intersects"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Extent. Определяет, пересекается ли этот extent с аргументом"
 type: docs
 weight: 190
 url: /ru/net/aspose.gis/extent/intersects/
 ---
 ## Intersects(Extent) {#intersects}
 
-Определяет, пересекается ли этот экстент с аргументом.
+Определяет, пересекается ли эта область с аргументом.
 
 ```csharp
 public bool Intersects(Extent extent)
@@ -16,30 +16,30 @@ public bool Intersects(Extent extent)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| extent | Extent | Другая степень. |
+| область | Область | Другой extent. |
 
 ### Возвращаемое значение
 
-Значение, указывающее, пересекается ли этот экстент с аргументом.
+Значение, указывающее, пересекается ли этот extent с аргументом.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) в этой степени и аргумент оба не`null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) этого extent и аргумента оба не `null` и не равны друг другу. |
 
-### Смотрите также
+### См. также
 
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Intersects(IGeometry) {#intersects_1}
 
-Определяет, пересекается ли этот экстент с аргументом.
+Определяет, пересекается ли эта область с аргументом.
 
 ```csharp
 public bool Intersects(IGeometry geometry)
@@ -47,24 +47,24 @@ public bool Intersects(IGeometry geometry)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| geometry | IGeometry | Геометрия для проверки на пересечение |
+| геометрия | IGeometry | Геометрия для проверки пересечения |
 
 ### Возвращаемое значение
 
-Значение, указывающее, пересекается ли этот экстент с аргументом.
+Значение, указывающее, пересекается ли этот extent с аргументом.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) в этой степени и аргумент оба не`null` и не равны друг другу. |
+| ArgumentNullException | Аргумент равен `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) этого extent и аргумента оба не `null` и не равны друг другу. |
 
-### Смотрите также
+### См. также
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* пространство имен [Aspose.Gis](../../extent/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

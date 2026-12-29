@@ -1,30 +1,30 @@
 ---
-title: Enum WktVariant
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Geometries.WktVariant перечисление. Вариант общеизвестного текста
+title: "Перечисление WktVariant"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Перечисление Aspose.Gis.Geometries.WktVariant. Вариант WellKnown Text"
 type: docs
-weight: 1230
+weight: 3010
 url: /ru/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-Вариант общеизвестного текста
+Вариант Well-Known Text
 
 ```csharp
 public enum WktVariant
 ```
 
-### Ценности
+### Значения
 
-| Имя | Ценность | Описание |
+| Имя | Значение | Описание |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Общеизвестный текст, соответствующий спецификации Simple Feature Access, версия 1.1. |
-| Iso | `1` | Общеизвестный текст, соответствующий стандарту ISO «SQL Multimedia and application packages — Part 3: Spatial» и Спецификация Simple Feature Access, версия 1.2. |
-| ExtendedPostGis | `2` | Вариант расширенного общеизвестного текста, разработанный PostGIS, который экспортирует идентификатор пространственной системы отсчета (код EPSG). |
+| SimpleFeatureAccessOutdated | `0` | Well-Known Text, соответствующий спецификации Simple Feature Access, версия 1.1. |
+| Iso | `1` | Well-Known Text, соответствующий ISO‑стандарту "SQL Multimedia and application packages - Part 3: Spatial" и спецификации Simple Feature Access, версия 1.2. |
+| ExtendedPostGis | `2` | Расширенный вариант Well-Known Text, разработанный PostGIS, который экспортирует идентификатор системы пространственных ссылок (код EPSG). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

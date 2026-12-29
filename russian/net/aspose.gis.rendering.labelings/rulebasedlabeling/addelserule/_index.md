@@ -1,14 +1,14 @@
 ---
-title: RuleBasedLabeling.AddElseRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: RuleBasedLabeling метод. Добавляет метку которая будет применяться к функциям которые не соответствуют ни одному правилу фильтрации.
+title: "RuleBasedLabeling.AddElseRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод RuleBasedLabeling. Добавляет маркировку, которая будет применяться к объектам, не соответствующим ни одному правилу фильтрации."
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/
 ---
 ## RuleBasedLabeling.AddElseRule method
 
-Добавляет метку, которая будет применяться к функциям, которые не соответствуют ни одному правилу фильтрации.
+Добавляет маркировку, которая будет применяться к объектам, не соответствующим ни одному правилу фильтрации.
 
 ```csharp
 public void AddElseRule(Labeling labeling)
@@ -22,13 +22,13 @@ public void AddElseRule(Labeling labeling)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Аргумент`null`. |
+| ArgumentNullException | Аргумент равен `null`. |
 
-### Смотрите также
+### См. также
 
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* пространство имен [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

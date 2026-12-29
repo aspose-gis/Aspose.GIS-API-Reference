@@ -1,14 +1,14 @@
 ---
-title: Projection.IsEquivalent
-second_title: Справочник по Aspose.GIS for .NET API
-description: Projection метод. Определяет эквивалентность двух проекций. Эквивалентные проекции сопоставляются долгота широта с x y таким же образом.
+title: "Projection.IsEquivalent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Projection. Определяет, являются ли две проекции эквивалентными. Эквивалентные проекции отображают долготу и широту в x и y одинаковым образом"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-Определяет эквивалентность двух проекций. Эквивалентные проекции сопоставляются (долгота, широта) с (x, y) таким же образом.
+Определяет, являются ли две проекции эквивалентными. Эквивалентные проекции отображают (долготу, широту) в (x, y) одинаковым способом.
 
 ```csharp
 public bool IsEquivalent(Projection other)
@@ -16,16 +16,16 @@ public bool IsEquivalent(Projection other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | Projection | Другая проекция |
+| другой | Projection | Другая проекция |
 
 ### Возвращаемое значение
 
-`true` если проекции эквивалентны,`false` в противном случае.
+`true`, если проекции эквивалентны, `false` в противном случае.
 
-### Смотрите также
+### См. также
 
 * class [Projection](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

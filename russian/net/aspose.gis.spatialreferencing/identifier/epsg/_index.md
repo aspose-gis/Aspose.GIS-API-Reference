@@ -1,14 +1,14 @@
 ---
-title: Identifier.Epsg
-second_title: Справочник по Aspose.GIS for .NET API
-description: Identifier метод. Создает новый идентификатор который представляет идентификатор EPSG с кодомepsgCode .
+title: "Identifier.Epsg"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Identifier. Создаёт новый Identifier, представляющий EPSG-идентификатор с кодом epsgCode"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.spatialreferencing/identifier/epsg/
 ---
 ## Identifier.Epsg method
 
-Создает новый идентификатор, который представляет идентификатор EPSG с кодом*epsgCode* .
+Создаёт новый Identifier, представляющий EPSG‑идентификатор с кодом *epsgCode*.
 
 ```csharp
 public static Identifier Epsg(int epsgCode)
@@ -16,16 +16,16 @@ public static Identifier Epsg(int epsgCode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| epsgCode | Int32 | EPSG-код. |
+| epsgCode | Int32 | Код EPSG. |
 
 ### Возвращаемое значение
 
-Новый идентификатор с[`AuthorityName`](../authorityname/) "ЭПСГ" и[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode* . Если*epsgCode* меньше 0 - возврат`null` ;
+Новый идентификатор с [`AuthorityName`](../authorityname/) "EPSG" и [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/)*epsgCode*. Если *epsgCode* меньше 0, вернуть `null`;
 
-### Смотрите также
+### См. также
 
 * class [Identifier](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../identifier/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

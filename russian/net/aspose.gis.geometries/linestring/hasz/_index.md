@@ -1,27 +1,27 @@
 ---
-title: LineString.HasZ
-second_title: Справочник по Aspose.GIS for .NET API
-description: LineString свойство. Получает значение указывающее имеет ли данный экземпляр координату Z.
+title: "LineString.HasZ"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство LineString. Возвращает значение, указывающее, содержит ли данный экземпляр координату Z"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.geometries/linestring/hasz/
 ---
 ## LineString.HasZ property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату Z.
+Получает значение, указывающее, имеет ли этот экземпляр координату Z.
 
 ```csharp
 public bool HasZ { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату Z; в противном случае,`false` .
+`true`, если данный экземпляр содержит координату Z; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [LineString](../)
-* пространство имен [Aspose.Gis.Geometries](../../linestring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

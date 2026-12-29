@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Convert
-second_title: Справочник по Aspose.GIS for .NET API
-description: VectorLayer метод. Преобразование слоя в другой формат.
+title: "VectorLayer.Convert"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод VectorLayer. Преобразует слой в другой формат."
 type: docs
-weight: 200
+weight: 220
 url: /ru/net/aspose.gis/vectorlayer/convert/
 ---
 ## Convert(string, FileDriver, string, FileDriver) {#convert_2}
 
-Преобразование слоя в другой формат.
+Преобразовать слой в другой формат.
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -26,20 +26,20 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой из путей`null`. |
+| ArgumentNullException | Один из путей имеет значение `null`. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver) {#convert}
 
-Преобразование слоя в другой формат.
+Преобразовать слой в другой формат.
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -57,21 +57,21 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой из путей`null`. |
+| ArgumentNullException | Один из путей имеет значение `null`. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(string, FileDriver, string, FileDriver, ConversionOptions) {#convert_3}
 
-Преобразование слоя в другой формат.
+Преобразовать слой в другой формат.
 
 ```csharp
 public static void Convert(string sourcePath, FileDriver sourceDriver, string destinationPath, 
@@ -84,32 +84,32 @@ public static void Convert(string sourcePath, FileDriver sourceDriver, string de
 | sourceDriver | FileDriver | Драйвер формата для исходного слоя. |
 | destinationPath | String | Путь к слою, который будет создан в результате преобразования. |
 | destinationDriver | FileDriver | Драйвер формата для целевого слоя. |
-| options | ConversionOptions | Варианты процедуры конвертации. |
+| параметры | ConversionOptions | Параметры процедуры преобразования. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой из путей`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Один из путей имеет значение `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Пространственная система отсчета, указанная в*options* не поддерживается*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ошибка преобразования геометрии объектов из исходной системы пространственной привязки в целевую систему пространственной привязки. |
+| NotSupportedException | Система координат, указанная в *options*, не поддерживается *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Преобразование геометрии объектов из исходной системы координат в целевую систему координат не удалось. |
 
-### Смотрите также
+### См. также
 
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Convert(AbstractPath, FileDriver, AbstractPath, FileDriver, ConversionOptions) {#convert_1}
 
-Преобразование слоя в другой формат.
+Преобразовать слой в другой формат.
 
 ```csharp
 public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver, 
@@ -122,26 +122,26 @@ public static void Convert(AbstractPath sourcePath, FileDriver sourceDriver,
 | sourceDriver | FileDriver | Драйвер формата для исходного слоя. |
 | destinationPath | AbstractPath | Путь к слою, который будет создан в результате преобразования. |
 | destinationDriver | FileDriver | Драйвер формата для целевого слоя. |
-| options | ConversionOptions | Варианты процедуры конвертации. |
+| параметры | ConversionOptions | Параметры процедуры преобразования. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Любой из путей`null`. |
-| ArgumentException | Объект параметров имеет неверный тип для этого драйвера. |
-| [GisException](../../gisexception/) | Ошибка чтения или записи функции в/из файла. |
+| ArgumentNullException | Один из путей имеет значение `null`. |
+| ArgumentException | Объект Options имеет неправильный тип для этого драйвера. |
+| [GisException](../../gisexception/) | Ошибка чтения или записи объекта в/из файла. |
 | IOException | Произошла ошибка ввода/вывода. |
-| NotSupportedException | Пространственная система отсчета, указанная в*options* не поддерживается*destinationDriver* . |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Ошибка преобразования геометрии объектов из исходной системы пространственной привязки в целевую систему пространственной привязки. |
+| NotSupportedException | Система координат, указанная в *options*, не поддерживается *destinationDriver*. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | Преобразование геометрии объектов из исходной системы координат в целевую систему координат не удалось. |
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [ConversionOptions](../../conversionoptions/)
 * class [VectorLayer](../)
-* пространство имен [Aspose.Gis](../../vectorlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

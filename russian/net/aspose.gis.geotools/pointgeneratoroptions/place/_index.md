@@ -1,7 +1,7 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: Справочник по Aspose.GIS for .NET API
-description: PointGeneratorOptions свойство. Режим размещения в сгенерированных ячейках.
+title: "PointGeneratorOptions.Place"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство PointGeneratorOptions. Режим размещения в сгенерированных ячейках"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.geotools/pointgeneratoroptions/place/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.gis.geotools/pointgeneratoroptions/place/
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* пространство имен [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

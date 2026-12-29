@@ -1,14 +1,14 @@
 ---
-title: Class DatabaseDriver
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.DatabaseDriver сорт. Драйвер для определенного формата базы данных.
+title: "Класс DatabaseDriver"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.DatabaseDriver. Драйвер для формата, основанного на конкретной базе данных"
 type: docs
-weight: 60
+weight: 1410
 url: /ru/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
 
-Драйвер для определенного формата базы данных.
+Драйвер для конкретного формата, основанного на базе данных.
 
 ```csharp
 public abstract class DatabaseDriver : Driver
@@ -20,10 +20,10 @@ public abstract class DatabaseDriver : Driver
 | --- | --- |
 | abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Открывает набор данных. |
 
-### Смотрите также
+### См. также
 
 * class [Driver](../driver/)
-* пространство имен [Aspose.Gis](../../aspose.gis/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Feature.GetValueOrDefault
-second_title: Справочник по Aspose.GIS for .NET API
-description: Feature метод. Получает значение атрибута илиDefaultValue если значение не установлено илинулевой .
+title: "Feature.GetValueOrDefault"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Feature. Получает значение атрибута или DefaultValue, если значение не установлено или равно null."
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/feature/getvalueordefault/
 ---
 ## GetValueOrDefault&lt;T&gt;(string) {#getvalueordefault_1}
 
-Получает значение атрибута или[`DefaultValue`](../../featureattribute/defaultvalue/) если значение не установлено или`нулевой` .
+Получает значение атрибута или [`DefaultValue`](../../featureattribute/defaultvalue/), если значение не установлено или `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName)
@@ -27,30 +27,30 @@ public T GetValueOrDefault<T>(string attributeName)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 | ArgumentException | Атрибут с таким именем не существует в этом слое. |
 | InvalidOperationException | Атрибут не заблокирован. |
-| InvalidOperationException | Значение этого атрибута не установлено для этой функции. |
-| InvalidCastException | Запрошенный тип не реализуетсяIConvertible. |
-| InvalidCastException | Значение атрибута`null`, но запрошенный тип является типом значения. |
-| FormatException | Не удалось выполнить преобразование, поскольку значение имеет неверный формат. |
-| OverflowException | Преобразование не выполнено из-за переполнения. |
+| InvalidOperationException | Значение этого атрибута не задано для этой функции. |
+| InvalidCastException | Запрошенный тип не реализует IConvertible. |
+| InvalidCastException | Значение атрибута равно `null`, но запрошенный тип является типом-значением. |
+| FormatException | Преобразование не удалось, потому что значение имеет неверный формат. |
+| OverflowException | Преобразование не удалось из‑за переполнения. |
 
-### Примечания
+## Примечания
 
-Этот метод автоматически преобразует значение в тип, запрошенный в параметре универсального типа.
+Этот метод автоматически преобразует значение к типу, указанному в параметре обобщенного типа.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../)
-* пространство имен [Aspose.Gis](../../feature/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault(string, object) {#getvalueordefault}
 
-Получает значение атрибута или[`DefaultValue`](../../featureattribute/defaultvalue/) если значение не установлено или`нулевой` .
+Получает значение атрибута или [`DefaultValue`](../../featureattribute/defaultvalue/), если значение не установлено или `null`.
 
 ```csharp
 public object GetValueOrDefault(string attributeName, object defaultValue = null)
@@ -59,7 +59,7 @@ public object GetValueOrDefault(string attributeName, object defaultValue = null
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | attributeName | String | Имя атрибута. |
-| defaultValue | Object | Возвращаемое значение, если значение атрибута отсутствует. Значение по умолчанию`null` . |
+| defaultValue | Object | Значение, которое возвращается, если значение атрибута отсутствует. Значение по умолчанию — `null`. |
 
 ### Возвращаемое значение
 
@@ -69,22 +69,22 @@ public object GetValueOrDefault(string attributeName, object defaultValue = null
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 | ArgumentException | Атрибут с таким именем не существует в этом слое. |
 | InvalidOperationException | Атрибут не заблокирован. |
-| InvalidOperationException | Значение этого атрибута не установлено для этой функции. |
+| InvalidOperationException | Значение этого атрибута не задано для этой функции. |
 
-### Смотрите также
+### См. также
 
 * class [Feature](../)
-* пространство имен [Aspose.Gis](../../feature/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GetValueOrDefault&lt;T&gt;(string, object) {#getvalueordefault_2}
 
-Получает значение атрибута или[`DefaultValue`](../../featureattribute/defaultvalue/) если значение не установлено или`нулевой` .
+Получает значение атрибута или [`DefaultValue`](../../featureattribute/defaultvalue/), если значение не установлено или `null`.
 
 ```csharp
 public T GetValueOrDefault<T>(string attributeName, object defaultValue)
@@ -94,7 +94,7 @@ public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 | --- | --- |
 | T | Желаемый тип значения. |
 | attributeName | Имя атрибута. |
-| defaultValue | Возвращаемое значение, если значение атрибута отсутствует. |
+| defaultValue | Значение, которое возвращается, если значение атрибута отсутствует. |
 
 ### Возвращаемое значение
 
@@ -104,23 +104,23 @@ public T GetValueOrDefault<T>(string attributeName, object defaultValue)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Имя атрибута`null`. |
+| ArgumentNullException | Имя атрибута равно `null`. |
 | ArgumentException | Атрибут с таким именем не существует в этом слое. |
 | InvalidOperationException | Атрибут не заблокирован. |
-| InvalidOperationException | Значение этого атрибута не установлено для этой функции. |
-| InvalidCastException | Запрошенный тип не реализуетсяIConvertible. |
-| InvalidCastException | Значение атрибута`null`, но запрошенный тип является типом значения. |
-| FormatException | Не удалось выполнить преобразование, поскольку значение имеет неверный формат. |
-| OverflowException | Преобразование не выполнено из-за переполнения. |
+| InvalidOperationException | Значение этого атрибута не задано для этой функции. |
+| InvalidCastException | Запрошенный тип не реализует IConvertible. |
+| InvalidCastException | Значение атрибута равно `null`, но запрошенный тип является типом-значением. |
+| FormatException | Преобразование не удалось, потому что значение имеет неверный формат. |
+| OverflowException | Преобразование не удалось из‑за переполнения. |
 
-### Примечания
+## Примечания
 
-Этот метод автоматически преобразует значение в тип, запрошенный в параметре универсального типа.
+Этот метод автоматически преобразует значение к типу, указанному в параметре обобщенного типа.
 
-### Смотрите также
+### См. также
 
 * class [Feature](../)
-* пространство имен [Aspose.Gis](../../feature/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

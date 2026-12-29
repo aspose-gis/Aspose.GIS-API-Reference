@@ -1,24 +1,24 @@
 ---
-title: SimpleLine.Offset
-second_title: Справочник по Aspose.GIS for .NET API
-description: SimpleLine свойство. Указывает смещение от исходной линии. При положительном расстоянии смещение будет слева от входной линии относительно направления линии. При отрицательном расстоянии оно будет справа.
+title: "SimpleLine.Offset"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство SimpleLine. Указывает смещение от исходной линии. Для положительного расстояния смещение будет находиться слева от входной линии относительно направления линии. Для отрицательного расстояния оно будет находиться справа."
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.rendering.symbolizers/simpleline/offset/
 ---
 ## SimpleLine.Offset property
 
-Указывает смещение от исходной линии. При положительном расстоянии смещение будет слева от входной линии (относительно направления линии). При отрицательном расстоянии оно будет справа.
+Указывает смещение от исходной линии. Для положительного расстояния смещение будет находиться слева от входной линии (относительно направления линии). Для отрицательного расстояния оно будет находиться справа.
 
 ```csharp
 public Measurement Offset { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Metered.SetMeteredKey
-second_title: Справочник по Aspose.GIS for .NET API
-description: Metered метод. Устанавливает лимитированный открытый и закрытый ключ
+title: "Metered.SetMeteredKey"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Metered. Устанавливает измеряемый публичный и приватный ключ"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis/metered/setmeteredkey/
 ---
 ## Metered.SetMeteredKey method
 
-Устанавливает лимитированный открытый и закрытый ключ
+Устанавливает публичный и приватный измеряемый ключ
 
 ```csharp
 public static void SetMeteredKey(string publicKey, string privateKey)
@@ -16,13 +16,13 @@ public static void SetMeteredKey(string publicKey, string privateKey)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| publicKey | String | открытый ключ |
-| privateKey | String | закрытый ключ |
+| publicKey | String | публичный ключ |
+| privateKey | String | приватный ключ |
 
-### Смотрите также
+### См. также
 
 * class [Metered](../)
-* пространство имен [Aspose.Gis](../../metered/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

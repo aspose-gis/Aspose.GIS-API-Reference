@@ -1,7 +1,7 @@
 ---
-title: Point.Equals
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point метод. Определяет равен ли указанный объект текущему объекту.
+title: "Point.Equals"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Point. Определяет, равен ли указанный объект текущему объекту"
 type: docs
 weight: 120
 url: /ru/net/aspose.gis.geometries/point/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | Object | Объект для сравнения с текущим объектом. |
+| obj | Object | Объект, с которым сравнивается текущий объект. |
 
 ### Возвращаемое значение
 
-true, если указанный объект равен текущему объекту; в противном случае ложно.
+true, если указанный объект равен текущему объекту; иначе — false.
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(IPoint other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | IPoint | Объект для сравнения с этим объектом. |
+| другой | IPoint | Объект для сравнения с этим объектом. |
 
 ### Возвращаемое значение
 
-true, если текущий объект равен*other* параметр; в противном случае ложно.
+true, если текущий объект равен параметру *other*; иначе — false.
 
-### Смотрите также
+### См. также
 
 * interface [IPoint](../../ipoint/)
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

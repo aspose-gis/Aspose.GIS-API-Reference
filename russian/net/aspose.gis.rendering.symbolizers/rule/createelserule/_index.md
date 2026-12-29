@@ -1,14 +1,14 @@
 ---
-title: Rule.CreateElseRule
-second_title: Справочник по Aspose.GIS for .NET API
-description: Rule метод. Создает новое правило которое применяет символизатор к объекту всякий раз когда он не соответствует ни одному правилу фильтрации.
+title: "Rule.CreateElseRule"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Rule метод. Создаёт новое правило, которое применяет символизатор к объекту, когда он не соответствует ни одному правилу фильтра"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 ---
 ## Rule.CreateElseRule method
 
-Создает новое правило, которое применяет символизатор к объекту всякий раз, когда он не соответствует ни одному правилу фильтрации.
+Создаёт новое правило, которое применяет символизатор к объекту, когда он не соответствует ни одному правилу фильтра.
 
 ```csharp
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
@@ -20,13 +20,13 @@ public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 
 ### Возвращаемое значение
 
-Новый объект правила.
+Новый объект Rule.
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

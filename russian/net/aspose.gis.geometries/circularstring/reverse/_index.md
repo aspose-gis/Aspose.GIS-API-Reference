@@ -1,23 +1,23 @@
 ---
-title: CircularString.Reverse
-second_title: Справочник по Aspose.GIS for .NET API
-description: CircularString метод. Обратный порядок точек в этомCircularString .
+title: "CircularString.Reverse"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CircularString. Меняет порядок точек в этом CircularString на обратный"
 type: docs
 weight: 170
 url: /ru/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-Обратный порядок точек в этом[`CircularString`](../) .
+Меняет порядок точек в этом [`CircularString`](../) на обратный.
 
 ```csharp
 public override void Reverse()
 ```
 
-### Смотрите также
+### См. также
 
 * class [CircularString](../)
-* пространство имен [Aspose.Gis.Geometries](../../circularstring/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

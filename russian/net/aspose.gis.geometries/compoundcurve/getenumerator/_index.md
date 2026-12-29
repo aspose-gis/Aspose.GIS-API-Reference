@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.GetEnumerator
-second_title: Справочник по Aspose.GIS for .NET API
-description: CompoundCurve метод. Возвращает перечислитель который выполняет итерацию по коллекции.
+title: "CompoundCurve.GetEnumerator"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод CompoundCurve. Возвращает перечислитель, который проходит по коллекции"
 type: docs
 weight: 150
 url: /ru/net/aspose.gis.geometries/compoundcurve/getenumerator/
 ---
 ## CompoundCurve.GetEnumerator method
 
-Возвращает перечислитель, который выполняет итерацию по коллекции.
+Возвращает перечислитель, который проходит по элементам коллекции.
 
 ```csharp
 public IEnumerator<ICurve> GetEnumerator()
@@ -16,13 +16,13 @@ public IEnumerator<ICurve> GetEnumerator()
 
 ### Возвращаемое значение
 
-Перечислитель, который можно использовать для перебора коллекции.
+Перечислитель, который можно использовать для перебора элементов коллекции.
 
-### Смотрите также
+### См. также
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* пространство имен [Aspose.Gis.Geometries](../../compoundcurve/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

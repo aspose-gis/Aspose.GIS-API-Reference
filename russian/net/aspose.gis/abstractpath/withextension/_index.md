@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.WithExtension
-second_title: Справочник по Aspose.GIS for .NET API
-description: AbstractPath метод. Возвращает новыйAbstractPath с расширением файла измененным на указанное значение.
+title: "AbstractPath.WithExtension"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод AbstractPath. Возвращает новый AbstractPath с изменённым расширением файла на указанное значение"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis/abstractpath/withextension/
 ---
 ## AbstractPath.WithExtension method
 
-Возвращает новый[`AbstractPath`](../) с расширением файла, измененным на указанное значение.
+Возвращает новый [`AbstractPath`](../) с изменённым расширением файла на указанное значение.
 
 ```csharp
 public virtual AbstractPath WithExtension(string newExtension)
@@ -20,16 +20,16 @@ public virtual AbstractPath WithExtension(string newExtension)
 
 ### Возвращаемое значение
 
-Новый[`AbstractPath`](../) , который указывает на файл в том же каталоге, но с новым расширением.
+Новый [`AbstractPath`](../), указывающий на файл в том же каталоге, но с новым расширением.
 
-### Примечания
+## Примечания
 
-Обычно наследник не должен переопределять этот метод. Реализация по умолчанию заменяет расширение и вызывает[`WithLocation`](../withlocation/) .
+Обычно наследнику не следует переопределять этот метод. Реализация по умолчанию заменяет расширение и вызывает [`WithLocation`](../withlocation/).
 
-### Смотрите также
+### См. также
 
 * class [AbstractPath](../)
-* пространство имен [Aspose.Gis](../../abstractpath/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

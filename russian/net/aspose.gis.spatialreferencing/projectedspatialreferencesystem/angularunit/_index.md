@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.AngularUnit
-second_title: Справочник по Aspose.GIS for .NET API
-description: ProjectedSpatialReferenceSystem свойство. Единица которая используется для угловых значений в этой SRS и для угловых параметровProjection . Соответствует угловой единицеBase .
+title: "ProjectedSpatialReferenceSystem.AngularUnit"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство ProjectedSpatialReferenceSystem. Единица, используемая для угловых значений в этой СРС и для угловых параметров проекции. Совпадает с угловой единицей Base"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/
 ---
 ## ProjectedSpatialReferenceSystem.AngularUnit property
 
-Единица, которая используется для угловых значений в этой SRS и для угловых параметров[`Projection`](../projection/) . Соответствует угловой единице[`Base`](../base/) .
+Единица, используемая для угловых значений в этой СРС и для угловых параметров [`Projection`](../projection/). Совпадает с угловой единицей [`Base`](../base/).
 
 ```csharp
 public abstract Unit AngularUnit { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

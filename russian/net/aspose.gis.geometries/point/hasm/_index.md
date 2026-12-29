@@ -1,27 +1,27 @@
 ---
-title: Point.HasM
-second_title: Справочник по Aspose.GIS for .NET API
-description: Point свойство. Получает значение указывающее имеет ли данный экземпляр координату M.
+title: "Point.HasM"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Point. Возвращает значение, указывающее, содержит ли этот экземпляр координату M"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.geometries/point/hasm/
 ---
 ## Point.HasM property
 
-Получает значение, указывающее, имеет ли данный экземпляр координату M.
+Возвращает значение, указывающее, имеет ли этот экземпляр координату M.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` если этот экземпляр имеет координату М; в противном случае,`false` .
+`true` если этот экземпляр содержит координату M; иначе `false`.
 
-### Смотрите также
+### См. также
 
 * class [Point](../)
-* пространство имен [Aspose.Gis.Geometries](../../point/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

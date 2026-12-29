@@ -1,14 +1,14 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.LatitudeAxis
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeographicSpatialReferenceSystemParameters свойство. Ось описывающая широту. По умолчанию ось с северным направлением.
+title: "GeographicSpatialReferenceSystemParameters.LatitudeAxis"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeographicSpatialReferenceSystemParameters. Ось, описывающая широту. По умолчанию — ось с направлением на север"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/latitudeaxis/
 ---
 ## GeographicSpatialReferenceSystemParameters.LatitudeAxis property
 
-Ось, описывающая широту. По умолчанию ось с северным направлением.
+Ось, описывающая широту. По умолчанию — ось, направленная на север.
 
 ```csharp
 public Axis LatitudeAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis LatitudeAxis { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | Выбрасывается из сеттера, если направление оси не заданоNorth илиSouth . |
+| ArgumentException | Выбрасывается из сеттера, если направление оси не Север или Юг. |
 
-### Смотрите также
+### См. также
 
 * class [Axis](../../axis/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* пространство имен [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

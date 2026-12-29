@@ -1,14 +1,14 @@
 ---
-title: Class KmlFeatureStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle сорт. Стили влияют на представление геометрии. Эти стили кодируются в разделе документа и имеют уникальный идентификатор для каждого стиля. В спецификации kml они называются общими стилями.
+title: "Класс KmlFeatureStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlFeatureStyle. Стили влияют на то, как представлена Geometry. Эти стили кодируются в разделе документа и имеют уникальный идентификатор для каждого стиля. Они известны как общие стили в спецификации kml."
 type: docs
-weight: 470
+weight: 2110
 url: /ru/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ---
 ## KmlFeatureStyle class
 
-Стили влияют на представление геометрии. Эти стили кодируются в разделе документа и имеют уникальный идентификатор для каждого стиля. В спецификации kml они называются «общими стилями».
+Стили влияют на то, как представлена геометрия. Эти стили кодируются в разделе документа и имеют уникальный идентификатор для каждого стиля. Они известны как 'общие стили' в спецификации KML.
 
 ```csharp
 public class KmlFeatureStyle : FeatureStyle
@@ -18,23 +18,23 @@ public class KmlFeatureStyle : FeatureStyle
 
 | Имя | Описание |
 | --- | --- |
-| [KmlFeatureStyle](kmlfeaturestyle/)() | Конструктор по умолчанию. |
+| [KmlFeatureStyle](kmlfeaturestyle/)() | Создать новый экземпляр. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | Указывает, как отображается всплывающая подсказка с описанием меток. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` . |
-| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | Указывает, как отображаются значки для точечных меток. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` . |
-| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | Указывает, как отрисовываются метки объекта. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` . |
-| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | Задает стиль рисования (цвет, цветовой режим и ширину линии) для всей геометрии линии. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` . |
-| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | Указывает, как функция отображается в представлении списка. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` . |
-| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | Задает стиль рисования для всех полигонов, включая выдавливание полигонов и выдавливание линий. Использование`null` для указания отсутствующего стиля. Значение по умолчанию:`null` . |
+| [Balloon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/balloon/) { get; set; } | Указывает, как рисуется баллон описания для меток. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`. |
+| [Icon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/) { get; set; } | Указывает, как рисуются значки для точечных меток. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`. |
+| [Label](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/label/) { get; set; } | Указывает, как рисуются подписи объекта Feature. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`. |
+| [Line](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/line/) { get; set; } | Указывает стиль рисования (цвет, режим цвета и ширина линии) для всей линейной геометрии. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`. |
+| [List](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/list/) { get; set; } | Указывает, как объект Feature отображается в представлении списка. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`. |
+| [Polygon](../../aspose.gis.formats.kml.styles/kmlfeaturestyle/polygon/) { get; set; } | Указывает стиль рисования для всех полигонов, включая экструдированные полигоны и экструдированные линии. Используйте `null`, чтобы указать отсутствие стиля. Значение по умолчанию — `null`. |
 
-### Смотрите также
+### См. также
 
 * class [FeatureStyle](../../aspose.gis/featurestyle/)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

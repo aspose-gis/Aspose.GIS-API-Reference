@@ -1,7 +1,7 @@
 ---
-title: Measurement.ToString
-second_title: Справочник по Aspose.GIS for .NET API
-description: Measurement метод. Возвращает этот экземпляр преобразованный в строку.
+title: "Measurement.ToString"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Measurement. Возвращает этот экземпляр, преобразованный в строку"
 type: docs
 weight: 110
 url: /ru/net/aspose.gis.rendering/measurement/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Строковое представление этого экземпляра.
 
-### Смотрите также
+### См. также
 
 * struct [Measurement](../)
-* пространство имен [Aspose.Gis.Rendering](../../measurement/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

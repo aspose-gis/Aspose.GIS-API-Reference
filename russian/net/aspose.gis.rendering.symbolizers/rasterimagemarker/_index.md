@@ -1,14 +1,14 @@
 ---
-title: Class RasterImageMarker
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Rendering.Symbolizers.RasterImageMarker сорт. Этот символизатор визуализирует предоставленное растровое изображение.
+title: "Класс RasterImageMarker"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Rendering.Symbolizers.RasterImageMarker. Этот символизатор отрисовывает предоставленное растровое изображение"
 type: docs
-weight: 1900
+weight: 4350
 url: /ru/net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 ---
 ## RasterImageMarker class
 
-Этот символизатор визуализирует предоставленное растровое изображение.
+Этот символизатор рендерит предоставленное растровое изображение.
 
 ```csharp
 public class RasterImageMarker : VectorSymbolizer
@@ -18,34 +18,34 @@ public class RasterImageMarker : VectorSymbolizer
 
 | Имя | Описание |
 | --- | --- |
-| [RasterImageMarker](rasterimagemarker/#constructor)(AbstractPath) | Инициализирует новый экземпляр`RasterImageMarker` сорт. |
-| [RasterImageMarker](rasterimagemarker/#constructor_1)(RasterImageMarker) | Инициализирует новый экземпляр`RasterImageMarker` сорт. |
-| [RasterImageMarker](rasterimagemarker/#constructor_2)(string) | Инициализирует новый экземпляр`RasterImageMarker` сорт. |
+| [RasterImageMarker](rasterimagemarker/#constructor)(AbstractPath) | Инициализирует новый экземпляр класса `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor_1)(RasterImageMarker) | Инициализирует новый экземпляр класса `RasterImageMarker`. |
+| [RasterImageMarker](rasterimagemarker/#constructor_2)(string) | Инициализирует новый экземпляр класса `RasterImageMarker`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | Обратный вызов, который используется для настройки этого символизатора перед визуализацией функции. |
-| [Height](../../aspose.gis.rendering.symbolizers/rasterimagemarker/height/) { get; set; } | Определяет высоту маркера. |
-| [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/) { get; set; } | указывает, какая сторона формы маркера будет выровнена по горизонтали с точкой. |
-| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/) { get; set; } | Задает горизонтальное смещение от точки до точки привязки формы. |
-| [Opacity](../../aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/) { get; set; } | Непрозрачность слоя. Значение по умолчанию — 1,0. |
-| [Rotation](../../aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/) { get; set; } | Задает поворот символа относительно его центральной точки в десятичных градусах. Положительные значения указывают на вращение по часовой стрелке, отрицательные значения указывают на вращение против часовой стрелки. |
-| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/) { get; set; } | Указывает, какая сторона формы маркера будет выровнена по вертикали с точкой. |
-| [VerticalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/) { get; set; } | Задает смещение по вертикали от местоположения точки до точки привязки формы. |
-| [Width](../../aspose.gis.rendering.symbolizers/rasterimagemarker/width/) { get; set; } | Определяет ширину маркера. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/) { get; set; } | Обратный вызов, используемый для настройки этого символизатора перед отрисовкой объекта. |
+| [Height](../../aspose.gis.rendering.symbolizers/rasterimagemarker/height/) { get; set; } | Указывает высоту маркера. |
+| [HorizontalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/) { get; set; } | указывает, какая сторона формы маркера будет выровнена по горизонтали с положением точки. |
+| [HorizontalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/horizontaloffset/) { get; set; } | Указывает горизонтальное смещение от положения точки до точки привязки формы. |
+| [Opacity](../../aspose.gis.rendering.symbolizers/rasterimagemarker/opacity/) { get; set; } | Непрозрачность слоя. Значение по умолчанию — 1.0. |
+| [Rotation](../../aspose.gis.rendering.symbolizers/rasterimagemarker/rotation/) { get; set; } | Указывает вращение символа вокруг его центральной точки в десятичных градусах. Положительные значения означают вращение по часовой стрелке, отрицательные — против часовой стрелки. |
+| [VerticalAnchorPoint](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticalanchorpoint/) { get; set; } | Указывает, какая сторона формы маркера будет выровнена вертикально с расположением точки. |
+| [VerticalOffset](../../aspose.gis.rendering.symbolizers/rasterimagemarker/verticaloffset/) { get; set; } | Указывает вертикальное смещение от расположения точки до точки привязки формы. |
+| [Width](../../aspose.gis.rendering.symbolizers/rasterimagemarker/width/) { get; set; } | Указывает ширину маркера. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Clone](../../aspose.gis.rendering.symbolizers/rasterimagemarker/clone/)() | Клонирует этот экземпляр. |
+| [Clone](../../aspose.gis.rendering.symbolizers/rasterimagemarker/clone/)() | Создаёт клон этого экземпляра. |
 
-### Смотрите также
+### См. также
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* пространство имен [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

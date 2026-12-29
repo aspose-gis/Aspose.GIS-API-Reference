@@ -1,14 +1,14 @@
 ---
-title: Polygon.GetInteriorRing
-second_title: Справочник по Aspose.GIS for .NET API
-description: Polygon метод. Получает внутреннее кольцо по его индексу.
+title: "Polygon.GetInteriorRing"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод Polygon. Получает внутреннее кольцо по его индексу"
 type: docs
 weight: 130
 url: /ru/net/aspose.gis.geometries/polygon/getinteriorring/
 ---
 ## Polygon.GetInteriorRing method
 
-Получает внутреннее кольцо по его индексу.
+Возвращает внутреннее кольцо по его индексу.
 
 ```csharp
 public ILinearRing GetInteriorRing(int index)
@@ -16,7 +16,7 @@ public ILinearRing GetInteriorRing(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | Int32 | Индекс. |
+| индекс | Int32 | Индекс. |
 
 ### Возвращаемое значение
 
@@ -26,13 +26,13 @@ public ILinearRing GetInteriorRing(int index)
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Индекс вне допустимого диапазона. |
+| ArgumentOutOfRangeException | Индекс выходит за пределы диапазона. |
 
-### Смотрите также
+### См. также
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* пространство имен [Aspose.Gis.Geometries](../../polygon/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

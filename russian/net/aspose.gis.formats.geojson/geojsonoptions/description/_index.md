@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.Description
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeoJsonOptions свойство. Описание на уровне коллекции объектов для создания слоя
+title: "GeoJsonOptions.Description"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeoJsonOptions. Описание на уровне коллекции объектов для создания слоя"
 type: docs
 weight: 60
 url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/description/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.geojson/geojsonoptions/description/
 public string Description { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [GeoJsonOptions](../)
-* пространство имен [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

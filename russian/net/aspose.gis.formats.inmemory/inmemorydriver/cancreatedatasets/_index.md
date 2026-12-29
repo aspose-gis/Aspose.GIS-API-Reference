@@ -1,27 +1,27 @@
 ---
-title: InMemoryDriver.CanCreateDatasets
-second_title: Справочник по Aspose.GIS for .NET API
-description: InMemoryDriver свойство. Получает значение указывающее может ли этот драйвер создавать наборы данных.
+title: "InMemoryDriver.CanCreateDatasets"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство InMemoryDriver. Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.inmemory/inmemorydriver/cancreatedatasets/
 ---
 ## InMemoryDriver.CanCreateDatasets property
 
-Получает значение, указывающее, может ли этот драйвер создавать наборы данных.
+Возвращает значение, указывающее, может ли этот драйвер создавать наборы данных.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
-`true` , если этот драйвер может создавать наборы данных; в противном случае,`false` .
+`true`, если этот драйвер может создавать наборы данных; иначе, `false`.
 
-### Смотрите также
+### См. также
 
 * class [InMemoryDriver](../)
-* пространство имен [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.InMemory](../../inmemorydriver/)
+* assembly [Aspose.GIS](../../../)
 
 

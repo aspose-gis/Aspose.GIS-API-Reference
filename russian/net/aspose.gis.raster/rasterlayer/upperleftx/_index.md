@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.UpperLeftX
-second_title: Справочник по Aspose.GIS for .NET API
-description: RasterLayer свойство. Получает xкоординату левого верхнего угла растра.
+title: "RasterLayer.UpperLeftX"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство RasterLayer. Возвращает координату X верхнего левого угла растра"
 type: docs
 weight: 80
 url: /ru/net/aspose.gis.raster/rasterlayer/upperleftx/
 ---
 ## RasterLayer.UpperLeftX property
 
-Получает x-координату левого верхнего угла растра.
+Получает координату x верхнего левого угла растра.
 
 ```csharp
 public abstract double UpperLeftX { get; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [RasterLayer](../)
-* пространство имен [Aspose.Gis.Raster](../../rasterlayer/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

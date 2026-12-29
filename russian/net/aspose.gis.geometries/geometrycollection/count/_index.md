@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.Count
-second_title: Справочник по Aspose.GIS for .NET API
-description: GeometryCollection свойство. Получает количество геометрий в этой коллекции.
+title: "GeometryCollection.Count"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство GeometryCollection. Возвращает количество геометрий в этой коллекции"
 type: docs
 weight: 20
 url: /ru/net/aspose.gis.geometries/geometrycollection/count/
 ---
 ## GeometryCollection.Count property
 
-Получает количество геометрий в этой коллекции.
+Возвращает количество геометрий в этой коллекции.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Стоимость имущества
+### Property Value
 
 Количество геометрий.
 
-### Смотрите также
+### См. также
 
 * class [GeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../geometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IGeometryCollection.ToEditable
-second_title: Справочник по Aspose.GIS for .NET API
-description: IGeometryCollection метод. Получает редактируемую копию этой геометрии.
+title: "IGeometryCollection.ToEditable"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод IGeometryCollection. Получает редактируемую копию этой геометрии"
 type: docs
 weight: 50
 url: /ru/net/aspose.gis.geometries/igeometrycollection/toeditable/
@@ -18,11 +18,11 @@ public GeometryCollection ToEditable()
 
 Редактируемая копия этой геометрии.
 
-### Смотрите также
+### См. также
 
 * class [GeometryCollection](../../geometrycollection/)
 * interface [IGeometryCollection](../)
-* пространство имен [Aspose.Gis.Geometries](../../igeometrycollection/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

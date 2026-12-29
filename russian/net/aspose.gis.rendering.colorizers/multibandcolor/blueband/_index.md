@@ -1,24 +1,24 @@
 ---
-title: MultiBandColor.BlueBand
-second_title: Справочник по Aspose.GIS for .NET API
-description: MultiBandColor свойство. Определяет синий компонент для нашего растра.
+title: "MultiBandColor.BlueBand"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство MultiBandColor. Указывает синий компонент нашего растра"
 type: docs
 weight: 30
 url: /ru/net/aspose.gis.rendering.colorizers/multibandcolor/blueband/
 ---
 ## MultiBandColor.BlueBand property
 
-Определяет синий компонент для нашего растра.
+Задает синий компонент нашего растрового изображения.
 
 ```csharp
 public BandColor BlueBand { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* пространство имен [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

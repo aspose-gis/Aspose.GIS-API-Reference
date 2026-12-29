@@ -1,7 +1,7 @@
 ---
-title: KmlIconStyle.KmlIconStyle
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlIconStyle строитель. Конструктор по умолчанию.
+title: "KmlIconStyle.KmlIconStyle"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Конструктор KmlIconStyle. Конструктор по умолчанию"
 type: docs
 weight: 10
 url: /ru/net/aspose.gis.formats.kml.styles/kmliconstyle/kmliconstyle/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmliconstyle/kmliconstyle/
 public KmlIconStyle()
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlIconStyle](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

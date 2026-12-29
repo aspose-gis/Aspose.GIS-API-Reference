@@ -1,7 +1,7 @@
 ---
-title: KmlCoordinate.Y
-second_title: Справочник по Aspose.GIS for .NET API
-description: KmlCoordinate свойство. Компонент Y точки. Значение по умолчанию  05.
+title: "KmlCoordinate.Y"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство KmlCoordinate. Компонент Y точки. Значение по умолчанию — 0.5"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/y/
@@ -14,10 +14,10 @@ url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/y/
 public double Y { get; set; }
 ```
 
-### Смотрите также
+### См. также
 
 * class [KmlCoordinate](../)
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

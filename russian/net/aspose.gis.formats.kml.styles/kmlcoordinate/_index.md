@@ -1,14 +1,14 @@
 ---
-title: Class KmlCoordinate
-second_title: Справочник по Aspose.GIS for .NET API
-description: Aspose.Gis.Formats.Kml.Styles.KmlCoordinate сорт. Задает систему координат изображения.
+title: "Класс KmlCoordinate"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Класс Aspose.Gis.Formats.Kml.Styles.KmlCoordinate. Указывает систему координат изображения."
 type: docs
-weight: 450
+weight: 2090
 url: /ru/net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ---
 ## KmlCoordinate class
 
-Задает систему координат изображения.
+Указывает систему координат изображения.
 
 ```csharp
 public class KmlCoordinate
@@ -20,18 +20,18 @@ public class KmlCoordinate
 | --- | --- |
 | [KmlCoordinate](kmlcoordinate/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
 | [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | Компонент X точки. Значение по умолчанию — 0,5. |
-| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | Единицы, в которых указано значение X. Значение по умолчаниюFraction . |
+| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | Единицы измерения, в которых задаётся значение X. Значение по умолчанию — Fraction. |
 | [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | Компонент Y точки. Значение по умолчанию — 0,5. |
-| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Единицы, в которых указано значение Y. Значение по умолчаниюFraction. |
+| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Единицы измерения, в которых задаётся значение Y. Значение по умолчанию — Fraction. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* сборка [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

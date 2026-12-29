@@ -1,14 +1,14 @@
 ---
-title: Map.Extent
-second_title: Справочник по Aspose.GIS for .NET API
-description: Map свойство. Указывает границы карты для визуализации. Если установлено значениеnull  экстент вычисляется во время рендеринга чтобы включить всю геометрию во всех слоях.
+title: "Map.Extent"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Свойство Map. Указывает границы карты для отрисовки. Если установить в null, область вычисляется во время отрисовки, чтобы включить все геометрии во всех слоях"
 type: docs
 weight: 40
 url: /ru/net/aspose.gis.rendering/map/extent/
 ---
 ## Map.Extent property
 
-Указывает границы карты для визуализации. Если установлено значение`null` , экстент вычисляется во время рендеринга, чтобы включить всю геометрию во всех слоях.
+Указывает границы карты для отрисовки. Если установлено `null`, область вычисляется во время отрисовки, чтобы включить все геометрии во всех слоях.
 
 ```csharp
 public Extent Extent { get; set; }
@@ -18,17 +18,17 @@ public Extent Extent { get; set; }
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) является`false`.[`Width`](../../../aspose.gis/extent/width/) меньше или равно нулю.[`Height`](../../../aspose.gis/extent/height/) меньше или равно нулю.[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) является`null`. |
+| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) равно `false`.[`Width`](../../../aspose.gis/extent/width/) меньше или равно нулю.[`Height`](../../../aspose.gis/extent/height/) меньше или равно нулю.[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) равно `null`. |
 
-### Примечания
+## Примечания
 
-Если система пространственной привязки экстента не равна системе пространственной привязки карты, экстент трансформируется в целевую систему пространственной привязки во время рендеринга.
+Если система координат области не равна системе координат карты, область преобразуется в целевую систему координат во время отрисовки.
 
-### Смотрите также
+### См. также
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Map](../)
-* пространство имен [Aspose.Gis.Rendering](../../map/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: MapLayersGenerator.ProduceMap
-second_title: Справочник по Aspose.GIS for .NET API
-description: MapLayersGenerator метод. Создать карту.
+title: "MapLayersGenerator.ProduceMap"
+second_title: "Справочник API Aspose.GIS для .NET"
+description: "Метод MapLayersGenerator. Создать карту"
 type: docs
-weight: 20
+weight: 30
 url: /ru/net/aspose.gis.geotools.mapbuilder/maplayersgenerator/producemap/
 ---
 ## MapLayersGenerator.ProduceMap method
@@ -16,18 +16,18 @@ public static Map ProduceMap(MapGeneratorOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| options | MapGeneratorOptions | Параметры генератора карт. |
+| параметры | MapGeneratorOptions | Параметры генератора карты. |
 
 ### Возвращаемое значение
 
-Завершенная карта.
+Готовая карта.
 
-### Смотрите также
+### См. также
 
 * class [Map](../../../aspose.gis.rendering/map/)
 * class [MapGeneratorOptions](../../mapgeneratoroptions/)
 * class [MapLayersGenerator](../)
-* пространство имен [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
-* сборка [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../maplayersgenerator/)
+* assembly [Aspose.GIS](../../../)
 
 
