@@ -1,23 +1,23 @@
 ---
-title: NearPointsCleanerOptions.Distance
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: NearPointsCleanerOptions 재산. 검사 매개변수가 다른 지점에 가까운 지점입니다. 기본값은 0. 입니다.
+title: "NearPointsCleanerOptions.Distance"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "NearPointsCleanerOptions 속성. 점이 다른 점에 가까운지를 확인하는 매개변수입니다. 기본값은 0입니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geotools/nearpointscleaneroptions/distance/
 ---
 ## NearPointsCleanerOptions.Distance property
 
-검사 매개변수가 다른 지점에 가까운 지점입니다. 기본값은 0. 입니다.
+점이 다른 점에 가까운지를 확인하는 매개변수입니다. 기본값은 0입니다.
 
 ```csharp
 public double Distance { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [NearPointsCleanerOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

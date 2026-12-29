@@ -1,7 +1,7 @@
 ---
-title: RasterRect.X
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterRect 재산. 시작 열x 좌표을 가져옵니다.
+title: "RasterRect.X"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterRect 속성. 시작 열 x좌표를 가져옵니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.raster/rasterrect/x/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.raster/rasterrect/x/
 public int X { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterRect](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterrect/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

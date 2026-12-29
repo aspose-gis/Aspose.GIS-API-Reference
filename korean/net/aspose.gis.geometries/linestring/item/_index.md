@@ -1,41 +1,41 @@
 ---
-title: LineString.Item
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LineString 재산. 가져오거나 설정합니다.IPoint 지정된 index. 에서
+title: "LineString.Item"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LineString 속성. 지정된 인덱스에 있는 IPoint를 가져오거나 설정합니다"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.geometries/linestring/item/
 ---
 ## LineString indexer
 
-가져오거나 설정합니다.[`IPoint`](../../ipoint/) 지정된 index. 에서
+지정된 인덱스에 있는 [`IPoint`](../../ipoint/)를 가져오거나 설정합니다.
 
 ```csharp
 public IPoint this[int index] { get; set; }
 ```
 
-| 모수 | 설명 |
+| 매개변수 | 설명 |
 | --- | --- |
-| index | 색인. |
+| 인덱스 | 인덱스입니다. |
 
-### 자산 가치
+### Property Value
 
-[`IPoint`](../../ipoint/) .
+해당 [`IPoint`](../../ipoint/).
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다. |
-| ArgumentNullException | 값은`null`. |
+| ArgumentNullException | 값이 `null`입니다. |
 | ArgumentException | 포인트가 비어 있습니다. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 이 기하학의[`SpatialReferenceSystem`](../spatialreferencesystem/) 인수의 둘 다 아니다`null` 그리고 서로 같지 않습니다. |
+| ArgumentException | `[SpatialReferenceSystem](../../igeometry/spatialreferencesystem/)`와 인수의 [SpatialReferenceSystem](../spatialreferencesystem/)은 모두 `null`이 아니며 서로 같지 않습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../linestring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

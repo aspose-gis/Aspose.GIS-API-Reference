@@ -1,7 +1,7 @@
 ---
-title: PointGeneratorOptions.Count
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PointGeneratorOptions 재산. 생성할 포인트 수.
+title: "PointGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PointGeneratorOptions 속성. 생성할 포인트 수"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geotools/pointgeneratoroptions/count/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.geotools/pointgeneratoroptions/count/
 public int Count { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PointGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

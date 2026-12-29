@@ -1,7 +1,7 @@
 ---
-title: MarkerPatternFill.HorizontalInterval
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MarkerPatternFill 재산. 마커 사이의 수평 간격을 지정합니다.
+title: "MarkerPatternFill.HorizontalInterval"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MarkerPatternFill 속성. 마커 사이의 수평 간격을 지정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterval/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontalinterv
 public Measurement HorizontalInterval { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ILinearRing.IsClockwise
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ILinearRing 방법. 링이 시계 방향으로 감기는지 여부를 결정합니다.
+title: "ILinearRing.IsClockwise"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ILinearRing 메서드. 링이 시계 방향으로 감겼는지 판단합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/ilinearring/isclockwise/
 ---
 ## ILinearRing.IsClockwise method
 
-링이 시계 방향으로 감기는지 여부를 결정합니다.
+링이 시계 방향으로 감겼는지 확인합니다
 
 ```csharp
 public bool IsClockwise()
@@ -16,12 +16,12 @@ public bool IsClockwise()
 
 ### 반환 값
 
-`true` 시계 방향이면; 그렇지 않으면`false`.
+`true`이면 시계 방향이며, 그렇지 않으면 `false`입니다.
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILinearRing](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../ilinearring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

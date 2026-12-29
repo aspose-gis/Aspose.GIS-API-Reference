@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystem.HasGeographicDatum
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicSpatialReferenceSystem 재산. 반환true  지리적 SRS는 항상 본초 자오선을 갖기 때문에.
+title: "GeographicSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicSpatialReferenceSystem 속성. 지리 SRS는 항상 본초 자오선을 가지고 있으므로 true를 반환합니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/hasgeographicdatum/
 ---
 ## GeographicSpatialReferenceSystem.HasGeographicDatum property
 
-반환`true` , 지리적 SRS는 항상 본초 자오선을 갖기 때문에.
+`true`를 반환합니다, 지리적 SRS는 항상 기본 자오선을 가지고 있기 때문입니다.
 
 ```csharp
 public bool HasGeographicDatum { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

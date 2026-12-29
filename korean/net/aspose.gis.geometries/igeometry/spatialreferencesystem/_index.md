@@ -1,24 +1,24 @@
 ---
-title: IGeometry.SpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IGeometry 재산. 이 인스턴스의 SpatialReferenceSystem을 가져옵니다. 이 속성은 다음과 같을 수 있습니다.null  SpatialReferenceSystem이 알려지지 않은 경우.
+title: "IGeometry.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IGeometry 속성. 이 인스턴스의 SpatialReferenceSystem을 가져옵니다. SpatialReferenceSystem이 알려지지 않은 경우 이 속성은 null일 수 있습니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.geometries/igeometry/spatialreferencesystem/
 ---
 ## IGeometry.SpatialReferenceSystem property
 
-이 인스턴스의 SpatialReferenceSystem을 가져옵니다. 이 속성은 다음과 같을 수 있습니다.`null` , SpatialReferenceSystem이 알려지지 않은 경우.
+이 인스턴스의 SpatialReferenceSystem을 가져옵니다. SpatialReferenceSystem을 알 수 없는 경우 이 속성은 `null`일 수 있습니다.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * interface [IGeometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../igeometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

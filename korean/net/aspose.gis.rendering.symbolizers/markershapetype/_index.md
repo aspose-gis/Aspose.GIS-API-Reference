@@ -1,33 +1,33 @@
 ---
-title: Enum MarkerShapeType
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.MarkerShapeType 열거형. 마커의 모양 유형입니다.
+title: "열거형 MarkerShapeType"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Symbolizers.MarkerShapeType 열거형. 마커의 형태 유형"
 type: docs
-weight: 1870
+weight: 4320
 url: /ko/net/aspose.gis.rendering.symbolizers/markershapetype/
 ---
 ## MarkerShapeType enumeration
 
-마커의 모양 유형입니다.
+마커의 형태 유형입니다.
 
 ```csharp
 public enum MarkerShapeType
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| Circle | `0` | 원 모양. |
-| Triangle | `1` | 삼각형 모양. |
+| Circle | `0` | 원형. |
+| Triangle | `1` | 삼각형. |
 | Square | `2` | 사각형. |
 | Star | `3` | 별 모양. |
-| Cross | `4` | 십자가 모양. |
+| Cross | `4` | 십자 모양. |
 | X | `5` | 'X' 문자 모양. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

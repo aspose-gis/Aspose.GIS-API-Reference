@@ -1,23 +1,23 @@
 ---
-title: CircularString.Count
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CircularString 재산. 에 있는 포인트 수를 가져옵니다.CircularString .
+title: "CircularString.Count"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CircularString 속성. CircularString의 점 개수를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/circularstring/count/
 ---
 ## CircularString.Count property
 
-에 있는 포인트 수를 가져옵니다.[`CircularString`](../) .
+[`CircularString`](../)의 점 개수를 가져옵니다.
 
 ```csharp
 public int Count { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [CircularString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../circularstring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

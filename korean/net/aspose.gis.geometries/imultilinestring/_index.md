@@ -1,29 +1,29 @@
 ---
-title: Interface IMultiLineString
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.IMultiLineString 상호 작용. AMultiLineString 일차원적이다GeometryCollection 그의 요소는LineString s.
+title: "인터페이스 IMultiLineString"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.IMultiLineString 인터페이스. MultiLineString은 요소가 LineString인 일차원 GeometryCollection입니다."
 type: docs
-weight: 1050
+weight: 2830
 url: /ko/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-A[`MultiLineString`](../multilinestring/) 일차원적이다[`GeometryCollection`](../geometrycollection/) 그의 요소는[`LineString`](../linestring/) s.
+다음 [`MultiLineString`](../multilinestring/)은 요소가 [`LineString`](../linestring/)인 1차원 [`GeometryCollection`](../geometrycollection/)입니다.
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | 이 지오메트리의 편집 가능한 복사본을 가져옵니다. |
+| [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | 이 기하의 편집 가능한 복사본을 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IMultiCurve](../imulticurve/)
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

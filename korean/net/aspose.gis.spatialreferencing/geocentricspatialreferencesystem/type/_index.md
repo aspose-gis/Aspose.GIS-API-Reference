@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.Type
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystem 재산. 반환Geocentric .
+title: "GeocentricSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystem 속성. Geocentric을 반환합니다"
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/type/
 ---
 ## GeocentricSpatialReferenceSystem.Type property
 
-반환Geocentric .
+Geocentric을 반환합니다.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [GeocentricSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

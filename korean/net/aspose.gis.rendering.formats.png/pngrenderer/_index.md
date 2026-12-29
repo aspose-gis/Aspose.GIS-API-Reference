@@ -1,30 +1,30 @@
 ---
-title: Class PngRenderer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Formats.Png.PngRenderer 수업. ARenderer 렌더링Map PNG 파일로.
+title: "클래스 PngRenderer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Formats.Png.PngRenderer 클래스. 맵을 PNG 파일로 렌더링하는 Renderer입니다."
 type: docs
-weight: 1580
+weight: 4030
 url: /ko/net/aspose.gis.rendering.formats.png/pngrenderer/
 ---
 ## PngRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) 렌더링[`Map`](../../aspose.gis.rendering/map/) PNG 파일로.
+[`Renderer`](../../aspose.gis.rendering/renderer/)가 [`Map`](../../aspose.gis.rendering/map/)을 PNG 파일로 렌더링합니다.
 
 ```csharp
 public class PngRenderer : Renderer
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | 지도를 렌더링합니다. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | 지도를 렌더링합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* 네임스페이스 [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Png](../../aspose.gis.rendering.formats.png/)
+* assembly [Aspose.GIS](../../)
 
 

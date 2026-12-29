@@ -1,9 +1,9 @@
 ---
-title: Class RasterRect
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Raster.RasterRect 수업. 래스터 셀 블록.
+title: "클래스 RasterRect"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Raster.RasterRect 클래스. 래스터 셀 블록"
 type: docs
-weight: 1410
+weight: 3850
 url: /ko/net/aspose.gis.raster/rasterrect/
 ---
 ## RasterRect class
@@ -18,26 +18,26 @@ public class RasterRect
 
 | 이름 | 설명 |
 | --- | --- |
-| [RasterRect](rasterrect/)(int, int, int, int) | 인스턴스 생성`RasterRect` . |
+| [RasterRect](rasterrect/)(int, int, int, int) | `RasterRect` 인스턴스를 생성합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
 | [Height](../../aspose.gis.raster/rasterrect/height/) { get; } | 높이(행 수)를 가져옵니다. |
-| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | 너비를 가져옵니다(열 수). |
+| [Width](../../aspose.gis.raster/rasterrect/width/) { get; } | 너비(열 수)를 가져옵니다. |
 | [X](../../aspose.gis.raster/rasterrect/x/) { get; } | 시작 열(x 좌표)을 가져옵니다. |
 | [Y](../../aspose.gis.raster/rasterrect/y/) { get; } | 시작 행(y 좌표)을 가져옵니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | 현재 개체를 나타내는 문자열을 반환합니다. |
+| override [ToString](../../aspose.gis.raster/rasterrect/tostring/)() | 현재 객체를 나타내는 문자열을 반환합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeographicDatum.Etrs89
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicDatum 재산. ETRS 89 데이텀.
+title: "GeographicDatum.Etrs89"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicDatum 속성. ETRS 89 기준점"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/geographicdatum/etrs89/
 ---
 ## GeographicDatum.Etrs89 property
 
-ETRS 89 데이텀.
+ETRS 89 기준.
 
 ```csharp
 public static GeographicDatum Etrs89 { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicDatum](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: Polygon.InteriorRingsCount
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Polygon 재산. 내부 링의 수를 가져옵니다.
+title: "Polygon.InteriorRingsCount"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Polygon 속성. 내부 링의 개수를 가져옵니다"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.geometries/polygon/interiorringscount/
 ---
 ## Polygon.InteriorRingsCount property
 
-내부 링의 수를 가져옵니다.
+내부 링의 개수를 가져옵니다.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-내부 링의 수입니다.
+내부 링의 개수.
 
-### 또한보십시오
+### 또 보기
 
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

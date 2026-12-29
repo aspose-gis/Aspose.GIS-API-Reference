@@ -1,30 +1,30 @@
 ---
-title: Class SvgRenderer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Formats.Svg.SvgRenderer 수업. ARenderer 렌더링Map SVG 파일로.
+title: "클래스 SvgRenderer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Formats.Svg.SvgRenderer 클래스. 맵을 SVG 파일로 렌더링하는 렌더러."
 type: docs
-weight: 1590
+weight: 4040
 url: /ko/net/aspose.gis.rendering.formats.svg/svgrenderer/
 ---
 ## SvgRenderer class
 
-A[`Renderer`](../../aspose.gis.rendering/renderer/) 렌더링[`Map`](../../aspose.gis.rendering/map/) SVG 파일로.
+[`Renderer`](../../aspose.gis.rendering/renderer/)를 사용하여 [`Map`](../../aspose.gis.rendering/map/)을 SVG 파일로 렌더링합니다.
 
 ```csharp
 public class SvgRenderer : Renderer
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, AbstractPath) | 지도를 렌더링합니다. |
 | [Render](../../aspose.gis.rendering/renderer/render/)(Map, string) | 지도를 렌더링합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Renderer](../../aspose.gis.rendering/renderer/)
-* 네임스페이스 [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Formats.Svg](../../aspose.gis.rendering.formats.svg/)
+* assembly [Aspose.GIS](../../)
 
 

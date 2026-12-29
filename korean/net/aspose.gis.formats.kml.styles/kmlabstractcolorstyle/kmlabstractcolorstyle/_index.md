@@ -1,23 +1,23 @@
 ---
-title: KmlAbstractColorStyle.KmlAbstractColorStyle
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlAbstractColorStyle 건설자. 기본 생성자입니다.
+title: "KmlAbstractColorStyle.KmlAbstractColorStyle"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlAbstractColorStyle 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.formats.kml.styles/kmlabstractcolorstyle/kmlabstractcolorstyle/
 ---
 ## KmlAbstractColorStyle constructor
 
-기본 생성자입니다.
+기본 생성자.
 
 ```csharp
 public KmlAbstractColorStyle()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [KmlAbstractColorStyle](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlabstractcolorstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

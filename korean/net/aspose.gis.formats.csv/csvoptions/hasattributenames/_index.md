@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.HasAttributeNames
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CsvOptions 재산. 속성 이름이 있는 헤더 행이 있는지 확인합니다. 기본값은true .
+title: "CsvOptions.HasAttributeNames"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CsvOptions 속성. 속성 이름이 포함된 헤더 행이 존재하는지 결정합니다. 기본값은 true입니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.formats.csv/csvoptions/hasattributenames/
 ---
 ## CsvOptions.HasAttributeNames property
 
-속성 이름이 있는 헤더 행이 있는지 확인합니다. 기본값은`true` .
+속성 이름이 포함된 헤더 행이 존재하는지 결정합니다. 기본값은 `true`입니다.
 
 ```csharp
 public bool HasAttributeNames { get; set; }
 ```
 
-### 비고
+## 비고
 
-의 경우`true` ㅏ[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) 헤더 행에 따라 이름이 지정됩니다. 그렇지 않으면 다음과 같이 이름이 지정됩니다.`field_1, field_2 등`
+`true`인 경우, [`Attributes`](../../../aspose.gis/vectorlayer/attributes/)는 헤더 행에 따라 이름이 지정됩니다. 그렇지 않으면 `field_1, field_2, etc.`와 같이 이름이 지정됩니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [CsvOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

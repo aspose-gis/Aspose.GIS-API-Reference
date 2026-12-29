@@ -1,9 +1,9 @@
 ---
-title: Enum FillStyle
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.FillStyle 열거형. 채우기 패턴을 지정합니다.
+title: "열거형 FillStyle"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.FillStyle 열거형. 채우기 패턴을 지정합니다."
 type: docs
-weight: 1550
+weight: 4000
 url: /ko/net/aspose.gis.rendering/fillstyle/
 ---
 ## FillStyle enumeration
@@ -14,22 +14,22 @@ url: /ko/net/aspose.gis.rendering/fillstyle/
 public enum FillStyle
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| Solid | `0` | 솔리드 채우기. |
-| None | `1` | 채우지 마십시오. |
-| HorizontalHatch | `2` | 수평선의 패턴. |
-| VerticalHatch | `3` | 수직선 패턴입니다. |
-| CrossHatch | `4` | 교차하는 수평선과 수직선의 패턴. |
-| ForwardDiagonalHatch | `5` | 왼쪽 상단에서 오른쪽 하단으로 이어지는 대각선 패턴. |
-| BackwardDiagonalHatch | `6` | 오른쪽 상단에서 왼쪽 하단으로 이어지는 대각선의 패턴입니다. |
-| DiagonalCrossHatch | `7` | 십자형 대각선 패턴입니다. |
+| Solid | `0` | 단색 채우기. |
+| None | `1` | 채우지 마세요. |
+| HorizontalHatch | `2` | 수평선 패턴. |
+| VerticalHatch | `3` | 수직선 패턴. |
+| CrossHatch | `4` | 교차하는 수평선과 수직선 패턴. |
+| ForwardDiagonalHatch | `5` | 왼쪽 위에서 오른쪽 아래로 대각선으로 그어진 선 패턴. |
+| BackwardDiagonalHatch | `6` | 오른쪽 위에서 왼쪽 아래로 대각선으로 그어진 선 패턴. |
+| DiagonalCrossHatch | `7` | 교차 대각선 선 패턴. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

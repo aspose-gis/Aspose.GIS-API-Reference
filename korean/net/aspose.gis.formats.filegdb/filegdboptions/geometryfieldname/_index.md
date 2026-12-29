@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.GeometryFieldName
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FileGdbOptions 재산. 기하학 필드의 이름입니다.
+title: "FileGdbOptions.GeometryFieldName"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FileGdbOptions 속성. 기하 필드의 이름"
 type: docs
-weight: 40
+weight: 50
 url: /ko/net/aspose.gis.formats.filegdb/filegdboptions/geometryfieldname/
 ---
 ## FileGdbOptions.GeometryFieldName property
 
-기하학 필드의 이름입니다.
+지오메트리 필드의 이름.
 
 ```csharp
 public string GeometryFieldName { get; set; }
@@ -16,18 +16,18 @@ public string GeometryFieldName { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 값은 유효한 필드 이름이 아닙니다. 유효한 필드 이름은 다음과 같아야 합니다.  아니다`null` 그리고 비어있지 않다라틴 문자 또는 밑줄로 시작라틴 문자, 숫자 또는 밑줄만 포함 |
+| ArgumentException | 값이 유효한 필드 이름이 아닙니다. 유효한 필드 이름은 다음을 만족해야 합니다: `null` 이 아니고 비어 있지 않아야 함, 라틴 문자 또는 언더스코어로 시작해야 함, 라틴 문자, 숫자 또는 언더스코어만 포함해야 함 |
 
-### 비고
+## 비고
 
-이것은 생성 옵션이며 읽기에 영향을 주지 않습니다. 도형 필드(열)의 이름을 정의합니다. 기본값은 "SHAPE"입니다. [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) 이름이 이 속성의 값과 같은 경우 then 이 속성의 이름이 바뀝니다.
+이 옵션은 생성 옵션이며 읽기 및 편집에 영향을 주지 않습니다. 기하 필드(열)의 이름을 정의합니다. 기본값은 "SHAPE" 입니다. [`Attributes`](../../../aspose.gis/vectorlayer/attributes/)에 있는 속성 중 이름이 이 속성 값과 동일한 경우 해당 속성의 이름이 변경됩니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [FileGdbOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

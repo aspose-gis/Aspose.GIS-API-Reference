@@ -1,7 +1,7 @@
 ---
-title: MarkerLine.Marker
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MarkerLine 재산. 라인을 따라 마커 심볼라이저를 지정합니다.
+title: "MarkerLine.Marker"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MarkerLine 속성. 라인에 따라 마커 심볼라이저를 지정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.rendering.symbolizers/markerline/marker/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.rendering.symbolizers/markerline/marker/
 public VectorSymbolizer Marker { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [MarkerLine](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

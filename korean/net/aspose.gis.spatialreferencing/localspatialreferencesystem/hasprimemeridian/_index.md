@@ -1,23 +1,23 @@
 ---
-title: LocalSpatialReferenceSystem.HasPrimeMeridian
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LocalSpatialReferenceSystem 재산. 반환false  Local SRS에는 본초 자오선이 없기 때문에.
+title: "LocalSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LocalSpatialReferenceSystem 속성. Local SRS에는 본초 자오선이 없으므로 false를 반환합니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasprimemeridian/
 ---
 ## LocalSpatialReferenceSystem.HasPrimeMeridian property
 
-반환`false` , Local SRS에는 본초 자오선이 없기 때문에.
+Local SRS에 기본 자오선이 없으므로 `false`를 반환합니다.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LocalSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

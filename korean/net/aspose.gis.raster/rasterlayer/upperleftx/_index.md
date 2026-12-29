@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.UpperLeftX
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterLayer 재산. 래스터 왼쪽 위 모서리의 x 좌표를 가져옵니다.
+title: "RasterLayer.UpperLeftX"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterLayer 속성. 래스터 왼쪽 위 모서리의 x좌표를 가져옵니다"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.raster/rasterlayer/upperleftx/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.raster/rasterlayer/upperleftx/
 public abstract double UpperLeftX { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterLayer](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

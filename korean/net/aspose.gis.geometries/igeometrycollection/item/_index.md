@@ -1,38 +1,38 @@
 ---
-title: IGeometryCollection.Item
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IGeometryCollection 재산. 가져오기IGeometry 지정된 index. 에서
+title: "IGeometryCollection.Item"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IGeometryCollection 속성. 지정된 인덱스의 IGeometry를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/igeometrycollection/item/
 ---
 ## IGeometryCollection indexer
 
-가져오기[`IGeometry`](../../igeometry/) 지정된 index. 에서
+지정된 인덱스의 [`IGeometry`](../../igeometry/)를 가져옵니다.
 
 ```csharp
 public IGeometry this[int index] { get; }
 ```
 
-| 모수 | 설명 |
+| 매개변수 | 설명 |
 | --- | --- |
-| index | 색인. |
+| 인덱스 | 인덱스입니다. |
 
-### 자산 가치
+### Property Value
 
-[`IGeometry`](../../igeometry/) .
+해당 [`IGeometry`](../../igeometry/).
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometry](../../igeometry/)
 * interface [IGeometryCollection](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../igeometrycollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

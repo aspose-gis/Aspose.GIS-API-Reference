@@ -1,9 +1,9 @@
 ---
-title: Drivers.SqlServer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Drivers 재산. SQL Server 데이터베이스용 드라이버입니다.
+title: "Drivers.SqlServer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Drivers 속성. SQL Server 데이터베이스용 드라이버"
 type: docs
-weight: 170
+weight: 220
 url: /ko/net/aspose.gis/drivers/sqlserver/
 ---
 ## Drivers.SqlServer property
@@ -14,11 +14,11 @@ SQL Server 데이터베이스용 드라이버입니다.
 public static SqlServerDriver SqlServer { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SqlServerDriver](../../../aspose.gis.formats.sqlserver/sqlserverdriver/)
 * class [Drivers](../)
-* 네임스페이스 [Aspose.Gis](../../drivers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IRasterBand.DataType
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IRasterBand 재산. 각 셀에 저장된 값의 유형을 가져옵니다.
+title: "IRasterBand.DataType"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IRasterBand 속성. 각 셀에 저장된 값의 유형을 가져옵니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.raster/irasterband/datatype/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.raster/irasterband/datatype/
 public BandTypes DataType { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [BandTypes](../../bandtypes/)
 * interface [IRasterBand](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../irasterband/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

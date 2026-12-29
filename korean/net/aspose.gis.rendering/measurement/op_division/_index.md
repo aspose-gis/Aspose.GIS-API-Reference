@@ -1,32 +1,32 @@
 ---
-title: Measurement.op_Division
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Measurement 방법. 계수로 측정을 나눕니다.
+title: "Measurement.op_Division"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Measurement 메서드. 측정을 인수로 나눕니다."
 type: docs
 weight: 120
 url: /ko/net/aspose.gis.rendering/measurement/op_division/
 ---
 ## Measurement Division operator
 
-계수로 측정을 나눕니다.
+측정값을 인수로 나눕니다.
 
 ```csharp
 public static Measurement operator /(Measurement measurement, double factor)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| measurement | Measurement | 곱할 측정. |
+| measurement | 측정 | 곱할 Measurement. |
 | factor | Double | 나눌 인수. |
 
 ### 반환 값
 
-측정[`Value`](../value/) 요인으로 나눕니다.
+인수로 나뉜 [`Value`](../value/)가 있는 측정값.
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../measurement/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

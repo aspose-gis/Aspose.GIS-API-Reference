@@ -1,28 +1,28 @@
 ---
-title: LinearRing.GeometryType
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LinearRing 재산. 지오메트리 유형을 가져옵니다.
+title: "LinearRing.GeometryType"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LinearRing 속성. 기하학의 유형을 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/linearring/geometrytype/
 ---
 ## LinearRing.GeometryType property
 
-지오메트리 유형을 가져옵니다.
+지오메트리의 유형을 가져옵니다.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-형상 유형입니다.
+Geometry의 유형입니다.
 
-### 또한보십시오
+### 또 보기
 
 * enum [GeometryType](../../geometrytype/)
 * class [LinearRing](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../linearring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linearring/)
+* assembly [Aspose.GIS](../../../)
 
 

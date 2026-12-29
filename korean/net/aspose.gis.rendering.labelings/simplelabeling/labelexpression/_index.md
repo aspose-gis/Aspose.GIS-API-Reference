@@ -1,24 +1,24 @@
 ---
-title: SimpleLabeling.LabelExpression
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleLabeling 재산. 레이블 텍스트를 사용자 정의하고 형식을 지정하는 방법을 제공합니다. 설정된 경우 재정의LabelAttribute . 둘 중 하나LabelAttribute 또는LabelExpression 렌더링하기 전에 설정해야 합니다. InvalidOperationException 그렇지 않으면 던져집니다.
+title: "SimpleLabeling.LabelExpression"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleLabeling 속성. 레이블 텍스트를 사용자 정의하고 포맷팅할 수 있는 방법을 제공합니다. 설정하면 LabelAttribute를 무시합니다. 렌더링 전에 LabelAttribute 또는 LabelExpression 중 하나를 설정해야 하며, 그렇지 않으면 InvalidOperationException이 발생합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.gis.rendering.labelings/simplelabeling/labelexpression/
 ---
 ## SimpleLabeling.LabelExpression property
 
-레이블 텍스트를 사용자 정의하고 형식을 지정하는 방법을 제공합니다. 설정된 경우 재정의[`LabelAttribute`](../labelattribute/) . 둘 중 하나[`LabelAttribute`](../labelattribute/) 또는`LabelExpression` 렌더링하기 전에 설정해야 합니다. InvalidOperationException 그렇지 않으면 던져집니다.
+레이블 텍스트를 사용자 정의하고 포맷팅할 수 있는 방법을 제공합니다. 설정하면 [`LabelAttribute`](../labelattribute/)를 무시합니다. 렌더링 전에 [`LabelAttribute`](../labelattribute/) 또는 `LabelExpression` 중 하나를 설정해야 하며, 그렇지 않으면 InvalidOperationException이 발생합니다.
 
 ```csharp
 public Func<Feature, string> LabelExpression { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [SimpleLabeling](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

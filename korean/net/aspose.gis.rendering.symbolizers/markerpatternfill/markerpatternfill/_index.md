@@ -1,49 +1,49 @@
 ---
-title: MarkerPatternFill.MarkerPatternFill
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MarkerPatternFill 건설자. 의 새 인스턴스를 초기화합니다.MarkerPatternFill 클래스.
+title: "MarkerPatternFill.MarkerPatternFill"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MarkerPatternFill 생성자. MarkerPatternFill 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.symbolizers/markerpatternfill/markerpatternfill/
 ---
 ## MarkerPatternFill() {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`MarkerPatternFill`](../) 클래스.
+[`MarkerPatternFill`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MarkerPatternFill()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [MarkerPatternFill](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerPatternFill(MarkerPatternFill) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`MarkerPatternFill`](../) 클래스.
+[`MarkerPatternFill`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MarkerPatternFill(MarkerPatternFill other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | MarkerPatternFill | 다른[`MarkerPatternFill`](../) 데이터를 복사합니다. |
+| other | MarkerPatternFill | 데이터를 복사할 다른 [`MarkerPatternFill`](../)입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [MarkerPatternFill](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

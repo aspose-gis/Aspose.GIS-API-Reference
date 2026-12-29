@@ -1,28 +1,28 @@
 ---
-title: MultiCurve.GeometryType
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MultiCurve 재산. 지오메트리 유형을 가져옵니다.
+title: "MultiCurve.GeometryType"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MultiCurve 속성. 지오메트리의 유형을 가져옵니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.geometries/multicurve/geometrytype/
 ---
 ## MultiCurve.GeometryType property
 
-지오메트리 유형을 가져옵니다.
+지오메트리의 유형을 가져옵니다.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-형상 유형입니다.
+Geometry의 유형입니다.
 
-### 또한보십시오
+### 또 보기
 
 * enum [GeometryType](../../geometrytype/)
 * class [MultiCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../multicurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

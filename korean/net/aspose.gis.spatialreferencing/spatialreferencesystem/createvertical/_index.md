@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateVertical
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 방법. 수직 SRS를 생성합니다.
+title: "SpatialReferenceSystem.CreateVertical"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 메서드. 수직 SRS를 생성합니다"
 type: docs
 weight: 390
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/createvertical/
@@ -16,13 +16,13 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
     Identifier identifier = null)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| name | String | SRS의 이름입니다. 만약에`null` . |
-| verticalDatum | VerticalDatum | SRS에서 사용할 데이텀입니다. |
-| verticalUnit | Unit | SRS에서 사용할 단위. 만약에`null` ,[`Meter`](../../unit/meter/) 사용됩니다. |
-| verticalAxis | Axis | SRS에서 사용되는 "위" 또는 "아래" 방향의 축. 만약에`null` , 위쪽 방향의 축이 사용됩니다. |
-| identifier | Identifier | SRS에 첨부될 식별자. 식별자를 첨부해도 다른 SRS 매개변수는 수정되지 않습니다. 식별자와 SRS 매개변수의 일관성을 유지하는 것은 사용자의 책임입니다. |
+| 이름 | String | SRS의 이름. `null`인 경우. |
+| verticalDatum | VerticalDatum | SRS에서 사용할 기준점. |
+| verticalUnit | Unit | SRS에서 사용할 단위. `null`인 경우, [`Meter`](../../unit/meter/)가 사용됩니다. |
+| verticalAxis | 축 | SRS에서 사용할 "up" 또는 "down" 방향의 축. `null`인 경우, 위쪽 방향의 축이 사용됩니다. |
+| 식별자 | 식별자 | SRS에 부착될 식별자. 식별자를 부착해도 다른 SRS 매개변수는 변경되지 않습니다. 식별자와 SRS 매개변수의 일관성을 보장하는 것은 여러분에게 달려 있습니다. |
 
 ### 반환 값
 
@@ -30,12 +30,12 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| InvalidOperationException | *verticalAxis* 방향이 위아래가 아닙니다. |
-| ArgumentNullException | 일부 필수 매개변수는 null입니다. |
+| InvalidOperationException | *verticalAxis* 방향이 up 또는 down이 아닙니다. |
+| ArgumentNullException | 필수 매개변수 중 일부가 null입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VerticalSpatialReferenceSystem](../../verticalspatialreferencesystem/)
 * class [VerticalDatum](../../verticaldatum/)
@@ -43,7 +43,7 @@ public static VerticalSpatialReferenceSystem CreateVertical(string name,
 * class [Axis](../../axis/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

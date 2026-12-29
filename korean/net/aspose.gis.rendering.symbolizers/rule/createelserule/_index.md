@@ -1,7 +1,7 @@
 ---
-title: Rule.CreateElseRule
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Rule 방법. 필터 규칙과 일치하지 않을 때마다 피처에 심볼라이저를 적용하는 새 규칙을 생성합니다.
+title: "Rule.CreateElseRule"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Rule 메서드. 필터 규칙과 일치하지 않을 때마다 피처에 심볼라이저를 적용하는 새 규칙을 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.symbolizers/rule/createelserule/
@@ -14,19 +14,19 @@ url: /ko/net/aspose.gis.rendering.symbolizers/rule/createelserule/
 public static Rule CreateElseRule(VectorSymbolizer symbolizer)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | 적용할 심볼라이저입니다. |
+| 심볼라이저 | VectorSymbolizer | 적용할 심볼라이저. |
 
 ### 반환 값
 
-새 규칙 객체.
+새 Rule 객체.
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,43 +1,43 @@
 ---
-title: NearPointsCleanerOptions.NearPointsCleanerOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: NearPointsCleanerOptions 건설자. 기본적으로 초기화 필드가 있는 인스턴스를 만듭니다.
+title: "NearPointsCleanerOptions.NearPointsCleanerOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "NearPointsCleanerOptions 생성자. 기본값으로 초기 필드를 사용하여 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geotools/nearpointscleaneroptions/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions() {#constructor}
 
-기본적으로 초기화 필드가 있는 인스턴스를 만듭니다.
+기본적으로 초기 필드가 설정된 인스턴스를 생성합니다.
 
 ```csharp
 public NearPointsCleanerOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [NearPointsCleanerOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## NearPointsCleanerOptions(NearPointsCleanerOptions) {#constructor_1}
 
-인스턴스 사본 생성[`NearPointsCleanerOptions`](../) .
+인스턴스 [`NearPointsCleanerOptions`](../)의 복사본을 생성합니다.
 
 ```csharp
 public NearPointsCleanerOptions(NearPointsCleanerOptions source)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| source | NearPointsCleanerOptions | 소스 개체입니다. |
+| 소스 | NearPointsCleanerOptions | 소스 객체입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [NearPointsCleanerOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasPrimeMeridian
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CompoundSpatialReferenceSystem 재산. 기본 SRS 중 하나라도 본초 자오선을 갖는 경우 복합 SRS도 본초 자오선을 갖습니다.
+title: "CompoundSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CompoundSpatialReferenceSystem 속성. Compound SRS는 기본 SRS 중 하나라도 prime meridian을 가지고 있으면 prime meridian을 가집니다."
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasprimemeridian/
 ---
 ## CompoundSpatialReferenceSystem.HasPrimeMeridian property
 
-기본 SRS 중 하나라도 본초 자오선을 갖는 경우 복합 SRS도 본초 자오선을 갖습니다.
+복합 SRS는 기본 SRS 중 하나라도 본초 자오선을 가지고 있으면 본초 자오선을 가집니다.
 
 ```csharp
 public override bool HasPrimeMeridian { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [CompoundSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

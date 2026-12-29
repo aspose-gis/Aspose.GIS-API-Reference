@@ -1,0 +1,43 @@
+---
+title: "인터페이스 IDataRow"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Common.Formats.MapInfo.IDataRow 인터페이스."
+type: docs
+weight: 710
+url: /ko/net/aspose.gis.common.formats.mapinfo/idatarow/
+---
+## IDataRow interface
+
+```csharp
+public interface IDataRow
+```
+
+## 속성
+
+| 이름 | 설명 |
+| --- | --- |
+| [FieldsCount](../../aspose.gis.common.formats.mapinfo/idatarow/fieldscount/) { get; } |  |
+| [RowNumber](../../aspose.gis.common.formats.mapinfo/idatarow/rownumber/) { get; } |  |
+
+## 메서드
+
+| 이름 | 설명 |
+| --- | --- |
+| [IsNull](../../aspose.gis.common.formats.mapinfo/idatarow/isnull/)(int) |  |
+| [ReadCharacter](../../aspose.gis.common.formats.mapinfo/idatarow/readcharacter/)(int) |  |
+| [ReadDate](../../aspose.gis.common.formats.mapinfo/idatarow/readdate/)(int) |  |
+| [ReadDateTime](../../aspose.gis.common.formats.mapinfo/idatarow/readdatetime/)(int) |  |
+| [ReadDecimal](../../aspose.gis.common.formats.mapinfo/idatarow/readdecimal/)(int) |  |
+| [ReadFloat](../../aspose.gis.common.formats.mapinfo/idatarow/readfloat/)(int) |  |
+| [ReadInteger](../../aspose.gis.common.formats.mapinfo/idatarow/readinteger/)(int) |  |
+| [ReadLargeInteger](../../aspose.gis.common.formats.mapinfo/idatarow/readlargeinteger/)(int) |  |
+| [ReadLogical](../../aspose.gis.common.formats.mapinfo/idatarow/readlogical/)(int) |  |
+| [ReadSmallInteger](../../aspose.gis.common.formats.mapinfo/idatarow/readsmallinteger/)(int) |  |
+| [ReadTime](../../aspose.gis.common.formats.mapinfo/idatarow/readtime/)(int) |  |
+
+### 또 보기
+
+* namespace [Aspose.Gis.Common.Formats.MapInfo](../../aspose.gis.common.formats.mapinfo/)
+* assembly [Aspose.GIS](../../)
+
+

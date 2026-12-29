@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Nad83
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 재산. NAD 83 EPSG4269 공간 참조 시스템.
+title: "SpatialReferenceSystem.Nad83"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 속성. NAD 83 EPSG4269 공간 참조 시스템"
 type: docs
 weight: 280
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/nad83/
@@ -14,11 +14,11 @@ NAD 83 (EPSG:4269) 공간 참조 시스템.
 public static GeographicSpatialReferenceSystem Nad83 { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

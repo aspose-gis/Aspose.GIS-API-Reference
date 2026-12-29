@@ -1,14 +1,14 @@
 ---
-title: Geometry.GetCentroid
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Geometry 방법. 이 지오메트리의 중심을 계산합니다.
+title: "Geometry.GetCentroid"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Geometry 메서드. 이 기하 객체의 중심점을 계산합니다"
 type: docs
 weight: 220
 url: /ko/net/aspose.gis.geometries/geometry/getcentroid/
 ---
 ## Geometry.GetCentroid method
 
-이 지오메트리의 중심을 계산합니다.
+이 지오메트리의 중심점을 계산합니다.
 
 ```csharp
 public IPoint GetCentroid()
@@ -16,13 +16,13 @@ public IPoint GetCentroid()
 
 ### 반환 값
 
-이 지오메트리의 중심입니다. 이 지오메트리가 비어 있으면 빈 점이 반환됩니다. 중심은 이 지오메트리 에서 가장 높은 치수 지오메트리의 중심과 같습니다(예: 지오메트리에 포인트와 선이 모두 포함된 경우 선만 중심에 기여합니다).
+이 기하 객체의 중심점입니다. 이 기하 객체가 비어 있으면 빈 점이 반환됩니다. 중심점은 이 기하 객체 내 가장 높은 차원의 기하 객체들의 중심점과 동일합니다(예: 점과 선이 모두 포함된 경우, 선만이 중심점에 기여합니다).
 
-### 또한보십시오
+### 또 보기
 
 * interface [IPoint](../../ipoint/)
 * class [Geometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

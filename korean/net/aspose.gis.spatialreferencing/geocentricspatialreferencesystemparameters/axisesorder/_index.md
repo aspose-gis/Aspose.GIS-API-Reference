@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.AxisesOrder
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters 재산. 축의 순서. 기본값은XYZ .
+title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystemParameters 속성. 축의 순서. 기본값은 XYZ"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystemParameters.AxisesOrder property
 
-축의 순서. 기본값은XYZ .
+축 순서. 기본값은 XYZ입니다.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; set; }
@@ -16,15 +16,15 @@ public GeocentricAxisesOrder AxisesOrder { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 인수가 유효한 enum 멤버가 아닌 경우 setter에서 throw됩니다. |
+| ArgumentException | 인수가 유효한 열거형 멤버가 아닌 경우 setter에서 발생합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

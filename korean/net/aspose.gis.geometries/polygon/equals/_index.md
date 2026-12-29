@@ -1,81 +1,81 @@
 ---
-title: Polygon.Equals
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Polygon 방법. 지정된 개체가 현재 개체와 같은지 여부를 확인합니다.
+title: "Polygon.Equals"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Polygon 메서드. 지정된 객체가 현재 객체와 같은지 여부를 판단합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.gis.geometries/polygon/equals/
 ---
 ## Equals(ICurvePolygon) {#equals}
 
-지정된 개체가 현재 개체와 같은지 여부를 확인합니다.
+지정된 객체가 현재 객체와 같은지 여부를 확인합니다.
 
 ```csharp
 public bool Equals(ICurvePolygon other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | ICurvePolygon | 현재 개체와 비교할 개체입니다. |
+| 다른 | ICurvePolygon | 현재 객체와 비교할 객체입니다. |
 
 ### 반환 값
 
-지정된 개체가 현재 개체와 같으면 true이고, 그렇지 않으면 false입니다. 그렇지 않으면 거짓입니다.
+지정된 객체가 현재 객체와 같으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
 * interface [ICurvePolygon](../../icurvepolygon/)
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(IPolygon) {#equals_1}
 
-지정된 개체가 현재 개체와 같은지 여부를 확인합니다.
+지정된 객체가 현재 객체와 같은지 여부를 확인합니다.
 
 ```csharp
 public bool Equals(IPolygon other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | IPolygon | 현재 개체와 비교할 개체입니다. |
+| 다른 | IPolygon | 현재 객체와 비교할 객체입니다. |
 
 ### 반환 값
 
-지정된 개체가 현재 개체와 같으면 true이고, 그렇지 않으면 false입니다. 그렇지 않으면 거짓입니다.
+지정된 객체가 현재 객체와 같으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IPolygon](../../ipolygon/)
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(object) {#equals_2}
 
-지정된 개체가 현재 개체와 같은지 여부를 확인합니다.
+지정된 객체가 현재 객체와 같은지 여부를 확인합니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| obj | Object | 현재 개체와 비교할 개체입니다. |
+| obj | 객체 | 현재 객체와 비교할 객체입니다. |
 
 ### 반환 값
 
-지정된 개체가 현재 개체와 같으면 true이고, 그렇지 않으면 false입니다. 그렇지 않으면 거짓입니다.
+지정된 객체가 현재 객체와 같으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

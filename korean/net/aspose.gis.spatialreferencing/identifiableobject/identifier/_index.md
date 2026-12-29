@@ -1,24 +1,24 @@
 ---
-title: IdentifiableObject.Identifier
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IdentifiableObject 재산. 이 식별 가능한 개체의 식별자입니다.
+title: "IdentifiableObject.Identifier"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IdentifiableObject 속성. 이 식별 가능한 객체의 식별자"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/identifiableobject/identifier/
 ---
 ## IdentifiableObject.Identifier property
 
-이 식별 가능한 개체의 식별자입니다.
+이 식별 가능한 객체의 식별자.
 
 ```csharp
 public Identifier Identifier { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Identifier](../../identifier/)
 * class [IdentifiableObject](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifiableobject/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: MapLayer.Opacity
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MapLayer 재산. 레이어의 불투명도.
+title: "MapLayer.Opacity"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MapLayer 속성. 레이어의 불투명도"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering/maplayer/opacity/
@@ -16,14 +16,14 @@ public double Opacity { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 인수가 0보다 작거나 1보다 큽니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [MapLayer](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../maplayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../maplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

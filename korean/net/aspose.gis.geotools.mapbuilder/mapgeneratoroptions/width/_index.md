@@ -1,23 +1,23 @@
 ---
-title: MapGeneratorOptions.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MapGeneratorOptions 재산. 맵의 너비열 수.
+title: "MapGeneratorOptions.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MapGeneratorOptions 속성. 맵 열 개수의 너비"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/width/
 ---
 ## MapGeneratorOptions.Width property
 
-맵의 너비(열 수).
+지도의 너비(열 수).
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [MapGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

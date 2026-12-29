@@ -1,9 +1,9 @@
 ---
-title: Enum KmlUnits
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlUnits 열거형. 이미지 좌표계의 단위를 지정합니다.
+title: "열거형 KmlUnits"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlUnits 열거형. 이미지 좌표계의 단위를 지정합니다"
 type: docs
-weight: 570
+weight: 2210
 url: /ko/net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 ## KmlUnits enumeration
@@ -14,17 +14,17 @@ url: /ko/net/aspose.gis.formats.kml.styles/kmlunits/
 public enum KmlUnits
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| Pixels | `0` | x 값을 픽셀 단위로 나타냅니다. |
-| Fraction | `1` | x 값이 아이콘의 일부임을 나타냅니다. |
-| InsetPixels | `2` | 아이콘의 오른쪽 가장자리부터 들여쓰기를 나타냅니다. |
+| Pixels | `0` | 픽셀 단위의 x 값을 나타냅니다. |
+| Fraction | `1` | x 값이 아이콘의 비율임을 나타냅니다. |
+| InsetPixels | `2` | 아이콘 오른쪽 가장자리로부터의 들여쓰기를 나타냅니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

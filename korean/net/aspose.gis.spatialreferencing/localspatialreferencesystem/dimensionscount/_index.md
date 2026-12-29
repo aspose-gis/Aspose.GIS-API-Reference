@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.DimensionsCount
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LocalSpatialReferenceSystem 재산. 이 SRS의 차원 수.
+title: "LocalSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LocalSpatialReferenceSystem 속성. 이 SRS의 차원 수"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/localspatialreferencesystem/dimensionscount/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.spatialreferencing/localspatialreferencesystem/dimension
 public override int DimensionsCount { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LocalSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

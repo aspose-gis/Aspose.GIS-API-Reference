@@ -1,7 +1,7 @@
 ---
-title: Renderers.Svg
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Renderers 재산. SVG 형식으로 렌더링하는 렌더러입니다.
+title: "Renderers.Svg"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Renderers 속성. SVG 형식으로 렌더링하는 렌더러"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.rendering/renderers/svg/
@@ -14,11 +14,11 @@ SVG 형식으로 렌더링하는 렌더러입니다.
 public static SvgRenderer Svg { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SvgRenderer](../../../aspose.gis.rendering.formats.svg/svgrenderer/)
 * class [Renderers](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../renderers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

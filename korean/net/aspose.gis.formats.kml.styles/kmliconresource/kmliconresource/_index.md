@@ -1,23 +1,23 @@
 ---
-title: KmlIconResource.KmlIconResource
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlIconResource 건설자. 기본 생성자입니다.
+title: "KmlIconResource.KmlIconResource"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlIconResource 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.formats.kml.styles/kmliconresource/kmliconresource/
 ---
 ## KmlIconResource constructor
 
-기본 생성자입니다.
+기본 생성자.
 
 ```csharp
 public KmlIconResource()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [KmlIconResource](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

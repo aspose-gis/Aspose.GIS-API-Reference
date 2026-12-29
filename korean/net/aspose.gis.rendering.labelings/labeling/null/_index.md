@@ -1,24 +1,24 @@
 ---
-title: Labeling.Null
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Labeling 재산. 인스턴스 가져오기NullLabeling .
+title: "Labeling.Null"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Labeling 속성. NullLabeling 인스턴스를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.labelings/labeling/null/
 ---
 ## Labeling.Null property
 
-인스턴스 가져오기[`NullLabeling`](../../nulllabeling/) .
+[`NullLabeling`](../../nulllabeling/) 인스턴스를 가져옵니다.
 
 ```csharp
 public static NullLabeling Null { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [NullLabeling](../../nulllabeling/)
 * class [Labeling](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../labeling/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labeling/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterCellSize.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterCellSize 재산. 픽셀 너비를 계산합니다.
+title: "RasterCellSize.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterCellSize 속성. 픽셀 너비를 계산합니다"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.raster/rastercellsize/width/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.raster/rastercellsize/width/
 public double Width { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterCellSize](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rastercellsize/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

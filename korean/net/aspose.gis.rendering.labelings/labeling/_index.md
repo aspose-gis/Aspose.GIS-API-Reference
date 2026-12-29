@@ -1,14 +1,14 @@
 ---
-title: Class Labeling
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Labelings.Labeling 수업. 레이블 지정에 대한 추상 루트 클래스 기능에 레이블을 배치하는 방법을 설명하는 클래스.
+title: "클래스 Labeling"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Labelings.Labeling 클래스. 피처에 라벨을 배치하는 방법을 설명하는 라벨링 클래스들의 추상 루트 클래스입니다."
 type: docs
-weight: 1620
+weight: 4070
 url: /ko/net/aspose.gis.rendering.labelings/labeling/
 ---
 ## Labeling class
 
-레이블 지정에 대한 추상 루트 클래스, 기능에 레이블을 배치하는 방법을 설명하는 클래스.
+라벨링을 위한 추상 루트 클래스이며, 피처에 라벨을 배치하는 방법을 설명하는 클래스입니다.
 
 ```csharp
 public abstract class Labeling
@@ -18,11 +18,11 @@ public abstract class Labeling
 
 | 이름 | 설명 |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | 인스턴스 가져오기[`NullLabeling`](../nulllabeling/) . |
+| static [Null](../../aspose.gis.rendering.labelings/labeling/null/) { get; } | [`NullLabeling`](../nulllabeling/) 인스턴스를 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

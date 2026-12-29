@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsLocal
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 재산. 변환된 이 SRS를 반환합니다.LocalSpatialReferenceSystem . 사용Type 변환이 가능한지 알아보기 위해.
+title: "SpatialReferenceSystem.AsLocal"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 속성. 이 SRS를 LocalSpatialReferenceSystem으로 변환하여 반환합니다. 변환 가능 여부를 확인하려면 Type을 사용하십시오."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/aslocal/
 ---
 ## SpatialReferenceSystem.AsLocal property
 
-변환된 이 SRS를 반환합니다.[`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/) . 사용[`Type`](../type/) 변환이 가능한지 알아보기 위해.
+이 SRS를 [`LocalSpatialReferenceSystem`](../../localspatialreferencesystem/)으로 변환하여 반환합니다. 변환 가능 여부를 확인하려면 [`Type`](../type/)을 사용하십시오.
 
 ```csharp
 public virtual LocalSpatialReferenceSystem AsLocal { get; }
@@ -16,15 +16,15 @@ public virtual LocalSpatialReferenceSystem AsLocal { get; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | InvalidOperationException | 변환이 불가능합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [LocalSpatialReferenceSystem](../../localspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

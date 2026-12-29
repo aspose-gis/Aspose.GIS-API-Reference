@@ -1,63 +1,63 @@
 ---
-title: VectorLayer.CopyAttributes
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorLayer 방법. 다른 속성을 복사합니다.VectorLayer 이것으로.
+title: "VectorLayer.CopyAttributes"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorLayer 메서드. 다른 VectorLayer의 속성을 이 레이어에 복사합니다"
 type: docs
 weight: 110
 url: /ko/net/aspose.gis/vectorlayer/copyattributes/
 ---
 ## CopyAttributes(FeaturesSequence) {#copyattributes}
 
-다른 속성을 복사합니다.[`VectorLayer`](../) 이것으로.
+다른 [`VectorLayer`](../)의 속성을 이 레이어에 복사합니다.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | 속성을 복사할 기능 시퀀스입니다. |
+| featuresSequence | FeaturesSequence | 속성을 복사할 피처 시퀀스. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 입력 레이어는`null`. |
+| ArgumentNullException | 입력 레이어가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../../featuressequence/)
 * class [VectorLayer](../)
-* 네임스페이스 [Aspose.Gis](../../vectorlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CopyAttributes(FeaturesSequence, IAttributesConverter) {#copyattributes_1}
 
-다른 속성을 복사합니다.[`VectorLayer`](../) 이것으로.
+다른 [`VectorLayer`](../)의 속성을 이 레이어에 복사합니다.
 
 ```csharp
 public void CopyAttributes(FeaturesSequence featuresSequence, IAttributesConverter converter)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | 속성을 복사할 기능 시퀀스입니다. |
-| converter | IAttributesConverter | 커스텀 인스턴스[`IAttributesConverter`](../../iattributesconverter/) 속성을 하나씩 처리합니다. |
+| featuresSequence | FeaturesSequence | 속성을 복사할 피처 시퀀스. |
+| converter | IAttributesConverter | 속성을 하나씩 처리할 커스텀 [`IAttributesConverter`](../../iattributesconverter/) 인스턴스. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 입력 레이어는`null`. |
+| ArgumentNullException | 입력 레이어가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../../featuressequence/)
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [VectorLayer](../)
-* 네임스페이스 [Aspose.Gis](../../vectorlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

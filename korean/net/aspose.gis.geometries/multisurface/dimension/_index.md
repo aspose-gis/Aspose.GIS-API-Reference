@@ -1,24 +1,24 @@
 ---
-title: MultiSurface.Dimension
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MultiSurface 재산. 이것의 토폴로지 차원을 가져옵니다.Geometry .
+title: "MultiSurface.Dimension"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MultiSurface 속성. 이 Geometry의 위상 차원을 가져옵니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/multisurface/dimension/
 ---
 ## MultiSurface.Dimension property
 
-이것의 토폴로지 차원을 가져옵니다.[`Geometry`](../../geometry/) .
+이 [`Geometry`](../../geometry/)의 위상 차원을 가져옵니다.
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiSurface](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../multisurface/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

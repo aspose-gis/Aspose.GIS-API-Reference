@@ -1,24 +1,24 @@
 ---
-title: VectorMapLayer.FeaturesSequence
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorMapLayer 재산. 이 표시되는 기능 시퀀스벡터지도층 .
+title: "VectorMapLayer.FeaturesSequence"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorMapLayer 속성. 이 VectorMapLayer가 나타내는 피처 시퀀스"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.rendering/vectormaplayer/featuressequence/
 ---
 ## VectorMapLayer.FeaturesSequence property
 
-이 표시되는 기능 시퀀스`벡터지도층` .
+이 `VectorMapLayer`가 나타내는 피처 시퀀스.
 
 ```csharp
 public FeaturesSequence FeaturesSequence { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorMapLayer](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../vectormaplayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

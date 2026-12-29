@@ -1,23 +1,23 @@
 ---
-title: CsvDriver.CsvDriver
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CsvDriver 건설자. 기본 생성자입니다.
+title: "CsvDriver.CsvDriver"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CsvDriver 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.formats.csv/csvdriver/csvdriver/
 ---
 ## CsvDriver constructor
 
-기본 생성자입니다.
+기본 생성자.
 
 ```csharp
 public CsvDriver()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [CsvDriver](../)
-* 네임스페이스 [Aspose.Gis.Formats.Csv](../../csvdriver/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

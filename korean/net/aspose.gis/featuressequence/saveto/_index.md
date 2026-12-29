@@ -1,7 +1,7 @@
 ---
-title: FeaturesSequence.SaveTo
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeaturesSequence 방법. 피처 시퀀스를 레이어에 저장합니다.
+title: "FeaturesSequence.SaveTo"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeaturesSequence 메서드. 피처 시퀀스를 레이어에 저장합니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis/featuressequence/saveto/
@@ -14,26 +14,26 @@ url: /ko/net/aspose.gis/featuressequence/saveto/
 public void SaveTo(string destinationPath, FileDriver destinationDriver)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| destinationPath | String | 출력 레이어의 경로입니다. |
-| destinationDriver | FileDriver | 출력 레이어의 형식 드라이버입니다. |
+| destinationPath | String | 출력 레이어의 경로. |
+| destinationDriver | FileDriver | 출력 레이어에 대한 포맷 드라이버. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 모든 인수는`null`. |
-| [GisException](../../gisexception/) | 파일에서 기능을 읽거나 쓰는 중 오류가 발생했습니다. |
+| ArgumentNullException | 모든 인자는 `null`입니다. |
+| [GisException](../../gisexception/) | 파일에서/파일로 피처를 읽거나 쓰는 중 오류가 발생했습니다. |
 | IOException | I/O 오류가 발생했습니다. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 원본 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 형상을 변환하지 못했습니다. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 소스 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 기하 변환에 실패했습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -45,26 +45,26 @@ public void SaveTo(string destinationPath, FileDriver destinationDriver)
 public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| destinationPath | AbstractPath | 출력 레이어의 경로입니다. |
-| destinationDriver | FileDriver | 출력 레이어의 형식 드라이버입니다. |
+| destinationPath | AbstractPath | 출력 레이어의 경로. |
+| destinationDriver | FileDriver | 출력 레이어에 대한 포맷 드라이버. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| [GisException](../../gisexception/) | 파일에서 기능을 읽거나 쓰는 중 오류가 발생했습니다. |
+| [GisException](../../gisexception/) | 파일에서/파일로 피처를 읽거나 쓰는 중 오류가 발생했습니다. |
 | IOException | I/O 오류가 발생했습니다. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 원본 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 형상을 변환하지 못했습니다. |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 소스 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 기하 변환에 실패했습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -76,28 +76,28 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver)
 public void SaveTo(string destinationPath, FileDriver destinationDriver, SavingOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| destinationPath | String | 출력 레이어의 경로입니다. |
-| destinationDriver | FileDriver | 출력 레이어의 형식 드라이버입니다. |
-| options | SavingOptions | 저장 절차에 대한 옵션입니다. |
+| destinationPath | String | 출력 레이어의 경로. |
+| destinationDriver | FileDriver | 출력 레이어에 대한 포맷 드라이버. |
+| 옵션 | SavingOptions | 저장 절차에 대한 옵션. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| [GisException](../../gisexception/) | 파일에서 기능을 읽거나 쓰는 중 오류가 발생했습니다. |
+| [GisException](../../gisexception/) | 파일에서/파일로 피처를 읽거나 쓰는 중 오류가 발생했습니다. |
 | IOException | I/O 오류가 발생했습니다. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 원본 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 형상을 변환하지 못했습니다. |
-| NotSupportedException | 다음에 지정된 공간 참조 시스템*options* 에 의해 지원되지 않습니다*destinationDriver* . |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 소스 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 기하 변환에 실패했습니다. |
+| NotSupportedException | *options*에 지정된 공간 참조 시스템은 *destinationDriver*에서 지원되지 않습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -110,28 +110,28 @@ public void SaveTo(AbstractPath destinationPath, FileDriver destinationDriver,
     SavingOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| destinationPath | AbstractPath | 출력 레이어의 경로입니다. |
-| destinationDriver | FileDriver | 출력 레이어의 형식 드라이버입니다. |
-| options | SavingOptions | 저장 절차에 대한 옵션입니다. |
+| destinationPath | AbstractPath | 출력 레이어의 경로. |
+| destinationDriver | FileDriver | 출력 레이어에 대한 포맷 드라이버. |
+| 옵션 | SavingOptions | 저장 절차에 대한 옵션. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| [GisException](../../gisexception/) | 파일에서 기능을 읽거나 쓰는 중 오류가 발생했습니다. |
+| [GisException](../../gisexception/) | 파일에서/파일로 피처를 읽거나 쓰는 중 오류가 발생했습니다. |
 | IOException | I/O 오류가 발생했습니다. |
-| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 원본 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 형상을 변환하지 못했습니다. |
-| NotSupportedException | 다음에 지정된 공간 참조 시스템*options* 에 의해 지원되지 않습니다*destinationDriver* . |
+| [TransformationException](../../../aspose.gis.spatialreferencing/transformationexception/) | 소스 공간 참조 시스템에서 대상 공간 참조 시스템으로 피처 기하 변환에 실패했습니다. |
+| NotSupportedException | *options*에 지정된 공간 참조 시스템은 *destinationDriver*에서 지원되지 않습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [SavingOptions](../../savingoptions/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

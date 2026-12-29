@@ -1,14 +1,14 @@
 ---
-title: Class License
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.License 수업. 구성 요소에 라이선스를 부여하는 방법을 제공합니다.
+title: "클래스 License"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.License 클래스. 구성 요소에 라이선스를 적용하는 메서드를 제공합니다"
 type: docs
-weight: 1270
+weight: 3410
 url: /ko/net/aspose.gis/license/
 ---
 ## License class
 
-구성 요소에 라이선스를 부여하는 방법을 제공합니다.
+구성 요소에 대한 라이선스 부여 메서드를 제공합니다.
 
 ```csharp
 public class License
@@ -18,18 +18,18 @@ public class License
 
 | 이름 | 설명 |
 | --- | --- |
-| [License](license/)() | 기본 생성자입니다. |
+| [License](license/)() | 이 클래스의 새 인스턴스를 초기화합니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | 구성 요소에 라이선스를 부여합니다. |
-| [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | 구성 요소에 라이선스를 부여합니다. |
+| [SetLicense](../../aspose.gis/license/setlicense/#setlicense)(Stream) | 구성 요소에 라이선스를 적용합니다. |
+| [SetLicense](../../aspose.gis/license/setlicense/#setlicense_1)(string) | 구성 요소에 라이선스를 적용합니다. |
 
-### 예
+## 예제
 
-이 예제에서는 구성 요소가 포함된 폴더, 호출 어셈블리가 포함된 폴더, 항목 어셈블리의 폴더에서 이름이 MyLicense.lic 인 라이센스 파일을 찾은 다음 호출 어셈블리의 임베디드 리소스.
+이 예제에서는 구성 요소가 포함된 폴더, 호출 어셈블리가 포함된 폴더, 진입 어셈블리 폴더, 그리고 호출 어셈블리의 임베디드 리소스에서 MyLicense.lic이라는 라이선스 파일을 찾으려고 시도합니다.
 
 ```csharp
 [C#]
@@ -44,9 +44,16 @@ Dim license As license = New license
 License.SetLicense("MyLicense.lic")
 ```
 
-### 또한보십시오
+구성 요소 jar 파일:
 
-* 네임스페이스 [Aspose.Gis](../../aspose.gis/)
-* 집회 [Aspose.GIS](../../)
+```csharp
+License license = new License();
+license.setLicense("MyLicense.lic");
+```
+
+### 또 보기
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

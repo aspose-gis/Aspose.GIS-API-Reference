@@ -1,14 +1,14 @@
 ---
-title: Struct RasterExpressionContext
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Raster.RasterExpressionContext 구조체. 이 클래스는 래스터 밴드를 읽을 때 값 컨텍스트를 설명합니다.
+title: "구조체 RasterExpressionContext"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Raster.RasterExpressionContext 구조체. 이 클래스는 래스터 밴드를 읽을 때 값 컨텍스트를 설명합니다."
 type: docs
-weight: 1380
+weight: 3820
 url: /ko/net/aspose.gis.raster/rasterexpressioncontext/
 ---
 ## RasterExpressionContext structure
 
-이 클래스는 래스터 밴드를 읽을 때 값 컨텍스트를 설명합니다.
+이 클래스는 래스터 밴드를 읽을 때의 값 컨텍스트를 설명합니다.
 
 ```csharp
 public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
@@ -18,27 +18,27 @@ public struct RasterExpressionContext : IEquatable<RasterExpressionContext>
 
 | 이름 | 설명 |
 | --- | --- |
-| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | 인스턴스 생성`RasterExpressionContext` |
+| [RasterExpressionContext](rasterexpressioncontext/)(int, int) | `RasterExpressionContext`의 인스턴스를 생성합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | 열 값(x 좌표)을 가져오거나 설정합니다. 번호 매기기는 0부터 시작합니다. |
-| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | 행 값(y 좌표)을 가져오거나 설정합니다. 번호 매기기는 0부터 시작합니다. |
+| [CellX](../../aspose.gis.raster/rasterexpressioncontext/cellx/) { get; } | 열 값(x좌표)을 가져오거나 설정합니다. 번호는 0부터 시작합니다. |
+| [CellY](../../aspose.gis.raster/rasterexpressioncontext/celly/) { get; } | 행 값(y좌표)을 가져오거나 설정합니다. 번호는 0부터 시작합니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | 이 인스턴스와 지정된 개체가 같은지 여부를 나타냅니다. |
-| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | 현재 개체가 같은 유형의 다른 개체와 같은지 여부를 나타냅니다. |
+| override [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals_1)(object) | 이 인스턴스와 지정된 객체가 같은지 여부를 나타냅니다. |
+| [Equals](../../aspose.gis.raster/rasterexpressioncontext/equals/#equals)(RasterExpressionContext) | 현재 객체가 동일한 유형의 다른 객체와 같은지 여부를 나타냅니다. |
 | override [GetHashCode](../../aspose.gis.raster/rasterexpressioncontext/gethashcode/)() | 이 인스턴스의 해시 코드를 반환합니다. |
-| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | 이 인스턴스의 정규화된 형식 이름을 반환합니다. |
+| override [ToString](../../aspose.gis.raster/rasterexpressioncontext/tostring/)() | 이 인스턴스의 전체 형식 이름을 반환합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

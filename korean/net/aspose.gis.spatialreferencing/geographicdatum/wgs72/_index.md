@@ -1,23 +1,23 @@
 ---
-title: GeographicDatum.Wgs72
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicDatum 재산. WGS 72 데이텀.
+title: "GeographicDatum.Wgs72"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicDatum 속성. WGS 72 기준점"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.spatialreferencing/geographicdatum/wgs72/
 ---
 ## GeographicDatum.Wgs72 property
 
-WGS 72 데이텀.
+WGS 72 기준.
 
 ```csharp
 public static GeographicDatum Wgs72 { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicDatum](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

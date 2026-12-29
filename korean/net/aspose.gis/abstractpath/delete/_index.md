@@ -1,7 +1,7 @@
 ---
-title: AbstractPath.Delete
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 이 경로가 가리키는 파일을 삭제합니다.
+title: "AbstractPath.Delete"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 이 경로가 가리키는 파일을 삭제합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis/abstractpath/delete/
@@ -16,18 +16,18 @@ public abstract void Delete()
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| InvalidOperationException | 인수는 파일 대신 디렉토리를 가리킵니다. |
+| InvalidOperationException | 인수가 파일이 아니라 디렉터리를 가리키고 있습니다. |
 
-### 비고
+## 비고
 
-파일이 존재하지 않으면 예외가 발생하지 않습니다.
+파일이 존재하지 않아도 예외가 발생하지 않습니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

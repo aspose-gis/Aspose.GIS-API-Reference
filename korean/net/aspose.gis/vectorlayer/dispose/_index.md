@@ -1,23 +1,23 @@
 ---
-title: VectorLayer.Dispose
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorLayer 방법. 에서 사용하는 리소스를 해제합니다.VectorLayer .
+title: "VectorLayer.Dispose"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorLayer 메서드. VectorLayer가 사용하는 리소스를 해제합니다"
 type: docs
 weight: 120
 url: /ko/net/aspose.gis/vectorlayer/dispose/
 ---
 ## VectorLayer.Dispose method
 
-에서 사용하는 리소스를 해제합니다.[`VectorLayer`](../) .
+[`VectorLayer`](../)가 사용하는 리소스를 해제합니다.
 
 ```csharp
 public void Dispose()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../)
-* 네임스페이스 [Aspose.Gis](../../vectorlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

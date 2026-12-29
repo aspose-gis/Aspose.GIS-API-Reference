@@ -1,9 +1,9 @@
 ---
-title: FeatureAttribute.Lock
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeatureAttribute 방법. 이 속성을 잠급니다.
+title: "FeatureAttribute.Lock"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeatureAttribute 메서드. 이 속성을 잠급니다."
 type: docs
-weight: 110
+weight: 120
 url: /ko/net/aspose.gis/featureattribute/lock/
 ---
 ## FeatureAttribute.Lock method
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis/featureattribute/lock/
 public void Lock()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [FeatureAttribute](../)
-* 네임스페이스 [Aspose.Gis](../../featureattribute/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IPolygon.ExteriorRing
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IPolygon 재산. 외부 링을 가져옵니다.
+title: "IPolygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IPolygon 속성. 외부 링을 가져옵니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/ipolygon/exteriorring/
@@ -14,15 +14,19 @@ url: /ko/net/aspose.gis.geometries/ipolygon/exteriorring/
 public ILinearRing ExteriorRing { get; }
 ```
 
-### 자산 가치
+### 반환 값
 
 외부 링.
 
-### 또한보십시오
+### Property Value
+
+외부 링.
+
+### 또 보기
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../ipolygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

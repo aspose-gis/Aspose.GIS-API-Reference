@@ -1,9 +1,9 @@
 ---
-title: Class XyzConnection
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Formats.XyzTile.XyzConnection 수업. XyzTiles 형식에 대한 연결입니다.
+title: "클래스 XyzConnection"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Formats.XyzTile.XyzConnection 클래스. XyzTiles 형식에 대한 연결입니다."
 type: docs
-weight: 730
+weight: 2400
 url: /ko/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
@@ -18,7 +18,7 @@ public class XyzConnection
 
 | 이름 | 설명 |
 | --- | --- |
-| [XyzConnection](xyzconnection/)(string) | 새 인스턴스를 만듭니다.`XyzConnection` . |
+| [XyzConnection](xyzconnection/)(string) | `XyzConnection`의 새 인스턴스를 생성합니다. |
 
 ## 속성
 
@@ -26,9 +26,9 @@ public class XyzConnection
 | --- | --- |
 | [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | URL 템플릿. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

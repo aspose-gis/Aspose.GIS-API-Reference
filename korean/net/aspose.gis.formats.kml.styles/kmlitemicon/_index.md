@@ -1,9 +1,9 @@
 ---
-title: Class KmlItemIcon
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlItemIcon 수업. 목록에서 아이콘 리소스 위치를 지정합니다.
+title: "클래스 KmlItemIcon"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlItemIcon 클래스. 목록에서 아이콘 리소스 위치를 지정합니다."
 type: docs
-weight: 500
+weight: 2140
 url: /ko/net/aspose.gis.formats.kml.styles/kmlitemicon/
 ---
 ## KmlItemIcon class
@@ -18,19 +18,19 @@ public class KmlItemIcon
 
 | 이름 | 설명 |
 | --- | --- |
-| [KmlItemIcon](kmlitemicon/)() | 기본 생성자입니다. |
+| [KmlItemIcon](kmlitemicon/)() | 기본 생성자. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | 리소스 위치를 URL로 지정합니다. 기본값은`null` href가 없음을 의미합니다. |
-| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | 네트워크 링크 또는 폴더의 현재 상태를 지정합니다. 기본값은None . |
-| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | 네트워크 링크 또는 폴더의 추가 상태를 지정합니다. 기본값은None . |
+| [Href](../../aspose.gis.formats.kml.styles/kmlitemicon/href/) { get; set; } | 리소스 위치를 URL로 지정합니다. 기본값이 `null`이면 href가 없습니다. |
+| [State](../../aspose.gis.formats.kml.styles/kmlitemicon/state/) { get; set; } | NetworkLink 또는 폴더의 현재 상태를 지정합니다. 기본값은 None입니다. |
+| [SubState](../../aspose.gis.formats.kml.styles/kmlitemicon/substate/) { get; set; } | NetworkLink 또는 폴더의 추가 상태를 지정합니다. 기본값은 None입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

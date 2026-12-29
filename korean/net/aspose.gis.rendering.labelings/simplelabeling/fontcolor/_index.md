@@ -1,23 +1,23 @@
 ---
-title: SimpleLabeling.FontColor
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleLabeling 재산. 텍스트의 색상을 결정합니다.
+title: "SimpleLabeling.FontColor"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleLabeling 속성. 텍스트 색상을 결정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.rendering.labelings/simplelabeling/fontcolor/
 ---
 ## SimpleLabeling.FontColor property
 
-텍스트의 색상을 결정합니다.
+텍스트 색상을 결정합니다.
 
 ```csharp
 public Color FontColor { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SimpleLabeling](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

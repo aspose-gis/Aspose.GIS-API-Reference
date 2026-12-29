@@ -1,32 +1,32 @@
 ---
-title: PrecisionModel.op_Equality
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PrecisionModel 방법. . 연산자 구현
+title: "PrecisionModel.op_Equality"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PrecisionModel 메서드. 연산자를 구현합니다"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis/precisionmodel/op_equality/
 ---
 ## PrecisionModel Equality operator
 
-==. 연산자 구현
+연산자 ==를 구현합니다.
 
 ```csharp
 public static bool operator ==(PrecisionModel a, PrecisionModel b)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| a | PrecisionModel | A 인스턴스. |
-| b | PrecisionModel | B 인스턴스. |
+| a | PrecisionModel | A 인스턴스입니다. |
+| b | PrecisionModel | B 인스턴스입니다. |
 
 ### 반환 값
 
 연산자의 결과입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [PrecisionModel](../)
-* 네임스페이스 [Aspose.Gis](../../precisionmodel/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

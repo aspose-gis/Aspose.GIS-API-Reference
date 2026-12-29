@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterLayer 재산. 래스터의 너비를 픽셀 단위로 가져옵니다. 열 수라고도 합니다.
+title: "RasterLayer.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterLayer 속성. 래스터의 너비를 픽셀 단위로 가져옵니다. 또한 열 개수로도 알려져 있습니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.gis.raster/rasterlayer/width/
 ---
 ## RasterLayer.Width property
 
-래스터의 너비를 픽셀 단위로 가져옵니다. 열 수라고도 합니다.
+래스터의 너비를 픽셀 단위로 가져옵니다. 또한 열 수라고도 합니다.
 
 ```csharp
 public abstract int Width { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterLayer](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

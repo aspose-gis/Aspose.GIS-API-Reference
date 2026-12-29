@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.Grs80
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Ellipsoid 재산. GRS 1980 타원체.
+title: "Ellipsoid.Grs80"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Ellipsoid 속성. GRS 1980 Ellipsoid"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.spatialreferencing/ellipsoid/grs80/
 ---
 ## Ellipsoid.Grs80 property
 
-GRS 1980 타원체.
+GRS 1980 타원.
 
 ```csharp
 public static Ellipsoid Grs80 { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Ellipsoid](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

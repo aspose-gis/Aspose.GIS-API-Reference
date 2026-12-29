@@ -1,9 +1,9 @@
 ---
-title: Drivers.TopoJson
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Drivers 재산. TopoJSON 형식용 드라이버입니다.
+title: "Drivers.TopoJson"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Drivers 속성. TopoJSON 형식용 드라이버"
 type: docs
-weight: 180
+weight: 240
 url: /ko/net/aspose.gis/drivers/topojson/
 ---
 ## Drivers.TopoJson property
@@ -14,11 +14,11 @@ TopoJSON 형식용 드라이버입니다.
 public static TopoJsonDriver TopoJson { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [TopoJsonDriver](../../../aspose.gis.formats.topojson/topojsondriver/)
 * class [Drivers](../)
-* 네임스페이스 [Aspose.Gis](../../drivers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

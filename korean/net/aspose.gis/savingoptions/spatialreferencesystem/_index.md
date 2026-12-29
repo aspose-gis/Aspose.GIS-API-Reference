@@ -1,7 +1,7 @@
 ---
-title: SavingOptions.SpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SavingOptions 재산. 출력 레이어에 대한 드라이버별 옵션입니다.
+title: "SavingOptions.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SavingOptions 속성. 출력 레이어에 대한 드라이버별 옵션입니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis/savingoptions/spatialreferencesystem/
@@ -14,15 +14,15 @@ url: /ko/net/aspose.gis/savingoptions/spatialreferencesystem/
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### 비고
+## 비고
 
-지정되지 않은 경우`SpatialReferenceSystem` 입력 기능 시퀀스의 사용됩니다.
+지정되지 않은 경우 입력 피처 시퀀스의 `SpatialReferenceSystem`이 사용됩니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [SavingOptions](../)
-* 네임스페이스 [Aspose.Gis](../../savingoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

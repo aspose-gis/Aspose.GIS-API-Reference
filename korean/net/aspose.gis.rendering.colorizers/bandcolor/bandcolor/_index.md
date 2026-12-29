@@ -1,23 +1,23 @@
 ---
-title: BandColor.BandColor
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: BandColor 건설자. 기본 생성자입니다.
+title: "BandColor.BandColor"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "BandColor 생성자. BandColor 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.colorizers/bandcolor/bandcolor/
 ---
 ## BandColor constructor
 
-기본 생성자입니다.
+[`BandColor`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public BandColor()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [BandColor](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

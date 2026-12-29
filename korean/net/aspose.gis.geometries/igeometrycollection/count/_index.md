@@ -1,27 +1,27 @@
 ---
-title: IGeometryCollection.Count
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IGeometryCollection 재산. 이 컬렉션의 도형 수를 가져옵니다.
+title: "IGeometryCollection.Count"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IGeometryCollection 속성. 이 컬렉션에 포함된 Geometry 수를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/igeometrycollection/count/
 ---
 ## IGeometryCollection.Count property
 
-이 컬렉션의 도형 수를 가져옵니다.
+이 컬렉션에 포함된 지오메트리 수를 가져옵니다.
 
 ```csharp
 public int Count { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-기하학의 수입니다.
+기하학의 개수.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometryCollection](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../igeometrycollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

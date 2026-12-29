@@ -1,38 +1,38 @@
 ---
-title: CompoundCurve.Item
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CompoundCurve 재산. 가져오기ICurve 지정된 index. 에서
+title: "CompoundCurve.Item"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CompoundCurve 속성. 지정된 인덱스의 ICurve를 가져옵니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.geometries/compoundcurve/item/
 ---
 ## CompoundCurve indexer
 
-가져오기[`ICurve`](../../icurve/) 지정된 index. 에서
+지정된 인덱스의 [`ICurve`](../../icurve/)를 가져옵니다.
 
 ```csharp
 public ICurve this[int index] { get; }
 ```
 
-| 모수 | 설명 |
+| 매개변수 | 설명 |
 | --- | --- |
-| index | 색인. |
+| 인덱스 | 인덱스입니다. |
 
-### 자산 가치
+### Property Value
 
-[`ICurve`](../../icurve/) .
+해당 [`ICurve`](../../icurve/)입니다.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

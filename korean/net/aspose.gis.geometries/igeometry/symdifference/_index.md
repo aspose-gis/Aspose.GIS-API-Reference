@@ -1,39 +1,39 @@
 ---
-title: IGeometry.SymDifference
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IGeometry 방법. 이 지오메트리와 지정된 지오메트리 간의 대칭 차이를 만듭니다.
+title: "IGeometry.SymDifference"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IGeometry 메서드. 이 지오메트리와 지정된 지오메트리 사이의 대칭 차이를 만듭니다."
 type: docs
 weight: 330
 url: /ko/net/aspose.gis.geometries/igeometry/symdifference/
 ---
 ## IGeometry.SymDifference method
 
-이 지오메트리와 지정된 지오메트리 간의 대칭 차이를 만듭니다.
+이 기하와 지정된 기하 사이의 대칭 차이를 생성합니다.
 
 ```csharp
 public IGeometry SymDifference(IGeometry other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | IGeometry | 대칭 차이를 계산할 기하 도형입니다. |
+| 다른 | IGeometry | 대칭 차이를 계산할 기하학. |
 
 ### 반환 값
 
-이 지오메트리와 인수의 대칭 차이를 나타내는 지오메트리입니다. 결과 지오메트리는 지오메트리 중 하나에 존재하지만 둘 다에는 존재하지 않는 포인트 세트를 포함합니다.
+이 기하학과 인수의 대칭 차이를 나타내는 기하학. 결과 기하학은 두 기하학 중 하나에만 존재하고 두 기하학 모두에 존재하지 않는 점 집합을 포함합니다.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | *other* ~이다`null`. |
+| ArgumentNullException | *other* 은 `null` 입니다. |
 | ArgumentException | 지오메트리 중 하나가 유효하지 않아 작업을 완료할 수 없습니다. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) 도형의 수는 동일하지 않습니다. 다음을 사용할 수 있습니다.[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 형상을 동일한 공간 참조 시스템으로 변환하기 위해. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)의 지오메트리가 동등하지 않습니다. 지오메트리를 동일한 공간 참조 시스템으로 변환하려면 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)을 사용할 수 있습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../igeometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

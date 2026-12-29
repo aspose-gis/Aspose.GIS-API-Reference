@@ -1,9 +1,9 @@
 ---
-title: Drivers.Gpx
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Drivers 재산. GPX 형식용 드라이버입니다.
+title: "Drivers.Gpx"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Drivers 속성. GPX 형식용 드라이버"
 type: docs
-weight: 90
+weight: 110
 url: /ko/net/aspose.gis/drivers/gpx/
 ---
 ## Drivers.Gpx property
@@ -14,11 +14,11 @@ GPX 형식용 드라이버입니다.
 public static GpxDriver Gpx { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GpxDriver](../../../aspose.gis.formats.gpx/gpxdriver/)
 * class [Drivers](../)
-* 네임스페이스 [Aspose.Gis](../../drivers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

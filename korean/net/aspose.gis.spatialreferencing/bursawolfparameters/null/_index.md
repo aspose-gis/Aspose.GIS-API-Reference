@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Null
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: BursaWolfParameters 재산. 매개변수를 알 수 없음을 나타내는 특수 값.
+title: "BursaWolfParameters.Null"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "BursaWolfParameters 속성. 매개변수가 알려지지 않았음을 나타내는 특수 값"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/bursawolfparameters/null/
 ---
 ## BursaWolfParameters.Null property
 
-매개변수를 알 수 없음을 나타내는 특수 값.
+특수 값으로, 매개변수가 알 수 없음을 나타냅니다.
 
 ```csharp
 public static BursaWolfParameters Null { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [BursaWolfParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

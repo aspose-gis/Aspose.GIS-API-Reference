@@ -1,23 +1,23 @@
 ---
-title: SldImportOptions.LoadInternetResources
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SldImportOptions 재산. Aspose.GIS가 인터넷에서 소스를 로드할 수 있는지 여부를 결정합니다. 다음으로 설정한 경우false file//로 시작하지 않는 절대 URI가 있는 스키마는 로드되지 않습니다. 기본값은 다음과 같습니다.false .
+title: "SldImportOptions.LoadInternetResources"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SldImportOptions 속성. Aspose.GIS가 인터넷에서 소스를 로드하도록 허용되는지 여부를 결정합니다. false로 설정하면 file//로 시작하지 않는 절대 URI를 가진 스키마가 로드되지 않습니다. 기본값은 false입니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.rendering.sld/sldimportoptions/loadinternetresources/
 ---
 ## SldImportOptions.LoadInternetResources property
 
-Aspose.GIS가 인터넷에서 소스를 로드할 수 있는지 여부를 결정합니다. 다음으로 설정한 경우`false` 'file://'로 시작하지 않는 절대 URI가 있는 스키마는 로드되지 않습니다. 기본값은 다음과 같습니다.`false` .
+Aspose.GIS가 인터넷에서 소스를 로드하도록 허용되는지 여부를 결정합니다. `false`로 설정하면 'file://'로 시작하지 않는 절대 URI를 가진 스키마가 로드되지 않습니다. 기본값은 `false`입니다.
 
 ```csharp
 public bool LoadInternetResources { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SldImportOptions](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

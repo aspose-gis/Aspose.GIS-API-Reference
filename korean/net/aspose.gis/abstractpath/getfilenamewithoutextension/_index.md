@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetFileNameWithoutExtension
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 이 파일 이름을 반환합니다.AbstractPath 확장자 없이.
+title: "AbstractPath.GetFileNameWithoutExtension"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 이 AbstractPath의 파일 이름을 확장자 없이 반환합니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis/abstractpath/getfilenamewithoutextension/
 ---
 ## AbstractPath.GetFileNameWithoutExtension method
 
-이 파일 이름을 반환합니다.[`AbstractPath`](../) 확장자 없이.
+이 [`AbstractPath`](../)의 파일 이름을 확장자 없이 반환합니다.
 
 ```csharp
 public string GetFileNameWithoutExtension()
@@ -16,16 +16,16 @@ public string GetFileNameWithoutExtension()
 
 ### 반환 값
 
-에 의해 반환된 문자열[`GetFileName`](../getfilename/) 마지막 마침표와 그 뒤의 모든 문자를 뺍니다.
+`[`GetFileName`](../getfilename/)`에 의해 반환된 문자열에서 마지막 마침표와 그 뒤의 모든 문자를 뺀 결과입니다.
 
-### 예
+## 예제
 
-`추상경로` ~와 함께[`Location`](../location/) 동일`"/디렉토리/file.txt"` 및[`Separator`](../separator/) 동일`/'` , 이 메서드는 다음을 반환합니다.`"파일"` .
+`[`Location`](../location/)`이 \"/directory/file.txt\"이고 [`Separator`](../separator/)가 '/'인 `AbstractPath`에 대해, 이 메서드는 \"file\"을 반환합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

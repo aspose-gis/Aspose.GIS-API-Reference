@@ -1,14 +1,14 @@
 ---
-title: ISurface.GetPointOnSurface
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ISurface 방법. 이 표면에 있다고 보장되는 점을 찾습니다.
+title: "ISurface.GetPointOnSurface"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ISurface 메서드. 이 표면 위에 반드시 존재하는 점을 찾습니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/isurface/getpointonsurface/
 ---
 ## ISurface.GetPointOnSurface method
 
-이 표면에 있다고 보장되는 점을 찾습니다.
+이 표면 위에 반드시 존재하는 점을 찾습니다.
 
 ```csharp
 public IPoint GetPointOnSurface()
@@ -16,13 +16,13 @@ public IPoint GetPointOnSurface()
 
 ### 반환 값
 
-이 표면의 한 점. 이 표면에 내부가 없으면 빈 점입니다.
+이 표면 위의 점. 이 표면에 내부가 없으면 빈 점입니다.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IPoint](../../ipoint/)
 * interface [ISurface](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../isurface/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

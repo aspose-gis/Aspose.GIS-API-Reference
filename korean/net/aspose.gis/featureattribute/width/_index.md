@@ -1,14 +1,14 @@
 ---
-title: FeatureAttribute.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeatureAttribute 재산. 속성의 최대 허용 문자 표현 너비를 가져오거나 설정합니다.
+title: "FeatureAttribute.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeatureAttribute 속성. 속성의 문자 표현에 허용되는 최대 너비를 가져오거나 설정합니다."
 type: docs
-weight: 100
+weight: 110
 url: /ko/net/aspose.gis/featureattribute/width/
 ---
 ## FeatureAttribute.Width property
 
-속성의 최대 허용 문자 표현 너비를 가져오거나 설정합니다.
+속성의 문자 표현에 허용되는 최대 너비를 가져오거나 설정합니다.
 
 ```csharp
 public int? Width { get; set; }
@@ -16,14 +16,14 @@ public int? Width { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | InvalidOperationException | 속성이 잠겨 있습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeatureAttribute](../)
-* 네임스페이스 [Aspose.Gis](../../featureattribute/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

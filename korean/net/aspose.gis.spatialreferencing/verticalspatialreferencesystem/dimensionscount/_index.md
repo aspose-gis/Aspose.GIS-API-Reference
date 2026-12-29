@@ -1,23 +1,23 @@
 ---
-title: VerticalSpatialReferenceSystem.DimensionsCount
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VerticalSpatialReferenceSystem 재산. 수직 SRS는 항상 1차원이므로 1을 반환합니다.
+title: "VerticalSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VerticalSpatialReferenceSystem 속성. 수직 SRS는 항상 1차원이므로 1을 반환합니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/dimensionscount/
 ---
 ## VerticalSpatialReferenceSystem.DimensionsCount property
 
-수직 SRS는 항상 1차원이므로 1을 반환합니다.
+vertical SRS는 항상 1차원이므로 1을 반환합니다.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [VerticalSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,40 +1,40 @@
 ---
-title: Geometry.GetBuffer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Geometry 방법. 이 기하학 주변의 버퍼 영역을 계산합니다.
+title: "Geometry.GetBuffer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Geometry 메서드. 이 지오메트리 주변에 버퍼 영역을 계산합니다"
 type: docs
 weight: 210
 url: /ko/net/aspose.gis.geometries/geometry/getbuffer/
 ---
 ## Geometry.GetBuffer method
 
-이 기하학 주변의 버퍼 영역을 계산합니다.
+이 지오메트리 주변에 버퍼 영역을 계산합니다.
 
 ```csharp
 public IGeometry GetBuffer(double distance, int quadrantSegments = 30)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| distance | Double | 버퍼 영역 너비입니다. |
-| quadrantSegments | Int32 | 90도의 곡률을 근사화하는 데 사용되는 세그먼트 수. 이 숫자가 클수록 더 나은 곡선 근사치가 생성됩니다. 기본값은 30입니다. |
+| 거리 | Double | 버퍼 영역의 너비. |
+| quadrantSegments | Int32 | 곡률 90도를 근사하는 데 사용되는 세그먼트 수입니다. 이 값이 클수록 곡선을 더 정확히 근사합니다. 기본값은 30입니다. |
 
 ### 반환 값
 
-이 도형에서 지정된 거리 내에 있는 모든 포인트를 나타내는 도형입니다. 결과 유형은 다음 중 하나입니다.[`Null`](../null/) ,[`IPolygon`](../../ipolygon/) 또는[`IMultiPolygon`](../../imultipolygon/) .
+이 지오메트리로부터 지정된 거리 이내에 있는 모든 점을 나타내는 지오메트리입니다. 결과 유형은 [`Null`](../null/), [`IPolygon`](../../ipolygon/) 또는 [`IMultiPolygon`](../../imultipolygon/) 중 하나입니다.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| InvalidOperationException | 이 지오메트리는 작업을 완료할 수 없는 방식으로 유효하지 않습니다. |
-| ArgumentOutOfRangeException | 사분면 세그먼트가 0. 보다 작거나 같습니다. |
+| InvalidOperationException | 이 지오메트리는 유효하지 않아 작업을 완료할 수 없습니다. |
+| ArgumentOutOfRangeException | Quadrant segments가 0 이하입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

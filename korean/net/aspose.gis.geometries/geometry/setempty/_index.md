@@ -1,23 +1,23 @@
 ---
-title: Geometry.SetEmpty
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Geometry 방법. 이렇게 만듭니다Geometry 비어 있습니다.
+title: "Geometry.SetEmpty"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Geometry 메서드. 이 Geometry를 비웁니다"
 type: docs
 weight: 350
 url: /ko/net/aspose.gis.geometries/geometry/setempty/
 ---
 ## Geometry.SetEmpty method
 
-이렇게 만듭니다[`Geometry`](../) 비어 있습니다.
+이 [`Geometry`](../)을 비웁니다.
 
 ```csharp
 public virtual void SetEmpty()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Geometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

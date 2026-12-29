@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Base
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ProjectedSpatialReferenceSystem 재산. 지리적 SRSProjection 이 SRS를 얻기 위해 적용되었습니다.
+title: "ProjectedSpatialReferenceSystem.Base"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ProjectedSpatialReferenceSystem 속성. 이 SRS를 얻기 위해 Projection이 적용된 지리적 SRS"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/
 ---
 ## ProjectedSpatialReferenceSystem.Base property
 
-지리적 SRS[`Projection`](../projection/) 이 SRS를 얻기 위해 적용되었습니다.
+이 SRS를 얻기 위해 [`Projection`](../projection/)이 적용된 지리적 SRS.
 
 ```csharp
 public abstract GeographicSpatialReferenceSystem Base { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

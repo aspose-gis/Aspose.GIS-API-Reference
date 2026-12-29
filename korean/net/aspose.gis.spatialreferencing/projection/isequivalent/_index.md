@@ -1,31 +1,31 @@
 ---
-title: Projection.IsEquivalent
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Projection 방법. 두 프로젝션이 동일하다고 결정합니다. 동등한 프로젝션은 경도 위도를 x y에 the 같은 방식으로 매핑합니다.
+title: "Projection.IsEquivalent"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Projection 메서드. 두 투영이 동등한지 판단합니다. 동등한 투영은 경도와 위도를 동일한 방식으로 x y에 매핑합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-두 프로젝션이 동일하다고 결정합니다. 동등한 프로젝션은 (경도, 위도)를 (x, y)에 the 같은 방식으로 매핑합니다.
+두 투영이 동등한지 판단합니다. 동등한 투영은 (경도, 위도)를 (x, y)로 동일하게 매핑합니다.
 
 ```csharp
 public bool IsEquivalent(Projection other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | Projection | 기타 프로젝션 |
+| 다른 | Projection | 다른 투영 |
 
 ### 반환 값
 
-`true` 예측이 동등하다면,`false` 그렇지 않으면.
+`true`이면 투영이 동등하고, `false`이면 그렇지 않습니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [Projection](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

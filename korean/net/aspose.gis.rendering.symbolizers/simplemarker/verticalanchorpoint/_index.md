@@ -1,24 +1,24 @@
 ---
-title: SimpleMarker.VerticalAnchorPoint
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleMarker 재산. 점 위치에 세로로 정렬할 표식 모양의 측면을 지정합니다.
+title: "SimpleMarker.VerticalAnchorPoint"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleMarker 속성. 마커 모양의 어느 측면이 점 위치와 수직으로 정렬될지 지정합니다."
 type: docs
 weight: 150
 url: /ko/net/aspose.gis.rendering.symbolizers/simplemarker/verticalanchorpoint/
 ---
 ## SimpleMarker.VerticalAnchorPoint property
 
-점 위치에 세로로 정렬할 표식 모양의 측면을 지정합니다.
+마커 모양의 어느 쪽이 포인트 위치와 수직으로 정렬될지를 지정합니다.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [VerticalAnchor](../../verticalanchor/)
 * class [SimpleMarker](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

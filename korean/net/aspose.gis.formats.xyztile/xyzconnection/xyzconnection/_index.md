@@ -1,27 +1,27 @@
 ---
-title: XyzConnection.XyzConnection
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: XyzConnection 건설자. 새 인스턴스를 만듭니다.XyzConnection .
+title: "XyzConnection.XyzConnection"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "XyzConnection 생성자. XyzConnection의 새 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.formats.xyztile/xyzconnection/xyzconnection/
 ---
 ## XyzConnection constructor
 
-새 인스턴스를 만듭니다.[`XyzConnection`](../) .
+새 인스턴스를 생성합니다 [`XyzConnection`](../).
 
 ```csharp
 public XyzConnection(string urlTemplate)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| urlTemplate | String | 타일 서버 URL 템플릿. 이 템플릿에는 {z}, {x} 및 {y} 자리 표시자가 포함되어 있습니다. |
+| urlTemplate | String | 타일 서버 URL 템플릿. 이 템플릿은 {z}, {x}, {y} 자리표시자를 포함합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [XyzConnection](../)
-* 네임스페이스 [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

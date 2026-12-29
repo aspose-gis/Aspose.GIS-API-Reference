@@ -1,7 +1,7 @@
 ---
-title: SimpleMarker.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleMarker 방법. 이 인스턴스를 복제합니다.
+title: "SimpleMarker.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleMarker 메서드. 이 인스턴스를 복제합니다."
 type: docs
 weight: 170
 url: /ko/net/aspose.gis.rendering.symbolizers/simplemarker/clone/
@@ -16,12 +16,12 @@ public SimpleMarker Clone()
 
 ### 반환 값
 
-이 인스턴스의 클론입니다.
+이 인스턴스의 복제본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SimpleMarker](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

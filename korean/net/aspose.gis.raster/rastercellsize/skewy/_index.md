@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.SkewY
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterCellSize 재산. 픽셀 너비yskew의 y 구성 요소를 가져오거나 설정합니다.
+title: "RasterCellSize.SkewY"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterCellSize 속성. 픽셀 너비 yskew의 y구성 요소를 가져오거나 설정합니다"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.raster/rastercellsize/skewy/
 ---
 ## RasterCellSize.SkewY property
 
-픽셀 너비(y-skew)의 y 구성 요소를 가져오거나 설정합니다.
+픽셀 너비의 y-구성 요소(y-스큐)를 가져오거나 설정합니다.
 
 ```csharp
 public double SkewY { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterCellSize](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rastercellsize/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CompoundSpatialReferenceSystem.Head
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CompoundSpatialReferenceSystem 재산. 첫 번째 기본 SRS.
+title: "CompoundSpatialReferenceSystem.Head"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CompoundSpatialReferenceSystem 속성. 첫 번째 기본 SRS"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/head/
 public SpatialReferenceSystem Head { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../spatialreferencesystem/)
 * class [CompoundSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

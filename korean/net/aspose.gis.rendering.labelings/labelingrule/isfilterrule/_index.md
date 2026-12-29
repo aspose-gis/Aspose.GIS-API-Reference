@@ -1,7 +1,7 @@
 ---
-title: LabelingRule.IsFilterRule
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LabelingRule 재산. 이 규칙이 filterrule인지 여부를 나타내는 값을 가져옵니다.
+title: "LabelingRule.IsFilterRule"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LabelingRule 속성. 이 규칙이 필터 규칙인지 여부를 나타내는 값을 가져옵니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.rendering.labelings/labelingrule/isfilterrule/
@@ -14,14 +14,14 @@ url: /ko/net/aspose.gis.rendering.labelings/labelingrule/isfilterrule/
 public bool IsFilterRule { get; }
 ```
 
-### 비고
+## 비고
 
-"filter-rule"은 다음과 같은 경우 기능에 레이블 지정을 적용합니다.[`Filter`](../filter/) 보고`true` 기능을 위해.
+"filter-rule"는 [`Filter`](../filter/)가 해당 피처에 대해 `true`를 반환하면 라벨링을 적용합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [LabelingRule](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../labelingrule/)
+* assembly [Aspose.GIS](../../../)
 
 

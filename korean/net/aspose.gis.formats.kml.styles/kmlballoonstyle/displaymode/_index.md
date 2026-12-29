@@ -1,24 +1,24 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlBalloonStyle 재산. 품번기호를 표시할지 숨길지 제어합니다. 기본값은Show
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlBalloonStyle 속성. 풍선이 표시될지 숨겨질지를 제어합니다. 기본값은 Show입니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-품번기호를 표시할지 숨길지 제어합니다. 기본값은Show
+풍선이 표시될지 숨겨질지를 제어합니다. 기본값은 표시입니다
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

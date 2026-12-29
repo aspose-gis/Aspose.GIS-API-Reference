@@ -1,14 +1,14 @@
 ---
-title: Class NullVectorSymbolizer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer 수업. NullSymbolizer 아무 것도 그리지 않고 적용된 지오메트리의 렌더링을 효과적으로 건너뜁니다.
+title: "클래스 NullVectorSymbolizer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Symbolizers.NullVectorSymbolizer 클래스. NullSymbolizer는 아무 것도 그리지 않으며 적용된 기하학의 렌더링을 효과적으로 건너뜁니다"
 type: docs
-weight: 1890
+weight: 4340
 url: /ko/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/
 ---
 ## NullVectorSymbolizer class
 
-`NullSymbolizer` 아무 것도 그리지 않고 적용된 지오메트리의 렌더링을 효과적으로 건너뜁니다.
+그 `NullSymbolizer`는 아무 것도 그리지 않으며 적용된 기하학의 렌더링을 효과적으로 건너뜁니다.
 
 ```csharp
 public class NullVectorSymbolizer : VectorSymbolizer
@@ -18,12 +18,12 @@ public class NullVectorSymbolizer : VectorSymbolizer
 
 | 이름 | 설명 |
 | --- | --- |
-| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | 인스턴스를 가져옵니다.`NullSymbolizer` . |
+| static [Instance](../../aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/) { get; } | `NullSymbolizer`의 인스턴스를 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: SpatialReferenceSystem.AsCompound
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 재산. 변환된 이 SRS를 반환합니다.CompoundSpatialReferenceSystem . 사용IsCompound 변환이 가능한지 알아보기 위해.
+title: "SpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 속성. 이 SRS를 CompoundSpatialReferenceSystem으로 변환하여 반환합니다. 변환 가능 여부를 확인하려면 IsCompound을 사용하세요."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/ascompound/
 ---
 ## SpatialReferenceSystem.AsCompound property
 
-변환된 이 SRS를 반환합니다.[`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/) . 사용[`IsCompound`](../iscompound/) 변환이 가능한지 알아보기 위해.
+이 SRS를 [`CompoundSpatialReferenceSystem`](../../compoundspatialreferencesystem/)으로 변환하여 반환합니다. 변환 가능 여부를 확인하려면 [`IsCompound`](../iscompound/)을 사용하세요.
 
 ```csharp
 public virtual CompoundSpatialReferenceSystem AsCompound { get; }
@@ -16,15 +16,15 @@ public virtual CompoundSpatialReferenceSystem AsCompound { get; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | InvalidOperationException | 변환이 불가능합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [CompoundSpatialReferenceSystem](../../compoundspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

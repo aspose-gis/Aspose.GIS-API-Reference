@@ -1,9 +1,9 @@
 ---
-title: ShapefileDriver.SupportsSpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ShapefileDriver 방법. 지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 결정합니다.
+title: "ShapefileDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ShapefileDriver 메서드. 지정된 공간 참조 시스템이 드라이버에 의해 지원되는지 여부를 판단합니다"
 type: docs
-weight: 70
+weight: 60
 url: /ko/net/aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferencesystem/
 ---
 ## ShapefileDriver.SupportsSpatialReferenceSystem method
@@ -14,23 +14,23 @@ url: /ko/net/aspose.gis.formats.shapefile/shapefiledriver/supportsspatialreferen
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | 공간 참조 시스템. |
 
 ### 반환 값
 
-지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 나타내는 부울 값입니다.
+불리언 값으로, 지정된 공간 참조 시스템이 드라이버에 의해 지원되는지 여부를 나타냅니다.
 
-### 비고
+## 비고
 
-Shapefile의 경우 모든 SRS가 지원됩니다. 또한 Shapefile에는 보다 최적의 레이어 편집 모드가 있습니다.
+Shapefile의 경우 모든 SRS가 지원됩니다. 또한 Shapefile은 자체적으로 더 최적화된 레이어 편집 모드를 가지고 있습니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ShapefileDriver](../)
-* 네임스페이스 [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

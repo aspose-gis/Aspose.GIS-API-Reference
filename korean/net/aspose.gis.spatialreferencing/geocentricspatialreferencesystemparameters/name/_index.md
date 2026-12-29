@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Name
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters 재산. 지구 중심 SRS의 이름. 기본값은 이름 없음입니다.
+title: "GeocentricSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystemParameters 속성. 지구 중심 SRS의 이름. 기본값은 Unnamed"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-지구 중심 SRS의 이름. 기본값은 "이름 없음"입니다.
+지오센트릭 SRS의 이름. 기본값은 "Unnamed"입니다.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

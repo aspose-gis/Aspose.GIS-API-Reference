@@ -1,7 +1,7 @@
 ---
-title: MapGeneratorOptions.Height
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MapGeneratorOptions 재산. 지도의 높이행 수.
+title: "MapGeneratorOptions.Height"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MapGeneratorOptions 속성. 맵 행 개수의 높이"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/height/
 public int Height { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [MapGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

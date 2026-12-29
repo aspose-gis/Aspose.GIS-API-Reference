@@ -1,23 +1,23 @@
 ---
-title: KmlBalloonStyle.TextColor
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlBalloonStyle 재산. 텍스트의 전경색을 지정합니다. 기본값은Black .
+title: "KmlBalloonStyle.TextColor"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlBalloonStyle 속성. 텍스트의 전경 색을 지정합니다. 기본값은 검은색입니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.formats.kml.styles/kmlballoonstyle/textcolor/
 ---
 ## KmlBalloonStyle.TextColor property
 
-텍스트의 전경색을 지정합니다. 기본값은Black .
+텍스트의 전경색을 지정합니다. 기본값은 검정색입니다.
 
 ```csharp
 public Color TextColor { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [KmlBalloonStyle](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

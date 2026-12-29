@@ -1,7 +1,7 @@
 ---
-title: PrimeMeridian.Greenwich
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PrimeMeridian 재산. 그리니치 자오선.
+title: "PrimeMeridian.Greenwich"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PrimeMeridian 속성. 그리니치 자오선"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/primemeridian/greenwich/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.spatialreferencing/primemeridian/greenwich/
 public static PrimeMeridian Greenwich { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PrimeMeridian](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../primemeridian/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../primemeridian/)
+* assembly [Aspose.GIS](../../../)
 
 

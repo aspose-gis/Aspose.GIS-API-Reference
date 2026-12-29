@@ -1,30 +1,30 @@
 ---
-title: RasterRect.RasterRect
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterRect 건설자. 인스턴스 생성RasterRect .
+title: "RasterRect.RasterRect"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterRect 생성자. RasterRect 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.raster/rasterrect/rasterrect/
 ---
 ## RasterRect constructor
 
-인스턴스 생성[`RasterRect`](../) .
+[`RasterRect`](../) 인스턴스를 생성합니다.
 
 ```csharp
 public RasterRect(int x, int y, int width, int height)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| x | Int32 | 왼쪽 위 모서리(시작 열)의 x 좌표입니다. 번호 매기기는 0부터 시작합니다. |
-| y | Int32 | 왼쪽 위 모서리(시작 행)의 y 좌표입니다. 번호 매기기는 0부터 시작합니다. |
-| width | Int32 | 너비 값(열 수)입니다. |
-| height | Int32 | 높이 값(행 수)입니다. |
+| x | Int32 | 좌상단 모서리의 x좌표(시작 열). 번호는 0부터 시작합니다. |
+| y | Int32 | 좌상단 모서리의 y좌표(시작 행). 번호는 0부터 시작합니다. |
+| 너비 | Int32 | 너비(열 수)의 값. |
+| 높이 | Int32 | 높이(행 수)의 값. |
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterRect](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterrect/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

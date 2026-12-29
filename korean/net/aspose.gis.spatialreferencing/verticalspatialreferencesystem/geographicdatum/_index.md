@@ -1,24 +1,24 @@
 ---
-title: VerticalSpatialReferenceSystem.GeographicDatum
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VerticalSpatialReferenceSystem 재산. 던지기InvalidOperationException  Vertical SRS에는 지리적 데이텀이 없기 때문입니다.
+title: "VerticalSpatialReferenceSystem.GeographicDatum"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VerticalSpatialReferenceSystem 속성. Vertical SRS에는 지리적 기준이 없으므로 InvalidOperationException을 발생시킵니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/geographicdatum/
 ---
 ## VerticalSpatialReferenceSystem.GeographicDatum property
 
-던지기InvalidOperationException , Vertical SRS에는 지리적 데이텀이 없기 때문입니다.
+Vertical SRS에는 지리적 기준이 없으므로 InvalidOperationException을 발생시킵니다.
 
 ```csharp
 public override GeographicDatum GeographicDatum { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicDatum](../../geographicdatum/)
 * class [VerticalSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

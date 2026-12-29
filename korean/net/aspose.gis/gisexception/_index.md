@@ -1,14 +1,14 @@
 ---
-title: Class GisException
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.GisException 수업. GIS 데이터 처리 중 오류가 발생하면 throw되는 예외입니다.
+title: "클래스 GisException"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.GisException 클래스. GIS 데이터 처리 중 오류가 발생할 때 발생하는 예외"
 type: docs
-weight: 1240
+weight: 3020
 url: /ko/net/aspose.gis/gisexception/
 ---
 ## GisException class
 
-GIS 데이터 처리 중 오류가 발생하면 throw되는 예외입니다.
+GIS 데이터 처리 중 오류가 발생했을 때 발생하는 예외.
 
 ```csharp
 public class GisException : Exception
@@ -18,13 +18,13 @@ public class GisException : Exception
 
 | 이름 | 설명 |
 | --- | --- |
-| [GisException](gisexception/#constructor)() | 의 새 인스턴스를 초기화합니다.`GisException` 클래스. |
-| [GisException](gisexception/#constructor_1)(string) | 의 새 인스턴스를 초기화합니다.`GisException` 클래스. |
-| [GisException](gisexception/#constructor_2)(string, Exception) | 의 새 인스턴스를 초기화합니다.`GisException` 클래스. |
+| [GisException](gisexception/#constructor)() | `GisException` 클래스의 새 인스턴스를 초기화합니다. |
+| [GisException](gisexception/#constructor_1)(string) | `GisException` 클래스의 새 인스턴스를 초기화합니다. |
+| [GisException](gisexception/#constructor_2)(string, Exception) | `GisException` 클래스의 새 인스턴스를 초기화합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis](../../aspose.gis/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: MarkerPatternFill.HorizontalDisplacement
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MarkerPatternFill 재산. 짝수 수평선의 마커에 대한 수평 오프셋을 지정합니다.
+title: "MarkerPatternFill.HorizontalDisplacement"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MarkerPatternFill 속성. 짝수 수평 라인에서 마커의 수평 오프셋을 지정합니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.rendering.symbolizers/markerpatternfill/horizontaldisplacement/
 ---
 ## MarkerPatternFill.HorizontalDisplacement property
 
-짝수 수평선의 마커에 대한 수평 오프셋을 지정합니다.
+짝수 가로선에서 마커의 수평 오프셋을 지정합니다.
 
 ```csharp
 public Measurement HorizontalDisplacement { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerPatternFill](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerpatternfill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.XYScale
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FileGdbCoordinatePrecisionGrid 재산. X 및 Y 좌표의 배율을 가져오거나 설정합니다. 로 설정한 경우null 기본값이 사용됩니다.
+title: "FileGdbCoordinatePrecisionGrid.XYScale"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FileGdbCoordinatePrecisionGrid 속성. X 및 Y 좌표의 스케일을 가져오거나 설정합니다. null 로 설정하면 기본값이 사용됩니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.XYScale property
 
-X 및 Y 좌표의 배율을 가져오거나 설정합니다. 로 설정한 경우`null` 기본값이 사용됩니다.
+X 및 Y 좌표의 스케일을 가져오거나 설정합니다. `null` 로 설정하면 기본값이 사용됩니다.
 
 ```csharp
 public double? XYScale { get; set; }
@@ -16,18 +16,18 @@ public double? XYScale { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentOutOfRangeException | 인수가 긍정적이지 않습니다. |
+| ArgumentOutOfRangeException | 인수가 양수가 아닙니다. |
 
-### 비고
+## 비고
 
-기본값은`1e9` ~을 위한[`VectorLayer`](../../../aspose.gis/vectorlayer/)지리적으로[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) 및`XY스케일 = 1 / XYTolerance * 10` ~을 위한[`VectorLayer`](../../../aspose.gis/vectorlayer/) with 예상됨[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+기본값은 지리적 [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)을 가진 [`VectorLayer`](../../../aspose.gis/vectorlayer/)의 경우 `1e9`이며, 투영된 [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)을 가진 [`VectorLayer`](../../../aspose.gis/vectorlayer/)의 경우 `XYScale = 1 / XYTolerance * 10` 입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* 네임스페이스 [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

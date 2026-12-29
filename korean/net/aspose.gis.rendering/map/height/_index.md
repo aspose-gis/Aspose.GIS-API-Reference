@@ -1,14 +1,14 @@
 ---
-title: Map.Height
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Map 재산. 지도의 시각적 높이입니다.
+title: "Map.Height"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Map 속성. 지도의 시각적 높이"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.rendering/map/height/
 ---
 ## Map.Height property
 
-지도의 시각적 높이입니다.
+맵의 시각적 높이.
 
 ```csharp
 public Measurement Height { get; set; }
@@ -16,16 +16,16 @@ public Measurement Height { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) 값의MapUnits 또는MetersOnEarth . |
-| ArgumentOutOfRangeException | 값은 음수 또는 0입니다. |
+| ArgumentException | 값의 [`Unit`](../../measurement/unit/)은 MapUnits 또는 MetersOnEarth입니다. |
+| ArgumentOutOfRangeException | 값이 음수이거나 0입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

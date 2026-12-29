@@ -1,81 +1,81 @@
 ---
-title: FeaturesSequence.WhereIntersects
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeaturesSequence 방법. 다른 피처 시퀀스에 있는 모든 도형의 합집합을 기반으로 피처를 필터링합니다.
+title: "FeaturesSequence.WhereIntersects"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeaturesSequence 메서드. 다른 피처 시퀀스의 모든 지오메트리 합집합을 기준으로 피처를 필터링합니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.gis/featuressequence/whereintersects/
 ---
 ## WhereIntersects(FeaturesSequence) {#whereintersects_1}
 
-다른 피처 시퀀스에 있는 모든 도형의 합집합을 기반으로 피처를 필터링합니다.
+다른 피처 시퀀스의 모든 기하학의 합집합을 기준으로 피처를 필터링합니다.
 
 ```csharp
 public FeaturesSequence WhereIntersects(FeaturesSequence sequence)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| sequence | FeaturesSequence | 기타 기능 시퀀스. |
+| 시퀀스 | FeaturesSequence | 다른 피처 시퀀스. |
 
 ### 반환 값
 
-다른 피처 시퀀스에 있는 모든 지오메트리의 합집합과 교차하는 피처.
+다른 피처 시퀀스의 모든 지오메트리 합집합과 교차하는 피처.
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(IGeometry) {#whereintersects_2}
 
-제공된 지오메트리를 기반으로 피쳐를 필터링합니다.
+제공된 기하학을 기준으로 피처를 필터링합니다.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(IGeometry geometry)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| geometry | IGeometry | 필터 기하학. |
+| 지오메트리 | IGeometry | 필터 지오메트리. |
 
 ### 반환 값
 
-제공된 지오메트리와 교차하는 피처.
+제공된 기하학과 교차하는 피처들.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## WhereIntersects(Extent) {#whereintersects}
 
-범위를 기준으로 기능을 필터링합니다.
+범위에 따라 피처를 필터링합니다.
 
 ```csharp
 public virtual FeaturesSequence WhereIntersects(Extent extent)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| extent | Extent | 범위를 필터링합니다. |
+| extent | Extent | 필터 범위. |
 
 ### 반환 값
 
-제공된 지오메트리와 교차하는 피처.
+제공된 기하학과 교차하는 피처들.
 
-### 또한보십시오
+### 또 보기
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

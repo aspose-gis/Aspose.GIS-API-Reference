@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeaturesSequence 재산. 이 기능에 대한 사용자 정의 속성 모음을 가져옵니다.VectorLayer .
+title: "FeaturesSequence.Attributes"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeaturesSequence 속성. 이 VectorLayer의 피처에 대한 사용자 정의 속성 컬렉션을 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-이 기능에 대한 사용자 정의 속성 모음을 가져옵니다.[`VectorLayer`](../../vectorlayer/) .
+이 [`VectorLayer`](../../vectorlayer/)의 피처에 대한 사용자 정의 속성 컬렉션을 가져옵니다.
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-속성 모음입니다.
+속성 컬렉션입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

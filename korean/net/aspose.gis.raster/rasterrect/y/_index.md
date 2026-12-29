@@ -1,7 +1,7 @@
 ---
-title: RasterRect.Y
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterRect 재산. 시작 행y 좌표을 가져옵니다.
+title: "RasterRect.Y"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterRect 속성. 시작 행 y좌표를 가져옵니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.raster/rasterrect/y/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.raster/rasterrect/y/
 public int Y { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterRect](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterrect/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

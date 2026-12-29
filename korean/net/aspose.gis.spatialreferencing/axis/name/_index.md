@@ -1,23 +1,23 @@
 ---
-title: Axis.Name
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Axis 재산. 이 축의 이름입니다.
+title: "Axis.Name"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Axis 속성. 이 축의 이름"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/axis/name/
 ---
 ## Axis.Name property
 
-이 축의 이름입니다.
+이 축의 이름.
 
 ```csharp
 public string Name { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Axis](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../axis/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

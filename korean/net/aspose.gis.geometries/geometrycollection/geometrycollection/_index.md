@@ -1,23 +1,23 @@
 ---
-title: GeometryCollection.GeometryCollection
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeometryCollection 건설자. 의 새 인스턴스를 초기화합니다.GeometryCollection 클래스.
+title: "GeometryCollection.GeometryCollection"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeometryCollection 생성자. GeometryCollection 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/geometrycollection/geometrycollection/
 ---
 ## GeometryCollection constructor
 
-의 새 인스턴스를 초기화합니다.[`GeometryCollection`](../) 클래스.
+새 인스턴스를 초기화합니다 [`GeometryCollection`](../) 클래스의.
 
 ```csharp
 public GeometryCollection()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeometryCollection](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

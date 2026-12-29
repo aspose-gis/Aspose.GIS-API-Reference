@@ -1,22 +1,22 @@
 ---
-title: Interface IFeatureStyle
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.IFeatureStyle 상호 작용. 피쳐 스타일 계층의 인터페이스 루트 클래스입니다.
+title: "인터페이스 IFeatureStyle"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.IFeatureStyle 인터페이스. 기능 스타일 계층 구조의 인터페이스 루트 클래스"
 type: docs
-weight: 1260
+weight: 3040
 url: /ko/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-피쳐 스타일 계층의 인터페이스 루트 클래스입니다.
+피처 스타일 계층 구조의 인터페이스 루트 클래스.
 
 ```csharp
 public interface IFeatureStyle
 ```
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis](../../aspose.gis/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

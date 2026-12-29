@@ -1,78 +1,78 @@
 ---
-title: LineString.LineString
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LineString 건설자. 의 새 인스턴스를 초기화합니다.LineString 클래스.
+title: "LineString.LineString"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LineString 생성자. LineString 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/linestring/linestring/
 ---
 ## LineString() {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`LineString`](../) 클래스.
+새로운 [`LineString`](../) 클래스 인스턴스를 초기화합니다.
 
 ```csharp
 public LineString()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LineString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../linestring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(IEnumerable&lt;IPoint&gt;) {#constructor_2}
 
-의 새 인스턴스를 초기화합니다.[`LineString`](../) 클래스.
+새로운 [`LineString`](../) 클래스 인스턴스를 초기화합니다.
 
 ```csharp
 public LineString(IEnumerable<IPoint> collection)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| collection | IEnumerable`1 | 포인트 수집. |
+| 컬렉션 | IEnumerable`1 | 점들의 컬렉션입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
-| ArgumentException | 모든 포인트는 비어 있습니다(그[`IsEmpty`](../../igeometry/isempty/) ~이다`true`). |
+| ArgumentNullException | 인수가 `null`입니다. |
+| ArgumentException | 어떤 점이든 비어 있습니다(그 점의 [`IsEmpty`](../../igeometry/isempty/)이 `true`임). |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../linestring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## LineString(ILineString) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`LineString`](../) 클래스.
+새로운 [`LineString`](../) 클래스 인스턴스를 초기화합니다.
 
 ```csharp
 public LineString(ILineString other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | ILineString | 데이터를 복사할 다른 라인. |
+| 다른 | ILineString | 데이터를 복사할 다른 라인입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../linestring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.MinimumPolygonPoints
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PolygonGeneratorOptions 재산. 생성된 다각형의 최소 길이입니다.
+title: "PolygonGeneratorOptions.MinimumPolygonPoints"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PolygonGeneratorOptions 속성. 생성된 다각형의 최소 길이"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.geotools/polygongeneratoroptions/minimumpolygonpoints/
 ---
 ## PolygonGeneratorOptions.MinimumPolygonPoints property
 
-생성된 다각형의 최소 길이입니다.
+생성된 다각형의 최소 길이.
 
 ```csharp
 public int MinimumPolygonPoints { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PolygonGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,31 +1,31 @@
 ---
-title: VectorLayer.Equals
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorLayer 방법. 지정된 개체가 현재 개체와 같은지 여부를 결정합니다.
+title: "VectorLayer.Equals"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorLayer 메서드. 지정된 객체가 현재 객체와 같은지 여부를 결정합니다."
 type: docs
 weight: 130
 url: /ko/net/aspose.gis/vectorlayer/equals/
 ---
 ## VectorLayer.Equals method
 
-지정된 개체가 현재 개체와 같은지 여부를 결정합니다.
+지정된 객체가 현재 객체와 같은지 여부를 확인합니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| obj | Object | 현재 개체와 비교할 개체입니다. |
+| obj | 객체 | 현재 객체와 비교할 객체입니다. |
 
 ### 반환 값
 
-지정된 개체가 현재 개체와 같으면 true이고, 그렇지 않으면 false입니다. 그렇지 않으면 거짓입니다.
+지정된 객체가 현재 객체와 같으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../)
-* 네임스페이스 [Aspose.Gis](../../vectorlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

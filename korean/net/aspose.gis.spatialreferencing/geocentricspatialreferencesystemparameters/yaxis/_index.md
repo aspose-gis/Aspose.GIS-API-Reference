@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.YAxis
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters 재산. Y 차원을 설명하는 지구 중심 SRS의 축적도면에서 X축의 왼쪽 또는 오른쪽을 가리키는 축. 기본값은East 방향.
+title: "GeocentricSpatialReferenceSystemParameters.YAxis"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystemParameters 속성. 적도면에서 X 축의 왼쪽 또는 오른쪽을 가리키는 Y 차원 축을 설명하는 지구 중심 SRS의 축. 기본값은 동쪽 방향 축입니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/yaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.YAxis property
 
-'Y' 차원을 설명하는 지구 중심 SRS의 축(적도면에서 X축의 왼쪽 또는 오른쪽을 가리키는 축). 기본값은East 방향.
+지오센트릭 SRS의 'Y' 차원을 설명하는 축(적도면에서 X 축의 왼쪽 또는 오른쪽을 가리키는 축). 기본값은 동쪽 방향 축입니다.
 
 ```csharp
 public Axis YAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis YAxis { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 축 방향이 맞지 않음West 또는East . |
+| ArgumentException | 축 방향이 서쪽 또는 동쪽이 아닙니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

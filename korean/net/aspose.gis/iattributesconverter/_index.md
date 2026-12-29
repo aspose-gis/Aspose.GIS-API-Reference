@@ -1,28 +1,28 @@
 ---
-title: Interface IAttributesConverter
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.IAttributesConverter 상호 작용. 레이어 속성에 대한 사용자 정의 변환기.
+title: "인터페이스 IAttributesConverter"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.IAttributesConverter 인터페이스. 레이어 속성을 위한 사용자 정의 변환기"
 type: docs
-weight: 1250
+weight: 3030
 url: /ko/net/aspose.gis/iattributesconverter/
 ---
 ## IAttributesConverter interface
 
-레이어 속성에 대한 사용자 정의 변환기.
+레이어 속성을 위한 사용자 정의 변환기.
 
 ```csharp
 public interface IAttributesConverter
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | 조정[`FeatureAttribute`](../featureattribute/) 대상 레이어에 필요한 만큼. |
+| [ModifyAttribute](../../aspose.gis/iattributesconverter/modifyattribute/)(FeatureAttribute, AttributesConverterActions) | 대상 레이어에 필요에 따라 [`FeatureAttribute`](../featureattribute/)를 조정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis](../../aspose.gis/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

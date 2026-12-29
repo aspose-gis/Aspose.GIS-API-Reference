@@ -1,23 +1,23 @@
 ---
-title: Curve.Reverse
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Curve 방법. 이 곡선을 뒤집습니다.
+title: "Curve.Reverse"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Curve 메서드. 이 곡선을 반전시킵니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.geometries/curve/reverse/
 ---
 ## Curve.Reverse method
 
-이 곡선을 뒤집습니다.
+이 곡선을 반전시킵니다.
 
 ```csharp
 public abstract void Reverse()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Curve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../curve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

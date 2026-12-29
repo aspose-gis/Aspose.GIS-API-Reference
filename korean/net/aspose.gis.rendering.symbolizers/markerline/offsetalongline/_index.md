@@ -1,24 +1,24 @@
 ---
-title: MarkerLine.OffsetAlongLine
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MarkerLine 재산. 첫 번째 마커의 선을 따라 오프셋을 지정합니다.
+title: "MarkerLine.OffsetAlongLine"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MarkerLine 속성. 첫 번째 마커에 대한 선을 따라 오프셋을 지정합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
 ---
 ## MarkerLine.OffsetAlongLine property
 
-첫 번째 마커의 선을 따라 오프셋을 지정합니다.
+첫 번째 마커에 대한 라인상의 오프셋을 지정합니다.
 
 ```csharp
 public Measurement OffsetAlongLine { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

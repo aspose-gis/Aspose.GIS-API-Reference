@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.HasGeographicDatum
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystem 재산. 반환true  지구 중심 SRS는 항상 지리적 데이텀을 갖기 때문에.
+title: "GeocentricSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystem 속성. geocentric SRS는 항상 지리 기준을 가지고 있기 때문에 true를 반환합니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/hasgeographicdatum/
 ---
 ## GeocentricSpatialReferenceSystem.HasGeographicDatum property
 
-반환`true` , 지구 중심 SRS는 항상 지리적 데이텀을 갖기 때문에.
+`true`를 반환합니다, 지구 중심 SRS는 항상 지리 기준을 가지고 있기 때문입니다.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeocentricSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.IsValid
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Ellipsoid 재산. 타원체가 유효한지 여부를 감지합니다. 반 장축이 0보다 크고 역 편평화가 양수이거나 0과 같습니다.
+title: "Ellipsoid.IsValid"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Ellipsoid 속성. 타원체가 유효한지 감지합니다. 반장축이 0보다 크고 역편평은 양수이거나 0과 같습니다"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/ellipsoid/isvalid/
 ---
 ## Ellipsoid.IsValid property
 
-타원체가 유효한지 여부를 감지합니다. 반 장축이 0보다 크고 역 편평화가 양수이거나 0과 같습니다.
+타원이 유효한지 감지합니다: 장축이 0보다 크고 역편평률이 양수이거나 0과 같습니다.
 
 ```csharp
 public bool IsValid { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Ellipsoid](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

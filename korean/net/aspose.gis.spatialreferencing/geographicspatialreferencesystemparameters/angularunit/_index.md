@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.AngularUnit
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicSpatialReferenceSystemParameters 재산. 이 SRS에서 사용할 단위. 기본값은Degree .
+title: "GeographicSpatialReferenceSystemParameters.AngularUnit"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicSpatialReferenceSystemParameters 속성. 이 SRS에서 사용할 단위. 기본값은 Degree"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/angularunit/
 ---
 ## GeographicSpatialReferenceSystemParameters.AngularUnit property
 
-이 SRS에서 사용할 단위. 기본값은[`Degree`](../../unit/degree/) .
+이 SRS에서 사용할 단위. 기본값은 [`Degree`](../../unit/degree/).
 
 ```csharp
 public Unit AngularUnit { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Unit](../../unit/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

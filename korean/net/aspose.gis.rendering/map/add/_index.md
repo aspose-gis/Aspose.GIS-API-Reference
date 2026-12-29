@@ -1,242 +1,277 @@
 ---
-title: Map.Add
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Map 방법. 생성VectorMapLayer 기본 심볼라이저로 지도에 추가합니다. 레이어는 추가 순서로 렌더링됩니다.
+title: "Map.Add"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Map 메서드. 기본 심볼라이저를 사용하여 VectorMapLayer를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.gis.rendering/map/add/
 ---
-## Add(VectorLayer, bool) {#add_7}
+## Add(VectorLayer, bool) {#add_8}
 
-생성[`VectorMapLayer`](../../vectormaplayer/) 기본 심볼라이저로 지도에 추가합니다. 레이어는 추가 순서로 렌더링됩니다.
+기본 심볼라이저를 사용하여 [`VectorMapLayer`](../../vectormaplayer/)를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(VectorLayer layer, bool keepOpen = false)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| layer | VectorLayer | 표현할 벡터 레이어[`VectorMapLayer`](../../vectormaplayer/). |
-| keepOpen | Boolean | `true` 벡터 레이어를 열린 상태로 두려면[`Map`](../) 개체가 삭제되었습니다. `false` 레이어를 폐기합니다. |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 벡터 레이어입니다. |
+| keepOpen | Boolean | `true`는 [`Map`](../) 객체가 해제된 후에도 벡터 레이어를 열어 둡니다; `false`는 레이어를 해제합니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 레이어는`null`. |
+| ArgumentNullException | 레이어가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, bool) {#add_6}
+## Add(VectorLayer, VectorSymbolizer, bool) {#add_7}
 
-생성 및 추가[`VectorMapLayer`](../../vectormaplayer/) 지도로. 레이어는 추가 순서로 렌더링됩니다.
+`[`VectorMapLayer`](../../vectormaplayer/)`를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, bool keepOpen = false)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| layer | VectorLayer | 표현할 벡터 레이어[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. 만약에`null`, 기본 심볼라이저가 사용됩니다. |
-| keepOpen | Boolean | `true` 벡터 레이어를 열린 상태로 두려면[`Map`](../) 개체가 삭제되었습니다. `false` 레이어를 폐기합니다. |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 벡터 레이어입니다. |
+| 심볼라이저 | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. `null`인 경우 기본 심볼라이저가 사용됩니다. |
+| keepOpen | Boolean | `true`는 [`Map`](../) 객체가 해제된 후에도 벡터 레이어를 열어 둡니다; `false`는 레이어를 해제합니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 레이어는`null`. |
+| ArgumentNullException | 레이어가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
-## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_5}
+## Add(VectorLayer, VectorSymbolizer, Labeling, bool) {#add_6}
 
-생성 및 추가[`VectorMapLayer`](../../vectormaplayer/) 지도로. 레이어는 추가 순서로 렌더링됩니다.
+`[`VectorMapLayer`](../../vectormaplayer/)`를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
     bool keepOpen = false)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| layer | VectorLayer | 표현할 벡터 레이어[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. 만약에`null`, 기본 심볼라이저가 사용됩니다. |
-| labeling | Labeling | 레이어의 피처에 레이블을 지정하는 데 사용할 레이블 지정. 만약에`null` , 기본[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) 사용됩니다. |
-| keepOpen | Boolean | `true` 이후에 레이어를 열어 두려면[`Map`](../) 객체가 폐기되었습니다. 그렇지 않으면,`false` . |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 벡터 레이어입니다. |
+| 심볼라이저 | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. `null`인 경우 기본 심볼라이저가 사용됩니다. |
+| labeling | Labeling | 레이어의 피처에 라벨을 지정하기 위한 라벨링입니다. `null`인 경우 기본 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)이 사용됩니다. |
+| keepOpen | Boolean | `true`는 [`Map`](../) 객체가 해제된 후 레이어를 열어 둡니다; 그렇지 않으면 `false`입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 레이어는`null`. |
+| ArgumentNullException | 레이어가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## Add(VectorLayer, VectorSymbolizer, Labeling, SpatialReferenceSystem, bool) {#add_5}
+
+`[`VectorMapLayer`](../../vectormaplayer/)`를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
+
+```csharp
+public void Add(VectorLayer layer, VectorSymbolizer symbolizer, Labeling labeling, 
+    SpatialReferenceSystem defaultReferenceSystem, bool keepOpen = false)
+```
+
+| 매개변수 | 유형 | 설명 |
+| --- | --- | --- |
+| layer | VectorLayer | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 벡터 레이어입니다. |
+| 심볼라이저 | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. `null`인 경우 기본 심볼라이저가 사용됩니다. |
+| labeling | Labeling | 레이어의 피처에 라벨을 지정하기 위한 라벨링입니다. `null`인 경우 기본 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)이 사용됩니다. |
+| defaultReferenceSystem | SpatialReferenceSystem | 소스 공간 참조( layer\sequence )가 없을 경우 값을 지정합니다. 기본값은 **null**입니다. |
+| keepOpen | Boolean | `true`는 [`Map`](../) 객체가 해제된 후 레이어를 열어 둡니다; 그렇지 않으면 `false`입니다. |
+
+### 예외
+
+| 예외 | 조건 |
+| --- | --- |
+| ArgumentNullException | 레이어가 `null`입니다. |
+
+### 또 보기
+
+* class [VectorLayer](../../../aspose.gis/vectorlayer/)
+* class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
+* class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
+* class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
+* class [Map](../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence) {#add}
 
-생성 및 추가[`VectorMapLayer`](../../vectormaplayer/) 지도로. 레이어는 추가 순서로 렌더링됩니다.
+`[`VectorMapLayer`](../../vectormaplayer/)`를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | 다음으로 나타낼 기능 시퀀스[`VectorMapLayer`](../../vectormaplayer/). |
+| featuresSequence | FeaturesSequence | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 피처 시퀀스입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 기능 순서는`null`. |
+| ArgumentNullException | 피처 시퀀스가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer) {#add_1}
 
-생성 및 추가[`VectorMapLayer`](../../vectormaplayer/) 지도로. 레이어는 추가 순서로 렌더링됩니다.
+`[`VectorMapLayer`](../../vectormaplayer/)`를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | 다음으로 나타낼 기능 시퀀스[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. 만약에`null`, 기본 심볼라이저가 사용됩니다. |
+| featuresSequence | FeaturesSequence | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 피처 시퀀스입니다. |
+| 심볼라이저 | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. `null`인 경우 기본 심볼라이저가 사용됩니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 기능 순서는`null`. |
+| ArgumentNullException | 피처 시퀀스가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(FeaturesSequence, VectorSymbolizer, Labeling) {#add_2}
 
-생성 및 추가[`VectorMapLayer`](../../vectormaplayer/) 지도로. 레이어는 추가 순서로 렌더링됩니다.
+`[`VectorMapLayer`](../../vectormaplayer/)`를 생성하고 지도에 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(FeaturesSequence featuresSequence, VectorSymbolizer symbolizer, Labeling labeling)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| featuresSequence | FeaturesSequence | 다음으로 나타낼 기능 시퀀스[`VectorMapLayer`](../../vectormaplayer/). |
-| symbolizer | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. |
-| labeling | Labeling | 레이어의 피처에 레이블을 지정하는 데 사용할 레이블 지정. 만약에`null` ,[`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/) 사용됩니다. |
+| featuresSequence | FeaturesSequence | `[`VectorMapLayer`](../../vectormaplayer/)`에 의해 표현되는 피처 시퀀스입니다. |
+| 심볼라이저 | VectorSymbolizer | 렌더링에 사용할 심볼라이저입니다. |
+| labeling | Labeling | 레이어의 피처에 라벨을 지정하기 위한 라벨링입니다. `null`인 경우 [`NullLabeling`](../../../aspose.gis.rendering.labelings/nulllabeling/)이 사용됩니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 기능 순서는`null`. |
+| ArgumentNullException | 피처 시퀀스가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../../../aspose.gis/featuressequence/)
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [Labeling](../../../aspose.gis.rendering.labelings/labeling/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(MapLayer) {#add_4}
 
-맵에 레이어를 추가합니다. 레이어는 추가 순서로 렌더링됩니다.
+지도에 레이어를 추가합니다. 레이어는 추가 순서대로 렌더링됩니다.
 
 ```csharp
 public void Add(MapLayer mapLayer)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| mapLayer | MapLayer | 추가할 레이어입니다. |
+| mapLayer | MapLayer | 추가될 레이어입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [MapLayer](../../maplayer/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Add(RasterLayer, RasterColorizer, bool) {#add_3}
 
-생성[`RasterMapLayer`](../../rastermaplayer/) 기본 colorizer로 지도에 추가합니다.
+기본 컬러라이저를 사용하여 [`RasterMapLayer`](../../rastermaplayer/)를 생성하고 지도에 추가합니다.
 
 ```csharp
 public void Add(RasterLayer layer, RasterColorizer colorizer = null, bool keepOpen = false)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| layer | RasterLayer | 표현할 벡터 레이어[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/). |
-| colorizer | RasterColorizer | 렌더링에 사용할 colorizer입니다. 만약에`null`, 기본 colorizer가 사용됩니다. |
-| keepOpen | Boolean | `true` 래스터 레이어를 열린 상태로 두려면[`Map`](../) 개체가 삭제되었습니다. `false` 레이어를 폐기합니다. |
+| layer | RasterLayer | `[`RasterLayer`](../../../aspose.gis.raster/rasterlayer/)`에 의해 표현되는 벡터 레이어입니다. |
+| 컬러라이저 | RasterColorizer | 렌더링에 사용할 컬러라이저입니다. `null`인 경우 기본 컬러라이저가 사용됩니다. |
+| keepOpen | Boolean | `true`는 [`Map`](../) 객체가 해제된 후 래스터 레이어를 열어 둡니다; `false`는 레이어를 해제합니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 레이어는`null`. |
+| ArgumentNullException | 레이어가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterLayer](../../../aspose.gis.raster/rasterlayer/)
 * class [RasterColorizer](../../../aspose.gis.rendering.colorizers/rastercolorizer/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

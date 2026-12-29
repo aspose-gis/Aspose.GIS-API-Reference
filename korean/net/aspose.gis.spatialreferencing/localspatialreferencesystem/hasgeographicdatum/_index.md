@@ -1,23 +1,23 @@
 ---
-title: LocalSpatialReferenceSystem.HasGeographicDatum
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LocalSpatialReferenceSystem 재산. 반환false 로컬 SRS에는 지리적 데이텀이 없기 때문입니다.
+title: "LocalSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LocalSpatialReferenceSystem 속성. Local SRS에는 지리적 데이터가 없으므로 false를 반환합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.spatialreferencing/localspatialreferencesystem/hasgeographicdatum/
 ---
 ## LocalSpatialReferenceSystem.HasGeographicDatum property
 
-반환`false` 로컬 SRS에는 지리적 데이텀이 없기 때문입니다.
+Local SRS에 지리 기준이 없으므로 `false`를 반환합니다.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LocalSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

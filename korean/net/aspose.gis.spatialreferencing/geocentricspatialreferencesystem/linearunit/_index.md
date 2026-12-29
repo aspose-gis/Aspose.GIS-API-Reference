@@ -1,7 +1,7 @@
 ---
-title: GeocentricSpatialReferenceSystem.LinearUnit
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystem 재산. 이 SRS에서 사용되는 단위.
+title: "GeocentricSpatialReferenceSystem.LinearUnit"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystem 속성. 이 SRS에서 사용되는 단위"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/linearunit/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/line
 public Unit LinearUnit { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Unit](../../unit/)
 * class [GeocentricSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

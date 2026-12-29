@@ -1,23 +1,23 @@
 ---
-title: MultiCurve.MultiCurve
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MultiCurve 건설자. 의 새 인스턴스를 초기화합니다.MultiCurve 클래스.
+title: "MultiCurve.MultiCurve"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MultiCurve 생성자. MultiCurve 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/multicurve/multicurve/
 ---
 ## MultiCurve constructor
 
-의 새 인스턴스를 초기화합니다.[`MultiCurve`](../) 클래스.
+[`MultiCurve`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public MultiCurve()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [MultiCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../multicurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

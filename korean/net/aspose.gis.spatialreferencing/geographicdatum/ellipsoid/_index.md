@@ -1,24 +1,24 @@
 ---
-title: GeographicDatum.Ellipsoid
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicDatum 재산. 지구를 근사하기 위해 이 데이텀에서 사용되는 타원체.
+title: "GeographicDatum.Ellipsoid"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicDatum 속성. 이 기준점에서 지구를 근사하는 데 사용되는 타원체"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/geographicdatum/ellipsoid/
 ---
 ## GeographicDatum.Ellipsoid property
 
-지구를 근사하기 위해 이 데이텀에서 사용되는 타원체.
+타원체는 이 기준에서 지구를 근사하는 데 사용됩니다.
 
 ```csharp
 public Ellipsoid Ellipsoid { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Ellipsoid](../../ellipsoid/)
 * class [GeographicDatum](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicdatum/)
+* assembly [Aspose.GIS](../../../)
 
 

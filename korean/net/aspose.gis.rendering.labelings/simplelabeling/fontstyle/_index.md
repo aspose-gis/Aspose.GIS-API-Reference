@@ -1,7 +1,7 @@
 ---
-title: SimpleLabeling.FontStyle
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleLabeling 재산. 텍스트에 적용할 스타일.
+title: "SimpleLabeling.FontStyle"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleLabeling 속성. 텍스트에 적용할 스타일"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.rendering.labelings/simplelabeling/fontstyle/
 public FontStyle FontStyle { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [FontStyle](../../fontstyle/)
 * class [SimpleLabeling](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

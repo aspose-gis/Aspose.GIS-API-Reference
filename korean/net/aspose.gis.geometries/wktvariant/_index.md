@@ -1,30 +1,30 @@
 ---
-title: Enum WktVariant
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.WktVariant 열거형. WellKnown Text 의 변종
+title: "열거형 WktVariant"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.WktVariant 열거형. WellKnown Text의 변형"
 type: docs
-weight: 1230
+weight: 3010
 url: /ko/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-Well-Known Text 의 변종
+Well-Known Text의 변형
 
 ```csharp
 public enum WktVariant
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| SimpleFeatureAccessOutdated | `0` | Simple Feature Access 사양 버전 1.1. 를 준수하는 Well-Known Text |
-| Iso | `1` | ISO 표준 "SQL 멀티미디어 및 응용 프로그램 패키지 - 파트 3: 공간"을 준수하는 잘 알려진 텍스트 및 단순 기능 액세스 사양, 버전 1.2. |
-| ExtendedPostGis | `2` | 공간 참조 시스템 식별자(EPSG 코드)를 내보내는 PostGIS에서 설계한 확장된 잘 알려진 텍스트 변형입니다. |
+| SimpleFeatureAccessOutdated | `0` | Simple Feature Access 사양 버전 1.1에 부합하는 Well-Known Text. |
+| Iso | `1` | ISO 표준 "SQL Multimedia and application packages - Part 3: Spatial" 및 Simple Feature Access 사양 버전 1.2에 부합하는 Well-Known Text. |
+| ExtendedPostGis | `2` | PostGIS에서 설계한 확장된 Well-Known Text 변형으로, 공간 참조 시스템 식별자(EPSG 코드)를 내보냅니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: Extent.Height
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Extent 재산. 범위의 높이.
+title: "Extent.Height"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Extent 속성. 범위의 높이"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis/extent/height/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis/extent/height/
 public double Height { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Extent](../)
-* 네임스페이스 [Aspose.Gis](../../extent/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

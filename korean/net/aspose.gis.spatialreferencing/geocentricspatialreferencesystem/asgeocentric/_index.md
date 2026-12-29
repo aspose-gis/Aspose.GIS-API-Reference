@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystem.AsGeocentric
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystem 재산. 반환합니다.
+title: "GeocentricSpatialReferenceSystem.AsGeocentric"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystem 속성. this를 반환합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/asgeocentric/
 ---
 ## GeocentricSpatialReferenceSystem.AsGeocentric property
 
-반환합니다.
+이 객체를 반환합니다.
 
 ```csharp
 public override GeocentricSpatialReferenceSystem AsGeocentric { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeocentricSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

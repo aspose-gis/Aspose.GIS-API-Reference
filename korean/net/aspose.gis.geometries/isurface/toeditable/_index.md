@@ -1,14 +1,14 @@
 ---
-title: ISurface.ToEditable
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ISurface 방법. 이 지오메트리의 편집 가능한 복사본을 가져옵니다.
+title: "ISurface.ToEditable"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ISurface 메서드. 이 지오메트리의 편집 가능한 복사본을 가져옵니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/isurface/toeditable/
 ---
 ## ISurface.ToEditable method
 
-이 지오메트리의 편집 가능한 복사본을 가져옵니다.
+이 기하의 편집 가능한 복사본을 가져옵니다.
 
 ```csharp
 public Surface ToEditable()
@@ -16,13 +16,13 @@ public Surface ToEditable()
 
 ### 반환 값
 
-이 지오메트리의 편집 가능한 사본입니다.
+이 Geometry의 편집 가능한 복사본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [Surface](../../surface/)
 * interface [ISurface](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../isurface/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

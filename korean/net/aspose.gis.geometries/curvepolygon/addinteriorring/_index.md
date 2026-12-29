@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.AddInteriorRing
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CurvePolygon 방법. 내부 링을 추가합니다.
+title: "CurvePolygon.AddInteriorRing"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CurvePolygon 메서드. 내부 링을 추가합니다"
 type: docs
 weight: 100
 url: /ko/net/aspose.gis.geometries/curvepolygon/addinteriorring/
@@ -14,22 +14,22 @@ url: /ko/net/aspose.gis.geometries/curvepolygon/addinteriorring/
 public void AddInteriorRing(ICurve ring)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| ring | ICurve | 추가할 링입니다. |
+| 링 | ICurve | 추가할 링. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) 이 기하학의[`SpatialReferenceSystem`](../spatialreferencesystem/) 인수는 모두 not 입니다.`null` 서로 같지 않습니다. |
+| ArgumentNullException | 인수가 `null`입니다. |
+| ArgumentException | `[SpatialReferenceSystem](../../igeometry/spatialreferencesystem/)`와 인수의 [SpatialReferenceSystem](../spatialreferencesystem/)은 모두 `null`이 아니며 서로 같지 않습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ICurve](../../icurve/)
 * class [CurvePolygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../curvepolygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

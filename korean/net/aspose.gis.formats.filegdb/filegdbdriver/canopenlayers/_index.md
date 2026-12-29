@@ -1,7 +1,7 @@
 ---
-title: FileGdbDriver.CanOpenLayers
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FileGdbDriver 재산. 이 드라이버가 벡터 레이어를 열 수 있는지 여부를 나타내는 값을 가져옵니다.
+title: "FileGdbDriver.CanOpenLayers"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FileGdbDriver 속성. 이 드라이버가 벡터 레이어를 열 수 있는지 여부를 나타내는 값을 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.formats.filegdb/filegdbdriver/canopenlayers/
@@ -14,14 +14,14 @@ url: /ko/net/aspose.gis.formats.filegdb/filegdbdriver/canopenlayers/
 public override bool CanOpenLayers { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`true` , 이 드라이버가 벡터 레이어를 열 수 있는 경우; 그렇지 않으면,`false` .
+`true`, 이 드라이버가 벡터 레이어를 열 수 있는 경우; 그렇지 않으면 `false`.
 
-### 또한보십시오
+### 또 보기
 
 * class [FileGdbDriver](../)
-* 네임스페이스 [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 
