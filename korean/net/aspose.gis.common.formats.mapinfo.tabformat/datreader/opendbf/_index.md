@@ -1,0 +1,39 @@
+---
+title: "DatReader.OpenDbf"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "DatReader 메서드."
+type: docs
+weight: 10
+url: /ko/net/aspose.gis.common.formats.mapinfo.tabformat/datreader/opendbf/
+---
+## OpenDbf(string, Encoding, IReadOnlyList&lt;Column&gt;) {#opendbf_1}
+
+```csharp
+public static DatReader OpenDbf(string path, Encoding encoding, IReadOnlyList<Column> columns)
+```
+
+### 또 보기
+
+* struct [Column](../../../aspose.gis.common.formats.mapinfo/column/)
+* class [DatReader](../)
+* namespace [Aspose.Gis.Common.Formats.MapInfo.TabFormat](../../datreader/)
+* assembly [Aspose.GIS](../../../)
+
+---
+
+## OpenDbf(AbstractPathInternal, Encoding, IReadOnlyList&lt;Column&gt;) {#opendbf}
+
+```csharp
+public static DatReader OpenDbf(AbstractPathInternal path, Encoding encoding, 
+    IReadOnlyList<Column> columns)
+```
+
+### 또 보기
+
+* class [AbstractPathInternal](../../../aspose.gis.common/abstractpathinternal/)
+* struct [Column](../../../aspose.gis.common.formats.mapinfo/column/)
+* class [DatReader](../)
+* namespace [Aspose.Gis.Common.Formats.MapInfo.TabFormat](../../datreader/)
+* assembly [Aspose.GIS](../../../)
+
+

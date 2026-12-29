@@ -1,23 +1,23 @@
 ---
-title: StarGeneratorOptions.Count
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: StarGeneratorOptions 재산. 생성할 폴리곤 수.
+title: "StarGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "StarGeneratorOptions 속성. 생성할 폴리곤 수"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geotools/stargeneratoroptions/count/
 ---
 ## StarGeneratorOptions.Count property
 
-생성할 폴리곤 수.
+생성할 다각형 수.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [StarGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

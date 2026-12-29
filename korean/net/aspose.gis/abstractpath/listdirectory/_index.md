@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.ListDirectory
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 이 안에 있는 경로를 반환합니다.추상경로  디렉토리인 경우.
+title: "AbstractPath.ListDirectory"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 이것이 디렉터리인 경우, 이 AbstractPath 내부에 위치한 경로들을 반환합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.gis/abstractpath/listdirectory/
 ---
 ## AbstractPath.ListDirectory method
 
-이 안에 있는 경로를 반환합니다.`추상경로` , 디렉토리인 경우.
+`AbstractPath`가 디렉터리인 경우, 이 내부에 위치한 경로들을 반환합니다.
 
 ```csharp
 public abstract IEnumerable<AbstractPath> ListDirectory()
@@ -16,12 +16,12 @@ public abstract IEnumerable<AbstractPath> ListDirectory()
 
 ### 반환 값
 
-이 안에 있는 경로`추상경로` .
+`AbstractPath` 내부에 위치한 경로들.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

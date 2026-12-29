@@ -1,30 +1,30 @@
 ---
-title: Interface ILineString
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.ILineString 상호 작용. 점 사이에 선형 보간이 있는 다중 꼭지점 곡선입니다.
+title: "인터페이스 ILineString"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.ILineString 인터페이스. 점들 사이에 선형 보간을 사용하는 다중 정점 곡선"
 type: docs
-weight: 1020
+weight: 2800
 url: /ko/net/aspose.gis.geometries/ilinestring/
 ---
 ## ILineString interface
 
-점 사이에 선형 보간이 있는 다중 꼭지점 곡선입니다.
+점들 사이에 선형 보간을 적용한 다중 정점 곡선.
 
 ```csharp
 public interface ILineString : ICurve, IEquatable<ILineString>, IReadOnlyList<IPoint>
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | 이 지오메트리의 편집 가능한 복사본을 가져옵니다. |
+| [ToEditable](../../aspose.gis.geometries/ilinestring/toeditable/)() | 이 기하의 편집 가능한 복사본을 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ICurve](../icurve/)
 * interface [IPoint](../ipoint/)
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleFill 방법. 이 인스턴스를 복제합니다.
+title: "SimpleFill.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleFill 메서드. 이 인스턴스를 복제합니다"
 type: docs
 weight: 130
 url: /ko/net/aspose.gis.rendering.symbolizers/simplefill/clone/
@@ -16,12 +16,12 @@ public SimpleFill Clone()
 
 ### 반환 값
 
-이 인스턴스의 클론입니다.
+이 인스턴스의 복제본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SimpleFill](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

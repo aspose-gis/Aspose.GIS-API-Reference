@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.Bounds
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterLayer 재산. 래스터 경계를 가져옵니다.
+title: "RasterLayer.Bounds"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterLayer 속성. 래스터 경계를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.raster/rasterlayer/bounds/
@@ -16,13 +16,13 @@ public RasterRect Bounds { get; }
 
 ### 반환 값
 
-래스터 경계입니다.
+래스터 경계.
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

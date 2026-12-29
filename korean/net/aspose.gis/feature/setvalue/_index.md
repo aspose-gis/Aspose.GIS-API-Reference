@@ -1,7 +1,7 @@
 ---
-title: Feature.SetValue
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Feature 방법. 속성의 새 값을 설정합니다.
+title: "Feature.SetValue"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Feature 메서드. 속성의 새 값을 설정합니다."
 type: docs
 weight: 100
 url: /ko/net/aspose.gis/feature/setvalue/
@@ -14,31 +14,31 @@ url: /ko/net/aspose.gis/feature/setvalue/
 public void SetValue<T>(string attributeName, T value)
 ```
 
-| 모수 | 설명 |
+| 매개변수 | 설명 |
 | --- | --- |
-| T | 값의 유형입니다. |
+| T | 값의 타입. |
 | attributeName | 속성의 이름입니다. |
-| value | 속성의 값입니다. |
+| 값 | 속성의 값. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 속성 이름은`null`. |
-| ArgumentException | 이 이름을 가진 속성이 이 레이어에 없습니다. |
+| ArgumentNullException | 속성 이름이 `null`입니다. |
+| ArgumentException | 이 레이어에 해당 이름의 속성이 존재하지 않습니다. |
 | InvalidOperationException | 속성이 잠겨 있지 않습니다. |
-| InvalidCastException | 값의 유형이 구현되지 않습니다.IConvertible. |
-| FormatException | 값이 잘못된 형식이기 때문에 변환에 실패했습니다. |
-| OverflowException | 오버플로로 인해 변환에 실패했습니다. |
+| InvalidCastException | 값의 형식이 IConvertible를 구현하지 않습니다. |
+| FormatException | 값의 형식이 올바르지 않아 변환에 실패했습니다. |
+| OverflowException | 오버플로우로 인해 변환에 실패했습니다. |
 
-### 비고
+## 비고
 
-이 메서드는 값을 속성의 유형으로 자동 변환합니다.
+이 메서드는 값을 자동으로 속성의 형식으로 변환합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [Feature](../)
-* 네임스페이스 [Aspose.Gis](../../feature/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

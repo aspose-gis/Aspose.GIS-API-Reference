@@ -1,14 +1,14 @@
 ---
-title: Curve.ToEditable
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Curve 방법. 이 지오메트리의 편집 가능한 복사본을 가져옵니다.
+title: "Curve.ToEditable"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Curve 메서드. 이 Geometry의 편집 가능한 복사본을 가져옵니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.geometries/curve/toeditable/
 ---
 ## Curve.ToEditable method
 
-이 지오메트리의 편집 가능한 복사본을 가져옵니다.
+이 기하의 편집 가능한 복사본을 가져옵니다.
 
 ```csharp
 public Curve ToEditable()
@@ -16,12 +16,12 @@ public Curve ToEditable()
 
 ### 반환 값
 
-이 지오메트리의 편집 가능한 사본입니다.
+이 Geometry의 편집 가능한 복사본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [Curve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../curve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

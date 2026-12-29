@@ -1,7 +1,7 @@
 ---
-title: IPolygon.GetInteriorRing
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IPolygon 방법. 인덱스로 내부 링을 가져옵니다.
+title: "IPolygon.GetInteriorRing"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IPolygon 메서드. 인덱스로 내부 링을 가져옵니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/ipolygon/getinteriorring/
@@ -14,19 +14,19 @@ url: /ko/net/aspose.gis.geometries/ipolygon/getinteriorring/
 public ILinearRing GetInteriorRing(int index)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| index | Int32 | 색인. |
+| 인덱스 | Int32 | 인덱스입니다. |
 
 ### 반환 값
 
-인테리어 링입니다.
+내부 링.
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILinearRing](../../ilinearring/)
 * interface [IPolygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../ipolygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

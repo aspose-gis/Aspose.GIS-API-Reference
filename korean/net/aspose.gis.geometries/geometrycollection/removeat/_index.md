@@ -1,33 +1,33 @@
 ---
-title: GeometryCollection.RemoveAt
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeometryCollection 방법. 컬렉션에서 지정된 도형을 제거합니다.
+title: "GeometryCollection.RemoveAt"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeometryCollection 메서드. 지정된 기하학을 컬렉션에서 제거합니다."
 type: docs
 weight: 180
 url: /ko/net/aspose.gis.geometries/geometrycollection/removeat/
 ---
 ## GeometryCollection.RemoveAt method
 
-컬렉션에서 지정된 도형을 제거합니다.
+지정된 지오메트리를 컬렉션에서 제거합니다.
 
 ```csharp
 public void RemoveAt(int index)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| index | Int32 | 제거할 지오메트리의 인덱스입니다. |
+| 인덱스 | Int32 | 제거할 기하학의 인덱스. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [GeometryCollection](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

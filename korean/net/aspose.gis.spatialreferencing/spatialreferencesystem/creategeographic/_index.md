@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateGeographic
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 방법. 사용자 정의 매개변수에서 지리적 SRS를 생성합니다.
+title: "SpatialReferenceSystem.CreateGeographic"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 메서드. 사용자 지정 매개변수에서 지리적 SRS를 생성합니다."
 type: docs
 weight: 360
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/creategeographic/
@@ -15,22 +15,22 @@ public static GeographicSpatialReferenceSystem CreateGeographic(
     GeographicSpatialReferenceSystemParameters parameters, Identifier identifier = null)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| parameters | GeographicSpatialReferenceSystemParameters | 생성할 매개변수입니다. |
-| identifier | Identifier | SRS에 첨부될 식별자. 식별자를 첨부해도 다른 SRS 매개변수는 수정되지 않습니다. 식별자와 SRS 매개변수의 일관성을 유지하는 것은 사용자의 책임입니다. |
+| 매개변수 | GeographicSpatialReferenceSystemParameters | 생성에 사용할 매개변수. |
+| 식별자 | 식별자 | SRS에 부착될 식별자. 식별자를 부착해도 다른 SRS 매개변수는 변경되지 않습니다. 식별자와 SRS 매개변수의 일관성을 보장하는 것은 여러분에게 달려 있습니다. |
 
 ### 반환 값
 
-뉴지오그래픽 SRS.
+새 지리적 SRS.
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [GeographicSpatialReferenceSystemParameters](../../geographicspatialreferencesystemparameters/)
 * class [Identifier](../../identifier/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CircularString.Reverse
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CircularString 방법. 이 점의 순서를 반대로 합니다.CircularString .
+title: "CircularString.Reverse"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CircularString 메서드. 이 CircularString의 점 순서를 반전시킵니다."
 type: docs
 weight: 170
 url: /ko/net/aspose.gis.geometries/circularstring/reverse/
 ---
 ## CircularString.Reverse method
 
-이 점의 순서를 반대로 합니다.[`CircularString`](../) .
+[`CircularString`](../)의 점 순서를 반전시킵니다.
 
 ```csharp
 public override void Reverse()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [CircularString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../circularstring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

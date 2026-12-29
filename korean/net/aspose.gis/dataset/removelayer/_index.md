@@ -1,9 +1,9 @@
 ---
-title: Dataset.RemoveLayer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Dataset 방법. 지정된 이름의 벡터 레이어를 제거합니다.
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Dataset 메서드. 지정된 이름의 벡터 레이어를 제거합니다."
 type: docs
-weight: 130
+weight: 150
 url: /ko/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
@@ -14,23 +14,23 @@ url: /ko/net/aspose.gis/dataset/removelayer/
 public virtual void RemoveLayer(string name)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| name | String | 레이어 이름 |
+| 이름 | String | 레이어 이름 |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 지정된 이름을 가진 레이어가 없습니다. |
-| NotSupportedException | 레이어 제거는 지원되지 않습니다. |
+| ArgumentException | 지정된 이름의 레이어를 찾을 수 없습니다. |
+| NotSupportedException | 레이어 제거를 지원하지 않습니다. |
 | IOException | I/O 오류가 발생했습니다. |
-| [GisException](../../gisexception/) | 레이어를 제거하는 동안 오류가 발생했습니다. |
+| [GisException](../../gisexception/) | 레이어 제거 중 오류가 발생했습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Dataset](../)
-* 네임스페이스 [Aspose.Gis](../../dataset/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ConversionOptions.ConversionOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ConversionOptions 건설자. 기본 생성자입니다.
+title: "ConversionOptions.ConversionOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ConversionOptions 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis/conversionoptions/conversionoptions/
 ---
 ## ConversionOptions constructor
 
-기본 생성자입니다.
+기본 생성자.
 
 ```csharp
 public ConversionOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [ConversionOptions](../)
-* 네임스페이스 [Aspose.Gis](../../conversionoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

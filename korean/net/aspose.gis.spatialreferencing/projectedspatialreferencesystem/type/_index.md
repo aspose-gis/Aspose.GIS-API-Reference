@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Type
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ProjectedSpatialReferenceSystem 재산. 반환Projected .
+title: "ProjectedSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ProjectedSpatialReferenceSystem 속성. Projected를 반환합니다"
 type: docs
 weight: 100
 url: /ko/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/type/
 ---
 ## ProjectedSpatialReferenceSystem.Type property
 
-반환Projected .
+Projected를 반환합니다.
 
 ```csharp
 public SpatialReferenceSystemType Type { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [ProjectedSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

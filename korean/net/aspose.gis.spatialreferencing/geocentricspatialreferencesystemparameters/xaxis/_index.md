@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.XAxis
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystemParameters 재산. X 차원을 설명하는 지구 중심 SRS의 축본초 자오선을 가리키는 축.
+title: "GeocentricSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystemParameters 속성. 기본 자오선을 가리키는 X 차원 축을 설명하는 지구 중심 SRS의 축"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/xaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.XAxis property
 
-'X' 차원을 설명하는 지구 중심 SRS의 축(본초 자오선을 가리키는 축).
+지오센트릭 SRS의 'X' 차원을 설명하는 축(기본 자오선을 가리키는 축).
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -16,15 +16,15 @@ public Axis XAxis { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 축 방향이 아닙니다Other . |
+| ArgumentException | 축 방향은 Other가 아닙니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

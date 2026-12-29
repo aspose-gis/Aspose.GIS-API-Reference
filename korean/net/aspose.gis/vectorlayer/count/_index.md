@@ -1,7 +1,7 @@
 ---
-title: VectorLayer.Count
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorLayer 재산. 이 레이어의 피처 수를 가져옵니다.
+title: "VectorLayer.Count"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorLayer 속성. 이 레이어의 피처 수를 가져옵니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis/vectorlayer/count/
@@ -14,20 +14,20 @@ url: /ko/net/aspose.gis/vectorlayer/count/
 public virtual int Count { get; }
 ```
 
-### 자산 가치
+### Property Value
 
 이 레이어의 피처 수입니다.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| InvalidOperationException | 레이어가 쓰기 전용으로 열린 경우 발생합니다. |
+| InvalidOperationException | 레이어가 쓰기 전용으로 열렸을 경우 예외가 발생합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../)
-* 네임스페이스 [Aspose.Gis](../../vectorlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

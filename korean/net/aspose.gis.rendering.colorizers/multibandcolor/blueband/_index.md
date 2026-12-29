@@ -1,24 +1,24 @@
 ---
-title: MultiBandColor.BlueBand
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MultiBandColor 재산. 래스터의 파란색 구성요소를 지정합니다.
+title: "MultiBandColor.BlueBand"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MultiBandColor 속성. 래스터의 파란색 구성 요소를 지정합니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.rendering.colorizers/multibandcolor/blueband/
 ---
 ## MultiBandColor.BlueBand property
 
-래스터의 파란색 구성요소를 지정합니다.
+우리 래스터의 파랑 구성 요소를 지정합니다.
 
 ```csharp
 public BandColor BlueBand { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [BandColor](../../bandcolor/)
 * class [MultiBandColor](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../multibandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

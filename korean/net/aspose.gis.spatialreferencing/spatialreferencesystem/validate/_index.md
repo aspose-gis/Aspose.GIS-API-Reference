@@ -1,35 +1,35 @@
 ---
-title: SpatialReferenceSystem.Validate
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 방법. 이 SRS가 유효한지 확인하십시오.
+title: "SpatialReferenceSystem.Validate"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 메서드. 이 SRS가 유효한지 판단합니다."
 type: docs
 weight: 240
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/validate/
 ---
 ## SpatialReferenceSystem.Validate method
 
-이 SRS가 유효한지 확인하십시오.
+이 SRS가 유효한지 확인합니다.
 
 ```csharp
 public abstract bool Validate(out string errorMessage)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| errorMessage | String& | 메서드가 반환되는 경우`false` 그러면 이것은 무효에 대한 설명입니다. |
+| errorMessage | String& | 메서드가 `false`를 반환하면, 이는 무효성에 대한 설명입니다. |
 
 ### 반환 값
 
-`true` SRS가 유효한 경우,`false` 그렇지 않으면.
+SRS가 유효하면 `true`, 그렇지 않으면 `false`.
 
-### 비고
+## 비고
 
-유효한 SRS에는 유효한 타원체가 있어야 합니다. - 지리적 SRS에는 정확히 하나의 동/서 축, 정확히 하나의 북쪽/남쪽 축 및 선택적 위/아래 axis 가 있어야 합니다(지리적 SRS가 2D 지리적 SRS 및 수직 SRS). - 투영된 SRS에는 정확히 하나의 동/서 축, 정확히 하나의 북쪽/남쪽 축 및 선택적인 위/아래 axis 가 있어야 합니다(투영된 SRS가 2D 지리적 SRS와 수직 SRS의 복합인 경우 선택적 축이 있음). - Geocentric SRS에는 정확히 하나의 동/서 축, 정확히 하나의 북쪽/남쪽 축 및 정확히 하나의 기타 축이 있어야 합니다. - 수직 SRS에는 정확히 하나의 위/아래 축이 있어야 합니다. - 로컬 SRS에는 하나 이상의 축이 있어야 합니다. 축 방향이 측정되지 않습니다. - 복합 SRS는 유효한 지리적/투영 및 유효한 수직 SRS의 조합이어야 합니다.
+유효한 SRS는 유효한 타원체를 가져야 합니다. - Geographic SRS는 정확히 하나의 동/서 축, 정확히 하나의 남/북 축, 그리고 선택적 상/하 축을 가져야 합니다(선택적 축은 Geographic SRS가 2D Geographic SRS와 수직 SRS의 복합일 때 존재합니다). - Projected SRS는 정확히 하나의 동/서 축, 정확히 하나의 남/북 축, 그리고 선택적 상/하 축을 가져야 합니다(선택적 축은 Projected SRS가 2D Geographic SRS와 수직 SRS의 복합일 때 존재합니다). - Geocentric SRS는 정확히 하나의 동/서 축, 정확히 하나의 남/북 축 및 정확히 하나의 기타 축을 가져야 합니다. - Vertical SRS는 정확히 하나의 상/하 축을 가져야 합니다. - Local SRS는 최소 하나의 축을 가져야 합니다. 축 방향은 미터가 아닙니다. - Compound SRS는 유효한 Geographic/Projected와 유효한 Vertical SRS의 조합이어야 합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

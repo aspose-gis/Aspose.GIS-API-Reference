@@ -1,23 +1,23 @@
 ---
-title: PointGeneratorOptions.PointGeneratorOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PointGeneratorOptions 건설자. 기본 생성자입니다.
+title: "PointGeneratorOptions.PointGeneratorOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PointGeneratorOptions 생성자. 기본 옵션을 사용하여 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geotools/pointgeneratoroptions/pointgeneratoroptions/
 ---
 ## PointGeneratorOptions constructor
 
-기본 생성자입니다.
+기본 옵션을 사용하여 인스턴스 생성.
 
 ```csharp
 public PointGeneratorOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PointGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

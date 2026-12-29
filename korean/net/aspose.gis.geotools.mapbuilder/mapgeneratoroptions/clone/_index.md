@@ -1,14 +1,14 @@
 ---
-title: MapGeneratorOptions.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MapGeneratorOptions 방법. 개체를 서로 복제합니다.
+title: "MapGeneratorOptions.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MapGeneratorOptions 메서드. 객체를 서로 복제"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/clone/
 ---
 ## MapGeneratorOptions.Clone method
 
-개체를 서로 복제합니다.
+객체를 서로 복제합니다.
 
 ```csharp
 public MapGeneratorOptions Clone()
@@ -16,12 +16,12 @@ public MapGeneratorOptions Clone()
 
 ### 반환 값
 
-개체를 서로 복제[`MapGeneratorOptions`](../).
+객체를 서로 복제 [`MapGeneratorOptions`](../).
 
-### 또한보십시오
+### 또 보기
 
 * class [MapGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

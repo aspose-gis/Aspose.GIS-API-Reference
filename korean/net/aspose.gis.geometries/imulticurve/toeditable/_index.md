@@ -1,14 +1,14 @@
 ---
-title: IMultiCurve.ToEditable
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IMultiCurve 방법. 이 지오메트리의 편집 가능한 복사본을 가져옵니다.
+title: "IMultiCurve.ToEditable"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IMultiCurve 메서드. 이 기하학의 편집 가능한 복사본을 가져옵니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/imulticurve/toeditable/
 ---
 ## IMultiCurve.ToEditable method
 
-이 지오메트리의 편집 가능한 복사본을 가져옵니다.
+이 기하의 편집 가능한 복사본을 가져옵니다.
 
 ```csharp
 public MultiCurve ToEditable()
@@ -16,13 +16,13 @@ public MultiCurve ToEditable()
 
 ### 반환 값
 
-이 지오메트리의 편집 가능한 사본입니다.
+이 Geometry의 편집 가능한 복사본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [MultiCurve](../../multicurve/)
 * interface [IMultiCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../imulticurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../imulticurve/)
+* assembly [Aspose.GIS](../../../)
 
 

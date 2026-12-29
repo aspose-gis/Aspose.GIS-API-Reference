@@ -1,7 +1,7 @@
 ---
-title: GeoJsonOptions.DateAsString
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeoJsonOptions 재산. JSon 날짜/시간/날짜시간을 문자열로 노출할지 여부.
+title: "GeoJsonOptions.DateAsString"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeoJsonOptions 속성. JSon 날짜/시간/날시를 문자열로 노출할지 여부"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.formats.geojson/geojsonoptions/dateasstring/
@@ -14,10 +14,10 @@ JSon 날짜/시간/날짜-시간을 문자열로 노출할지 여부.
 public bool DateAsString { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeoJsonOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

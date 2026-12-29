@@ -1,24 +1,24 @@
 ---
-title: LocalSpatialReferenceSystem.Type
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LocalSpatialReferenceSystem 재산. 반환Local .
+title: "LocalSpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LocalSpatialReferenceSystem 속성. 로컬을 반환"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/localspatialreferencesystem/type/
 ---
 ## LocalSpatialReferenceSystem.Type property
 
-반환Local .
+Local을 반환합니다.
 
 ```csharp
 public override SpatialReferenceSystemType Type { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [LocalSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

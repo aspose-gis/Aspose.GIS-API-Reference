@@ -1,32 +1,32 @@
 ---
-title: CircularString.op_Equality
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CircularString 방법. . 연산자 구현
+title: "CircularString.op_Equality"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CircularString 메서드. 연산자를 구현합니다."
 type: docs
 weight: 200
 url: /ko/net/aspose.gis.geometries/circularstring/op_equality/
 ---
 ## CircularString Equality operator
 
-==. 연산자 구현
+연산자 ==를 구현합니다.
 
 ```csharp
 public static bool operator ==(CircularString a, CircularString b)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| a | CircularString | A 인스턴스. |
-| b | CircularString | B 인스턴스. |
+| a | CircularString | A 인스턴스입니다. |
+| b | CircularString | B 인스턴스입니다. |
 
 ### 반환 값
 
 연산자의 결과입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [CircularString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../circularstring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

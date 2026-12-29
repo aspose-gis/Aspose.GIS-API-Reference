@@ -1,30 +1,30 @@
 ---
-title: Enum LineJoin
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.LineJoin 열거형. 선 세그먼트의 교차점에서 선이 렌더링되는 방식을 결정합니다.
+title: "열거형 LineJoin"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.LineJoin 열거형. 선분 교차점에서 선이 어떻게 렌더링되는지를 결정합니다."
 type: docs
-weight: 1710
+weight: 4160
 url: /ko/net/aspose.gis.rendering/linejoin/
 ---
 ## LineJoin enumeration
 
-선 세그먼트의 교차점에서 선이 렌더링되는 방식을 결정합니다.
+선분 교차점에서 선이 어떻게 렌더링되는지 결정합니다.
 
 ```csharp
 public enum LineJoin
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
-| Miter | `0` | 날카로운 모서리. |
+| Miter | `0` | 뾰족한 모서리. |
 | Round | `1` | 둥근 모서리. |
-| Bevel | `2` | 대각선 코너. |
+| Bevel | `2` | 대각선 모서리. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

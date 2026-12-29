@@ -1,24 +1,24 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PointGeneratorOptions 재산. 생성된 셀에 배치 모드.
+title: "PointGeneratorOptions.Place"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PointGeneratorOptions 속성. 생성된 셀의 배치 모드"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.geotools/pointgeneratoroptions/place/
 ---
 ## PointGeneratorOptions.Place property
 
-생성된 셀에 배치 모드.
+생성된 셀의 배치 모드.
 
 ```csharp
 public GeneratorPlaces Place { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

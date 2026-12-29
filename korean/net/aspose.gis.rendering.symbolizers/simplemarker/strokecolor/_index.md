@@ -1,23 +1,23 @@
 ---
-title: SimpleMarker.StrokeColor
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleMarker 재산. 선에 지정된 색상과 투명도를 지정합니다.
+title: "SimpleMarker.StrokeColor"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleMarker 속성. 선에 적용되는 색상 및 투명도를 지정합니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.rendering.symbolizers/simplemarker/strokecolor/
 ---
 ## SimpleMarker.StrokeColor property
 
-선에 지정된 색상과 투명도를 지정합니다.
+선에 적용되는 색상 및 투명도를 지정합니다.
 
 ```csharp
 public Color StrokeColor { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SimpleMarker](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

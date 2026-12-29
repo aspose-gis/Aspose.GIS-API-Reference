@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasCurveGeometry
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeometryCollection 재산. 이 도형이 곡선선형 아님 도형인지 또는 포함하는지 나타내는 값을 가져옵니다.
+title: "GeometryCollection.HasCurveGeometry"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeometryCollection 속성. 이 지오메트리가 곡선(비선형) 지오메트리를 포함하는지 여부를 나타내는 값을 가져옵니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.geometries/geometrycollection/hascurvegeometry/
 ---
 ## GeometryCollection.HasCurveGeometry property
 
-이 도형이 곡선(선형 아님) 도형인지 또는 포함하는지 나타내는 값을 가져옵니다.
+이 지오메트리가 곡선(선형이 아닌) 지오메트리를 포함하고 있는지 여부를 나타내는 값을 가져옵니다.
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`false` 이 도형과 포함된 모든 도형이 선형인 경우; 그렇지 않으면,`true` .
+이 지오메트리와 포함된 모든 지오메트리가 선형인 경우 `false`; 그렇지 않으면 `true`.
 
-### 또한보십시오
+### 또 보기
 
 * class [GeometryCollection](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

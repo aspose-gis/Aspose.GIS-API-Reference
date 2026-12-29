@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IRasterCellSize 재산. 항상 양수인 셀 또는 픽셀 너비를 가져옵니다.
+title: "IRasterCellSize.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IRasterCellSize 속성. 셀 또는 픽셀 너비를 가져옵니다(항상 양수)."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.raster/irastercellsize/width/
 ---
 ## IRasterCellSize.Width property
 
-항상 양수인 셀 또는 픽셀 너비를 가져옵니다.
+셀 또는 픽셀 너비를 가져옵니다. 항상 양수입니다.
 
 ```csharp
 public double Width { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * interface [IRasterCellSize](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../irastercellsize/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

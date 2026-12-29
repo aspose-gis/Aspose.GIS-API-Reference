@@ -1,24 +1,24 @@
 ---
-title: Extent.SpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Extent 재산. SpatialReferenceSystem 이 익스텐트와 연관됨. 가능null 만약에SpatialReferenceSystem 알 수 없음. 사용GetTransformed 차이 공간 참조 시스템 간의 범위를 변환하기 위해.
+title: "Extent.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Extent 속성. 이 Extent와 연관된 SpatialReferenceSystem. SpatialReferenceSystem을 알 수 없는 경우 null일 수 있습니다. 서로 다른 공간 참조 시스템 간에 Extent를 변환하려면 GetTransformed를 사용하십시오."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis/extent/spatialreferencesystem/
 ---
 ## Extent.SpatialReferenceSystem property
 
-[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) 이 익스텐트와 연관됨. 가능`null` 만약에`SpatialReferenceSystem` 알 수 없음. 사용[`GetTransformed`](../gettransformed/) 차이 공간 참조 시스템 간의 범위를 변환하기 위해.
+[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associated with this extent. Can be `null` if `SpatialReferenceSystem` is unknown. Use [`GetTransformed`](../gettransformed/) in order to transform extent between difference spatial reference systems.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* 네임스페이스 [Aspose.Gis](../../extent/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

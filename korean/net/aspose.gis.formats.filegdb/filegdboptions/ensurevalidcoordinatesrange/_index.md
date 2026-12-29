@@ -1,27 +1,27 @@
 ---
-title: FileGdbOptions.EnsureValidCoordinatesRange
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FileGdbOptions 재산. 좌표가 유효한 범위에 있어야 하는지 여부.
+title: "FileGdbOptions.EnsureValidCoordinatesRange"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FileGdbOptions 속성. 좌표가 유효 범위 내에 있어야 하는지 여부"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.filegdb/filegdboptions/ensurevalidcoordinatesrange/
 ---
 ## FileGdbOptions.EnsureValidCoordinatesRange property
 
-좌표가 유효한 범위에 있어야 하는지 여부.
+좌표가 유효 범위에 있어야 하는지 여부.
 
 ```csharp
 public bool EnsureValidCoordinatesRange { get; set; }
 ```
 
-### 비고
+## 비고
 
-이것은 생성 옵션이며 읽기에 영향을 미치지 않습니다. 다음으로 설정하면`true` 유효한 범위를 벗어난 values 로 좌표를 쓰려고 하면 예외가 발생합니다. 로 설정한 경우`false` 이러한 좌표는 자동으로 기록됩니다. 유효한 범위는 다음에 의해 정의됩니다.[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) . 인용하다[`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) 좌표 정밀도 그리드에서 유효한 범위를 결정하는 방법에 대한 설명서. 기본값은 다음과 같습니다.`false` .
+이 옵션은 생성 옵션이며 읽기 및 편집에 영향을 주지 않습니다. `true` 로 설정하면 유효 범위를 벗어난 좌표 값을 쓰려고 할 때 예외가 발생합니다. `false` 로 설정하면 해당 좌표가 조용히 기록됩니다. 유효 범위는 [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/)에 의해 정의됩니다. 좌표 정밀도 그리드에서 유효 범위가 어떻게 결정되는지 보려면 [`CoordinatePrecisionGrid`](../coordinateprecisiongrid/) 문서를 참조하십시오. 기본값은 `false` 입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [FileGdbOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

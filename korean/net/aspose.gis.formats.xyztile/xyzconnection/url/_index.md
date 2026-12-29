@@ -1,7 +1,7 @@
 ---
-title: XyzConnection.Url
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: XyzConnection 재산. URL 템플릿.
+title: "XyzConnection.Url"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "XyzConnection 속성. URL 템플릿"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.formats.xyztile/xyzconnection/url/
@@ -14,10 +14,10 @@ URL 템플릿.
 public string Url { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [XyzConnection](../)
-* 네임스페이스 [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../xyzconnection/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,79 +1,79 @@
 ---
-title: Geometry.FromBinary
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Geometry 방법. WellKnown Binary 표현에서 형상을 생성합니다.
+title: "Geometry.FromBinary"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Geometry 메서드. WellKnown Binary 표현에서 지오메트리를 생성합니다."
 type: docs
-weight: 460
+weight: 470
 url: /ko/net/aspose.gis.geometries/geometry/frombinary/
 ---
 ## FromBinary(byte[]) {#frombinary}
 
-Well-Known Binary 표현에서 형상을 생성합니다.
+Well-Known Binary 표현을 사용하여 기하학을 생성합니다.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| wkb | Byte[] | 기하학의 Well-Known Binary 표현. |
+| wkb | Byte[] | 지오메트리의 Well-Known Binary 표현. |
 
 ### 반환 값
 
-인수로 표시되는 기하 도형입니다.
+인수에 의해 표현된 기하학.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentNullException | 인수가 null입니다. |
-| NotSupportedException | 인수는 지원되지 않는 유형의 도형을 나타냅니다. |
+| NotSupportedException | 인수가 지원되지 않는 유형의 기하학을 나타냅니다. |
 | FormatException | 인수가 유효한 Well-Known Binary가 아닙니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## FromBinary(byte[], SpatialReferenceSystem) {#frombinary_1}
 
-Well-Known Binary 표현에서 형상을 생성합니다.
+Well-Known Binary 표현을 사용하여 기하학을 생성합니다.
 
 ```csharp
 public static IGeometry FromBinary(byte[] wkb, SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| wkb | Byte[] | 기하학의 Well-Known Binary 표현. |
-| spatialReferenceSystem | SpatialReferenceSystem | 형상에 할당할 공간 참조 시스템입니다. |
+| wkb | Byte[] | 지오메트리의 Well-Known Binary 표현. |
+| spatialReferenceSystem | SpatialReferenceSystem | 기하학에 할당될 공간 참조 시스템. |
 
 ### 반환 값
 
-인수로 표시되는 기하 도형입니다.
+인수에 의해 표현된 기하학.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentNullException | 인수가 null입니다. |
-| NotSupportedException | 인수는 지원되지 않는 유형의 도형을 나타냅니다. |
+| NotSupportedException | 인수가 지원되지 않는 유형의 기하학을 나타냅니다. |
 | FormatException | 인수가 유효한 Well-Known Binary가 아닙니다. |
 
-### 비고
+## 비고
 
-지오메트리 뒤에 추가 바이트가 있는 경우 aFormatException 예외가 발생했습니다.
+지오메트리 뒤에 추가 바이트가 있으면 FormatException 예외가 발생합니다.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

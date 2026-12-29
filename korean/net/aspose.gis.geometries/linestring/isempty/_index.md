@@ -1,7 +1,7 @@
 ---
-title: LineString.IsEmpty
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LineString 재산. 이 인스턴스가 비어 있는지 여부를 나타내는 값을 가져옵니다.
+title: "LineString.IsEmpty"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LineString 속성. 이 인스턴스가 비어 있는지 여부를 나타내는 값을 가져옵니다"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.geometries/linestring/isempty/
@@ -14,14 +14,14 @@ url: /ko/net/aspose.gis.geometries/linestring/isempty/
 public override bool IsEmpty { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`true` 이 인스턴스가 비어 있으면; 그렇지 않으면,`false` .
+이 인스턴스가 비어 있으면 `true`; 그렇지 않으면 `false`.
 
-### 또한보십시오
+### 또 보기
 
 * class [LineString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../linestring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: SpatialReferenceSystem.Type
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 재산. 이 SRS의 유형을 가져옵니다. 참조SpatialReferenceSystemType .
+title: "SpatialReferenceSystem.Type"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 속성. 이 SRS의 유형을 가져옵니다. SpatialReferenceSystemType을 참조하십시오."
 type: docs
 weight: 170
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/type/
 ---
 ## SpatialReferenceSystem.Type property
 
-이 SRS의 유형을 가져옵니다. 참조[`SpatialReferenceSystemType`](../../spatialreferencesystemtype/) .
+이 SRS의 유형을 가져옵니다. [`SpatialReferenceSystemType`](../../spatialreferencesystemtype/)을 참조하십시오.
 
 ```csharp
 public abstract SpatialReferenceSystemType Type { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [SpatialReferenceSystemType](../../spatialreferencesystemtype/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

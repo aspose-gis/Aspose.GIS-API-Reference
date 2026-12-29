@@ -1,7 +1,7 @@
 ---
-title: Axis.IsNorthSouthAxis
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Axis 재산. 축의 방향이 북쪽인지 남쪽인지 감지합니다.
+title: "Axis.IsNorthSouthAxis"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Axis 속성. 축의 방향이 북쪽인지 남쪽인지 감지합니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.spatialreferencing/axis/isnorthsouthaxis/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.spatialreferencing/axis/isnorthsouthaxis/
 public bool IsNorthSouthAxis { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Axis](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../axis/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

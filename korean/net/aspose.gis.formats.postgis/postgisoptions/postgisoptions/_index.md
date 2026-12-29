@@ -1,23 +1,23 @@
 ---
-title: PostGisOptions.PostGisOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PostGisOptions 건설자. 새 인스턴스를 만듭니다.
+title: "PostGisOptions.PostGisOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PostGisOptions 생성자. 새 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.formats.postgis/postgisoptions/postgisoptions/
 ---
 ## PostGisOptions constructor
 
-새 인스턴스를 만듭니다.
+새 인스턴스를 생성합니다.
 
 ```csharp
 public PostGisOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PostGisOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.PostGis](../../postgisoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

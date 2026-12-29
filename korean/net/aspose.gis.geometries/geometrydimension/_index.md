@@ -1,30 +1,30 @@
 ---
-title: Enum GeometryDimension
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.GeometryDimension 열거형. a의 토폴로지 차원Geometry .
+title: "열거형 GeometryDimension"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.GeometryDimension 열거형. Geometry의 위상 차원"
 type: docs
-weight: 940
+weight: 2720
 url: /ko/net/aspose.gis.geometries/geometrydimension/
 ---
 ## GeometryDimension enumeration
 
-a의 토폴로지 차원[`Geometry`](../geometry/) .
+[`Geometry`](../geometry/)의 위상 차원.
 
 ```csharp
 public enum GeometryDimension
 ```
 
-### 가치
+### 값
 
 | 이름 | 값 | 설명 |
 | --- | --- | --- |
 | Point | `0` | 0차원(점). |
 | Line | `1` | 1차원(선). |
-| Surface | `2` | 2차원(표면). |
+| Surface | `2` | 2차원(면). |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

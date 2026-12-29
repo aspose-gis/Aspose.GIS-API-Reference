@@ -1,23 +1,23 @@
 ---
-title: IRasterCellSize.SkewX
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IRasterCellSize 재산. 셀 또는 픽셀 높이의 x 구성요소xskew를 가져옵니다.
+title: "IRasterCellSize.SkewX"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IRasterCellSize 속성. 셀 또는 픽셀 높이 xskew의 x 구성 요소를 가져옵니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.raster/irastercellsize/skewx/
 ---
 ## IRasterCellSize.SkewX property
 
-셀 또는 픽셀 높이의 x 구성요소(x-skew)를 가져옵니다.
+셀 또는 픽셀 높이의 x-성분(x-스큐)을 가져옵니다.
 
 ```csharp
 public double SkewX { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * interface [IRasterCellSize](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../irastercellsize/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

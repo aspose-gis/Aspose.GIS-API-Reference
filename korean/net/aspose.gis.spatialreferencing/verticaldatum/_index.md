@@ -1,9 +1,9 @@
 ---
-title: Class VerticalDatum
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.VerticalDatum 수업. 수직 측정에 사용되는 방법을 나타냅니다.
+title: "클래스 VerticalDatum"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.SpatialReferencing.VerticalDatum 클래스. 수직 측정에 사용되는 방법을 나타냅니다."
 type: docs
-weight: 2300
+weight: 4750
 url: /ko/net/aspose.gis.spatialreferencing/verticaldatum/
 ---
 ## VerticalDatum class
@@ -18,27 +18,27 @@ public class VerticalDatum : IdentifiableObject
 
 | 이름 | 설명 |
 | --- | --- |
-| [VerticalDatum](verticaldatum/)(string, int, Identifier) | 새 인스턴스를 만듭니다. |
+| [VerticalDatum](verticaldatum/)(string, int, Identifier) | 새 인스턴스를 생성합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | 사용된 방법을 나타내는 정수입니다. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | 이 개체 식별자가 EPSG 식별자이면 해당 코드를 반환합니다. 그렇지 않으면 -1. 를 반환합니다. |
-| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | 이 식별 가능한 개체의 식별자입니다. |
-| [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | 이 개체의 이름입니다. |
+| [DatumType](../../aspose.gis.spatialreferencing/verticaldatum/datumtype/) { get; } | 사용된 방법을 나타내는 정수값입니다. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | 이 객체의 식별자가 EPSG 식별자인 경우 해당 코드를 반환합니다. 그렇지 않으면 -1을 반환합니다. |
+| [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | 이 식별 가능한 객체의 식별자. |
+| [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | 이 객체의 이름. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | 현재 개체를 나타내는 문자열을 반환합니다. |
+| override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | 현재 객체를 나타내는 문자열을 반환합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [IdentifiableObject](../identifiableobject/)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

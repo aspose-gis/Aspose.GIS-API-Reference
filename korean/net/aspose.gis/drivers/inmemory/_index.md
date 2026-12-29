@@ -1,24 +1,24 @@
 ---
-title: Drivers.InMemory
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Drivers 재산. 메모리의 데이터 작업을 위한 드라이버입니다.
+title: "Drivers.InMemory"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Drivers 속성. 메모리 내 데이터 작업용 드라이버"
 type: docs
-weight: 100
+weight: 130
 url: /ko/net/aspose.gis/drivers/inmemory/
 ---
 ## Drivers.InMemory property
 
-메모리의 데이터 작업을 위한 드라이버입니다.
+메모리 내 데이터 작업을 위한 드라이버입니다.
 
 ```csharp
 public static InMemoryDriver InMemory { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [InMemoryDriver](../../../aspose.gis.formats.inmemory/inmemorydriver/)
 * class [Drivers](../)
-* 네임스페이스 [Aspose.Gis](../../drivers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

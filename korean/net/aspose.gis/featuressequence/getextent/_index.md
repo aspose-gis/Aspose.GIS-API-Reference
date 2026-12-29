@@ -1,14 +1,14 @@
 ---
-title: FeaturesSequence.GetExtent
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeaturesSequence 방법. 이 계층의 공간 범위를 가져옵니다.
+title: "FeaturesSequence.GetExtent"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeaturesSequence 메서드. 이 레이어의 공간 범위를 가져옵니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis/featuressequence/getextent/
 ---
 ## FeaturesSequence.GetExtent method
 
-이 계층의 공간 범위를 가져옵니다.
+이 레이어의 공간 범위를 가져옵니다.
 
 ```csharp
 public virtual Extent GetExtent()
@@ -16,19 +16,19 @@ public virtual Extent GetExtent()
 
 ### 반환 값
 
-이 레이어의 공간 범위입니다.
+이 레이어의 공간 범위.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| InvalidOperationException | 레이어가 쓰기 전용으로 열린 경우 발생합니다. |
+| InvalidOperationException | 레이어가 쓰기 전용으로 열렸을 경우 예외가 발생합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Extent](../../extent/)
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

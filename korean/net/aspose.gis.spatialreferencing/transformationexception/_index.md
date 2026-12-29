@@ -1,9 +1,9 @@
 ---
-title: Class TransformationException
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.TransformationException 수업. 좌표 변환 중 또는 변환 생성 중 오류가 발생하면 변환 예외가 발생합니다.
+title: "클래스 TransformationException"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.SpatialReferencing.TransformationException 클래스. 좌표 변환 중 또는 변환 생성 중 오류가 발생하면 변환 예외가 발생합니다."
 type: docs
-weight: 2280
+weight: 4730
 url: /ko/net/aspose.gis.spatialreferencing/transformationexception/
 ---
 ## TransformationException class
@@ -18,13 +18,13 @@ public class TransformationException : Exception
 
 | 이름 | 설명 |
 | --- | --- |
-| [TransformationException](transformationexception/#constructor)() | 새 인스턴스를 만듭니다. |
-| [TransformationException](transformationexception/#constructor_1)(string) | 새 인스턴스를 만듭니다. |
-| [TransformationException](transformationexception/#constructor_2)(string, Exception) | 새 인스턴스를 만듭니다. |
+| [TransformationException](transformationexception/#constructor)() | 새 인스턴스를 생성합니다. |
+| [TransformationException](transformationexception/#constructor_1)(string) | 새 인스턴스를 생성합니다. |
+| [TransformationException](transformationexception/#constructor_2)(string, Exception) | 새 인스턴스를 생성합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

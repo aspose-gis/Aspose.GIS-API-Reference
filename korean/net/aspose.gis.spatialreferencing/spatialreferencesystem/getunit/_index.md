@@ -1,38 +1,38 @@
 ---
-title: SpatialReferenceSystem.GetUnit
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 방법. 가져오기Unit차원의.
+title: "SpatialReferenceSystem.GetUnit"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 메서드. 차원의 단위를 가져옵니다"
 type: docs
 weight: 210
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/getunit/
 ---
 ## SpatialReferenceSystem.GetUnit method
 
-가져오기[`Unit`](../../unit/)차원의.
+차원의 [`Unit`](../../unit/)을 가져옵니다.
 
 ```csharp
 public abstract Unit GetUnit(int dimension)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| dimension | Int32 | 차원 수. |
+| 차원 | Int32 | 차원의 수. |
 
 ### 반환 값
 
-치수 단위.
+차원의 Unit.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentOutOfRangeException | *dimension* 0보다 작거나 크거나 같음[`DimensionsCount`](../dimensionscount/) |
+| ArgumentOutOfRangeException | *dimension*은 0보다 작거나 [`DimensionsCount`](../dimensionscount/)보다 크거나 같습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Unit](../../unit/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SldImportOptions.SldImportOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SldImportOptions 건설자. 기본 생성자입니다.
+title: "SldImportOptions.SldImportOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SldImportOptions 생성자. 기본 생성자"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.sld/sldimportoptions/sldimportoptions/
 ---
 ## SldImportOptions constructor
 
-기본 생성자입니다.
+기본 생성자.
 
 ```csharp
 public SldImportOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SldImportOptions](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Sld](../../sldimportoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

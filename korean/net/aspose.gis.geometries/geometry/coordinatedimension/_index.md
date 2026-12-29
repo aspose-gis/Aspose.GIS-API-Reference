@@ -1,27 +1,27 @@
 ---
-title: Geometry.CoordinateDimension
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Geometry 재산. 이것에 대한 좌표 차원의 수를 가져옵니다.Geometry .
+title: "Geometry.CoordinateDimension"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Geometry 속성. 이 Geometry의 좌표 차원 수를 가져옵니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/geometry/coordinatedimension/
 ---
 ## Geometry.CoordinateDimension property
 
-이것에 대한 좌표 차원의 수를 가져옵니다.[`Geometry`](../) .
+이 [`Geometry`](../)의 좌표 차원 수를 가져옵니다.
 
 ```csharp
 public int CoordinateDimension { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-좌표 치수의 수.
+좌표 차원 수.
 
-### 또한보십시오
+### 또 보기
 
 * class [Geometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

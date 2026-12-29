@@ -1,23 +1,23 @@
 ---
-title: JoinOptions.JoinOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: JoinOptions 건설자. 새 인스턴스를 만듭니다.
+title: "JoinOptions.JoinOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "JoinOptions 생성자. 새 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.relationship.joins/joinoptions/joinoptions/
 ---
 ## JoinOptions constructor
 
-새 인스턴스를 만듭니다.
+새 인스턴스를 생성합니다.
 
 ```csharp
 public JoinOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [JoinOptions](../)
-* 네임스페이스 [Aspose.Gis.Relationship.Joins](../../joinoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Relationship.Joins](../../joinoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

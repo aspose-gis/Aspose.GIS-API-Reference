@@ -1,34 +1,34 @@
 ---
-title: RuleBasedLabeling.AddElseRule
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RuleBasedLabeling 방법. 필터링 규칙과 일치하지 않는 기능에 적용할 레이블을 추가합니다.
+title: "RuleBasedLabeling.AddElseRule"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RuleBasedLabeling 메서드. 필터링 규칙과 일치하지 않는 피처에 적용될 라벨링을 추가합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.rendering.labelings/rulebasedlabeling/addelserule/
 ---
 ## RuleBasedLabeling.AddElseRule method
 
-필터링 규칙과 일치하지 않는 기능에 적용할 레이블을 추가합니다.
+필터링 규칙과 일치하지 않는 피처에 적용될 라벨링을 추가합니다.
 
 ```csharp
 public void AddElseRule(Labeling labeling)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| labeling | Labeling | 라벨링. |
+| 라벨링 | 라벨링 | 라벨링 하나. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Labeling](../../labeling/)
 * class [RuleBasedLabeling](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

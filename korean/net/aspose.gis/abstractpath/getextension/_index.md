@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetExtension
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 이 확장자를 반환합니다.AbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 이 AbstractPath의 확장자를 반환합니다."
 type: docs
 weight: 70
 url: /ko/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-이 확장자를 반환합니다.[`AbstractPath`](../) .
+이 [`AbstractPath`](../)의 확장자를 반환합니다.
 
 ```csharp
 public string GetExtension()
@@ -16,16 +16,16 @@ public string GetExtension()
 
 ### 반환 값
 
-이것의 확장자[`AbstractPath`](../) (마침표 "." 포함) 또는 빈 문자열인 경우[`AbstractPath`](../) 확장자가 없습니다.
+이 [`AbstractPath`](../)의 확장자(마침표 \".\" 포함) 또는 [`AbstractPath`](../)에 확장자가 없을 경우 빈 문자열입니다.
 
-### 예
+## 예제
 
-`추상경로` ~와 함께[`Location`](../location/) 동일`"/디렉토리/file.txt"` this 속성 반환`".txt"` .
+`AbstractPath`에 대해 [`Location`](../location/)이 `\"/directory/file.txt\"`와 같을 경우 이 속성은 `\".txt\"`를 반환합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class Renderers
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Renderers 수업. 지원되는 모든 형식의 렌더러.
+title: "클래스 Renderers"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Renderers 클래스. 지원되는 모든 형식에 대한 렌더러"
 type: docs
-weight: 1780
+weight: 4230
 url: /ko/net/aspose.gis.rendering/renderers/
 ---
 ## Renderers class
 
-지원되는 모든 형식의 렌더러.
+지원되는 모든 형식에 대한 렌더러.
 
 ```csharp
 public static class Renderers
@@ -23,9 +23,9 @@ public static class Renderers
 | static [Png](../../aspose.gis.rendering/renderers/png/) { get; } | PNG 형식으로 렌더링하는 렌더러입니다. |
 | static [Svg](../../aspose.gis.rendering/renderers/svg/) { get; } | SVG 형식으로 렌더링하는 렌더러입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

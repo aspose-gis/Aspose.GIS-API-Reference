@@ -1,14 +1,14 @@
 ---
-title: Class DriverOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.DriverOptions 수업. 옵션Driver .
+title: "클래스 DriverOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.DriverOptions 클래스. 드라이버에 대한 옵션"
 type: docs
-weight: 100
+weight: 1450
 url: /ko/net/aspose.gis/driveroptions/
 ---
 ## DriverOptions class
 
-옵션[`Driver`](../driver/) .
+[`Driver`](../driver/)에 대한 옵션.
 
 ```csharp
 public abstract class DriverOptions
@@ -18,22 +18,22 @@ public abstract class DriverOptions
 
 | 이름 | 설명 |
 | --- | --- |
-| [CloseLinearRing](../../aspose.gis/driveroptions/closelinearring/) { get; set; } | 닫히지 않은 것을 닫았는지 여부를 결정합니다.LinearRing 각 지오메트리에서. 기본값은`false` . |
-| [CreateMidpoints](../../aspose.gis/driveroptions/createmidpoints/) { get; set; } | 지오메트리의 각 세그먼트 중간에 새 포인트를 추가할지 여부를 결정합니다. 기본값은`false` . |
-| [DeleteNearPoints](../../aspose.gis/driveroptions/deletenearpoints/) { get; set; } | 각 지오메트리에서 가까운 지점을 삭제할지 여부를 결정합니다. 기본값은`false` . |
-| [DeleteNearPointsDistance](../../aspose.gis/driveroptions/deletenearpointsdistance/) { get; set; } | 거리 결정[`DeleteNearPoints`](./deletenearpoints/) . 기본값은`0` . |
-| [LinearizationTolerance](../../aspose.gis/driveroptions/linearizationtolerance/) { get; set; } | 곡선 형상을 선형화하는 데 사용할 공차입니다. |
-| [MPrecisionModel](../../aspose.gis/driveroptions/mprecisionmodel/) { get; set; } | A[`PrecisionModel`](../precisionmodel/) 도형이 추가될 때 M 좌표 에 적용됩니다.[`VectorLayer`](../vectorlayer/) 또는[`VectorLayer`](../vectorlayer/) . 기본값은[`Exact`](../precisionmodel/exact/) . |
-| [SimplifySegments](../../aspose.gis/driveroptions/simplifysegments/) { get; set; } | 각 지오메트리에서 동일한 세그먼트에 있는 점을 삭제할지 여부를 결정합니다. 기본값은`false` . |
-| [SimplifySegmentsDistance](../../aspose.gis/driveroptions/simplifysegmentsdistance/) { get; set; } | 거리 결정[`SimplifySegments`](./simplifysegments/) . 기본값은`0` . |
-| [ValidateGeometriesOnWrite](../../aspose.gis/driveroptions/validategeometriesonwrite/) { get; set; } | 도형이 레이어에 추가될 때 유효성을 검사해야 하는지 결정합니다. 다음으로 설정한 경우`true` ,[`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) 레이어에 추가될 때 각 도형에 대해 호출되고 유효성 검사가 실패하면([`IsValid`](../../aspose.gis.geometries/geometry/isvalid/) ~이다`false` ),[`GisException`](../gisexception/) 던졌습니다. |
-| [WritePolygonsAsLines](../../aspose.gis/driveroptions/writepolygonsaslines/) { get; set; } | 다각형 또는 다중 다각형을 선스트링으로 변환할 수 있는지 여부를 결정합니다. 기본값은`false` . |
-| [XYPrecisionModel](../../aspose.gis/driveroptions/xyprecisionmodel/) { get; set; } | A[`PrecisionModel`](../precisionmodel/) 도형이 추가될 때 X 및 Y 좌표 에 적용됩니다.[`VectorLayer`](../vectorlayer/) 또는[`VectorLayer`](../vectorlayer/) . 기본값은[`Exact`](../precisionmodel/exact/) . |
-| [ZPrecisionModel](../../aspose.gis/driveroptions/zprecisionmodel/) { get; set; } | A[`PrecisionModel`](../precisionmodel/) 지오메트리가 추가되면 Z 좌표 에 적용됩니다.[`VectorLayer`](../vectorlayer/) 또는[`VectorLayer`](../vectorlayer/) . 기본값은[`Exact`](../precisionmodel/exact/) . |
+| [CloseLinearRing](../../aspose.gis/driveroptions/closelinearring/) { get; set; } | 각 기하학에서 닫히지 않은 LinearRing을 닫을지 여부를 결정합니다. 기본값은 `false`입니다. |
+| [CreateMidpoints](../../aspose.gis/driveroptions/createmidpoints/) { get; set; } | 각 기하학 세그먼트의 중간에 새 점을 추가할지 여부를 결정합니다. 기본값은 `false`입니다. |
+| [DeleteNearPoints](../../aspose.gis/driveroptions/deletenearpoints/) { get; set; } | 각 기하학에서 근접 점을 삭제할지 여부를 결정합니다. 기본값은 `false`입니다. |
+| [DeleteNearPointsDistance](../../aspose.gis/driveroptions/deletenearpointsdistance/) { get; set; } | [`DeleteNearPoints`](./deletenearpoints/)의 거리를 결정합니다. 기본값은 `0`입니다. |
+| [LinearizationTolerance](../../aspose.gis/driveroptions/linearizationtolerance/) { get; set; } | 곡선 기하학을 선형화하는 데 사용할 허용오차. |
+| [MPrecisionModel](../../aspose.gis/driveroptions/mprecisionmodel/) { get; set; } | [`PrecisionModel`](../precisionmodel/)은 기하가 [`VectorLayer`](../vectorlayer/)에 추가될 때 또는 [`VectorLayer`](../vectorlayer/)에서 읽어올 때 M 좌표에 적용됩니다. 기본값은 [`Exact`](../precisionmodel/exact/)입니다. |
+| [SimplifySegments](../../aspose.gis/driveroptions/simplifysegments/) { get; set; } | 각 기하학에서 동일한 세그먼트에 위치한 점을 삭제할지 여부를 결정합니다. 기본값은 `false`입니다. |
+| [SimplifySegmentsDistance](../../aspose.gis/driveroptions/simplifysegmentsdistance/) { get; set; } | [`SimplifySegments`](./simplifysegments/)의 거리를 결정합니다. 기본값은 `0`입니다. |
+| [ValidateGeometriesOnWrite](../../aspose.gis/driveroptions/validategeometriesonwrite/) { get; set; } | 기하가 레이어에 추가될 때 검증해야 하는지 여부를 결정합니다. `true`로 설정하면, 레이어에 추가될 때 각 기하에 대해 [`IsValid`](../../aspose.gis.geometries/geometry/isvalid/)이 호출되고, 검증이 실패하면([`IsValid`](../../aspose.gis.geometries/geometry/isvalid/)이 `false`인 경우) [`GisException`](../gisexception/)이 발생합니다. |
+| [WritePolygonsAsLines](../../aspose.gis/driveroptions/writepolygonsaslines/) { get; set; } | 다각형 또는 멀티다각형을 라인스트링으로 변환하는 것이 허용되는지 여부를 결정합니다. 기본값은 `false`입니다. |
+| [XYPrecisionModel](../../aspose.gis/driveroptions/xyprecisionmodel/) { get; set; } | [`PrecisionModel`](../precisionmodel/)은 기하가 [`VectorLayer`](../vectorlayer/)에 추가될 때 또는 [`VectorLayer`](../vectorlayer/)에서 읽어올 때 X 및 Y 좌표에 적용됩니다. 기본값은 [`Exact`](../precisionmodel/exact/)입니다. |
+| [ZPrecisionModel](../../aspose.gis/driveroptions/zprecisionmodel/) { get; set; } | [`PrecisionModel`](../precisionmodel/)은 기하가 [`VectorLayer`](../vectorlayer/)에 추가될 때 또는 [`VectorLayer`](../vectorlayer/)에서 읽어올 때 Z 좌표에 적용됩니다. 기본값은 [`Exact`](../precisionmodel/exact/)입니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis](../../aspose.gis/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.AsCompound
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CompoundSpatialReferenceSystem 재산. 반환합니다.
+title: "CompoundSpatialReferenceSystem.AsCompound"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CompoundSpatialReferenceSystem 속성. 이 값을 반환합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/ascompound/
 ---
 ## CompoundSpatialReferenceSystem.AsCompound property
 
-반환합니다.
+이 객체를 반환합니다.
 
 ```csharp
 public override CompoundSpatialReferenceSystem AsCompound { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [CompoundSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

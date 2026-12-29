@@ -1,28 +1,28 @@
 ---
-title: Class WebTiles
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Raster.Web.WebTiles 수업. 웹 타일에 대한 액세스를 제공합니다.
+title: "클래스 WebTiles"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Raster.Web.WebTiles 클래스. 웹 타일에 대한 접근을 제공합니다"
 type: docs
-weight: 1450
+weight: 3890
 url: /ko/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-웹 타일에 대한 액세스를 제공합니다.
+웹 타일에 대한 접근을 제공합니다.
 
 ```csharp
 public abstract class WebTiles : IDisposable
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | 관리되지 않는 리소스 확보, 해제 또는 재설정과 관련된 애플리케이션 정의 작업을 수행합니다. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | 응용 프로그램에서 정의한 작업을 수행하여 관리되지 않는 리소스를 해제, 방출 또는 재설정합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: IPoint.X
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IPoint 재산. x 좌표를 가져옵니다.
+title: "IPoint.X"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IPoint 속성. x좌표를 가져옵니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geometries/ipoint/x/
@@ -14,10 +14,10 @@ x 좌표를 가져옵니다.
 public double X { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * interface [IPoint](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../ipoint/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ipoint/)
+* assembly [Aspose.GIS](../../../)
 
 

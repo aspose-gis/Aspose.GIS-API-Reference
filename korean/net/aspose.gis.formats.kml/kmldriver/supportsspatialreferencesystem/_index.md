@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.SupportsSpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlDriver 방법. 지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 결정합니다.
+title: "KmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlDriver 메서드. 지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 결정합니다"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
@@ -14,23 +14,23 @@ url: /ko/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | 공간 참조 시스템. |
 
 ### 반환 값
 
-지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 나타내는 부울 값입니다.
+불리언 값으로, 지정된 공간 참조 시스템이 드라이버에 의해 지원되는지 여부를 나타냅니다.
 
-### 비고
+## 비고
 
-KML의 경우 유일하게 지원되는 공간 참조 시스템은 WGS84입니다.
+KML의 경우 지원되는 유일한 공간 기준 시스템은 WGS84입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

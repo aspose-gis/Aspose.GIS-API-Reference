@@ -1,23 +1,23 @@
 ---
-title: AttributesConverterActions.Exclude
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AttributesConverterActions 재산. 세트true 대상 레이어에서 속성을 제외합니다. 초기값은false .
+title: "AttributesConverterActions.Exclude"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AttributesConverterActions 속성. 대상 레이어에서 속성을 제외하도록 true로 설정합니다. 초기값은 false입니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis/attributesconverteractions/exclude/
 ---
 ## AttributesConverterActions.Exclude property
 
-세트`true` 대상 레이어에서 속성을 제외합니다. 초기값은`false` .
+`true`를 설정하여 속성을 대상 레이어에서 제외합니다. 초기값은 `false`입니다.
 
 ```csharp
 public bool Exclude { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [AttributesConverterActions](../)
-* 네임스페이스 [Aspose.Gis](../../attributesconverteractions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../attributesconverteractions/)
+* assembly [Aspose.GIS](../../../)
 
 

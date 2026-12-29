@@ -1,27 +1,27 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.XOrigin
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FileGdbCoordinatePrecisionGrid 재산. X 좌표의 원점을 가져오거나 설정합니다. 로 설정한 경우null 기본값이 사용됩니다.
+title: "FileGdbCoordinatePrecisionGrid.XOrigin"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FileGdbCoordinatePrecisionGrid 속성. X 좌표의 원점을 가져오거나 설정합니다. null로 설정하면 기본값이 사용됩니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xorigin/
 ---
 ## FileGdbCoordinatePrecisionGrid.XOrigin property
 
-X 좌표의 원점을 가져오거나 설정합니다. 로 설정한 경우`null` 기본값이 사용됩니다.
+X 좌표의 원점을 가져오거나 설정합니다. `null` 로 설정하면 기본값이 사용됩니다.
 
 ```csharp
 public double? XOrigin { get; set; }
 ```
 
-### 비고
+## 비고
 
-기본값은 -400입니다.[`VectorLayer`](../../../aspose.gis/vectorlayer/)지리적으로[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) 및 -2147483647[`VectorLayer`](../../../aspose.gis/vectorlayer/) 예상[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+기본값은 지리적 [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)을 사용하는 [`VectorLayer`](../../../aspose.gis/vectorlayer/)의 경우 -400이며, 투영된 [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)을 사용하는 [`VectorLayer`](../../../aspose.gis/vectorlayer/)의 경우 -2147483647입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* 네임스페이스 [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: RasterImageMarker.HorizontalAnchorPoint
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterImageMarker 재산. 점 위치와 수평으로 정렬될 마커 모양의 측면을 지정합니다.
+title: "RasterImageMarker.HorizontalAnchorPoint"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterImageMarker 속성. 마커 형태의 어느 측면이 점 위치와 수평으로 정렬될지를 지정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.rendering.symbolizers/rasterimagemarker/horizontalanchorpoint/
 ---
 ## RasterImageMarker.HorizontalAnchorPoint property
 
-점 위치와 수평으로 정렬될 마커 모양의 측면을 지정합니다.
+마커 형태의 어느 측면이 점 위치와 수평으로 정렬될지 지정합니다.
 
 ```csharp
 public HorizontalAnchor HorizontalAnchorPoint { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [HorizontalAnchor](../../horizontalanchor/)
 * class [RasterImageMarker](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.Open
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 이것을 엽니다추상경로파일로.
+title: "AbstractPath.Open"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 이 AbstractPath를 파일로 엽니다."
 type: docs
 weight: 120
 url: /ko/net/aspose.gis/abstractpath/open/
 ---
 ## AbstractPath.Open method
 
-이것을 엽니다`추상경로`파일로.
+이 `AbstractPath`를 파일로 엽니다.
 
 ```csharp
 public abstract Stream Open(FileAccess access)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| access | FileAccess | 수행할 수 있는 작업의 하위 집합을 지정합니다.Stream. |
+| 액세스 | FileAccess | 스트림에서 수행할 수 있는 작업의 하위 집합을 지정합니다. |
 
 ### 반환 값
 
-ㅏStream 지정된 상태로 열림FileAccess .
+지정된 FileAccess로 열린 스트림입니다.
 
-### 비고
+## 비고
 
-경우*access* 깃발을 가지고Write 파일이 존재하지 않으면 상속자가 파일을 만들어야 합니다. 안`추상경로` 의해 여러 번 열 수 있습니다.`Aspose.GIS` . 이는 여러 스트림과 독립적으로 file 를 읽기 위해 필요합니다. 결과를 캐시하지 말고 new를 반환해야 합니다.Stream 매번 이 메서드가 호출됩니다.
+*access*에 Write 플래그가 설정되어 있고 파일이 존재하지 않을 경우, 상속자는 파일을 생성해야 합니다. `AbstractPath`는 `Aspose.GIS`에 의해 여러 번 열릴 수 있습니다. 이는 여러 스트림으로 파일을 독립적으로 읽기 위해 필요합니다. 결과를 캐시하지 말고 이 메서드가 호출될 때마다 새로운 스트림을 반환해야 합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

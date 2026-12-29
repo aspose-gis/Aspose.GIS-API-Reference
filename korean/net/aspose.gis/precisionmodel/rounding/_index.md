@@ -1,22 +1,22 @@
 ---
-title: PrecisionModel.Rounding
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PrecisionModel 방법. 반올림 정밀도 모델을 반환합니다. 반올림 정밀도 모델에 따르면 제한된 자릿수만 중요합니다.
+title: "PrecisionModel.Rounding"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PrecisionModel 메서드. 반올림 정밀도 모델을 반환합니다. 반올림 정밀도 모델에 따라 제한된 자릿수만 의미가 있습니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis/precisionmodel/rounding/
 ---
 ## PrecisionModel.Rounding method
 
-반올림 정밀도 모델을 반환합니다. 반올림 정밀도 모델에 따르면 제한된 자릿수만 중요합니다.
+반올림 정밀도 모델을 반환합니다. 반올림 정밀도 모델에 따르면 제한된 수의 자릿수만 유효합니다.
 
 ```csharp
 public static PrecisionModel Rounding(int significantDigits)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| significantDigits | Int32 | 유효 자릿수입니다. |
+| significantDigits | Int32 | 유효 자릿수. |
 
 ### 반환 값
 
@@ -24,22 +24,22 @@ public static PrecisionModel Rounding(int significantDigits)
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 유효 자릿수가 0보다 작거나 15보다 큽니다. |
 
-### 비고
+## 비고
 
-좌표에 적용할 때 정밀도를 줄이기 위해 다음 코드가 사용됩니다.
+좌표에 적용될 때, 다음 코드를 사용하여 정밀도를 감소시킵니다:
 
 ```csharp
 double rounded = Math.Round(value, significantDigits);
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PrecisionModel](../)
-* 네임스페이스 [Aspose.Gis](../../precisionmodel/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

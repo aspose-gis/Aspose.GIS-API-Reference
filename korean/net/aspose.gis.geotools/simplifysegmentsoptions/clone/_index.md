@@ -1,14 +1,14 @@
 ---
-title: SimplifySegmentsOptions.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimplifySegmentsOptions 방법. 개체의 복사본을 만듭니다.
+title: "SimplifySegmentsOptions.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimplifySegmentsOptions 메서드. 객체의 복사본을 생성합니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.geotools/simplifysegmentsoptions/clone/
 ---
 ## SimplifySegmentsOptions.Clone method
 
-개체의 복사본을 만듭니다.
+객체의 복사본을 생성합니다.
 
 ```csharp
 public SimplifySegmentsOptions Clone()
@@ -16,12 +16,12 @@ public SimplifySegmentsOptions Clone()
 
 ### 반환 값
 
-옵션 복제.
+옵션 복제본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SimplifySegmentsOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../simplifysegmentsoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

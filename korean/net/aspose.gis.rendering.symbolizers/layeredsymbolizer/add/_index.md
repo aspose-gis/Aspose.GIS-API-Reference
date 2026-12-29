@@ -1,7 +1,7 @@
 ---
-title: LayeredSymbolizer.Add
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LayeredSymbolizer 방법. 지정된 심볼라이저를 추가합니다.
+title: "LayeredSymbolizer.Add"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LayeredSymbolizer 메서드. 지정된 심볼라이저를 추가합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
@@ -14,15 +14,15 @@ url: /ko/net/aspose.gis.rendering.symbolizers/layeredsymbolizer/add/
 public void Add(VectorSymbolizer symbolizer)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| symbolizer | VectorSymbolizer | 추가할 기호입니다. |
+| 심볼라이저 | VectorSymbolizer | 추가할 심볼라이저. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [LayeredSymbolizer](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../layeredsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

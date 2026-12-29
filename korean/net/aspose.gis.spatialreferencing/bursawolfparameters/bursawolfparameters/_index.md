@@ -1,56 +1,56 @@
 ---
-title: BursaWolfParameters.BursaWolfParameters
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: BursaWolfParameters 건설자. 의 새 인스턴스를 만듭니다.BursaWolfParameters .
+title: "BursaWolfParameters.BursaWolfParameters"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "BursaWolfParameters 생성자. 새 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.spatialreferencing/bursawolfparameters/bursawolfparameters/
 ---
 ## BursaWolfParameters(double, double, double) {#constructor}
 
-의 새 인스턴스를 만듭니다.[`BursaWolfParameters`](../) .
+새 인스턴스를 생성합니다 [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| dx | Double | 미터 단위의 Dx. |
-| dy | Double | 미터 단위의 Dy. |
-| dz | Double | 미터 단위의 Dz. |
+| dx | Double | Dx (미터). |
+| dy | Double | Dy (미터). |
+| dz | Double | Dz (미터). |
 
-### 또한보십시오
+### 또 보기
 
 * class [BursaWolfParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## BursaWolfParameters(double, double, double, double, double, double, double) {#constructor_1}
 
-의 새 인스턴스를 만듭니다.[`BursaWolfParameters`](../) .
+새 인스턴스를 생성합니다 [`BursaWolfParameters`](../).
 
 ```csharp
 public BursaWolfParameters(double dx, double dy, double dz, double rx, double ry, double rz, 
     double scale = 0m)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| dx | Double | 미터 단위의 Dx. |
-| dy | Double | 미터 단위의 Dy. |
-| dz | Double | 미터 단위의 Dz. |
-| rx | Double | 초 단위로 Rx. |
-| ry | Double | 몇 초 만에 Ry. |
-| rz | Double | Rz(초). |
-| scale | Double | 백만분율로 확장하십시오. |
+| dx | Double | Dx (미터). |
+| dy | Double | Dy (미터). |
+| dz | Double | Dz (미터). |
+| rx | Double | Rx (초). |
+| ry | Double | Ry (초). |
+| rz | Double | Rz (초). |
+| scale | Double | Scale (백만분율). |
 
-### 또한보십시오
+### 또 보기
 
 * class [BursaWolfParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

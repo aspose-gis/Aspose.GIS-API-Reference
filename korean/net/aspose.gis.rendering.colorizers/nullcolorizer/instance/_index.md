@@ -1,23 +1,23 @@
 ---
-title: NullColorizer.Instance
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: NullColorizer 재산. 인스턴스 가져오기NullColorizer .
+title: "NullColorizer.Instance"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "NullColorizer 속성. NullColorizer의 인스턴스를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.colorizers/nullcolorizer/instance/
 ---
 ## NullColorizer.Instance property
 
-인스턴스 가져오기`NullColorizer` .
+`NullColorizer`의 인스턴스를 가져옵니다.
 
 ```csharp
 public static NullColorizer Instance { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [NullColorizer](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../nullcolorizer/)
+* assembly [Aspose.GIS](../../../)
 
 

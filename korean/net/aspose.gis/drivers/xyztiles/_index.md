@@ -1,24 +1,24 @@
 ---
-title: Drivers.XyzTiles
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Drivers 재산. OpenStreetMaps Google 지도 등과 같은 타일식 웹 지도용 드라이버
+title: "Drivers.XyzTiles"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Drivers 속성. OpenStreetMaps, Google Maps 등과 같은 타일형 웹 지도용 드라이버"
 type: docs
-weight: 190
+weight: 260
 url: /ko/net/aspose.gis/drivers/xyztiles/
 ---
 ## Drivers.XyzTiles property
 
-OpenStreetMaps, Google 지도 등과 같은 타일식 웹 지도용 드라이버
+OpenStreetMaps, Google Maps 등과 같은 타일형 웹 지도용 드라이버.
 
 ```csharp
 public static XyzTilesDriver XyzTiles { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [XyzTilesDriver](../../../aspose.gis.formats.xyztile/xyztilesdriver/)
 * class [Drivers](../)
-* 네임스페이스 [Aspose.Gis](../../drivers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

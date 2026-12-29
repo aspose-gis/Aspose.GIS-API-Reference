@@ -1,23 +1,23 @@
 ---
-title: Ellipsoid.InverseFlattening
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Ellipsoid 재산. 타원체의 역 평탄화. 이것이 구형인 경우 0입니다.
+title: "Ellipsoid.InverseFlattening"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Ellipsoid 속성. 타원체의 역편평. 구면인 경우 0"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.spatialreferencing/ellipsoid/inverseflattening/
 ---
 ## Ellipsoid.InverseFlattening property
 
-타원체의 역 평탄화. 이것이 구형인 경우 0입니다.
+타원의 역편평률. 구인 경우 0입니다.
 
 ```csharp
 public double InverseFlattening { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Ellipsoid](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

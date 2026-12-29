@@ -1,28 +1,28 @@
 ---
-title: SavingOptions.AttributesConverter
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SavingOptions 재산. 속성에 대한 사용자 정의 변환기입니다. 그렇지 않은 경우null  소스 레이어의 각 속성에 대해 호출되며 필요한 경우 변경할 것으로 예상됩니다.
+title: "SavingOptions.AttributesConverter"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SavingOptions 속성. 속성을 위한 사용자 지정 변환기입니다. null이 아니면 소스 레이어의 각 속성에 대해 호출되며 필요에 따라 변경됩니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis/savingoptions/attributesconverter/
 ---
 ## SavingOptions.AttributesConverter property
 
-속성에 대한 사용자 정의 변환기입니다. 그렇지 않은 경우`null` , 소스 레이어의 각 속성에 대해 호출되며 필요한 경우 변경할 것으로 예상됩니다.
+속성을 위한 사용자 정의 변환기입니다. `null`이 아닌 경우, 소스 레이어의 각 속성에 대해 호출되며 필요에 따라 변경됩니다.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### 비고
+## 비고
 
 속성 이름과 데이터 유형은 변경할 수 없습니다.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [SavingOptions](../)
-* 네임스페이스 [Aspose.Gis](../../savingoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../savingoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

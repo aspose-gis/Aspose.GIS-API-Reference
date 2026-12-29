@@ -1,9 +1,9 @@
 ---
-title: Class KmlIconResource
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource 수업. 아이콘 리소스 위치를 지정합니다.
+title: "클래스 KmlIconResource"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Formats.Kml.Styles.KmlIconResource 클래스. 아이콘 리소스 위치를 지정합니다"
 type: docs
-weight: 480
+weight: 2120
 url: /ko/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
@@ -18,17 +18,17 @@ public class KmlIconResource
 
 | 이름 | 설명 |
 | --- | --- |
-| [KmlIconResource](kmliconresource/)() | 기본 생성자입니다. |
+| [KmlIconResource](kmliconresource/)() | 기본 생성자. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | 리소스 위치를 URL로 지정합니다. 기본값은`null` href가 없음을 의미합니다. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | 리소스 위치를 URL로 지정합니다. 기본값은 `null`이며 href가 없음을 의미합니다. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

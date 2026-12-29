@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 방법. 지정된 EPSG 코드를 기반으로 공간 참조 시스템을 생성합니다.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 메서드. 지정된 EPSG 코드를 기반으로 공간 참조 시스템을 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
@@ -14,26 +14,26 @@ url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg
 public static SpatialReferenceSystem CreateFromEpsg(int epsg)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| epsg | Int32 | 공간 참조 시스템의 EPSG 코드입니다. |
+| epsg | Int32 | 공간 참조 시스템의 EPSG 코드. |
 
 ### 반환 값
 
-지정된 EPSG 코드가 있는 새로운 공간 참조 시스템입니다.
+지정된 EPSG 코드를 가진 새로운 공간 참조 시스템.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentOutOfRangeException | 인수가 긍정적이지 않습니다. |
+| ArgumentOutOfRangeException | 인수가 양수가 아닙니다. |
 | NotSupportedException | 지정된 EPSG 코드를 알 수 없습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

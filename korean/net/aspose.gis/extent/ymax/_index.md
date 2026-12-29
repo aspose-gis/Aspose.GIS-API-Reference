@@ -1,23 +1,23 @@
 ---
-title: Extent.YMax
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Extent 재산. Y 좌표의 최대값입니다.
+title: "Extent.YMax"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Extent 속성. Y 좌표의 최대값"
 type: docs
 weight: 90
 url: /ko/net/aspose.gis/extent/ymax/
 ---
 ## Extent.YMax property
 
-Y 좌표의 최대값입니다.
+Y 좌표의 최대값.
 
 ```csharp
 public double YMax { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Extent](../)
-* 네임스페이스 [Aspose.Gis](../../extent/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: VectorLayer.Attributes
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorLayer 재산. 이 기능에 대한 사용자 정의 속성 모음을 가져옵니다.VectorLayer .
+title: "VectorLayer.Attributes"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorLayer 속성. 이 VectorLayer의 피처에 대한 사용자 정의 속성 컬렉션을 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis/vectorlayer/attributes/
 ---
 ## VectorLayer.Attributes property
 
-이 기능에 대한 사용자 정의 속성 모음을 가져옵니다.[`VectorLayer`](../) .
+이 [`VectorLayer`](../)의 피처에 대한 사용자 정의 속성 컬렉션을 가져옵니다.
 
 ```csharp
 public override FeatureAttributeCollection Attributes { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-속성 모음입니다.
+속성 컬렉션입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [VectorLayer](../)
-* 네임스페이스 [Aspose.Gis](../../vectorlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

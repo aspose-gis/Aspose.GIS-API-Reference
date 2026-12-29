@@ -1,14 +1,14 @@
 ---
-title: Class LineLabelPlacement
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Rendering.Labelings.LineLabelPlacement 수업. 라인 레이블 배치는 라인을 따라 레이블을 배치합니다.
+title: "클래스 LineLabelPlacement"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Rendering.Labelings.LineLabelPlacement 클래스. 라인 라벨 배치는 라인에 따라 라벨을 배치합니다."
 type: docs
-weight: 1650
+weight: 4100
 url: /ko/net/aspose.gis.rendering.labelings/linelabelplacement/
 ---
 ## LineLabelPlacement class
 
-라인 레이블 배치는 라인을 따라 레이블을 배치합니다.
+선 라벨 배치는 라벨을 선을 따라 배치합니다.
 
 ```csharp
 public class LineLabelPlacement : LabelPlacement
@@ -25,20 +25,20 @@ public class LineLabelPlacement : LabelPlacement
 
 | 이름 | 설명 |
 | --- | --- |
-| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | 레이블이 선형 경로에 정렬되는 방식을 지정합니다. 기본값은Parallel . |
-| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | 함께 사용하는 경우Curved곡선 레이블에서 two 후속 문자 사이의 최대 각도를 설정합니다. 기본값은 25. 입니다. |
-| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | 선형 경로로부터의 오프셋. 선의 왼쪽으로 양수 값 오프셋, 오른쪽으로 음수 값. 기본값은 0. 입니다. |
+| [Alignment](../../aspose.gis.rendering.labelings/linelabelplacement/alignment/) { get; set; } | 라벨이 선형 경로와 정렬되는 방식을 지정합니다. 기본값은 Parallel입니다. |
+| [MaxAngleDelta](../../aspose.gis.rendering.labelings/linelabelplacement/maxangledelta/) { get; set; } | Curved와 함께 사용할 때 곡선 라벨의 연속된 두 문자 사이의 최대 각도를 도 단위로 설정합니다. 기본값은 25입니다. |
+| [Offset](../../aspose.gis.rendering.labelings/linelabelplacement/offset/) { get; set; } | 선형 경로로부터의 오프셋입니다. 양수 값은 선의 왼쪽으로, 음수 값은 오른쪽으로 오프셋됩니다. 기본값은 0입니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
 | override [Clone](../../aspose.gis.rendering.labelings/linelabelplacement/clone/)() | 이 인스턴스를 복제합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [LabelPlacement](../labelplacement/)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../aspose.gis.rendering.labelings/)
+* assembly [Aspose.GIS](../../)
 
 

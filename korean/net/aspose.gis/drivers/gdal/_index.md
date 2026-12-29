@@ -1,9 +1,9 @@
 ---
-title: Drivers.GDAL
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Drivers 재산. GDAL 형식용 드라이버입니다.
+title: "Drivers.GDAL"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Drivers 속성. GDAL 형식용 드라이버"
 type: docs
-weight: 50
+weight: 60
 url: /ko/net/aspose.gis/drivers/gdal/
 ---
 ## Drivers.GDAL property
@@ -14,11 +14,11 @@ GDAL 형식용 드라이버입니다.
 public static GdalDriver GDAL { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GdalDriver](../../../aspose.gis.formats.gdal/gdaldriver/)
 * class [Drivers](../)
-* 네임스페이스 [Aspose.Gis](../../drivers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../drivers/)
+* assembly [Aspose.GIS](../../../)
 
 

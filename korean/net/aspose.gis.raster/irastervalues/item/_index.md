@@ -1,35 +1,35 @@
 ---
-title: IRasterValues.Item
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IRasterValues 재산. 밴드 값을double 유형.
+title: "IRasterValues.Item"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IRasterValues 속성. 밴드 값을 double 형식으로 가져옵니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.raster/irastervalues/item/
 ---
 ## IRasterValues indexer
 
-밴드 값을`double` 유형.
+`double` 타입으로 밴드 값을 가져옵니다.
 
 ```csharp
 public double this[int bandIndex] { get; }
 ```
 
-| 모수 | 설명 |
+| 매개변수 | 설명 |
 | --- | --- |
-| bandIndex | 밴드의 인덱스입니다. 번호 매기기는 0부터 시작합니다. |
+| bandIndex | 밴드의 인덱스입니다. 번호는 0부터 시작합니다. |
 
 ### 반환 값
 
-변환된 값입니다.
+변환된 값들입니다.
 
-### 비고
+## 비고
 
-밴드 유형이RawBits 사용을 고려[`AsRawBits`](../asrawbits/) 예외를 피하는 방법.
+밴드 유형이 RawBits인 경우 예외를 방지하기 위해 [`AsRawBits`](../asrawbits/) 메서드를 사용하는 것을 고려하십시오.
 
-### 또한보십시오
+### 또 보기
 
 * interface [IRasterValues](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../irastervalues/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

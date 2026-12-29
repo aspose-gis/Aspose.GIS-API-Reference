@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.XmlResolver
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GmlOptions 재산. AXmlResolver 외부 리소스를 해결하는 데 사용됩니다. 기본값은XmlUrlResolver .
+title: "GmlOptions.XmlResolver"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GmlOptions 속성. 외부 리소스를 해결하는 데 사용되는 XmlResolver입니다. 기본값은 XmlUrlResolver입니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.formats.gml/gmloptions/xmlresolver/
 ---
 ## GmlOptions.XmlResolver property
 
-A`XmlResolver` 외부 리소스를 해결하는 데 사용됩니다. 기본값은XmlUrlResolver .
+`XmlResolver`는 외부 리소스를 해결하는 데 사용됩니다. 기본값은 XmlUrlResolver입니다.
 
 ```csharp
 public XmlResolver XmlResolver { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GmlOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

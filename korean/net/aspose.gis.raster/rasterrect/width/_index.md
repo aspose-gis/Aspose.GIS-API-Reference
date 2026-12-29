@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterRect 재산. 너비를 가져옵니다열 수.
+title: "RasterRect.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterRect 속성. 너비 열 수를 가져옵니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-너비를 가져옵니다(열 수).
+너비(열 수)를 가져옵니다.
 
 ```csharp
 public int Width { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterRect](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterrect/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

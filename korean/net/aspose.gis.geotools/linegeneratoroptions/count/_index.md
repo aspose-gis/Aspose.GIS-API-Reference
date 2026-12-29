@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.Count
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LineGeneratorOptions 재산. 생성할 줄 수.
+title: "LineGeneratorOptions.Count"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LineGeneratorOptions 속성. 생성할 라인 수"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.geotools/linegeneratoroptions/count/
 ---
 ## LineGeneratorOptions.Count property
 
-생성할 줄 수.
+생성할 선의 수.
 
 ```csharp
 public int Count { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LineGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

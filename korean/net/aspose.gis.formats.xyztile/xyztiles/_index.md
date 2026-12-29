@@ -1,14 +1,14 @@
 ---
-title: Class XyzTiles
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Formats.XyzTile.XyzTiles 수업. A XyzTiles는 다음에 대한 액세스를 제공합니다.XyzTile 객체.
+title: "XyzTiles 클래스"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Formats.XyzTile.XyzTiles 클래스. XyzTiles는 XyzTile 객체에 대한 액세스를 제공합니다."
 type: docs
-weight: 740
+weight: 2410
 url: /ko/net/aspose.gis.formats.xyztile/xyztiles/
 ---
 ## XyzTiles class
 
-A XyzTiles는 다음에 대한 액세스를 제공합니다.XyzTile 객체.
+XyzTiles는 XyzTile 객체에 대한 접근을 제공합니다.
 
 ```csharp
 public sealed class XyzTiles : WebTiles
@@ -18,20 +18,20 @@ public sealed class XyzTiles : WebTiles
 
 | 이름 | 설명 |
 | --- | --- |
-| [XyzTiles](xyztiles/)(XyzConnection) | 인스턴스 생성`XyzTiles` . |
+| [XyzTiles](xyztiles/)(XyzConnection) | `XyzTiles`의 인스턴스를 생성합니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| override [Dispose](../../aspose.gis.formats.xyztile/xyztiles/dispose/)() | 관리되지 않는 리소스 확보, 해제 또는 재설정과 관련된 애플리케이션 정의 작업을 수행합니다. |
+| override [Dispose](../../aspose.gis.formats.xyztile/xyztiles/dispose/)() | 응용 프로그램에서 정의한 작업을 수행하여 관리되지 않는 리소스를 해제, 방출 또는 재설정합니다. |
 | [GetTile](../../aspose.gis.formats.xyztile/xyztiles/gettile/)(int, int, int) | 지정된 타일을 로드합니다. |
-| [GetTiles](../../aspose.gis.formats.xyztile/xyztiles/gettiles/)(int, Extent) | 공간 경계 상자 및 확대/축소 수준으로 타일을 로드합니다. |
+| [GetTiles](../../aspose.gis.formats.xyztile/xyztiles/gettiles/)(int, Extent) | 공간 경계 상자와 줌 레벨에 따라 타일을 로드합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [WebTiles](../../aspose.gis.raster.web/webtiles/)
-* 네임스페이스 [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

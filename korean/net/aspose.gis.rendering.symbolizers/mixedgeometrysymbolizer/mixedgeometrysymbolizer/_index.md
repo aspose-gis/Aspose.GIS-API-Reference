@@ -1,23 +1,23 @@
 ---
-title: MixedGeometrySymbolizer.MixedGeometrySymbolizer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MixedGeometrySymbolizer 건설자. 기본 생성자입니다.
+title: "MixedGeometrySymbolizer.MixedGeometrySymbolizer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MixedGeometrySymbolizer 생성자. 새 인스턴스를 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.symbolizers/mixedgeometrysymbolizer/mixedgeometrysymbolizer/
 ---
 ## MixedGeometrySymbolizer constructor
 
-기본 생성자입니다.
+새 인스턴스를 생성합니다.
 
 ```csharp
 public MixedGeometrySymbolizer()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [MixedGeometrySymbolizer](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../mixedgeometrysymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

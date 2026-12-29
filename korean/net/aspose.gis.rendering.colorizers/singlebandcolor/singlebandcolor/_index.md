@@ -1,23 +1,23 @@
 ---
-title: SingleBandColor.SingleBandColor
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SingleBandColor 건설자. 기본 생성자입니다.
+title: "SingleBandColor.SingleBandColor"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SingleBandColor 생성자. SingleBandColor 클래스의 새 인스턴스를 초기화합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.colorizers/singlebandcolor/singlebandcolor/
 ---
 ## SingleBandColor constructor
 
-기본 생성자입니다.
+[`SingleBandColor`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public SingleBandColor()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SingleBandColor](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

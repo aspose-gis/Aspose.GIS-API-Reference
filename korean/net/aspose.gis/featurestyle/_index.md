@@ -1,14 +1,14 @@
 ---
-title: Class FeatureStyle
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.FeatureStyle 수업. 피쳐 스타일 계층 구조의 추상 루트 클래스입니다.
+title: "클래스 FeatureStyle"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.FeatureStyle 클래스. 피처 스타일 계층 구조의 추상 루트 클래스"
 type: docs
-weight: 160
+weight: 1650
 url: /ko/net/aspose.gis/featurestyle/
 ---
 ## FeatureStyle class
 
-피쳐 스타일 계층 구조의 추상 루트 클래스입니다.
+피처 스타일 계층 구조의 추상 루트 클래스.
 
 ```csharp
 public abstract class FeatureStyle : IFeatureStyle
@@ -20,10 +20,10 @@ public abstract class FeatureStyle : IFeatureStyle
 | --- | --- |
 | static [Null](../../aspose.gis/featurestyle/null/) { get; } | null 스타일의 인스턴스를 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [IFeatureStyle](../ifeaturestyle/)
-* 네임스페이스 [Aspose.Gis](../../aspose.gis/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

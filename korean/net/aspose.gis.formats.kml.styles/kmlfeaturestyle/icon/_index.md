@@ -1,24 +1,24 @@
 ---
-title: KmlFeatureStyle.Icon
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlFeatureStyle 재산. 지점 아이콘이 그려지는 방식을 지정합니다. 사용null 누락된 스타일을 나타냅니다. 기본값은null .
+title: "KmlFeatureStyle.Icon"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlFeatureStyle 속성. 포인트 플레이스마크의 아이콘이 그려지는 방식을 지정합니다. 누락된 스타일을 나타내려면 null을 사용하십시오. 기본값은 null입니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.kml.styles/kmlfeaturestyle/icon/
 ---
 ## KmlFeatureStyle.Icon property
 
-지점 아이콘이 그려지는 방식을 지정합니다. 사용`null` 누락된 스타일을 나타냅니다. 기본값은`null` .
+포인트 플레이스마크의 아이콘이 그려지는 방식을 지정합니다. 누락된 스타일을 나타내려면 `null`을 사용하십시오. 기본값은 `null`입니다.
 
 ```csharp
 public KmlIconStyle Icon { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [KmlIconStyle](../../kmliconstyle/)
 * class [KmlFeatureStyle](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlfeaturestyle/)
+* assembly [Aspose.GIS](../../../)
 
 

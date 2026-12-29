@@ -1,7 +1,7 @@
 ---
-title: Extent.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Extent 방법. 이 인스턴스를 복제합니다.
+title: "Extent.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Extent 메서드. 이 인스턴스를 복제합니다."
 type: docs
 weight: 110
 url: /ko/net/aspose.gis/extent/clone/
@@ -16,12 +16,12 @@ public Extent Clone()
 
 ### 반환 값
 
-이 인스턴스의 클론입니다.
+이 인스턴스의 복제본.
 
-### 또한보십시오
+### 또 보기
 
 * class [Extent](../)
-* 네임스페이스 [Aspose.Gis](../../extent/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

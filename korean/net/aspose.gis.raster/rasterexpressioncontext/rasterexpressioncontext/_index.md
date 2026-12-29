@@ -1,28 +1,28 @@
 ---
-title: RasterExpressionContext.RasterExpressionContext
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterExpressionContext 건설자. 인스턴스 생성RasterExpressionContext
+title: "RasterExpressionContext.RasterExpressionContext"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterExpressionContext 생성자. RasterExpressionContext의 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.raster/rasterexpressioncontext/rasterexpressioncontext/
 ---
 ## RasterExpressionContext constructor
 
-인스턴스 생성[`RasterExpressionContext`](../)
+[`RasterExpressionContext`](../)의 인스턴스를 생성합니다
 
 ```csharp
 public RasterExpressionContext(int cellX, int cellY)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| cellX | Int32 | 열 값(x 좌표). |
-| cellY | Int32 | 행 값(y 좌표). |
+| cellX | Int32 | 열 값 (x-좌표). |
+| cellY | Int32 | 행 값 (y-좌표). |
 
-### 또한보십시오
+### 또 보기
 
 * struct [RasterExpressionContext](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

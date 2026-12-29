@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.GmlOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GmlOptions 건설자. 새 인스턴스를 만듭니다.
+title: "GmlOptions.GmlOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GmlOptions 생성자. 새 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.formats.gml/gmloptions/gmloptions/
 ---
 ## GmlOptions constructor
 
-새 인스턴스를 만듭니다.
+새 인스턴스를 생성합니다.
 
 ```csharp
 public GmlOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GmlOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

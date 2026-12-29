@@ -1,78 +1,78 @@
 ---
-title: Polygon.Polygon
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Polygon 건설자. 의 새 인스턴스를 초기화합니다.Polygon 클래스.
+title: "Polygon.Polygon"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Polygon 생성자. Polygon 클래스의 새 인스턴스를 초기화합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/polygon/polygon/
 ---
 ## Polygon() {#constructor}
 
-의 새 인스턴스를 초기화합니다.[`Polygon`](../) 클래스.
+[`Polygon`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Polygon()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing) {#constructor_1}
 
-의 새 인스턴스를 초기화합니다.[`Polygon`](../) 클래스.
+[`Polygon`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| exteriorRing | ILinearRing | 외부 링입니다. |
+| exteriorRing | ILinearRing | 외부 링. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Polygon(ILinearRing, IEnumerable&lt;ILinearRing&gt;) {#constructor_2}
 
-의 새 인스턴스를 초기화합니다.[`Polygon`](../) 클래스.
+[`Polygon`](../) 클래스의 새 인스턴스를 초기화합니다.
 
 ```csharp
 public Polygon(ILinearRing exteriorRing, IEnumerable<ILinearRing> interiorRings)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| exteriorRing | ILinearRing | 외부 링입니다. |
-| interiorRings | IEnumerable`1 | 인테리어 링. |
+| exteriorRing | ILinearRing | 외부 링. |
+| interiorRings | IEnumerable`1 | 내부 링들. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../polygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.SimplifySegmentsDistance
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: DriverOptions 재산. 거리 결정SimplifySegments . 기본값은0 .
+title: "DriverOptions.SimplifySegmentsDistance"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "DriverOptions 속성. SimplifySegments의 거리를 결정합니다. 기본값은 0입니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.gis/driveroptions/simplifysegmentsdistance/
 ---
 ## DriverOptions.SimplifySegmentsDistance property
 
-거리 결정[`SimplifySegments`](../simplifysegments/) . 기본값은`0` .
+`[`SimplifySegments`](../simplifysegments/)`의 거리를 결정합니다. 기본값은 `0`입니다.
 
 ```csharp
 public double SimplifySegmentsDistance { get; set; }
 ```
 
-### 비고
+## 비고
 
-다음과 같은 경우에는 영향을 미치지 않습니다.[`SimplifySegments`](../simplifysegments/) 거짓입니다.
+`[`SimplifySegments`](../simplifysegments/)`가 false인 경우에는 영향을 주지 않습니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [DriverOptions](../)
-* 네임스페이스 [Aspose.Gis](../../driveroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

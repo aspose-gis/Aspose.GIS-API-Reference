@@ -1,24 +1,24 @@
 ---
-title: GeocentricSpatialReferenceSystem.PrimeMeridian
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeocentricSpatialReferenceSystem 재산. 이 SRS의 본초 자오선을 반환합니다.
+title: "GeocentricSpatialReferenceSystem.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeocentricSpatialReferenceSystem 속성. 이 SRS의 기준 자오선을 반환합니다"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystem/primemeridian/
 ---
 ## GeocentricSpatialReferenceSystem.PrimeMeridian property
 
-이 SRS의 본초 자오선을 반환합니다.
+이 SRS의 기준 자오선을 반환합니다.
 
 ```csharp
 public override PrimeMeridian PrimeMeridian { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeocentricSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

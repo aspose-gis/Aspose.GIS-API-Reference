@@ -1,27 +1,27 @@
 ---
-title: SpatialReferenceSystem.IsCompound
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 재산. 이 SRS가 복합두 SRS의 합집합인지 여부를 반환합니다. 복합 SRS에서 SRS의 다음 조합이 유효한 것으로 간주됩니다. 지리적 SRS  수직 SRS 이 경우 복합 SRS의 유형은Geographic . 예상 SRS  수직 SRS 이 경우 복합 SRS 유형은Projected . SRS의 조합이 다른 경우 복합 SRS의 유형은Unknown .
+title: "SpatialReferenceSystem.IsCompound"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 속성. 이 SRS가 두 개의 SRS의 결합인 복합인지 여부를 반환합니다. 복합 SRS에서 다음과 같은 SRS 조합이 유효한 것으로 간주됩니다. Geographic SRS + Vertical SRS인 경우 복합 SRS의 유형은 Geographic이 됩니다. Projected SRS + Vertical SRS인 경우 복합 SRS의 유형은 Projected가 됩니다. SRS 조합이 다르면 복합 SRS의 유형은 Unknown이 됩니다."
 type: docs
 weight: 130
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/iscompound/
 ---
 ## SpatialReferenceSystem.IsCompound property
 
-이 SRS가 복합(두 SRS의 합집합)인지 여부를 반환합니다. 복합 SRS에서 SRS의 다음 조합이 유효한 것으로 간주됩니다. 지리적 SRS + 수직 SRS, 이 경우 복합 SRS의 유형은Geographic . 예상 SRS + 수직 SRS, 이 경우 복합 SRS 유형은Projected . SRS의 조합이 다른 경우 복합 SRS의 유형은Unknown .
+이 SRS가 복합인지 여부를 반환합니다(두 개의 SRS가 결합된 경우). 복합 SRS에서 유효한 SRS 조합은 다음과 같습니다: Geographic SRS + Vertical SRS인 경우 복합 SRS의 유형은 Geographic이 됩니다. Projected SRS + Vertical SRS인 경우 복합 SRS의 유형은 Projected가 됩니다. 조합이 다르면 복합 SRS의 유형은 Unknown이 됩니다.
 
 ```csharp
 public virtual bool IsCompound { get; }
 ```
 
-### 비고
+## 비고
 
-WKT에서 이것은 COMPD_CS입니다.
+WKT에서는 이것이 COMPD_CS 입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

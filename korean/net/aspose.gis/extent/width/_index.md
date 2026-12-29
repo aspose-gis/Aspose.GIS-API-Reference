@@ -1,23 +1,23 @@
 ---
-title: Extent.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Extent 재산. 범위의 너비입니다.
+title: "Extent.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Extent 속성. 범위의 너비"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis/extent/width/
 ---
 ## Extent.Width property
 
-범위의 너비입니다.
+범위의 너비.
 
 ```csharp
 public double Width { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Extent](../)
-* 네임스페이스 [Aspose.Gis](../../extent/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

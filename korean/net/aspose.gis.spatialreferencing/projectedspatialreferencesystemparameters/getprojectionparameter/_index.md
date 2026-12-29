@@ -1,38 +1,38 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.GetProjectionParameter
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ProjectedSpatialReferenceSystemParameters 방법. 지정된 이름의 프로젝션 매개변수를 가져옵니다.
+title: "ProjectedSpatialReferenceSystemParameters.GetProjectionParameter"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ProjectedSpatialReferenceSystemParameters 메서드. 지정된 이름의 투영 매개변수를 가져옵니다"
 type: docs
 weight: 110
 url: /ko/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/getprojectionparameter/
 ---
 ## ProjectedSpatialReferenceSystemParameters.GetProjectionParameter method
 
-지정된 이름의 프로젝션 매개변수를 가져옵니다.
+지정된 이름의 투영 매개변수를 가져옵니다.
 
 ```csharp
 public double GetProjectionParameter(string parameterName)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| parameterName | String | 매개변수의 이름입니다. |
+| parameterName | String | 매개변수 이름. |
 
 ### 반환 값
 
-프로젝션 매개변수 값.
+투영 매개변수 값.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentNullException | 매개변수 이름이 null입니다. |
-| InvalidOperationException | 그러한 이름을 가진 매개변수는 설정되지 않습니다. |
+| InvalidOperationException | 해당 이름의 매변수가 설정되지 않았습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

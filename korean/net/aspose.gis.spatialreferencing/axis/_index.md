@@ -1,14 +1,14 @@
 ---
-title: Class Axis
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.SpatialReferencing.Axis 수업. 축은 SRS의 한 차원을 나타냅니다.
+title: "클래스 Axis"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.SpatialReferencing.Axis 클래스. 축은 SRS의 한 차원을 설명합니다."
 type: docs
-weight: 2030
+weight: 4480
 url: /ko/net/aspose.gis.spatialreferencing/axis/
 ---
 ## Axis class
 
-축은 SRS의 한 차원을 나타냅니다.
+축은 SRS의 한 차원을 설명합니다.
 
 ```csharp
 public class Axis
@@ -18,22 +18,22 @@ public class Axis
 
 | 이름 | 설명 |
 | --- | --- |
-| [Axis](axis/)(string, AxisDirection) | 새 인스턴스를 만듭니다. |
+| [Axis](axis/)(string, AxisDirection) | 새 인스턴스를 생성합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [Direction](../../aspose.gis.spatialreferencing/axis/direction/) { get; } | 이 축의 방향입니다. |
-| [IsEastWestAxis](../../aspose.gis.spatialreferencing/axis/iseastwestaxis/) { get; } | 축 방향이 동쪽인지 서쪽인지 감지합니다. |
+| [Direction](../../aspose.gis.spatialreferencing/axis/direction/) { get; } | 이 축의 방향. |
+| [IsEastWestAxis](../../aspose.gis.spatialreferencing/axis/iseastwestaxis/) { get; } | 축의 방향이 동쪽인지 서쪽인지 감지합니다. |
 | [IsNorthSouthAxis](../../aspose.gis.spatialreferencing/axis/isnorthsouthaxis/) { get; } | 축의 방향이 북쪽인지 남쪽인지 감지합니다. |
-| [IsOtherAxis](../../aspose.gis.spatialreferencing/axis/isotheraxis/) { get; } | 이 축 방향이 기타인지 감지합니다. |
-| [IsUpDownAxis](../../aspose.gis.spatialreferencing/axis/isupdownaxis/) { get; } | 축의 방향이 위 또는 아래인지 감지합니다. |
-| [Name](../../aspose.gis.spatialreferencing/axis/name/) { get; } | 이 축의 이름입니다. |
+| [IsOtherAxis](../../aspose.gis.spatialreferencing/axis/isotheraxis/) { get; } | 이 축의 방향이 다른 방향인지 감지합니다. |
+| [IsUpDownAxis](../../aspose.gis.spatialreferencing/axis/isupdownaxis/) { get; } | 축의 방향이 위쪽인지 아래쪽인지 감지합니다. |
+| [Name](../../aspose.gis.spatialreferencing/axis/name/) { get; } | 이 축의 이름. |
 
-### 또한보십시오
+### 또 보기
 
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

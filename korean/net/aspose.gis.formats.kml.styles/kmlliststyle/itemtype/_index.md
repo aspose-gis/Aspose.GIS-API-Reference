@@ -1,24 +1,24 @@
 ---
-title: KmlListStyle.ItemType
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlListStyle 재산. kmlFolder 및 해당 콘텐츠가 목록 보기의 항목으로 표시되는 방식을 지정합니다. 기본값은 다음과 같습니다.Check .
+title: "KmlListStyle.ItemType"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlListStyle 속성. kmlFolder와 그 내용이 리스트 보기에서 항목으로 어떻게 표시될지를 지정합니다. 기본값은 Check입니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.formats.kml.styles/kmlliststyle/itemtype/
 ---
 ## KmlListStyle.ItemType property
 
-kml:Folder 및 해당 콘텐츠가 목록 보기의 항목으로 표시되는 방식을 지정합니다. 기본값은 다음과 같습니다.Check .
+kml:Folder와 그 내용이 목록 보기에서 항목으로 어떻게 표시될지 지정합니다. 기본값은 Check입니다.
 
 ```csharp
 public KmlItemTypes ItemType { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [KmlItemTypes](../../kmlitemtypes/)
 * class [KmlListStyle](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

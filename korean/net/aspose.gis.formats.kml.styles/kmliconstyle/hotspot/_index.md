@@ -1,24 +1,24 @@
 ---
-title: KmlIconStyle.HotSpot
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: KmlIconStyle 재산. 위치 표시에 지정된 지점에 고정된 아이콘의 참조 지점 위치를 지정합니다. 기본값은 다음과 같습니다.null HotSpot이 누락되었음을 의미합니다.
+title: "KmlIconStyle.HotSpot"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "KmlIconStyle 속성. Placemark에 지정된 Point에 고정되는 아이콘의 기준점 위치를 지정합니다. 기본값이 null이면 HotSpot이 누락된 것입니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.kml.styles/kmliconstyle/hotspot/
 ---
 ## KmlIconStyle.HotSpot property
 
-위치 표시에 지정된 지점에 고정된 아이콘의 참조 지점 위치를 지정합니다. 기본값은 다음과 같습니다.`null` HotSpot이 누락되었음을 의미합니다.
+Placemark에 지정된 Point에 고정된 아이콘의 기준점 위치를 지정합니다. 기본값이 `null`이면 HotSpot이 누락된 것입니다.
 
 ```csharp
 public KmlCoordinate HotSpot { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [KmlCoordinate](../../kmlcoordinate/)
 * class [KmlIconStyle](../)
-* 네임스페이스 [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

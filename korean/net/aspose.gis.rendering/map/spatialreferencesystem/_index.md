@@ -1,14 +1,14 @@
 ---
-title: Map.SpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Map 재산. SpatialReferenceSystem 지도의.
+title: "Map.SpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Map 속성. 맵의 SpatialReferenceSystem."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.rendering/map/spatialreferencesystem/
 ---
 ## Map.SpatialReferenceSystem property
 
-`SpatialReferenceSystem` 지도의.
+맵의 `SpatialReferenceSystem`.
 
 ```csharp
 public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
@@ -16,16 +16,16 @@ public SpatialReferenceSystem SpatialReferenceSystem { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
-| ArgumentException | 값이 아닙니다.Projected 또는Geographic . |
+| ArgumentNullException | 인수가 `null`입니다. |
+| ArgumentException | 값이 Projected 또는 Geographic이 아닙니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

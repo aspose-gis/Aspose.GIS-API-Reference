@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.Dy
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: BursaWolfParameters 재산. 미터 단위의 Dy.
+title: "BursaWolfParameters.Dy"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "BursaWolfParameters 속성. Dy는 미터 단위"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.spatialreferencing/bursawolfparameters/dy/
 ---
 ## BursaWolfParameters.Dy property
 
-미터 단위의 Dy.
+Dy (미터).
 
 ```csharp
 public double Dy { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [BursaWolfParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

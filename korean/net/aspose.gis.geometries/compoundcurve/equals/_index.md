@@ -1,56 +1,56 @@
 ---
-title: CompoundCurve.Equals
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CompoundCurve 방법. 지정된 개체가 현재 개체와 같은지 여부를 확인합니다.
+title: "CompoundCurve.Equals"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CompoundCurve 메서드. 지정된 객체가 현재 객체와 같은지 여부를 결정합니다."
 type: docs
 weight: 140
 url: /ko/net/aspose.gis.geometries/compoundcurve/equals/
 ---
 ## Equals(object) {#equals_1}
 
-지정된 개체가 현재 개체와 같은지 여부를 확인합니다.
+지정된 객체가 현재 객체와 같은지 여부를 확인합니다.
 
 ```csharp
 public override bool Equals(object obj)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| obj | Object | 현재 개체와 비교할 개체입니다. |
+| obj | 객체 | 현재 객체와 비교할 객체입니다. |
 
 ### 반환 값
 
-지정된 개체가 현재 개체와 같으면 true이고, 그렇지 않으면 false입니다. 그렇지 않으면 거짓입니다.
+지정된 객체가 현재 객체와 같으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
 * class [CompoundCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Equals(ICompoundCurve) {#equals}
 
-현재 개체가 같은 유형의 다른 개체와 같은지 여부를 나타냅니다.
+현재 객체가 동일한 유형의 다른 객체와 같은지 여부를 나타냅니다.
 
 ```csharp
 public bool Equals(ICompoundCurve other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | ICompoundCurve | 이 개체와 비교할 개체입니다. |
+| 다른 | ICompoundCurve | 이 객체와 비교할 객체. |
 
 ### 반환 값
 
-현재 객체가 다음과 같으면 참*other* 매개변수; 그렇지 않으면 거짓입니다.
+현재 객체가 *other* 매개변수와 같으면 true; 그렇지 않으면 false.
 
-### 또한보십시오
+### 또 보기
 
 * interface [ICompoundCurve](../../icompoundcurve/)
 * class [CompoundCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../compoundcurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

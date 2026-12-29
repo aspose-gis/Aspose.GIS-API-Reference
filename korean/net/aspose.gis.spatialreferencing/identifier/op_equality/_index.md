@@ -1,32 +1,32 @@
 ---
-title: Identifier.op_Equality
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Identifier 방법. . 연산자 구현
+title: "Identifier.op_Equality"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Identifier 메서드. 연산자를 구현합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/identifier/op_equality/
 ---
 ## Identifier Equality operator
 
-==. 연산자 구현
+연산자 ==를 구현합니다.
 
 ```csharp
 public static bool operator ==(Identifier a, Identifier b)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| a | Identifier | A 인스턴스. |
-| b | Identifier | B 인스턴스. |
+| a | 식별자 | A 인스턴스입니다. |
+| b | 식별자 | B 인스턴스입니다. |
 
 ### 반환 값
 
 연산자의 결과입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [Identifier](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../identifier/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

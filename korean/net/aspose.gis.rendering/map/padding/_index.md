@@ -1,7 +1,7 @@
 ---
-title: Map.Padding
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Map 재산. 범위에 추가할 패딩을 지정합니다.
+title: "Map.Padding"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Map 속성. 범위에 추가할 패딩을 지정합니다."
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.rendering/map/padding/
@@ -16,15 +16,15 @@ public Measurement Padding { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 값이 음수입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

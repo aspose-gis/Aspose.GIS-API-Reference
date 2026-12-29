@@ -1,7 +1,7 @@
 ---
-title: LineLabelPlacement.LineLabelPlacement
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LineLabelPlacement 건설자. 새 인스턴스를 생성합니다.
+title: "LineLabelPlacement.LineLabelPlacement"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LineLabelPlacement 생성자. 새 인스턴스를 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacement/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis.rendering.labelings/linelabelplacement/linelabelplacemen
 public LineLabelPlacement()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LineLabelPlacement](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -30,20 +30,20 @@ public LineLabelPlacement()
 public LineLabelPlacement(LineLabelPlacement other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | LineLabelPlacement | 다른[`LineLabelPlacement`](../) 데이터를 복사합니다. |
+| other | LineLabelPlacement | 복사할 데이터가 있는 다른 [`LineLabelPlacement`](../)입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [LineLabelPlacement](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Interface IPolygon
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.IPolygon 상호 작용. AICurvePolygon 그 경계는 선형 링으로 정의됩니다.
+title: "인터페이스 IPolygon"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.IPolygon 인터페이스. 경계가 선형 링으로 정의된 IPolygon"
 type: docs
-weight: 1100
+weight: 2880
 url: /ko/net/aspose.gis.geometries/ipolygon/
 ---
 ## IPolygon interface
 
-A[`ICurvePolygon`](../icurvepolygon/) 그 경계는 선형 링으로 정의됩니다.
+`IPolygon`은 경계가 선형 링으로 정의됩니다.
 
 ```csharp
 public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
@@ -20,17 +20,17 @@ public interface IPolygon : ICurvePolygon, IEquatable<IPolygon>
 | --- | --- |
 | [ExteriorRing](../../aspose.gis.geometries/ipolygon/exteriorring/) { get; } | 외부 링을 가져옵니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
 | [GetInteriorRing](../../aspose.gis.geometries/ipolygon/getinteriorring/)(int) | 인덱스로 내부 링을 가져옵니다. |
-| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | 이 지오메트리의 편집 가능한 복사본을 가져옵니다. |
+| [ToEditable](../../aspose.gis.geometries/ipolygon/toeditable/)() | 이 기하의 편집 가능한 복사본을 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ICurvePolygon](../icurvepolygon/)
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

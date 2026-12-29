@@ -1,23 +1,23 @@
 ---
-title: VectorMapLayer.Dispose
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorMapLayer 방법. 리소스를 폐기합니다.
+title: "VectorMapLayer.Dispose"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorMapLayer 메서드. 리소스를 해제합니다"
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.rendering/vectormaplayer/dispose/
 ---
 ## VectorMapLayer.Dispose method
 
-리소스를 폐기합니다.
+리소스를 해제합니다.
 
 ```csharp
 public override void Dispose()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorMapLayer](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../vectormaplayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

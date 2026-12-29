@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SimpleLine 방법. 이 인스턴스를 복제합니다.
+title: "SimpleLine.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SimpleLine 메서드. 이 인스턴스를 복제합니다"
 type: docs
 weight: 110
 url: /ko/net/aspose.gis.rendering.symbolizers/simpleline/clone/
@@ -16,12 +16,12 @@ public SimpleLine Clone()
 
 ### 반환 값
 
-이 인스턴스의 클론입니다.
+이 인스턴스의 복제본입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SimpleLine](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

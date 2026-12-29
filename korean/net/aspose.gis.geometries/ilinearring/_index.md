@@ -1,9 +1,9 @@
 ---
-title: Interface ILinearRing
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.ILinearRing 상호 작용. 다중 정점 링.
+title: "인터페이스 ILinearRing"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.ILinearRing 인터페이스. 다중 정점 링"
 type: docs
-weight: 1030
+weight: 2810
 url: /ko/net/aspose.gis.geometries/ilinearring/
 ---
 ## ILinearRing interface
@@ -14,17 +14,17 @@ url: /ko/net/aspose.gis.geometries/ilinearring/
 public interface ILinearRing : ILineString
 ```
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
-| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | 링이 시계 방향으로 감기는지 여부를 결정합니다. |
-| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | 이 지오메트리의 편집 가능한 복사본을 가져옵니다. |
+| [IsClockwise](../../aspose.gis.geometries/ilinearring/isclockwise/)() | 링이 시계 방향으로 감겼는지 확인합니다 |
+| [ToEditable](../../aspose.gis.geometries/ilinearring/toeditable/)() | 이 기하의 편집 가능한 복사본을 가져옵니다. |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILineString](../ilinestring/)
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

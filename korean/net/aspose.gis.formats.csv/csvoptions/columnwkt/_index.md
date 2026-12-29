@@ -1,27 +1,27 @@
 ---
-title: CsvOptions.ColumnWkt
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CsvOptions 재산. 기하학을 나타내는 잘 알려진 텍스트가 포함된 열의 이름을 가져오거나 설정합니다. 기본값은null .
+title: "CsvOptions.ColumnWkt"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CsvOptions 속성. 기하학을 나타내는 WellKnown Text를 포함하는 열의 이름을 가져오거나 설정합니다. 기본값은 null입니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.csv/csvoptions/columnwkt/
 ---
 ## CsvOptions.ColumnWkt property
 
-기하학을 나타내는 잘 알려진 텍스트가 포함된 열의 이름을 가져오거나 설정합니다. 기본값은`null` .
+지오메트리를 나타내는 Well-Known Text를 포함하는 열의 이름을 가져오거나 설정합니다. 기본값은 `null`입니다.
 
 ```csharp
 public string ColumnWkt { get; set; }
 ```
 
-### 비고
+## 비고
 
-열 값이`null` 또는`empty string` 잘 알려진 텍스트를 기반으로 하는 기하학은 생성되지 않습니다.
+열 값이 `null` 이거나 `empty string` 인 경우 Well-Known Text 기반의 기하학이 생성되지 않습니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [CsvOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

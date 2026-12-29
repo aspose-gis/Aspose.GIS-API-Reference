@@ -1,14 +1,14 @@
 ---
-title: CircularString.GetHashCode
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CircularString 방법. 기본 해시 함수 역할을 합니다.
+title: "CircularString.GetHashCode"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CircularString 메서드. 기본 해시 함수로 사용됩니다"
 type: docs
 weight: 160
 url: /ko/net/aspose.gis.geometries/circularstring/gethashcode/
 ---
 ## CircularString.GetHashCode method
 
-기본 해시 함수 역할을 합니다.
+기본 해시 함수로 사용됩니다.
 
 ```csharp
 public override int GetHashCode()
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### 반환 값
 
-현재 개체의 해시 코드입니다.
+현재 객체에 대한 해시 코드.
 
-### 또한보십시오
+### 또 보기
 
 * class [CircularString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../circularstring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

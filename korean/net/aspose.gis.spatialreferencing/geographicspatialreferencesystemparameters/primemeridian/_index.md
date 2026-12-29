@@ -1,24 +1,24 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.PrimeMeridian
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicSpatialReferenceSystemParameters 재산. 이 SRS의 본초 자오선. 기본값은Greenwich .
+title: "GeographicSpatialReferenceSystemParameters.PrimeMeridian"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicSpatialReferenceSystemParameters 속성. 이 SRS의 기본 자오선. 기본값은 Greenwich"
 type: docs
 weight: 80
 url: /ko/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/primemeridian/
 ---
 ## GeographicSpatialReferenceSystemParameters.PrimeMeridian property
 
-이 SRS의 본초 자오선. 기본값은[`Greenwich`](../../primemeridian/greenwich/) .
+이 SRS의 기본 자오선. 기본값은 [`Greenwich`](../../primemeridian/greenwich/)입니다.
 
 ```csharp
 public PrimeMeridian PrimeMeridian { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [PrimeMeridian](../../primemeridian/)
 * class [GeographicSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

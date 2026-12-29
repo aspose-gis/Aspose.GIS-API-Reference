@@ -1,37 +1,37 @@
 ---
-title: Dataset.GetLayerName
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Dataset 방법. 지정된 인덱스에서 레이어의 이름을 가져옵니다.
+title: "Dataset.GetLayerName"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Dataset 메서드. 지정된 인덱스에 있는 레이어의 이름을 가져옵니다."
 type: docs
-weight: 100
+weight: 110
 url: /ko/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
 
-지정된 인덱스에서 레이어의 이름을 가져옵니다.
+지정된 인덱스에 있는 레이어의 이름을 가져옵니다.
 
 ```csharp
 public abstract string GetLayerName(int index)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| index | Int32 | 레이어의 인덱스입니다. |
+| 인덱스 | Int32 | 레이어 인덱스. |
 
 ### 반환 값
 
-레이어의 이름입니다.
+레이어 이름.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Dataset](../)
-* 네임스페이스 [Aspose.Gis](../../dataset/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.HasPrimeMeridian
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ProjectedSpatialReferenceSystem 재산. 투영된 SRS는 항상 본초 자오선을 갖기 때문에 true를 반환합니다.
+title: "ProjectedSpatialReferenceSystem.HasPrimeMeridian"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ProjectedSpatialReferenceSystem 속성. 투영된 SRS는 항상 기본 자오선을 가지고 있으므로 true를 반환합니다"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/hasprimemeridian/
 ---
 ## ProjectedSpatialReferenceSystem.HasPrimeMeridian property
 
-투영된 SRS는 항상 본초 자오선을 갖기 때문에 true를 반환합니다.
+항상 기준 자오선을 가지고 있으므로 true를 반환합니다.
 
 ```csharp
 public bool HasPrimeMeridian { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [ProjectedSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

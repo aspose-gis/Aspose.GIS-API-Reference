@@ -1,42 +1,42 @@
 ---
-title: GeoGenerator.ProduceLines
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeoGenerator 방법. 지정된 수의 임의 항목으로 새 ILineString Enumerator를 생성합니다. 모든 항목은 지정된 범위 내에 있습니다.
+title: "GeoGenerator.ProduceLines"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeoGenerator 메서드. 지정된 범위 내에서 무작위 항목을 지정된 수만큼 포함하는 새로운 ILineString 열거자를 생성합니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geotools/geogenerator/producelines/
 ---
 ## GeoGenerator.ProduceLines method
 
-지정된 수의 임의 항목으로 새 ILineString Enumerator를 생성합니다. 모든 항목은 지정된 범위 내에 있습니다.
+주어진 개수의 무작위 항목을 포함하는 새로운 ILineString 열거자를 생성합니다. 모든 항목은 지정된 범위 내에 있습니다.
 
 ```csharp
 public static IEnumerable<ILineString> ProduceLines(Extent rect, LineGeneratorOptions options)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| rect | Extent | 지정된 지역(참조[`정도`](../../../aspose.gis/extent/)) |
-| options | LineGeneratorOptions | 라인 생성 옵션(참조[`라인 생성기 옵션`](../../linegeneratoroptions/)) |
+| rect | Extent | 지정된 영역 (see [`Extent`](../../../aspose.gis/extent/)) |
+| options | LineGeneratorOptions | 라인 생성 옵션 (see [`LineGeneratorOptions`](../../linegeneratoroptions/)) |
 
 ### 반환 값
 
-라인 배열(열거 참조)[`ILineString`](../../../aspose.gis.geometries/ilinestring/))
+라인 배열 (see enumeration of [`ILineString`](../../../aspose.gis.geometries/ilinestring/))
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
 | ArgumentOutOfRangeException | 라인 수는 1보다 커야 합니다. |
-| NullReferenceException | 범위에 값이 있어야 합니다(NULL이 아님). |
+| NullReferenceException | Extent는 값이 있어야 합니다 (NULL이면 안 됩니다) |
 
-### 또한보십시오
+### 또 보기
 
 * interface [ILineString](../../../aspose.gis.geometries/ilinestring/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [LineGeneratorOptions](../../linegeneratoroptions/)
 * class [GeoGenerator](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../geogenerator/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

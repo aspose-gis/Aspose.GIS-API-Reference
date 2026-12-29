@@ -1,24 +1,24 @@
 ---
-title: VectorMapLayer.Symbolizer
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: VectorMapLayer 재산. 레이어의 피처를 렌더링하는 데 사용할 심볼라이저입니다.
+title: "VectorMapLayer.Symbolizer"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "VectorMapLayer 속성. 레이어의 피처를 렌더링하는 데 사용할 Symbolizer"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.rendering/vectormaplayer/symbolizer/
 ---
 ## VectorMapLayer.Symbolizer property
 
-레이어의 피처를 렌더링하는 데 사용할 심볼라이저입니다.
+레이어의 피처를 렌더링하는 데 사용할 심볼라이저.
 
 ```csharp
 public VectorSymbolizer Symbolizer { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorSymbolizer](../../../aspose.gis.rendering.symbolizers/vectorsymbolizer/)
 * class [VectorMapLayer](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../vectormaplayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../vectormaplayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetFileName
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 이 파일 이름과 확장자를 반환합니다.AbstractPath .
+title: "AbstractPath.GetFileName"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 이 AbstractPath의 파일 이름과 확장자를 반환합니다."
 type: docs
 weight: 80
 url: /ko/net/aspose.gis/abstractpath/getfilename/
 ---
 ## AbstractPath.GetFileName method
 
-이 파일 이름과 확장자를 반환합니다.[`AbstractPath`](../) .
+이 [`AbstractPath`](../)의 파일 이름과 확장자를 반환합니다.
 
 ```csharp
 public string GetFileName()
@@ -16,16 +16,16 @@ public string GetFileName()
 
 ### 반환 값
 
-마지막 이후의 문자[`Separator`](../separator/) 캐릭터[`Location`](../location/) . the 마지막 문자가[`Separator`](../separator/) 문자, 빈 문자열이 반환됩니다. no 가 있는 경우[`Separator`](../separator/) 의 문자[`Location`](../location/) ,[`Location`](../location/) self 가 반환됩니다.
+[`Location`](../location/)에서 마지막 [`Separator`](../separator/) 문자 뒤의 문자들입니다. 마지막 문자가 [`Separator`](../separator/) 문자이면 빈 문자열이 반환됩니다. [`Location`](../location/)에 [`Separator`](../separator/) 문자가 없으면, [`Location`](../location/) 자체가 반환됩니다.
 
-### 예
+## 예제
 
-`추상경로` ~와 함께[`Location`](../location/) 동일`"/디렉토리/file.txt"` 및[`Separator`](../separator/) 동일`/'` , 이 메서드는 다음을 반환합니다.`"file.txt"` .
+[`Location`](../location/)이 \"/directory/file.txt\"이고 [`Separator`](../separator/)가 '/'인 `AbstractPath`에 대해, 이 메서드는 \"file.txt\"을 반환합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,24 +1,24 @@
 ---
-title: GeometryCollection.Dimension
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeometryCollection 재산. 이것의 토폴로지 차원을 가져옵니다.Geometry . 컬렉션이 비어 있는 경우Point 반환됩니다.
+title: "GeometryCollection.Dimension"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeometryCollection 속성. 이 Geometry의 위상 차원을 가져옵니다. 컬렉션이 비어 있으면 Point가 반환됩니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.geometries/geometrycollection/dimension/
 ---
 ## GeometryCollection.Dimension property
 
-이것의 토폴로지 차원을 가져옵니다.[`Geometry`](../../geometry/) . 컬렉션이 비어 있는 경우,Point 반환됩니다.
+이 [`Geometry`](../../geometry/)의 위상 차원을 가져옵니다. 컬렉션이 비어 있으면 Point가 반환됩니다.
 
 ```csharp
 public override GeometryDimension Dimension { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [GeometryCollection](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../geometrycollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

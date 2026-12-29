@@ -1,7 +1,7 @@
 ---
-title: Renderers.Bmp
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Renderers 재산. BMP 형식으로 렌더링하는 렌더러입니다.
+title: "Renderers.Bmp"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Renderers 속성. BMP 형식으로 렌더링하는 렌더러"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.rendering/renderers/bmp/
@@ -14,11 +14,11 @@ BMP 형식으로 렌더링하는 렌더러입니다.
 public static BmpRenderer Bmp { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [BmpRenderer](../../../aspose.gis.rendering.formats.bmp/bmprenderer/)
 * class [Renderers](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../renderers/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../renderers/)
+* assembly [Aspose.GIS](../../../)
 
 

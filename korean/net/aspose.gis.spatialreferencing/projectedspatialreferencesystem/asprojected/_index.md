@@ -1,23 +1,23 @@
 ---
-title: ProjectedSpatialReferenceSystem.AsProjected
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ProjectedSpatialReferenceSystem 재산. 반환합니다.
+title: "ProjectedSpatialReferenceSystem.AsProjected"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ProjectedSpatialReferenceSystem 속성. 이 값을 반환합니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/asprojected/
 ---
 ## ProjectedSpatialReferenceSystem.AsProjected property
 
-반환합니다.
+이 객체를 반환합니다.
 
 ```csharp
 public ProjectedSpatialReferenceSystem AsProjected { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [ProjectedSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

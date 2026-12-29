@@ -1,14 +1,14 @@
 ---
-title: Class CurvePolygon
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geometries.CurvePolygon 수업. 외부 경계 1개와 내부 경계 0개 이상으로 정의된 평면 표면.
+title: "클래스 CurvePolygon"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Geometries.CurvePolygon 클래스. 1개의 외부 경계와 0개 이상의 내부 경계로 정의된 평면 표면"
 type: docs
-weight: 910
+weight: 2690
 url: /ko/net/aspose.gis.geometries/curvepolygon/
 ---
 ## CurvePolygon class
 
-외부 경계 1개와 내부 경계 0개 이상으로 정의된 평면 표면.
+1개의 외부 경계와 0개 이상의 내부 경계로 정의된 평면 표면입니다.
 
 ```csharp
 public class CurvePolygon : Surface, ICurvePolygon
@@ -18,88 +18,89 @@ public class CurvePolygon : Surface, ICurvePolygon
 
 | 이름 | 설명 |
 | --- | --- |
-| [CurvePolygon](curvepolygon/#constructor)() | 의 새 인스턴스를 초기화합니다.`CurvePolygon` 클래스. |
-| [CurvePolygon](curvepolygon/#constructor_1)(ICurve) | 의 새 인스턴스를 초기화합니다.`CurvePolygon` 클래스. |
-| [CurvePolygon](curvepolygon/#constructor_2)(ICurve, IEnumerable&lt;ICurve&gt;) | 의 새 인스턴스를 초기화합니다.`CurvePolygon` 클래스. |
+| [CurvePolygon](curvepolygon/#constructor)() | `CurvePolygon` 클래스의 새 인스턴스를 초기화합니다. |
+| [CurvePolygon](curvepolygon/#constructor_1)(ICurve) | `CurvePolygon` 클래스의 새 인스턴스를 초기화합니다. |
+| [CurvePolygon](curvepolygon/#constructor_2)(ICurve, IEnumerable&lt;ICurve&gt;) | `CurvePolygon` 클래스의 새 인스턴스를 초기화합니다. |
 
 ## 속성
 
 | 이름 | 설명 |
 | --- | --- |
-| [CoordinateDimension](../../aspose.gis.geometries/geometry/coordinatedimension/) { get; } | 이것에 대한 좌표 차원의 수를 가져옵니다.[`Geometry`](../geometry/) . |
-| [Dimension](../../aspose.gis.geometries/surface/dimension/) { get; } | 이것의 토폴로지 차원을 가져옵니다.[`Geometry`](../geometry/) . |
+| [CoordinateDimension](../../aspose.gis.geometries/geometry/coordinatedimension/) { get; } | 이 [`Geometry`](../geometry/)의 좌표 차원 수를 가져옵니다. |
+| [Dimension](../../aspose.gis.geometries/surface/dimension/) { get; } | 이 [`Geometry`](../geometry/)의 위상 차원을 가져옵니다. |
 | [ExteriorRing](../../aspose.gis.geometries/curvepolygon/exteriorring/) { get; set; } | 외부 링을 가져옵니다. |
-| override [GeometryType](../../aspose.gis.geometries/curvepolygon/geometrytype/) { get; } | 지오메트리 유형을 가져옵니다. |
-| override [HasCurveGeometry](../../aspose.gis.geometries/curvepolygon/hascurvegeometry/) { get; } | 이 도형이 곡선(선형 아님) 도형인지 또는 포함하는지 나타내는 값을 가져옵니다. |
+| override [GeometryType](../../aspose.gis.geometries/curvepolygon/geometrytype/) { get; } | 지오메트리의 유형을 가져옵니다. |
+| override [HasCurveGeometry](../../aspose.gis.geometries/curvepolygon/hascurvegeometry/) { get; } | 이 지오메트리가 곡선(선형이 아닌) 지오메트리를 포함하고 있는지 여부를 나타내는 값을 가져옵니다. |
 | [HasM](../../aspose.gis.geometries/curvepolygon/hasm/) { get; set; } | 이 인스턴스에 M 좌표가 있는지 여부를 나타내는 값을 가져옵니다. |
 | [HasZ](../../aspose.gis.geometries/curvepolygon/hasz/) { get; set; } | 이 인스턴스에 Z 좌표가 있는지 여부를 나타내는 값을 가져옵니다. |
-| [InteriorRingsCount](../../aspose.gis.geometries/curvepolygon/interiorringscount/) { get; } | 내부 링의 수를 가져옵니다. |
+| [InteriorRingsCount](../../aspose.gis.geometries/curvepolygon/interiorringscount/) { get; } | 내부 링의 개수를 가져옵니다. |
 | override [IsEmpty](../../aspose.gis.geometries/curvepolygon/isempty/) { get; } | 이 인스턴스가 비어 있는지 여부를 나타내는 값을 가져옵니다. |
-| [IsSimple](../../aspose.gis.geometries/geometry/issimple/) { get; } | 이 인스턴스가 SFA 관점에서 단순한지 여부를 나타내는 값을 가져옵니다. |
+| [IsSimple](../../aspose.gis.geometries/geometry/issimple/) { get; } | SFA 관점에서 이 인스턴스가 단순한지 여부를 나타내는 값을 가져옵니다. |
 | [IsValid](../../aspose.gis.geometries/geometry/isvalid/) { get; } | 이 인스턴스가 유효한지 여부를 나타내는 값을 가져옵니다. |
-| [SpatialReferenceSystem](../../aspose.gis.geometries/curvepolygon/spatialreferencesystem/) { get; set; } | 이 인스턴스의 SpatialReferenceSystem을 가져옵니다. 이 속성은 다음과 같을 수 있습니다.`null` , SpatialReferenceSystem is unknown. 새 SpatialReferenceSystem을 할당하면 좌표 변환이 수행되지 않고 참조만 변경됩니다. |
+| [SpatialReferenceSystem](../../aspose.gis.geometries/curvepolygon/spatialreferencesystem/) { get; set; } | 이 인스턴스의 SpatialReferenceSystem을 가져옵니다. 이 속성은 `null`일 수 있으며, SpatialReferenceSystem이 알려지지 않은 경우입니다. 새로운 SpatialReferenceSystem을 할당해도 좌표 변환은 수행되지 않고, 참조만 변경됩니다. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
 | [AddInteriorRing](../../aspose.gis.geometries/curvepolygon/addinteriorring/)(ICurve) | 내부 링을 추가합니다. |
-| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)() | 이 기하학을 Well-Known Binary 표현으로 변환합니다. |
-| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)(WkbVariant) | 이 기하학을 Well-Known Binary 표현으로 변환합니다. |
-| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(Measurement, Measurement, Renderer, VectorSymbolizer) | 이 형상을 이미지 표현으로 내보냅니다. |
-| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) | 이 형상을 이미지 표현으로 내보냅니다. |
-| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(string, Measurement, Measurement, Renderer, VectorSymbolizer) | 이 형상을 이미지 표현으로 내보냅니다. |
-| [AsText](../../aspose.gis.geometries/geometry/astext/)() | 이 기하학을 Well-Known Text 표현으로 변환합니다. |
-| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant) | 이 기하학을 Well-Known Text 표현으로 변환합니다. |
-| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant, NumericFormat) | 이 기하학을 Well-Known Text 표현으로 변환합니다. |
+| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)() | 이 지오메트리를 Well-Known Binary 표현으로 변환합니다. |
+| [AsBinary](../../aspose.gis.geometries/geometry/asbinary/)(WkbVariant) | 이 지오메트리를 Well-Known Binary 표현으로 변환합니다. |
+| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(Measurement, Measurement, Renderer, VectorSymbolizer) | 이 지오메트리를 이미지 표현으로 내보냅니다. |
+| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(AbstractPath, Measurement, Measurement, Renderer, VectorSymbolizer) | 이 지오메트리를 이미지 표현으로 내보냅니다. |
+| [AsImage](../../aspose.gis.geometries/geometry/asimage/)(string, Measurement, Measurement, Renderer, VectorSymbolizer) | 이 지오메트리를 이미지 표현으로 내보냅니다. |
+| [AsText](../../aspose.gis.geometries/geometry/astext/)() | 이 지오메트리를 Well-Known Text 표현으로 변환합니다. |
+| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant) | 이 지오메트리를 Well-Known Text 표현으로 변환합니다. |
+| [AsText](../../aspose.gis.geometries/geometry/astext/)(WktVariant, NumericFormat) | 이 지오메트리를 Well-Known Text 표현으로 변환합니다. |
 | override [Clone](../../aspose.gis.geometries/curvepolygon/clone/)() | 이 인스턴스를 복제합니다. |
-| [CoveredBy](../../aspose.gis.geometries/geometry/coveredby/)(IGeometry) | 이 기하 구조가 지정된 기하 구조로 덮여 있는지 여부를 결정합니다. |
-| [Covers](../../aspose.gis.geometries/geometry/covers/)(IGeometry) | 이 기하학이 지정된 기하학을 포함하는지 여부를 결정합니다. |
-| [Crosses](../../aspose.gis.geometries/geometry/crosses/)(IGeometry) | 이 기하학과 지정된 기하학이 교차하는지 결정합니다. |
-| [Difference](../../aspose.gis.geometries/geometry/difference/)(IGeometry) | 이 기하학에서 지정된 기하학을 뺍니다. |
-| [Disjoint](../../aspose.gis.geometries/geometry/disjoint/)(IGeometry) | 이 도형이 지정된 도형과 분리되어 있는지 확인합니다. |
-| [Equals](../../aspose.gis.geometries/curvepolygon/equals/#equals)(ICurvePolygon) | 현재 개체가 같은 유형의 다른 개체와 같은지 여부를 나타냅니다. |
-| override [Equals](../../aspose.gis.geometries/curvepolygon/equals/#equals_1)(object) | 지정된 개체가 현재 개체와 같은지 여부를 확인합니다. |
-| [GetArea](../../aspose.gis.geometries/geometry/getarea/)() | 이 기하학의 면적을 계산합니다. |
-| [GetBuffer](../../aspose.gis.geometries/geometry/getbuffer/)(double, int) | 이 기하학 주변의 버퍼 영역을 계산합니다. |
-| [GetCentroid](../../aspose.gis.geometries/geometry/getcentroid/)() | 이 지오메트리의 중심을 계산합니다. |
-| [GetConvexHull](../../aspose.gis.geometries/geometry/getconvexhull/)() | 이 형상의 볼록 껍질을 계산합니다. |
-| [GetDistanceTo](../../aspose.gis.geometries/geometry/getdistanceto/)(IGeometry) | 이 기하학과 지정된 기하학 사이의 최소 거리를 계산합니다. |
-| [GetExtent](../../aspose.gis.geometries/geometry/getextent/)() | 이 기하학의 경계 범위를 계산하고 반환합니다. |
-| override [GetHashCode](../../aspose.gis.geometries/curvepolygon/gethashcode/)() | 기본 해시 함수 역할을 합니다. |
+| [CoveredBy](../../aspose.gis.geometries/geometry/coveredby/)(IGeometry) | 이 지오메트리가 지정된 지오메트리에 의해 포함되는지 여부를 판단합니다. |
+| [Covers](../../aspose.gis.geometries/geometry/covers/)(IGeometry) | 이 지오메트리가 지정된 지오메트리를 포함하는지 여부를 판단합니다. |
+| [Crosses](../../aspose.gis.geometries/geometry/crosses/)(IGeometry) | 이 지오메트리와 지정된 지오메트리가 교차하는지 여부를 판단합니다. |
+| [Difference](../../aspose.gis.geometries/geometry/difference/)(IGeometry) | 지정된 지오메트리를 이 지오메트리에서 빼냅니다. |
+| [Disjoint](../../aspose.gis.geometries/geometry/disjoint/)(IGeometry) | 이 지오메트리가 지정된 지오메트리와 분리되어 있는지 여부를 판단합니다. |
+| [Equals](../../aspose.gis.geometries/curvepolygon/equals/#equals)(ICurvePolygon) | 현재 객체가 동일한 유형의 다른 객체와 같은지 여부를 나타냅니다. |
+| override [Equals](../../aspose.gis.geometries/curvepolygon/equals/#equals_1)(object) | 지정된 객체가 현재 객체와 같은지 여부를 확인합니다. |
+| [GetArea](../../aspose.gis.geometries/geometry/getarea/)() | 이 지오메트리의 면적을 계산합니다. |
+| [GetBuffer](../../aspose.gis.geometries/geometry/getbuffer/)(double, int) | 이 지오메트리 주변에 버퍼 영역을 계산합니다. |
+| [GetCentroid](../../aspose.gis.geometries/geometry/getcentroid/)() | 이 지오메트리의 중심점을 계산합니다. |
+| [GetConvexHull](../../aspose.gis.geometries/geometry/getconvexhull/)() | 이 지오메트리의 볼록 껍질을 계산합니다. |
+| [GetDistanceTo](../../aspose.gis.geometries/geometry/getdistanceto/)(IGeometry) | 이 지오메트리와 지정된 지오메트리 사이의 최소 거리를 계산합니다. |
+| [GetExtent](../../aspose.gis.geometries/geometry/getextent/)() | 이 지오메트리의 경계 범위를 계산하고 반환합니다. |
+| override [GetHashCode](../../aspose.gis.geometries/curvepolygon/gethashcode/)() | 기본 해시 함수로 사용됩니다. |
 | [GetInteriorRing](../../aspose.gis.geometries/curvepolygon/getinteriorring/)(int) | 인덱스로 내부 링을 가져옵니다. |
-| [GetLength](../../aspose.gis.geometries/geometry/getlength/)() | 이 기하학의 길이를 계산합니다. |
-| override [GetPointOnSurface](../../aspose.gis.geometries/curvepolygon/getpointonsurface/)() | 이 곡선 폴리곤에 있다고 보장되는 점을 찾습니다. |
-| [Intersection](../../aspose.gis.geometries/geometry/intersection/)(IGeometry) | 이 기하학과 지정된 기하학 사이의 교차점을 만듭니다. |
-| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(Extent) | 이 기하학이 지정된 범위와 교차하는지 여부를 결정합니다. |
-| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(IGeometry) | 이 기하학과 지정된 기하학이 교차하는지 결정합니다. |
-| [Overlaps](../../aspose.gis.geometries/geometry/overlaps/)(IGeometry) | 이 기하학이 지정된 기하학과 겹치는지 여부를 결정합니다. |
-| [Relate](../../aspose.gis.geometries/geometry/relate/)(IGeometry, string) | 이 기하학과 지정된 기하학의 DE-9IM 교차 행렬이 제공된 패턴과 일치하는지 결정합니다. |
-| [ReplacePolygonsByLines](../../aspose.gis.geometries/geometry/replacepolygonsbylines/)() | 이 도형의 선으로 표현되는 다각형을 가져옵니다. |
+| [GetLength](../../aspose.gis.geometries/geometry/getlength/)() | 이 지오메트리의 길이를 계산합니다. |
+| override [GetPointOnSurface](../../aspose.gis.geometries/curvepolygon/getpointonsurface/)() | 이 곡선 다각형 위에 반드시 존재하는 점을 찾습니다. |
+| [Intersection](../../aspose.gis.geometries/geometry/intersection/)(IGeometry) | 이 기하와 지정된 기하 사이의 교차점을 생성합니다. |
+| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(Extent) | 이 기하가 지정된 범위와 교차하는지 여부를 결정합니다. |
+| [Intersects](../../aspose.gis.geometries/geometry/intersects/)(IGeometry) | 이 기하와 지정된 기하가 교차하는지 여부를 결정합니다. |
+| [Overlaps](../../aspose.gis.geometries/geometry/overlaps/)(IGeometry) | 이 기하가 지정된 기하와 겹치는지 여부를 결정합니다. |
+| [Relate](../../aspose.gis.geometries/geometry/relate/)(IGeometry, string) | 이 기하와 지정된 기하의 DE-9IM 교차 행렬이 제공된 패턴과 일치하는지 여부를 결정합니다. |
+| [ReplacePolygonsByLines](../../aspose.gis.geometries/geometry/replacepolygonsbylines/)() | 이 기하의 선으로 표현된 폴리곤을 가져옵니다. |
 | [RoundM](../../aspose.gis.geometries/geometry/roundm/)(int) | M 좌표를 지정된 소수 자릿수로 반올림합니다. |
 | [RoundXY](../../aspose.gis.geometries/geometry/roundxy/)(int) | X 및 Y 좌표를 지정된 소수 자릿수로 반올림합니다. |
 | [RoundZ](../../aspose.gis.geometries/geometry/roundz/)(int) | Z 좌표를 지정된 소수 자릿수로 반올림합니다. |
-| override [SetEmpty](../../aspose.gis.geometries/curvepolygon/setempty/)() | 이렇게 만듭니다[`Geometry`](../geometry/) 비어 있습니다. |
-| [SpatiallyContains](../../aspose.gis.geometries/geometry/spatiallycontains/)(IGeometry) | 이 도형이 지정된 도형을 공간적으로 포함하는지 여부를 결정합니다. |
-| [SpatiallyEquals](../../aspose.gis.geometries/geometry/spatiallyequals/)(IGeometry) | 이 기하학이 지정된 기하학과 공간적으로 동일한지 결정합니다. |
-| [SymDifference](../../aspose.gis.geometries/geometry/symdifference/)(IGeometry) | 이 지오메트리와 지정된 지오메트리 간의 대칭 차이를 만듭니다. |
-| [ToEditable](../../aspose.gis.geometries/curvepolygon/toeditable/#toeditable)() | 이 지오메트리의 편집 가능한 복사본을 가져옵니다. (3 methods) |
-| [ToEditable&lt;T&gt;](../../aspose.gis.geometries/geometry/toeditable/)() | 이 지오메트리의 편집 가능한 복사본을 가져옵니다. |
-| [ToLinearGeometry](../../aspose.gis.geometries/surface/tolineargeometry/)() | 기본값을 사용하여 이 지오메트리의 대략적이거나 동등한 비곡선 버전을 가져옵니다.`용인` . (2 methods) |
-| [ToLinearGeometry](../../aspose.gis.geometries/surface/tolineargeometry/)(double) | 지정된 값을 사용하여 이 지오메트리의 대략적이거나 동등한 비곡선 버전을 가져옵니다.`용인` . (2 methods) |
-| override [ToString](../../aspose.gis.geometries/geometry/tostring/)() | 현재 개체를 나타내는 문자열을 반환합니다. |
-| [Touches](../../aspose.gis.geometries/geometry/touches/)(IGeometry) | 이 기하학과 지정된 기하학이 접촉하는지 결정합니다. |
-| [Union](../../aspose.gis.geometries/geometry/union/)(IGeometry) | 이 기하학과 지정된 기하학을 통합합니다. |
-| [Within](../../aspose.gis.geometries/geometry/within/)(Extent) | 이 기하학이 지정된 범위 내에 있는지 여부를 결정합니다. |
-| [Within](../../aspose.gis.geometries/geometry/within/)(IGeometry) | 이 기하학이 지정된 기하학 내에 있는지 여부를 결정합니다. |
-| [operator ==](../../aspose.gis.geometries/curvepolygon/op_equality/) | ==. 연산자 구현 |
-| [operator !=](../../aspose.gis.geometries/curvepolygon/op_inequality/) | 연산자 구현 !=. |
+| override [SetEmpty](../../aspose.gis.geometries/curvepolygon/setempty/)() | 이 [`Geometry`](../geometry/)을 비웁니다. |
+| [SpatiallyContains](../../aspose.gis.geometries/geometry/spatiallycontains/)(IGeometry) | 이 기하가 지정된 기하를 공간적으로 포함하는지 여부를 결정합니다. |
+| [SpatiallyEquals](../../aspose.gis.geometries/geometry/spatiallyequals/)(IGeometry) | 이 기하가 지정된 기하와 공간적으로 같은지 여부를 결정합니다. |
+| [SymDifference](../../aspose.gis.geometries/geometry/symdifference/)(IGeometry) | 이 기하와 지정된 기하 사이의 대칭 차이를 생성합니다. |
+| [ToEditable](../../aspose.gis.geometries/curvepolygon/toeditable/#toeditable)() | 이 기하학의 편집 가능한 복사본을 가져옵니다. (3가지 메서드) |
+| [ToEditable&lt;T&gt;](../../aspose.gis.geometries/geometry/toeditable/)() | 이 기하의 편집 가능한 복사본을 가져옵니다. |
+| [ToLinearGeometry](../../aspose.gis.geometries/surface/tolineargeometry/)() | 기본 `tolerance`를 사용하여 이 기하의 근사 또는 동등한 비곡선 버전을 가져옵니다. (2개 메서드) |
+| [ToLinearGeometry](../../aspose.gis.geometries/surface/tolineargeometry/)(double) | 지정된 `tolerance`를 사용하여 이 기하의 근사 또는 동등한 비곡선 버전을 가져옵니다. (2개 메서드) |
+| override [ToString](../../aspose.gis.geometries/geometry/tostring/)() | 현재 객체를 나타내는 문자열을 반환합니다. |
+| [ToSvg](../../aspose.gis.geometries/geometry/tosvg/)(Extent) | 이 기하를 Svg 표현으로 변환합니다. |
+| [Touches](../../aspose.gis.geometries/geometry/touches/)(IGeometry) | 이 기하와 지정된 기하가 접하는지 여부를 결정합니다. |
+| [Union](../../aspose.gis.geometries/geometry/union/)(IGeometry) | 이 기하와 지정된 기하를 합칩니다. |
+| [Within](../../aspose.gis.geometries/geometry/within/)(Extent) | 이 기하가 지정된 범위 내에 있는지 여부를 결정합니다. |
+| [Within](../../aspose.gis.geometries/geometry/within/)(IGeometry) | 이 기하가 지정된 기하 내에 있는지 여부를 결정합니다. |
+| [operator ==](../../aspose.gis.geometries/curvepolygon/op_equality/) | 연산자 ==를 구현합니다. |
+| [operator !=](../../aspose.gis.geometries/curvepolygon/op_inequality/) | 연산자 !=를 구현합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Surface](../surface/)
 * interface [ICurvePolygon](../icurvepolygon/)
-* 네임스페이스 [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

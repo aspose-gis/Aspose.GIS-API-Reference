@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.BandCount
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RasterLayer 재산. 래스터 레이어의 밴드 수를 가져옵니다.
+title: "RasterLayer.BandCount"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RasterLayer 속성. 래스터 레이어의 밴드 수를 가져옵니다."
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.raster/rasterlayer/bandcount/
@@ -14,14 +14,14 @@ url: /ko/net/aspose.gis.raster/rasterlayer/bandcount/
 public abstract int BandCount { get; }
 ```
 
-### 비고
+## 비고
 
 단일 밴드 래스터는 항상 '1' 값을 반환합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [RasterLayer](../)
-* 네임스페이스 [Aspose.Gis.Raster](../../rasterlayer/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

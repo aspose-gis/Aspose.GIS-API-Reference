@@ -1,7 +1,7 @@
 ---
-title: CircularString.Clone
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: CircularString 방법. 이 인스턴스를 복제합니다.
+title: "CircularString.Clone"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "CircularString 메서드. 이 인스턴스를 복제합니다"
 type: docs
 weight: 130
 url: /ko/net/aspose.gis.geometries/circularstring/clone/
@@ -16,13 +16,13 @@ public override Geometry Clone()
 
 ### 반환 값
 
-이 인스턴스의 클론
+이 인스턴스의 복제본
 
-### 또한보십시오
+### 또 보기
 
 * class [Geometry](../../geometry/)
 * class [CircularString](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../circularstring/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

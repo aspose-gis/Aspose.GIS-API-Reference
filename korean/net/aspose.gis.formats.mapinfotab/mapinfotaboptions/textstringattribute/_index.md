@@ -1,27 +1,27 @@
 ---
-title: MapInfoTabOptions.TextStringAttribute
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MapInfoTabOptions 재산. 텍스트 그래픽 객체의 텍스트를 나타내는 속성의 이름을 지정합니다.
+title: "MapInfoTabOptions.TextStringAttribute"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MapInfoTabOptions 속성. Text 그래픽 객체의 텍스트를 나타내는 속성의 이름을 지정합니다."
 type: docs
-weight: 30
+weight: 40
 url: /ko/net/aspose.gis.formats.mapinfotab/mapinfotaboptions/textstringattribute/
 ---
 ## MapInfoTabOptions.TextStringAttribute property
 
-'텍스트' 그래픽 객체의 텍스트를 나타내는 속성의 이름을 지정합니다.
+'Text' 그래픽 객체의 텍스트를 나타내는 속성 이름을 지정합니다.
 
 ```csharp
 public string TextStringAttribute { get; set; }
 ```
 
-### 비고
+## 비고
 
-MapInfo 탭 형식은 '텍스트' 유형의 그래픽 개체를 지정합니다. '텍스트' 그래픽 개체는 지도의 레이블을 나타냅니다. 우리는 '텍스트' 그래픽 개체를 a로 내보냅니다.[`Feature`](../../../aspose.gis/feature/) ~와 함께[`Polygon`](../../../aspose.gis.geometries/polygon/) label. 레이블의 텍스트를 다음과 같이 내보냅니다.[`FeatureAttribute`](../../../aspose.gis/featureattribute/) . 이 속성은 레이블의 텍스트를 내보내는 데 사용되는 속성의 이름을 지정합니다. 기본값은 다음과 같습니다.`"문자열"` .
+MapInfo Tab 형식은 'Text' 유형의 그래픽 객체를 지정합니다. 'Text' 그래픽 객체는 지도상의 레이블을 나타냅니다. 우리는 'Text' 그래픽 객체를 레이블을 둘러싼 [`Polygon`](../../../aspose.gis.geometries/polygon/) 기하학을 가진 [`Feature`](../../../aspose.gis/feature/)로 내보냅니다. 레이블의 텍스트는 [`FeatureAttribute`](../../../aspose.gis/featureattribute/)로 내보냅니다. 이 속성은 레이블 텍스트를 내보내는 데 사용되는 속성의 이름을 지정합니다. 기본값은 `\"textstring\"`입니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [MapInfoTabOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.MapInfoTab](../../mapinfotaboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

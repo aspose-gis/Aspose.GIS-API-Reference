@@ -1,24 +1,24 @@
 ---
-title: PointLabelPlacement.VerticalAnchorPoint
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: PointLabelPlacement 재산. 포인트 위치에 세로로 정렬할 레이블의 면을 지정합니다.
+title: "PointLabelPlacement.VerticalAnchorPoint"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "PointLabelPlacement 속성. 레이블의 어느 쪽이 포인트 위치와 수직으로 정렬될지를 지정합니다."
 type: docs
 weight: 50
 url: /ko/net/aspose.gis.rendering.labelings/pointlabelplacement/verticalanchorpoint/
 ---
 ## PointLabelPlacement.VerticalAnchorPoint property
 
-포인트 위치에 세로로 정렬할 레이블의 면을 지정합니다.
+라벨의 어느 쪽이 포인트 위치와 수직으로 정렬될지 지정합니다.
 
 ```csharp
 public VerticalAnchor VerticalAnchorPoint { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [VerticalAnchor](../../../aspose.gis.rendering.symbolizers/verticalanchor/)
 * class [PointLabelPlacement](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

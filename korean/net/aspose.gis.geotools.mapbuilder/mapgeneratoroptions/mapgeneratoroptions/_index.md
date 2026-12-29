@@ -1,23 +1,23 @@
 ---
-title: MapGeneratorOptions.MapGeneratorOptions
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MapGeneratorOptions 건설자. 기본 생성자입니다.
+title: "MapGeneratorOptions.MapGeneratorOptions"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MapGeneratorOptions 생성자. 기본 옵션을 사용하여 인스턴스를 생성합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions constructor
 
-기본 생성자입니다.
+기본 옵션을 사용하여 인스턴스 생성.
 
 ```csharp
 public MapGeneratorOptions()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [MapGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

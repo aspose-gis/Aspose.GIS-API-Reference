@@ -1,48 +1,50 @@
 ---
-title: IGeometry.Disjoint
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IGeometry 방법. 이 도형이 지정된 도형과 분리되어 있는지 확인합니다.
+title: "IGeometry.Disjoint"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IGeometry 메서드. 이 기하학이 지정된 기하학과 분리되어 있는지 여부를 판단합니다"
 type: docs
 weight: 180
 url: /ko/net/aspose.gis.geometries/igeometry/disjoint/
 ---
 ## IGeometry.Disjoint method
 
-이 도형이 지정된 도형과 분리되어 있는지 확인합니다.
+이 지오메트리가 지정된 지오메트리와 분리되어 있는지 여부를 판단합니다.
 
 ```csharp
 public bool Disjoint(IGeometry other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | IGeometry | 기하학. |
+| 다른 | IGeometry | 지오메트리 하나. |
 
 ### 반환 값
 
-`true` 이 기하학이 다른 기하학과 "공간적으로 분리"된 경우.`false` 그렇지 않으면.
+`true` 이 기하학이 다른 기하학과 \"spatially disjoint\"인 경우. `false` 그 외의 경우.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 | ArgumentException | 지오메트리 중 하나가 유효하지 않아 작업을 완료할 수 없습니다. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) 도형의 수는 동일하지 않습니다. 다음을 사용할 수 있습니다.[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 형상을 동일한 공간 참조 시스템으로 변환하기 위해. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)의 지오메트리가 동등하지 않습니다. 지오메트리를 동일한 공간 참조 시스템으로 변환하려면 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)을 사용할 수 있습니다. |
 
-### 비고
+## 비고
 
-이 방법은 DE-9IM 교차 행렬 측면에서 기하학이 분리되어 있는지 테스트합니다. 기본적으로 두 기하학이 공통점이 없는지 테스트합니다. 이 방법은 다음과 같습니다. DE-9IM에 대한 자세한 내용은 OpenGIS 단순 기능 사양을 참조하십시오.
+이 메서드는 DE-9IM 교차 매트릭스 관점에서 기하학들이 이격되어 있는지 테스트합니다. 기본적으로 두 기하학이 공통점을 전혀 갖지 않는지를 검사합니다. 이 메서드는 다음과 동일합니다:
 
 ```csharp
 this.Relate(other, "FF*FF****");
 ```
 
-### 또한보십시오
+DE-9IM에 대한 자세한 내용은 OpenGIS Simple Features Specification을 참조하십시오.
+
+### 또 보기
 
 * method [Intersects](../intersects/)
 * interface [IGeometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../igeometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

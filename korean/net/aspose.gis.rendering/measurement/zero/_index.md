@@ -1,23 +1,23 @@
 ---
-title: Measurement.Zero
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Measurement 재산. 길이가 0인 측정값입니다.
+title: "Measurement.Zero"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Measurement 속성. 길이가 0인 측정값"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.rendering/measurement/zero/
 ---
 ## Measurement.Zero property
 
-길이가 0인 측정값입니다.
+길이가 0인 측정값.
 
 ```csharp
 public static Measurement Zero { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../measurement/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

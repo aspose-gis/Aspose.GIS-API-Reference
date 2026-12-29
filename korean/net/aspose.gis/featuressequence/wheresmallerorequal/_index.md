@@ -1,39 +1,39 @@
 ---
-title: FeaturesSequence.WhereSmallerOrEqual
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeaturesSequence 방법. 속성 값이 제공된 값보다 작거나 같은 기능을 선택합니다.
+title: "FeaturesSequence.WhereSmallerOrEqual"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeaturesSequence 메서드. 속성 값이 제공된 값보다 작거나 같은 피처를 선택합니다."
 type: docs
-weight: 160
+weight: 170
 url: /ko/net/aspose.gis/featuressequence/wheresmallerorequal/
 ---
 ## FeaturesSequence.WhereSmallerOrEqual&lt;T&gt; method
 
-속성 값이 제공된 값보다 작거나 같은 기능을 선택합니다.
+제공된 값보다 작거나 같은 속성 값을 가진 피처를 선택합니다.
 
 ```csharp
 public virtual FeaturesSequence WhereSmallerOrEqual<T>(string attributeName, T value)
 ```
 
-| 모수 | 설명 |
+| 매개변수 | 설명 |
 | --- | --- |
-| T | 비교할 값의 유형입니다. |
-| attributeName | 필터링할 속성입니다. |
-| value | 비교할 값입니다. |
+| T | 비교할 값의 유형. |
+| attributeName | 필터링할 속성. |
+| 값 | 비교할 값. |
 
 ### 반환 값
 
-속성 값이 제공된 값보다 작거나 같은 기능입니다.
+속성 값이 제공된 값보다 작거나 같은 피처들.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 이 기능 시퀀스에는 해당 이름을 가진 속성이 없습니다. |
+| ArgumentException | 이 피처 시퀀스에 해당 이름의 속성이 존재하지 않습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeaturesSequence](../)
-* 네임스페이스 [Aspose.Gis](../../featuressequence/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ConversionOptions.DestinationSpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ConversionOptions 재산. 대상 레이어에 할당할 공간 참조 시스템.
+title: "ConversionOptions.DestinationSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ConversionOptions 속성. 대상 레이어에 할당할 공간 참조 시스템"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
@@ -14,11 +14,11 @@ url: /ko/net/aspose.gis/conversionoptions/destinationspatialreferencesystem/
 public SpatialReferenceSystem DestinationSpatialReferenceSystem { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [ConversionOptions](../)
-* 네임스페이스 [Aspose.Gis](../../conversionoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

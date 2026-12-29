@@ -1,44 +1,44 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Dataset 방법. 읽기를 위해 지정된 인덱스에서 레이어를 엽니다.
+title: "Dataset.OpenLayerAt"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Dataset 메서드. 지정된 인덱스의 레이어를 읽기 위해 엽니다"
 type: docs
-weight: 120
+weight: 140
 url: /ko/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-읽기를 위해 지정된 인덱스에서 레이어를 엽니다.
+지정된 인덱스의 레이어를 읽기 모드로 엽니다.
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| index | Int32 | 열려는 레이어의 인덱스입니다. |
-| options | DriverOptions | 옵션을 엽니다. |
+| 인덱스 | Int32 | 열 레이어의 인덱스. |
+| 옵션 | DriverOptions | 열기 옵션. |
 
 ### 반환 값
 
-레이어가 읽기용으로 열렸습니다.
+읽기 위해 열려 있는 레이어.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | 옵션 개체에 이 데이터 세트에 대한 잘못된 유형이 있습니다. |
-| ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다. |
-| ArgumentException | 옵션 개체에 이 데이터 세트에 대한 잘못된 유형이 있습니다. |
+| ArgumentException | Options 객체가 이 데이터셋에 대해 잘못된 유형을 가지고 있습니다. |
+| ArgumentOutOfRangeException | 인덱스가 범위를 벗어났습니다 |
+| ArgumentException | Options 객체가 이 데이터셋에 대해 잘못된 유형을 가지고 있습니다. |
 | [GisException](../../gisexception/) | 레이어에서 피처를 읽는 중 오류가 발생했습니다. |
 | IOException | I/O 오류가 발생했습니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* 네임스페이스 [Aspose.Gis](../../dataset/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

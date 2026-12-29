@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Name
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeographicSpatialReferenceSystemParameters 재산. 지리적 SRS의 이름입니다. 기본값은 이름 없음입니다.
+title: "GeographicSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeographicSpatialReferenceSystemParameters 속성. 지리적 SRS의 이름. 기본값은 Unnamed"
 type: docs
 weight: 70
 url: /ko/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/
 ---
 ## GeographicSpatialReferenceSystemParameters.Name property
 
-지리적 SRS의 이름입니다. 기본값은 "이름 없음"입니다.
+지리적 SRS의 이름입니다. 기본값은 "Unnamed"입니다.
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

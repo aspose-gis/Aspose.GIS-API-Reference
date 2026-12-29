@@ -1,7 +1,7 @@
 ---
-title: RuleBasedLabeling.GetEnumerator
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: RuleBasedLabeling 방법. 규칙을 반복하는 열거자를 반환합니다.
+title: "RuleBasedLabeling.GetEnumerator"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "RuleBasedLabeling 메서드. 규칙을 순회하는 열거자를 반환합니다."
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.rendering.labelings/rulebasedlabeling/getenumerator/
@@ -16,13 +16,13 @@ public IEnumerator<LabelingRule> GetEnumerator()
 
 ### 반환 값
 
-규칙을 반복하는 데 사용할 수 있는 열거자입니다.
+규칙을 순회하는 데 사용할 수 있는 열거자.
 
-### 또한보십시오
+### 또 보기
 
 * class [LabelingRule](../../labelingrule/)
 * class [RuleBasedLabeling](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../rulebasedlabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

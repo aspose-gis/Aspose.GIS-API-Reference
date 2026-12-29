@@ -1,7 +1,7 @@
 ---
-title: ICurvePolygon.ExteriorRing
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ICurvePolygon 재산. 외부 링을 가져옵니다.
+title: "ICurvePolygon.ExteriorRing"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ICurvePolygon 속성. 외부 링을 가져옵니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.geometries/icurvepolygon/exteriorring/
@@ -14,15 +14,19 @@ url: /ko/net/aspose.gis.geometries/icurvepolygon/exteriorring/
 public ICurve ExteriorRing { get; }
 ```
 
-### 자산 가치
+### 반환 값
 
 외부 링.
 
-### 또한보십시오
+### Property Value
+
+외부 링.
+
+### 또 보기
 
 * interface [ICurve](../../icurve/)
 * interface [ICurvePolygon](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../icurvepolygon/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

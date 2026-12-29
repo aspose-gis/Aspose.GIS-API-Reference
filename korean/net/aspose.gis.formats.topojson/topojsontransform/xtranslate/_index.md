@@ -1,23 +1,23 @@
 ---
-title: TopoJsonTransform.XTranslate
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: TopoJsonTransform 재산. X 좌표에 적용하기 위해 변환합니다.
+title: "TopoJsonTransform.XTranslate"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "TopoJsonTransform 속성. X 좌표에 적용할 이동"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.topojson/topojsontransform/xtranslate/
 ---
 ## TopoJsonTransform.XTranslate property
 
-X 좌표에 적용하기 위해 변환합니다.
+X 좌표에 적용할 변환.
 
 ```csharp
 public double XTranslate { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [TopoJsonTransform](../)
-* 네임스페이스 [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

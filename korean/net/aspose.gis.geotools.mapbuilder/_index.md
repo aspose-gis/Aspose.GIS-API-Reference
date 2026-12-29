@@ -1,18 +1,18 @@
 ---
-title: Aspose.Gis.GeoTools.MapBuilder
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Geo도구 네임스페이스에는 지리적 도구를 나타내는 클래스가 포함되어 있습니다.
+title: "Aspose.Gis.GeoTools.MapBuilder"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.GeoTools 네임스페이스는 지오 도구를 나타내는 클래스를 포함합니다."
 type: docs
-weight: 240
+weight: 520
 url: /ko/net/aspose.gis.geotools.mapbuilder/
 ---
-`Aspose.Gis.Geo도구` 네임스페이스에는 지리적 도구를 나타내는 클래스가 포함되어 있습니다.
+`Aspose.Gis.GeoTools` 네임스페이스는 지오 도구를 나타내는 클래스를 포함합니다.
 
 ## 클래스
 
-| 수업 | 설명 |
+| 클래스 | 설명 |
 | --- | --- |
-| [MapGeneratorOptions](./mapgeneratoroptions/) | 표면 또는 영역의 형상 생성 옵션. |
-| [MapLayersGenerator](./maplayersgenerator/) | 맵 레이어 generator |
+| [MapGeneratorOptions](./mapgeneratoroptions/) | 표면 또는 영역에서 기하학을 생성하기 위한 옵션입니다. |
+| [MapLayersGenerator](./maplayersgenerator/) | 지도 레이어 생성기 |
 
 

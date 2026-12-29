@@ -1,24 +1,24 @@
 ---
-title: GeoJsonOptions.AutoId
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeoJsonOptions 재산. 자동 생성 ids
+title: "GeoJsonOptions.AutoId"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeoJsonOptions 속성. ID를 자동 생성합니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.formats.geojson/geojsonoptions/autoid/
 ---
 ## GeoJsonOptions.AutoId property
 
-자동 생성 ids
+ID를 자동 생성합니다
 
 ```csharp
 public AutoIds AutoId { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * enum [AutoIds](../../../aspose.gis/autoids/)
 * class [GeoJsonOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

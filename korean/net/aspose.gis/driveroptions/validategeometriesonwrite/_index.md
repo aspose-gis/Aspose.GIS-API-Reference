@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.ValidateGeometriesOnWrite
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: DriverOptions 재산. 도형이 레이어에 추가될 때 유효성을 검사해야 하는지 결정합니다. 다음으로 설정한 경우true IsValid 레이어에 추가될 때 각 도형에 대해 호출되고 유효성 검사가 실패하면IsValid 이다false GisException 던졌습니다.
+title: "DriverOptions.ValidateGeometriesOnWrite"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "DriverOptions 속성. 기하가 레이어에 추가될 때 검증해야 하는지 여부를 결정합니다. true로 설정하면 기하가 레이어에 추가될 때마다 IsValid가 호출되고, 검증에 실패하면 IsValid가 false가 되며 GisException이 발생합니다."
 type: docs
 weight: 90
 url: /ko/net/aspose.gis/driveroptions/validategeometriesonwrite/
 ---
 ## DriverOptions.ValidateGeometriesOnWrite property
 
-도형이 레이어에 추가될 때 유효성을 검사해야 하는지 결정합니다. 다음으로 설정한 경우`true` ,[`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) 레이어에 추가될 때 각 도형에 대해 호출되고 유효성 검사가 실패하면([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/) ~이다`false` ),[`GisException`](../../gisexception/) 던졌습니다.
+기하가 레이어에 추가될 때 검증해야 하는지 여부를 결정합니다. `true`로 설정하면, 각 기하가 레이어에 추가될 때 [`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/)이 호출되고, 검증에 실패하면 ([`IsValid`](../../../aspose.gis.geometries/geometry/isvalid/)이 `false`인 경우) [`GisException`](../../gisexception/)이 발생합니다.
 
 ```csharp
 public bool ValidateGeometriesOnWrite { get; set; }
 ```
 
-### 비고
+## 비고
 
-이것은 생성 옵션입니다. 열기에는 영향을 주지 않습니다.
+이는 생성 옵션이며 - 열기에 영향을 주지 않습니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [DriverOptions](../)
-* 네임스페이스 [Aspose.Gis](../../driveroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

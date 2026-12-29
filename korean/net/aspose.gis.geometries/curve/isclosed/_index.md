@@ -1,23 +1,23 @@
 ---
-title: Curve.IsClosed
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Curve 재산. 곡선이 닫혔는지 여부를 나타내는 값을 가져옵니다. 시작점이 끝점과 같으면 곡선이 닫힙니다.
+title: "Curve.IsClosed"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Curve 속성. 곡선이 닫혀 있는지 여부를 나타내는 값을 가져옵니다. 곡선은 시작점이 끝점과 동일하면 닫혀 있습니다."
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.geometries/curve/isclosed/
 ---
 ## Curve.IsClosed property
 
-곡선이 닫혔는지 여부를 나타내는 값을 가져옵니다. 시작점이 끝점과 같으면 곡선이 닫힙니다.
+곡선이 닫혔는지 여부를 나타내는 값을 가져옵니다. 곡선은 시작점이 끝점과 같으면 닫힌 것입니다.
 
 ```csharp
 public bool IsClosed { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Curve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../curve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curve/)
+* assembly [Aspose.GIS](../../../)
 
 

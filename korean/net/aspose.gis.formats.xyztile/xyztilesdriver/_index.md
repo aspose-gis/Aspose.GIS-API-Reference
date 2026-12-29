@@ -1,9 +1,9 @@
 ---
-title: Class XyzTilesDriver
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Aspose.Gis.Formats.XyzTile.XyzTilesDriver 수업. XYZ 타일 웹 맵용 드라이버입니다.
+title: "XyzTilesDriver 클래스"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Aspose.Gis.Formats.XyzTile.XyzTilesDriver 클래스. XYZ 타일 웹 맵용 드라이버"
 type: docs
-weight: 750
+weight: 2420
 url: /ko/net/aspose.gis.formats.xyztile/xyztilesdriver/
 ---
 ## XyzTilesDriver class
@@ -18,18 +18,18 @@ public class XyzTilesDriver : Driver
 
 | 이름 | 설명 |
 | --- | --- |
-| [XyzTilesDriver](xyztilesdriver/)() | 기본 생성자입니다. |
+| [XyzTilesDriver](xyztilesdriver/)() | 기본 생성자. |
 
-## 행동 양식
+## 메서드
 
 | 이름 | 설명 |
 | --- | --- |
 | [OpenLayer](../../aspose.gis.formats.xyztile/xyztilesdriver/openlayer/)(XyzConnection) | 타일 세트를 엽니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [Driver](../../aspose.gis/driver/)
-* 네임스페이스 [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* 집회 [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

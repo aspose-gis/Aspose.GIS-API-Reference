@@ -1,7 +1,7 @@
 ---
-title: FeatureAttributeCollection.Add
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: FeatureAttributeCollection 방법. 컬렉션에 속성을 추가합니다.
+title: "FeatureAttributeCollection.Add"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "FeatureAttributeCollection 메서드. 컬렉션에 속성을 추가합니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis/featureattributecollection/add/
@@ -14,23 +14,23 @@ url: /ko/net/aspose.gis/featureattributecollection/add/
 public void Add(FeatureAttribute attribute)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| attribute | FeatureAttribute | 추가할 속성입니다. |
+| 속성 | FeatureAttribute | 추가할 속성입니다. |
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 속성은`null`. |
+| ArgumentNullException | 속성이 `null`입니다. |
 | InvalidOperationException | 컬렉션이 잠겨 있습니다. |
-| ArgumentException | 같은 이름의 속성이 컬렉션에 이미 있습니다. |
+| ArgumentException | 같은 이름을 가진 속성이 이미 컬렉션에 존재합니다. |
 
-### 또한보십시오
+### 또 보기
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [FeatureAttributeCollection](../)
-* 네임스페이스 [Aspose.Gis](../../featureattributecollection/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattributecollection/)
+* assembly [Aspose.GIS](../../../)
 
 

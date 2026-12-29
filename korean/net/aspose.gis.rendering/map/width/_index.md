@@ -1,14 +1,14 @@
 ---
-title: Map.Width
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Map 재산. 지도의 시각적 너비입니다.
+title: "Map.Width"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Map 속성. 맵의 시각적 너비."
 type: docs
 weight: 100
 url: /ko/net/aspose.gis.rendering/map/width/
 ---
 ## Map.Width property
 
-지도의 시각적 너비입니다.
+지도의 시각적 너비.
 
 ```csharp
 public Measurement Width { get; set; }
@@ -16,16 +16,16 @@ public Measurement Width { get; set; }
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) 값의MapUnits 또는MetersOnEarth . |
-| ArgumentOutOfRangeException | 값은 음수 또는 0입니다. |
+| ArgumentException | 값의 [`Unit`](../../measurement/unit/)은 MapUnits 또는 MetersOnEarth입니다. |
+| ArgumentOutOfRangeException | 값이 음수이거나 0입니다. |
 
-### 또한보십시오
+### 또 보기
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* 네임스페이스 [Aspose.Gis.Rendering](../../map/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

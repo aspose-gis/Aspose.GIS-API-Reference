@@ -1,47 +1,49 @@
 ---
-title: IGeometry.SpatiallyEquals
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: IGeometry 방법. 이 기하학이 지정된 기하학과 공간적으로 동일한지 결정합니다.
+title: "IGeometry.SpatiallyEquals"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "IGeometry 메서드. 이 기하학이 지정된 기하학과 공간적으로 같은지 판단합니다"
 type: docs
 weight: 320
 url: /ko/net/aspose.gis.geometries/igeometry/spatiallyequals/
 ---
 ## IGeometry.SpatiallyEquals method
 
-이 기하학이 지정된 기하학과 공간적으로 동일한지 결정합니다.
+이 기하가 지정된 기하와 공간적으로 같은지 여부를 결정합니다.
 
 ```csharp
 public bool SpatiallyEquals(IGeometry other)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| other | IGeometry | 기하학. |
+| 다른 | IGeometry | 지오메트리 하나. |
 
 ### 반환 값
 
-`true` 이 기하학이 지정된 기하학과 "공간적으로 동일한" 경우.`false` 그렇지 않으면.
+`true` 이 지오메트리가 지정된 지오메트리와 "공간적으로 동일"하면. `false` 그렇지 않으면.
 
 ### 예외
 
-| 예외 | 상태 |
+| 예외 | 조건 |
 | --- | --- |
-| ArgumentNullException | 인수는`null`. |
+| ArgumentNullException | 인수가 `null`입니다. |
 | ArgumentException | 지오메트리 중 하나가 유효하지 않아 작업을 완료할 수 없습니다. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) 도형의 수는 동일하지 않습니다. 다음을 사용할 수 있습니다.[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) 형상을 동일한 공간 참조 시스템으로 변환하기 위해. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/)의 지오메트리가 동등하지 않습니다. 지오메트리를 동일한 공간 참조 시스템으로 변환하려면 [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/)을 사용할 수 있습니다. |
 
-### 비고
+## 비고
 
-이 방법은 DE-9IM 교차 행렬과 관련하여 동등성을 테스트합니다. 구성 요소의 order (예: 다각형의 내부 링 순서), Z 및 M 값에 의존하지 않습니다. 기본적으로 2차원 공간에 투영할 때 두 기하학이 동일한 "공간"을 차지하는지 테스트 합니다. 이 방법은 다음과 같습니다. DE-9IM에 대한 자세한 내용은 OpenGIS 단순 기능 사양을 참조하십시오.
+이 메서드는 DE-9IM 교차 행렬 측면에서 동등성을 테스트합니다. 구성 요소의 순서(예: 폴리곤의 내부 링 순서), Z 및 M 값에 의존하지 않습니다. 기본적으로 두 지오메트리가 2차원 공간에 투영될 때 동일한 "공간"을 차지하는지를 테스트합니다. 이 메서드는 다음과 동등합니다:
 
 ```csharp
 this.Relate(other, "T*F**FFF*");
 ```
 
-### 또한보십시오
+DE-9IM에 대한 자세한 내용은 OpenGIS Simple Features Specification을 참조하십시오.
+
+### 또 보기
 
 * interface [IGeometry](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../igeometry/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

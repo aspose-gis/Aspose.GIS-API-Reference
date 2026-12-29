@@ -1,23 +1,23 @@
 ---
-title: LineGeneratorOptions.Seed
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: LineGeneratorOptions 재산. 의사 난수 시퀀스의 시드 값을 계산하는 데 사용되는 숫자입니다.
+title: "LineGeneratorOptions.Seed"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "LineGeneratorOptions 속성. 시퀀스의 의사 난수값에 대한 시드 값을 계산하는 데 사용되는 숫자"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.geotools/linegeneratoroptions/seed/
 ---
 ## LineGeneratorOptions.Seed property
 
-의사 난수 시퀀스의 시드 값을 계산하는 데 사용되는 숫자입니다.
+의사 난수 시퀀스의 시드 값을 계산하는 데 사용되는 숫자.
 
 ```csharp
 public int Seed { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [LineGeneratorOptions](../)
-* 네임스페이스 [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

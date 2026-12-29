@@ -1,27 +1,27 @@
 ---
-title: MultiCurve.IsClosed
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: MultiCurve 재산. 이 커브가 닫혀 있는지 여부를 결정합니다.
+title: "MultiCurve.IsClosed"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "MultiCurve 속성. 이 곡선이 닫혀 있는지 여부를 결정합니다."
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.geometries/multicurve/isclosed/
 ---
 ## MultiCurve.IsClosed property
 
-이 커브가 닫혀 있는지 여부를 결정합니다.
+이 곡선이 닫혀 있는지 확인합니다.
 
 ```csharp
 public virtual bool IsClosed { get; }
 ```
 
-### 자산 가치
+### Property Value
 
-`true` 이 인스턴스가 닫히면; 그렇지 않으면,`false` .
+이 인스턴스가 닫혀 있으면 `true`; 그렇지 않으면 `false`.
 
-### 또한보십시오
+### 또 보기
 
 * class [MultiCurve](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../multicurve/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multicurve/)
+* assembly [Aspose.GIS](../../../)
 
 

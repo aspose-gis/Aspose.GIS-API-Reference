@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.AngularUnit
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: ProjectedSpatialReferenceSystem 재산. 단위 이 SRS의 각도 값과 다음의 각도 매개변수에 사용됩니다.Projection . 각도 단위 일치Base .
+title: "ProjectedSpatialReferenceSystem.AngularUnit"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "ProjectedSpatialReferenceSystem 속성. 이 SRS의 각도 값 및 Projection의 각도 매개변수에 사용되는 단위. Base의 각도 단위와 일치합니다"
 type: docs
 weight: 10
 url: /ko/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/angularunit/
 ---
 ## ProjectedSpatialReferenceSystem.AngularUnit property
 
-단위, 이 SRS의 각도 값과 다음의 각도 매개변수에 사용됩니다.[`Projection`](../projection/) . 각도 단위 일치[`Base`](../base/) .
+이 SRS의 각도 값 및 [`Projection`](../projection/)의 각도 매개변수에 사용되는 단위. [`Base`](../base/)의 각도 단위와 일치합니다.
 
 ```csharp
 public abstract Unit AngularUnit { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

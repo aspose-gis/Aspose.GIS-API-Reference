@@ -1,24 +1,24 @@
 ---
-title: GpxOptions.MAttribute
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GpxOptions 재산. 웨이포인트 루트 포인트 및 트랙 포인트의 M 좌표로 내보낼 GPX 속성을 결정합니다. 동작은 다음과 동일합니다.ZAttribute  기본값은null .
+title: "GpxOptions.MAttribute"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GpxOptions 속성. 웨이포인트, 라우트 포인트 및 트랙 포인트의 M 좌표로 내보낼 GPX 속성을 결정합니다. 동작은 ZAttribute와 동일하며 기본값은 null입니다."
 type: docs
 weight: 20
 url: /ko/net/aspose.gis.formats.gpx/gpxoptions/mattribute/
 ---
 ## GpxOptions.MAttribute property
 
-웨이포인트, 루트 포인트 및 트랙 포인트의 'M' 좌표로 내보낼 GPX 속성을 결정합니다. 동작은 다음과 동일합니다.[`ZAttribute`](../zattribute/) , 기본값은`null` .
+웨이포인트, 라우트 포인트 및 트랙 포인트의 'M' 좌표로 내보낼 GPX 속성을 결정합니다. 동작은 [`ZAttribute`](../zattribute/)와 동일하며, 기본값은 `null`입니다.
 
 ```csharp
 public string MAttribute { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * property [ZAttribute](../zattribute/)
 * class [GpxOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

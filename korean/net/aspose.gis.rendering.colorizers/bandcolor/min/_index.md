@@ -1,23 +1,23 @@
 ---
-title: BandColor.Min
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: BandColor 재산. 최소값을 지정합니다.
+title: "BandColor.Min"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "BandColor 속성. 최소값을 지정합니다"
 type: docs
 weight: 40
 url: /ko/net/aspose.gis.rendering.colorizers/bandcolor/min/
 ---
 ## BandColor.Min property
 
-최소값을 지정합니다.
+최소 값을 지정합니다.
 
 ```csharp
 public double Min { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [BandColor](../)
-* 네임스페이스 [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../bandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

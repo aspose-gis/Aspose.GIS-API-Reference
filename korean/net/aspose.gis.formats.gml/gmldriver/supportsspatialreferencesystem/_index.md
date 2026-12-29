@@ -1,7 +1,7 @@
 ---
-title: GmlDriver.SupportsSpatialReferenceSystem
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GmlDriver 방법. 지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 결정합니다.
+title: "GmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GmlDriver 메서드. 지정된 공간 참조 시스템이 드라이버에 의해 지원되는지 여부를 결정합니다"
 type: docs
 weight: 60
 url: /ko/net/aspose.gis.formats.gml/gmldriver/supportsspatialreferencesystem/
@@ -14,19 +14,19 @@ url: /ko/net/aspose.gis.formats.gml/gmldriver/supportsspatialreferencesystem/
 public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spatialReferenceSystem)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
 | spatialReferenceSystem | SpatialReferenceSystem | 공간 참조 시스템. |
 
 ### 반환 값
 
-지정된 공간 참조 시스템이 드라이버에서 지원되는지 여부를 나타내는 부울 값입니다.
+불리언 값으로, 지정된 공간 참조 시스템이 드라이버에 의해 지원되는지 여부를 나타냅니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GmlDriver](../)
-* 네임스페이스 [Aspose.Gis.Formats.Gml](../../gmldriver/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

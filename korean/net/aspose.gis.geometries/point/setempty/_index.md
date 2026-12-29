@@ -1,23 +1,23 @@
 ---
-title: Point.SetEmpty
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: Point 방법. 이렇게 만듭니다Geometry 비어 있습니다.
+title: "Point.SetEmpty"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "Point 메서드. 이 기하학을 비웁니다"
 type: docs
 weight: 140
 url: /ko/net/aspose.gis.geometries/point/setempty/
 ---
 ## Point.SetEmpty method
 
-이렇게 만듭니다[`Geometry`](../../geometry/) 비어 있습니다.
+이 [`Geometry`](../../geometry/)를 비웁니다.
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [Point](../)
-* 네임스페이스 [Aspose.Gis.Geometries](../../point/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

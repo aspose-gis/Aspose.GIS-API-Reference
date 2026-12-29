@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.DimensionsCount
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: SpatialReferenceSystem 재산. 이 SRS의 차원 수를 반환합니다.
+title: "SpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "SpatialReferenceSystem 속성. 이 SRS의 차원 수를 반환합니다"
 type: docs
 weight: 90
 url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/dimensionscount/
@@ -14,10 +14,10 @@ url: /ko/net/aspose.gis.spatialreferencing/spatialreferencesystem/dimensionscoun
 public abstract int DimensionsCount { get; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [SpatialReferenceSystem](../)
-* 네임스페이스 [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

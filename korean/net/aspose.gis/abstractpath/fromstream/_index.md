@@ -1,35 +1,35 @@
 ---
-title: AbstractPath.FromStream
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: AbstractPath 방법. 생성AbstractPath 에서Stream .
+title: "AbstractPath.FromStream"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "AbstractPath 메서드. 스트림에서 AbstractPath를 생성합니다"
 type: docs
 weight: 20
 url: /ko/net/aspose.gis/abstractpath/fromstream/
 ---
 ## AbstractPath.FromStream method
 
-생성[`AbstractPath`](../) 에서Stream .
+스트림에서 [`AbstractPath`](../)를 생성합니다.
 
 ```csharp
 public static AbstractPath FromStream(Stream stream)
 ```
 
-| 모수 | 유형 | 설명 |
+| 매개변수 | 유형 | 설명 |
 | --- | --- | --- |
-| stream | Stream | 생성할 스트림[`AbstractPath`](../) 에서.`Aspose.GIS` 스트림을 처리하지 않습니다. |
+| stream | Stream | `[`AbstractPath`](../)를 생성하기 위한 스트림입니다. `Aspose.GIS`는 스트림을 해제하지 않습니다. |
 
 ### 반환 값
 
-의 인스턴스[`AbstractPath`](../) 지정된Stream 내용으로.
+지정된 스트림을 내용으로 갖는 [`AbstractPath`](../) 인스턴스입니다.
 
-### 비고
+## 비고
 
-이 방법은 단일 파일 형식(예: GeoJSON 또는 KML)의 데이터 스트림을[`AbstractPath`](../) .
+이 메서드는 단일 파일 형식(예: GeoJSON 또는 KML)의 데이터 스트림을 [`AbstractPath`](../)를 기대하는 메서드에 전달할 때 유용합니다.
 
-### 또한보십시오
+### 또 보기
 
 * class [AbstractPath](../)
-* 네임스페이스 [Aspose.Gis](../../abstractpath/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

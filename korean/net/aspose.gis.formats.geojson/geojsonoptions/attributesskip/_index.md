@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.AttributesSkip
-second_title: .NET API 참조를 위한 Aspose.GIS
-description: GeoJsonOptions 재산. 속성 변환 제어 예  모든 속성 건너뛰기
+title: "GeoJsonOptions.AttributesSkip"
+second_title: "Aspose.GIS for .NET API 레퍼런스"
+description: "GeoJsonOptions 속성. 속성 변환을 제어합니다 예, 모든 속성을 건너뜁니다"
 type: docs
 weight: 30
 url: /ko/net/aspose.gis.formats.geojson/geojsonoptions/attributesskip/
 ---
 ## GeoJsonOptions.AttributesSkip property
 
-속성 변환 제어: 예 - 모든 속성 건너뛰기
+속성 변환을 제어합니다: yes - 모든 속성을 건너뜁니다
 
 ```csharp
 public bool AttributesSkip { get; set; }
 ```
 
-### 또한보십시오
+### 또 보기
 
 * class [GeoJsonOptions](../)
-* 네임스페이스 [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* 집회 [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 
