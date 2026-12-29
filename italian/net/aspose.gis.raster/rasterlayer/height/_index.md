@@ -1,23 +1,23 @@
 ---
-title: RasterLayer.Height
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer proprietà. Ottiene laltezza del raster in pixel. Inoltre è noto come conteggio delle righe.
+title: "RasterLayer.Height"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterLayer. Ottiene l'altezza del raster in pixel. È anche conosciuta come conteggio delle righe"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.raster/rasterlayer/height/
 ---
 ## RasterLayer.Height property
 
-Ottiene l'altezza del raster in pixel. Inoltre è noto come conteggio delle righe.
+Restituisce l'altezza del raster in pixel. È anche conosciuta come conteggio delle righe.
 
 ```csharp
 public abstract int Height { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

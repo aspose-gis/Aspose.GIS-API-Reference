@@ -1,7 +1,7 @@
 ---
-title: CircularString.op_Inequality
-second_title: Riferimento API Aspose.GIS per .NET
-description: CircularString metodo. Implementa loperatore .
+title: "CircularString.op_Inequality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo CircularString. Implementa l'operatore"
 type: docs
 weight: 210
 url: /it/net/aspose.gis.geometries/circularstring/op_inequality/
@@ -23,10 +23,10 @@ public static bool operator !=(CircularString a, CircularString b)
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

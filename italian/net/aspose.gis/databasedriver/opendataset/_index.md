@@ -1,14 +1,14 @@
 ---
-title: DatabaseDriver.OpenDataset
-second_title: Riferimento API Aspose.GIS per .NET
-description: DatabaseDriver metodo. Apre il set di dati.
+title: "DatabaseDriver.OpenDataset"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo DatabaseDriver. Apre il dataset."
 type: docs
 weight: 10
 url: /it/net/aspose.gis/databasedriver/opendataset/
 ---
 ## DatabaseDriver.OpenDataset method
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public abstract Dataset OpenDataset(IDbConnection connection)
@@ -16,25 +16,25 @@ public abstract Dataset OpenDataset(IDbConnection connection)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| connection | IDbConnection | Connessione aperta al database. |
+| connessione | IDbConnection | Connessione aperta al database. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../../dataset/).
+Un'istanza di [`Dataset`](../../dataset/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | La connessione è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura del set di dati. |
+| ArgumentNullException | La connessione è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura del dataset. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../../dataset/)
 * class [DatabaseDriver](../)
-* spazio dei nomi [Aspose.Gis](../../databasedriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../databasedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

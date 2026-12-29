@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapResampling
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.RasterMapResampling classe. Questa classe descrive come ricampionare un livello raster durante il rendering di una mappa.
+title: "Classe RasterMapResampling"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.RasterMapResampling. Questa classe descrive come ricampionare un livello raster durante il rendering di una mappa."
 type: docs
-weight: 1760
+weight: 4210
 url: /it/net/aspose.gis.rendering/rastermapresampling/
 ---
 ## RasterMapResampling class
 
-Questa classe descrive come ricampionare un livello raster durante il rendering di una mappa.
+Questa classe descrive come ricampionare un layer raster durante il rendering di una mappa.
 
 ```csharp
 public class RasterMapResampling
@@ -18,18 +18,18 @@ public class RasterMapResampling
 
 | Nome | Descrizione |
 | --- | --- |
-| [RasterMapResampling](rastermapresampling/)() | Default_Costruttore |
+| [RasterMapResampling](rastermapresampling/)() | Il costruttore predefinito. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Specifica l'altezza del raster su una mappa in pixel e colonne. Se il valore è impostato su 0, l'altezza viene calcolata automaticamente. Il valore predefinito è "0". |
-| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Specifica la larghezza raster su una mappa in pixel e colonne. Se il valore è impostato su 0, la larghezza viene calcolata automaticamente. Il valore predefinito è "0". |
+| [Height](../../aspose.gis.rendering/rastermapresampling/height/) { get; set; } | Specifica l'altezza raster su una mappa in pixel e colonne. Se il valore è impostato a 0, l'altezza viene calcolata automaticamente. Il valore predefinito è "0". |
+| [Width](../../aspose.gis.rendering/rastermapresampling/width/) { get; set; } | Specifica la larghezza raster su una mappa in pixel e colonne. Se il valore è impostato a 0, la larghezza viene calcolata automaticamente. Il valore predefinito è "0". |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: BursaWolfParameters.IsNull
-second_title: Riferimento API Aspose.GIS per .NET
-description: BursaWolfParameters proprietà. Determina se questa istanza èNull .
+title: "BursaWolfParameters.IsNull"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "BursaWolfParameters proprietà. Determina se questa istanza è Null"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.spatialreferencing/bursawolfparameters/isnull/
 ---
 ## BursaWolfParameters.IsNull property
 
-Determina se questa istanza è[`Null`](../null/) .
+Determina se questa istanza è [`Null`](../null/).
 
 ```csharp
 public bool IsNull { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [BursaWolfParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../bursawolfparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

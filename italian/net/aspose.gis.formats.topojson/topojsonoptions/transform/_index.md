@@ -1,28 +1,28 @@
 ---
-title: TopoJsonOptions.Transform
-second_title: Riferimento API Aspose.GIS per .NET
-description: TopoJsonOptions proprietà. Specifica loggetto di trasformazione da utilizzare per quantizzare le coordinate e la codifica delta degli archi nelloutput TopoJSON.
+title: "TopoJsonOptions.Transform"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà TopoJsonOptions. Specifica l'oggetto di trasformazione da utilizzare per quantizzare le coordinate e codificare in delta gli archi nell'output TopoJSON"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.topojson/topojsonoptions/transform/
 ---
 ## TopoJsonOptions.Transform property
 
-Specifica l'oggetto di trasformazione da utilizzare per quantizzare le coordinate e la codifica delta degli archi nell'output TopoJSON.
+Specifica l'oggetto di trasformazione da utilizzare per quantizzare le coordinate e codificare in delta gli archi nel TopoJSON di output.
 
 ```csharp
 public TopoJsonTransform Transform { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Questa è un'opzione di scrittura - non influisce sulla lettura. Questa opzione si esclude a vicenda con[`QuantizationNumber`](../quantizationnumber/) - solo una di queste due opzioni non può essere`null` . Se non lo è`null` - le coordinate TopoJSON di output sono quantizzate e gli archi sono codificati delta con l'oggetto di trasformazione specificato . Fare riferimento alla specifica TopoJSON per ulteriori dettagli sull'oggetto di trasformazione. Il valore predefinito è`null` .
+Questa è un'opzione di scrittura - non influisce sulla lettura. Questa opzione è mutuamente esclusiva con [`QuantizationNumber`](../quantizationnumber/) - solo una delle due opzioni può essere non `null`. Se non è `null`, le coordinate dell'output TopoJSON sono quantizzate e gli archi sono codificati in delta con l'oggetto di trasformazione specificato. Consulta la specifica TopoJSON per maggiori dettagli sull'oggetto di trasformazione. Il valore predefinito è `null`.
 
-### Guarda anche
+### Vedi anche
 
 * class [TopoJsonTransform](../../topojsontransform/)
 * class [TopoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

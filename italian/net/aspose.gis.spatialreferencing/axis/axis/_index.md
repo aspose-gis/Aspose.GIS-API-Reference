@@ -1,7 +1,7 @@
 ---
-title: Axis.Axis
-second_title: Riferimento API Aspose.GIS per .NET
-description: Axis costruttore. Crea una nuova istanza.
+title: "Axis.Axis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore Axis. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/axis/axis/
@@ -16,14 +16,14 @@ public Axis(string name, AxisDirection direction)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | Nome dell'asse. |
-| direction | AxisDirection | Direzione dell'asse. |
+| nome | String | Nome dell'asse. |
+| direzione | AxisDirection | Direzione dell'asse. |
 
-### Guarda anche
+### Vedi anche
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../axis/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

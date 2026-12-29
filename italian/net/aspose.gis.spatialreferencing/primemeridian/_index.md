@@ -1,14 +1,14 @@
 ---
-title: Class PrimeMeridian
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.SpatialReferencing.PrimeMeridian classe. PrimeMeridian rappresenta un meridiano in cui la longitudine è definita come 0.
+title: "Classe PrimeMeridian"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.SpatialReferencing.PrimeMeridian. PrimeMeridian rappresenta un meridiano in cui la longitudine è definita come 0"
 type: docs
-weight: 2200
+weight: 4650
 url: /it/net/aspose.gis.spatialreferencing/primemeridian/
 ---
 ## PrimeMeridian class
 
-PrimeMeridian rappresenta un meridiano in cui la longitudine è definita come 0.
+Il PrimeMeridian rappresenta un meridiano al quale la longitudine è definita 0.
 
 ```csharp
 public class PrimeMeridian : IdentifiableObject
@@ -24,10 +24,10 @@ public class PrimeMeridian : IdentifiableObject
 
 | Nome | Descrizione |
 | --- | --- |
-| static [Greenwich](../../aspose.gis.spatialreferencing/primemeridian/greenwich/) { get; } | meridiano di Greenwich. |
-| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Se questo identificatore di oggetti è un identificatore EPSG, restituisce il suo codice. Altrimenti - ritorna -1. |
+| static [Greenwich](../../aspose.gis.spatialreferencing/primemeridian/greenwich/) { get; } | Meridiano di Greenwich. |
+| [EpsgCode](../../aspose.gis.spatialreferencing/identifiableobject/epsgcode/) { get; } | Se l'identificatore di questo oggetto è un identificatore EPSG, restituisce il suo codice. Altrimenti, restituisce -1. |
 | [Identifier](../../aspose.gis.spatialreferencing/identifiableobject/identifier/) { get; } | Identificatore di questo oggetto identificabile. |
-| [Longitude](../../aspose.gis.spatialreferencing/primemeridian/longitude/) { get; } | Distanza dal meridiano di Greenwich al primo meridiano in gradi. |
+| [Longitude](../../aspose.gis.spatialreferencing/primemeridian/longitude/) { get; } | Distanza dal meridiano di Greenwich al meridiano primario in gradi. |
 | [Name](../../aspose.gis.spatialreferencing/identifiableobject/name/) { get; } | Nome di questo oggetto. |
 
 ## Metodi
@@ -36,10 +36,10 @@ public class PrimeMeridian : IdentifiableObject
 | --- | --- |
 | override [ToString](../../aspose.gis.spatialreferencing/identifiableobject/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
 * class [IdentifiableObject](../identifiableobject/)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class SimpleLine
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.SimpleLine classe. Simbolo di linea semplice.
+title: "Classe SimpleLine"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.SimpleLine. Simbolo di linea semplice"
 type: docs
-weight: 1950
+weight: 4400
 url: /it/net/aspose.gis.rendering.symbolizers/simpleline/
 ---
 ## SimpleLine class
 
-Simbolo di linea semplice.
+Semplice simbolizzatore di linea.
 
 ```csharp
 public class SimpleLine : VectorSymbolizer
@@ -19,20 +19,20 @@ public class SimpleLine : VectorSymbolizer
 | Nome | Descrizione |
 | --- | --- |
 | [SimpleLine](simpleline/#constructor)() | Crea una nuova istanza. |
-| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Inizializza una nuova istanza di`SimpleLine` classe. |
+| [SimpleLine](simpleline/#constructor_1)(SimpleLine) | Inizializza una nuova istanza della classe `SimpleLine`. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [CapStyle](../../aspose.gis.rendering.symbolizers/simpleline/capstyle/) { get; set; } | Specifica la modalità di rendering delle linee alle estremità. |
-| [Color](../../aspose.gis.rendering.symbolizers/simpleline/color/) { get; set; } | Specifica il colore e la trasparenza dati alla linea. |
-| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Specifica la distanza dall'inizio di una linea all'inizio di un motivo tratteggiato. |
-| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Specifica un array di distanze che specifica la lunghezza di trattini e spazi alternati in linee tratteggiate. |
-| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Un callback utilizzato per configurare questo simbolizzatore prima di eseguire il rendering di una funzione. |
-| [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Determina la modalità di rendering delle linee all'intersezione dei segmenti di linea. |
-| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Specifica l'offset dalla linea originale. Per una distanza positiva, l'offset sarà sul lato sinistro della linea di input (rispetto alla direzione della linea). Per una distanza negativa, sarà sul lato destro. |
-| [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Specifica come devono essere disegnate le linee dei simboli. |
+| [CapStyle](../../aspose.gis.rendering.symbolizers/simpleline/capstyle/) { get; set; } | Specifica come le linee vengono renderizzate alle loro estremità. |
+| [Color](../../aspose.gis.rendering.symbolizers/simpleline/color/) { get; set; } | Specifica il colore e la trasparenza assegnati alla linea. |
+| [DashOffset](../../aspose.gis.rendering.symbolizers/simpleline/dashoffset/) { get; set; } | Specifica la distanza dall'inizio di una linea all'inizio del modello di tratteggio. |
+| [DashPattern](../../aspose.gis.rendering.symbolizers/simpleline/dashpattern/) { get; set; } | Specifica un array di distanze che definisce le lunghezze di trattini e spazi alternati nelle linee tratteggiate. |
+| [FeatureBasedConfiguration](../../aspose.gis.rendering.symbolizers/simpleline/featurebasedconfiguration/) { get; set; } | Una callback che viene usata per configurare questo simbolizzatore prima di renderizzare una feature. |
+| [LineJoin](../../aspose.gis.rendering.symbolizers/simpleline/linejoin/) { get; set; } | Determina come le linee vengono renderizzate all'intersezione dei segmenti di linea. |
+| [Offset](../../aspose.gis.rendering.symbolizers/simpleline/offset/) { get; set; } | Specifica lo spostamento dalla linea originale. Per una distanza positiva lo spostamento sarà sul lato sinistro della linea di input (relativo alla direzione della linea). Per una distanza negativa sarà sul lato destro. |
+| [Style](../../aspose.gis.rendering.symbolizers/simpleline/style/) { get; set; } | Specifica come devono essere disegnate le linee del simbolo. |
 | [Width](../../aspose.gis.rendering.symbolizers/simpleline/width/) { get; set; } | Specifica la larghezza della linea. |
 
 ## Metodi
@@ -41,10 +41,10 @@ public class SimpleLine : VectorSymbolizer
 | --- | --- |
 | [Clone](../../aspose.gis.rendering.symbolizers/simpleline/clone/)() | Clona questa istanza. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

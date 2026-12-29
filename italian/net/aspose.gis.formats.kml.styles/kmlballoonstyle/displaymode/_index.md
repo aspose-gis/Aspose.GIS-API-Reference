@@ -1,24 +1,24 @@
 ---
-title: KmlBalloonStyle.DisplayMode
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlBalloonStyle proprietà. Controlla se il fumetto è visualizzato o nascosto. Il valore predefinito èShow
+title: "KmlBalloonStyle.DisplayMode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlBalloonStyle. Controlla se il balloon è visualizzato o nascosto. Il valore predefinito è Show"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.kml.styles/kmlballoonstyle/displaymode/
 ---
 ## KmlBalloonStyle.DisplayMode property
 
-Controlla se il fumetto è visualizzato o nascosto. Il valore predefinito èShow
+Controlla se il balloon è visualizzato o nascosto. Il valore predefinito è Mostra
 
 ```csharp
 public KmlDisplayModes DisplayMode { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [KmlDisplayModes](../../kmldisplaymodes/)
 * class [KmlBalloonStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlballoonstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

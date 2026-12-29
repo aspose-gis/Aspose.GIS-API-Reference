@@ -1,14 +1,14 @@
 ---
-title: Map.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. Ottiene il numero di livelli nella mappa.
+title: "Map.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. Ottiene il numero di layer nella mappa"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.rendering/map/count/
 ---
 ## Map.Count property
 
-Ottiene il numero di livelli nella mappa.
+Restituisce il numero di livelli nella mappa.
 
 ```csharp
 public int Count { get; }
@@ -16,12 +16,12 @@ public int Count { get; }
 
 ### Valore di ritorno
 
-Il numero di livelli nella mappa.
+Il numero di layer nella mappa.
 
-### Guarda anche
+### Vedi anche
 
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

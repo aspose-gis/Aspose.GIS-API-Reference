@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.op_Inequality
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve metodo. Implementa loperatore .
+title: "CompoundCurve.op_Inequality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo CompoundCurve. Implementa l'operatore"
 type: docs
 weight: 210
 url: /it/net/aspose.gis.geometries/compoundcurve/op_inequality/
@@ -23,10 +23,10 @@ public static bool operator !=(CompoundCurve a, CompoundCurve b)
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

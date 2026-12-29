@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.Clone
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleFill metodo. Clona questa istanza.
+title: "SimpleFill.Clone"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo SimpleFill. Clona questa istanza"
 type: docs
 weight: 130
 url: /it/net/aspose.gis.rendering.symbolizers/simplefill/clone/
@@ -16,12 +16,12 @@ public SimpleFill Clone()
 
 ### Valore di ritorno
 
-Un clone di questa istanza.
+Una copia di questa istanza.
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleFill](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.Name
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute proprietà. Ottiene il nome dellattributo.
+title: "FeatureAttribute.Name"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FeatureAttribute proprietà. Ottiene il nome dell'attributo"
 type: docs
 weight: 80
 url: /it/net/aspose.gis/featureattribute/name/
@@ -14,7 +14,7 @@ Ottiene il nome dell'attributo.
 public string Name { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
 Il nome dell'attributo.
 
@@ -22,13 +22,13 @@ Il nome dell'attributo.
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il nome dell'attributo è`null`. |
+| ArgumentNullException | Il nome dell'attributo è `null`. |
 | InvalidOperationException | L'attributo è bloccato. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

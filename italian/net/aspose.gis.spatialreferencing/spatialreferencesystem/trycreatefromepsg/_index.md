@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.TryCreateFromEpsg
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem metodo. Crea un sistema di riferimento spaziale basato sul codice EPSG specificato.
+title: "SpatialReferenceSystem.TryCreateFromEpsg"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo SpatialReferenceSystem. Crea un sistema di riferimento spaziale basato sul codice EPSG specificato"
 type: docs
 weight: 400
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/trycreatefromepsg/
@@ -17,17 +17,17 @@ public static bool TryCreateFromEpsg(int epsg, out SpatialReferenceSystem value)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | epsg | Int32 | Codice EPSG del sistema di riferimento spaziale. |
-| value | SpatialReferenceSystem& | Quando questo metodo ritorna`true` , contiene un SRS con il codice EPSG specificato; altrimenti, contiene`null` . |
+| valore | SpatialReferenceSystem& | Quando questo metodo restituisce `true`, contiene un SRS con il codice EPSG specificato; altrimenti, contiene `null`. |
 
 ### Valore di ritorno
 
-`true` se il codice EPSG specificato è noto ed è stato creato SRS;`false` Altrimenti.
+`true` se il codice EPSG specificato è noto e il SRS è stato creato; `false` altrimenti.
 
-### Guarda anche
+### Vedi anche
 
 * method [CreateFromEpsg](../createfromepsg/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

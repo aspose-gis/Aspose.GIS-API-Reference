@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Formats.EsriJson
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.EsriJson namespace fornisce classi per lavorare con il formato EsriJson.
+title: "Aspose.Gis.Formats.EsriJson"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Il namespace Aspose.Gis.Formats.EsriJson fornisce classi per lavorare con il formato EsriJson"
 type: docs
-weight: 40
+weight: 240
 url: /it/net/aspose.gis.formats.esrijson/
 ---
 `Aspose.Gis.Formats.EsriJson` namespace fornisce classi per lavorare con il formato EsriJson.

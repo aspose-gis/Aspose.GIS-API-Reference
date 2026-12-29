@@ -1,23 +1,23 @@
 ---
-title: MapGeneratorOptions.MapGeneratorOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: MapGeneratorOptions costruttore. Default_Costruttore
+title: "MapGeneratorOptions.MapGeneratorOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "MapGeneratorOptions costruttore. Crea un'istanza usando le opzioni predefinite"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/mapgeneratoroptions/
 ---
 ## MapGeneratorOptions constructor
 
-Default_Costruttore
+Crea un'istanza utilizzando le opzioni predefinite.
 
 ```csharp
 public MapGeneratorOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MapGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools.MapBuilder](../../mapgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

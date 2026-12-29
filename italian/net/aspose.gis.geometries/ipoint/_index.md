@@ -1,9 +1,9 @@
 ---
-title: Interface IPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.IPoint interfaccia. Una singola posizione nello spazio delle coordinate.
+title: "Interfaccia IPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Geometries.IPoint. Una singola posizione nello spazio delle coordinate"
 type: docs
-weight: 1090
+weight: 2870
 url: /it/net/aspose.gis.geometries/ipoint/
 ---
 ## IPoint interface
@@ -18,10 +18,10 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 
 | Nome | Descrizione |
 | --- | --- |
-| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Ottiene la coordinata m. |
-| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Ottiene la coordinata x. |
-| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Ottiene la coordinata y. |
-| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Ottiene la coordinata z. |
+| [M](../../aspose.gis.geometries/ipoint/m/) { get; } | Restituisce la coordinata m. |
+| [X](../../aspose.gis.geometries/ipoint/x/) { get; } | Restituisce la coordinata x. |
+| [Y](../../aspose.gis.geometries/ipoint/y/) { get; } | Restituisce la coordinata y. |
+| [Z](../../aspose.gis.geometries/ipoint/z/) { get; } | Restituisce la coordinata z. |
 
 ## Metodi
 
@@ -29,10 +29,10 @@ public interface IPoint : IEquatable<IPoint>, IGeometry
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/ipoint/toeditable/)() | Ottiene una copia modificabile di questa geometria. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../igeometry/)
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

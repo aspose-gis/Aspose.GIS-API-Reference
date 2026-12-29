@@ -1,7 +1,7 @@
 ---
-title: CompoundCurve.StartPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Restituisce una copia del punto iniziale della curva.
+title: "CompoundCurve.StartPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CompoundCurve proprietà. Restituisce una copia del punto iniziale della curva"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.geometries/compoundcurve/startpoint/
@@ -20,11 +20,11 @@ public override IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | La geometria è vuota. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

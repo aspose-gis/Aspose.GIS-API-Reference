@@ -1,14 +1,14 @@
 ---
-title: Class NearPointsCleanerOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.GeoTools.NearPointsCleanerOptions classe. Opzioni per leliminazione di punti troppo vicini tra loro.
+title: "Classe NearPointsCleanerOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.GeoTools.NearPointsCleanerOptions. Opzioni per eliminare i punti troppo vicini tra loro"
 type: docs
-weight: 830
+weight: 2590
 url: /it/net/aspose.gis.geotools/nearpointscleaneroptions/
 ---
 ## NearPointsCleanerOptions class
 
-Opzioni per l'eliminazione di punti troppo vicini tra loro.
+Opzioni per eliminare punti troppo vicini tra loro.
 
 ```csharp
 public class NearPointsCleanerOptions
@@ -18,14 +18,14 @@ public class NearPointsCleanerOptions
 
 | Nome | Descrizione |
 | --- | --- |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Crea un'istanza con campi init per impostazione predefinita. |
-| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Crea una copia dell'istanza`NearPointsCleanerOptions` . |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor)() | Crea un'istanza con i campi di inizializzazione predefiniti. |
+| [NearPointsCleanerOptions](nearpointscleaneroptions/#constructor_1)(NearPointsCleanerOptions) | Crea una copia dell'istanza `NearPointsCleanerOptions`. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Il parametro per il controllo è un punto vicino a un altro punto. Il valore predefinito è 0. |
+| [Distance](../../aspose.gis.geotools/nearpointscleaneroptions/distance/) { get; set; } | Parametro per verificare se un punto è vicino a un altro punto. Il valore predefinito è 0. |
 
 ## Metodi
 
@@ -33,9 +33,9 @@ public class NearPointsCleanerOptions
 | --- | --- |
 | [Clone](../../aspose.gis.geotools/nearpointscleaneroptions/clone/)() | Crea una copia dell'oggetto. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

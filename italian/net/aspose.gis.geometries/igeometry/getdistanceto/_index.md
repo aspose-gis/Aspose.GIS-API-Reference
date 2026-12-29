@@ -1,7 +1,7 @@
 ---
-title: IGeometry.GetDistanceTo
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometry metodo. Calcola la distanza minima tra questa geometria e una geometria specificata.
+title: "IGeometry.GetDistanceTo"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IGeometry. Calcola la distanza minima tra questa geometria e una geometria specificata"
 type: docs
 weight: 230
 url: /it/net/aspose.gis.geometries/igeometry/getdistanceto/
@@ -16,23 +16,23 @@ public double GetDistanceTo(IGeometry other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | IGeometry | Una geometria da cui trovare la distanza. |
+| altro | IGeometry | Una geometria verso cui trovare la distanza. |
 
 ### Valore di ritorno
 
-Se entrambe le geometrie non lo sono[`IsEmpty`](../isempty/) - una distanza tra i punti più vicini delle geometrie. Se almeno una geometria è vuota -1 viene restituito.
+Se entrambe le geometrie non sono [`IsEmpty`](../isempty/) - viene restituita la distanza tra i punti più vicini delle geometrie. Se almeno una geometria è vuota viene restituito -1.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) delle geometrie non sono equivalenti. Puoi usare[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziali . |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) delle geometrie non è equivalente. È possibile utilizzare [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziale. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

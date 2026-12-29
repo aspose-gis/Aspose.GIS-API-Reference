@@ -1,30 +1,30 @@
 ---
-title: SimpleMarker.SimpleMarker
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleMarker costruttore. Inizializza una nuova istanza diSimpleMarker classe.
+title: "SimpleMarker.SimpleMarker"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore SimpleMarker. Inizializza una nuova istanza della classe SimpleMarker"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.symbolizers/simplemarker/simplemarker/
 ---
 ## SimpleMarker() {#constructor}
 
-Inizializza una nuova istanza di[`SimpleMarker`](../) classe.
+Inizializza una nuova istanza della classe [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## SimpleMarker(SimpleMarker) {#constructor_1}
 
-Inizializza una nuova istanza di[`SimpleMarker`](../) classe.
+Inizializza una nuova istanza della classe [`SimpleMarker`](../).
 
 ```csharp
 public SimpleMarker(SimpleMarker other)
@@ -32,18 +32,18 @@ public SimpleMarker(SimpleMarker other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | SimpleMarker | L'altro[`SimpleMarker`](../) da cui copiare i dati. |
+| other | SimpleMarker | L'altro [`SimpleMarker`](../) da cui copiare i dati. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

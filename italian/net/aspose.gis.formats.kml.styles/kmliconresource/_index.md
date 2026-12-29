@@ -1,14 +1,14 @@
 ---
-title: Class KmlIconResource
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlIconResource classe. Specifica la posizione di una risorsa icona
+title: "Classe KmlIconResource"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Formats.Kml.Styles.KmlIconResource. Specifica una posizione della risorsa icona"
 type: docs
-weight: 480
+weight: 2120
 url: /it/net/aspose.gis.formats.kml.styles/kmliconresource/
 ---
 ## KmlIconResource class
 
-Specifica la posizione di una risorsa icona
+Specifica la posizione della risorsa icona
 
 ```csharp
 public class KmlIconResource
@@ -18,17 +18,17 @@ public class KmlIconResource
 
 | Nome | Descrizione |
 | --- | --- |
-| [KmlIconResource](kmliconresource/)() | Default_Costruttore |
+| [KmlIconResource](kmliconresource/)() | Il costruttore predefinito. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Specifica la posizione della risorsa come URL. Il valore predefinito è`null` significa che href è nessuno. |
+| [Href](../../aspose.gis.formats.kml.styles/kmliconresource/href/) { get; set; } | Specifica la posizione della risorsa come URL. Il valore predefinito è `null`, il che significa che l'href è assente. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

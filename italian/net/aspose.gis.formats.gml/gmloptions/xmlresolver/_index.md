@@ -1,23 +1,23 @@
 ---
-title: GmlOptions.XmlResolver
-second_title: Riferimento API Aspose.GIS per .NET
-description: GmlOptions proprietà. AXmlResolver utilizzato per risolvere le risorse esterne. Limpostazione predefinita èXmlUrlResolver .
+title: "GmlOptions.XmlResolver"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GmlOptions. Un XmlResolver utilizzato per risolvere risorse esterne. Il valore predefinito è XmlUrlResolver"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.gml/gmloptions/xmlresolver/
 ---
 ## GmlOptions.XmlResolver property
 
-A`XmlResolver` utilizzato per risolvere le risorse esterne. L'impostazione predefinita èXmlUrlResolver .
+Un `XmlResolver` utilizzato per risolvere risorse esterne. Il valore predefinito è XmlUrlResolver.
 
 ```csharp
 public XmlResolver XmlResolver { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GmlOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.Gml](../../gmloptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gml](../../gmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

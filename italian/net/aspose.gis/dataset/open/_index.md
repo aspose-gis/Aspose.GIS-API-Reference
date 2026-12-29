@@ -1,14 +1,14 @@
 ---
-title: Dataset.Open
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset metodo. Apre il set di dati.
+title: "Dataset.Open"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Dataset. Apre il dataset"
 type: docs
 weight: 20
 url: /it/net/aspose.gis/dataset/open/
 ---
 ## Open(string, FileDriver) {#open_3}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public static Dataset Open(string path, FileDriver driver)
@@ -16,33 +16,33 @@ public static Dataset Open(string path, FileDriver driver)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
+| percorso | String | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura del set di dati. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura del dataset. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver) {#open}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public static Dataset Open(AbstractPath path, FileDriver driver)
@@ -50,34 +50,34 @@ public static Dataset Open(AbstractPath path, FileDriver driver)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
+| percorso | AbstractPath | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura del set di dati. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura del dataset. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(string, FileDriver, DriverOptions) {#open_4}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public static Dataset Open(string path, FileDriver driver, DriverOptions options)
@@ -85,36 +85,36 @@ public static Dataset Open(string path, FileDriver driver, DriverOptions options
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura del dataset. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(AbstractPath, FileDriver, DriverOptions) {#open_1}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -122,37 +122,37 @@ public static Dataset Open(AbstractPath path, FileDriver driver, DriverOptions o
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura del dataset. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Open(IDbConnection, DatabaseDriver) {#open_2}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
@@ -160,27 +160,27 @@ public static Dataset Open(IDbConnection connection, DatabaseDriver driver)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| connection | IDbConnection | Connessione aperta al database. |
-| driver | DatabaseDriver | Driver da usare. |
+| connessione | IDbConnection | Connessione aperta al database. |
+| driver | DatabaseDriver | Driver da utilizzare. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura del dataset. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [DatabaseDriver](../../databasedriver/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

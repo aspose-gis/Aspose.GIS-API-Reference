@@ -1,7 +1,7 @@
 ---
-title: RasterLayer.GetSpatialPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer metodo. Converte la colonna e la riga specificate nella coordinata spaziale.
+title: "RasterLayer.GetSpatialPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterLayer. Converte la colonna e la riga specificate nella coordinata spaziale"
 type: docs
 weight: 150
 url: /it/net/aspose.gis.raster/rasterlayer/getspatialpoint/
@@ -16,22 +16,22 @@ public IPoint GetSpatialPoint(int cellX, int cellY)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cellX | Int32 | Il valore per la colonna (coordinata x). La numerazione parte da 0. |
-| cellY | Int32 | Il valore per la riga (coordinata y). La numerazione parte da 0. |
+| cellX | Int32 | Il valore per la colonna (coordinata x). La numerazione inizia da 0. |
+| cellY | Int32 | Il valore per la riga (coordinata y). La numerazione inizia da 0. |
 
 ### Valore di ritorno
 
-Restituisce la coordinata x dell'angolo superiore sinistro date una colonna e una riga.
+Restituisce la coordinata x dell'angolo superiore sinistro dato una colonna e una riga.
 
-### Osservazioni
+## Osservazioni
 
-Se uno dei parametri viene passato al di fuori dell'intervallo della rispettiva dimensione del raster, restituirà le coordinate al di fuori del raster supponendo che la griglia del raster sia applicabile al di fuori dei limiti del raster.
+Se uno dei parametri viene passato fuori dall'intervallo della rispettiva dimensione del raster, restituirà coordinate al di fuori del raster assumendo che la griglia del raster sia applicabile al di fuori dei limiti del raster.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../../aspose.gis.geometries/ipoint/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Polygon.AddInteriorRing
-second_title: Riferimento API Aspose.GIS per .NET
-description: Polygon metodo. Aggiunge un anello interno.
+title: "Polygon.AddInteriorRing"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Polygon. Aggiunge un anello interno"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.geometries/polygon/addinteriorring/
 ---
 ## Polygon.AddInteriorRing method
 
-Aggiunge un anello interno.
+Aggiunge un contorno interno.
 
 ```csharp
 public void AddInteriorRing(ILinearRing ring)
@@ -16,20 +16,20 @@ public void AddInteriorRing(ILinearRing ring)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ring | ILinearRing | L'anello da aggiungere. |
+| anello | ILinearRing | L'anello da aggiungere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e[`SpatialReferenceSystem`](../spatialreferencesystem/) dell'argomento sono entrambi not `null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e il [`SpatialReferenceSystem`](../spatialreferencesystem/) dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ILinearRing](../../ilinearring/)
 * class [Polygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../polygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

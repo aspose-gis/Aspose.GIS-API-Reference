@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.AttributesSkip
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeoJsonOptions proprietà. controlla la traduzione degli attributi sì  salta tutti gli attributi
+title: "GeoJsonOptions.AttributesSkip"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeoJsonOptions property. controlla la traduzione degli attributi sì  salta tutti gli attributi"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.geojson/geojsonoptions/attributesskip/
 ---
 ## GeoJsonOptions.AttributesSkip property
 
-controlla la traduzione degli attributi: sì - salta tutti gli attributi
+controlla la traduzione degli attributi: sì - ignora tutti gli attributi
 
 ```csharp
 public bool AttributesSkip { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

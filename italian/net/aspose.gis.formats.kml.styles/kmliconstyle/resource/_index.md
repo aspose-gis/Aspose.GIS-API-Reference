@@ -1,24 +1,24 @@
 ---
-title: KmlIconStyle.Resource
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlIconStyle proprietà. Specifica la posizione della risorsa. Il valore predefinito ènull significa che licona è mancata.
+title: "KmlIconStyle.Resource"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlIconStyle. Specifica la posizione della risorsa. Il valore predefinito è null, il che significa che l'Icon è mancante"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.kml.styles/kmliconstyle/resource/
 ---
 ## KmlIconStyle.Resource property
 
-Specifica la posizione della risorsa. Il valore predefinito è`null` significa che l'icona è mancata.
+Specifica la posizione della risorsa. Il valore predefinito è `null`, il che significa che l'Icon è mancante.
 
 ```csharp
 public KmlIconResource Resource { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlIconResource](../../kmliconresource/)
 * class [KmlIconStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: FileGdbOptions.GeometryFieldName
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbOptions proprietà. Nome del campo della geometria.
+title: "FileGdbOptions.GeometryFieldName"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FileGdbOptions. Nome del campo geometria"
 type: docs
-weight: 40
+weight: 50
 url: /it/net/aspose.gis.formats.filegdb/filegdboptions/geometryfieldname/
 ---
 ## FileGdbOptions.GeometryFieldName property
 
-Nome del campo della geometria.
+Nome del campo geometria.
 
 ```csharp
 public string GeometryFieldName { get; set; }
@@ -18,16 +18,16 @@ public string GeometryFieldName { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Il valore non è un nome di campo valido. Un nome di campo valido deve:  Non essere`null` e non vuotoInizia con una lettera latina o un trattino bassoContengono solo lettere latine, cifre o caratteri di sottolineatura |
+| ArgumentException | Il valore non è un nome di campo valido. Un nome di campo valido deve: Non essere `null` e non essere vuotoIniziare con una lettera latina o un underscoreContenere solo lettere latine, cifre o underscore |
 
-### Osservazioni
+## Osservazioni
 
-Questa è un'opzione di creazione e non influisce sulla lettura. Definisce il nome del campo della geometria (colonna). Il valore predefinito è "SHAPE". Se qualsiasi attributo in[`Attributes`](../../../aspose.gis/vectorlayer/attributes/) ha nome uguale al valore di questa proprietà, quindi questo attributo viene rinominato.
+Questa è un'opzione di creazione e non influisce sulla lettura e modifica. Definisce il nome del campo geometria (colonna). Il valore predefinito è "SHAPE". Se qualche attributo in [`Attributes`](../../../aspose.gis/vectorlayer/attributes/) ha un nome uguale al valore di questa proprietà, allora quell'attributo viene rinominato.
 
-### Guarda anche
+### Vedi anche
 
 * class [FileGdbOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdboptions/)
+* assembly [Aspose.GIS](../../../)
 
 

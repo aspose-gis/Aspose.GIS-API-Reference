@@ -1,14 +1,14 @@
 ---
-title: PrecisionModel.GetHashCode
-second_title: Riferimento API Aspose.GIS per .NET
-description: PrecisionModel metodo. Funge da funzione hash predefinita.
+title: "PrecisionModel.GetHashCode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "PrecisionModel method. Funziona come funzione hash predefinita"
 type: docs
 weight: 70
 url: /it/net/aspose.gis/precisionmodel/gethashcode/
 ---
 ## PrecisionModel.GetHashCode method
 
-Funge da funzione hash predefinita.
+Funziona come funzione hash predefinita.
 
 ```csharp
 public override int GetHashCode()
@@ -18,10 +18,10 @@ public override int GetHashCode()
 
 Un codice hash per l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [PrecisionModel](../)
-* spazio dei nomi [Aspose.Gis](../../precisionmodel/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

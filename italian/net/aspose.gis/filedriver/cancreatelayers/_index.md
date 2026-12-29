@@ -1,27 +1,27 @@
 ---
-title: FileDriver.CanCreateLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileDriver proprietà. Ottiene un valore che indica se questo driver può creare layer vettoriali.
+title: "FileDriver.CanCreateLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FileDriver. Ottiene un valore che indica se questo driver può creare layer vettoriali"
 type: docs
 weight: 20
 url: /it/net/aspose.gis/filedriver/cancreatelayers/
 ---
 ## FileDriver.CanCreateLayers property
 
-Ottiene un valore che indica se questo driver può creare layer vettoriali.
+Restituisce un valore che indica se questo driver può creare layer vettoriali.
 
 ```csharp
 public abstract bool CanCreateLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può creare livelli vettoriali; Altrimenti,`false` .
+`true`, se questo driver può creare layer vettoriali; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../)
-* spazio dei nomi [Aspose.Gis](../../filedriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

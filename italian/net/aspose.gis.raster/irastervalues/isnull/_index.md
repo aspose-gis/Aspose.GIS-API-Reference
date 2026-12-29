@@ -1,14 +1,14 @@
 ---
-title: IRasterValues.IsNull
-second_title: Riferimento API Aspose.GIS per .NET
-description: IRasterValues metodo. Controlla se il valore raster è impostato nella banda specificata.
+title: "IRasterValues.IsNull"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IRasterValues. Verifica se il valore raster è impostato nella banda specificata"
 type: docs
 weight: 120
 url: /it/net/aspose.gis.raster/irastervalues/isnull/
 ---
 ## IRasterValues.IsNull method
 
-Controlla se il valore raster è impostato nella banda specificata.
+Verifica se il valore raster è impostato nella banda specificata.
 
 ```csharp
 public bool IsNull(int bandIndex = 0)
@@ -16,16 +16,16 @@ public bool IsNull(int bandIndex = 0)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| bandIndex | Int32 | L'indice della banda. La numerazione parte da 0. |
+| bandIndex | Int32 | L'indice della banda. La numerazione inizia da 0. |
 
 ### Valore di ritorno
 
-Restituisce 'falso' se non esiste.
+Restituisce 'false' se non esiste.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterValues](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../irastervalues/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../irastervalues/)
+* assembly [Aspose.GIS](../../../)
 
 

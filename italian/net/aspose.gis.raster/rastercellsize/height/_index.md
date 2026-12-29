@@ -1,23 +1,23 @@
 ---
-title: RasterCellSize.Height
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterCellSize proprietà. Calcola laltezza in pixel.
+title: "RasterCellSize.Height"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterCellSize. Calcola l'altezza del pixel"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.raster/rastercellsize/height/
 ---
 ## RasterCellSize.Height property
 
-Calcola l'altezza in pixel.
+Calcola l'altezza del pixel.
 
 ```csharp
 public double Height { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterCellSize](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rastercellsize/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rastercellsize/)
+* assembly [Aspose.GIS](../../../)
 
 

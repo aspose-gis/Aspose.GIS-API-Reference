@@ -1,14 +1,14 @@
 ---
-title: Struct Measurement
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Measurement struct. Un numero che indica una misurazione del rendering.
+title: "Struttura Measurement"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Struttura Aspose.Gis.Rendering.Measurement. Un numero che indica una misura di rendering"
 type: docs
-weight: 1740
+weight: 4190
 url: /it/net/aspose.gis.rendering/measurement/
 ---
 ## Measurement structure
 
-Un numero che indica una misurazione del rendering.
+Un numero che indica una misura di rendering.
 
 ```csharp
 public struct Measurement
@@ -32,20 +32,20 @@ public struct Measurement
 
 | Nome | Descrizione |
 | --- | --- |
-| static [Inches](../../aspose.gis.rendering/measurement/inches/)(double) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in pollici. |
-| static [MapUnits](../../aspose.gis.rendering/measurement/mapunits/)(double) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in unità di riferimento spaziale delle mappe. |
-| static [MetersOnEarth](../../aspose.gis.rendering/measurement/metersonearth/)(double) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in metri sulla Terra. |
-| static [Millimeters](../../aspose.gis.rendering/measurement/millimeters/)(double) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in millimetri. |
-| static [Pixels](../../aspose.gis.rendering/measurement/pixels/)(double) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in pixel. |
-| static [Points](../../aspose.gis.rendering/measurement/points/)(double) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in punti. |
+| static [Inches](../../aspose.gis.rendering/measurement/inches/)(double) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in pollici. |
+| static [MapUnits](../../aspose.gis.rendering/measurement/mapunits/)(double) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in unità di Riferimento Spaziale delle mappe. |
+| static [MetersOnEarth](../../aspose.gis.rendering/measurement/metersonearth/)(double) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in metri sulla Terra. |
+| static [Millimeters](../../aspose.gis.rendering/measurement/millimeters/)(double) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in millimetri. |
+| static [Pixels](../../aspose.gis.rendering/measurement/pixels/)(double) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in pixel. |
+| static [Points](../../aspose.gis.rendering/measurement/points/)(double) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in punti. |
 | override [ToString](../../aspose.gis.rendering/measurement/tostring/)() | Restituisce questa istanza convertita in stringa. |
-| [operator /](../../aspose.gis.rendering/measurement/op_division/) | Dividi la misurazione per fattore. |
-| [implicit operator](../../aspose.gis.rendering/measurement/op_implicit/) | Restituisce una nuova istanza di`Misurazione` che rappresenta la lunghezza in pixel. |
-| [operator *](../../aspose.gis.rendering/measurement/op_multiply/) | Moltiplica la misurazione per fattore. |
+| [operator /](../../aspose.gis.rendering/measurement/op_division/) | Dividi la misura per un fattore. |
+| [implicit operator](../../aspose.gis.rendering/measurement/op_implicit/) | Restituisce una nuova istanza di `Measurement` che rappresenta la lunghezza in pixel. |
+| [operator *](../../aspose.gis.rendering/measurement/op_multiply/) | Moltiplica la misura per un fattore. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

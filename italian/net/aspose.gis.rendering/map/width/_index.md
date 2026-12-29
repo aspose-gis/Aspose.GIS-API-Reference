@@ -1,14 +1,14 @@
 ---
-title: Map.Width
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. Ampiezza visiva della mappa.
+title: "Map.Width"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. Larghezza visiva della mappa"
 type: docs
 weight: 100
 url: /it/net/aspose.gis.rendering/map/width/
 ---
 ## Map.Width property
 
-Ampiezza visiva della mappa.
+Larghezza visiva della mappa.
 
 ```csharp
 public Measurement Width { get; set; }
@@ -18,14 +18,14 @@ public Measurement Width { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | [`Unit`](../../measurement/unit/) del valore èMapUnits OMetersOnEarth . |
+| ArgumentException | [`Unit`](../../measurement/unit/) del valore è MapUnits o MetersOnEarth. |
 | ArgumentOutOfRangeException | Il valore è negativo o zero. |
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../measurement/)
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

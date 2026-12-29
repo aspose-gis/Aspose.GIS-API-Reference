@@ -1,9 +1,9 @@
 ---
-title: Class KmlCoordinate
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlCoordinate classe. Specifica un sistema di coordinate dellimmagine.
+title: "Classe KmlCoordinate"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Formats.Kml.Styles.KmlCoordinate. Specifica un sistema di coordinate per immagini"
 type: docs
-weight: 450
+weight: 2090
 url: /it/net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ---
 ## KmlCoordinate class
@@ -18,20 +18,20 @@ public class KmlCoordinate
 
 | Nome | Descrizione |
 | --- | --- |
-| [KmlCoordinate](kmlcoordinate/)() | Default_Costruttore |
+| [KmlCoordinate](kmlcoordinate/)() | Il costruttore predefinito. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | La componente X di un punto. Il valore predefinito è 0,5. |
-| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | Unità in cui è specificato il valore X. Il valore predefinito èFraction . |
-| [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | La componente Y di un punto. Il valore predefinito è 0,5. |
-| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Unità in cui è specificato il valore Y. Il valore predefinito èFraction. |
+| [X](../../aspose.gis.formats.kml.styles/kmlcoordinate/x/) { get; set; } | Il componente X di un punto. Il valore predefinito è 0.5. |
+| [XUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/xunits/) { get; set; } | Unità in cui è specificato il valore X. Il valore predefinito è Fraction. |
+| [Y](../../aspose.gis.formats.kml.styles/kmlcoordinate/y/) { get; set; } | Il componente Y di un punto. Il valore predefinito è 0.5. |
+| [YUnits](../../aspose.gis.formats.kml.styles/kmlcoordinate/yunits/) { get; set; } | Unità in cui è specificato il valore Y. Il valore predefinito è Fraction. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,9 +1,9 @@
 ---
-title: Class XyzConnection
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.XyzTile.XyzConnection classe. Una connessione per il formato XyzTiles.
+title: "Classe XyzConnection"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Formats.XyzTile.XyzConnection. Una connessione per il formato XyzTiles"
 type: docs
-weight: 730
+weight: 2400
 url: /it/net/aspose.gis.formats.xyztile/xyzconnection/
 ---
 ## XyzConnection class
@@ -18,7 +18,7 @@ public class XyzConnection
 
 | Nome | Descrizione |
 | --- | --- |
-| [XyzConnection](xyzconnection/)(string) | Crea una nuova istanza di`XyzConnection` . |
+| [XyzConnection](xyzconnection/)(string) | Crea una nuova istanza di `XyzConnection`. |
 
 ## Proprietà
 
@@ -26,9 +26,9 @@ public class XyzConnection
 | --- | --- |
 | [Url](../../aspose.gis.formats.xyztile/xyzconnection/url/) { get; } | Modello URL. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.XyzTile](../../aspose.gis.formats.xyztile/)
+* assembly [Aspose.GIS](../../)
 
 

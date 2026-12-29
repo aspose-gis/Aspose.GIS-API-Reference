@@ -1,14 +1,14 @@
 ---
-title: Interface IMultiLineString
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.IMultiLineString interfaccia. AMultiLineString è unidimensionaleGeometryCollection i cui elementi sonoLineString s.
+title: "Interfaccia IMultiLineString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Geometries.IMultiLineString. Un MultiLineString è una GeometryCollection unidimensionale i cui elementi sono LineString."
 type: docs
-weight: 1050
+weight: 2830
 url: /it/net/aspose.gis.geometries/imultilinestring/
 ---
 ## IMultiLineString interface
 
-A[`MultiLineString`](../multilinestring/) è unidimensionale[`GeometryCollection`](../geometrycollection/) i cui elementi sono[`LineString`](../linestring/) s.
+Un [`MultiLineString`](../multilinestring/) è una [`GeometryCollection`](../geometrycollection/) unidimensionale i cui elementi sono i [`LineString`](../linestring/).
 
 ```csharp
 public interface IMultiLineString : IMultiCurve
@@ -20,10 +20,10 @@ public interface IMultiLineString : IMultiCurve
 | --- | --- |
 | [ToEditable](../../aspose.gis.geometries/imultilinestring/toeditable/)() | Ottiene una copia modificabile di questa geometria. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IMultiCurve](../imulticurve/)
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

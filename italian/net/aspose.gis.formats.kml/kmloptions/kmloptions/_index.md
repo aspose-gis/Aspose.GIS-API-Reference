@@ -1,23 +1,23 @@
 ---
-title: KmlOptions.KmlOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlOptions costruttore. Crea nuova istanza.
+title: "KmlOptions.KmlOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore di KmlOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.kml/kmloptions/kmloptions/
 ---
 ## KmlOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public KmlOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

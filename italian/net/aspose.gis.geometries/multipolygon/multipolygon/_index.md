@@ -1,23 +1,23 @@
 ---
-title: MultiPolygon.MultiPolygon
-second_title: Riferimento API Aspose.GIS per .NET
-description: MultiPolygon costruttore. Inizializza una nuova istanza diMultiPolygon classe.
+title: "MultiPolygon.MultiPolygon"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore MultiPolygon. Inizializza una nuova istanza della classe MultiPolygon"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geometries/multipolygon/multipolygon/
 ---
 ## MultiPolygon constructor
 
-Inizializza una nuova istanza di[`MultiPolygon`](../) classe.
+Inizializza una nuova istanza della classe [`MultiPolygon`](../).
 
 ```csharp
 public MultiPolygon()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MultiPolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../multipolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multipolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

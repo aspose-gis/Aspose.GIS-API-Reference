@@ -1,23 +1,23 @@
 ---
-title: NullVectorSymbolizer.Instance
-second_title: Riferimento API Aspose.GIS per .NET
-description: NullVectorSymbolizer proprietà. Ottiene unistanza diSimbolo nullo .
+title: "NullVectorSymbolizer.Instance"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà NullVectorSymbolizer. Ottiene un'istanza di NullSymbolizer"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/instance/
 ---
 ## NullVectorSymbolizer.Instance property
 
-Ottiene un'istanza di`Simbolo nullo` .
+Ottiene un'istanza di `NullSymbolizer`.
 
 ```csharp
 public static NullVectorSymbolizer Instance { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [NullVectorSymbolizer](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../nullvectorsymbolizer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../nullvectorsymbolizer/)
+* assembly [Aspose.GIS](../../../)
 
 

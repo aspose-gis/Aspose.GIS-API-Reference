@@ -1,23 +1,23 @@
 ---
-title: KmlListStyle.MaxSnippetLines
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlListStyle proprietà. Specifica il numero massimo di righe da visualizzare nella visualizzazione elenco. Il valore predefinito è 2.
+title: "KmlListStyle.MaxSnippetLines"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlListStyle. Specifica il numero massimo di righe da visualizzare nella vista elenco. Il valore predefinito è 2"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.formats.kml.styles/kmlliststyle/maxsnippetlines/
 ---
 ## KmlListStyle.MaxSnippetLines property
 
-Specifica il numero massimo di righe da visualizzare nella visualizzazione elenco. Il valore predefinito è '2'.
+Specificare il numero massimo di righe da visualizzare nella visualizzazione a elenco. Il valore predefinito è '2'.
 
 ```csharp
 public int MaxSnippetLines { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlListStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlliststyle/)
+* assembly [Aspose.GIS](../../../)
 
 

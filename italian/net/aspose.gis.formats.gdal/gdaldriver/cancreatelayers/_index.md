@@ -1,27 +1,27 @@
 ---
-title: GdalDriver.CanCreateLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: GdalDriver proprietà. Ottiene un valore che indica se questo driver può creare layer vettoriali.
+title: "GdalDriver.CanCreateLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GdalDriver. Ottiene un valore che indica se questo driver può creare livelli vettoriali"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.gdal/gdaldriver/cancreatelayers/
 ---
 ## GdalDriver.CanCreateLayers property
 
-Ottiene un valore che indica se questo driver può creare layer vettoriali.
+Restituisce un valore che indica se questo driver può creare layer vettoriali.
 
 ```csharp
 public override bool CanCreateLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può creare livelli vettoriali; Altrimenti,`false` .
+`true`, se questo driver può creare layer vettoriali; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [GdalDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

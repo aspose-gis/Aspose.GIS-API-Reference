@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.HasM
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection proprietà. Ottiene un valore che indica se questa istanza ha coordinate M.
+title: "GeometryCollection.HasM"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeometryCollection. Restituisce un valore che indica se questa istanza ha la coordinata M"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.geometries/geometrycollection/hasm/
 ---
 ## GeometryCollection.HasM property
 
-Ottiene un valore che indica se questa istanza ha coordinate M.
+Restituisce un valore che indica se questa istanza ha la coordinata M.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza ha coordinate M; Altrimenti,`false` .
+`true` se questa istanza ha la coordinata M; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

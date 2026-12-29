@@ -1,14 +1,14 @@
 ---
-title: SimpleMarker.StrokeDashPattern
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleMarker proprietà. Specifica un array di distanze che specifica la lunghezza di trattini e spazi alternati in linee tratteggiate.
+title: "SimpleMarker.StrokeDashPattern"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleMarker. Specifica un array di distanze che indica le lunghezze di trattini e spazi alternati nelle linee tratteggiate"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.rendering.symbolizers/simplemarker/strokedashpattern/
 ---
 ## SimpleMarker.StrokeDashPattern property
 
-Specifica un array di distanze che specifica la lunghezza di trattini e spazi alternati in linee tratteggiate.
+Specifica un array di distanze che definisce le lunghezze di trattini e spazi alternati nelle linee tratteggiate.
 
 ```csharp
 public IEnumerable<Measurement> StrokeDashPattern { get; set; }
@@ -19,13 +19,13 @@ public IEnumerable<Measurement> StrokeDashPattern { get; set; }
 | eccezione | condizione |
 | --- | --- |
 | ArgumentOutOfRangeException | Qualsiasi valore nell'array è minore o uguale a zero. |
-| ArgumentNullException | L'argomento è`null` . |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

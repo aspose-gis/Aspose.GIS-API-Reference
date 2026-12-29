@@ -1,7 +1,7 @@
 ---
-title: Point.M
-second_title: Riferimento API Aspose.GIS per .NET
-description: Point proprietà. Ottiene o imposta un valore per la coordinata m.
+title: "Point.M"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Point. Restituisce o imposta un valore per la coordinata m"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.geometries/point/m/
@@ -20,10 +20,10 @@ public double M { get; set; }
 | --- | --- |
 | InvalidOperationException | La geometria non ha una coordinata M. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Point](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../point/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

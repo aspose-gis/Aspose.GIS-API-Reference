@@ -1,27 +1,27 @@
 ---
-title: WarpOptions.Width
-second_title: Riferimento API Aspose.GIS per .NET
-description: WarpOptions proprietà. Specifica la larghezza del raster di output in pixel e colonne. Se il valore è impostato su 0 la larghezza viene calcolata automaticamente. Il valore predefinito è 0.
+title: "WarpOptions.Width"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà WarpOptions. Specifica la larghezza raster di output in pixel e colonne. Se il valore è impostato a 0, la larghezza viene calcolata automaticamente. Il valore predefinito è 0."
 type: docs
 weight: 80
 url: /it/net/aspose.gis.raster/warpoptions/width/
 ---
 ## WarpOptions.Width property
 
-Specifica la larghezza del raster di output in pixel e colonne. Se il valore è impostato su 0, la larghezza viene calcolata automaticamente. Il valore predefinito è "0".
+Specifica la larghezza del raster di output in pixel e colonne. Se il valore è impostato a 0, la larghezza viene calcolata automaticamente. Il valore predefinito è "0".
 
 ```csharp
 public int Width { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Se la larghezza è impostata su 0, il valore verrà preso dalla larghezza originale o calcolato da[`CellWidth`](../cellwidth/) . Nota che`Width` non può essere utilizzato con[`CellWidth`](../cellwidth/) .
+Se la larghezza è impostata a 0, il valore verrà preso dalla larghezza originale o calcolato da [`CellWidth`](../cellwidth/). Nota che `Width` non può essere usato con [`CellWidth`](../cellwidth/).
 
-### Guarda anche
+### Vedi anche
 
 * class [WarpOptions](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../warpoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../warpoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

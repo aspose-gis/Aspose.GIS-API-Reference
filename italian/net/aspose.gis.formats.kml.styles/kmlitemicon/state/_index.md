@@ -1,24 +1,24 @@
 ---
-title: KmlItemIcon.State
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlItemIcon proprietà. Specifica lo stato corrente del collegamento di rete o della cartella. Il valore predefinito èNone .
+title: "KmlItemIcon.State"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlItemIcon. Specifica lo stato corrente di NetworkLink o Cartella. Il valore predefinito è None"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.kml.styles/kmlitemicon/state/
 ---
 ## KmlItemIcon.State property
 
-Specifica lo stato corrente del collegamento di rete o della cartella. Il valore predefinito èNone .
+Specifica lo stato corrente del NetworkLink o della Cartella. Il valore predefinito è None.
 
 ```csharp
 public KmlItemIconStates State { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [KmlItemIconStates](../../kmlitemiconstates/)
 * class [KmlItemIcon](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlitemicon/)
+* assembly [Aspose.GIS](../../../)
 
 

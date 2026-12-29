@@ -1,30 +1,30 @@
 ---
-title: Enum KmlUnits
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlUnits enum. Specifica le unità di un sistema di coordinate dellimmagine.
+title: "Enum KmlUnits"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlUnits. Specifica le unità di un sistema di coordinate immagine"
 type: docs
-weight: 570
+weight: 2210
 url: /it/net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 ## KmlUnits enumeration
 
-Specifica le unità di un sistema di coordinate dell'immagine.
+Specifica le unità di un sistema di coordinate immagine.
 
 ```csharp
 public enum KmlUnits
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Pixels | `0` | Indica il valore x in pixel. |
 | Fraction | `1` | Indica che il valore x è una frazione dell'icona. |
-| InsetPixels | `2` | Indica il rientro dal bordo destro dell'icona. |
+| InsetPixels | `2` | Indica l'indentazione dal bordo destro dell'icona. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ILinearRing.IsClockwise
-second_title: Riferimento API Aspose.GIS per .NET
-description: ILinearRing metodo. Determina se lanello ha un avvolgimento in senso orario
+title: "ILinearRing.IsClockwise"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo ILinearRing. Determina se l'anello ha una disposizione in senso orario"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geometries/ilinearring/isclockwise/
 ---
 ## ILinearRing.IsClockwise method
 
-Determina se l'anello ha un avvolgimento in senso orario
+Determina se l'anello ha avvolgimento in senso orario
 
 ```csharp
 public bool IsClockwise()
@@ -16,12 +16,12 @@ public bool IsClockwise()
 
 ### Valore di ritorno
 
-`true` se in senso orario; Altrimenti`false`.
+`true` se in senso orario; altrimenti `false`.
 
-### Guarda anche
+### Vedi anche
 
 * interface [ILinearRing](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../ilinearring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../ilinearring/)
+* assembly [Aspose.GIS](../../../)
 
 

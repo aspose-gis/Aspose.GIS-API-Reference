@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.IsSphere
-second_title: Riferimento API Aspose.GIS per .NET
-description: Ellipsoid proprietà. Rileva se questo ellissoide è una sfera.
+title: "Ellipsoid.IsSphere"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Ellipsoid. Rileva se questo ellissoide è una sfera"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/ellipsoid/issphere/
@@ -14,10 +14,10 @@ Rileva se questo ellissoide è una sfera.
 public bool IsSphere { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Ellipsoid](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

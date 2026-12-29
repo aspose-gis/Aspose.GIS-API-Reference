@@ -1,9 +1,9 @@
 ---
-title: Aspose.Gis.Raster
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster namespace fornisce classi per lavorare con i formati raster.
+title: "Aspose.Gis.Raster"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Lo spazio dei nomi Aspose.Gis.Raster fornisce classi per lavorare con i formati raster."
 type: docs
-weight: 250
+weight: 630
 url: /it/net/aspose.gis.raster/
 ---
 `Aspose.Gis.Raster` namespace fornisce classi per lavorare con i formati raster.
@@ -17,13 +17,13 @@ url: /it/net/aspose.gis.raster/
 | [RasterLayer](./rasterlayer/) | Rappresenta un livello raster. |
 | [RasterReadExpression](./rasterreadexpression/) | Rappresenta un delegato, che sta leggendo l'espressione. |
 | [RasterRect](./rasterrect/) | Blocco di celle raster. |
-| [RasterStatistics](./rasterstatistics/) | Le statistiche per qualsiasi layer raster. |
-| [WarpOptions](./warpoptions/) | Opzioni per il raster warping. |
-## Strutture
+| [RasterStatistics](./rasterstatistics/) | Le statistiche per qualsiasi livello raster. |
+| [WarpOptions](./warpoptions/) | Opzioni per la deformazione raster. |
+## Structures
 
 | Struttura | Descrizione |
 | --- | --- |
-| [RasterExpressionContext](./rasterexpressioncontext/) | Questa classe descrive il contesto del valore quando legge raster una banda. |
+| [RasterExpressionContext](./rasterexpressioncontext/) | Questa classe descrive il contesto del valore quando legge una banda raster. |
 ## Interfacce
 
 | Interfaccia | Descrizione |

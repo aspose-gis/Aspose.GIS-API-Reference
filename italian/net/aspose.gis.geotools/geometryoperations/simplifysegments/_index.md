@@ -1,9 +1,9 @@
 ---
-title: GeometryOperations.SimplifySegments
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryOperations metodo. Elimina i punti che giacciono sullo stesso segmento.
+title: "GeometryOperations.SimplifySegments"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryOperations. Elimina i punti che si trovano sullo stesso segmento"
 type: docs
-weight: 50
+weight: 90
 url: /it/net/aspose.gis.geotools/geometryoperations/simplifysegments/
 ---
 ## GeometryOperations.SimplifySegments method
@@ -16,19 +16,19 @@ public static IGeometry SimplifySegments(IGeometry geometry, SimplifySegmentsOpt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometry | IGeometry | Geometria per l'eliminazione del punto extra |
-| options | SimplifySegmentsOptions | Opzioni per l'eliminazione del punto extra |
+| geometria | IGeometry | Geometria per l'eliminazione di punti extra |
+| opzioni | SimplifySegmentsOptions | Opzioni per l'eliminazione di punti extra |
 
 ### Valore di ritorno
 
-La geometria dopo aver eliminato il punto extra
+La geometria dopo l'eliminazione di punti extra
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [SimplifySegmentsOptions](../../simplifysegmentsoptions/)
 * class [GeometryOperations](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../geometryoperations/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

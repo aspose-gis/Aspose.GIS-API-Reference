@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.op_Equality
-second_title: Riferimento API Aspose.GIS per .NET
-description: PrecisionModel metodo. Implementa loperatore .
+title: "PrecisionModel.op_Equality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo PrecisionModel. Implementa l'operatore."
 type: docs
 weight: 80
 url: /it/net/aspose.gis/precisionmodel/op_equality/
@@ -23,10 +23,10 @@ public static bool operator ==(PrecisionModel a, PrecisionModel b)
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [PrecisionModel](../)
-* spazio dei nomi [Aspose.Gis](../../precisionmodel/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

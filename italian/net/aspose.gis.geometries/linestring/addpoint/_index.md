@@ -1,14 +1,14 @@
 ---
-title: LineString.AddPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineString metodo. Aggiunge un punto alla fine della riga.
+title: "LineString.AddPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo LineString. Aggiunge un punto alla fine della linea"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.geometries/linestring/addpoint/
 ---
 ## AddPoint(IPoint) {#addpoint}
 
-Aggiunge un punto alla fine della riga.
+Aggiunge un punto alla fine della linea.
 
 ```csharp
 public void AddPoint(IPoint point)
@@ -16,28 +16,28 @@ public void AddPoint(IPoint point)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| point | IPoint | Il punto da aggiungere. |
+| punto | IPoint | Il punto da aggiungere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | L'argomento è vuoto (its[`IsEmpty`](../../igeometry/isempty/) È`true` ). |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e[`SpatialReferenceSystem`](../spatialreferencesystem/) di argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | L'argomento è vuoto (il suo [`IsEmpty`](../../igeometry/isempty/) è `true`). |
+| ArgumentException | Il [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e il [`SpatialReferenceSystem`](../spatialreferencesystem/) dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double) {#addpoint_1}
 
-Aggiunge un punto alla fine della riga.
+Aggiunge un punto alla fine della linea.
 
 ```csharp
 public void AddPoint(double x, double y)
@@ -48,17 +48,17 @@ public void AddPoint(double x, double y)
 | x | Double | Il valore per la coordinata X. |
 | y | Double | Il valore per la coordinata Y. |
 
-### Guarda anche
+### Vedi anche
 
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double) {#addpoint_2}
 
-Aggiunge un punto alla fine della riga.
+Aggiunge un punto alla fine della linea.
 
 ```csharp
 public void AddPoint(double x, double y, double z)
@@ -70,17 +70,17 @@ public void AddPoint(double x, double y, double z)
 | y | Double | Il valore per la coordinata Y. |
 | z | Double | Il valore per la coordinata Z. |
 
-### Guarda anche
+### Vedi anche
 
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## AddPoint(double, double, double, double) {#addpoint_3}
 
-Aggiunge un punto alla fine della riga.
+Aggiunge un punto alla fine della linea.
 
 ```csharp
 public void AddPoint(double x, double y, double z, double m)
@@ -93,10 +93,10 @@ public void AddPoint(double x, double y, double z, double m)
 | z | Double | Il valore per la coordinata Z. |
 | m | Double | Il valore per la coordinata M. |
 
-### Guarda anche
+### Vedi anche
 
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

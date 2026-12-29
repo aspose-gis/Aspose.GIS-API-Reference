@@ -1,7 +1,7 @@
 ---
-title: Geometry.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "Geometry.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 410
 url: /it/net/aspose.gis.geometries/geometry/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

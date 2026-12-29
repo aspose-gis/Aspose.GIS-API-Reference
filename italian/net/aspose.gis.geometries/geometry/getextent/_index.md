@@ -1,14 +1,14 @@
 ---
-title: Geometry.GetExtent
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Calcola e restituisce unestensione di delimitazione di questa geometria.
+title: "Geometry.GetExtent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Calcola e restituisce un'estensione di delimitazione di questa geometria"
 type: docs
 weight: 250
 url: /it/net/aspose.gis.geometries/geometry/getextent/
 ---
 ## Geometry.GetExtent method
 
-Calcola e restituisce un'estensione di delimitazione di questa geometria.
+Calcola e restituisce l'estensione di delimitazione di questa geometria.
 
 ```csharp
 public Extent GetExtent()
@@ -18,11 +18,11 @@ public Extent GetExtent()
 
 Un'estensione di delimitazione di questa geometria.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

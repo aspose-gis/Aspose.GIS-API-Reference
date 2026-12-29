@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.HasGeographicDatum
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundSpatialReferenceSystem proprietà. Gli SRS composti hanno dati geografici se uno qualsiasi degli SRS sottostanti ha dati geografici.
+title: "CompoundSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CompoundSpatialReferenceSystem. Un SRS composto ha un datum geografico se uno qualsiasi dei SRS sottostanti ha un datum geografico."
 type: docs
 weight: 60
 url: /it/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/hasgeographicdatum/
 ---
 ## CompoundSpatialReferenceSystem.HasGeographicDatum property
 
-Gli SRS composti hanno dati geografici se uno qualsiasi degli SRS sottostanti ha dati geografici.
+Il SRS composto ha un datum geografico se uno qualsiasi dei SRS sottostanti ha un datum geografico.
 
 ```csharp
 public override bool HasGeographicDatum { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: RasterBand.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterBand metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "RasterBand.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterBand. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.raster/rasterband/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterBand](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterband/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

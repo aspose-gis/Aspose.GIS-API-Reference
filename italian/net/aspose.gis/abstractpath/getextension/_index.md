@@ -1,14 +1,14 @@
 ---
-title: AbstractPath.GetExtension
-second_title: Riferimento API Aspose.GIS per .NET
-description: AbstractPath metodo. Restituisce lestensione di thisAbstractPath .
+title: "AbstractPath.GetExtension"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo AbstractPath. Restituisce l'estensione di questo AbstractPath"
 type: docs
 weight: 70
 url: /it/net/aspose.gis/abstractpath/getextension/
 ---
 ## AbstractPath.GetExtension method
 
-Restituisce l'estensione di this[`AbstractPath`](../) .
+Restituisce l'estensione di questo [`AbstractPath`](../).
 
 ```csharp
 public string GetExtension()
@@ -16,16 +16,16 @@ public string GetExtension()
 
 ### Valore di ritorno
 
-L'estensione di this[`AbstractPath`](../) (compreso il punto ".") o una stringa vuota se the[`AbstractPath`](../) non ha estensione.
+L'estensione di questo [`AbstractPath`](../) (incluso il punto ".") o una stringa vuota se il [`AbstractPath`](../) non ha estensione.
 
-### Esempi
+## Esempi
 
-Per un`AbstractPath` con[`Location`](../location/) uguale a`"/directory/file.txt"` this restituisce la proprietà`".TXT"` .
+Per un `AbstractPath` con [`Location`](../location/) uguale a `"/directory/file.txt"` questa proprietà restituisce `".txt"`.
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../)
-* spazio dei nomi [Aspose.Gis](../../abstractpath/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../abstractpath/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,30 +1,30 @@
 ---
-title: GisException.GisException
-second_title: Riferimento API Aspose.GIS per .NET
-description: GisException costruttore. Inizializza una nuova istanza diGisException classe.
+title: "GisException.GisException"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore GisException. Inizializza una nuova istanza della classe GisException"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/gisexception/gisexception/
 ---
 ## GisException() {#constructor}
 
-Inizializza una nuova istanza di[`GisException`](../) classe.
+Inizializza una nuova istanza della classe [`GisException`](../).
 
 ```csharp
 public GisException()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GisException](../)
-* spazio dei nomi [Aspose.Gis](../../gisexception/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string) {#constructor_1}
 
-Inizializza una nuova istanza di[`GisException`](../) classe.
+Inizializza una nuova istanza della classe [`GisException`](../).
 
 ```csharp
 public GisException(string message)
@@ -34,17 +34,17 @@ public GisException(string message)
 | --- | --- | --- |
 | message | String | Il messaggio che descrive l'errore. |
 
-### Guarda anche
+### Vedi anche
 
 * class [GisException](../)
-* spazio dei nomi [Aspose.Gis](../../gisexception/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## GisException(string, Exception) {#constructor_2}
 
-Inizializza una nuova istanza di[`GisException`](../) classe.
+Inizializza una nuova istanza della classe [`GisException`](../).
 
 ```csharp
 public GisException(string message, Exception inner)
@@ -53,12 +53,12 @@ public GisException(string message, Exception inner)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | message | String | Il messaggio che descrive l'errore. |
-| inner | Exception | L'eccezione che è la causa dell'eccezione corrente. |
+| inner | Eccezione | L'eccezione che è la causa dell'eccezione corrente. |
 
-### Guarda anche
+### Vedi anche
 
 * class [GisException](../)
-* spazio dei nomi [Aspose.Gis](../../gisexception/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../gisexception/)
+* assembly [Aspose.GIS](../../../)
 
 

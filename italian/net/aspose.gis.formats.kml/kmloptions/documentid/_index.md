@@ -1,23 +1,23 @@
 ---
-title: KmlOptions.DocumentId
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlOptions proprietà. Usato per specificare lid del root Document node
+title: "KmlOptions.DocumentId"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlOptions. Usata per specificare l'ID del nodo Document radice"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.kml/kmloptions/documentid/
 ---
 ## KmlOptions.DocumentId property
 
-Usato per specificare l'id del root 'Document' node
+Usato per specificare l'ID del nodo radice 'Document'
 
 ```csharp
 public string DocumentId { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmloptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.Name
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystemParameters proprietà. Nome dellSRS geocentrico. Limpostazione predefinita è Senza nome.
+title: "GeocentricSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeocentricSpatialReferenceSystemParameters. Nome del SRS geocentrico. Il valore predefinito è Unnamed"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/name/
 ---
 ## GeocentricSpatialReferenceSystemParameters.Name property
 
-Nome dell'SRS geocentrico. L'impostazione predefinita è "Senza nome".
+Nome del SRS geocentrico. Il valore predefinito è "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

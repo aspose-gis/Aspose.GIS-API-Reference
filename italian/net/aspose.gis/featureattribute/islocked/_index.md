@@ -1,7 +1,7 @@
 ---
-title: FeatureAttribute.IsLocked
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute proprietà. Ottiene un valore che indica se questo attributo è bloccato.
+title: "FeatureAttribute.IsLocked"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FeatureAttribute proprietà. Ottiene un valore che indica se questo attributo è bloccato"
 type: docs
 weight: 70
 url: /it/net/aspose.gis/featureattribute/islocked/
@@ -14,14 +14,14 @@ Ottiene un valore che indica se questo attributo è bloccato.
 public bool IsLocked { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questo attributo è bloccato; Altrimenti,`false` .
+`true` se questo attributo è bloccato; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

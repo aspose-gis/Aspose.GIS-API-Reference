@@ -1,9 +1,9 @@
 ---
-title: Enum VerticalAnchor
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Specifica il lato da allineare verticalmente.
+title: "Enum VerticalAnchor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Rendering.Symbolizers.VerticalAnchor enum. Specifica il lato da allineare verticalmente"
 type: docs
-weight: 1980
+weight: 4430
 url: /it/net/aspose.gis.rendering.symbolizers/verticalanchor/
 ---
 ## VerticalAnchor enumeration
@@ -14,7 +14,7 @@ Specifica il lato da allineare verticalmente.
 public enum VerticalAnchor
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
@@ -22,9 +22,9 @@ public enum VerticalAnchor
 | Top | `1` | Specifica che i lati superiori saranno allineati. |
 | Bottom | `2` | Specifica che i lati inferiori saranno allineati |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

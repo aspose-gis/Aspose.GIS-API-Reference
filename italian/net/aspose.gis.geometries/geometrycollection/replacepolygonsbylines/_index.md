@@ -1,7 +1,7 @@
 ---
-title: GeometryCollection.ReplacePolygonsByLines
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection metodo. Ottiene i poligoni rappresentati come linee di questa geometria.
+title: "GeometryCollection.ReplacePolygonsByLines"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryCollection. Ottiene i poligoni rappresentati come linee di questa geometria"
 type: docs
 weight: 190
 url: /it/net/aspose.gis.geometries/geometrycollection/replacepolygonsbylines/
@@ -16,7 +16,7 @@ public IGeometryCollection ReplacePolygonsByLines()
 
 ### Valore di ritorno
 
-Una geometria, che non ha geometrie poligonali. Vengono applicate le seguenti trasformazioni: Polygon s sono linearizzati (trasformati inLineStringS)MultiPolygon s sono uniti inMultiLineStringS
+Una geometria che non contiene geometrie poligonali. Vengono applicate le seguenti trasformazioni: i poligoni sono linearizzati (trasformati in LineString) i MultiPoligoni sono uniti in MultiLineString.
 
 ### Eccezioni
 
@@ -24,11 +24,11 @@ Una geometria, che non ha geometrie poligonali. Vengono applicate le seguenti tr
 | --- | --- |
 | ArgumentOutOfRangeException |  |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometryCollection](../../igeometrycollection/)
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

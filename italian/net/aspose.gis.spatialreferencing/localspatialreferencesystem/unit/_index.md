@@ -1,7 +1,7 @@
 ---
-title: LocalSpatialReferenceSystem.Unit
-second_title: Riferimento API Aspose.GIS per .NET
-description: LocalSpatialReferenceSystem proprietà. Unità di questo SRS.
+title: "LocalSpatialReferenceSystem.Unit"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà LocalSpatialReferenceSystem. Unità di questo SRS"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.spatialreferencing/localspatialreferencesystem/unit/
@@ -14,11 +14,11 @@ Unità di questo SRS.
 public Unit Unit { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Unit](../../unit/)
 * class [LocalSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../localspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SingleBandColor.GrayBand
-second_title: Riferimento API Aspose.GIS per .NET
-description: SingleBandColor proprietà. Specifica il componente grigio per il nostro raster.
+title: "SingleBandColor.GrayBand"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SingleBandColor. Specifica il componente grigio per il nostro raster"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering.colorizers/singlebandcolor/grayband/
@@ -14,11 +14,11 @@ Specifica il componente grigio per il nostro raster.
 public BandColor GrayBand { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [BandColor](../../bandcolor/)
 * class [SingleBandColor](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../singlebandcolor/)
+* assembly [Aspose.GIS](../../../)
 
 

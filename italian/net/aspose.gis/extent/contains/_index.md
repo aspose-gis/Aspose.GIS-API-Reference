@@ -1,7 +1,7 @@
 ---
-title: Extent.Contains
-second_title: Riferimento API Aspose.GIS per .NET
-description: Extent metodo. Determina se questa estensione contiene una coordinata definita dagli argomenti.
+title: "Extent.Contains"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Extent. Determina se questa estensione contiene una coordinata definita dagli argomenti"
 type: docs
 weight: 120
 url: /it/net/aspose.gis/extent/contains/
@@ -21,23 +21,23 @@ public bool Contains(double x, double y)
 
 ### Valore di ritorno
 
-Valore, che indica se la coordinata è all'interno del riquadro di delimitazione.
+Valore, che indica se la coordinata è all'interno del riquadro delimitante.
 
-### Osservazioni
+## Osservazioni
 
-Coordinate situate ai limiti di questo[`Extent`](../) are considerato contenuto da questo[`Extent`](../) .
+Le coordinate situate sui limiti di questo [`Extent`](../) sono considerate contenute da questo [`Extent`](../).
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(Extent) {#contains}
 
-Determina se questo extent contiene l'argomento.
+Determina se questa estensione contiene l'argomento.
 
 ```csharp
 public bool Contains(Extent extent)
@@ -45,7 +45,7 @@ public bool Contains(Extent extent)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| extent | Extent | Un'altra misura. |
+| estensione | Estensione | Un altro extent. |
 
 ### Valore di ritorno
 
@@ -55,24 +55,24 @@ Valore, che indica se questa estensione contiene l'argomento.
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) di questa portata e l'argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../spatialreferencesystem/) di questo extent e dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Osservazioni
+## Osservazioni
 
-Coordinate situate ai limiti di questo[`Extent`](../) are considerato contenuto da questo[`Extent`](../) . Per questo motivo si considera che estensioni uguali si contengano a vicenda.
+Le coordinate situate sui limiti di questo [`Extent`](../) sono considerate contenute da questo [`Extent`](../). Per questo motivo, le estensioni uguali sono considerate contenere l'una l'altra.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Contains(IGeometry) {#contains_1}
 
-Determina se questo extent contiene l'argomento.
+Determina se questa estensione contiene l'argomento.
 
 ```csharp
 public bool Contains(IGeometry geometry)
@@ -80,7 +80,7 @@ public bool Contains(IGeometry geometry)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometry | IGeometry | Una geometria da testare per il contenimento. |
+| geometria | IGeometry | Una geometria per testare il contenimento. |
 
 ### Valore di ritorno
 
@@ -90,18 +90,18 @@ Valore, che indica se questa estensione contiene l'argomento.
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) di questa portata e l'argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../spatialreferencesystem/) di questo extent e dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Osservazioni
+## Osservazioni
 
-Coordinate situate ai limiti di questo[`Extent`](../) are considerato contenuto da questo[`Extent`](../) .
+Le coordinate situate sui limiti di questo [`Extent`](../) sono considerate contenute da questo [`Extent`](../).
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

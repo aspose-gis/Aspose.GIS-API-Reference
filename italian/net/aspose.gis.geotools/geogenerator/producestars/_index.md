@@ -1,14 +1,14 @@
 ---
-title: GeoGenerator.ProduceStars
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeoGenerator metodo. Crea una serie di stelle tutte entro una data estensione.
+title: "GeoGenerator.ProduceStars"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeoGenerator. Crea un array di stelle, tutte all'interno di un'estensione data"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geotools/geogenerator/producestars/
 ---
 ## GeoGenerator.ProduceStars method
 
-Crea una serie di stelle, tutte entro una data estensione.
+Crea un array di stelle, tutte all'interno di una data estensione.
 
 ```csharp
 public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptions options)
@@ -16,29 +16,29 @@ public static IEnumerable<IPolygon> ProduceStars(Extent rect, StarGeneratorOptio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | Extent | zona specificata (cfr[`Estensione`](../../../aspose.gis/extent/)) |
-| options | StarGeneratorOptions | Opzioni di creazione del poligono (vedi[`Opzioni StarGenerator`](../../stargeneratoroptions/)) |
+| rect | Extent | Area specificata (vedi [`Extent`](../../../aspose.gis/extent/)) |
+| options | StarGeneratorOptions | Opzioni di creazione del poligono (vedi [`StarGeneratorOptions`](../../stargeneratoroptions/)) |
 
 ### Valore di ritorno
 
-Schiera di stelle (vedi enumerazione di[`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
+Array di stelle (vedi l'enumerazione di [`IPolygon`](../../../aspose.gis.geometries/ipolygon/))
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
 | ArgumentOutOfRangeException | Il numero di stelle deve essere maggiore di uno. |
-| NullReferenceException | L'estensione deve avere un valore (non essere NULL) |
+| NullReferenceException | L'estensione deve avere un valore (non deve essere NULL) |
 | ArgumentException | Le lunghezze minima e massima devono essere diverse e maggiori di 3 |
 | ArgumentException | La lunghezza massima deve essere maggiore della minima |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPolygon](../../../aspose.gis.geometries/ipolygon/)
 * class [Extent](../../../aspose.gis/extent/)
 * class [StarGeneratorOptions](../../stargeneratoroptions/)
 * class [GeoGenerator](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../geogenerator/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geogenerator/)
+* assembly [Aspose.GIS](../../../)
 
 

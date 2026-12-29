@@ -1,23 +1,23 @@
 ---
-title: RasterRect.X
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterRect proprietà. Ottiene la colonna iniziale coordinata x.
+title: "RasterRect.X"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterRect. Ottiene la coordinata x della colonna iniziale"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.raster/rasterrect/x/
 ---
 ## RasterRect.X property
 
-Ottiene la colonna iniziale (coordinata x).
+Restituisce la colonna iniziale (coordinata x).
 
 ```csharp
 public int X { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterRect](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterrect/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

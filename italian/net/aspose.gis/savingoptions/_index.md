@@ -1,14 +1,14 @@
 ---
-title: Class SavingOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.SavingOptions classe. Opzioni per il salvataggioFeaturesSequence archiviare.
+title: "Classe SavingOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.SavingOptions. Opzioni per salvare FeaturesSequence su file"
 type: docs
-weight: 2010
+weight: 4460
 url: /it/net/aspose.gis/savingoptions/
 ---
 ## SavingOptions class
 
-Opzioni per il salvataggio[`FeaturesSequence`](../featuressequence/) archiviare.
+Opzioni per salvare [`FeaturesSequence`](../featuressequence/) su file.
 
 ```csharp
 public class SavingOptions
@@ -18,19 +18,19 @@ public class SavingOptions
 
 | Nome | Descrizione |
 | --- | --- |
-| [SavingOptions](savingoptions/)() | Default_Costruttore |
+| [SavingOptions](savingoptions/)() | Il costruttore predefinito. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Un convertitore personalizzato per gli attributi. In caso contrario`null` , viene richiamato per ogni attributo del livello di origine e dovrebbe modificarlo se necessario. |
-| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Opzioni specifiche del driver per il livello di output. |
-| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Opzioni specifiche del driver per il livello di output. |
+| [AttributesConverter](../../aspose.gis/savingoptions/attributesconverter/) { get; set; } | Un convertitore personalizzato per gli attributi. Se non è `null`, viene chiamato per ogni attributo del layer di origine e si prevede che lo modifichi se necessario. |
+| [DriverOptions](../../aspose.gis/savingoptions/driveroptions/) { get; set; } | Opzioni specifiche del driver per il layer di output. |
+| [SpatialReferenceSystem](../../aspose.gis/savingoptions/spatialreferencesystem/) { get; set; } | Opzioni specifiche del driver per il layer di output. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

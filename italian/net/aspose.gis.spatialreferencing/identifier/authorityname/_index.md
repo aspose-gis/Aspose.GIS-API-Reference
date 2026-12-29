@@ -1,27 +1,27 @@
 ---
-title: Identifier.AuthorityName
-second_title: Riferimento API Aspose.GIS per .NET
-description: Identifier proprietà. Un nome di autorità che ha dato unAuthorityUniqueIdentifier .
+title: "Identifier.AuthorityName"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Identifier. Un nome dell'autorità che ha fornito un AuthorityUniqueIdentifier"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.spatialreferencing/identifier/authorityname/
 ---
 ## Identifier.AuthorityName property
 
-Un nome di autorità, che ha dato un[`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) .
+Un nome dell'autorità che ha fornito un [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/).
 
 ```csharp
 public string AuthorityName { get; }
 ```
 
-### Esempi
+## Esempi
 
 EPSG
 
-### Guarda anche
+### Vedi anche
 
 * class [Identifier](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../identifier/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

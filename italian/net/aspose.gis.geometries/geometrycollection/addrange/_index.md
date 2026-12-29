@@ -1,14 +1,14 @@
 ---
-title: GeometryCollection.AddRange
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection metodo. Aggiunge le geometrie specificate alla raccolta.
+title: "GeometryCollection.AddRange"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryCollection. Aggiunge le geometrie specificate alla collezione"
 type: docs
 weight: 120
 url: /it/net/aspose.gis.geometries/geometrycollection/addrange/
 ---
 ## GeometryCollection.AddRange method
 
-Aggiunge le geometrie specificate alla raccolta.
+Aggiunge le geometrie specificate alla collezione.
 
 ```csharp
 public void AddRange(IEnumerable<IGeometry> geometries)
@@ -16,20 +16,20 @@ public void AddRange(IEnumerable<IGeometry> geometries)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometries | IEnumerable`1 | Le geometrie da aggiungere. |
+| geometrie | IEnumerable`1 | Le geometrie da aggiungere. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 | ArgumentException | La collezione non accetta geometrie di questo tipo. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

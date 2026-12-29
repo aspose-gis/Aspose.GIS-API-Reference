@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Item
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer proprietà. Ottiene ilFeature allindice specificato.
+title: "VectorLayer.Item"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "VectorLayer property. Restituisce la Feature all'indice specificato"
 type: docs
 weight: 70
 url: /it/net/aspose.gis/vectorlayer/item/
 ---
 ## VectorLayer indexer
 
-Ottiene il[`Feature`](../../feature/) all'indice specificato.
+Restituisce il [`Feature`](../../feature/) all'indice specificato.
 
 ```csharp
 public virtual Feature this[int index] { get; }
@@ -16,26 +16,26 @@ public virtual Feature this[int index] { get; }
 
 | Parametro | Descrizione |
 | --- | --- |
-| index | L'indice della funzione. |
+| indice | L'indice della feature. |
 
-### Valore della proprietà
+### Property Value
 
-Il[`Feature`](../../feature/) .
+Il [`Feature`](../../feature/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | viene generato se il livello è aperto in sola scrittura. |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
-| [GisException](../../gisexception/) | Errore durante la lettura della funzione dal file. |
+| InvalidOperationException | viene sollevata se il layer è aperto in sola scrittura. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
+| [GisException](../../gisexception/) | Errore nella lettura della feature dal file. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

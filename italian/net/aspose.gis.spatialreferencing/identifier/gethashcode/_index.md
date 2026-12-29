@@ -1,14 +1,14 @@
 ---
-title: Identifier.GetHashCode
-second_title: Riferimento API Aspose.GIS per .NET
-description: Identifier metodo. Funge da funzione hash predefinita.
+title: "Identifier.GetHashCode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Identifier. Funziona come funzione hash predefinita"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/identifier/gethashcode/
 ---
 ## Identifier.GetHashCode method
 
-Funge da funzione hash predefinita.
+Funziona come funzione hash predefinita.
 
 ```csharp
 public override int GetHashCode()
@@ -18,10 +18,10 @@ public override int GetHashCode()
 
 Un codice hash per l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [Identifier](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../identifier/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

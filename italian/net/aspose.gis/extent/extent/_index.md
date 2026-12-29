@@ -1,7 +1,7 @@
 ---
-title: Extent.Extent
-second_title: Riferimento API Aspose.GIS per .NET
-description: Extent costruttore. Crea una nuova istanza.
+title: "Extent.Extent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore Extent. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/extent/extent/
@@ -14,11 +14,11 @@ Crea una nuova istanza.
 public Extent()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,14 +32,14 @@ public Extent(SpatialReferenceSystem srs)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associato a questa estensione. Può essere`null` per indicare che SRS è sconosciuto. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associato a questa estensione. Può essere `null` per indicare che l'SRS è sconosciuto. |
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -53,17 +53,17 @@ public Extent(double xMin, double yMin, double xMax, double yMax, SpatialReferen
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xMin | Double | Valore X minimo. |
-| yMin | Double | Valore Y minimo. |
-| xMax | Double | Valore X massimo. |
-| yMax | Double | Valore Y massimo. |
-| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associato a questa estensione. Può essere`null` per indicare che SRS è sconosciuto. |
+| xMin | Double | Valore minimo X. |
+| yMin | Double | Valore minimo Y. |
+| xMax | Double | Valore massimo X. |
+| yMax | Double | Valore massimo Y. |
+| srs | SpatialReferenceSystem | [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) associato a questa estensione. Può essere `null` per indicare che l'SRS è sconosciuto. |
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

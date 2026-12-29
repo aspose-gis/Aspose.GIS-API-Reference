@@ -1,28 +1,28 @@
 ---
-title: ConversionOptions.AttributesConverter
-second_title: Riferimento API Aspose.GIS per .NET
-description: ConversionOptions proprietà. Un convertitore personalizzato per gli attributi. Ci consente di rinominare o escludere gli attributi di destinazione. In caso contrarionull viene richiamato per ogni attributo del livello di origine e dovrebbe modificarlo se necessario.
+title: "ConversionOptions.AttributesConverter"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà ConversionOptions. Un convertitore personalizzato per gli attributi. Consente di rinominare o escludere gli attributi di destinazione. Se non è nullo, viene chiamato per ogni attributo del layer di origine e si prevede che lo modifichi se necessario."
 type: docs
 weight: 20
 url: /it/net/aspose.gis/conversionoptions/attributesconverter/
 ---
 ## ConversionOptions.AttributesConverter property
 
-Un convertitore personalizzato per gli attributi. Ci consente di rinominare o escludere gli attributi di destinazione. In caso contrario`null` viene richiamato per ogni attributo del livello di origine e dovrebbe modificarlo se necessario.
+Un convertitore personalizzato per gli attributi. Consente di rinominare o escludere gli attributi di destinazione. Se non è `null`, viene chiamato per ogni attributo del layer di origine e si prevede che lo modifichi se necessario.
 
 ```csharp
 public IAttributesConverter AttributesConverter { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Anche il tipo di dati dell'attributo può essere modificato.
+Il tipo di dato dell'attributo può essere modificato anche.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IAttributesConverter](../../iattributesconverter/)
 * class [ConversionOptions](../)
-* spazio dei nomi [Aspose.Gis](../../conversionoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../conversionoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

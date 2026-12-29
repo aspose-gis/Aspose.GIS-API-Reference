@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.Equals
-second_title: Riferimento API Aspose.GIS per .NET
-description: PrecisionModel metodo. Indica se loggetto corrente è uguale a un altro oggetto dello stesso tipo.
+title: "PrecisionModel.Equals"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "PrecisionModel method. Indica se l'oggetto corrente è uguale a un altro oggetto dello stesso tipo"
 type: docs
 weight: 60
 url: /it/net/aspose.gis/precisionmodel/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | Object | Un oggetto da confrontare con questo oggetto. |
+| altro | Oggetto | Un oggetto da confrontare con questo oggetto. |
 
 ### Valore di ritorno
 
-true se l'oggetto corrente è uguale a the*other* parametro; altrimenti, falso.
+true se l'oggetto corrente è uguale al parametro *other*; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * class [PrecisionModel](../)
-* spazio dei nomi [Aspose.Gis](../../precisionmodel/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,16 +40,16 @@ public bool Equals(PrecisionModel other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | PrecisionModel | Un oggetto da confrontare con questo oggetto. |
+| altro | PrecisionModel | Un oggetto da confrontare con questo oggetto. |
 
 ### Valore di ritorno
 
-true se l'oggetto corrente è uguale a the*other* parametro; altrimenti, falso.
+true se l'oggetto corrente è uguale al parametro *other*; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * class [PrecisionModel](../)
-* spazio dei nomi [Aspose.Gis](../../precisionmodel/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

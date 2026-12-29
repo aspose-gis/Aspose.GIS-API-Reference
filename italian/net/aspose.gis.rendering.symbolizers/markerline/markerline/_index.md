@@ -1,30 +1,30 @@
 ---
-title: MarkerLine.MarkerLine
-second_title: Riferimento API Aspose.GIS per .NET
-description: MarkerLine costruttore. Inizializza una nuova istanza diMarkerLine classe.
+title: "MarkerLine.MarkerLine"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore MarkerLine. Inizializza una nuova istanza della classe MarkerLine"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.symbolizers/markerline/markerline/
 ---
 ## MarkerLine() {#constructor}
 
-Inizializza una nuova istanza di[`MarkerLine`](../) classe.
+Inizializza una nuova istanza della classe [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [MarkerLine](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## MarkerLine(MarkerLine) {#constructor_1}
 
-Inizializza una nuova istanza di[`MarkerLine`](../) classe.
+Inizializza una nuova istanza della classe [`MarkerLine`](../).
 
 ```csharp
 public MarkerLine(MarkerLine other)
@@ -32,18 +32,18 @@ public MarkerLine(MarkerLine other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | MarkerLine | L'altro[`MarkerLine`](../) da cui copiare i dati. |
+| other | MarkerLine | L'altro [`MarkerLine`](../) da cui copiare i dati. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [MarkerLine](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

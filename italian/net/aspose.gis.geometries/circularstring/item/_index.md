@@ -1,14 +1,14 @@
 ---
-title: CircularString.Item
-second_title: Riferimento API Aspose.GIS per .NET
-description: CircularString proprietà. Ottiene o imposta ilIPoint allindice specificato.
+title: "CircularString.Item"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CircularString property. Ottiene o imposta l'IPoint all'indice specificato"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.geometries/circularstring/item/
 ---
 ## CircularString indexer
 
-Ottiene o imposta il[`IPoint`](../../ipoint/) all'indice specificato.
+Ottiene o imposta il [`IPoint`](../../ipoint/) all'indice specificato.
 
 ```csharp
 public IPoint this[int index] { get; set; }
@@ -16,26 +16,26 @@ public IPoint this[int index] { get; set; }
 
 | Parametro | Descrizione |
 | --- | --- |
-| index | L'indice. |
+| indice | L'indice. |
 
-### Valore della proprietà
+### Property Value
 
-Il[`IPoint`](../../ipoint/) .
+Il [`IPoint`](../../ipoint/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
-| ArgumentNullException | Il valore è`null`. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
+| ArgumentNullException | Il valore è `null`. |
 | ArgumentException | Il punto è vuoto. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e[`SpatialReferenceSystem`](../spatialreferencesystem/) di argomento non lo sono entrambi`null` e non uguali tra loro. |
+| ArgumentException | Il [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) di questa geometria e il [`SpatialReferenceSystem`](../spatialreferencesystem/) dell'argomento non sono entrambi `null` e non sono uguali tra loro. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

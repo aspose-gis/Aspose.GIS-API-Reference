@@ -1,14 +1,14 @@
 ---
-title: IAttributesConverter.ModifyAttribute
-second_title: Riferimento API Aspose.GIS per .NET
-description: IAttributesConverter metodo. Regola aFeatureAttribute se necessario per il livello di destinazione.
+title: "IAttributesConverter.ModifyAttribute"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IAttributesConverter. Regola un FeatureAttribute secondo le necessità del layer di destinazione"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/iattributesconverter/modifyattribute/
 ---
 ## IAttributesConverter.ModifyAttribute method
 
-Regola a[`FeatureAttribute`](../../featureattribute/) se necessario per il livello di destinazione.
+Regola un [`FeatureAttribute`](../../featureattribute/) secondo le necessità del layer di destinazione.
 
 ```csharp
 public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActions actions)
@@ -16,15 +16,15 @@ public void ModifyAttribute(FeatureAttribute attribute, AttributesConverterActio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| attribute | FeatureAttribute | Una copia di un attributo del livello di origine. |
-| actions | AttributesConverterActions | Specifica le azioni facoltative con gli attributi del livello di destinazione. Ad esempio, ci consente di escludere il nostro attributo. |
+| attributo | FeatureAttribute | Una copia di un attributo del layer di origine. |
+| azioni | AttributesConverterActions | Specifica azioni opzionali con gli attributi del layer di destinazione. Ad esempio, consente di escludere il nostro attributo. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../../featureattribute/)
 * class [AttributesConverterActions](../../attributesconverteractions/)
 * interface [IAttributesConverter](../)
-* spazio dei nomi [Aspose.Gis](../../iattributesconverter/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../iattributesconverter/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Dataset.GetLayerName
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset metodo. Ottiene il nome del layer allindice specificato.
+title: "Dataset.GetLayerName"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Dataset. Restituisce il nome del layer all'indice specificato"
 type: docs
-weight: 100
+weight: 110
 url: /it/net/aspose.gis/dataset/getlayername/
 ---
 ## Dataset.GetLayerName method
 
-Ottiene il nome del layer all'indice specificato.
+Restituisce il nome del layer all'indice specificato.
 
 ```csharp
 public abstract string GetLayerName(int index)
@@ -16,22 +16,22 @@ public abstract string GetLayerName(int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| index | Int32 | Indice del livello. |
+| indice | Int32 | Indice del layer. |
 
 ### Valore di ritorno
 
-Nome del livello.
+Nome del layer.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

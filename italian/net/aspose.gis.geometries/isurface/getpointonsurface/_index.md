@@ -1,14 +1,14 @@
 ---
-title: ISurface.GetPointOnSurface
-second_title: Riferimento API Aspose.GIS per .NET
-description: ISurface metodo. Trova un punto che è garantito essere su questa superficie.
+title: "ISurface.GetPointOnSurface"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo ISurface. Trova un punto garantito essere su questa superficie"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geometries/isurface/getpointonsurface/
 ---
 ## ISurface.GetPointOnSurface method
 
-Trova un punto che è garantito essere su questa superficie.
+Trova un punto garantito che si trovi su questa superficie.
 
 ```csharp
 public IPoint GetPointOnSurface()
@@ -18,11 +18,11 @@ public IPoint GetPointOnSurface()
 
 Un punto su questa superficie. Un punto vuoto se questa superficie non ha interno.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * interface [ISurface](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../isurface/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

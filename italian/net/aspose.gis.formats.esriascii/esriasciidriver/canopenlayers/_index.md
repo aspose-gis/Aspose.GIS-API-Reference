@@ -1,27 +1,27 @@
 ---
-title: EsriAsciiDriver.CanOpenLayers
-second_title: Riferimento API Aspose.GIS per .NET
-description: EsriAsciiDriver proprietà. Ottiene un valore che indica se questo driver può aprire layer raster.
+title: "EsriAsciiDriver.CanOpenLayers"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà EsriAsciiDriver. Restituisce un valore che indica se questo driver può aprire layer raster"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.esriascii/esriasciidriver/canopenlayers/
 ---
 ## EsriAsciiDriver.CanOpenLayers property
 
-Ottiene un valore che indica se questo driver può aprire layer raster.
+Restituisce un valore che indica se questo driver può aprire livelli raster.
 
 ```csharp
 public override bool CanOpenLayers { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può aprire i livelli raster; Altrimenti,`false` .
+`true`, se questo driver può aprire layer raster; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [EsriAsciiDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriAscii](../../esriasciidriver/)
+* assembly [Aspose.GIS](../../../)
 
 

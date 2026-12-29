@@ -1,27 +1,27 @@
 ---
-title: CompoundCurve.HasM
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Ottiene un valore che indica se questa istanza ha coordinate M.
+title: "CompoundCurve.HasM"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CompoundCurve proprietà. Restituisce un valore che indica se questa istanza ha la coordinata M"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.geometries/compoundcurve/hasm/
 ---
 ## CompoundCurve.HasM property
 
-Ottiene un valore che indica se questa istanza ha coordinate M.
+Restituisce un valore che indica se questa istanza ha la coordinata M.
 
 ```csharp
 public bool HasM { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza ha coordinate M; Altrimenti,`false` .
+`true` se questa istanza ha la coordinata M; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

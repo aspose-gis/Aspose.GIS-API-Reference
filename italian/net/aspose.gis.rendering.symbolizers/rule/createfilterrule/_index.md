@@ -1,14 +1,14 @@
 ---
-title: Rule.CreateFilterRule
-second_title: Riferimento API Aspose.GIS per .NET
-description: Rule metodo. Crea una nuova regola che applica un simbolo allelemento ogni volta che supera il filtro.
+title: "Rule.CreateFilterRule"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Rule metodo. Crea una nuova regola che applica un symbolizzatore alla feature ogni volta che supera il filtro"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering.symbolizers/rule/createfilterrule/
 ---
 ## Rule.CreateFilterRule method
 
-Crea una nuova regola che applica un simbolo all'elemento ogni volta che supera il filtro.
+Crea una nuova regola che applica un simbolizzatore alla feature ogni volta che supera il filtro.
 
 ```csharp
 public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer symbolizer)
@@ -16,25 +16,25 @@ public static Rule CreateFilterRule(Func<Feature, bool> filter, VectorSymbolizer
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filter | Func`2 | Determina quando deve essere utilizzato il simbolo. |
-| symbolizer | VectorSymbolizer | Simbolizzatore da applicare. |
+| filtro | Func`2 | Determina quando il symbolizzatore dovrebbe essere usato. |
+| symbolizer | VectorSymbolizer | Symbolizzatore da applicare. |
 
 ### Valore di ritorno
 
-Nuovo oggetto Regola.
+Il nuovo oggetto Rule.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | Il filtro è`null`. |
+| ArgumentNullException | Il filtro è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [VectorSymbolizer](../../vectorsymbolizer/)
 * class [Rule](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../rule/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rule/)
+* assembly [Aspose.GIS](../../../)
 
 

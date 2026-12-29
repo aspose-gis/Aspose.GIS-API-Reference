@@ -1,23 +1,23 @@
 ---
-title: LineString.SetEmpty
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineString metodo. Fa questoGeometry vuoto.
+title: "LineString.SetEmpty"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo LineString. Rende vuota questa Geometry"
 type: docs
 weight: 170
 url: /it/net/aspose.gis.geometries/linestring/setempty/
 ---
 ## LineString.SetEmpty method
 
-Fa questo[`Geometry`](../../geometry/) vuoto.
+Rende vuota questa [`Geometry`](../../geometry/).
 
 ```csharp
 public override void SetEmpty()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

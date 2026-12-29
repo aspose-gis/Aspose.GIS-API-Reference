@@ -1,14 +1,14 @@
 ---
-title: Dataset.Create
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset metodo. Crea un set di dati.
+title: "Dataset.Create"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Dataset. Crea un dataset"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/dataset/create/
 ---
 ## Create(string, FileDriver) {#create_2}
 
-Crea un set di dati.
+Crea un dataset.
 
 ```csharp
 public static Dataset Create(string path, FileDriver driver)
@@ -16,36 +16,36 @@ public static Dataset Create(string path, FileDriver driver)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
+| percorso | String | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la creazione del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore durante la creazione del dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati. |
-| InvalidOperationException | Il set di dati esiste già. |
+| NotSupportedException | Il driver non può aprire i dataset. |
+| InvalidOperationException | Il dataset esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver) {#create}
 
-Crea un set di dati.
+Crea un dataset.
 
 ```csharp
 public static Dataset Create(AbstractPath path, FileDriver driver)
@@ -53,37 +53,37 @@ public static Dataset Create(AbstractPath path, FileDriver driver)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
+| percorso | AbstractPath | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la creazione del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore durante la creazione del dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati. |
-| InvalidOperationException | Il set di dati esiste già. |
+| NotSupportedException | Il driver non può aprire i dataset. |
+| InvalidOperationException | Il dataset esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(string, FileDriver, DriverOptions) {#create_3}
 
-Crea un set di dati.
+Crea un dataset.
 
 ```csharp
 public static Dataset Create(string path, FileDriver driver, DriverOptions options)
@@ -91,38 +91,38 @@ public static Dataset Create(string path, FileDriver driver, DriverOptions optio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la creazione del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore durante la creazione del dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati. |
-| InvalidOperationException | Il set di dati esiste già. |
+| NotSupportedException | Il driver non può aprire i dataset. |
+| InvalidOperationException | Il dataset esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Create(AbstractPath, FileDriver, DriverOptions) {#create_1}
 
-Crea un set di dati.
+Crea un dataset.
 
 ```csharp
 public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions options)
@@ -130,32 +130,32 @@ public static Dataset Create(AbstractPath path, FileDriver driver, DriverOptions
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del set di dati. |
-| driver | FileDriver | Driver da usare. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del dataset. |
+| driver | FileDriver | Driver da utilizzare. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../).
+Un'istanza di [`Dataset`](../).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la creazione del set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore durante la creazione del dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati. |
-| InvalidOperationException | Il set di dati esiste già. |
+| NotSupportedException | Il driver non può aprire i dataset. |
+| InvalidOperationException | Il dataset esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [AbstractPath](../../abstractpath/)
 * class [FileDriver](../../filedriver/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

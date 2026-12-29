@@ -1,7 +1,7 @@
 ---
-title: Geometry.GetArea
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Calcola larea di questa geometria.
+title: "Geometry.GetArea"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Calcola l'area di questa geometria"
 type: docs
 weight: 200
 url: /it/net/aspose.gis.geometries/geometry/getarea/
@@ -16,12 +16,12 @@ public double GetArea()
 
 ### Valore di ritorno
 
-L'area di questa geometria. Somma delle aree degli elementi di questa geometria se questa geometria è un[`GeometryCollection`](../../geometrycollection/) .
+L'area di questa geometria. Somma delle aree degli elementi di questa geometria se questa geometria è una [`GeometryCollection`](../../geometrycollection/).
 
-### Guarda anche
+### Vedi anche
 
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: TopoJsonDriver.CreateLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: TopoJsonDriver metodo. Crea un livello e lo apre per laggiunta di nuove funzionalità.
+title: "TopoJsonDriver.CreateLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo TopoJsonDriver. Crea un layer e lo apre per aggiungere nuove feature"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.topojson/topojsondriver/createlayer/
 ---
 ## CreateLayer(string, TopoJsonOptions) {#createlayer_9}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(string path, TopoJsonOptions options)
@@ -16,32 +16,32 @@ public VectorLayer CreateLayer(string path, TopoJsonOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del file. |
-| options | TopoJsonOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del file. |
+| opzioni | TopoJsonOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [TopoJsonOptions](../../topojsonoptions/)
 * class [TopoJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, TopoJsonOptions) {#createlayer_3}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, TopoJsonOptions options)
@@ -49,33 +49,33 @@ public VectorLayer CreateLayer(AbstractPath path, TopoJsonOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | TopoJsonOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | TopoJsonOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [TopoJsonOptions](../../topojsonoptions/)
 * class [TopoJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -84,35 +84,35 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, TopoJsonOptions, SpatialReferenceSystem) {#createlayer_4}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, TopoJsonOptions options, 
@@ -121,29 +121,29 @@ public VectorLayer CreateLayer(AbstractPath path, TopoJsonOptions options,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | TopoJsonOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | TopoJsonOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 | NotSupportedException | Il sistema di riferimento spaziale non è supportato dal driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [TopoJsonOptions](../../topojsonoptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [TopoJsonDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsondriver/)
+* assembly [Aspose.GIS](../../../)
 
 

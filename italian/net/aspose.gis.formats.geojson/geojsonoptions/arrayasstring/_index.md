@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.ArrayAsString
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeoJsonOptions proprietà. Indica se esporre array JSon di stringhe numeri interi o reali come stringa.
+title: "GeoJsonOptions.ArrayAsString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeoJsonOptions property. Indica se esporre gli array JSon di stringhe, interi o numeri reali come stringa"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.geojson/geojsonoptions/arrayasstring/
 ---
 ## GeoJsonOptions.ArrayAsString property
 
-Indica se esporre array JSon di stringhe, numeri interi o reali come stringa.
+Indica se esporre gli array JSon di stringhe, interi o reali come stringa.
 
 ```csharp
 public bool ArrayAsString { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: ICurve.ToEditable
-second_title: Riferimento API Aspose.GIS per .NET
-description: ICurve metodo. Ottiene una copia modificabile di questa geometria.
+title: "ICurve.ToEditable"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "ICurve metodo. Ottiene una copia modificabile di questa geometria"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geometries/icurve/toeditable/
@@ -18,11 +18,11 @@ public Curve ToEditable()
 
 Una copia modificabile di questa geometria.
 
-### Guarda anche
+### Vedi anche
 
 * class [Curve](../../curve/)
 * interface [ICurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../icurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../icurve/)
+* assembly [Aspose.GIS](../../../)
 
 

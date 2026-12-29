@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.Join
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer metodo. Unisce un livello al livello corrente.
+title: "VectorLayer.Join"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo VectorLayer. Unisce un layer al layer corrente"
 type: docs
-weight: 140
+weight: 150
 url: /it/net/aspose.gis/vectorlayer/join/
 ---
 ## VectorLayer.Join method
 
-Unisce un livello al livello corrente.
+Unisce un layer al layer corrente.
 
 ```csharp
 public VectorLayer Join(VectorLayer layer, JoinOptions options)
@@ -16,12 +16,12 @@ public VectorLayer Join(VectorLayer layer, JoinOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| layer | VectorLayer | Uno strato da unire. |
-| options | JoinOptions | Parametri di unione. |
+| livello | VectorLayer | Un layer da unire. |
+| opzioni | JoinOptions | Parametri di join. |
 
 ### Valore di ritorno
 
-Un nuovo livello come risultato dell'unione di due livelli.
+Un nuovo layer come risultato dell'unione di due layer.
 
 ### Eccezioni
 
@@ -29,11 +29,11 @@ Un nuovo livello come risultato dell'unione di due livelli.
 | --- | --- |
 | ArgumentNullException | L'argomento è nullo. |
 
-### Guarda anche
+### Vedi anche
 
 * class [JoinOptions](../../../aspose.gis.relationship.joins/joinoptions/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

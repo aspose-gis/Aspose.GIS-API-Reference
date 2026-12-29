@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.IsEmpty
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon proprietà. Ottiene un valore che indica se questa istanza è vuota.
+title: "CurvePolygon.IsEmpty"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CurvePolygon. Restituisce un valore che indica se questa istanza è vuota"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.geometries/curvepolygon/isempty/
 ---
 ## CurvePolygon.IsEmpty property
 
-Ottiene un valore che indica se questa istanza è vuota.
+Restituisce un valore che indica se questa istanza è vuota.
 
 ```csharp
 public override bool IsEmpty { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza è vuota; Altrimenti,`false` .
+`true` se questa istanza è vuota; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

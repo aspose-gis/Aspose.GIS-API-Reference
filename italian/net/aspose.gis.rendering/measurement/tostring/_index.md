@@ -1,7 +1,7 @@
 ---
-title: Measurement.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: Measurement metodo. Restituisce questa istanza convertita in stringa.
+title: "Measurement.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Measurement. Restituisce questa istanza convertita in stringa"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.rendering/measurement/tostring/
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### Valore di ritorno
 
-Rappresentazione di stringa di questa istanza.
+Rappresentazione stringa di questa istanza.
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../measurement/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../measurement/)
+* assembly [Aspose.GIS](../../../)
 
 

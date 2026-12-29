@@ -1,14 +1,14 @@
 ---
-title: Class RasterColorizer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Colorizers.RasterColorizer classe. La classe radice astratta per il colorizzatore che esegue il rendering di un raster.
+title: "Classe RasterColorizer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Rendering.Colorizers.RasterColorizer classe. La classe radice astratta per il colorizzatore che renderizza un raster"
 type: docs
-weight: 1530
+weight: 3980
 url: /it/net/aspose.gis.rendering.colorizers/rastercolorizer/
 ---
 ## RasterColorizer class
 
-La classe radice astratta per il colorizzatore che esegue il rendering di un raster.
+La classe radice astratta per il colorizzatore che rende un raster.
 
 ```csharp
 public abstract class RasterColorizer
@@ -18,11 +18,11 @@ public abstract class RasterColorizer
 
 | Nome | Descrizione |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | Il[`NullColorizer`](../nullcolorizer/) non disegna nulla e salta di fatto il rendering delle celle a cui è applicato. |
+| static [Null](../../aspose.gis.rendering.colorizers/rastercolorizer/null/) { get; } | Il [`NullColorizer`](../nullcolorizer/) non disegna nulla e salta efficacemente il rendering delle celle a cui è applicato. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Colorizers](../../aspose.gis.rendering.colorizers/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SimpleMarker.StrokeColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleMarker proprietà. Specifica il colore e la trasparenza dati alla linea.
+title: "SimpleMarker.StrokeColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleMarker. Specifica il colore e la trasparenza applicati alla linea"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.rendering.symbolizers/simplemarker/strokecolor/
 ---
 ## SimpleMarker.StrokeColor property
 
-Specifica il colore e la trasparenza dati alla linea.
+Specifica il colore e la trasparenza assegnati alla linea.
 
 ```csharp
 public Color StrokeColor { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

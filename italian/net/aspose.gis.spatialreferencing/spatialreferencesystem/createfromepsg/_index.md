@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.CreateFromEpsg
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem metodo. Crea un sistema di riferimento spaziale basato sul codice EPSG specificato.
+title: "SpatialReferenceSystem.CreateFromEpsg"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo SpatialReferenceSystem. Crea un sistema di riferimento spaziale basato sul codice EPSG specificato"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/createfromepsg/
@@ -26,14 +26,14 @@ Un nuovo sistema di riferimento spaziale con il codice EPSG specificato.
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'argomentazione non è positiva. |
+| ArgumentOutOfRangeException | L'argomento non è positivo. |
 | NotSupportedException | Il codice EPSG specificato è sconosciuto. |
 
-### Guarda anche
+### Vedi anche
 
 * method [TryCreateFromEpsg](../trycreatefromepsg/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

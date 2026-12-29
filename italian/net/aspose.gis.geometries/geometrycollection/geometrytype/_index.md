@@ -1,28 +1,28 @@
 ---
-title: GeometryCollection.GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection proprietà. Ottiene il tipo di geometria.
+title: "GeometryCollection.GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeometryCollection. Restituisce il tipo della geometria"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geometries/geometrycollection/geometrytype/
 ---
 ## GeometryCollection.GeometryType property
 
-Ottiene il tipo di geometria.
+Ottiene il tipo della geometria.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il tipo di geometria.
+Il tipo della geometria.
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryType](../../geometrytype/)
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

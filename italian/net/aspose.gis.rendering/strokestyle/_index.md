@@ -1,9 +1,9 @@
 ---
-title: Enum StrokeStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.StrokeStyle enum. Specifica uno stile di tratto.
+title: "Enum StrokeStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enum Aspose.Gis.Rendering.StrokeStyle. Specifica uno stile di tratto"
 type: docs
-weight: 1800
+weight: 4250
 url: /it/net/aspose.gis.rendering/strokestyle/
 ---
 ## StrokeStyle enumeration
@@ -14,21 +14,21 @@ Specifica uno stile di tratto.
 public enum StrokeStyle
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Solid | `0` | Specifica una linea semplice. |
-| None | `1` | Specifica che non deve essere tracciata alcuna linea. |
+| None | `1` | Specifica che non deve essere disegnata alcuna linea. |
 | Dash | `2` | Specifica una linea tratteggiata. |
-| Dot | `3` | Specifica una linea tratteggiata. |
+| Dot | `3` | Specifica una linea puntinata. |
 | DashDot | `4` | Specifica punti e trattini alternati. |
-| DashDotDot | `5` | Specifica una linea trattino-punto-punto. |
-| Custom | `6` | Linea del modello tratteggiata personalizzata. |
+| DashDotDot | `5` | Specifica una linea tratto-punto-punto. |
+| Custom | `6` | Linea con modello di tratteggio personalizzato. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

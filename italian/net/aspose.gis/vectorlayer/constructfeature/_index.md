@@ -1,14 +1,14 @@
 ---
-title: VectorLayer.ConstructFeature
-second_title: Riferimento API Aspose.GIS per .NET
-description: VectorLayer metodo. Crea ma non aggiunge al layer una nuova feature con attributi corrispondenti alla raccolta di attributi di questo layer. Al termine dellimpostazione dei dati per la feature utilizzareAdd per aggiungere lelemento al layer.
+title: "VectorLayer.ConstructFeature"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "VectorLayer method. Crea, ma non aggiunge al layer, una nuova feature con attributi corrispondenti alla collezione di attributi di questo layer. Quando hai terminato di impostare i dati per la feature, usa Add per aggiungere la feature al layer"
 type: docs
 weight: 100
 url: /it/net/aspose.gis/vectorlayer/constructfeature/
 ---
 ## VectorLayer.ConstructFeature method
 
-Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti alla raccolta di attributi di questo layer. Al termine dell'impostazione dei dati per la feature, utilizzare[`Add`](../add/) per aggiungere l'elemento al layer.
+Crea (ma non aggiunge al layer) una nuova feature con attributi corrispondenti alla collezione di attributi di questo layer. Quando hai terminato di impostare i dati per la feature, usa [`Add`](../add/) per aggiungere la feature al layer.
 
 ```csharp
 public Feature ConstructFeature()
@@ -16,17 +16,17 @@ public Feature ConstructFeature()
 
 ### Valore di ritorno
 
-Una nuova funzionalità.
+Una nuova feature.
 
-### Osservazioni
+## Osservazioni
 
-Modifiche a[`Attributes`](../attributes/) non sono consentiti dopo aver chiamato questo metodo.
+Le modifiche a [`Attributes`](../attributes/) non sono consentite dopo aver chiamato questo metodo.
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../feature/)
 * class [VectorLayer](../)
-* spazio dei nomi [Aspose.Gis](../../vectorlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../vectorlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

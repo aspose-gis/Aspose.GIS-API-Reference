@@ -1,7 +1,7 @@
 ---
-title: Ellipsoid.SemiMajorAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: Ellipsoid proprietà. Semiasse maggiore dellellissoide.
+title: "Ellipsoid.SemiMajorAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Ellipsoid. Semiasse maggiore dell'ellissoide"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.spatialreferencing/ellipsoid/semimajoraxis/
@@ -14,10 +14,10 @@ Semiasse maggiore dell'ellissoide.
 public double SemiMajorAxis { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Ellipsoid](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

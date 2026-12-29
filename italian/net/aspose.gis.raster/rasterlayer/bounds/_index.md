@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Bounds
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer proprietà. Ottiene i limiti del raster.
+title: "RasterLayer.Bounds"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterLayer. Ottiene i limiti del raster"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.raster/rasterlayer/bounds/
 ---
 ## RasterLayer.Bounds property
 
-Ottiene i limiti del raster.
+Restituisce i limiti del raster.
 
 ```csharp
 public RasterRect Bounds { get; }
@@ -18,11 +18,11 @@ public RasterRect Bounds { get; }
 
 I limiti del raster.
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterRect](../../rasterrect/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

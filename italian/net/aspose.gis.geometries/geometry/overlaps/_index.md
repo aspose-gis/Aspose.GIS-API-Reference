@@ -1,7 +1,7 @@
 ---
-title: Geometry.Overlaps
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Determina se questa geometria si sovrappone a una geometria specificata.
+title: "Geometry.Overlaps"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Determina se questa geometria si sovrappone a una geometria specificata"
 type: docs
 weight: 290
 url: /it/net/aspose.gis.geometries/geometry/overlaps/
@@ -16,37 +16,41 @@ public bool Overlaps(IGeometry other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | IGeometry | Una geometria. |
+| altro | IGeometry | Una geometria. |
 
 ### Valore di ritorno
 
-`true` se questa geometria è "sovrapposta spazialmente" a un'altra geometria.`false` altrimenti.
+`true` se questa geometria "spatially overlaps" un'altra geometria. `false` altrimenti.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
-| ArgumentException | Una delle geometrie non è valida in modo tale che l'operazione non può essere completata. |
-| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) delle geometrie non sono equivalenti. Puoi usare[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziali . |
+| ArgumentNullException | L'argomento è `null`. |
+| ArgumentException | Una delle geometrie è invalida in modo tale che l'operazione non può essere completata. |
+| ArgumentException | [`SpatialReferenceSystem`](../../igeometry/spatialreferencesystem/) delle geometrie non sono equivalenti. È possibile utilizzare [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziale. |
 
-### Osservazioni
+## Osservazioni
 
-Questo metodo verifica se le geometrie sono sovrapposizioni in termini di matrice di intersezione DE-9IM. Due geometrie si sovrappongono se hanno alcuni ma non tutti i punti interni in comune e l'intersezione delle geometrie ha la stessa dimensione delle geometrie stesse. Per duePoint geometrie o dueSurface geometrie this metodo è equivalente a: Per dueLine geometrie questo metodo equivale a: Per due geometrie non uguali[`Dimension`](../../igeometry/dimension/) questo metodo restituisce sempre`false`. Vedere OpenGIS Simple Features Specification per maggiori dettagli su DE-9IM e sulla relazione di "sovrapposizione spaziale".
+Questo metodo verifica se le geometrie si sovrappongono in termini di matrice di intersezione DE-9IM. Due geometrie si sovrappongono se hanno alcuni, ma non tutti, i punti interni in comune e l'intersezione delle geometrie ha la stessa dimensione delle geometrie stesse. Per due geometrie Point o due geometrie Surface questo metodo è equivalente a:
 
 ```csharp
 this.Relate(other, "T*T***T**");
 ```
 
+Per due geometrie Line questo metodo è equivalente a:
+
 ```csharp
 this.Relate(other, "1*T***T**");
 ```
 
-### Guarda anche
+Per due geometrie con [`Dimension`](../../igeometry/dimension/) non uguale, questo metodo restituisce sempre `false`. Consultare la Specifica OpenGIS Simple Features per ulteriori dettagli su DE-9IM e sulla relazione "spatially overlaps".
+
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

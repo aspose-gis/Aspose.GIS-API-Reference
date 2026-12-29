@@ -1,42 +1,42 @@
 ---
-title: Enum GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.GeometryType enum. Il tipo di geometria in un livello.
+title: "Enum GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Geometries.GeometryType enum. Il tipo di una geometria in un layer"
 type: docs
-weight: 950
+weight: 2730
 url: /it/net/aspose.gis.geometries/geometrytype/
 ---
 ## GeometryType enumeration
 
-Il tipo di geometria in un livello.
+Il tipo di una geometria in un livello.
 
 ```csharp
 public enum GeometryType
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Null | `0` | Il tipo di geometria non è impostato. |
 | Mixed | `1` | Il tipo di geometria è misto. |
-| Point | `2` | La geometria è an[`IPoint`](../ipoint/) . |
-| LineString | `3` | La geometria è an[`ILineString`](../ilinestring/) . |
-| LinearRing | `4` | La geometria è an[`ILinearRing`](../ilinearring/) . |
-| CircularString | `5` | La geometria è an[`ICircularString`](../icircularstring/) . |
-| CompoundCurve | `6` | La geometria è an[`ICompoundCurve`](../icompoundcurve/) . |
-| CurvePolygon | `7` | La geometria è an[`ICurvePolygon`](../icurvepolygon/) . |
-| Polygon | `8` | La geometria è an[`IPolygon`](../ipolygon/) . |
-| MultiPoint | `9` | La geometria è an[`IMultiPoint`](../imultipoint/) . |
-| MultiCurve | `10` | La geometria è an[`IMultiCurve`](../imulticurve/) . |
-| MultiLineString | `11` | La geometria è an[`IMultiLineString`](../imultilinestring/) . |
-| MultiSurface | `12` | La geometria è an[`IMultiSurface`](../imultisurface/) . |
-| MultiPolygon | `13` | La geometria è an[`IMultiPolygon`](../imultipolygon/) . |
-| GeometryCollection | `14` | La geometria è an[`IGeometryCollection`](../igeometrycollection/) . |
+| Point | `2` | La geometria è un [`IPoint`](../ipoint/). |
+| LineString | `3` | La geometria è un [`ILineString`](../ilinestring/). |
+| LinearRing | `4` | La geometria è un [`ILinearRing`](../ilinearring/). |
+| CircularString | `5` | La geometria è un [`ICircularString`](../icircularstring/). |
+| CompoundCurve | `6` | La geometria è un [`ICompoundCurve`](../icompoundcurve/). |
+| CurvePolygon | `7` | La geometria è un [`ICurvePolygon`](../icurvepolygon/). |
+| Polygon | `8` | La geometria è un [`IPolygon`](../ipolygon/). |
+| MultiPoint | `9` | La geometria è un [`IMultiPoint`](../imultipoint/). |
+| MultiCurve | `10` | La geometria è un [`IMultiCurve`](../imulticurve/). |
+| MultiLineString | `11` | La geometria è un [`IMultiLineString`](../imultilinestring/). |
+| MultiSurface | `12` | La geometria è un [`IMultiSurface`](../imultisurface/). |
+| MultiPolygon | `13` | La geometria è un [`IMultiPolygon`](../imultipolygon/). |
+| GeometryCollection | `14` | La geometria è un [`IGeometryCollection`](../igeometrycollection/). |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

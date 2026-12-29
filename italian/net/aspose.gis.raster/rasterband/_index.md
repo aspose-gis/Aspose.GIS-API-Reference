@@ -1,9 +1,9 @@
 ---
-title: Class RasterBand
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster.RasterBand classe. Contiene dati su una banda raster.
+title: "Classe RasterBand"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Raster.RasterBand. Contiene dati su una banda raster"
 type: docs
-weight: 1360
+weight: 3800
 url: /it/net/aspose.gis.raster/rasterband/
 ---
 ## RasterBand class
@@ -18,13 +18,13 @@ public class RasterBand : IRasterBand
 
 | Nome | Descrizione |
 | --- | --- |
-| [RasterBand](rasterband/)(BandTypes) | Crea un'istanza di`RasterBand` . |
+| [RasterBand](rasterband/)(BandTypes) | Crea un'istanza di `RasterBand`. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Ottiene il tipo di valori archiviati in ogni cella. |
+| [DataType](../../aspose.gis.raster/rasterband/datatype/) { get; } | Ottiene il tipo di valori memorizzati in ogni cella. |
 
 ## Metodi
 
@@ -32,10 +32,10 @@ public class RasterBand : IRasterBand
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rasterband/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterBand](../irasterband/)
-* spazio dei nomi [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

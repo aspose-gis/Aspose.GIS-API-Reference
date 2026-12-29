@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.AxisesOrder
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystemParameters proprietà. Ordine degli assi. Limpostazione predefinita èXYZ .
+title: "GeocentricSpatialReferenceSystemParameters.AxisesOrder"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeocentricSpatialReferenceSystemParameters. Ordine degli assi. Il valore predefinito è XYZ"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/axisesorder/
 ---
 ## GeocentricSpatialReferenceSystemParameters.AxisesOrder property
 
-Ordine degli assi. L'impostazione predefinita èXYZ .
+Ordine degli assi. Predefinito è XYZ.
 
 ```csharp
 public GeocentricAxisesOrder AxisesOrder { get; set; }
@@ -18,13 +18,13 @@ public GeocentricAxisesOrder AxisesOrder { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Lanciato in setter quando argument non è un membro enum valido. |
+| ArgumentException | Generato nel setter quando l'argomento non è un membro enum valido. |
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeocentricAxisesOrder](../../geocentricaxisesorder/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

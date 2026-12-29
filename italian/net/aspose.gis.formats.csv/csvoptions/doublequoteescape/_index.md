@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.DoubleQuoteEscape
-second_title: Riferimento API Aspose.GIS per .NET
-description: CsvOptions proprietà. Recupera o imposta un carattere utilizzato come lettera di escape per le virgolette. Il valore predefinito è .
+title: "CsvOptions.DoubleQuoteEscape"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CsvOptions. Ottiene o imposta un carattere usato come lettera di escape per i doppi apici. Il valore predefinito è"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.formats.csv/csvoptions/doublequoteescape/
 ---
 ## CsvOptions.DoubleQuoteEscape property
 
-Recupera o imposta un carattere utilizzato come lettera di escape per le virgolette. Il valore predefinito è '"'.
+Ottiene o imposta il carattere usato come escape per le virgolette doppie. Il valore predefinito è '\\"'.
 
 ```csharp
 public char DoubleQuoteEscape { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CsvOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

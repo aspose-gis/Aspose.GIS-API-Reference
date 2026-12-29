@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystemParameters.LinearUnit
-second_title: Riferimento API Aspose.GIS per .NET
-description: ProjectedSpatialReferenceSystemParameters proprietà. Unità da utilizzare in questo SRS. Limpostazione predefinita èMeter .
+title: "ProjectedSpatialReferenceSystemParameters.LinearUnit"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "ProjectedSpatialReferenceSystemParameters property. Unità da utilizzare in questo SRS. Il valore predefinito è Meter."
 type: docs
 weight: 40
 url: /it/net/aspose.gis.spatialreferencing/projectedspatialreferencesystemparameters/linearunit/
 ---
 ## ProjectedSpatialReferenceSystemParameters.LinearUnit property
 
-Unità da utilizzare in questo SRS. L'impostazione predefinita è[`Meter`](../../unit/meter/) .
+Unità da utilizzare in questo SRS. Il valore predefinito è [`Meter`](../../unit/meter/).
 
 ```csharp
 public Unit LinearUnit { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Unit](../../unit/)
 * class [ProjectedSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

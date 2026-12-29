@@ -1,14 +1,14 @@
 ---
-title: Class VectorSymbolizer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer classe. La classe radice astratta per i simboli che visualizzano le caratteristiche vettoriali.
+title: "Classe VectorSymbolizer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.VectorSymbolizer. La classe astratta di base per i simbolizzatori che renderizzano feature vettoriali"
 type: docs
-weight: 1970
+weight: 4420
 url: /it/net/aspose.gis.rendering.symbolizers/vectorsymbolizer/
 ---
 ## VectorSymbolizer class
 
-La classe radice astratta per i simboli che visualizzano le caratteristiche vettoriali.
+La classe radice astratta per i simbolizzatori che rendono feature vettoriali.
 
 ```csharp
 public abstract class VectorSymbolizer
@@ -18,11 +18,11 @@ public abstract class VectorSymbolizer
 
 | Nome | Descrizione |
 | --- | --- |
-| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | Il[`NullVectorSymbolizer`](../nullvectorsymbolizer/) non disegna nulla ed effettivamente salta il rendering di una geometria a cui è applicato. |
+| static [Null](../../aspose.gis.rendering.symbolizers/vectorsymbolizer/null/) { get; } | The [`NullVectorSymbolizer`](../nullvectorsymbolizer/) non disegna nulla e salta efficacemente il rendering di una geometria a cui è applicato. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

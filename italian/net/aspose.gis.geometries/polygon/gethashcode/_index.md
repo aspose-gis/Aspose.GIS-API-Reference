@@ -1,14 +1,14 @@
 ---
-title: Polygon.GetHashCode
-second_title: Riferimento API Aspose.GIS per .NET
-description: Polygon metodo. Funge da funzione hash predefinita.
+title: "Polygon.GetHashCode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Polygon. Funziona come la funzione hash predefinita"
 type: docs
 weight: 120
 url: /it/net/aspose.gis.geometries/polygon/gethashcode/
 ---
 ## Polygon.GetHashCode method
 
-Funge da funzione hash predefinita.
+Funziona come funzione hash predefinita.
 
 ```csharp
 public override int GetHashCode()
@@ -18,10 +18,10 @@ public override int GetHashCode()
 
 Un codice hash per l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [Polygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../polygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

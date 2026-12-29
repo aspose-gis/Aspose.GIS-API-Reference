@@ -1,14 +1,14 @@
 ---
-title: RasterExpressionContext.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterExpressionContext metodo. Restituisce il nome del tipo completo di questa istanza.
+title: "RasterExpressionContext.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterExpressionContext. Restituisce il nome di tipo completamente qualificato di questa istanza"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.raster/rasterexpressioncontext/tostring/
 ---
 ## RasterExpressionContext.ToString method
 
-Restituisce il nome del tipo completo di questa istanza.
+Restituisce il nome completo del tipo di questa istanza.
 
 ```csharp
 public override string ToString()
@@ -16,12 +16,12 @@ public override string ToString()
 
 ### Valore di ritorno
 
-Il nome del tipo completo.
+Il nome di tipo completamente qualificato.
 
-### Guarda anche
+### Vedi anche
 
 * struct [RasterExpressionContext](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

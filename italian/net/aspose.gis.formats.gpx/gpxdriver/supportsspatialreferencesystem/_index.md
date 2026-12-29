@@ -1,7 +1,7 @@
 ---
-title: GpxDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: GpxDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "GpxDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GpxDriver method. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.gpx/gpxdriver/supportsspatialreferencesystem/
@@ -22,15 +22,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Osservazioni
+## Osservazioni
 
 Per GPX, l'unico sistema di riferimento spaziale supportato è WGS84.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [GpxDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Gpx](../../gpxdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

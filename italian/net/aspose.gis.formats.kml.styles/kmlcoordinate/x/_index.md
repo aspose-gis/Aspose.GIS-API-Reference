@@ -1,23 +1,23 @@
 ---
-title: KmlCoordinate.X
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlCoordinate proprietà. La componente X di un punto. Il valore predefinito è 05.
+title: "KmlCoordinate.X"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlCoordinate. La componente X di un punto. Valore predefinito è 0.5"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmlcoordinate/x/
 ---
 ## KmlCoordinate.X property
 
-La componente X di un punto. Il valore predefinito è 0,5.
+Il componente X di un punto. Il valore predefinito è 0.5.
 
 ```csharp
 public double X { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlCoordinate](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmlcoordinate/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: ISurface.ToLinearGeometry
-second_title: Riferimento API Aspose.GIS per .NET
-description: ISurface metodo. Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando limpostazione predefinitatolleranza .
+title: "ISurface.ToLinearGeometry"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo ISurface. Ottiene una versione approssimativa o equivalente senza curve di questa geometria usando la tolleranza predefinita"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geometries/isurface/tolineargeometry/
 ---
 ## ToLinearGeometry() {#tolineargeometry}
 
-Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'impostazione predefinita`tolleranza` .
+Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` predefinita.
 
 ```csharp
 public IPolygon ToLinearGeometry()
@@ -16,26 +16,26 @@ public IPolygon ToLinearGeometry()
 
 ### Valore di ritorno
 
-A[`IPolygon`](../../ipolygon/) che si avvicina o equivale a questo`ISuperficie`. Questo è l'equivalente di`ToLinearGeometry` con predefinito`tolleranza` . Predefinito`tolleranza` Il valore di s dipende da[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) di questa geometria:  Per la tolleranza SRS prevista è di 0,001 metri (in unità SRS) Per la tolleranza SRS geografica è`1e-5` gradi (in unità SRS) Per Tolleranza SRS sconosciuta è`1e-5` Per maggiori dettagli su quali trasformazioni vengono applicate fare riferimento a`ToLinearGeometry` specifica.
+Un [`IPolygon`](../../ipolygon/) che approssima o è equivalente a questo `ISurface`. Questo è l'equivalente di `ToLinearGeometry` con la `tolerance` predefinita. Il valore della `tolerance` predefinita dipende dal [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) di questa geometria:  Per SRS proiettato la tolleranza è 0.001 metri (nelle unità SRS)  Per SRS geografico la tolleranza è `1e-5` gradi (nelle unità SRS)  Per SRS sconosciuto la tolleranza è `1e-5` Per ulteriori dettagli su quali trasformazioni vengono applicate, consultare la specifica di `ToLinearGeometry`.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Questa geometria non è valida in modo tale che l'operazione non può essere completata. |
+| InvalidOperationException | Questa geometria è invalida in modo tale che l'operazione non può essere completata. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPolygon](../../ipolygon/)
 * interface [ISurface](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../isurface/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## ToLinearGeometry(double) {#tolineargeometry_1}
 
-Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'oggetto specificato`tolleranza` .
+Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` specificata.
 
 ```csharp
 public IPolygon ToLinearGeometry(double tolerance)
@@ -43,24 +43,24 @@ public IPolygon ToLinearGeometry(double tolerance)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tolerance | Double | Il`tolleranza`usare. Il risultato è garantito per essere inferiore a`tolleranza` lontano dalla geometria curva, a meno che il numero di punti necessari per linearizzare la geometria non superi il massimo per quadrante, attualmente pari a 10000 punti. |
+| tolleranza | Double | La `tolerance` da utilizzare. Il risultato è garantito essere inferiore a `tolerance` rispetto alla geometria curva, a meno che il numero di punti necessario per linearizzare la geometria superi il massimo per quadrante, attualmente pari a 10000 punti. |
 
 ### Valore di ritorno
 
-A[`IPolygon`](../../ipolygon/) che si avvicina o equivale a questo`ISuperficie` :  Se questo oggetto è[`IPolygon`](../../ipolygon/) stesso il risultato è equivalente a questo oggetto Se questo oggetto non lo è[`IPolygon`](../../ipolygon/) è linearizzato e[`IPolygon`](../../ipolygon/) è creato
+Un [`IPolygon`](../../ipolygon/) che approssima o è equivalente a questo `ISurface`:  Se questo oggetto è già un [`IPolygon`](../../ipolygon/) il risultato è equivalente a questo oggetto Se questo oggetto non è un [`IPolygon`](../../ipolygon/) viene linearizzato e viene creato un [`IPolygon`](../../ipolygon/)
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | `tolleranza` è minore o uguale a`0` . |
-| InvalidOperationException | Questa geometria non è valida in modo tale che l'operazione non può essere completata. |
+| ArgumentOutOfRangeException | `tolerance` è minore o uguale a `0`. |
+| InvalidOperationException | Questa geometria è invalida in modo tale che l'operazione non può essere completata. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPolygon](../../ipolygon/)
 * interface [ISurface](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../isurface/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../isurface/)
+* assembly [Aspose.GIS](../../../)
 
 

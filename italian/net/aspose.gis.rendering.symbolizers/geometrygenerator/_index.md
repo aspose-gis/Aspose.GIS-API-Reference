@@ -1,14 +1,14 @@
 ---
-title: Class GeometryGenerator
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.Symbolizers.GeometryGenerator classe. Decora un simbolo per modificare la geometria dellelemento prima del rendering.
+title: "Classe GeometryGenerator"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.Symbolizers.GeometryGenerator. Decora un simbolizzatore per modificare la geometria delle feature prima del rendering"
 type: docs
-weight: 1810
+weight: 4260
 url: /it/net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ---
 ## GeometryGenerator class
 
-Decora un simbolo per modificare la geometria dell'elemento prima del rendering.
+Decora un symbolizer per modificare la geometria della feature prima del rendering.
 
 ```csharp
 public class GeometryGenerator : VectorSymbolizer
@@ -18,19 +18,19 @@ public class GeometryGenerator : VectorSymbolizer
 
 | Nome | Descrizione |
 | --- | --- |
-| [GeometryGenerator](geometrygenerator/)() | Default_Costruttore |
+| [GeometryGenerator](geometrygenerator/)() | Il costruttore predefinito. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Fornisce un modo per sostituire la geometria della feature con una modificata per un simbolo. L'impostazione predefinita è`null` (usa la geometria della feature così com'è). |
-| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Specifica un simbolo da applicare alla geometria modificata. L'impostazione predefinita è`NullVectorSymbolizer` . |
+| [Expression](../../aspose.gis.rendering.symbolizers/geometrygenerator/expression/) { get; set; } | Fornisce un modo per sostituire la geometria della feature con una modificata per un simbolizzatore. Il valore predefinito è `null` (usa la geometria della feature così com'è). |
+| [Symbolizer](../../aspose.gis.rendering.symbolizers/geometrygenerator/symbolizer/) { get; set; } | Specifica un simbolizzatore da applicare alla geometria modificata. Il valore predefinito è `NullVectorSymbolizer`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorSymbolizer](../vectorsymbolizer/)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../aspose.gis.rendering.symbolizers/)
+* assembly [Aspose.GIS](../../)
 
 

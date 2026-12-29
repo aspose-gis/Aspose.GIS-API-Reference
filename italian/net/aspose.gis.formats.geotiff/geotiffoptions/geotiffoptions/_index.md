@@ -1,23 +1,23 @@
 ---
-title: GeoTiffOptions.GeoTiffOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeoTiffOptions costruttore. Crea nuova istanza.
+title: "GeoTiffOptions.GeoTiffOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeoTiffOptions costruttore. Crea nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.geotiff/geotiffoptions/geotiffoptions/
 ---
 ## GeoTiffOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public GeoTiffOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeoTiffOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoTiff](../../geotiffoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

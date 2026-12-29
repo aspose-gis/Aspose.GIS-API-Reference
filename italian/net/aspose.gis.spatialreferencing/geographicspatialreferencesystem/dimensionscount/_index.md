@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystem.DimensionsCount
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeographicSpatialReferenceSystem proprietà. Restituisce il conteggio delle dimensioni in questo SRS. Per lSRS geografico può essere due  se si tratta di un SRS geografico singolo. tre  se si tratta di un SRS composto che consiste in un SRS geografico singolo bidimensionale e verticale che aggiunge la terza dimensione.
+title: "GeographicSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeographicSpatialReferenceSystem. Restituisce il conteggio delle dimensioni in questo SRS. Per un SRS geografico questo può essere due se è un SRS geografico singolo. tre se è un SRS composto che consiste in un singolo SRS geografico bidimensionale e un SRS verticale che aggiunge la terza dimensione"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/dimensionscount/
 ---
 ## GeographicSpatialReferenceSystem.DimensionsCount property
 
-Restituisce il conteggio delle dimensioni in questo SRS. Per l'SRS geografico può essere: due - se si tratta di un SRS geografico singolo. tre - se si tratta di un SRS composto, che consiste in un SRS geografico singolo, bidimensionale e verticale, che aggiunge la terza dimensione.
+Restituisce il conteggio delle dimensioni in questo SRS. Per un SRS geografico può essere: due - se è un singolo SRS geografico. tre - se è un SRS composto, che consiste in un singolo SRS geografico bidimensionale e un SRS verticale, che aggiunge la terza dimensione.
 
 ```csharp
 public abstract int DimensionsCount { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

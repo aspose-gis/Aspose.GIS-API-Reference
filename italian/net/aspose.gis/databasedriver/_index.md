@@ -1,14 +1,14 @@
 ---
-title: Class DatabaseDriver
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.DatabaseDriver classe. Un driver per uno specifico formato basato su database.
+title: "Classe DatabaseDriver"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.DatabaseDriver class. Un driver per un formato basato su un database specifico"
 type: docs
-weight: 60
+weight: 1410
 url: /it/net/aspose.gis/databasedriver/
 ---
 ## DatabaseDriver class
 
-Un driver per uno specifico formato basato su database.
+Un driver per un formato basato su un database specifico.
 
 ```csharp
 public abstract class DatabaseDriver : Driver
@@ -18,12 +18,12 @@ public abstract class DatabaseDriver : Driver
 
 | Nome | Descrizione |
 | --- | --- |
-| abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Apre il set di dati. |
+| abstract [OpenDataset](../../aspose.gis/databasedriver/opendataset/)(IDbConnection) | Apre il dataset. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Driver](../driver/)
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

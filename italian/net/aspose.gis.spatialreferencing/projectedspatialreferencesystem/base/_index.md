@@ -1,24 +1,24 @@
 ---
-title: ProjectedSpatialReferenceSystem.Base
-second_title: Riferimento API Aspose.GIS per .NET
-description: ProjectedSpatialReferenceSystem proprietà. SRS geografico a cuiProjection è stato applicato per ottenere questo SRS.
+title: "ProjectedSpatialReferenceSystem.Base"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà ProjectedSpatialReferenceSystem. SRS geografico al quale è stata applicata la Projection per ottenere questo SRS"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.spatialreferencing/projectedspatialreferencesystem/base/
 ---
 ## ProjectedSpatialReferenceSystem.Base property
 
-SRS geografico a cui[`Projection`](../projection/) è stato applicato per ottenere questo SRS.
+SRS geografico al quale è stata applicata la [`Projection`](../projection/) per ottenere questo SRS.
 
 ```csharp
 public abstract GeographicSpatialReferenceSystem Base { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicSpatialReferenceSystem](../../geographicspatialreferencesystem/)
 * class [ProjectedSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projectedspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

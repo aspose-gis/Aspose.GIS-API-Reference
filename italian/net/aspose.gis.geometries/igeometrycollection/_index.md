@@ -1,14 +1,14 @@
 ---
-title: Interface IGeometryCollection
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.IGeometryCollection interfaccia. AIGeometryCollection è unIGeometry ovvero una raccolta di una o più geometrie.
+title: "Interfaccia IGeometryCollection"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Geometries.IGeometryCollection. Una IGeometryCollection è una IGeometry che è una collezione di una o più geometrie."
 type: docs
-weight: 1010
+weight: 2790
 url: /it/net/aspose.gis.geometries/igeometrycollection/
 ---
 ## IGeometryCollection interface
 
-A`IGeometryCollection` è un[`IGeometry`](../igeometry/) ovvero una raccolta di una o più geometrie.
+Una `IGeometryCollection` è una [`IGeometry`](../igeometry/) che è una collezione di una o più geometrie.
 
 ```csharp
 public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeometryCollection>, 
@@ -19,23 +19,23 @@ public interface IGeometryCollection : IEnumerable<IGeometry>, IEquatable<IGeome
 
 | Nome | Descrizione |
 | --- | --- |
-| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Ottiene il numero di geometrie in questa raccolta. |
-| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Ottiene a[`IGeometry`](../igeometry/) all'indice specificato. |
+| [Count](../../aspose.gis.geometries/igeometrycollection/count/) { get; } | Restituisce il numero di geometrie in questa collezione. |
+| [Item](../../aspose.gis.geometries/igeometrycollection/item/) { get; } | Restituisce un [`IGeometry`](../igeometry/) all'indice specificato. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Trova un punto che si trova sicuramente su una delle superfici di questa raccolta. |
+| [GetPointOnSurface](../../aspose.gis.geometries/igeometrycollection/getpointonsurface/)() | Trova un punto garantito essere su una delle superfici in questa collezione. |
 | [ReplacePolygonsByLines](../../aspose.gis.geometries/igeometrycollection/replacepolygonsbylines/)() | Ottiene i poligoni rappresentati come linee di questa geometria. |
 | [ToEditable](../../aspose.gis.geometries/igeometrycollection/toeditable/)() | Ottiene una copia modificabile di questa geometria. |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'impostazione predefinita`tolleranza` . |
-| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Ottiene una versione non curva approssimativa o equivalente di questa geometria utilizzando l'oggetto specificato`tolleranza` . |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry)() | Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` predefinita. |
+| [ToLinearGeometry](../../aspose.gis.geometries/igeometrycollection/tolineargeometry/#tolineargeometry_1)(double) | Restituisce una versione approssimativa o equivalente senza curve di questa geometria usando la `tolerance` specificata. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../igeometry/)
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

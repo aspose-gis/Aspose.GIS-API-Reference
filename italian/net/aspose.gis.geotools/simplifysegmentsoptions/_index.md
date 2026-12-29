@@ -1,14 +1,14 @@
 ---
-title: Class SimplifySegmentsOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.GeoTools.SimplifySegmentsOptions classe. Opzioni perSimplifySegments .
+title: "Classe SimplifySegmentsOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.GeoTools.SimplifySegmentsOptions. Opzioni per SimplifySegments"
 type: docs
-weight: 860
+weight: 2620
 url: /it/net/aspose.gis.geotools/simplifysegmentsoptions/
 ---
 ## SimplifySegmentsOptions class
 
-Opzioni per[`SimplifySegments`](../geometryoperations/simplifysegments/) .
+Opzioni per [`SimplifySegments`](../geometryoperations/simplifysegments/).
 
 ```csharp
 public class SimplifySegmentsOptions
@@ -18,14 +18,14 @@ public class SimplifySegmentsOptions
 
 | Nome | Descrizione |
 | --- | --- |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Crea un'istanza con campi init per impostazione predefinita. |
-| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Crea una copia dell'istanza`SimplifySegmentsOptions` . |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor)() | Crea un'istanza con i campi di inizializzazione predefiniti. |
+| [SimplifySegmentsOptions](simplifysegmentsoptions/#constructor_1)(SimplifySegmentsOptions) | Crea una copia dell'istanza `SimplifySegmentsOptions`. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Il parametro per il controllo è il punto vicino al segmento di linea. Il valore predefinito è 0. |
+| [Distance](../../aspose.gis.geotools/simplifysegmentsoptions/distance/) { get; set; } | Parametro per verificare se il punto è vicino al segmento di linea. Il valore predefinito è 0. |
 
 ## Metodi
 
@@ -33,9 +33,9 @@ public class SimplifySegmentsOptions
 | --- | --- |
 | [Clone](../../aspose.gis.geotools/simplifysegmentsoptions/clone/)() | Crea una copia dell'oggetto. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

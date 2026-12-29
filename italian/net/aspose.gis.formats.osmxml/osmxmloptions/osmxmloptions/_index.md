@@ -1,23 +1,23 @@
 ---
-title: OsmXmlOptions.OsmXmlOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: OsmXmlOptions costruttore. Crea nuova istanza.
+title: "OsmXmlOptions.OsmXmlOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore OsmXmlOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.osmxml/osmxmloptions/osmxmloptions/
 ---
 ## OsmXmlOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public OsmXmlOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [OsmXmlOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.OsmXml](../../osmxmloptions/)
+* assembly [Aspose.GIS](../../../)
 
 

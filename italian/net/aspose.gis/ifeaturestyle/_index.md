@@ -1,22 +1,22 @@
 ---
-title: Interface IFeatureStyle
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.IFeatureStyle interfaccia. La classe radice dellinterfaccia della gerarchia degli stili di funzionalità.
+title: "Interfaccia IFeatureStyle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.IFeatureStyle. La classe radice dell'interfaccia della gerarchia degli stili delle feature"
 type: docs
-weight: 1260
+weight: 3040
 url: /it/net/aspose.gis/ifeaturestyle/
 ---
 ## IFeatureStyle interface
 
-La classe radice dell'interfaccia della gerarchia degli stili di funzionalità.
+La classe radice dell'interfaccia della gerarchia degli stili delle feature.
 
 ```csharp
 public interface IFeatureStyle
 ```
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.IsSingle
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Restituisce se questo SRS è singolo non ununione di due SRS.
+title: "SpatialReferenceSystem.IsSingle"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Restituisce se questo SRS è singolo e non un'unione di due SRS"
 type: docs
 weight: 140
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/issingle/
@@ -14,14 +14,14 @@ Restituisce se questo SRS è singolo (non un'unione di due SRS).
 public bool IsSingle { get; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-In WKT questo è qualsiasi sistema di coordinate, tranne COMPD_CS.
+In WKT questo è qualsiasi sistema di coordinate, eccetto COMPD_CS.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

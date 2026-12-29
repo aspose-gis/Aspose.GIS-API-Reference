@@ -1,9 +1,9 @@
 ---
-title: Interface IRasterCellSize
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster.IRasterCellSize interfaccia. Descrive le dimensioni la scala e la rotazione di una cella raster su una mappa.
+title: "Interfaccia IRasterCellSize"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Interfaccia Aspose.Gis.Raster.IRasterCellSize. Descrive la scala di dimensione e la rotazione di una cella raster su una mappa"
 type: docs
-weight: 1340
+weight: 3780
 url: /it/net/aspose.gis.raster/irastercellsize/
 ---
 ## IRasterCellSize interface
@@ -18,16 +18,16 @@ public interface IRasterCellSize
 
 | Nome | Descrizione |
 | --- | --- |
-| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Ottiene l'altezza della cella o del pixel, sempre positiva. |
-| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Ottiene il componente x della cella o la larghezza in pixel (scala x). |
-| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Ottiene il componente y della cella o l'altezza in pixel (scala y), generalmente negativa. |
-| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Ottiene il componente x della cella o l'altezza in pixel (x-skew). |
-| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Ottiene il componente y della cella o la larghezza in pixel (y-skew). |
-| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Ottiene la larghezza della cella o del pixel, sempre positiva. |
+| [Height](../../aspose.gis.raster/irastercellsize/height/) { get; } | Restituisce l'altezza della cella o del pixel, sempre positiva. |
+| [ScaleX](../../aspose.gis.raster/irastercellsize/scalex/) { get; } | Restituisce la componente x della larghezza della cella o del pixel (scala x). |
+| [ScaleY](../../aspose.gis.raster/irastercellsize/scaley/) { get; } | Restituisce la componente y dell'altezza della cella o del pixel (scala y), tipicamente negativa. |
+| [SkewX](../../aspose.gis.raster/irastercellsize/skewx/) { get; } | Restituisce la componente x dell'altezza della cella o del pixel (skew x). |
+| [SkewY](../../aspose.gis.raster/irastercellsize/skewy/) { get; } | Restituisce la componente y della larghezza della cella o del pixel (skew y). |
+| [Width](../../aspose.gis.raster/irastercellsize/width/) { get; } | Restituisce la larghezza della cella o del pixel, sempre positiva. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

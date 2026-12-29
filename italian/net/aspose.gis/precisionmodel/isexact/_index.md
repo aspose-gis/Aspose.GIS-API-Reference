@@ -1,7 +1,7 @@
 ---
-title: PrecisionModel.IsExact
-second_title: Riferimento API Aspose.GIS per .NET
-description: PrecisionModel proprietà. Ottiene un valore che indica se questo modello di precisione è esatto.
+title: "PrecisionModel.IsExact"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà PrecisionModel. Ottiene un valore che indica se questo modello di precisione è esatto."
 type: docs
 weight: 30
 url: /it/net/aspose.gis/precisionmodel/isexact/
@@ -14,14 +14,14 @@ Ottiene un valore che indica se questo modello di precisione è esatto.
 public bool IsExact { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questo modello di precisione è esatto;`false` Altrimenti.
+`true` se questo modello di precisione è esatto; `false` altrimenti.
 
-### Guarda anche
+### Vedi anche
 
 * class [PrecisionModel](../)
-* spazio dei nomi [Aspose.Gis](../../precisionmodel/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../precisionmodel/)
+* assembly [Aspose.GIS](../../../)
 
 

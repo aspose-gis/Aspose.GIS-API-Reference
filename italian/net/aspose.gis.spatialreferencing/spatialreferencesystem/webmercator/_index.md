@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.WebMercator
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. Web Mercator EPSG3857 sistema di riferimento spaziale.
+title: "SpatialReferenceSystem.WebMercator"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. Sistema di riferimento spaziale Web Mercator EPSG3857."
 type: docs
 weight: 310
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/webmercator/
@@ -14,11 +14,11 @@ Web Mercator (EPSG:3857) sistema di riferimento spaziale.
 public static ProjectedSpatialReferenceSystem WebMercator { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

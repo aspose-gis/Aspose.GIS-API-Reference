@@ -1,9 +1,9 @@
 ---
-title: Enum PointFormats
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.PointFormats enum. PointFormats sono usati per convertire le coordinate in testo.
+title: "Enum PointFormats"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.PointFormats enum. PointFormats sono usati per convertire le coordinate in testo"
 type: docs
-weight: 1300
+weight: 3690
 url: /it/net/aspose.gis/pointformats/
 ---
 ## PointFormats enumeration
@@ -14,20 +14,24 @@ url: /it/net/aspose.gis/pointformats/
 public enum PointFormats
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| DecimalDegrees | `0` | Formato gradi decimali (DD). |
+| DecimalDegrees | `0` | Formato Gradi Decimali (DD). |
 | DegreeMinutesSeconds | `1` | Formato Gradi Minuti Secondi (DMS). |
-| DegreeDecimalMinutes | `2` | Formato Gradi Decimal Minuti (DDM). |
-| GeoRef | `3` | Sistema di riferimento geografico mondiale. |
-| Mgrs | `4` | Sistema di riferimento della rete militare con dato WGS 84. |
-| Usng | `5` | Rete nazionale degli Stati Uniti con dato WGS 84. |
+| DegreeDecimalMinutes | `2` | Formato Gradi Minuti Decimali (DDM). |
+| GeoRef | `3` | Sistema di Riferimento Geografico Mondiale. |
+| Mgrs | `4` | Sistema di Riferimento a Griglia Militare con datum WGS 84. |
+| Usng | `5` | Griglia Nazionale degli Stati Uniti con datum WGS 84. |
+| Gars | `6` | Sistema di Riferimento di Area Globale |
+| PlusCode | `7` | Il Codice di Posizione Aperta (OLC) o Plus Code |
+| Maidenhead | `8` | Il Sistema di Localizzazione Maidenhead (noto anche come QTH Locator e IARU Locator) |
+| Utm | `9` | Mercatore Trasverso Universale |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

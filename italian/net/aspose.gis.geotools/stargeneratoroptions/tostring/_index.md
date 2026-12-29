@@ -1,7 +1,7 @@
 ---
-title: StarGeneratorOptions.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: StarGeneratorOptions metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "StarGeneratorOptions.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo StarGeneratorOptions. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.geotools/stargeneratoroptions/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [StarGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../stargeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

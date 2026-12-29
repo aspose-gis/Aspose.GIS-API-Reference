@@ -1,28 +1,28 @@
 ---
-title: MarkerCluster.FeaturesBasedConfiguration
-second_title: Riferimento API Aspose.GIS per .NET
-description: MarkerCluster proprietà. Un callback che viene utilizzato per configurare questo simbolo prima di eseguire il rendering di un centro cluster.
+title: "MarkerCluster.FeaturesBasedConfiguration"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà MarkerCluster. Un callback utilizzato per configurare questo symbolizer prima del rendering di un centro cluster"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering.symbolizers/markercluster/featuresbasedconfiguration/
 ---
 ## MarkerCluster.FeaturesBasedConfiguration property
 
-Un callback che viene utilizzato per configurare questo simbolo prima di eseguire il rendering di un centro cluster.
+Una callback utilizzata per configurare questo simbolizzatore prima del rendering di un centro di cluster.
 
 ```csharp
 public Action<IEnumerable<Feature>, MarkerCluster> FeaturesBasedConfiguration { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Questo callback viene richiamato prima del rendering di ogni centro cluster. Accetta caratteristiche che stanno per essere renderizzate e un clone di questo simbolizzatore. Modificando le proprietà del clone, è possibile aggiornare il comportamento del simbolizzatore in base agli attributi delle feature.
+Questo callback viene invocato prima del rendering di ogni centro cluster. Accetta una feature che sta per essere renderizzata e una copia di questo symbolizer. Modificando le proprietà della copia, è possibile aggiornare il comportamento del symbolizer in base agli attributi delle feature.
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [MarkerCluster](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markercluster/)
+* assembly [Aspose.GIS](../../../)
 
 

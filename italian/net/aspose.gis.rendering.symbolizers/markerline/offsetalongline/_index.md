@@ -1,24 +1,24 @@
 ---
-title: MarkerLine.OffsetAlongLine
-second_title: Riferimento API Aspose.GIS per .NET
-description: MarkerLine proprietà. Specifica loffset lungo la linea per il primo indicatore.
+title: "MarkerLine.OffsetAlongLine"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà MarkerLine. Specifica lo spostamento lungo la linea per il primo marcatore"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.rendering.symbolizers/markerline/offsetalongline/
 ---
 ## MarkerLine.OffsetAlongLine property
 
-Specifica l'offset lungo la linea per il primo indicatore.
+Specifica lo scostamento lungo la linea per il primo marcatore.
 
 ```csharp
 public Measurement OffsetAlongLine { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [MarkerLine](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../markerline/)
+* assembly [Aspose.GIS](../../../)
 
 

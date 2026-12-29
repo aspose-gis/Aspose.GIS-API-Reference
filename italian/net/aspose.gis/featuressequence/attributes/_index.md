@@ -1,28 +1,28 @@
 ---
-title: FeaturesSequence.Attributes
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeaturesSequence proprietà. Ottiene la raccolta di attributi personalizzati per le funzionalità in thisVectorLayer .
+title: "FeaturesSequence.Attributes"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà FeaturesSequence. Ottiene la collezione di attributi personalizzati per le feature in questo VectorLayer"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/featuressequence/attributes/
 ---
 ## FeaturesSequence.Attributes property
 
-Ottiene la raccolta di attributi personalizzati per le funzionalità in this[`VectorLayer`](../../vectorlayer/) .
+Ottiene la collezione di attributi personalizzati per le feature in questo [`VectorLayer`](../../vectorlayer/).
 
 ```csharp
 public abstract FeatureAttributeCollection Attributes { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-La raccolta di attributi.
+La collezione di attributi.
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttributeCollection](../../featureattributecollection/)
 * class [FeaturesSequence](../)
-* spazio dei nomi [Aspose.Gis](../../featuressequence/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featuressequence/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: EsriJsonOptions.EsriJsonOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: EsriJsonOptions costruttore. Crea nuova istanza.
+title: "EsriJsonOptions.EsriJsonOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore di EsriJsonOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.esrijson/esrijsonoptions/esrijsonoptions/
 ---
 ## EsriJsonOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public EsriJsonOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [EsriJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.EsriJson](../../esrijsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

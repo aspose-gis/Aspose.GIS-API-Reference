@@ -1,27 +1,27 @@
 ---
-title: DriverOptions.DeleteNearPointsDistance
-second_title: Riferimento API Aspose.GIS per .NET
-description: DriverOptions proprietà. Determina la distanza perDeleteNearPoints . Limpostazione predefinita è0 .
+title: "DriverOptions.DeleteNearPointsDistance"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà DriverOptions. Determina la distanza per DeleteNearPoints. Il valore predefinito è 0."
 type: docs
 weight: 40
 url: /it/net/aspose.gis/driveroptions/deletenearpointsdistance/
 ---
 ## DriverOptions.DeleteNearPointsDistance property
 
-Determina la distanza per[`DeleteNearPoints`](../deletenearpoints/) . L'impostazione predefinita è`0` .
+Determina la distanza per [`DeleteNearPoints`](../deletenearpoints/). Il valore predefinito è `0`.
 
 ```csharp
 public double DeleteNearPointsDistance { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Non influisce se[`DeleteNearPoints`](../deletenearpoints/) è falso.
+Non influisce se [`DeleteNearPoints`](../deletenearpoints/) è false.
 
-### Guarda anche
+### Vedi anche
 
 * class [DriverOptions](../)
-* spazio dei nomi [Aspose.Gis](../../driveroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../driveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Identifier.Identifier
-second_title: Riferimento API Aspose.GIS per .NET
-description: Identifier costruttore. Crea nuova istanza.
+title: "Identifier.Identifier"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore Identifier. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/identifier/identifier/
 ---
 ## Identifier constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public Identifier(string authorityName, string authorityUniqueIdentifier)
@@ -16,19 +16,19 @@ public Identifier(string authorityName, string authorityUniqueIdentifier)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| authorityName | String | [`AuthorityName`](../authorityname/) . |
-| authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/) . |
+| authorityName | String | [`AuthorityName`](../authorityname/). |
+| authorityUniqueIdentifier | String | [`AuthorityUniqueIdentifier`](../authorityuniqueidentifier/). |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | *authorityName* O*authorityUniqueIdentifier* È`null` . |
+| ArgumentNullException | *authorityName* o *authorityUniqueIdentifier* è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Identifier](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../identifier/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

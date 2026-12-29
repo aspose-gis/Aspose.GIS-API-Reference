@@ -1,14 +1,14 @@
 ---
-title: Dataset.RemoveLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset metodo. Rimuove il livello vettoriale con il nome specificato.
+title: "Dataset.RemoveLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Dataset. Rimuove il layer vettoriale con il nome specificato"
 type: docs
-weight: 130
+weight: 150
 url: /it/net/aspose.gis/dataset/removelayer/
 ---
 ## Dataset.RemoveLayer method
 
-Rimuove il livello vettoriale con il nome specificato.
+Rimuove il layer vettoriale con il nome specificato.
 
 ```csharp
 public virtual void RemoveLayer(string name)
@@ -16,21 +16,21 @@ public virtual void RemoveLayer(string name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | Nome del livello |
+| nome | String | Nome del layer |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
 | ArgumentException | Nessun layer con il nome specificato trovato. |
-| NotSupportedException | La rimozione dei livelli non è supportata. |
+| NotSupportedException | La rimozione del layer non è supportata. |
 | IOException | Si è verificato un errore di I/O. |
-| [GisException](../../gisexception/) | Errore durante la rimozione del livello. |
+| [GisException](../../gisexception/) | Errore durante la rimozione del layer. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

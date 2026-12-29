@@ -1,23 +1,23 @@
 ---
-title: NearPointsCleanerOptions.Distance
-second_title: Riferimento API Aspose.GIS per .NET
-description: NearPointsCleanerOptions proprietà. Il parametro per il controllo è un punto vicino a un altro punto. Il valore predefinito è 0.
+title: "NearPointsCleanerOptions.Distance"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà NearPointsCleanerOptions. Parametro per verificare se un punto è vicino a un altro punto. Il valore predefinito è 0"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geotools/nearpointscleaneroptions/distance/
 ---
 ## NearPointsCleanerOptions.Distance property
 
-Il parametro per il controllo è un punto vicino a un altro punto. Il valore predefinito è 0.
+Parametro per verificare se un punto è vicino a un altro punto. Il valore predefinito è 0.
 
 ```csharp
 public double Distance { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [NearPointsCleanerOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../nearpointscleaneroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

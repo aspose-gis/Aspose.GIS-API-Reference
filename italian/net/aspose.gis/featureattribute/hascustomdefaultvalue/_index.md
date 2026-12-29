@@ -1,31 +1,31 @@
 ---
-title: FeatureAttribute.HasCustomDefaultValue
-second_title: Riferimento API Aspose.GIS per .NET
-description: FeatureAttribute proprietà. Ottiene un valore che indica se il valore predefinito predefinito per questo attributo è stato sovrascritto con un valore personalizzato.
+title: "FeatureAttribute.HasCustomDefaultValue"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FeatureAttribute proprietà. Ottiene un valore che indica se il valore predefinito preimpostato per questo attributo è stato sovrascritto con un valore personalizzato"
 type: docs
 weight: 60
 url: /it/net/aspose.gis/featureattribute/hascustomdefaultvalue/
 ---
 ## FeatureAttribute.HasCustomDefaultValue property
 
-Ottiene un valore che indica se il valore predefinito predefinito per questo attributo è stato sovrascritto con un valore personalizzato.
+Ottiene un valore che indica se il valore predefinito preimpostato per questo attributo è stato sovrascritto con un valore personalizzato.
 
 ```csharp
 public bool HasCustomDefaultValue { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`VERO` se questa istanza ha un valore predefinito personalizzato; Altrimenti,`falso` .
+`true` se questa istanza ha un valore predefinito personalizzato; altrimenti, `false`.
 
-### Osservazioni
+## Osservazioni
 
-A meno cheObject) è stato chiamato, il valore di questa proprietà è`falso` .
+A meno che Object) sia stato chiamato, il valore di questa proprietà è `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [FeatureAttribute](../)
-* spazio dei nomi [Aspose.Gis](../../featureattribute/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../featureattribute/)
+* assembly [Aspose.GIS](../../../)
 
 

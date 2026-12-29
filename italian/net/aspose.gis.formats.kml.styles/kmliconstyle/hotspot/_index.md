@@ -1,24 +1,24 @@
 ---
-title: KmlIconStyle.HotSpot
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlIconStyle proprietà. Specifica la posizione del punto di riferimento sullicona ancorata al punto specificato nel segnaposto. Il valore predefinito ènull significa che lHotSpot è mancato.
+title: "KmlIconStyle.HotSpot"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlIconStyle. Specifica la posizione del punto di riferimento sull'icona ancorata al Punto specificato nel Placemark. Il valore predefinito è null, il che significa che il HotSpot è mancante"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.kml.styles/kmliconstyle/hotspot/
 ---
 ## KmlIconStyle.HotSpot property
 
-Specifica la posizione del punto di riferimento sull'icona ancorata al punto specificato nel segnaposto. Il valore predefinito è`null` significa che l'HotSpot è mancato.
+Specifica la posizione del punto di riferimento sull'icona ancorata al Point specificato nel Placemark. Il valore predefinito è `null`, il che significa che l'HotSpot è mancante.
 
 ```csharp
 public KmlCoordinate HotSpot { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlCoordinate](../../kmlcoordinate/)
 * class [KmlIconStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: CurvePolygon.op_Equality
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon metodo. Implementa loperatore .
+title: "CurvePolygon.op_Equality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo CurvePolygon. Implementa l'operatore"
 type: docs
 weight: 180
 url: /it/net/aspose.gis.geometries/curvepolygon/op_equality/
@@ -23,10 +23,10 @@ public static bool operator ==(CurvePolygon a, CurvePolygon b)
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

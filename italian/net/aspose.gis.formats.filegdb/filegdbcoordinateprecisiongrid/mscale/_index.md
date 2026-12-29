@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.MScale
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbCoordinatePrecisionGrid proprietà. Ottiene o imposta la scala della coordinata M. Se impostato sunull viene utilizzato il valore predefinito.
+title: "FileGdbCoordinatePrecisionGrid.MScale"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FileGdbCoordinatePrecisionGrid proprietà. Ottiene o imposta la scala della coordinata M. Se impostata a null viene usato il valore predefinito."
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/mscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.MScale property
 
-Ottiene o imposta la scala della coordinata M. Se impostato su`null` viene utilizzato il valore predefinito.
+Ottiene o imposta la scala della coordinata M. Se impostato a `null` viene usato il valore predefinito.
 
 ```csharp
 public double? MScale { get; set; }
@@ -18,16 +18,16 @@ public double? MScale { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'argomentazione non è positiva. |
+| ArgumentOutOfRangeException | L'argomento non è positivo. |
 
-### Osservazioni
+## Osservazioni
 
-Il valore predefinito è`MScala = 1 / MTolleranza * 10` .
+Il valore predefinito è `MScale = 1 / MTolerance * 10`.
 
-### Guarda anche
+### Vedi anche
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

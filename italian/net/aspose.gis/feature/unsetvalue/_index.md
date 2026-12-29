@@ -1,7 +1,7 @@
 ---
-title: Feature.UnsetValue
-second_title: Riferimento API Aspose.GIS per .NET
-description: Feature metodo. Rimuove il valore dellattributo da questa caratteristica.
+title: "Feature.UnsetValue"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Feature. Rimuove il valore dell'attributo da questa feature"
 type: docs
 weight: 130
 url: /it/net/aspose.gis/feature/unsetvalue/
@@ -25,12 +25,12 @@ public void UnsetValue(string attributeName)
 | InvalidOperationException | L'attributo non è bloccato. |
 | InvalidOperationException | Il valore di questo attributo non può essere annullato. |
 | ArgumentException | L'attributo con questo nome non esiste in questo livello. |
-| ArgumentNullException | Il nome dell'attributo è`null`. |
+| ArgumentNullException | Il nome dell'attributo è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../)
-* spazio dei nomi [Aspose.Gis](../../feature/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../feature/)
+* assembly [Aspose.GIS](../../../)
 
 

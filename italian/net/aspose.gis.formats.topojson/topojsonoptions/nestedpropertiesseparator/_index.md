@@ -1,27 +1,27 @@
 ---
-title: TopoJsonOptions.NestedPropertiesSeparator
-second_title: Riferimento API Aspose.GIS per .NET
-description: TopoJsonOptions proprietà. Ottiene o imposta una stringa utilizzata per separare i componenti degli attributi nidificati. Il valore predefinito è _.
+title: "TopoJsonOptions.NestedPropertiesSeparator"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà TopoJsonOptions. Ottiene o imposta una stringa usata per separare i componenti degli attributi nidificati. Il valore predefinito è _"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.formats.topojson/topojsonoptions/nestedpropertiesseparator/
 ---
 ## TopoJsonOptions.NestedPropertiesSeparator property
 
-Ottiene o imposta una stringa utilizzata per separare i componenti degli attributi nidificati. Il valore predefinito è "_".
+Ottiene o imposta una stringa usata per separare i componenti degli attributi nidificati. Il valore predefinito è "_".
 
 ```csharp
 public string NestedPropertiesSeparator { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Questa è l'opzione di lettura - non influisce sulla scrittura.
+Questa è un'opzione di lettura - non influisce sulla scrittura.
 
-### Guarda anche
+### Vedi anche
 
 * class [TopoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

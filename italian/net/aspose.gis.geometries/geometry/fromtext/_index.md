@@ -1,9 +1,9 @@
 ---
-title: Geometry.FromText
-second_title: Riferimento API Aspose.GIS per .NET
-description: Geometry metodo. Crea una geometria dalla sua rappresentazione WellKnown Text.
+title: "Geometry.FromText"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Geometry. Crea una geometria dalla sua rappresentazione WellKnown Text."
 type: docs
-weight: 470
+weight: 480
 url: /it/net/aspose.gis.geometries/geometry/fromtext/
 ---
 ## FromText(string) {#fromtext}
@@ -16,7 +16,7 @@ public static IGeometry FromText(string wkt)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wkt | String | Well-Known Rappresentazione testuale di una geometria. |
+| wkt | String | Rappresentazione Well-Known Text di una geometria. |
 
 ### Valore di ritorno
 
@@ -28,14 +28,14 @@ Una geometria rappresentata dall'argomento.
 | --- | --- |
 | ArgumentNullException | L'argomento è nullo. |
 | NotSupportedException | L'argomento rappresenta una geometria di tipo non supportato. |
-| FormatException | L'argomento non è un testo noto valido. |
+| FormatException | L'argomento non è un Well-Known Text valido. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -49,7 +49,7 @@ public static IGeometry FromText(string wkt, SpatialReferenceSystem spatialRefer
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wkt | String | Well-Known Rappresentazione testuale di una geometria. |
+| wkt | String | Rappresentazione Well-Known Text di una geometria. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale da assegnare alla geometria. |
 
 ### Valore di ritorno
@@ -62,14 +62,14 @@ Una geometria rappresentata dall'argomento.
 | --- | --- |
 | ArgumentNullException | L'argomento è nullo. |
 | NotSupportedException | L'argomento rappresenta una geometria di tipo non supportato. |
-| FormatException | L'argomento non è un testo noto valido. |
+| FormatException | L'argomento non è un Well-Known Text valido. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../igeometry/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [Geometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometry/)
+* assembly [Aspose.GIS](../../../)
 
 

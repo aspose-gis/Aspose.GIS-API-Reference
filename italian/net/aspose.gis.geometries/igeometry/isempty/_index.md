@@ -1,27 +1,27 @@
 ---
-title: IGeometry.IsEmpty
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometry proprietà. Ottiene un valore che indica se questa istanza è vuota rappresenta il set di punti vuoto.
+title: "IGeometry.IsEmpty"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà IGeometry. Ottiene un valore che indica se questa istanza è vuota rappresenta l'insieme di punti vuoto"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.geometries/igeometry/isempty/
 ---
 ## IGeometry.IsEmpty property
 
-Ottiene un valore che indica se questa istanza è vuota (rappresenta il set di punti vuoto).
+Restituisce un valore che indica se questa istanza è vuota (rappresenta l'insieme di punti vuoto).
 
 ```csharp
 public bool IsEmpty { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza è vuota; Altrimenti,`false` .
+`true` se questa istanza è vuota; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

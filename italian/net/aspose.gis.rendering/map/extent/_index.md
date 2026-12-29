@@ -1,14 +1,14 @@
 ---
-title: Map.Extent
-second_title: Riferimento API Aspose.GIS per .NET
-description: Map proprietà. Specifica i limiti della mappa di cui eseguire il rendering. Se impostato sunull  lestensione viene calcolata durante il rendering per includere tutte le geometrie in tutti i layer.
+title: "Map.Extent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Map. Specifica i limiti della mappa da renderizzare. Se impostata a null l'estensione è calcolata durante il rendering per includere tutte le geometrie in tutti i layer."
 type: docs
 weight: 40
 url: /it/net/aspose.gis.rendering/map/extent/
 ---
 ## Map.Extent property
 
-Specifica i limiti della mappa di cui eseguire il rendering. Se impostato su`null` , l'estensione viene calcolata durante il rendering per includere tutte le geometrie in tutti i layer.
+Specifica i limiti della mappa da renderizzare. Se impostato a `null`, l'estensione è calcolata durante il rendering per includere tutte le geometrie in tutti i livelli.
 
 ```csharp
 public Extent Extent { get; set; }
@@ -18,17 +18,17 @@ public Extent Extent { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) È`false`.[`Width`](../../../aspose.gis/extent/width/) è minore o uguale a zero.[`Height`](../../../aspose.gis/extent/height/) è minore o uguale a zero.[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) È`null`. |
+| ArgumentException | [`IsValid`](../../../aspose.gis/extent/isvalid/) è `false`.[`Width`](../../../aspose.gis/extent/width/) è minore o uguale a zero.[`Height`](../../../aspose.gis/extent/height/) è minore o uguale a zero.[`SpatialReferenceSystem`](../../../aspose.gis/extent/spatialreferencesystem/) è `null`. |
 
-### Osservazioni
+## Osservazioni
 
 Se il sistema di riferimento spaziale dell'estensione non è uguale al sistema di riferimento spaziale della mappa, l'estensione viene trasformata nel sistema di riferimento spaziale di destinazione durante il rendering.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../../../aspose.gis/extent/)
 * class [Map](../)
-* spazio dei nomi [Aspose.Gis.Rendering](../../map/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering](../../map/)
+* assembly [Aspose.GIS](../../../)
 
 

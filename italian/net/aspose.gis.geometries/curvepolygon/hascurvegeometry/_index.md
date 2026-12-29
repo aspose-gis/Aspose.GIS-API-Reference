@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.HasCurveGeometry
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon proprietà. Ottiene un valore che indica se questa geometria è o contiene geometria curva non lineare.
+title: "CurvePolygon.HasCurveGeometry"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CurvePolygon. Restituisce un valore che indica se questa geometria è o contiene curve non lineari"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geometries/curvepolygon/hascurvegeometry/
 ---
 ## CurvePolygon.HasCurveGeometry property
 
-Ottiene un valore che indica se questa geometria è o contiene geometria curva (non lineare).
+Restituisce un valore che indica se questa geometria è o contiene geometria curva (non lineare).
 
 ```csharp
 public override bool HasCurveGeometry { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`false` se questa geometria e tutte le geometrie che contiene sono lineari; Altrimenti,`true` .
+`false` se questa geometria e tutte le geometrie che contiene sono lineari; altrimenti, `true`.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

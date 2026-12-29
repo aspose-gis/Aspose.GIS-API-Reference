@@ -1,14 +1,14 @@
 ---
-title: FileGdbDriver.OpenDataset
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbDriver metodo. Apre il set di dati.
+title: "FileGdbDriver.OpenDataset"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FileGdbDriver. Apre il dataset"
 type: docs
-weight: 70
+weight: 80
 url: /it/net/aspose.gis.formats.filegdb/filegdbdriver/opendataset/
 ---
 ## OpenDataset(string, FileGdbOptions) {#opendataset_5}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public Dataset OpenDataset(string path, FileGdbOptions options)
@@ -16,36 +16,36 @@ public Dataset OpenDataset(string path, FileGdbOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del set di dati. |
-| options | FileGdbOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del dataset. |
+| opzioni | FileGdbOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../../../aspose.gis/dataset/).
+Un'istanza di [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Errore durante la lettura del livello dal set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Errore nella lettura del layer dal dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati (vedere[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Il driver non può aprire i dataset (vedi [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(AbstractPath, DriverOptions) {#opendataset_1}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
@@ -53,37 +53,37 @@ public override Dataset OpenDataset(AbstractPath path, DriverOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del set di dati. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del dataset. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../../../aspose.gis/dataset/).
+Un'istanza di [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Errore durante la lettura del livello dal set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Errore nella lettura del layer dal dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati (vedere[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Il driver non può aprire i dataset (vedi [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## OpenDataset(AbstractPath, FileGdbOptions) {#opendataset_2}
 
-Apre il set di dati.
+Apre il dataset.
 
 ```csharp
 public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
@@ -91,30 +91,30 @@ public Dataset OpenDataset(AbstractPath path, FileGdbOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del set di dati. |
-| options | FileGdbOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del dataset. |
+| opzioni | FileGdbOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`Dataset`](../../../aspose.gis/dataset/).
+Un'istanza di [`Dataset`](../../../aspose.gis/dataset/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../../aspose.gis/gisexception/) | Errore durante la lettura del livello dal set di dati. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../../aspose.gis/gisexception/) | Errore nella lettura del layer dal dataset. |
 | IOException | Si è verificato un errore di I/O. |
-| NotSupportedException | Il driver non può aprire i set di dati (vedere[`CanOpenDatasets`](../canopendatasets/)). |
+| NotSupportedException | Il driver non può aprire i dataset (vedi [`CanOpenDatasets`](../canopendatasets/)). |
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../../../aspose.gis/dataset/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [FileGdbOptions](../../filegdboptions/)
 * class [FileGdbDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbdriver/)
+* assembly [Aspose.GIS](../../../)
 
 

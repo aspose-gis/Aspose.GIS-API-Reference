@@ -1,27 +1,27 @@
 ---
-title: CurvePolygon.InteriorRingsCount
-second_title: Riferimento API Aspose.GIS per .NET
-description: CurvePolygon proprietà. Ottiene il numero di squilli interni.
+title: "CurvePolygon.InteriorRingsCount"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CurvePolygon. Restituisce il numero di anelli interni"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.geometries/curvepolygon/interiorringscount/
 ---
 ## CurvePolygon.InteriorRingsCount property
 
-Ottiene il numero di squilli interni.
+Restituisce il numero di contorni interni.
 
 ```csharp
 public int InteriorRingsCount { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il numero di squilli interni.
+Il numero di anelli interni.
 
-### Guarda anche
+### Vedi anche
 
 * class [CurvePolygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../curvepolygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../curvepolygon/)
+* assembly [Aspose.GIS](../../../)
 
 

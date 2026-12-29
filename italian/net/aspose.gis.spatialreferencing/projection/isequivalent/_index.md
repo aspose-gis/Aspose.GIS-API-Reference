@@ -1,14 +1,14 @@
 ---
-title: Projection.IsEquivalent
-second_title: Riferimento API Aspose.GIS per .NET
-description: Projection metodo. Determina se due proiezioni sono equivalenti. Le proiezioni equivalenti mappano longitudine latitudine su x y nello allo stesso modo.
+title: "Projection.IsEquivalent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Projection. Determina se due proiezioni sono equivalenti. Le proiezioni equivalenti mappano longitudine e latitudine su x e y nello stesso modo."
 type: docs
 weight: 50
 url: /it/net/aspose.gis.spatialreferencing/projection/isequivalent/
 ---
 ## Projection.IsEquivalent method
 
-Determina se due proiezioni sono equivalenti. Le proiezioni equivalenti mappano (longitudine, latitudine) su (x, y) nello allo stesso modo.
+Determina se due proiezioni sono equivalenti. Le proiezioni equivalenti mappano (longitude, latitude) a (x, y) nello stesso modo.
 
 ```csharp
 public bool IsEquivalent(Projection other)
@@ -16,16 +16,16 @@ public bool IsEquivalent(Projection other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | Projection | Altra proiezione |
+| altro | Proiezione | Altra proiezione |
 
 ### Valore di ritorno
 
-`true` se le proiezioni sono equivalenti,`false` Altrimenti.
+`true` se le proiezioni sono equivalenti, `false` altrimenti.
 
-### Guarda anche
+### Vedi anche
 
 * class [Projection](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../projection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../projection/)
+* assembly [Aspose.GIS](../../../)
 
 

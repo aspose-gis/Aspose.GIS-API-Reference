@@ -1,7 +1,7 @@
 ---
-title: PolygonGeneratorOptions.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: PolygonGeneratorOptions metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "PolygonGeneratorOptions.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo PolygonGeneratorOptions. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.geotools/polygongeneratoroptions/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [PolygonGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

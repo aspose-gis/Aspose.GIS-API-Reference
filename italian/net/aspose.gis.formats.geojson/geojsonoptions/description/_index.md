@@ -1,23 +1,23 @@
 ---
-title: GeoJsonOptions.Description
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeoJsonOptions proprietà. Descrizione a livello di raccolta di elementi per la creazione di layer
+title: "GeoJsonOptions.Description"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeoJsonOptions property. Descrizione a livello di raccolta di feature per la creazione del layer"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.geojson/geojsonoptions/description/
 ---
 ## GeoJsonOptions.Description property
 
-Descrizione a livello di raccolta di elementi (per la creazione di layer)
+Descrizione a livello di raccolta di feature (per la creazione del layer)
 
 ```csharp
 public string Description { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeoJsonOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GeoJson](../../geojsonoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

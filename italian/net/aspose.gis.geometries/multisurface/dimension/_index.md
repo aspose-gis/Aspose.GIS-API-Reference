@@ -1,24 +1,24 @@
 ---
-title: MultiSurface.Dimension
-second_title: Riferimento API Aspose.GIS per .NET
-description: MultiSurface proprietà. Ottiene la dimensione topologica di thisGeometry .
+title: "MultiSurface.Dimension"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà MultiSurface. Ottiene la dimensione topologica di questa Geometria"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/multisurface/dimension/
 ---
 ## MultiSurface.Dimension property
 
-Ottiene la dimensione topologica di this[`Geometry`](../../geometry/) .
+Restituisce la dimensione topologica di questa [`Geometry`](../../geometry/).
 
 ```csharp
 public GeometryDimension Dimension { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryDimension](../../geometrydimension/)
 * class [MultiSurface](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../multisurface/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../multisurface/)
+* assembly [Aspose.GIS](../../../)
 
 

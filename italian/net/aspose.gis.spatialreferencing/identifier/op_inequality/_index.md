@@ -1,7 +1,7 @@
 ---
-title: Identifier.op_Inequality
-second_title: Riferimento API Aspose.GIS per .NET
-description: Identifier metodo. Implementa loperatore .
+title: "Identifier.op_Inequality"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Identifier. Implementa l'operatore"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.spatialreferencing/identifier/op_inequality/
@@ -16,17 +16,17 @@ public static bool operator !=(Identifier a, Identifier b)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| a | Identifier | L'istanza A. |
-| b | Identifier | L'istanza B. |
+| a | Identificatore | L'istanza A. |
+| b | Identificatore | L'istanza B. |
 
 ### Valore di ritorno
 
 Il risultato dell'operatore.
 
-### Guarda anche
+### Vedi anche
 
 * class [Identifier](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../identifier/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../identifier/)
+* assembly [Aspose.GIS](../../../)
 
 

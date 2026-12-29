@@ -1,7 +1,7 @@
 ---
-title: Axis.Direction
-second_title: Riferimento API Aspose.GIS per .NET
-description: Axis proprietà. Direzione di questo asse.
+title: "Axis.Direction"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Axis. Direzione di questo asse"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.spatialreferencing/axis/direction/
@@ -14,11 +14,11 @@ Direzione di questo asse.
 public AxisDirection Direction { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [AxisDirection](../../axisdirection/)
 * class [Axis](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../axis/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../axis/)
+* assembly [Aspose.GIS](../../../)
 
 

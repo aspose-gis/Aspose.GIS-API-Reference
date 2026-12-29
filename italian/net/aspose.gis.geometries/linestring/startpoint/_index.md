@@ -1,7 +1,7 @@
 ---
-title: LineString.StartPoint
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineString proprietà. Restituisce una copia del punto iniziale della curva.
+title: "LineString.StartPoint"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà LineString. Restituisce una copia del punto iniziale della curva"
 type: docs
 weight: 100
 url: /it/net/aspose.gis.geometries/linestring/startpoint/
@@ -20,11 +20,11 @@ public override IPoint StartPoint { get; }
 | --- | --- |
 | InvalidOperationException | La geometria è vuota. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IPoint](../../ipoint/)
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

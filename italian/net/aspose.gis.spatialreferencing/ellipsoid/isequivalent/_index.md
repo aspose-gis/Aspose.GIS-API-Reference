@@ -1,14 +1,14 @@
 ---
-title: Ellipsoid.IsEquivalent
-second_title: Riferimento API Aspose.GIS per .NET
-description: Ellipsoid metodo. Determina se due ellissoidi sono equivalenti. Se lellissoide A è equivalente allellissoide B allora hanno lo stesso semiasse maggiore e lappiattimento inverso.
+title: "Ellipsoid.IsEquivalent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Ellipsoid. Determina se due ellissoidi sono equivalenti. Se l'ellissoide A è equivalente all'ellissoide B, allora hanno lo stesso semiasse maggiore e appiattimento inverso"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.spatialreferencing/ellipsoid/isequivalent/
 ---
 ## IsEquivalent(Ellipsoid, Ellipsoid)
 
-Determina se due ellissoidi sono equivalenti. Se l'ellissoide A è equivalente all'ellissoide B, allora hanno lo stesso semiasse maggiore e l'appiattimento inverso.
+Determina se due ellissoidi sono equivalenti. Se l'ellissoide A è equivalente all'ellissoide B, allora hanno lo stesso semiasse maggiore e lo stesso appiattimento inverso.
 
 ```csharp
 public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
@@ -23,17 +23,17 @@ public static bool IsEquivalent(Ellipsoid ellipsoid1, Ellipsoid ellipsoid2)
 
 valore bool, che indica se due ellissoidi sono equivalenti.
 
-### Guarda anche
+### Vedi anche
 
 * class [Ellipsoid](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## IsEquivalent(Ellipsoid)
 
-Determina se due ellissoidi sono equivalenti. Se l'ellissoide A è equivalente all'ellissoide B, allora hanno lo stesso semiasse maggiore e l'appiattimento inverso.
+Determina se due ellissoidi sono equivalenti. Se l'ellissoide A è equivalente all'ellissoide B, allora hanno lo stesso semiasse maggiore e lo stesso appiattimento inverso.
 
 ```csharp
 public bool IsEquivalent(Ellipsoid other)
@@ -41,16 +41,16 @@ public bool IsEquivalent(Ellipsoid other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | Ellipsoid | Altro ellissoide. |
+| altro | Ellipsoid | Altro ellissoide. |
 
 ### Valore di ritorno
 
 valore bool, che indica se due ellissoidi sono equivalenti.
 
-### Guarda anche
+### Vedi anche
 
 * class [Ellipsoid](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../ellipsoid/)
+* assembly [Aspose.GIS](../../../)
 
 

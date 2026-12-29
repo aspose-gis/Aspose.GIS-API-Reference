@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystem.HasGeographicDatum
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeographicSpatialReferenceSystem proprietà. Ritornatrue  poiché gli SRS geografici hanno sempre il primo meridiano.
+title: "GeographicSpatialReferenceSystem.HasGeographicDatum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeographicSpatialReferenceSystem. Restituisce true poiché un SRS geografico ha sempre il meridiano primario"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.spatialreferencing/geographicspatialreferencesystem/hasgeographicdatum/
 ---
 ## GeographicSpatialReferenceSystem.HasGeographicDatum property
 
-Ritorna`true` , poiché gli SRS geografici hanno sempre il primo meridiano.
+Restituisce `true`, poiché i SRS geografici hanno sempre il meridiano primario.
 
 ```csharp
 public bool HasGeographicDatum { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

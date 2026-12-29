@@ -1,7 +1,7 @@
 ---
-title: LineString.Equals
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineString metodo. Determina se loggetto specificato è uguale alloggetto corrente.
+title: "LineString.Equals"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "LineString metodo. Determina se l'oggetto specificato è uguale all'oggetto corrente"
 type: docs
 weight: 130
 url: /it/net/aspose.gis.geometries/linestring/equals/
@@ -16,17 +16,17 @@ public override bool Equals(object obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | Object | L'oggetto da confrontare con l'oggetto corrente. |
+| obj | Oggetto | L'oggetto da confrontare con l'oggetto corrente. |
 
 ### Valore di ritorno
 
-true se l'oggetto specificato è uguale all'oggetto corrente; altrimenti, falso.
+true se l'oggetto specificato è uguale all'oggetto corrente; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -40,17 +40,17 @@ public bool Equals(ILineString other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | ILineString | Un oggetto da confrontare con questo oggetto. |
+| altro | ILineString | Un oggetto da confrontare con questo oggetto. |
 
 ### Valore di ritorno
 
-true se l'oggetto corrente è uguale a the*other* parametro; altrimenti, falso.
+true se l'oggetto corrente è uguale al parametro *other*; altrimenti, false.
 
-### Guarda anche
+### Vedi anche
 
 * interface [ILineString](../../ilinestring/)
 * class [LineString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../linestring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../linestring/)
+* assembly [Aspose.GIS](../../../)
 
 

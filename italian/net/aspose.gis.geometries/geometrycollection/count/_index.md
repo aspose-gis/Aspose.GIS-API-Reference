@@ -1,27 +1,27 @@
 ---
-title: GeometryCollection.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryCollection proprietà. Ottiene il numero di geometrie in questa raccolta.
+title: "GeometryCollection.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeometryCollection. Ottiene il numero di geometrie in questa collezione"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/geometrycollection/count/
 ---
 ## GeometryCollection.Count property
 
-Ottiene il numero di geometrie in questa raccolta.
+Restituisce il numero di geometrie in questa collezione.
 
 ```csharp
 public int Count { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
 Il conteggio delle geometrie.
 
-### Guarda anche
+### Vedi anche
 
 * class [GeometryCollection](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../geometrycollection/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../geometrycollection/)
+* assembly [Aspose.GIS](../../../)
 
 

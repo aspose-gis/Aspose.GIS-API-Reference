@@ -1,7 +1,7 @@
 ---
-title: Point.Y
-second_title: Riferimento API Aspose.GIS per .NET
-description: Point proprietà. Ottiene o imposta un valore per la coordinata y.
+title: "Point.Y"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Point. Restituisce o imposta un valore per la coordinata y"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.geometries/point/y/
@@ -14,10 +14,10 @@ Ottiene o imposta un valore per la coordinata y.
 public double Y { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Point](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../point/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

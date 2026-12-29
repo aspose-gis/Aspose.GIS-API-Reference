@@ -1,9 +1,9 @@
 ---
-title: Class SqlServerDriver
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.SqlServer.SqlServerDriver classe. Un driver per il database SQL Server.
+title: "Classe SqlServerDriver"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Formats.SqlServer.SqlServerDriver. Un driver per il database SQL Server"
 type: docs
-weight: 680
+weight: 2330
 url: /it/net/aspose.gis.formats.sqlserver/sqlserverdriver/
 ---
 ## SqlServerDriver class
@@ -18,12 +18,12 @@ public class SqlServerDriver : DatabaseDriver
 
 | Nome | Descrizione |
 | --- | --- |
-| override [OpenDataset](../../aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/)(IDbConnection) | Apre il set di dati. |
+| override [OpenDataset](../../aspose.gis.formats.sqlserver/sqlserverdriver/opendataset/)(IDbConnection) | Apre il dataset. |
 
-### Guarda anche
+### Vedi anche
 
 * class [DatabaseDriver](../../aspose.gis/databasedriver/)
-* spazio dei nomi [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../aspose.gis.formats.sqlserver/)
+* assembly [Aspose.GIS](../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: KmlIconResource.Href
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlIconResource proprietà. Specifica la posizione della risorsa come URL. Il valore predefinito ènull significa che href è nessuno.
+title: "KmlIconResource.Href"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlIconResource. Specifica la posizione della risorsa come URL. Il valore predefinito è null, il che indica che href è assente"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmliconresource/href/
 ---
 ## KmlIconResource.Href property
 
-Specifica la posizione della risorsa come URL. Il valore predefinito è`null` significa che href è nessuno.
+Specifica la posizione della risorsa come URL. Il valore predefinito è `null`, il che significa che l'href è assente.
 
 ```csharp
 public string Href { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlIconResource](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmliconresource/)
+* assembly [Aspose.GIS](../../../)
 
 

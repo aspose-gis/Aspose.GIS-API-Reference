@@ -1,23 +1,23 @@
 ---
-title: GeographicSpatialReferenceSystemParameters.Name
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeographicSpatialReferenceSystemParameters proprietà. Nome dellSRS geografico. Limpostazione predefinita è Senza nome.
+title: "GeographicSpatialReferenceSystemParameters.Name"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "GeographicSpatialReferenceSystemParameters proprietà. Nome del SRS geografico. Il valore predefinito è Unnamed"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/geographicspatialreferencesystemparameters/name/
 ---
 ## GeographicSpatialReferenceSystemParameters.Name property
 
-Nome dell'SRS geografico. L'impostazione predefinita è "Senza nome".
+Nome del SRS geografico. Il valore predefinito è "Unnamed".
 
 ```csharp
 public string Name { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [GeographicSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geographicspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

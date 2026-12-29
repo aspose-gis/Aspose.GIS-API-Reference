@@ -1,28 +1,28 @@
 ---
-title: CompoundCurve.GeometryType
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Ottiene il tipo di geometria.
+title: "CompoundCurve.GeometryType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CompoundCurve proprietà. Restituisce il tipo della geometria"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geometries/compoundcurve/geometrytype/
 ---
 ## CompoundCurve.GeometryType property
 
-Ottiene il tipo di geometria.
+Ottiene il tipo della geometria.
 
 ```csharp
 public override GeometryType GeometryType { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-Il tipo di geometria.
+Il tipo della geometria.
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeometryType](../../geometrytype/)
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

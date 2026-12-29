@@ -1,14 +1,14 @@
 ---
-title: IGeometry.GetExtent
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometry metodo. Calcola e restituisce unestensione di delimitazione di questa geometria.
+title: "IGeometry.GetExtent"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IGeometry. Calcola e restituisce un'estensione di delimitazione di questa geometria"
 type: docs
 weight: 240
 url: /it/net/aspose.gis.geometries/igeometry/getextent/
 ---
 ## IGeometry.GetExtent method
 
-Calcola e restituisce un'estensione di delimitazione di questa geometria.
+Calcola e restituisce l'estensione di delimitazione di questa geometria.
 
 ```csharp
 public Extent GetExtent()
@@ -18,11 +18,11 @@ public Extent GetExtent()
 
 Un'estensione di delimitazione di questa geometria.
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../../../aspose.gis/extent/)
 * interface [IGeometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

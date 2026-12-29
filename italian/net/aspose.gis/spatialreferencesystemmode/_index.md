@@ -1,30 +1,30 @@
 ---
-title: Enum SpatialReferenceSystemMode
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.SpatialReferenceSystemMode enum. Specifica una modalità di scrittura SRS Spatial Reference System nel database se si tratta di un SRS sconosciuto.
+title: "Enum SpatialReferenceSystemMode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.SpatialReferenceSystemMode enum. Specifica una modalità di scrittura del Sistema di Riferimento Spaziale SRS nel database se è un SRS sconosciuto"
 type: docs
-weight: 2020
+weight: 4470
 url: /it/net/aspose.gis/spatialreferencesystemmode/
 ---
 ## SpatialReferenceSystemMode enumeration
 
-Specifica una modalità di scrittura SRS (Spatial Reference System) nel database se si tratta di un SRS sconosciuto.
+Specifica una modalità di scrittura del Sistema di Riferimento Spaziale (SRS) nel database se è un SRS sconosciuto.
 
 ```csharp
 public enum SpatialReferenceSystemMode
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| ThrowException | `0` | Genera eccezioni se si tratta di un SRS sconosciuto per il database. |
-| WriteInSystemTable | `1` | Scrivi le informazioni SRS nella tabella di sistema se si tratta di un SRS sconosciuto per il database. |
-| SetupToZero | `2` | Impostare l'SRID di una geometria su "zero" se si tratta di un SRS sconosciuto per il database. |
+| ThrowException | `0` | Genera eccezioni se è un SRS sconosciuto per il database. |
+| WriteInSystemTable | `1` | Scrivi le informazioni SRS nella tabella di sistema se è un SRS sconosciuto per il database. |
+| SetupToZero | `2` | Imposta il SRID di una geometria a 'zero' se è un SRS sconosciuto per il database. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

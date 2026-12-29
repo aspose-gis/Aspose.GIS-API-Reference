@@ -1,7 +1,7 @@
 ---
-title: SpatialReferenceSystem.Etrs89LambertConformalConic
-second_title: Riferimento API Aspose.GIS per .NET
-description: SpatialReferenceSystem proprietà. ETRS 89 / Lambert Conformal Conic EPSG3034 sistema di riferimento spaziale.
+title: "SpatialReferenceSystem.Etrs89LambertConformalConic"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SpatialReferenceSystem. ETRS 89 / Lambert Conformal Conic EPSG3034 sistema di riferimento spaziale"
 type: docs
 weight: 270
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystem/etrs89lambertconformalconic/
@@ -14,11 +14,11 @@ ETRS 89 / Lambert Conformal Conic (EPSG:3034) sistema di riferimento spaziale.
 public static ProjectedSpatialReferenceSystem Etrs89LambertConformalConic { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [ProjectedSpatialReferenceSystem](../../projectedspatialreferencesystem/)
 * class [SpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../spatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

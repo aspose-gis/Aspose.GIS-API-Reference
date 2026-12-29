@@ -1,7 +1,7 @@
 ---
-title: Polygon.ToEditable
-second_title: Riferimento API Aspose.GIS per .NET
-description: Polygon metodo. Ottiene una copia modificabile di questa geometria.
+title: "Polygon.ToEditable"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Polygon. Restituisce una copia modificabile di questa geometria"
 type: docs
 weight: 160
 url: /it/net/aspose.gis.geometries/polygon/toeditable/
@@ -18,10 +18,10 @@ public Polygon ToEditable()
 
 Una copia modificabile di questa geometria.
 
-### Guarda anche
+### Vedi anche
 
 * class [Polygon](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../polygon/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../polygon/)
+* assembly [Aspose.GIS](../../../)
 
 

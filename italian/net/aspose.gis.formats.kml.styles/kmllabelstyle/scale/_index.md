@@ -1,7 +1,7 @@
 ---
-title: KmlLabelStyle.Scale
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlLabelStyle proprietà. Specifica un fattore di scala da applicare alletichetta. Il valore predefinito è 1.
+title: "KmlLabelStyle.Scale"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà KmlLabelStyle. Specifica un fattore di scala da applicare all'etichetta. Il valore predefinito è 1"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.formats.kml.styles/kmllabelstyle/scale/
@@ -14,10 +14,10 @@ Specifica un fattore di scala da applicare all'etichetta. Il valore predefinito 
 public double Scale { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [KmlLabelStyle](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../kmllabelstyle/)
+* assembly [Aspose.GIS](../../../)
 
 

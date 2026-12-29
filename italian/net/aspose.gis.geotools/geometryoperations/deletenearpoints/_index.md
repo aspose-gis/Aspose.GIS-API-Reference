@@ -1,14 +1,14 @@
 ---
-title: GeometryOperations.DeleteNearPoints
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeometryOperations metodo. Elimina i punti troppo vicini tra loro.
+title: "GeometryOperations.DeleteNearPoints"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo GeometryOperations. Elimina i punti che sono troppo vicini tra loro"
 type: docs
-weight: 30
+weight: 40
 url: /it/net/aspose.gis.geotools/geometryoperations/deletenearpoints/
 ---
 ## GeometryOperations.DeleteNearPoints method
 
-Elimina i punti troppo vicini tra loro.
+Elimina i punti che sono troppo vicini tra loro.
 
 ```csharp
 public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOptions options)
@@ -16,19 +16,19 @@ public static IGeometry DeleteNearPoints(IGeometry geometry, NearPointsCleanerOp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometry | IGeometry | Geometria per eliminare i punti più vicini. |
-| options | NearPointsCleanerOptions | Opzioni per eliminare i punti più vicini. |
+| geometria | IGeometry | Geometria per l'eliminazione dei punti più vicini. |
+| opzioni | NearPointsCleanerOptions | Opzioni per l'eliminazione dei punti più vicini. |
 
 ### Valore di ritorno
 
-La geometria dopo aver eliminato il punto più vicino.
+La geometria dopo l'eliminazione del punto più vicino.
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [NearPointsCleanerOptions](../../nearpointscleaneroptions/)
 * class [GeometryOperations](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../geometryoperations/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../geometryoperations/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,28 +1,28 @@
 ---
-title: RasterImageMarker.FeatureBasedConfiguration
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterImageMarker proprietà. Un callback utilizzato per configurare questo simbolizzatore prima di eseguire il rendering di una funzione.
+title: "RasterImageMarker.FeatureBasedConfiguration"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà di RasterImageMarker. Un callback utilizzato per configurare questo simbolizzatore prima di renderizzare una feature."
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering.symbolizers/rasterimagemarker/featurebasedconfiguration/
 ---
 ## RasterImageMarker.FeatureBasedConfiguration property
 
-Un callback utilizzato per configurare questo simbolizzatore prima di eseguire il rendering di una funzione.
+Una callback che viene usata per configurare questo simbolizzatore prima di renderizzare una feature.
 
 ```csharp
 public Action<Feature, RasterImageMarker> FeatureBasedConfiguration { get; set; }
 ```
 
-### Osservazioni
+## Osservazioni
 
-Questa richiamata viene richiamata prima del rendering di ogni funzionalità. Accetta una caratteristica che sta per essere resa e un clone di questo simbolizzatore. Modificando le proprietà del clone, è possibile aggiornare il comportamento del simbolizzatore in base agli attributi della feature.
+Questo callback viene invocato prima del rendering di ogni feature. Accetta una feature che sta per essere renderizzata e una copia di questo simbolizzatore. Modificando le proprietà della copia, è possibile aggiornare il comportamento del simbolizzatore in base agli attributi della feature.
 
-### Guarda anche
+### Vedi anche
 
 * class [Feature](../../../aspose.gis/feature/)
 * class [RasterImageMarker](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../rasterimagemarker/)
+* assembly [Aspose.GIS](../../../)
 
 

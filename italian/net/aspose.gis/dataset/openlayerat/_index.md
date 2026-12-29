@@ -1,14 +1,14 @@
 ---
-title: Dataset.OpenLayerAt
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset metodo. Apre il livello allindice specificato per la lettura.
+title: "Dataset.OpenLayerAt"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Dataset. Apre il layer all'indice specificato per la lettura"
 type: docs
-weight: 120
+weight: 140
 url: /it/net/aspose.gis/dataset/openlayerat/
 ---
 ## Dataset.OpenLayerAt method
 
-Apre il livello all'indice specificato per la lettura.
+Apre il layer all'indice specificato per la lettura.
 
 ```csharp
 public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
@@ -16,29 +16,29 @@ public abstract VectorLayer OpenLayerAt(int index, DriverOptions options = null)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| index | Int32 | Indice del layer da aprire. |
-| options | DriverOptions | Opzioni aperte. |
+| indice | Int32 | Indice del layer da aprire. |
+| opzioni | DriverOptions | Opzioni di apertura. |
 
 ### Valore di ritorno
 
-Lo strato aperto per la lettura.
+Il layer aperto per la lettura.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo set di dati. |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo set di dati. |
-| [GisException](../../gisexception/) | Errore durante la lettura dell'elemento dal layer. |
+| ArgumentException | L'oggetto Options ha un tipo errato per questo dataset. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo |
+| ArgumentException | L'oggetto Options ha un tipo errato per questo dataset. |
+| [GisException](../../gisexception/) | Errore nella lettura della feature dal layer. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: KmlDriver.SupportsSpatialReferenceSystem
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlDriver metodo. Determina se il sistema di riferimento spaziale specificato è supportato dal driver.
+title: "KmlDriver.SupportsSpatialReferenceSystem"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo KmlDriver. Determina se il sistema di riferimento spaziale specificato è supportato dal driver"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.kml/kmldriver/supportsspatialreferencesystem/
@@ -22,15 +22,15 @@ public override bool SupportsSpatialReferenceSystem(SpatialReferenceSystem spati
 
 Valore booleano, che indica se il sistema di riferimento spaziale specificato è supportato dal driver.
 
-### Osservazioni
+## Osservazioni
 
-Per KML, l'unico sistema di riferimento spaziale supportato è WGS84.
+For KML, l'unico sistema di riferimento spaziale supportato è WGS84.
 
-### Guarda anche
+### Vedi anche
 
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

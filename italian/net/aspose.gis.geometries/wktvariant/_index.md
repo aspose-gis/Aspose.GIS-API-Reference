@@ -1,30 +1,30 @@
 ---
-title: Enum WktVariant
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Geometries.WktVariant enum. La variante del testo noto
+title: "Enum WktVariant"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.Geometries.WktVariant enum. La variante di WellKnown Text"
 type: docs
-weight: 1230
+weight: 3010
 url: /it/net/aspose.gis.geometries/wktvariant/
 ---
 ## WktVariant enumeration
 
-La variante del testo noto
+La variante di Well-Known Text
 
 ```csharp
 public enum WktVariant
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | SimpleFeatureAccessOutdated | `0` | Well-Known Text conforme alla specifica Simple Feature Access, versione 1.1. |
-| Iso | `1` | Well-Known Text conforme allo standard ISO "SQL Multimedia and application packages - Part 3: Spatial" e Specifica Simple Feature Access, versione 1.2. |
-| ExtendedPostGis | `2` | Variante Extended Well-Known Text progettata da PostGIS che esporta l'identificatore del sistema di riferimento spaziale (codice EPSG). |
+| Iso | `1` | Well-Known Text conforme allo standard ISO "SQL Multimedia and application packages - Part 3: Spatial" e alla specifica Simple Feature Access, versione 1.2. |
+| ExtendedPostGis | `2` | Variante estesa di Well-Known Text progettata da PostGIS che esporta l'identificatore del Sistema di Riferimento Spaziale (codice EPSG). |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Geometries](../../aspose.gis.geometries/)
+* assembly [Aspose.GIS](../../)
 
 

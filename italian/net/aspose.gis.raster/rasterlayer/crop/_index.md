@@ -1,14 +1,14 @@
 ---
-title: RasterLayer.Crop
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterLayer metodo. Ritaglia il livello raster utilizzando una forma e una maschera di banda.
+title: "RasterLayer.Crop"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterLayer. Ritaglia il livello raster utilizzando una forma geometrica e una maschera di banda"
 type: docs
 weight: 110
 url: /it/net/aspose.gis.raster/rasterlayer/crop/
 ---
 ## Crop(IGeometry, double[]) {#crop}
 
-Ritaglia il livello raster utilizzando una forma (e una maschera di banda).
+Ritaglia il layer raster usando una forma geometrica (e maschera di banda).
 
 ```csharp
 public RasterLayer Crop(IGeometry geometry, double[] masks = null)
@@ -16,34 +16,34 @@ public RasterLayer Crop(IGeometry geometry, double[] masks = null)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| geometry | IGeometry | La geometria rappresentava la forma della forma. |
-| masks | Double[] | Maschera per il livello di ritaglio |
+| geometria | IGeometry | La geometria rappresenta la forma. |
+| maschere | Double[] | Maschera per il livello di ritaglio |
 
 ### Valore di ritorno
 
-Il livello raster ritagliato. Se non vengono trovati incroci, ritorna`null`.
+Il livello raster ritagliato. Se non vengono trovate intersezioni restituisce `null`.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento non può essere nullo. Nome del parametro: geometria. |
-| NotSupportedException | L'argomento non può essere diverso dal poligono o dalla superficie. Nome del parametro: geometria. |
+| ArgumentNullException | L'argomento non può essere nullo. Nome parametro: geometry. |
+| NotSupportedException | L'argomento non può essere diverso da un poligono o da una superficie. Nome parametro: geometry. |
 | InvalidOperationException | Il livello originale non può essere un altro CropRasterLayer. |
 | [GisException](../../../aspose.gis/gisexception/) | Errore durante il ritaglio del livello. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../../../aspose.gis.geometries/igeometry/)
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## Crop(double[]) {#crop_1}
 
-Ritaglia il livello raster utilizzando una maschera di banda).
+Ritaglia il layer raster usando una maschera di banda).
 
 ```csharp
 public RasterLayer Crop(double[] masks)
@@ -51,11 +51,11 @@ public RasterLayer Crop(double[] masks)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| masks | Double[] | Maschera per il livello di ritaglio |
+| maschere | Double[] | Maschera per il livello di ritaglio |
 
 ### Valore di ritorno
 
-Il livello raster ritagliato. Se non vengono trovati incroci, ritorna`null`.
+Il livello raster ritagliato. Se non vengono trovate intersezioni restituisce `null`.
 
 ### Eccezioni
 
@@ -63,10 +63,10 @@ Il livello raster ritagliato. Se non vengono trovati incroci, ritorna`null`.
 | --- | --- |
 | InvalidOperationException |  |
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterLayer](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterlayer/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterlayer/)
+* assembly [Aspose.GIS](../../../)
 
 

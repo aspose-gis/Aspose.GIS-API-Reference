@@ -1,7 +1,7 @@
 ---
-title: PointGeneratorOptions.Place
-second_title: Riferimento API Aspose.GIS per .NET
-description: PointGeneratorOptions proprietà. Modalità di posizionamento nelle celle generate.
+title: "PointGeneratorOptions.Place"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà PointGeneratorOptions. Modalità di posizionamento nelle celle generate"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.geotools/pointgeneratoroptions/place/
@@ -14,11 +14,11 @@ Modalità di posizionamento nelle celle generate.
 public GeneratorPlaces Place { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [GeneratorPlaces](../../generatorplaces/)
 * class [PointGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../pointgeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

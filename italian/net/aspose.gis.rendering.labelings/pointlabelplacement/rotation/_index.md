@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.Rotation
-second_title: Riferimento API Aspose.GIS per .NET
-description: PointLabelPlacement proprietà. Specifica la rotazione delletichetta in gradi.
+title: "PointLabelPlacement.Rotation"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà PointLabelPlacement. Specifica la rotazione dell'etichetta in gradi"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.rendering.labelings/pointlabelplacement/rotation/
@@ -14,10 +14,10 @@ Specifica la rotazione dell'etichetta in gradi.
 public double Rotation { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [PointLabelPlacement](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

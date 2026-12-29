@@ -1,7 +1,7 @@
 ---
-title: Extent.YMax
-second_title: Riferimento API Aspose.GIS per .NET
-description: Extent proprietà. Valore massimo della coordinata Y.
+title: "Extent.YMax"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Extent. Valore massimo della coordinata Y."
 type: docs
 weight: 90
 url: /it/net/aspose.gis/extent/ymax/
@@ -14,10 +14,10 @@ Valore massimo della coordinata Y.
 public double YMax { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Extent](../)
-* spazio dei nomi [Aspose.Gis](../../extent/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../extent/)
+* assembly [Aspose.GIS](../../../)
 
 

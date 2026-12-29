@@ -1,7 +1,7 @@
 ---
-title: SimpleLine.Width
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleLine proprietà. Specifica la larghezza della linea.
+title: "SimpleLine.Width"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleLine. Specifica la larghezza della linea"
 type: docs
 weight: 100
 url: /it/net/aspose.gis.rendering.symbolizers/simpleline/width/
@@ -14,11 +14,11 @@ Specifica la larghezza della linea.
 public Measurement Width { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * struct [Measurement](../../../aspose.gis.rendering/measurement/)
 * class [SimpleLine](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simpleline/)
+* assembly [Aspose.GIS](../../../)
 
 

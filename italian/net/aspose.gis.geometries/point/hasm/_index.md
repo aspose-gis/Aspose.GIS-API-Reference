@@ -1,27 +1,27 @@
 ---
-title: Point.HasM
-second_title: Riferimento API Aspose.GIS per .NET
-description: Point proprietà. Ottiene un valore che indica se questa istanza ha una coordinata M.
+title: "Point.HasM"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Point proprietà. Ottiene un valore che indica se questa istanza ha una coordinata M"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.geometries/point/hasm/
 ---
 ## Point.HasM property
 
-Ottiene un valore che indica se questa istanza ha una coordinata M.
+Restituisce un valore che indica se questa istanza ha una coordinata M.
 
 ```csharp
 public override bool HasM { get; set; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` se questa istanza ha una coordinata M; Altrimenti,`false` .
+`true` se questa istanza ha una coordinata M; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [Point](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../point/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../point/)
+* assembly [Aspose.GIS](../../../)
 
 

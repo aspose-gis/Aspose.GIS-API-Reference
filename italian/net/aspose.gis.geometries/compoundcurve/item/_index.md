@@ -1,14 +1,14 @@
 ---
-title: CompoundCurve.Item
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundCurve proprietà. Ottiene ilICurve allindice specificato.
+title: "CompoundCurve.Item"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "CompoundCurve proprietà. Ottiene l'ICurve all'indice specificato"
 type: docs
 weight: 90
 url: /it/net/aspose.gis.geometries/compoundcurve/item/
 ---
 ## CompoundCurve indexer
 
-Ottiene il[`ICurve`](../../icurve/) all'indice specificato.
+Ottiene il [`ICurve`](../../icurve/) all'indice specificato.
 
 ```csharp
 public ICurve this[int index] { get; }
@@ -16,23 +16,23 @@ public ICurve this[int index] { get; }
 
 | Parametro | Descrizione |
 | --- | --- |
-| index | L'indice. |
+| indice | L'indice. |
 
-### Valore della proprietà
+### Property Value
 
-Il[`ICurve`](../../icurve/) .
+Il [`ICurve`](../../icurve/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'indice è fuori intervallo. |
+| ArgumentOutOfRangeException | L'indice è fuori dall'intervallo. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [ICurve](../../icurve/)
 * class [CompoundCurve](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../compoundcurve/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../compoundcurve/)
+* assembly [Aspose.GIS](../../../)
 
 

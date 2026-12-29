@@ -1,9 +1,9 @@
 ---
-title: Enum SpatialReferenceSystemType
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType enum. Rappresenta il tipo di sistema di riferimento spaziale.
+title: "Enum SpatialReferenceSystemType"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.SpatialReferencing.SpatialReferenceSystemType enum. Rappresenta il tipo di sistema di riferimento spaziale"
 type: docs
-weight: 2270
+weight: 4720
 url: /it/net/aspose.gis.spatialreferencing/spatialreferencesystemtype/
 ---
 ## SpatialReferenceSystemType enumeration
@@ -14,20 +14,20 @@ Rappresenta il tipo di sistema di riferimento spaziale.
 public enum SpatialReferenceSystemType
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Unknown | `0` | Valore predefinito. Può essere restituito da[`Type`](../spatialreferencesystem/type/) se si tratta di un SRS composto con una combinazione non valida di SRS sottostanti. Vedere[`IsCompound`](../spatialreferencesystem/iscompound/) . |
-| Geographic | `1` | L'SRS geografico si basa sulla longitudine angolare e sulla latitudine angolare. L'SRS geografico può essere convertito in[`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) via[`AsGeographic`](../spatialreferencesystem/asgeographic/) metodo. |
-| Geocentric | `2` | L'SRS geocentrico è un SRS cartesiano tridimensionale con origine al centro della Terra. L'SRS geocentrico può essere convertito in[`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) via[`AsGeocentric`](../spatialreferencesystem/asgeocentric/) metodo. |
-| Projected | `3` | L'SRS proiettato è basato su X lineare e Y lineare. È il risultato dell'applicazione di una proiezione su unGeographic SRS. SRS proiettato può essere convertito in[`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) via[`AsProjected`](../spatialreferencesystem/asprojected/) metodo. |
-| Vertical | `4` | L'SRS verticale descrive la coordinata di altezza lineare. L'SRS verticale può essere convertito in[`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) via[`AsVertical`](../spatialreferencesystem/asvertical/) metodo. |
-| Local | `5` | L'SRS locale mette in relazione le coordinate di alcuni oggetti, altri sono la Terra. L'SRS locale può essere convertito in[`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) via[`AsLocal`](../spatialreferencesystem/aslocal/) metodo. |
+| Unknown | `0` | Valore predefinito. Può essere restituito da [`Type`](../spatialreferencesystem/type/) se questo è un SRS composto con una combinazione non valida di SRS sottostanti. Vedi [`IsCompound`](../spatialreferencesystem/iscompound/). |
+| Geographic | `1` | Il SRS geografico si basa su longitudine angolare e latitudine angolare. Il SRS geografico può essere convertito in [`GeographicSpatialReferenceSystem`](../geographicspatialreferencesystem/) tramite il metodo [`AsGeographic`](../spatialreferencesystem/asgeographic/). |
+| Geocentric | `2` | Il SRS geocentrico è un SRS cartesiano tridimensionale con origine al centro della Terra. Il SRS geocentrico può essere convertito in [`GeocentricSpatialReferenceSystem`](../geocentricspatialreferencesystem/) tramite il metodo [`AsGeocentric`](../spatialreferencesystem/asgeocentric/). |
+| Projected | `3` | Il SRS proiettato si basa su X lineare e Y lineare. È il risultato dell'applicazione di una proiezione su un SRS geografico. Il SRS proiettato può essere convertito in [`ProjectedSpatialReferenceSystem`](../projectedspatialreferencesystem/) tramite il metodo [`AsProjected`](../spatialreferencesystem/asprojected/). |
+| Vertical | `4` | Il SRS verticale descrive la coordinata di altezza lineare. Il SRS verticale può essere convertito in [`VerticalSpatialReferenceSystem`](../verticalspatialreferencesystem/) tramite il metodo [`AsVertical`](../spatialreferencesystem/asvertical/). |
+| Local | `5` | Il SRS locale relaziona le coordinate a qualche oggetto, diverso dalla Terra. Il SRS locale può essere convertito in [`LocalSpatialReferenceSystem`](../localspatialreferencesystem/) tramite il metodo [`AsLocal`](../spatialreferencesystem/aslocal/). |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../aspose.gis.spatialreferencing/)
+* assembly [Aspose.GIS](../../)
 
 

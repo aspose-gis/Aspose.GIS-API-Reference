@@ -1,7 +1,7 @@
 ---
-title: LineGeneratorOptions.ToString
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineGeneratorOptions metodo. Restituisce una stringa che rappresenta loggetto corrente.
+title: "LineGeneratorOptions.ToString"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "LineGeneratorOptions method. Restituisce una stringa che rappresenta l'oggetto corrente"
 type: docs
 weight: 60
 url: /it/net/aspose.gis.geotools/linegeneratoroptions/tostring/
@@ -18,10 +18,10 @@ public override string ToString()
 
 Una stringa che rappresenta l'oggetto corrente.
 
-### Guarda anche
+### Vedi anche
 
 * class [LineGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../linegeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

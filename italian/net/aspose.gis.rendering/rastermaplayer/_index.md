@@ -1,14 +1,14 @@
 ---
-title: Class RasterMapLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Rendering.RasterMapLayer classe. Uno strato allinternoMap che rappresenta i dati di un layer raster.
+title: "Classe RasterMapLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Rendering.RasterMapLayer. Un livello all'interno di Map che rappresenta i dati di un livello raster."
 type: docs
-weight: 1750
+weight: 4200
 url: /it/net/aspose.gis.rendering/rastermaplayer/
 ---
 ## RasterMapLayer class
 
-Uno strato all'interno[`Map`](../map/) che rappresenta i dati di un layer raster.
+Un livello all'interno di [`Map`](../map/) che rappresenta i dati di un livello raster.
 
 ```csharp
 public class RasterMapLayer : MapLayer
@@ -24,20 +24,20 @@ public class RasterMapLayer : MapLayer
 
 | Nome | Descrizione |
 | --- | --- |
-| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Colorizer da utilizzare per il rendering delle celle del raster. |
+| [Colorizer](../../aspose.gis.rendering/rastermaplayer/colorizer/) { get; set; } | Colorizzatore da usare per renderizzare le celle del raster. |
 | [Opacity](../../aspose.gis.rendering/maplayer/opacity/) { get; set; } | Opacità del livello. |
-| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Specifica le opzioni di alterazione del livello su una mappa. |
+| [Resampling](../../aspose.gis.rendering/rastermaplayer/resampling/) { get; set; } | Specifica le opzioni di deformazione del livello su una mappa. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Smaltisce le risorse. |
+| override [Dispose](../../aspose.gis.rendering/rastermaplayer/dispose/)() | Rilascia le risorse. |
 
-### Guarda anche
+### Vedi anche
 
 * class [MapLayer](../maplayer/)
-* spazio dei nomi [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Rendering](../../aspose.gis.rendering/)
+* assembly [Aspose.GIS](../../)
 
 

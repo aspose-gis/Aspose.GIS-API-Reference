@@ -1,14 +1,14 @@
 ---
-title: RasterBand.RasterBand
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterBand costruttore. Crea unistanza diRasterBand .
+title: "RasterBand.RasterBand"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore RasterBand. Crea un'istanza di RasterBand"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.raster/rasterband/rasterband/
 ---
 ## RasterBand constructor
 
-Crea un'istanza di[`RasterBand`](../) .
+Crea un'istanza di [`RasterBand`](../).
 
 ```csharp
 public RasterBand(BandTypes dataType)
@@ -18,11 +18,11 @@ public RasterBand(BandTypes dataType)
 | --- | --- | --- |
 | dataType | BandTypes | Specifica il tipo e la dimensione dei valori memorizzati in ogni pixel o cella. |
 
-### Guarda anche
+### Vedi anche
 
 * enum [BandTypes](../../bandtypes/)
 * class [RasterBand](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterband/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterband/)
+* assembly [Aspose.GIS](../../../)
 
 

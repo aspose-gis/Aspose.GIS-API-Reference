@@ -1,14 +1,14 @@
 ---
-title: FileGdbCoordinatePrecisionGrid.XYScale
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileGdbCoordinatePrecisionGrid proprietà. Ottiene o imposta la scala delle coordinate X e Y. Se impostato sunull viene utilizzato il valore predefinito.
+title: "FileGdbCoordinatePrecisionGrid.XYScale"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "FileGdbCoordinatePrecisionGrid proprietà. Ottiene o imposta la scala delle coordinate X e Y. Se impostata a null viene usato il valore predefinito."
 type: docs
 weight: 60
 url: /it/net/aspose.gis.formats.filegdb/filegdbcoordinateprecisiongrid/xyscale/
 ---
 ## FileGdbCoordinatePrecisionGrid.XYScale property
 
-Ottiene o imposta la scala delle coordinate X e Y. Se impostato su`null` viene utilizzato il valore predefinito.
+Ottiene o imposta la scala delle coordinate X e Y. Se impostato a `null` viene utilizzato il valore predefinito.
 
 ```csharp
 public double? XYScale { get; set; }
@@ -18,16 +18,16 @@ public double? XYScale { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentOutOfRangeException | L'argomentazione non è positiva. |
+| ArgumentOutOfRangeException | L'argomento non è positivo. |
 
-### Osservazioni
+## Osservazioni
 
-Il valore predefinito è`1e9` per[`VectorLayer`](../../../aspose.gis/vectorlayer/)con geografico[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) e`Scala XYS = 1 / Tolleranza XY * 10` per[`VectorLayer`](../../../aspose.gis/vectorlayer/) con proiettato[`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) .
+Il valore predefinito è `1e9` per [`VectorLayer`](../../../aspose.gis/vectorlayer/) con [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) geografico e `XYScale = 1 / XYTolerance * 10` per [`VectorLayer`](../../../aspose.gis/vectorlayer/) con [`SpatialReferenceSystem`](../../../aspose.gis.spatialreferencing/spatialreferencesystem/) proiettato.
 
-### Guarda anche
+### Vedi anche
 
 * class [FileGdbCoordinatePrecisionGrid](../)
-* spazio dei nomi [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.FileGdb](../../filegdbcoordinateprecisiongrid/)
+* assembly [Aspose.GIS](../../../)
 
 

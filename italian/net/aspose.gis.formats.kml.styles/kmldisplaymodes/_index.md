@@ -1,9 +1,9 @@
 ---
-title: Enum KmlDisplayModes
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes enum. Controlla se lelemento è visualizzato o nascosto.
+title: "Enum KmlDisplayModes"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Enum Aspose.Gis.Formats.Kml.Styles.KmlDisplayModes. Controlla se l'elemento è visualizzato o nascosto"
 type: docs
-weight: 460
+weight: 2100
 url: /it/net/aspose.gis.formats.kml.styles/kmldisplaymodes/
 ---
 ## KmlDisplayModes enumeration
@@ -14,16 +14,16 @@ Controlla se l'elemento è visualizzato o nascosto.
 public enum KmlDisplayModes
 ```
 
-### I valori
+### Valori
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Show | `0` | Specifica di mostrare l'elemento (noto come 'default' nella specifica kml). |
 | Hide | `1` | Specifica di nascondere l'elemento. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Formats.Kml.Styles](../../aspose.gis.formats.kml.styles/)
+* assembly [Aspose.GIS](../../)
 
 

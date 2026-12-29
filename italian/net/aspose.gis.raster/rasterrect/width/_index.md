@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Width
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterRect proprietà. Ottiene la larghezza conta le colonne.
+title: "RasterRect.Width"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterRect. Ottiene il numero di colonne (larghezza)"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.raster/rasterrect/width/
 ---
 ## RasterRect.Width property
 
-Ottiene la larghezza (conta le colonne).
+Restituisce la larghezza (conteggio delle colonne).
 
 ```csharp
 public int Width { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterRect](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterrect/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,14 +1,14 @@
 ---
-title: Class StarGeneratorOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.GeoTools.StarGeneratorOptions classe. Opzioni specifiche del generatore perProducePolygons .
+title: "Classe StarGeneratorOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Aspose.Gis.GeoTools.StarGeneratorOptions classe. Opzioni specifiche del generatore per ProducePolygons."
 type: docs
-weight: 870
+weight: 2630
 url: /it/net/aspose.gis.geotools/stargeneratoroptions/
 ---
 ## StarGeneratorOptions class
 
-Opzioni specifiche del generatore per[`ProducePolygons`](../geogenerator/producepolygons/) .
+Opzioni specifiche del generatore per [`ProducePolygons`](../geogenerator/producepolygons/).
 
 ```csharp
 public class StarGeneratorOptions
@@ -18,28 +18,28 @@ public class StarGeneratorOptions
 
 | Nome | Descrizione |
 | --- | --- |
-| [StarGeneratorOptions](stargeneratoroptions/)() | Default_Costruttore |
+| [StarGeneratorOptions](stargeneratoroptions/)() | Crea un'istanza con i campi di inizializzazione predefiniti. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
 | [Count](../../aspose.gis.geotools/stargeneratoroptions/count/) { get; set; } | Numero di poligoni da creare. |
-| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | Il massimo vertice esterno del lato generato. |
+| [MaximumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/maximumstarvertex/) { get; set; } | Il vertice esterno massimo del lato generato. |
 | [MinimumStarVertex](../../aspose.gis.geotools/stargeneratoroptions/minimumstarvertex/) { get; set; } | Il vertice esterno minimo del lato generato. |
 | [Place](../../aspose.gis.geotools/stargeneratoroptions/place/) { get; set; } | Modalità di posizionamento nelle celle generate. |
-| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | Un numero utilizzato per calcolare il valore seme per una sequenza di numeri pseudo-casuali. |
+| [Seed](../../aspose.gis.geotools/stargeneratoroptions/seed/) { get; set; } | Un numero usato per calcolare il valore seed per una sequenza di numeri pseudo-casuali. |
 
 ## Metodi
 
 | Nome | Descrizione |
 | --- | --- |
-| [Clone](../../aspose.gis.geotools/stargeneratoroptions/clone/)() | Clona oggetto l'uno con l'altro. |
+| [Clone](../../aspose.gis.geotools/stargeneratoroptions/clone/)() | Clona l'oggetto in un altro. |
 | override [ToString](../../aspose.gis.geotools/stargeneratoroptions/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.GeoTools](../../aspose.gis.geotools/)
+* assembly [Aspose.GIS](../../)
 
 

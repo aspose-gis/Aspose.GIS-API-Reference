@@ -1,23 +1,23 @@
 ---
-title: PolygonGeneratorOptions.PolygonGeneratorOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: PolygonGeneratorOptions costruttore. Default_Costruttore
+title: "PolygonGeneratorOptions.PolygonGeneratorOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore PolygonGeneratorOptions. Crea un'istanza con i campi di inizializzazione predefiniti"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.geotools/polygongeneratoroptions/polygongeneratoroptions/
 ---
 ## PolygonGeneratorOptions constructor
 
-Default_Costruttore
+Crea un'istanza con i campi di inizializzazione predefiniti.
 
 ```csharp
 public PolygonGeneratorOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [PolygonGeneratorOptions](../)
-* spazio dei nomi [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.GeoTools](../../polygongeneratoroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

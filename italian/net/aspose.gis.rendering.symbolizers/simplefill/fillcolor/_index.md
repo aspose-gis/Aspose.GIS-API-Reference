@@ -1,7 +1,7 @@
 ---
-title: SimpleFill.FillColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleFill proprietà. Specifica il colore e la trasparenza per il riempimento.
+title: "SimpleFill.FillColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleFill. Specifica il colore e la trasparenza per il riempimento"
 type: docs
 weight: 30
 url: /it/net/aspose.gis.rendering.symbolizers/simplefill/fillcolor/
@@ -14,10 +14,10 @@ Specifica il colore e la trasparenza per il riempimento.
 public Color FillColor { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleFill](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Symbolizers](../../simplefill/)
+* assembly [Aspose.GIS](../../../)
 
 

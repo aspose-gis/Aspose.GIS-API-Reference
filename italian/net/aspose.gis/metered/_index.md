@@ -1,14 +1,14 @@
 ---
-title: Class Metered
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Metered classe. Fornisce metodi per impostare la chiave misurata.
+title: "Classe Metered"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Metered. Fornisce metodi per impostare la chiave a consumo"
 type: docs
-weight: 1280
+weight: 3420
 url: /it/net/aspose.gis/metered/
 ---
 ## Metered class
 
-Fornisce metodi per impostare la chiave misurata.
+Fornisce metodi per impostare la chiave a consumo.
 
 ```csharp
 public class Metered
@@ -18,14 +18,14 @@ public class Metered
 
 | Nome | Descrizione |
 | --- | --- |
-| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Ottiene credito di consumo |
+| static [GetConsumptionCredit](../../aspose.gis/metered/getconsumptioncredit/)() | Ottiene il credito di consumo |
 | static [GetConsumptionQuantity](../../aspose.gis/metered/getconsumptionquantity/)() | Ottiene la dimensione del file di consumo |
 | static [ResetMeteredKey](../../aspose.gis/metered/resetmeteredkey/)() | Rimuove la licenza precedentemente configurata |
-| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Imposta la chiave pubblica e privata misurata |
+| static [SetMeteredKey](../../aspose.gis/metered/setmeteredkey/)(string, string) | Imposta la chiave pubblica e privata a consumo |
 
-### Esempi
+## Esempi
 
-In questo esempio, verrà effettuato un tentativo di impostare la chiave pubblica e privata misurata
+In questo esempio, verrà tentato di impostare la chiave pubblica e privata a consumo
 
 ```csharp
 [C#]
@@ -38,9 +38,15 @@ Metered.SetMeteredKey("PublicKey", "PrivateKey");
 Metered.SetMeteredKey("PublicKey", "PrivateKey")
 ```
 
-### Guarda anche
+Il file jar del componente:
 
-* spazio dei nomi [Aspose.Gis](../../aspose.gis/)
-* assemblea [Aspose.GIS](../../)
+```csharp
+Metered.setMeteredKey("PublicKey", "PrivateKey");
+```
+
+### Vedi anche
+
+* namespace [Aspose.Gis](../../aspose.gis/)
+* assembly [Aspose.GIS](../../)
 
 

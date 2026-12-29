@@ -1,24 +1,24 @@
 ---
-title: Dataset.Driver
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset proprietà. Ottiene ilDriver che ha istanziato questo set di dati.
+title: "Dataset.Driver"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Dataset. Restituisce il Driver che ha istanziato questo dataset"
 type: docs
 weight: 50
 url: /it/net/aspose.gis/dataset/driver/
 ---
 ## Dataset.Driver property
 
-Ottiene il`Driver` che ha istanziato questo set di dati.
+Restituisce il `Driver` che ha istanziato questo dataset.
 
 ```csharp
 public abstract Driver Driver { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Driver](../../driver/)
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

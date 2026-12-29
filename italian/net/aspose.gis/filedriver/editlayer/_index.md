@@ -1,14 +1,14 @@
 ---
-title: FileDriver.EditLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: FileDriver metodo. Apre un livello per la modifica.
+title: "FileDriver.EditLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo FileDriver. Apre un layer per la modifica."
 type: docs
 weight: 70
 url: /it/net/aspose.gis/filedriver/editlayer/
 ---
 ## EditLayer(string, DriverOptions) {#editlayer_1}
 
-Apre un livello per la modifica.
+Apre un layer per la modifica.
 
 ```csharp
 public VectorLayer EditLayer(string path, DriverOptions options = null)
@@ -16,35 +16,35 @@ public VectorLayer EditLayer(string path, DriverOptions options = null)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del file. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del file. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../vectorlayer/).
+Un'istanza di [`VectorLayer`](../../vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura della funzione dal file. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura della feature dal file. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../vectorlayer/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* spazio dei nomi [Aspose.Gis](../../filedriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## EditLayer(AbstractPath, DriverOptions) {#editlayer}
 
-Apre un livello per la modifica.
+Apre un layer per la modifica.
 
 ```csharp
 public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = null)
@@ -52,34 +52,34 @@ public virtual VectorLayer EditLayer(AbstractPath path, DriverOptions options = 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../vectorlayer/).
+Un'istanza di [`VectorLayer`](../../vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | L'oggetto Opzioni ha un tipo non corretto per questo driver. |
-| ArgumentNullException | Il percorso è`null`. |
-| [GisException](../../gisexception/) | Errore durante la lettura della funzione dal file. |
-| NotSupportedException | Il driver non può modificare i livelli. |
+| ArgumentException | L'oggetto Options ha un tipo non corretto per questo driver. |
+| ArgumentNullException | Il percorso è `null`. |
+| [GisException](../../gisexception/) | Errore nella lettura della feature dal file. |
+| NotSupportedException | Il driver non può modificare i layer. |
 | IOException | Si è verificato un errore di I/O. |
 
-### Osservazioni
+## Osservazioni
 
-Il conducente crea uno strato interno con tutte le caratteristiche. Ma abbiamo la possibilità di utilizzare lo spazio su disco anziché la RAM. Esistono driver per un uso più ottimale delle risorse (vedere la documentazione specifica del driver). Anche il driver può modificare un livello Se può creare e aprire i livelli.
+Il driver crea un layer interno con tutte le feature. Ma abbiamo la possibilità di utilizzare lo spazio su disco invece della RAM. Esistono driver per un uso più ottimale delle risorse (vedi la documentazione specifica del driver). Inoltre il driver può modificare un layer se può creare e aprire i layer.
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../vectorlayer/)
 * class [AbstractPath](../../abstractpath/)
 * class [DriverOptions](../../driveroptions/)
 * class [FileDriver](../)
-* spazio dei nomi [Aspose.Gis](../../filedriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../filedriver/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,7 +1,7 @@
 ---
-title: PointLabelPlacement.PointLabelPlacement
-second_title: Riferimento API Aspose.GIS per .NET
-description: PointLabelPlacement costruttore. Crea una nuova istanza.
+title: "PointLabelPlacement.PointLabelPlacement"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore PointLabelPlacement. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.rendering.labelings/pointlabelplacement/pointlabelplacement/
@@ -14,11 +14,11 @@ Crea una nuova istanza.
 public PointLabelPlacement()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [PointLabelPlacement](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
@@ -32,18 +32,18 @@ public PointLabelPlacement(PointLabelPlacement other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | PointLabelPlacement | L'altro[`PointLabelPlacement`](../) da cui copiare i dati. |
+| other | PointLabelPlacement | L'altro [`PointLabelPlacement`](../) da cui copiare i dati. |
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | L'argomento è`null`. |
+| ArgumentNullException | L'argomento è `null`. |
 
-### Guarda anche
+### Vedi anche
 
 * class [PointLabelPlacement](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../pointlabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

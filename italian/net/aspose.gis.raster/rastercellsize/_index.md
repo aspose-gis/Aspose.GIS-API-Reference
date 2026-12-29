@@ -1,9 +1,9 @@
 ---
-title: Class RasterCellSize
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster.RasterCellSize classe. Descrive le dimensioni la scala e la rotazione di una cella raster su una mappa.
+title: "Classe RasterCellSize"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Raster.RasterCellSize. Descrive la scala di dimensione e la rotazione di una cella raster su una mappa"
 type: docs
-weight: 1370
+weight: 3810
 url: /it/net/aspose.gis.raster/rastercellsize/
 ---
 ## RasterCellSize class
@@ -18,18 +18,18 @@ public class RasterCellSize : IRasterCellSize
 
 | Nome | Descrizione |
 | --- | --- |
-| [RasterCellSize](rastercellsize/)() | Default_Costruttore |
+| [RasterCellSize](rastercellsize/)() | Crea un'istanza di `RasterCellSize`. |
 
 ## Proprietà
 
 | Nome | Descrizione |
 | --- | --- |
-| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Calcola l'altezza in pixel. |
-| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Ottiene o imposta il componente x della larghezza in pixel (scala x). |
-| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Ottiene o imposta il componente y dell'altezza in pixel (scala y), in genere negativo. |
-| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Ottiene o imposta il componente x dell'altezza in pixel (x-skew). |
-| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Ottiene o imposta il componente y della larghezza in pixel (y-skew). |
-| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Calcola la larghezza in pixel. |
+| [Height](../../aspose.gis.raster/rastercellsize/height/) { get; } | Calcola l'altezza del pixel. |
+| [ScaleX](../../aspose.gis.raster/rastercellsize/scalex/) { get; set; } | Ottiene o imposta la componente x della larghezza del pixel (scala x). |
+| [ScaleY](../../aspose.gis.raster/rastercellsize/scaley/) { get; set; } | Ottiene o imposta la componente y dell'altezza del pixel (scala y), tipicamente negativa. |
+| [SkewX](../../aspose.gis.raster/rastercellsize/skewx/) { get; set; } | Ottiene o imposta la componente x dell'altezza del pixel (inclinazione x). |
+| [SkewY](../../aspose.gis.raster/rastercellsize/skewy/) { get; set; } | Ottiene o imposta la componente y della larghezza del pixel (inclinazione y). |
+| [Width](../../aspose.gis.raster/rastercellsize/width/) { get; } | Calcola la larghezza del pixel. |
 
 ## Metodi
 
@@ -37,10 +37,10 @@ public class RasterCellSize : IRasterCellSize
 | --- | --- |
 | override [ToString](../../aspose.gis.raster/rastercellsize/tostring/)() | Restituisce una stringa che rappresenta l'oggetto corrente. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IRasterCellSize](../irastercellsize/)
-* spazio dei nomi [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

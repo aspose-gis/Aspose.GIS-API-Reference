@@ -1,7 +1,7 @@
 ---
-title: RasterExpressionContext.GetHashCode
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterExpressionContext metodo. Restituisce il codice hash per questa istanza.
+title: "RasterExpressionContext.GetHashCode"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo RasterExpressionContext. Restituisce il codice hash per questa istanza"
 type: docs
 weight: 50
 url: /it/net/aspose.gis.raster/rasterexpressioncontext/gethashcode/
@@ -16,12 +16,12 @@ public override int GetHashCode()
 
 ### Valore di ritorno
 
-Un numero intero con segno a 32 bit che rappresenta il codice hash per questa istanza.
+Un intero con segno a 32 bit che è il codice hash per questa istanza.
 
-### Guarda anche
+### Vedi anche
 
 * struct [RasterExpressionContext](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterexpressioncontext/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterexpressioncontext/)
+* assembly [Aspose.GIS](../../../)
 
 

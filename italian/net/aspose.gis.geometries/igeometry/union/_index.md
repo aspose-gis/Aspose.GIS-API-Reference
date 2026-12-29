@@ -1,7 +1,7 @@
 ---
-title: IGeometry.Union
-second_title: Riferimento API Aspose.GIS per .NET
-description: IGeometry metodo. Unisce questa geometria e una geometria specificata.
+title: "IGeometry.Union"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo IGeometry. Unisce questa geometria con una geometria specificata"
 type: docs
 weight: 370
 url: /it/net/aspose.gis.geometries/igeometry/union/
@@ -16,24 +16,24 @@ public IGeometry Union(IGeometry other)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | IGeometry | Una geometria con cui unire. |
+| altro | IGeometry | Una geometria con cui unire. |
 
 ### Valore di ritorno
 
-Una geometria che rappresenta un'unione di questa geometria e un argomento. La geometria del risultato contiene set di punti presenti in questa geometria o in un argomento.
+Una geometria che rappresenta l'unione di questa geometria e di un argomento. La geometria risultante contiene l'insieme di punti presente in questa geometria o nell'argomento.
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentNullException | *other* È`null`. |
-| ArgumentException | Una delle geometrie non è valida in modo tale che l'operazione non può essere completata. |
-| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) delle geometrie non sono equivalenti. Puoi usare[`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziali . |
+| ArgumentNullException | *other* è `null`. |
+| ArgumentException | Una delle geometrie è invalida in modo tale che l'operazione non può essere completata. |
+| ArgumentException | [`SpatialReferenceSystem`](../spatialreferencesystem/) delle geometrie non è equivalente. È possibile utilizzare [`SpatialReferenceSystemTransformation`](../../../aspose.gis.spatialreferencing/spatialreferencesystemtransformation/) per convertire le geometrie nello stesso sistema di riferimento spaziale. |
 
-### Guarda anche
+### Vedi anche
 
 * interface [IGeometry](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../igeometry/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../igeometry/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: Dataset.LayersCount
-second_title: Riferimento API Aspose.GIS per .NET
-description: Dataset proprietà. Ottiene il numero di livelli in questo set di dati.
+title: "Dataset.LayersCount"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà Dataset. Ottiene il numero di layer in questo dataset"
 type: docs
 weight: 60
 url: /it/net/aspose.gis/dataset/layerscount/
 ---
 ## Dataset.LayersCount property
 
-Ottiene il numero di livelli in questo set di dati.
+Restituisce il numero di layer in questo dataset.
 
 ```csharp
 public abstract int LayersCount { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [Dataset](../)
-* spazio dei nomi [Aspose.Gis](../../dataset/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../dataset/)
+* assembly [Aspose.GIS](../../../)
 
 

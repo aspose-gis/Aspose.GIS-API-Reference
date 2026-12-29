@@ -1,27 +1,27 @@
 ---
-title: ShapefileDriver.CanCreateDatasets
-second_title: Riferimento API Aspose.GIS per .NET
-description: ShapefileDriver proprietà. Ottiene un valore che indica se questo driver può creare set di dati.
+title: "ShapefileDriver.CanCreateDatasets"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà ShapefileDriver. Restituisce un valore che indica se questo driver può creare dataset"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.shapefile/shapefiledriver/cancreatedatasets/
 ---
 ## ShapefileDriver.CanCreateDatasets property
 
-Ottiene un valore che indica se questo driver può creare set di dati.
+Restituisce un valore che indica se questo driver può creare dataset.
 
 ```csharp
 public override bool CanCreateDatasets { get; }
 ```
 
-### Valore della proprietà
+### Property Value
 
-`true` , se questo driver può creare set di dati; Altrimenti,`false` .
+`true`, se questo driver può creare set di dati; altrimenti, `false`.
 
-### Guarda anche
+### Vedi anche
 
 * class [ShapefileDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Shapefile](../../shapefiledriver/)
+* assembly [Aspose.GIS](../../../)
 
 

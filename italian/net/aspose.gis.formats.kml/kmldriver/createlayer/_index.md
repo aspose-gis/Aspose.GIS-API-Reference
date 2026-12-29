@@ -1,14 +1,14 @@
 ---
-title: KmlDriver.CreateLayer
-second_title: Riferimento API Aspose.GIS per .NET
-description: KmlDriver metodo. Crea un livello e lo apre per laggiunta di nuove funzionalità.
+title: "KmlDriver.CreateLayer"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo KmlDriver. Crea un layer e lo apre per aggiungere nuove feature"
 type: docs
 weight: 40
 url: /it/net/aspose.gis.formats.kml/kmldriver/createlayer/
 ---
 ## CreateLayer(string, KmlOptions) {#createlayer_9}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(string path, KmlOptions options)
@@ -16,32 +16,32 @@ public VectorLayer CreateLayer(string path, KmlOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | String | Percorso del file. |
-| options | KmlOptions | Opzioni specifiche del conducente. |
+| percorso | String | Percorso del file. |
+| opzioni | KmlOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, KmlOptions) {#createlayer_3}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, KmlOptions options)
@@ -49,33 +49,33 @@ public VectorLayer CreateLayer(AbstractPath path, KmlOptions options)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | KmlOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | KmlOptions | Opzioni specifiche del driver. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [KmlOptions](../../kmloptions/)
 * class [KmlDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, DriverOptions, SpatialReferenceSystem) {#createlayer_2}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options, 
@@ -84,35 +84,35 @@ public override VectorLayer CreateLayer(AbstractPath path, DriverOptions options
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | DriverOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | DriverOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [DriverOptions](../../../aspose.gis/driveroptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 ---
 
 ## CreateLayer(AbstractPath, KmlOptions, SpatialReferenceSystem) {#createlayer_4}
 
-Crea un livello e lo apre per l'aggiunta di nuove funzionalità.
+Crea un layer e lo apre per aggiungere nuove feature.
 
 ```csharp
 public VectorLayer CreateLayer(AbstractPath path, KmlOptions options, 
@@ -121,29 +121,29 @@ public VectorLayer CreateLayer(AbstractPath path, KmlOptions options,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path | AbstractPath | Percorso del file. |
-| options | KmlOptions | Opzioni specifiche del conducente. |
+| percorso | AbstractPath | Percorso del file. |
+| opzioni | KmlOptions | Opzioni specifiche del driver. |
 | spatialReferenceSystem | SpatialReferenceSystem | Sistema di riferimento spaziale. |
 
 ### Valore di ritorno
 
-Un'istanza di[`VectorLayer`](../../../aspose.gis/vectorlayer/).
+Un'istanza di [`VectorLayer`](../../../aspose.gis/vectorlayer/).
 
 ### Eccezioni
 
 | eccezione | condizione |
 | --- | --- |
-| InvalidOperationException | Il livello esiste già. |
+| InvalidOperationException | Il layer esiste già. |
 | NotSupportedException | Il sistema di riferimento spaziale non è supportato dal driver. |
 
-### Guarda anche
+### Vedi anche
 
 * class [VectorLayer](../../../aspose.gis/vectorlayer/)
 * class [AbstractPath](../../../aspose.gis/abstractpath/)
 * class [KmlOptions](../../kmloptions/)
 * class [SpatialReferenceSystem](../../../aspose.gis.spatialreferencing/spatialreferencesystem/)
 * class [KmlDriver](../)
-* spazio dei nomi [Aspose.Gis.Formats.Kml](../../kmldriver/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Kml](../../kmldriver/)
+* assembly [Aspose.GIS](../../../)
 
 

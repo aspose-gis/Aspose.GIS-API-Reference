@@ -1,14 +1,14 @@
 ---
-title: GeocentricSpatialReferenceSystemParameters.XAxis
-second_title: Riferimento API Aspose.GIS per .NET
-description: GeocentricSpatialReferenceSystemParameters proprietà. Asse di SRS geocentrico che descrive la dimensione X asse che punta al primo meridiano.
+title: "GeocentricSpatialReferenceSystemParameters.XAxis"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà GeocentricSpatialReferenceSystemParameters. Asse del SRS geocentrico che descrive l'asse della dimensione X che punta al meridiano principale"
 type: docs
 weight: 70
 url: /it/net/aspose.gis.spatialreferencing/geocentricspatialreferencesystemparameters/xaxis/
 ---
 ## GeocentricSpatialReferenceSystemParameters.XAxis property
 
-Asse di SRS geocentrico che descrive la dimensione 'X' (asse che punta al primo meridiano).
+Asse del SRS geocentrico che descrive la dimensione 'X' (asse che punta al meridiano primario).
 
 ```csharp
 public Axis XAxis { get; set; }
@@ -18,13 +18,13 @@ public Axis XAxis { get; set; }
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | La direzione dell'asse non lo èOther . |
+| ArgumentException | La direzione dell'asse non è Other. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Axis](../../axis/)
 * class [GeocentricSpatialReferenceSystemParameters](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../geocentricspatialreferencesystemparameters/)
+* assembly [Aspose.GIS](../../../)
 
 

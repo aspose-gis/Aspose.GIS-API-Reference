@@ -1,14 +1,14 @@
 ---
-title: Class WebTiles
-second_title: Riferimento API Aspose.GIS per .NET
-description: Aspose.Gis.Raster.Web.WebTiles classe. Fornisce laccesso ai riquadri web.
+title: "Classe WebTiles"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Classe Aspose.Gis.Raster.Web.WebTiles. Fornisce l'accesso alle tessere web"
 type: docs
-weight: 1450
+weight: 3890
 url: /it/net/aspose.gis.raster.web/webtiles/
 ---
 ## WebTiles class
 
-Fornisce l'accesso ai riquadri web.
+Fornisce l'accesso ai tile web.
 
 ```csharp
 public abstract class WebTiles : IDisposable
@@ -18,11 +18,11 @@ public abstract class WebTiles : IDisposable
 
 | Nome | Descrizione |
 | --- | --- |
-| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Esegue attività definite dall'applicazione associate alla liberazione, al rilascio o al ripristino delle risorse non gestite. |
+| abstract [Dispose](../../aspose.gis.raster.web/webtiles/dispose/)() | Esegue attività definite dall'applicazione associate al rilascio, alla liberazione o al ripristino delle risorse non gestite. |
 
-### Guarda anche
+### Vedi anche
 
-* spazio dei nomi [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster.Web](../../aspose.gis.raster.web/)
+* assembly [Aspose.GIS](../../)
 
 

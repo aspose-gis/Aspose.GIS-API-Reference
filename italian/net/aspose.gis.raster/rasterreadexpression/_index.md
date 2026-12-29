@@ -1,9 +1,9 @@
 ---
-title: Delegate RasterReadExpression
-second_title: Riferimento API Aspose.GIS per .NET
-description: Rappresenta un delegato che sta leggendo lespressione.
+title: "Delegato RasterReadExpression"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Rappresenta un delegato che legge l'espressione"
 type: docs
-weight: 1400
+weight: 3840
 url: /it/net/aspose.gis.raster/rasterreadexpression/
 ---
 ## RasterReadExpression delegate
@@ -17,14 +17,14 @@ public delegate void RasterReadExpression(RasterExpressionContext context,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| context | RasterExpressionContext | Il contesto di valore. |
+| contesto | RasterExpressionContext | Il contesto del valore. |
 | rasterValues | IRasterValues | I valori letti. |
 
-### Guarda anche
+### Vedi anche
 
 * struct [RasterExpressionContext](../rasterexpressioncontext/)
 * interface [IRasterValues](../irastervalues/)
-* spazio dei nomi [Aspose.Gis.Raster](../../aspose.gis.raster/)
-* assemblea [Aspose.GIS](../../)
+* namespace [Aspose.Gis.Raster](../../aspose.gis.raster/)
+* assembly [Aspose.GIS](../../)
 
 

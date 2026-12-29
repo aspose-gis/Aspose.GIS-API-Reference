@@ -1,23 +1,23 @@
 ---
-title: CsvOptions.CsvOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: CsvOptions costruttore. Crea nuova istanza.
+title: "CsvOptions.CsvOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore CsvOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.csv/csvoptions/csvoptions/
 ---
 ## CsvOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public CsvOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CsvOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.Csv](../../csvoptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.Csv](../../csvoptions/)
+* assembly [Aspose.GIS](../../../)
 
 

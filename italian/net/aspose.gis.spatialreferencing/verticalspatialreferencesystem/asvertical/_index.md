@@ -1,7 +1,7 @@
 ---
-title: VerticalSpatialReferenceSystem.AsVertical
-second_title: Riferimento API Aspose.GIS per .NET
-description: VerticalSpatialReferenceSystem proprietà. Restituisce questo SRS.
+title: "VerticalSpatialReferenceSystem.AsVertical"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà VerticalSpatialReferenceSystem. Restituisce questo SRS"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/verticalspatialreferencesystem/asvertical/
@@ -14,10 +14,10 @@ Restituisce questo SRS.
 public override VerticalSpatialReferenceSystem AsVertical { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [VerticalSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticalspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

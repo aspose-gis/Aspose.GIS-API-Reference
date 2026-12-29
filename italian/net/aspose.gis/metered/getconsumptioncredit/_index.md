@@ -1,14 +1,14 @@
 ---
-title: Metered.GetConsumptionCredit
-second_title: Riferimento API Aspose.GIS per .NET
-description: Metered metodo. Ottiene credito di consumo
+title: "Metered.GetConsumptionCredit"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Metodo Metered. Restituisce il credito di consumo"
 type: docs
 weight: 10
 url: /it/net/aspose.gis/metered/getconsumptioncredit/
 ---
 ## Metered.GetConsumptionCredit method
 
-Ottiene credito di consumo
+Ottiene il credito di consumo
 
 ```csharp
 public static decimal GetConsumptionCredit()
@@ -18,10 +18,10 @@ public static decimal GetConsumptionCredit()
 
 quantità di consumo
 
-### Guarda anche
+### Vedi anche
 
 * class [Metered](../)
-* spazio dei nomi [Aspose.Gis](../../metered/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis](../../metered/)
+* assembly [Aspose.GIS](../../../)
 
 

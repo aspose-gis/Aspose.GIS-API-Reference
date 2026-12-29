@@ -1,23 +1,23 @@
 ---
-title: RasterRect.Height
-second_title: Riferimento API Aspose.GIS per .NET
-description: RasterRect proprietà. Ottiene laltezza numero di righe.
+title: "RasterRect.Height"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà RasterRect. Ottiene il numero di righe (altezza)"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.raster/rasterrect/height/
 ---
 ## RasterRect.Height property
 
-Ottiene l'altezza (numero di righe).
+Restituisce l'altezza (conteggio delle righe).
 
 ```csharp
 public int Height { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [RasterRect](../)
-* spazio dei nomi [Aspose.Gis.Raster](../../rasterrect/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Raster](../../rasterrect/)
+* assembly [Aspose.GIS](../../../)
 
 

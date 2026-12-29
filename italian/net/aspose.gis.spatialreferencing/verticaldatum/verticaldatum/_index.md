@@ -1,14 +1,14 @@
 ---
-title: VerticalDatum.VerticalDatum
-second_title: Riferimento API Aspose.GIS per .NET
-description: VerticalDatum costruttore. Crea nuova istanza.
+title: "VerticalDatum.VerticalDatum"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore VerticalDatum. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.spatialreferencing/verticaldatum/verticaldatum/
 ---
 ## VerticalDatum constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public VerticalDatum(string name, int datumType, Identifier identifier = null)
@@ -16,15 +16,15 @@ public VerticalDatum(string name, int datumType, Identifier identifier = null)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | nome del dato. |
-| datumType | Int32 | numero intero, che rappresenta il tipo di dato. |
-| identifier | Identifier | identificatore di dato. |
+| nome | String | nome del datum. |
+| datumType | Int32 | numero intero, che rappresenta il tipo di datum. |
+| identificatore | Identificatore | identificatore del datum. |
 
-### Guarda anche
+### Vedi anche
 
 * class [Identifier](../../identifier/)
 * class [VerticalDatum](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../verticaldatum/)
+* assembly [Aspose.GIS](../../../)
 
 

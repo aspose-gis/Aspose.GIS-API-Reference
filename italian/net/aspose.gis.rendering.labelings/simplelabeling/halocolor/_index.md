@@ -1,23 +1,23 @@
 ---
-title: SimpleLabeling.HaloColor
-second_title: Riferimento API Aspose.GIS per .NET
-description: SimpleLabeling proprietà. Colore dellalone tratto attorno al testo.
+title: "SimpleLabeling.HaloColor"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà SimpleLabeling. Colore del contorno halo attorno al testo"
 type: docs
 weight: 80
 url: /it/net/aspose.gis.rendering.labelings/simplelabeling/halocolor/
 ---
 ## SimpleLabeling.HaloColor property
 
-Colore dell'alone (tratto) attorno al testo.
+Colore dell'aura (tratto) attorno al testo.
 
 ```csharp
 public Color HaloColor { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SimpleLabeling](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../simplelabeling/)
+* assembly [Aspose.GIS](../../../)
 
 

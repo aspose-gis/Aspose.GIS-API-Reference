@@ -1,23 +1,23 @@
 ---
-title: CompoundSpatialReferenceSystem.DimensionsCount
-second_title: Riferimento API Aspose.GIS per .NET
-description: CompoundSpatialReferenceSystem proprietà. Numero di dimensioni. Per SRS composto questa è la somma del numero di dimensioni di SRS sottostante.
+title: "CompoundSpatialReferenceSystem.DimensionsCount"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CompoundSpatialReferenceSystem. Numero di dimensioni. Per un SRS composto questo è la somma del numero di dimensioni dei SRS sottostanti."
 type: docs
 weight: 40
 url: /it/net/aspose.gis.spatialreferencing/compoundspatialreferencesystem/dimensionscount/
 ---
 ## CompoundSpatialReferenceSystem.DimensionsCount property
 
-Numero di dimensioni. Per SRS composto questa è la somma del numero di dimensioni di SRS sottostante.
+Numero di dimensioni. Per un SRS composto questo è la somma del numero di dimensioni dei SRS sottostanti.
 
 ```csharp
 public override int DimensionsCount { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CompoundSpatialReferenceSystem](../)
-* spazio dei nomi [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.SpatialReferencing](../../compoundspatialreferencesystem/)
+* assembly [Aspose.GIS](../../../)
 
 

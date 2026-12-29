@@ -1,24 +1,24 @@
 ---
-title: LineLabelPlacement.Alignment
-second_title: Riferimento API Aspose.GIS per .NET
-description: LineLabelPlacement proprietà. Specifica la modalità di allineamento delletichetta con il percorso lineare. Limpostazione predefinita èParallel .
+title: "LineLabelPlacement.Alignment"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà LineLabelPlacement. Specifica come l'etichetta è allineata al percorso lineare. Il valore predefinito è Parallel"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.rendering.labelings/linelabelplacement/alignment/
 ---
 ## LineLabelPlacement.Alignment property
 
-Specifica la modalità di allineamento dell'etichetta con il percorso lineare. L'impostazione predefinita èParallel .
+Specifica come l'etichetta è allineata al percorso lineare. Il valore predefinito è Parallel.
 
 ```csharp
 public LineLabelAlignment Alignment { get; set; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * enum [LineLabelAlignment](../../linelabelalignment/)
 * class [LineLabelPlacement](../)
-* spazio dei nomi [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Rendering.Labelings](../../linelabelplacement/)
+* assembly [Aspose.GIS](../../../)
 
 

@@ -1,23 +1,23 @@
 ---
-title: SqlServerOptions.SqlServerOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: SqlServerOptions costruttore. Crea nuova istanza.
+title: "SqlServerOptions.SqlServerOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "SqlServerOptions costruttore. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.sqlserver/sqlserveroptions/sqlserveroptions/
 ---
 ## SqlServerOptions constructor
 
-Crea nuova istanza.
+Crea una nuova istanza.
 
 ```csharp
 public SqlServerOptions()
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [SqlServerOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.SqlServer](../../sqlserveroptions/)
+* assembly [Aspose.GIS](../../../)
 
 

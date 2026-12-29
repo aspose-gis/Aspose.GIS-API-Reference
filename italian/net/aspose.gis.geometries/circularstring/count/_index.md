@@ -1,23 +1,23 @@
 ---
-title: CircularString.Count
-second_title: Riferimento API Aspose.GIS per .NET
-description: CircularString proprietà. Ottiene il numero di punti inCircularString .
+title: "CircularString.Count"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Proprietà CircularString. Restituisce il numero di punti nella CircularString"
 type: docs
 weight: 20
 url: /it/net/aspose.gis.geometries/circularstring/count/
 ---
 ## CircularString.Count property
 
-Ottiene il numero di punti in[`CircularString`](../) .
+Restituisce il numero di punti nella [`CircularString`](../).
 
 ```csharp
 public int Count { get; }
 ```
 
-### Guarda anche
+### Vedi anche
 
 * class [CircularString](../)
-* spazio dei nomi [Aspose.Gis.Geometries](../../circularstring/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Geometries](../../circularstring/)
+* assembly [Aspose.GIS](../../../)
 
 

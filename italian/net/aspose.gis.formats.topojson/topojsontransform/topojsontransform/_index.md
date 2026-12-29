@@ -1,14 +1,14 @@
 ---
-title: TopoJsonTransform.TopoJsonTransform
-second_title: Riferimento API Aspose.GIS per .NET
-description: TopoJsonTransform costruttore. Crea una nuova istanza diTopoJsonTransform .
+title: "TopoJsonTransform.TopoJsonTransform"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore di TopoJsonTransform. Crea una nuova istanza di TopoJsonTransform"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.topojson/topojsontransform/topojsontransform/
 ---
 ## TopoJsonTransform constructor
 
-Crea una nuova istanza di[`TopoJsonTransform`](../) .
+Crea una nuova istanza di [`TopoJsonTransform`](../).
 
 ```csharp
 public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, double yScale)
@@ -16,8 +16,8 @@ public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, do
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xTranslate | Double | Traduci per applicare alla coordinata X. |
-| yTranslate | Double | Traduci per applicare alla coordinata Y. |
+| xTranslate | Double | Trasla da applicare alla coordinata X. |
+| yTranslate | Double | Trasla da applicare alla coordinata Y. |
 | xScale | Double | Scala da applicare alla coordinata X. |
 | yScale | Double | Scala da applicare alla coordinata Y. |
 
@@ -25,12 +25,12 @@ public TopoJsonTransform(double xTranslate, double yTranslate, double xScale, do
 
 | eccezione | condizione |
 | --- | --- |
-| ArgumentException | Una delle scale è uguale a 0. |
+| ArgumentException | Una delle scale è pari a 0. |
 
-### Guarda anche
+### Vedi anche
 
 * class [TopoJsonTransform](../)
-* spazio dei nomi [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.TopoJson](../../topojsontransform/)
+* assembly [Aspose.GIS](../../../)
 
 

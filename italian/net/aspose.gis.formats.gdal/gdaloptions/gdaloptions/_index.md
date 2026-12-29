@@ -1,7 +1,7 @@
 ---
-title: GdalOptions.GdalOptions
-second_title: Riferimento API Aspose.GIS per .NET
-description: GdalOptions costruttore. Crea una nuova istanza.
+title: "GdalOptions.GdalOptions"
+second_title: "Aspose.GIS per .NET Riferimento API"
+description: "Costruttore GdalOptions. Crea una nuova istanza"
 type: docs
 weight: 10
 url: /it/net/aspose.gis.formats.gdal/gdaloptions/gdaloptions/
@@ -16,12 +16,12 @@ public GdalOptions(string tempDirectory = null)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tempDirectory | String | Percorso dei file temporanei. Cartella temporanea degli utenti per impostazione predefinita. |
+| tempDirectory | String | Percorso dei file temporanei. Cartella temporanea dell'utente per impostazione predefinita. |
 
-### Guarda anche
+### Vedi anche
 
 * class [GdalOptions](../)
-* spazio dei nomi [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
-* assemblea [Aspose.GIS](../../../)
+* namespace [Aspose.Gis.Formats.GDAL](../../gdaloptions/)
+* assembly [Aspose.GIS](../../../)
 
 
