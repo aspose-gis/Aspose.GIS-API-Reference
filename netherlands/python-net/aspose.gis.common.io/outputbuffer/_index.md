@@ -1,5 +1,5 @@
 ---
-title: "OutputBuffer-klasse"
+title: "OutputBuffer Klasse"
 type: docs
 weight: 70
 url: /nl/python-net/aspose.gis.common.io/outputbuffer/
@@ -16,11 +16,11 @@ url: /nl/python-net/aspose.gis.common.io/outputbuffer/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Initialiseert een nieuw exemplaar van de OutputBuffer-klasse |
+| [OutputBuffer(initial_size)](#OutputBuffer_initial_size_1) | Initialiseert een nieuw exemplaar van de OutputBuffer klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| size | int | r |  |
+| grootte | int | r |  |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -39,11 +39,11 @@ url: /nl/python-net/aspose.gis.common.io/outputbuffer/
  OutputBuffer(initial_size) 
 ```
 
-Initialiseert een nieuw exemplaar van de OutputBuffer-klasse
+Initialiseert een nieuw exemplaar van de OutputBuffer klasse
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| initiële_grootte | int |  |
+| initial_size | int |  |
 

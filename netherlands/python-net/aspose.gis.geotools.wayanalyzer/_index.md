@@ -12,4 +12,4 @@ url: /nl/python-net/aspose.gis.geotools.wayanalyzer/
 | **Klasse** | **Beschrijving** |
 | :- | :- |
 | [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) | Generator voor weglagen |
-| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/) | Opties om een route op de kaart te vinden |
+| [WayOptions](/psd/python-net/aspose.gis.geotools.wayanalyzer/wayoptions/) | Opties om een weg op de kaart te vinden |

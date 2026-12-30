@@ -1,5 +1,5 @@
 ---
-title: "MapLayer Klasse"
+title: "MapLayer klasse"
 type: docs
 weight: 110
 url: /nl/python-net/aspose.gis.rendering/maplayer/

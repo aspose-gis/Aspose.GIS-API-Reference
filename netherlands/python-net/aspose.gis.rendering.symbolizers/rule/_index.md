@@ -1,5 +1,5 @@
 ---
-title: "Rule-klasse"
+title: "Regelklasse"
 type: docs
 weight: 90
 url: /nl/python-net/aspose.gis.rendering.symbolizers/rule/
@@ -18,11 +18,11 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/rule/
 | :- | :- | :- | :- |
 | is_else_rule | bool | r | Haalt een waarde op die aangeeft of deze regel een "else-rule" is. |
 | is_filter_rule | bool | r | Haalt een waarde op die aangeeft of deze regel een "filter-rule" is. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Symbolizer die op het object moet worden toegepast. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r | Symbolizer die op de feature moet worden toegepast. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Maakt een nieuwe regel aan die een symbolizer op het object toepast wanneer het niet overeenkomt met een filterregel. |
+| [create_else_rule(symbolizer)](#create_else_rule_symbolizer_1) | Maakt een nieuwe regel die een symbolizer op de feature toepast wanneer deze niet overeenkomt met een filterregel. |
 
 
 ### Method: create_else_rule(symbolizer)  [static] {#create_else_rule_symbolizer_1}
@@ -32,7 +32,7 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/rule/
  create_else_rule(symbolizer) 
 ```
 
-Maakt een nieuwe regel aan die een symbolizer op het object toepast wanneer het niet overeenkomt met een filterregel.
+Maakt een nieuwe regel die een symbolizer op de feature toepast wanneer deze niet overeenkomt met een filterregel.
 
 **Parameters:**
 
@@ -44,6 +44,6 @@ Maakt een nieuwe regel aan die een symbolizer op het object toepast wanneer het 
 
 | Type | Beschrijving |
 | :- | :- |
-| [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Nieuw Rule-object. |
+| [Rule](/psd/python-net/aspose.gis.rendering.symbolizers/rule) | Nieuw Regel-object. |
 
 

@@ -16,6 +16,6 @@ Specificeert een modus voor het schrijven van Spatial Reference System (SRS) in 
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| SETUP_TO_ZERO | Stel de SRID van een geometrie in op 'nul' als het een onbekend SRS voor de database is. |
+| SETUP_TO_ZERO | Stel de SRID van een geometrie in op 'zero' als deze een onbekend SRS voor de database is. |
 | THROW_EXCEPTION | Gooi uitzonderingen als het een onbekend SRS voor de database is. |
-| WRITE_IN_SYSTEM_TABLE | Schrijf SRS-informatie naar de systeemtabel als het een onbekend SRS voor de database is. |
+| WRITE_IN_SYSTEM_TABLE | Schrijf SRS-informatie in de systeemtabel als het een onbekend SRS voor de database is. |

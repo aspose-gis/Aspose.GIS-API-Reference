@@ -21,7 +21,7 @@ url: /nl/python-net/aspose.gis.painting/placedcharacter/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | bottom_left | [Coordinate](/psd/python-net/aspose.gis.common/coordinate/) | r/w |    |
-| roteren | double | r/w |  |
+| rotate | double | r/w |  |
 | symbool | char | r/w |  |
 
 

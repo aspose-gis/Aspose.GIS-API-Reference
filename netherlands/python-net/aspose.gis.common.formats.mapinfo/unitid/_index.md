@@ -25,10 +25,10 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo/unitid/
 | KILOMETER |  |
 | LINK |  |
 | METER |  |
-| MIJL |  |
+| MILE |  |
 | MILLIMETER |  |
 | NAUTICAL_MILE |  |
 | ROD |  |
-| ONBEKEND |  |
+| UNKNOWN |  |
 | US_SURVEY_FOOT |  |
 | YARD |  |

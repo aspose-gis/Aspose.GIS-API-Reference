@@ -20,8 +20,8 @@ url: /nl/python-net/aspose.gis.geotools.layersmap/maptilesoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| level | int | r/w | Het zoomniveau voor het laden van tegels. Standaard is 3. |
-| url | string | r/w | URL of pad naar een bestand. |
+| niveau | int | r/w | Het zoomniveau voor het laden van tegels. Standaard is 3. |
+| url | string | r/w | Url of pad naar een bestand. |
 
 
 ### Constructor: MapTilesOptions() {#MapTilesOptions__1}

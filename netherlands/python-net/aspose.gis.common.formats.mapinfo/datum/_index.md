@@ -1,5 +1,5 @@
 ---
-title: "Datum Klasse"
+title: "Datumklasse"
 type: docs
 weight: 70
 url: /nl/python-net/aspose.gis.common.formats.mapinfo/datum/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo/datum/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Datum()](#Datum__1) | Initialiseert een nieuw exemplaar van de Datum klasse |
+| [Datum()](#Datum__1) | Initialiseert een nieuw exemplaar van de Datumklasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -40,5 +40,5 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo/datum/
  Datum() 
 ```
 
-Initialiseert een nieuw exemplaar van de Datum klasse
+Initialiseert een nieuw exemplaar van de Datumklasse
 

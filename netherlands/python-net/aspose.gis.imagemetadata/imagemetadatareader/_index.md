@@ -19,8 +19,8 @@ url: /nl/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [get_reader(file_name)](#get_reader_file_name_1) | Creëert een lezerinstantie voor EXIF-tags |
 | [get_reader(stream)](#get_reader_stream_2) | Creëert een lezerinstantie voor EXIF-tags |
 | [read_data()](#read_data__3) | Extraheert alle ondersteunde EXIF-tags |
-| [save(file_name)](#save_file_name_4) | Opslaan naar nieuw bestand omdat het originele bestand vergrendeld is voor wijzigingen |
-| [save(file_name, format)](#save_file_name_format_5) | Opslaan naar nieuw bestand omdat het originele bestand vergrendeld is voor wijzigingen |
+| [save(file_name)](#save_file_name_4) | Opslaan naar nieuw bestand omdat het oorspronkelijke bestand vergrendeld is voor wijzigingen |
+| [save(file_name, format)](#save_file_name_format_5) | Opslaan naar nieuw bestand omdat het oorspronkelijke bestand vergrendeld is voor wijzigingen |
 | [save(stream)](#save_stream_6) | Opslaan van wijzigingen naar een aparte stream |
 | [save(stream, format)](#save_stream_format_7) | Opslaan van wijzigingen naar een aparte stream |
 | [set_artist(artist)](#set_artist_artist_8) | Opslaan van de EXIF Artist-tag, toevoegen of overschrijven van de gegevens. |
@@ -28,11 +28,11 @@ url: /nl/python-net/aspose.gis.imagemetadata/imagemetadatareader/
 | [set_geo_location(latitude, longitude)](#set_geo_location_latitude_longitude_10) | Opslaan van de EXIF GPSLatitudeRef-, GPSLongitudeRef-, GPSLatitude- en GPSLongitude-tags, toevoegen of overschrijven van de gegevens. |
 | [set_image_size(width, height)](#set_image_size_width_height_11) | Opslaan van de EXIF ImageWidth- en ImageHeight-tags, toevoegen of overschrijven van de gegevens. |
 | [set_modify_date(modify_date)](#set_modify_date_modify_date_12) | Opslaan van de EXIF ModifyDate (DataTime)-tag, toevoegen of overschrijven van de gegevens. |
-| [try_get_artist(artist)](#try_get_artist_artist_13) | Het probeert de EXIF-tag Artist te vinden; als de tag niet wordt gevonden, retourneert het null. |
-| [try_get_description(description)](#try_get_description_description_14) | Het probeert de EXIF-tag ImageDescription te vinden; als de tag niet wordt gevonden, retourneert het null. |
-| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Het probeert de EXIF-set van tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude te vinden; als de tags niet aanwezig zijn, retourneert het null. |
+| [try_get_artist(artist)](#try_get_artist_artist_13) | Het probeert de EXIF Artist-tag te vinden; als de tag niet wordt gevonden, retourneert het null. |
+| [try_get_description(description)](#try_get_description_description_14) | Het probeert de EXIF ImageDescription-tag te vinden; als de tag niet wordt gevonden, retourneert het null. |
+| [try_get_geo_location(geo_location)](#try_get_geo_location_geo_location_15) | Het probeert de EXIF-set van tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude en GPSLongitude te vinden; als de tags niet aanwezig zijn, retourneert het null. |
 | [try_get_image_size(image_size)](#try_get_image_size_image_size_16) | Het probeert de EXIF-set van tags ImageWidth en ImageHeight te vinden; als de tags niet aanwezig zijn, retourneert het null. |
-| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Het probeert de EXIF-tag ModifyDate (DataTime) te vinden; als de tag niet wordt gevonden, retourneert het de standaard DataTime-waarde. |
+| [try_get_modify_date(modify_date)](#try_get_modify_date_modify_date_17) | Het probeert de EXIF ModifyDate (DataTime)-tag te vinden; als de tag niet wordt gevonden, retourneert het de standaard DataTime-waarde. |
 
 
 ### Method: get_reader(file_name)  [static] {#get_reader_file_name_1}
@@ -54,7 +54,7 @@ Creëert een lezerinstantie voor EXIF-tags
 
 | Type | Beschrijving |
 | :- | :- |
-| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Metadata-lezer instantie |
+| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Metadata-lezerinstantie |
 
 
 ### Method: get_reader(stream)  [static] {#get_reader_stream_2}
@@ -70,13 +70,13 @@ Creëert een lezerinstantie voor EXIF-tags
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| stroom | _io.BufferedRandom | Afbeeldingsgegevensbronstroom |
+| stroom | _io.BufferedRandom | Afbeeldingsdatabronstroom |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Metadata-lezer instantie |
+| [ImageMetadataReader](/psd/python-net/aspose.gis.imagemetadata/imagemetadatareader) | Metadata-lezerinstantie |
 
 
 ### Method: read_data() {#read_data__3}
@@ -92,7 +92,7 @@ Extraheert alle ondersteunde EXIF-tags
 
 | Type | Beschrijving |
 | :- | :- |
-| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData die een set van ondersteunde tags vertegenwoordigt |
+| [ImageData](/psd/python-net/aspose.gis.imagemetadata/imagedata) | ImageData die de set van ondersteunde tags vertegenwoordigt |
 
 
 ### Method: save(file_name) {#save_file_name_4}
@@ -102,7 +102,7 @@ Extraheert alle ondersteunde EXIF-tags
  save(file_name) 
 ```
 
-Opslaan naar nieuw bestand omdat het originele bestand vergrendeld is voor wijzigingen
+Opslaan naar nieuw bestand omdat het oorspronkelijke bestand vergrendeld is voor wijzigingen
 
 **Parameters:**
 
@@ -117,7 +117,7 @@ Opslaan naar nieuw bestand omdat het originele bestand vergrendeld is voor wijzi
  save(file_name, format) 
 ```
 
-Opslaan naar nieuw bestand omdat het originele bestand vergrendeld is voor wijzigingen
+Opslaan naar nieuw bestand omdat het oorspronkelijke bestand vergrendeld is voor wijzigingen
 
 **Parameters:**
 
@@ -200,8 +200,8 @@ Opslaan van de EXIF GPSLatitudeRef-, GPSLongitudeRef-, GPSLatitude- en GPSLongit
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| latitude | double | De breedtegraad. |
-| longitude | double | De lengtegraad. |
+| breedtegraad | double | De breedtegraad. |
+| lengtegraad | double | De lengtegraad. |
 
 ### Method: set_image_size(width, height) {#set_image_size_width_height_11}
 
@@ -241,7 +241,7 @@ Opslaan van de EXIF ModifyDate (DataTime)-tag, toevoegen of overschrijven van de
  try_get_artist(artist) 
 ```
 
-Het probeert de EXIF-tag Artist te vinden; als de tag niet wordt gevonden, retourneert het null.
+Het probeert de EXIF Artist-tag te vinden; als de tag niet wordt gevonden, retourneert het null.
 
 **Parameters:**
 
@@ -263,7 +263,7 @@ Het probeert de EXIF-tag Artist te vinden; als de tag niet wordt gevonden, retou
  try_get_description(description) 
 ```
 
-Het probeert de EXIF-tag ImageDescription te vinden; als de tag niet wordt gevonden, retourneert het null.
+Het probeert de EXIF ImageDescription-tag te vinden; als de tag niet wordt gevonden, retourneert het null.
 
 **Parameters:**
 
@@ -285,13 +285,13 @@ Het probeert de EXIF-tag ImageDescription te vinden; als de tag niet wordt gevon
  try_get_geo_location(geo_location) 
 ```
 
-Het probeert de EXIF-set van tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude, GPSLongitude te vinden; als de tags niet aanwezig zijn, retourneert het null.
+Het probeert de EXIF-set van tags GPSLatitudeRef, GPSLongitudeRef, GPSLatitude en GPSLongitude te vinden; als de tags niet aanwezig zijn, retourneert het null.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| geo_location | [GeoLocation[]](/psd/python-net/aspose.gis.imagemetadata/geolocation) | De geolocatie. |
+| geo_location | [GeoLocation[]](/psd/python-net/aspose.gis.imagemetadata/geolocation) | De geografische locatie. |
 
 **Returns**
 
@@ -329,7 +329,7 @@ Het probeert de EXIF-set van tags ImageWidth en ImageHeight te vinden; als de ta
  try_get_modify_date(modify_date) 
 ```
 
-Het probeert de EXIF-tag ModifyDate (DataTime) te vinden; als de tag niet wordt gevonden, retourneert het de standaard DataTime-waarde.
+Het probeert de EXIF ModifyDate (DataTime)-tag te vinden; als de tag niet wordt gevonden, retourneert het de standaard DataTime-waarde.
 
 **Parameters:**
 

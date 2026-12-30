@@ -1,5 +1,5 @@
 ---
-title: "ColumnType Enumeratie"
+title: "ColumnType enumeratie"
 type: docs
 weight: 400
 url: /nl/python-net/aspose.gis.common.formats.mapinfo/columntype/
@@ -25,4 +25,4 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo/columntype/
 | LARGE_INTEGER |  |
 | LOGICAL |  |
 | SMALL_INTEGER |  |
-| TIME |  |
+| TIJD |  |

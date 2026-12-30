@@ -26,7 +26,7 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/markerline/
 | interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert het interval tussen markers langs de lijn. |
 | marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert de marker-symbolizer langs de lijn. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | De [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarop het wordt toegepast over. |
-| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de offset ten opzichte van de oorspronkelijke lijn.<br/>            Voor een positieve afstand bevindt de offset zich aan de linkerkant van de invoerlijn (ten opzichte van de lijnrichting).<br/>            Voor een negatieve afstand bevindt deze zich aan de rechterkant. |
+| offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Geeft de offset ten opzichte van de originele lijn aan.<br/>            Voor een positieve afstand bevindt de offset zich aan de linkerkant van de invoerlijn (ten opzichte van de lijnrichting).<br/>            Voor een negatieve afstand bevindt deze zich aan de rechterkant. |
 | offset_along_line | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de offset langs de lijn voor de eerste marker. |
 | rotate_markers | bool | r/w | Specificeert of markers langs de lijn moeten worden geroteerd. |
 

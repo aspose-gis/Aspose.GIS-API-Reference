@@ -1,5 +1,5 @@
 ---
-title: "Painter Klasse"
+title: "Painter klasse"
 type: docs
 weight: 60
 url: /nl/python-net/aspose.gis.painting/painter/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.painting/painter/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Painter(engine)](#Painter_engine_1) | Initialiseert een nieuw exemplaar van de Painter klasse |
+| [Painter(engine)](#Painter_engine_1) | Initialiseert een nieuw exemplaar van de Painter-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -55,7 +55,7 @@ url: /nl/python-net/aspose.gis.painting/painter/
  Painter(engine) 
 ```
 
-Initialiseert een nieuw exemplaar van de Painter klasse
+Initialiseert een nieuw exemplaar van de Painter-klasse
 
 **Parameters:**
 

@@ -1,11 +1,11 @@
 ---
-title: "MultipartMode Enumeratie"
+title: "MultipartMode Enumeration"
 type: docs
 weight: 110
 url: /nl/python-net/aspose.gis.rendering.labelings/multipartmode/
 ---
 
-Specificeert hoe labels worden gerenderd voor features die multipart-geometrieën bevatten.
+Specificeert hoe labels worden gerenderd voor features die multipart‑geometrieën bevatten.
 
 **Module:** [aspose.gis.rendering.labelings](/psd/python-net/aspose.gis.rendering.labelings/)
 

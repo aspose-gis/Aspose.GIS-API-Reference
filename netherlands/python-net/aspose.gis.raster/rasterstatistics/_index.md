@@ -1,5 +1,5 @@
 ---
-title: "RasterStatistics klasse"
+title: "RasterStatistics Klasse"
 type: docs
 weight: 90
 url: /nl/python-net/aspose.gis.raster/rasterstatistics/

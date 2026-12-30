@@ -1,5 +1,5 @@
 ---
-title: "FeatureAttribute Klasse"
+title: "FeatureAttribute klasse"
 type: docs
 weight: 840
 url: /nl/python-net/aspose.gis/featureattribute/
@@ -24,13 +24,13 @@ url: /nl/python-net/aspose.gis/featureattribute/
 | can_be_null | bool | r/w | Haalt een waarde op die aangeeft of deze instantie null kan zijn. |
 | can_be_unset | bool | r/w | Haalt een waarde op of stelt deze in die aangeeft of de waarde voor dit attribuut kan worden weggelaten. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | r/w | Haalt het gegevenstype van het attribuut op. |
-| default_value | object | r/w | Haalt een waarde voor het attribuut op of stelt deze in, die ontbrekende gegevens aangeeft. |
+| default_value | object | r/w | Haalt een waarde op of stelt deze in voor het attribuut dat ontbrekende gegevens aangeeft. |
 | has_custom_default_value | bool | r | Haalt een waarde op die aangeeft of de vooraf gedefinieerde standaardwaarde voor dit attribuut is overschreven met een aangepaste waarde. |
 | is_locked | bool | r | Haalt een waarde op die aangeeft of dit attribuut vergrendeld is. |
 | naam | string | r/w | Haalt de naam van het attribuut op. |
-| precision | Nullable<int> | r/w | Haalt het maximum aantal decimale cijfers op of stelt dit in om op te slaan. |
-| type_name | string | r/w | De typenaam van het attribuut. |
-| width | Nullable<int> | r/w | Haalt de maximaal toegestane breedte van de tekenrepresentatie van het attribuut op of stelt deze in. |
+| precisie | Nullable<int> | r/w | Haalt of stelt het maximale aantal decimale cijfers in dat moet worden opgeslagen. |
+| type_name | string | r/w | De type‑naam van het attribuut. |
+| width | Nullable<int> | r/w | Haalt of stelt de maximaal toegestane breedte van de tekenrepresentatie van het attribuut in. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -68,5 +68,5 @@ Initialiseert een nieuw exemplaar van de [FeatureAttribute](/psd/python-net/aspo
 | :- | :- | :- |
 | naam | string | De naam van het attribuut. |
 | data_type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Het gegevenstype van het attribuut. |
-| can_be_null | bool | <see langword=\"true\" /> als deze instantie null kan zijn; anders <see langword=\"false\" />. |
+| can_be_null | bool | <see langword=\"true\" /> als deze instantie null kan zijn; anders, <see langword=\"false\" />. |
 

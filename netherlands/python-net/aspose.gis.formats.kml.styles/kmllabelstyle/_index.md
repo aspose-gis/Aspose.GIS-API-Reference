@@ -23,7 +23,7 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmllabelstyle/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | kleur | System.Drawing.Color | r/w | Specificeert de kleur van het grafische element. Standaardwaarde . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleermodus van het grafische element. Standaardwaarde: normaal. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleurmodus van het grafische element. Standaardwaarde: normal. |
 | schaal | double | r/w | Specificeert een schaalfactor die op het label wordt toegepast. Standaardwaarde is '1'. |
 
 

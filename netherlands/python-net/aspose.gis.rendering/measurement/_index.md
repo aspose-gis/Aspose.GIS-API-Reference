@@ -1,5 +1,5 @@
 ---
-title: "Measurement Klasse"
+title: "Measurement klasse"
 type: docs
 weight: 150
 url: /nl/python-net/aspose.gis.rendering/measurement/
@@ -17,7 +17,7 @@ url: /nl/python-net/aspose.gis.rendering/measurement/
 | **Name** | **Beschrijving** |
 | :- | :- |
 | [Measurement()](#Measurement__1) | Initialiseert een nieuw exemplaar van de Measurement-klasse |
-| [Measurement(value, unit)](#Measurement_value_unit_2) | Creëert een nieuw exemplaar. |
+| [Measurement(value, unit)](#Measurement_value_unit_2) | Maakt een nieuwe instantie aan. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -27,12 +27,12 @@ url: /nl/python-net/aspose.gis.rendering/measurement/
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [inches(value)](#inches_value_1) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in inches weergeeft. |
-| [map_units(value)](#map_units_value_2) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in de ruimtelijke referentie-eenheden van kaarten weergeeft. |
-| [meters_on_earth(value)](#meters_on_earth_value_3) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in meters op de aarde weergeeft. |
-| [millimeters(value)](#millimeters_value_4) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in millimeters weergeeft. |
-| [pixels(value)](#pixels_value_5) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in pixels weergeeft. |
-| [points(value)](#points_value_6) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in punten weergeeft. |
+| [inches(value)](#inches_value_1) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in inches vertegenwoordigt. |
+| [map_units(value)](#map_units_value_2) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in de ruimtelijke referentie-eenheden van kaarten vertegenwoordigt. |
+| [meters_on_earth(value)](#meters_on_earth_value_3) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in meters op de aarde vertegenwoordigt. |
+| [millimeters(value)](#millimeters_value_4) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in millimeters vertegenwoordigt. |
+| [pixels(value)](#pixels_value_5) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in pixels vertegenwoordigt. |
+| [points(value)](#points_value_6) | Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in punten vertegenwoordigt. |
 
 
 ### Constructor: Measurement() {#Measurement__1}
@@ -51,7 +51,7 @@ Initialiseert een nieuw exemplaar van de Measurement-klasse
  Measurement(value, unit) 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 **Parameters:**
 
@@ -67,7 +67,7 @@ Creëert een nieuw exemplaar.
  inches(value) 
 ```
 
-Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in inches weergeeft.
+Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in inches vertegenwoordigt.
 
 **Parameters:**
 
@@ -89,7 +89,7 @@ Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in inches weer
  map_units(value) 
 ```
 
-Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in de ruimtelijke referentie-eenheden van kaarten weergeeft.
+Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in de ruimtelijke referentie-eenheden van kaarten vertegenwoordigt.
 
 **Parameters:**
 
@@ -111,7 +111,7 @@ Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in de ruimteli
  meters_on_earth(value) 
 ```
 
-Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in meters op de aarde weergeeft.
+Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in meters op de aarde vertegenwoordigt.
 
 **Parameters:**
 
@@ -133,7 +133,7 @@ Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in meters op d
  millimeters(value) 
 ```
 
-Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in millimeters weergeeft.
+Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in millimeters vertegenwoordigt.
 
 **Parameters:**
 
@@ -155,7 +155,7 @@ Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in millimeters
  pixels(value) 
 ```
 
-Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in pixels weergeeft.
+Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in pixels vertegenwoordigt.
 
 **Parameters:**
 
@@ -177,7 +177,7 @@ Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in pixels weer
  points(value) 
 ```
 
-Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in punten weergeeft.
+Retourneert een nieuw exemplaar van <c>Measurement</c> dat lengte in punten vertegenwoordigt.
 
 **Parameters:**
 

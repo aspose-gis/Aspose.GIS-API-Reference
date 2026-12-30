@@ -16,6 +16,6 @@ De variant van Well-Known Text
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| EXTENDED_POST_GIS | Uitgebreide Well-Known Text-variant ontworpen door PostGIS die de Spatial Reference System‑identificator (EPSG‑code) exporteert. |
-| ISO | Well-Known Text conform ISO-standaard "SQL Multimedia and application packages - Part 3: Spatial" and<br/>            Simple Feature Access-specificatie, versie 1.2. |
-| SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Text conform Simple Feature Access-specificatie, versie 1.1. |
+| EXTENDED_POST_GIS | Uitgebreide Well-Known Text-variant ontworpen door PostGIS die de Spatial Reference System-identificatie (EPSG-code) exporteert. |
+| ISO | Well-Known Text conform aan de ISO-standaard "SQL Multimedia and application packages - Part 3: Spatial" en<br/>            Simple Feature Access-specificatie, versie 1.2. |
+| SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Text conform aan de Simple Feature Access-specificatie, versie 1.1. |

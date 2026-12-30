@@ -1,5 +1,5 @@
 ---
-title: "RasterMapResampling Klasse"
+title: "RasterMapResampling klasse"
 type: docs
 weight: 260
 url: /nl/python-net/aspose.gis.rendering/rastermapresampling/
@@ -20,8 +20,8 @@ url: /nl/python-net/aspose.gis.rendering/rastermapresampling/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| hoogte | int | r/w | Specificeert rasterhoogte op een kaart in pixels en kolommen.<br/>            Als de waarde op 0 wordt gezet, wordt de hoogte automatisch berekend. De standaardwaarde is "0". |
-| width | int | r/w | Specificeert rasterbreedte op een kaart in pixels en kolommen.<br/>            Als de waarde op 0 wordt gezet, wordt de breedte automatisch berekend. De standaardwaarde is "0". |
+| hoogte | int | r/w | Specificeert de rasterhoogte op een kaart in pixels en kolommen.<br/>            Als de waarde op 0 wordt gezet, wordt de hoogte automatisch berekend. De standaardwaarde is "0". |
+| width | int | r/w | Specificeert de rasterbreedte op een kaart in pixels en kolommen.<br/>            Als de waarde op 0 wordt gezet, wordt de breedte automatisch berekend. De standaardwaarde is "0". |
 
 
 ### Constructor: RasterMapResampling() {#RasterMapResampling__1}

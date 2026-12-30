@@ -24,15 +24,15 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de hoogte van de marker. |
-| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | specificeert welke kant van een markeringsvorm horizontaal uitgelijnd wordt met de puntlocatie. |
-| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de horizontale offset van een puntlocatie naar het ankerpunt van de vorm. |
+| height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Geeft de hoogte van de marker aan. |
+| horizontal_anchor_point | [HorizontalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/horizontalanchor) | r/w | geeft aan welke zijde van een marker-vorm horizontaal wordt uitgelijnd met de puntlocatie. |
+| horizontal_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Geeft de horizontale offset van een puntlocatie naar het ankerpunt van de vorm aan. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | De [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarop het wordt toegepast over. |
 | opacity | double | r/w | Opaciteit van de laag. Standaardwaarde is 1.0. |
-| rotatie | double | r/w | Specificeert de rotatie van het symbool rond zijn middelpunt, in decimale graden.<br/>            Positieve waarden geven rotatie in de klokrichting aan, negatieve waarden geven rotatie tegen de klokrichting aan. |
-| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Specificeert welke kant van een markeringsvorm verticaal uitgelijnd wordt met de puntlocatie. |
-| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de verticale offset van een puntlocatie naar het ankerpunt van de vorm. |
-| width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de breedte van de marker. |
+| rotatie | double | r/w | Geeft de rotatie van het symbool rond zijn middelpunt aan, in decimale graden.<br/>            Positieve waarden geven rotatie in de klokrichting aan, negatieve waarden geven rotatie tegen de klokrichting aan. |
+| vertical_anchor_point | [VerticalAnchor](/psd/python-net/aspose.gis.rendering.symbolizers/verticalanchor) | r/w | Geeft aan welke zijde van een marker-vorm verticaal wordt uitgelijnd met de puntlocatie. |
+| vertical_offset | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Geeft de verticale offset van een puntlocatie naar het ankerpunt van de vorm aan. |
+| width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Geeft de breedte van de marker aan. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -82,7 +82,7 @@ Initialiseert een nieuw exemplaar van de [RasterImageMarker](/psd/python-net/asp
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| other | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | De andere [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) om gegevens van te kopiëren. |
+| other | [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | De andere [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker/) om gegevens te kopiëren. |
 
 ### Method: clone() {#clone__1}
 
@@ -97,6 +97,6 @@ Kloont deze instantie.
 
 | Type | Beschrijving |
 | :- | :- |
-| [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | Een kloon van dit exemplaar. |
+| [RasterImageMarker](/psd/python-net/aspose.gis.rendering.symbolizers/rasterimagemarker) | Een kloon van deze instantie. |
 
 

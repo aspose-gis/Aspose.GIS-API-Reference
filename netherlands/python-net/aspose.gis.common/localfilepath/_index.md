@@ -22,7 +22,7 @@ url: /nl/python-net/aspose.gis.common/localfilepath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| locatie | string | r |  |
+| location | string | r |  |
 | separator | char | r |  |
 ## **Methods**
 | **Name** | **Beschrijving** |

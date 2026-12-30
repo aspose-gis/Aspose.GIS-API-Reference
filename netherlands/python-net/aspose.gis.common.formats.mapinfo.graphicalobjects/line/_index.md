@@ -1,5 +1,5 @@
 ---
-title: "Line Klasse"
+title: "Line-klasse"
 type: docs
 weight: 50
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Line()](#Line__1) | Initialiseert een nieuw exemplaar van de Line klasse |
+| [Line()](#Line__1) | Initialiseert een nieuw exemplaar van de Line-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -39,7 +39,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/line/
  Line() 
 ```
 
-Initialiseert een nieuw exemplaar van de Line klasse
+Initialiseert een nieuw exemplaar van de Line-klasse
 
 ### Method: get_hash_code() {#get_hash_code__1}
 

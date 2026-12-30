@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Maak een exemplaar van [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
+| [WayLayerGenerator(options)](#WayLayerGenerator_options_1) | Maak een instantie van [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/) |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /nl/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/
  WayLayerGenerator(options) 
 ```
 
-Maak een exemplaar van [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
+Maak een instantie van [WayLayerGenerator](/psd/python-net/aspose.gis.geotools.wayanalyzer/waylayergenerator/)
 
 **Parameters:**
 
@@ -56,8 +56,8 @@ Voeg blok toe aan de cel
 | x | int | de x van blok |
 | y | int | de y van blok |
 | size_x | int | de sizeX van blok |
-| size_y | int | de sizeY van block |
-| velocity | double | de velocity van block |
+| size_y | int | de sizeY van blok |
+| snelheid | double | de snelheid van blok |
 
 ### Method: add_road(start_point, end_point, velocity) {#add_road_start_point_end_point_velocity_2}
 
@@ -74,7 +74,7 @@ Voeg weg toe aan de cel
 | :- | :- | :- |
 | start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | het startpunt. |
 | end_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | het eindpunt. |
-| velocity | double | de velocity. |
+| snelheid | double | de snelheid. |
 
 ### Method: find_the_way(start_point, goal_point, radius) {#find_the_way_start_point_goal_point_radius_3}
 
@@ -89,9 +89,9 @@ Vind de weg van startpunt naar doel
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | het start Point |
-| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | de goa lPoint |
-| radius | double | de radius om te zoeken |
+| start_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | het startpunt |
+| goal_point | [Point](/psd/python-net/aspose.gis.geometries/point/) | het doelpunt |
+| straal | double | de straal om naar te zoeken |
 
 **Returns**
 

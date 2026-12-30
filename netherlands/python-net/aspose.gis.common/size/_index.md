@@ -1,5 +1,5 @@
 ---
-title: "Size-klasse"
+title: "Size Klasse"
 type: docs
 weight: 860
 url: /nl/python-net/aspose.gis.common/size/
@@ -16,8 +16,8 @@ url: /nl/python-net/aspose.gis.common/size/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Size()](#Size__1) | Initialiseert een nieuwe instantie van de Size-klasse |
-| [Size(width, height)](#Size_width_height_2) | Initialiseert een nieuwe instantie van de Size-klasse |
+| [Size()](#Size__1) | Initialiseert een nieuw exemplaar van de Size klasse |
+| [Size(width, height)](#Size_width_height_2) | Initialiseert een nieuw exemplaar van de Size klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /nl/python-net/aspose.gis.common/size/
  Size() 
 ```
 
-Initialiseert een nieuwe instantie van de Size-klasse
+Initialiseert een nieuw exemplaar van de Size klasse
 
 ### Constructor: Size(width, height) {#Size_width_height_2}
 
@@ -45,7 +45,7 @@ Initialiseert een nieuwe instantie van de Size-klasse
  Size(width, height) 
 ```
 
-Initialiseert een nieuwe instantie van de Size-klasse
+Initialiseert een nieuw exemplaar van de Size klasse
 
 **Parameters:**
 

@@ -25,7 +25,7 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/markerpatternfill/
 | :- | :- | :- | :- |
 | horizontal_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de horizontale offset voor markers in een even horizontale lijn. |
 | horizontal_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert het horizontale interval tussen markers. |
-| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert de marker-symbolizer voor het vullen. |
+| marker | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert de marker symbolizer voor het vullen. |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | De [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarop het wordt toegepast over. |
 | vertical_displacement | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert de verticale offset voor markers in een even verticale lijn. |
 | vertical_interval | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Specificeert het verticale interval tussen markers. |

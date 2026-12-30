@@ -1,5 +1,5 @@
 ---
-title: "CoordinateSystem Klasse"
+title: "CoordinateSystem klasse"
 type: docs
 weight: 50
 url: /nl/python-net/aspose.gis.common.formats.mapinfo/coordinatesystem/

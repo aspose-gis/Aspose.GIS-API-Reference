@@ -1,5 +1,5 @@
 ---
-title: "RasterCellSize klasse"
+title: "RasterCellSize Klasse"
 type: docs
 weight: 50
 url: /nl/python-net/aspose.gis.raster/rastercellsize/
@@ -25,8 +25,8 @@ url: /nl/python-net/aspose.gis.raster/rastercellsize/
 | hoogte | double | r | Bereken de pixelhoogte. |
 | scale_x | double | r/w | Haalt op of stelt de x-component van de pixelbreedte (x-schaal) in. |
 | scale_y | double | r/w | Haalt op of stelt de y-component van de pixelhoogte (y-schaal) in, meestal negatief. |
-| skew_x | double | r/w | Haalt op of stelt de x-component van de pixelhoogte (x-schuine) in. |
-| skew_y | double | r/w | Haalt op of stelt de y-component van de pixelbreedte (y-schuine) in. |
+| skew_x | double | r/w | Haalt op of stelt de x-component van de pixelhoogte (x-skew) in. |
+| skew_y | double | r/w | Haalt op of stelt de y-component van de pixelbreedte (y-skew) in. |
 | width | double | r | Bereken de pixelbreedte. |
 
 

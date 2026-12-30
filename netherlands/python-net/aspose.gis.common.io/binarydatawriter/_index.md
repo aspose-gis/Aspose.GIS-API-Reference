@@ -1,5 +1,5 @@
 ---
-title: "BinaryDataWriter-klasse"
+title: "BinaryDataWriter Klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.common.io/binarydatawriter/
@@ -50,7 +50,7 @@ url: /nl/python-net/aspose.gis.common.io/binarydatawriter/
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | uitvoer | _io.BufferedRandom |  |
-| open_laten | bool |  |
+| leave_open | bool |  |
 
 **Returns**
 
@@ -73,7 +73,7 @@ url: /nl/python-net/aspose.gis.common.io/binarydatawriter/
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | uitvoer | _io.BufferedRandom |  |
-| open_laten | bool |  |
+| leave_open | bool |  |
 
 **Returns**
 

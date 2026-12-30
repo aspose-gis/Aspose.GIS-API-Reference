@@ -16,17 +16,17 @@ url: /nl/python-net/aspose.gis.spatialreferencing/identifier/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | Maak een nieuw exemplaar. |
+| [Identifier(authority_name, authority_unique_identifier)](#Identifier_authority_name_authority_unique_identifier_1) | Maak een nieuwe instantie. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | authority_name | string | r | Een naam van de autoriteit die een [Identifier.authority_unique_identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier/) heeft gegeven. |
-| authority_unique_identifier | string | r | Een unieke manier om een object binnen een [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/) te representeren. |
+| authority_unique_identifier | string | r | Een unieke manier om een object weer te geven binnen een [Identifier.authority_name](/psd/python-net/aspose.gis.spatialreferencing/identifier/). |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [epsg(epsg_code)](#epsg_epsg_code_1) | Maakt een nieuwe Identifier die een EPSG-identificatie vertegenwoordigt met code <paramref name="epsgCode" />. |
-| [get_epsg_code()](#get_epsg_code__2) | Als dit object een geldige EPSG-identificatie vertegenwoordigt (bijv. - autoriteitsnaam is "EPSG" en autoriteit unieke identificatie is een geheel getal) -<br/>            retourneer het. Anders - retourneer -1. |
+| [epsg(epsg_code)](#epsg_epsg_code_1) | Maakt een nieuwe Identifier aan die een EPSG-identifier met code <paramref name="epsgCode" /> vertegenwoordigt. |
+| [get_epsg_code()](#get_epsg_code__2) | Als dit object een geldige EPSG-identifier vertegenwoordigt (bijv. - autoriteitsnaam is "EPSG" en autoriteit unieke identifier is een geheel getal) -<br/>            retourneer het. Anders - retourneer -1. |
 
 
 ### Constructor: Identifier(authority_name, authority_unique_identifier) {#Identifier_authority_name_authority_unique_identifier_1}
@@ -36,7 +36,7 @@ url: /nl/python-net/aspose.gis.spatialreferencing/identifier/
  Identifier(authority_name, authority_unique_identifier) 
 ```
 
-Maak een nieuw exemplaar.
+Maak een nieuwe instantie.
 
 **Parameters:**
 
@@ -52,13 +52,13 @@ Maak een nieuw exemplaar.
  epsg(epsg_code) 
 ```
 
-Maakt een nieuwe Identifier die een EPSG-identificatie vertegenwoordigt met code <paramref name="epsgCode" />.
+Maakt een nieuwe Identifier aan die een EPSG-identifier met code <paramref name="epsgCode" /> vertegenwoordigt.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| epsg_code | int | Epsg-code. |
+| epsg_code | int | EPSG-code. |
 
 **Returns**
 
@@ -74,12 +74,12 @@ Maakt een nieuwe Identifier die een EPSG-identificatie vertegenwoordigt met code
  get_epsg_code() 
 ```
 
-Als dit object een geldige EPSG-identificatie vertegenwoordigt (bijv. - autoriteitsnaam is "EPSG" en autoriteit unieke identificatie is een geheel getal) -<br/>            retourneer het. Anders - retourneer -1.
+Als dit object een geldige EPSG-identifier vertegenwoordigt (bijv. - autoriteitsnaam is "EPSG" en autoriteit unieke identifier is een geheel getal) -<br/>            retourneer het. Anders - retourneer -1.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| int | EPSG-identifier weergegeven door dit object. Als dit object geen EPSG-identifier vertegenwoordigt - retourneer -1. |
+| int | EPSG-identifier vertegenwoordigd door dit object. Als dit object geen EPSG-identifier vertegenwoordigt - retourneer -1. |
 
 

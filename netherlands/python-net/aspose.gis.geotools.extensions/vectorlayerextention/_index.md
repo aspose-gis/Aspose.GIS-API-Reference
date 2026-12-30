@@ -49,7 +49,7 @@ Lees alleen geometrieën van de laag.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | De Layer om te lezen. |
+| layer | [VectorLayer](/psd/python-net/aspose.gis/vectorlayer) | De laag om te lezen. |
 
 **Returns**
 

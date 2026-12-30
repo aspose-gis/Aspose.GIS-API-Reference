@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.geotools/nearpointscleaneroptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Maak een instantie met standaard init-velden aan. |
+| [NearPointsCleanerOptions()](#NearPointsCleanerOptions__1) | Maak een instantie met standaard geïnitialiseerde velden. |
 | [NearPointsCleanerOptions(source)](#NearPointsCleanerOptions_source_2) | Maak een kopie van de instantie [NearPointsCleanerOptions](/psd/python-net/aspose.gis.geotools/nearpointscleaneroptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
@@ -35,7 +35,7 @@ url: /nl/python-net/aspose.gis.geotools/nearpointscleaneroptions/
  NearPointsCleanerOptions() 
 ```
 
-Maak een instantie met standaard init-velden aan.
+Maak een instantie met standaard geïnitialiseerde velden.
 
 ### Constructor: NearPointsCleanerOptions(source) {#NearPointsCleanerOptions_source_2}
 

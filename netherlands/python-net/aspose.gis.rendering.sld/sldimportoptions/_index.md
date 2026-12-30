@@ -20,7 +20,7 @@ url: /nl/python-net/aspose.gis.rendering.sld/sldimportoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| load_internet_resources | bool | r/w | Bepaalt of Aspose.GIS bronnen van internet mag laden.<br/>            Als ingesteld op <see langword="false" />, worden schema's met absolute URI's die niet beginnen met 'file://' niet geladen.<br/>            Standaard is <see langword="false" />. |
+| load_internet_resources | bool | r/w | Bepaalt of Aspose.GIS toestemming heeft om bronnen van internet te laden.<br/>            Als ingesteld op <see langword="false" />, worden schema's met absolute URI's die niet beginnen met 'file://' niet geladen.<br/>            Standaard is <see langword="false" />. |
 
 
 ### Constructor: SldImportOptions() {#SldImportOptions__1}

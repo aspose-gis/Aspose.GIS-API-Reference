@@ -1,5 +1,5 @@
 ---
-title: "LabelPlacement Klasse"
+title: "LabelPlacement Class"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis.rendering.labelings/labelplacement/
@@ -32,6 +32,6 @@ Kloont deze instantie.
 
 | Type | Beschrijving |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Een kloon van dit exemplaar. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Een kloon van deze instantie. |
 
 

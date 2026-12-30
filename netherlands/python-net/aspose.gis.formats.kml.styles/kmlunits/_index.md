@@ -5,7 +5,7 @@ weight: 160
 url: /nl/python-net/aspose.gis.formats.kml.styles/kmlunits/
 ---
 
-Specificeert eenheden van een afbeeldingscoördinatensysteem.
+Specificeert eenheden voor een afbeeldingscoördinatensysteem.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -16,6 +16,6 @@ Specificeert eenheden van een afbeeldingscoördinatensysteem.
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| FRACTION | Geeft aan dat de x‑waarde een fractie van het pictogram is. |
+| FRACTION | Geeft aan dat de x-waarde een fractie van het pictogram is. |
 | INSET_PIXELS | Geeft de inspringing vanaf de rechterrand van het pictogram aan. |
 | PIXELS | Geeft de x-waarde in pixels aan. |

@@ -17,13 +17,13 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
 | ARC |  |
-| VERZAMELING |  |
-| AANGEPASTE_PUNT |  |
+| COLLECTIE |  |
+| CUSTOM_POINT |  |
 | ELLIPSE |  |
-| LETTERTYPE_PUNT |  |
+| FONT_POINT |  |
 | LINE |  |
 | MULTI_POINT |  |
-| MEERDERE_POLYLINE |  |
+| MULTI_POLYLINE |  |
 | GEEN |  |
 | POINT |  |
 | POLYLINE |  |
@@ -31,10 +31,10 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapobjecttyp
 | REGION |  |
 | ROUNDED_RECTANGLE |  |
 | TEXT |  |
-| ONBEKEND1 |  |
-| V450_MEERDERE_POLYLINE |  |
-| V450_REGIO |  |
-| V800_VERZAMELING |  |
-| V800_MEERDERE_PUNT |  |
-| V800_MEERDERE_POLYLINE |  |
-| V800_REGIO |  |
+| UNKNOWN1 |  |
+| V450_MULTI_POLYLINE |  |
+| V450_REGION |  |
+| V800_COLLECTION |  |
+| V800_MULTI_POINT |  |
+| V800_MULTI_POLYLINE |  |
+| V800_REGION |  |

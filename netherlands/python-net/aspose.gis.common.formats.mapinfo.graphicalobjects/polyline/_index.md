@@ -1,5 +1,5 @@
 ---
-title: "Polyline klasse"
+title: "Polyline Klasse"
 type: docs
 weight: 100
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/polyline/

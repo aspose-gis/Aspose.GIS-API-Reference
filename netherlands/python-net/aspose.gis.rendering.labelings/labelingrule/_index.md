@@ -1,5 +1,5 @@
 ---
-title: "LabelingRule Klasse"
+title: "LabelingRule-klasse"
 type: docs
 weight: 30
 url: /nl/python-net/aspose.gis.rendering.labelings/labelingrule/
@@ -22,7 +22,7 @@ url: /nl/python-net/aspose.gis.rendering.labelings/labelingrule/
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [create_else_rule(labeling)](#create_else_rule_labeling_1) | Maakt een nieuwe regel die een labeling toepast op een object wanneer het niet overeenkomt met een filterregel. |
+| [create_else_rule(labeling)](#create_else_rule_labeling_1) | Maakt een nieuwe regel die een labeling toepast op een object wanneer deze niet overeenkomt met een filterregel. |
 
 
 ### Method: create_else_rule(labeling)  [static] {#create_else_rule_labeling_1}
@@ -32,13 +32,13 @@ url: /nl/python-net/aspose.gis.rendering.labelings/labelingrule/
  create_else_rule(labeling) 
 ```
 
-Maakt een nieuwe regel die een labeling toepast op een object wanneer het niet overeenkomt met een filterregel.
+Maakt een nieuwe regel die een labeling toepast op een object wanneer deze niet overeenkomt met een filterregel.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | Labeling toe te passen. |
+| labeling | [Labeling](/psd/python-net/aspose.gis.rendering.labelings/labeling) | Toe te passen labeling. |
 
 **Returns**
 

@@ -50,7 +50,7 @@ Specificeert speciale veldnamen waaruit informatie over extra aangevraagde ruimt
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | auth_srid_field | string | Veld voor het lezen van de ruimtelijke referentie-id, standaard: auth_srid. |
-| sr_text_field | string | Veld voor het lezen van het ruimtelijke coördinatensysteem weergegeven in WKT, standaard: srtext. |
+| sr_text_field | string | Veld voor het lezen van het ruimtelijke coördinatensysteem weergegeven door WKT, standaard: srtext. |
 
 **Returns**
 

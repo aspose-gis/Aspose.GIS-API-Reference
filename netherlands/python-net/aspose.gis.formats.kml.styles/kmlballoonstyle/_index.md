@@ -16,13 +16,13 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlBalloonStyle()](#KmlBalloonStyle__1) | Initialiseert een nieuw exemplaar van de KmlBalloonStyle class |
+| [KmlBalloonStyle()](#KmlBalloonStyle__1) | Initialiseert een nieuw exemplaar van de KmlBalloonStyle klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | background_color | System.Drawing.Color | r/w | Specificeert de achtergrondkleur van het grafische element. Standaardwaarde is . |
 | display_mode | [KmlDisplayModes](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes) | r/w | Bepaalt of de ballon wordt weergegeven of verborgen. Standaardwaarde is [KmlDisplayModes.SHOW](/psd/python-net/aspose.gis.formats.kml.styles/kmldisplaymodes/) |
-| text | string | r/w | Specificeert de tekst die in de ballon wordt weergegeven. Standaardwaarde is <see langword=\"null\" />. |
+| text | string | r/w | Specificeert de tekst die in de ballon wordt weergegeven. Standaardwaarde is <see langword="null" />. |
 | text_color | System.Drawing.Color | r/w | Specificeert de voorgrondkleur van de tekst. Standaardwaarde is . |
 
 
@@ -33,5 +33,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle/
  KmlBalloonStyle() 
 ```
 
-Initialiseert een nieuw exemplaar van de KmlBalloonStyle class
+Initialiseert een nieuw exemplaar van de KmlBalloonStyle klasse
 

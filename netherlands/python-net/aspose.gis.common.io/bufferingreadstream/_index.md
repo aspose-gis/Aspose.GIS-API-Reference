@@ -1,5 +1,5 @@
 ---
-title: "BufferingReadStream Klasse"
+title: "BufferingReadStream-klasse"
 type: docs
 weight: 40
 url: /nl/python-net/aspose.gis.common.io/bufferingreadstream/

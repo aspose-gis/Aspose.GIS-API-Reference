@@ -18,17 +18,17 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlFeatureStyle()](#KmlFeatureStyle__1) | Maak een nieuw exemplaar. |
+| [KmlFeatureStyle()](#KmlFeatureStyle__1) | Maak een nieuwe instantie. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | Specificeert hoe de beschrijvingsballon voor plaatsaanduidingen wordt getekend.<br/>            Gebruik <see langword=\"null\" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword=\"null\" />. |
-| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | Specificeert hoe pictogrammen voor puntplaatsaanduidingen worden getekend.<br/>            Gebruik <see langword=\"null\" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword=\"null\" />. |
-| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | Specificeert hoe labels van een Feature worden getekend.<br/>            Gebruik <see langword=\"null\" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword=\"null\" />. |
-| line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | Specificeert de tekenstijl (kleur, kleermodus en lijndikte) voor alle lijngeometrie.<br/>            Gebruik <see langword=\"null\" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword=\"null\" />. |
-| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | Specificeert hoe een Feature wordt weergegeven in de lijstweergave.<br/>            Gebruik <see langword=\"null\" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword=\"null\" />. |
+| balloon | [KmlBalloonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlballoonstyle) | r/w | Specificeert hoe de beschrijvingsballon voor plaatsaanduidingen wordt getekend.<br/>            Use <see langword="null" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword="null" />. |
+| icon | [KmlIconStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmliconstyle) | r/w | Specificeert hoe pictogrammen voor puntplaatsaanduidingen worden getekend.<br/>            Use <see langword="null" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword="null" />. |
+| label | [KmlLabelStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllabelstyle) | r/w | Specificeert hoe labels van een Feature worden getekend.<br/>            Use <see langword="null" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword="null" />. |
+| line | [KmlLineStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmllinestyle) | r/w | Specificeert de tekenstijl (kleur, kleermodus en lijndikte) voor alle lijngeometrie.<br/>            Use <see langword="null" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword="null" />. |
+| list | [KmlListStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlliststyle) | r/w | Specificeert hoe een Feature wordt weergegeven in de lijstweergave.<br/>            Use <see langword="null" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword="null" />. |
 | null [static] | [IFeatureStyle](/psd/python-net/aspose.gis/ifeaturestyle) | r | Haalt een instantie van een null-stijl op. |
-| polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | Specificeert de tekenstijl voor alle polygonen, inclusief polygonextrusies en lijnextrusies.<br/>            Gebruik <see langword=\"null\" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword=\"null\" />. |
+| polygon | [KmlPolygonStyle](/psd/python-net/aspose.gis.formats.kml.styles/kmlpolygonstyle) | r/w | Specificeert de tekenstijl voor alle polygonen, inclusief polygoonextrusies en lijnextrusies.<br/>            Use <see langword="null" /> om een ontbrekende stijl aan te geven.<br/>            Standaardwaarde is <see langword="null" />. |
 
 
 ### Constructor: KmlFeatureStyle() {#KmlFeatureStyle__1}
@@ -38,5 +38,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlfeaturestyle/
  KmlFeatureStyle() 
 ```
 
-Maak een nieuw exemplaar.
+Maak een nieuwe instantie.
 

@@ -1,5 +1,5 @@
 ---
-title: "FromDefinitionDataSourceBuilder klasse"
+title: "FromDefinitionDataSourceBuilder‑klasse"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondatasourcebuilder/
@@ -16,9 +16,9 @@ url: /nl/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [add_attribute(name, type)](#add_attribute_name_type_1) | Configureert de naam van het veld dat informatie voor het attribuut van het object zal bevatten. |
+| [add_attribute(name, type)](#add_attribute_name_type_1) | Stelt de naam van het veld in dat informatie voor het attribuut van het object zal bevatten. |
 | [build()](#build__2) | De methode haalt een implementatie op van de [IFromDefinitionDataSource](/psd/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/) |
-| [geometry_field(name)](#geometry_field_name_3) | Configureert de naam van het veld waaruit de geometrie wordt geëxtraheerd. |
+| [geometry_field(name)](#geometry_field_name_3) | Stelt de naam van het veld in waaruit de geometrie wordt geëxtraheerd. |
 | [identity_attribute(name, overwrite_same_key)](#identity_attribute_name_overwrite_same_key_4) | Verplichte instelling die het bijhouden van wijzigingen mogelijk maakt. |
 
 
@@ -29,13 +29,13 @@ url: /nl/python-net/aspose.gis.formats.database.fromdefinition/fromdefinitiondat
  add_attribute(name, type) 
 ```
 
-Configureert de naam van het veld dat informatie voor het attribuut van het object zal bevatten.
+Stelt de naam van het veld in dat informatie voor het attribuut van het object zal bevatten.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| naam | string | Naam van het databaseveld voor attribuut. |
+| naam | string | Naam van databaseveld voor attribuut. |
 | type | [AttributeDataType](/psd/python-net/aspose.gis/attributedatatype) | Type gegevens waarin data uit de database moet worden geconverteerd. |
 
 **Returns**
@@ -68,7 +68,7 @@ De methode haalt een implementatie op van de [IFromDefinitionDataSource](/psd/py
  geometry_field(name) 
 ```
 
-Configureert de naam van het veld waaruit de geometrie wordt geëxtraheerd.
+Stelt de naam van het veld in waaruit de geometrie wordt geëxtraheerd.
 
 **Parameters:**
 
@@ -96,8 +96,8 @@ Verplichte instelling die het bijhouden van wijzigingen mogelijk maakt.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| naam | string | Een attribuut van een object dat wordt beschouwd als uniek identificerend voor het object. |
-| overwrite_same_key | bool | Als deze vlag op true is ingesteld, dan worden nieuw toegevoegde objecten met een unieke identifier die al aanwezig is in de laag, <br/>            de huidige overschreven, en worden de gegevens gelezen als bijgewerkt als er verschillen worden gevonden.<br/>            Anders wordt er een uitzondering gegooid. |
+| naam | string | Een attribuut van een object dat wordt beschouwd als de unieke identificatie van het object. |
+| overwrite_same_key | bool | Als deze vlag op true is ingesteld, dan worden nieuw toegevoegde objecten met een unieke identifier die al in de laag aanwezig is, <br/>            de huidige overschreven, en worden de gegevens gelezen als bijgewerkt als er verschillen worden gevonden.<br/>            Anders wordt er een uitzondering gegooid. |
 
 **Returns**
 

@@ -1,5 +1,5 @@
 ---
-title: "PaintingExtensions Klasse"
+title: "PaintingExtensions klasse"
 type: docs
 weight: 100
 url: /nl/python-net/aspose.gis.painting/paintingextensions/

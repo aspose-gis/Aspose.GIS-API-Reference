@@ -1,5 +1,5 @@
 ---
-title: "SimplifySegmentsOptions klasse"
+title: "SimplifySegmentsOptions Klasse"
 type: docs
 weight: 160
 url: /nl/python-net/aspose.gis.geotools/simplifysegmentsoptions/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.geotools/simplifysegmentsoptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Maak een instantie met standaard init-velden aan. |
+| [SimplifySegmentsOptions()](#SimplifySegmentsOptions__1) | Maak een instantie met standaard geïnitialiseerde velden. |
 | [SimplifySegmentsOptions(source)](#SimplifySegmentsOptions_source_2) | Maak een kopie van de instantie [SimplifySegmentsOptions](/psd/python-net/aspose.gis.geotools/simplifysegmentsoptions/). |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
@@ -35,7 +35,7 @@ url: /nl/python-net/aspose.gis.geotools/simplifysegmentsoptions/
  SimplifySegmentsOptions() 
 ```
 
-Maak een instantie met standaard init-velden aan.
+Maak een instantie met standaard geïnitialiseerde velden.
 
 ### Constructor: SimplifySegmentsOptions(source) {#SimplifySegmentsOptions_source_2}
 

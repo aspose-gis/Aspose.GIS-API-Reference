@@ -18,13 +18,13 @@ url: /nl/python-net/aspose.gis.rendering/rastermaplayer/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | Creëert een nieuw exemplaar. |
+| [RasterMapLayer(layer, colorizer, keep_open)](#RasterMapLayer_layer_colorizer_keep_open_1) | Maakt een nieuwe instantie aan. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | r/w | Colorizer die gebruikt wordt om cellen van de raster weer te geven. |
 | opacity | double | r/w | Doorzichtigheid van de laag. |
-| resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Specificeert vervormingsopties van de laag op een kaart. |
+| resampling | [RasterMapResampling](/psd/python-net/aspose.gis.rendering/rastermapresampling) | r/w | Specificeert warp-opties van de laag op een kaart. |
 
 
 ### Constructor: RasterMapLayer(layer, colorizer, keep_open) {#RasterMapLayer_layer_colorizer_keep_open_1}
@@ -34,7 +34,7 @@ url: /nl/python-net/aspose.gis.rendering/rastermaplayer/
  RasterMapLayer(layer, colorizer, keep_open) 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 **Parameters:**
 
@@ -42,5 +42,5 @@ Creëert een nieuw exemplaar.
 | :- | :- | :- |
 | layer | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | Rasterlaag. |
 | colorizer | [RasterColorizer](/psd/python-net/aspose.gis.rendering.colorizers/rastercolorizer/) | Symbolizer die gebruikt wordt om de laag weer te geven. Als <see langword=\"null\" />, wordt de standaard colorizer gebruikt. |
-| keep_open | bool | <see langword=\"true\" /> om de laag open te laten nadat het [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) object is vrijgegeven; anders, <see langword=\"false\" />. |
+| keep_open | bool | <see langword=\"true\" /> om de laag open te laten nadat het [VectorMapLayer](/psd/python-net/aspose.gis.rendering/vectormaplayer/) object is vrijgegeven; anders <see langword=\"false\" />. |
 

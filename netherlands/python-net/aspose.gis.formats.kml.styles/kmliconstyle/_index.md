@@ -23,10 +23,10 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmliconstyle/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | kleur | System.Drawing.Color | r/w | Specificeert de kleur van het grafische element. Standaardwaarde . |
-| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleermodus van het grafische element. Standaardwaarde: normaal. |
-| koptekst | double | r/w | Richting (Noord, Zuid, Oost, West), in decimale graden. Waarden variëren van 0 (Noord) tot 360 graden. Standaardwaarde is '0'. |
-| hot_spot | [KmlCoordinate](/psd/python-net/aspose.gis.formats.kml.styles/kmlcoordinate) | r/w | Specificeert de positie van het referentiepunt op het pictogram dat verankerd is aan het Punt gespecificeerd in de Placemark.<br/>            Standaardwaarde is <see langword=\"null\" /> betekent dat de HotSpot ontbreekt. |
-| resource | [KmlIconResource](/psd/python-net/aspose.gis.formats.kml.styles/kmliconresource) | r/w | Specificeert de locatie van de bron. Standaardwaarde is <see langword=\"null\" /> betekent dat het pictogram ontbreekt. |
+| color_mode | [KmlColorModes](/psd/python-net/aspose.gis.formats.kml.styles/kmlcolormodes) | r/w | Specificeert de kleurmodus van het grafische element. Standaardwaarde: normal. |
+| kop | double | r/w | Richting (Noord, Zuid, Oost, West), in decimale graden. Waarden variëren van 0 (Noord) tot 360 graden. Standaardwaarde is '0'. |
+| hot_spot | [KmlCoordinate](/psd/python-net/aspose.gis.formats.kml.styles/kmlcoordinate) | r/w | Specificeert de positie van het referentiepunt op het pictogram dat verankerd is aan het Punt gespecificeerd in de Placemark.<br/>            Standaardwaarde is <see langword="null" /> betekent dat de HotSpot ontbreekt. |
+| resource | [KmlIconResource](/psd/python-net/aspose.gis.formats.kml.styles/kmliconresource) | r/w | Specificeert de locatie van de bron. Standaardwaarde is <see langword="null" /> betekent dat het pictogram ontbreekt. |
 | schaal | double | r/w | Specificeert een schaalfactor die moet worden toegepast op het grafische element. Standaardwaarde is '1'. |
 
 

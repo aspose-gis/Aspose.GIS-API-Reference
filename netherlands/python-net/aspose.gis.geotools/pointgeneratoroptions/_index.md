@@ -16,13 +16,13 @@ url: /nl/python-net/aspose.gis.geotools/pointgeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [PointGeneratorOptions()](#PointGeneratorOptions__1) | Maak een exemplaar aan met standaardopties. |
+| [PointGeneratorOptions()](#PointGeneratorOptions__1) | Maak een instantie met standaardopties. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | aantal | int | r/w | Aantal punten om te maken. |
 | place | [GeneratorPlaces](/psd/python-net/aspose.gis.geotools/generatorplaces) | r/w | Plaatsingsmodus in gegenereerde cellen. |
-| zaad | int | r/w | Een getal dat wordt gebruikt om de zaadwaarde te berekenen voor een reeks pseudo-willekeurige getallen. |
+| seed | int | r/w | Een getal dat wordt gebruikt om de seed-waarde te berekenen voor een reeks pseudo-willekeurige getallen. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -36,7 +36,7 @@ url: /nl/python-net/aspose.gis.geotools/pointgeneratoroptions/
  PointGeneratorOptions() 
 ```
 
-Maak een exemplaar aan met standaardopties.
+Maak een instantie met standaardopties.
 
 ### Method: clone() {#clone__1}
 

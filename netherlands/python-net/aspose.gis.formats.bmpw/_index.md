@@ -11,4 +11,4 @@ url: /nl/python-net/aspose.gis.formats.bmpw/
 ## **Classes**
 | **Klasse** | **Beschrijving** |
 | :- | :- |
-| [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | Een driver voor BmpW-raster. |
+| [BmpWDriver](/psd/python-net/aspose.gis.formats.bmpw/bmpwdriver/) | Een driver voor BmpW raster. |

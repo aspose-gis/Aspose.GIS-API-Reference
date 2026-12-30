@@ -1,5 +1,5 @@
 ---
-title: "MapRasterOptions klasse"
+title: "MapRasterOptions Klasse"
 type: docs
 weight: 40
 url: /nl/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
@@ -20,9 +20,9 @@ url: /nl/python-net/aspose.gis.geotools.layersmap/maprasteroptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert een waarde voor een ruimtelijke referentie van een laag. |
-| pixel_per_column | int | r/w | Breedte van het raster in pixels. |
-| pixel_per_row | int | r/w | Hoogte van het raster in pixels. |
+| layer_spatial_ref_sys | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert een waarde voor een ruimtelijke referentie van de laag. |
+| pixel_per_column | int | r/w | Breedte van de raster in pixels. |
+| pixel_per_row | int | r/w | Hoogte van de raster in pixels. |
 | raster | [RasterLayer](/psd/python-net/aspose.gis.raster/rasterlayer/) | r/w | Rasterlaag. |
 
 

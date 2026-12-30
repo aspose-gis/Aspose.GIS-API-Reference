@@ -1,5 +1,5 @@
 ---
-title: "PointLabelPlacement-klasse"
+title: "PointLabelPlacement Class"
 type: docs
 weight: 60
 url: /nl/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
@@ -18,8 +18,8 @@ url: /nl/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [PointLabelPlacement()](#PointLabelPlacement__1) | Creëert een nieuw exemplaar. |
-| [PointLabelPlacement(other)](#PointLabelPlacement_other_2) | Creëert een nieuw exemplaar. |
+| [PointLabelPlacement()](#PointLabelPlacement__1) | Maakt een nieuwe instantie aan. |
+| [PointLabelPlacement(other)](#PointLabelPlacement_other_2) | Maakt een nieuwe instantie aan. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -41,7 +41,7 @@ url: /nl/python-net/aspose.gis.rendering.labelings/pointlabelplacement/
  PointLabelPlacement() 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 ### Constructor: PointLabelPlacement(other) {#PointLabelPlacement_other_2}
 
@@ -50,7 +50,7 @@ Creëert een nieuw exemplaar.
  PointLabelPlacement(other) 
 ```
 
-Creëert een nieuw exemplaar.
+Maakt een nieuwe instantie aan.
 
 **Parameters:**
 
@@ -71,6 +71,6 @@ Kloont deze instantie.
 
 | Type | Beschrijving |
 | :- | :- |
-| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Een kloon van dit exemplaar. |
+| [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | Een kloon van deze instantie. |
 
 

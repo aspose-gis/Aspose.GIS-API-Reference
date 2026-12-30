@@ -1,5 +1,5 @@
 ---
-title: "GraphicalObjectType enumeratie"
+title: "GraphicalObjectType Enumeratie"
 type: docs
 weight: 150
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.graphicalobjects/graphicalobjecttype/

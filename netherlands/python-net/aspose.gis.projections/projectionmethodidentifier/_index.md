@@ -23,28 +23,28 @@ url: /nl/python-net/aspose.gis.projections/projectionmethodidentifier/
 | CASSINI_SOLDNER |  |
 | COLOMBIA_URBAN |  |
 | CYLINDRICAL_EQUAL_AREA |  |
-| Gelijkzijdig |  |
-| Gnomonisch |  |
-| Google Mercator |  |
-| Hotine Schuin Mercator |  |
-| Hotine Schuin Mercator Azimutcentrum |  |
-| Ongeldig |  |
-| Krovak |  |
-| Laborde Schuin Mercator |  |
-| Lambert Azimutale Gelijk-oppervlakte |  |
-| Lambert Conformale Kegelig België |  |
-| Lambert Conformale Kegelig Eén Standaardparallel |  |
-| Lambert Conformale Kegelig Twee Standaardparallellen |  |
-| Mercator Eén Standaardparallel |  |
-| Mercator Twee Standaardparallellen |  |
-| Nieuw-Zeeland Kaartrooster |  |
-| Schuin Sterografisch |  |
-| Orthografisch |  |
-| Polair Sterografisch |  |
-| Polyconisch |  |
-| Pseudo Plate Carré |  |
-| Sterografisch |  |
-| Zwitserse Schuin Cylindrisch |  |
-| Transversale Mercator |  |
-| Transversale Mercator Zuidgericht |  |
-| Tunesië Mijnrooster |  |
+| EQUIRECTANGULAR |  |
+| GNOMONISCH |  |
+| GOOGLE_MERCATOR |  |
+| HOTINE_SCHUINE_MERCATOR |  |
+| HOTINE_SCHUINE_MERCATOR_AZIMUT_MIDDEN |  |
+| ONGELDIG |  |
+| KROVAK |  |
+| LABORDE_SCHUINE_MERCATOR |  |
+| LAMBERT_AZIMUTALE_GELIJKE_OPPERVLAKTE |  |
+| LAMBERT_CONFORME_KEGELIGE_BELGIË |  |
+| LAMBERT_CONFORME_KEGELIGE_EEN_STANDAARD_PARALLEL |  |
+| LAMBERT_CONFORME_KEGELIGE_TWEE_STANDAARD_PARALLELLEN |  |
+| MERCATOR_EEN_STANDAARD_PARALLEL |  |
+| MERCATOR_TWEE_STANDAARD_PARALLELLEN |  |
+| NIEUW_ZEELAND_KAARTENROOSTER |  |
+| SCHUINE_STEREOGRAFIE |  |
+| ORTHOGRAFIE |  |
+| POOL_STEREOGRAFIE |  |
+| POLYKEGELIG |  |
+| NEP_PLATE_CARREE |  |
+| STEREOGRAFIE |  |
+| ZWIETS_SCHUINE_CYLINDER |  |
+| TRANSVERSE_MERCATOR |  |
+| TRANSVERSE_MERCATOR_ZUID_ORIENTEERD |  |
+| TUNISIË_MIJNROOSTER |  |

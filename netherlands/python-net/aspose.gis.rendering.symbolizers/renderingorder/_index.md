@@ -16,5 +16,5 @@ Bepaalt de rendervolgorde.
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| BY_FEATURES | Render het object met alle symbolen, ga vervolgens door naar het volgende object. |
-| BY_LAYERS | Render alle objecten met een symbolizer, ga vervolgens door met het tekenen van objecten naar de volgende symbolizer. |
+| BY_FEATURES | Render de feature met alle symbolizers, ga vervolgens door naar de volgende feature. |
+| BY_LAYERS | Render alle features met een symbolizer, ga vervolgens door met het tekenen van features naar de volgende symbolizer. |

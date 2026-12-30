@@ -17,6 +17,6 @@ Hoogtemodus voor KML-geometrieën.
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
 | ABSOLUTE | Interpreteert de hoogte als een waarde in meters boven zeeniveau. |
-| CLAMP_TO_GROUND | Voor een camera plaatst deze instelling de camera ook relativeToGround, <br/>            omdat het plaatsen van de camera precies op de terreinhoogte zou betekenen dat <br/>            het oog het terrein zou snijden (en het zicht geblokkeerd zou worden). |
+| CLAMP_TO_GROUND | Voor een camera plaatst deze instelling de camera ook relatief ten opzichte van de grond, <br/>            aangezien het plaatsen van de camera precies op de terreinhoogte zou betekenen dat <br/>            het oog het terrein zou doorsnijden (en het zicht geblokkeerd zou zijn). |
 | GEEN | Zonder hoogtemodus. |
 | RELATIVE_TO_GROUND | Interpreteert de hoogte als een waarde in meters boven de grond. |

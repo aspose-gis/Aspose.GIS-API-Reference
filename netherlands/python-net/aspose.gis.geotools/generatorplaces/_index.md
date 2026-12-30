@@ -17,4 +17,4 @@ Beschrijft de objectplaatsen die worden gebruikt door de [GeoGenerator](/psd/pyt
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
 | RANDOM | Plaatsen willekeurig. |
-| REGULAR | Plaatsen in het midden |
+| REGULAR | Plaatsen in centra |

@@ -1,5 +1,5 @@
 ---
-title: "GdbBezierSegment Klasse"
+title: "GdbBezierSegment klasse"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis.common.formats.gdbtable/gdbbeziersegment/

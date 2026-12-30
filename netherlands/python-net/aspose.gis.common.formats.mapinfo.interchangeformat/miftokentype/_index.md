@@ -1,5 +1,5 @@
 ---
-title: "MifTokenType Enumeratie"
+title: "MifTokenType enumeratie"
 type: docs
 weight: 50
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftokentype/
@@ -16,11 +16,11 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/miftoken
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| Sluiten |  |
-| Komma |  |
+| CLOSE |  |
+| COMMA |  |
 | EOF |  |
-| Trefwoord |  |
-| NieuweRegel |  |
+| KEYWORD |  |
+| NEWLINE |  |
 | NUMBER |  |
 | OPENEN |  |
 | STRING |  |

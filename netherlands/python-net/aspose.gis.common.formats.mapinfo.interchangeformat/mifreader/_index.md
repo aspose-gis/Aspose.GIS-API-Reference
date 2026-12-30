@@ -1,5 +1,5 @@
 ---
-title: "MifReader Klasse"
+title: "MifReader klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreader/
@@ -18,8 +18,8 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MifReader(path)](#MifReader_path_1) | Initialiseert een nieuwe instantie van de MifReader klasse |
-| [MifReader(path)](#MifReader_path_2) | Initialiseert een nieuwe instantie van de MifReader klasse |
+| [MifReader(path)](#MifReader_path_1) | Initialiseert een nieuw exemplaar van de MifReader klasse |
+| [MifReader(path)](#MifReader_path_2) | Initialiseert een nieuw exemplaar van de MifReader klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -38,7 +38,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.interchangeformat/mifreade
  MifReader(path) 
 ```
 
-Initialiseert een nieuwe instantie van de MifReader klasse
+Initialiseert een nieuw exemplaar van de MifReader klasse
 
 **Parameters:**
 
@@ -53,7 +53,7 @@ Initialiseert een nieuwe instantie van de MifReader klasse
  MifReader(path) 
 ```
 
-Initialiseert een nieuwe instantie van de MifReader klasse
+Initialiseert een nieuw exemplaar van de MifReader klasse
 
 **Parameters:**
 

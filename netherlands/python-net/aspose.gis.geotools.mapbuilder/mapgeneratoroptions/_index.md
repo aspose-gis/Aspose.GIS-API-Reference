@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Maak een exemplaar aan met standaardopties. |
+| [MapGeneratorOptions()](#MapGeneratorOptions__1) | Maak een instantie met standaardopties. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -35,7 +35,7 @@ url: /nl/python-net/aspose.gis.geotools.mapbuilder/mapgeneratoroptions/
  MapGeneratorOptions() 
 ```
 
-Maak een exemplaar aan met standaardopties.
+Maak een instantie met standaardopties.
 
 ### Method: clone() {#clone__1}
 

@@ -22,8 +22,8 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.styling/symbol/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| shape | int | r |  |
-| size | int | r |  |
+| vorm | int | r |  |
+| grootte | int | r |  |
 
 
 ### Constructor: Symbol() {#Symbol__1}
@@ -48,7 +48,7 @@ Initialiseert een nieuw exemplaar van de Symbol-klasse
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| shape | int |  |
+| vorm | int |  |
 | color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| size | int |  |
+| grootte | int |  |
 

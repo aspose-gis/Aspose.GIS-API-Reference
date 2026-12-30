@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis/iattributesconverter/
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Past een [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) aan indien nodig voor de doel-laag. |
+| [modify_attribute(attribute, actions)](#modify_attribute_attribute_actions_1) | Past een [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) aan indien nodig voor de doellag. |
 
 
 ### Method: modify_attribute(attribute, actions) {#modify_attribute_attribute_actions_1}
@@ -26,12 +26,12 @@ url: /nl/python-net/aspose.gis/iattributesconverter/
  modify_attribute(attribute, actions) 
 ```
 
-Past een [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) aan indien nodig voor de doel-laag.
+Past een [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute/) aan indien nodig voor de doellag.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | attribute | [FeatureAttribute](/psd/python-net/aspose.gis/featureattribute) | Een kopie van een attribuut van de bronlaag. |
-| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Specificeert optionele acties met attributen van de bestemmingslaag.<br/>            Bijvoorbeeld, maakt het mogelijk om ons attribuut uit te sluiten. |
+| actions | [AttributesConverterActions](/psd/python-net/aspose.gis/attributesconverteractions) | Specificeert optionele acties met attributen van de bestemmingslaag.<br/>            Bijvoorbeeld, stelt ons in staat ons attribuut uit te sluiten. |
 

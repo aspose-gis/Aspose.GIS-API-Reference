@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [KmlCoordinate()](#KmlCoordinate__1) | Initialiseert een nieuwe instantie van de KmlCoordinate-klasse |
+| [KmlCoordinate()](#KmlCoordinate__1) | Initialiseert een nieuwe instantie van de KmlCoordinate klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -33,5 +33,5 @@ url: /nl/python-net/aspose.gis.formats.kml.styles/kmlcoordinate/
  KmlCoordinate() 
 ```
 
-Initialiseert een nieuwe instantie van de KmlCoordinate-klasse
+Initialiseert een nieuwe instantie van de KmlCoordinate klasse
 

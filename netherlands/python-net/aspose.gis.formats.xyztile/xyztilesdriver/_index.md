@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [XyzTilesDriver()](#XyzTilesDriver__1) | Initialiseert een nieuw exemplaar van de XyzTilesDriver‑klasse |
+| [XyzTilesDriver()](#XyzTilesDriver__1) | Initialiseert een nieuw exemplaar van de XyzTilesDriver klasse |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -32,7 +32,7 @@ url: /nl/python-net/aspose.gis.formats.xyztile/xyztilesdriver/
  XyzTilesDriver() 
 ```
 
-Initialiseert een nieuw exemplaar van de XyzTilesDriver‑klasse
+Initialiseert een nieuw exemplaar van de XyzTilesDriver klasse
 
 ### Method: open_layer(connection) {#open_layer_connection_1}
 

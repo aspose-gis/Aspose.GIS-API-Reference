@@ -28,23 +28,23 @@ url: /nl/python-net/aspose.gis.geometries/surface/
 | is_simple | bool | r | Haalt een waarde op die aangeeft of deze instantie simpel is vanuit SFA-perspectief. |
 | is_valid | bool | r | Haalt een waarde op die aangeeft of deze instantie geldig is. |
 | null [static] | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | r | Haalt een instantie van een null-geometry op. |
-| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Haalt SpatialReferenceSystem op van deze instantie.<br/>            Deze eigenschap kan <see langword=\"null\" /> zijn, als SpatialReferenceSystem onbekend is.<br/>            Het toewijzen van een nieuw SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie wijzigen. |
+| spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Haalt SpatialReferenceSystem op van deze instantie.<br/>            Deze eigenschap kan <see langword="null" /> zijn, als SpatialReferenceSystem onbekend is.<br/>            Het toewijzen van een nieuwe SpatialReferenceSystem zal geen coördinatentransformatie uitvoeren, alleen de referentie wijzigen. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [as_binary()](#as_binary__1) | Vertaal deze geometrie naar zijn Well-Known Binary-representatie. |
-| [as_binary(variant)](#as_binary_variant_2) | Vertaal deze geometrie naar zijn Well-Known Binary-representatie. |
+| [as_binary()](#as_binary__1) | Zet deze geometrie om naar zijn Well-Known Binary-representatie. |
+| [as_binary(variant)](#as_binary_variant_2) | Zet deze geometrie om naar zijn Well-Known Binary-representatie. |
 | [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_3) | Exporteer deze geometrie naar een afbeeldingsrepresentatie. |
 | [as_image(output_path, width, height, renderer, symbolizer)](#as_image_output_path_width_height_renderer_symbolizer_4) | Exporteer deze geometrie naar een afbeeldingsrepresentatie. |
 | [as_image(width, height, renderer, symbolizer)](#as_image_width_height_renderer_symbolizer_5) | Exporteer deze geometrie naar een afbeeldingsrepresentatie. |
-| [as_text()](#as_text__6) | Vertaal deze geometrie naar zijn Well-Known Text-representatie. |
-| [as_text(variant)](#as_text_variant_7) | Vertaal deze geometrie naar zijn Well-Known Text-representatie. |
-| [as_text(variant, format)](#as_text_variant_format_8) | Vertaal deze geometrie naar zijn Well-Known Text-representatie. |
+| [as_text()](#as_text__6) | Zet deze geometrie om naar zijn Well-Known Text-representatie. |
+| [as_text(variant)](#as_text_variant_7) | Zet deze geometrie om naar zijn Well-Known Text-representatie. |
+| [as_text(variant, format)](#as_text_variant_format_8) | Zet deze geometrie om naar zijn Well-Known Text-representatie. |
 | [clone()](#clone__9) | Kloont deze instantie. |
 | [covered_by(other)](#covered_by_other_10) | Bepaalt of deze geometrie wordt gedekt door een opgegeven geometrie. |
 | [covers(other)](#covers_other_11) | Bepaalt of deze geometrie een opgegeven geometrie dekt. |
 | [crosses(other)](#crosses_other_12) | Bepaalt of deze geometrie en een opgegeven geometrie elkaar kruisen. |
-| [difference(other)](#difference_other_13) | Trek een opgegeven geometrie af van deze geometrie. |
+| [difference(other)](#difference_other_13) | Trekt een opgegeven geometrie af van deze geometrie. |
 | [disjoint(other)](#disjoint_other_14) | Bepaalt of deze geometrie losstaat van een opgegeven geometrie. |
 | [from_binary(wkb)](#from_binary_wkb_15) | Maakt een geometrie aan vanuit de Well-Known Binary-representatie. |
 | [from_binary(wkb, spatial_reference_system)](#from_binary_wkb_spatial_reference_system_16) | Maakt een geometrie aan vanuit de Well-Known Binary-representatie. |
@@ -64,22 +64,22 @@ url: /nl/python-net/aspose.gis.geometries/surface/
 | [overlaps(other)](#overlaps_other_30) | Bepaalt of deze geometrie overlapt met een opgegeven geometrie. |
 | [relate(other, intersection_pattern_matrix)](#relate_other_intersection_pattern_matrix_31) | Bepaalt of de DE-9IM-intersectiematrix van deze geometrie en een opgegeven geometrie overeenkomt met het opgegeven patroon. |
 | [replace_polygons_by_lines()](#replace_polygons_by_lines__32) | Haalt polygonen op die als lijnen van deze geometrie worden weergegeven. |
-| [round_m(digits)](#round_m_digits_33) | Rondt de M-coördinaat af naar een opgegeven aantal decimale cijfers. |
-| [round_xy(digits)](#round_xy_digits_34) | Rondt de X- en Y-coördinaten af naar een opgegeven aantal decimale cijfers. |
-| [round_z(digits)](#round_z_digits_35) | Rondt de Z-coördinaat af naar een opgegeven aantal decimale cijfers. |
+| [round_m(digits)](#round_m_digits_33) | Rondt de M-coördinaat af op een opgegeven aantal decimale cijfers. |
+| [round_xy(digits)](#round_xy_digits_34) | Rondt de X- en Y-coördinaten af op een opgegeven aantal decimale cijfers. |
+| [round_z(digits)](#round_z_digits_35) | Rondt de Z-coördinaat af op een opgegeven aantal decimale cijfers. |
 | set_empty() | Maakt deze [Geometry](/psd/python-net/aspose.gis.geometries/geometry/) leeg. |
 | [spatially_contains(other)](#spatially_contains_other_36) | Bepaalt of deze geometrie ruimtelijk een opgegeven geometrie bevat. |
 | [spatially_equals(other)](#spatially_equals_other_37) | Bepaalt of deze geometrie ruimtelijk gelijk is aan een opgegeven geometrie. |
-| [sym_difference(other)](#sym_difference_other_38) | Bouwt een symmetrisch verschil tussen deze geometrie en een gespecificeerde geometrie. |
+| [sym_difference(other)](#sym_difference_other_38) | Bouwt een symmetrisch verschil tussen deze geometrie en een opgegeven geometrie. |
 | [to_editable()](#to_editable__39) | Haalt een bewerkbare kopie van deze geometrie op. |
-| [to_linear_geometry()](#to_linear_geometry__40) | Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met de standaard <c>tolerance</c>. |
-| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_41) | Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met de opgegeven <c>tolerance</c>. |
-| [to_svg(extent)](#to_svg_extent_42) | Zet deze geometrie om naar een Svg-representatie. |
-| [touches(other)](#touches_other_43) | Bepaalt of deze geometrie en een gespecificeerde geometrie elkaar raken. |
-| [union(other)](#union_other_44) | Voegt deze geometrie en een gespecificeerde geometrie samen. |
-| [union(other)](#union_other_45) | Voegt deze geometrie en een gespecificeerde geometrie samen. |
-| [within(extent)](#within_extent_46) | Bepaalt of deze geometrie zich binnen een gespecificeerde omvang bevindt. |
-| [within(other)](#within_other_47) | Bepaalt of deze geometrie zich binnen een gespecificeerde geometrie bevindt. |
+| [to_linear_geometry()](#to_linear_geometry__40) | Haalt een benaderde of equivalente niet‑curve versie van deze geometrie op met de standaard <c>tolerance</c>. |
+| [to_linear_geometry(tolerance)](#to_linear_geometry_tolerance_41) | Haalt een benaderde of equivalente niet‑curve versie van deze geometrie op met de opgegeven <c>tolerance</c>. |
+| [to_svg(extent)](#to_svg_extent_42) | Zet deze geometrie om naar een Svg‑representatie. |
+| [touches(other)](#touches_other_43) | Bepaalt of deze geometrie en een opgegeven geometrie elkaar raken. |
+| [union(other)](#union_other_44) | Voegt deze geometrie en een opgegeven geometrie samen. |
+| [union(other)](#union_other_45) | Voegt deze geometrie en een opgegeven geometrie samen. |
+| [within(extent)](#within_extent_46) | Bepaalt of deze geometrie zich binnen een opgegeven extent bevindt. |
+| [within(other)](#within_other_47) | Bepaalt of deze geometrie zich binnen een opgegeven geometrie bevindt. |
 
 
 ### Method: as_binary() {#as_binary__1}
@@ -89,13 +89,13 @@ url: /nl/python-net/aspose.gis.geometries/surface/
  as_binary() 
 ```
 
-Vertaal deze geometrie naar zijn Well-Known Binary-representatie.
+Zet deze geometrie om naar zijn Well-Known Binary-representatie.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| byte | Well-Known Binary-representatie van deze geometrie. |
+| byte | Well‑Known Binary‑representatie van deze geometrie. |
 
 
 ### Method: as_binary(variant) {#as_binary_variant_2}
@@ -105,19 +105,19 @@ Vertaal deze geometrie naar zijn Well-Known Binary-representatie.
  as_binary(variant) 
 ```
 
-Vertaal deze geometrie naar zijn Well-Known Binary-representatie.
+Zet deze geometrie om naar zijn Well-Known Binary-representatie.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| variant | [WkbVariant](/psd/python-net/aspose.gis.geometries/wkbvariant) | Well-Known Binary-variant om te gebruiken. |
+| variant | [WkbVariant](/psd/python-net/aspose.gis.geometries/wkbvariant) | Well‑Known Binary‑variant om te gebruiken. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| byte | Well-Known Binary-representatie van deze geometrie. |
+| byte | Well‑Known Binary‑representatie van deze geometrie. |
 
 
 ### Method: as_image(output_path, width, height, renderer, symbolizer) {#as_image_output_path_width_height_renderer_symbolizer_3}
@@ -152,7 +152,7 @@ Exporteer deze geometrie naar een afbeeldingsrepresentatie.
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| output_pad | string | Pad naar de uitvoerafbeelding. |
+| output_path | string | Pad naar de uitvoerafbeelding. |
 | width | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Breedte van de kaart. |
 | height | [Measurement](/psd/python-net/aspose.gis.rendering/measurement/) | Hoogte van de kaart. |
 | renderer | [Renderer](/psd/python-net/aspose.gis.rendering/renderer/) | Renderer om te gebruiken. |
@@ -190,13 +190,13 @@ Exporteer deze geometrie naar een afbeeldingsrepresentatie.
  as_text() 
 ```
 
-Vertaal deze geometrie naar zijn Well-Known Text-representatie.
+Zet deze geometrie om naar zijn Well-Known Text-representatie.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| string | Well-Known Text-representatie van deze geometrie. |
+| string | Well‑Known Text‑representatie van deze geometrie. |
 
 
 ### Method: as_text(variant) {#as_text_variant_7}
@@ -206,19 +206,19 @@ Vertaal deze geometrie naar zijn Well-Known Text-representatie.
  as_text(variant) 
 ```
 
-Vertaal deze geometrie naar zijn Well-Known Text-representatie.
+Zet deze geometrie om naar zijn Well-Known Text-representatie.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | Well-Known Text-variant om te gebruiken. |
+| variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | Well‑Known Text‑variant om te gebruiken. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| string | Well-Known Text-representatie van deze geometrie. |
+| string | Well‑Known Text‑representatie van deze geometrie. |
 
 
 ### Method: as_text(variant, format) {#as_text_variant_format_8}
@@ -228,20 +228,20 @@ Vertaal deze geometrie naar zijn Well-Known Text-representatie.
  as_text(variant, format) 
 ```
 
-Vertaal deze geometrie naar zijn Well-Known Text-representatie.
+Zet deze geometrie om naar zijn Well-Known Text-representatie.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | Well-Known Text-variant om te gebruiken. |
+| variant | [WktVariant](/psd/python-net/aspose.gis.geometries/wktvariant) | Well‑Known Text‑variant om te gebruiken. |
 | format | [NumericFormat](/psd/python-net/aspose.gis/numericformat) | Coördinatenformaat voor conversie naar string. Zie de [NumericFormat](/psd/python-net/aspose.gis/numericformat/) voor meer informatie. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| string | Well-Known Text-representatie van deze geometrie. |
+| string | Well‑Known Text‑representatie van deze geometrie. |
 
 
 ### Method: clone() {#clone__9}
@@ -279,7 +279,7 @@ Bepaalt of deze geometrie wordt gedekt door een opgegeven geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword=\"true\" /> als deze geometrie "ruimtelijk gedekt wordt door" een andere geometrie. <see langword=\"false\" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially covered by\" een andere geometrie is. <see langword=\"false\" /> anders. |
 
 
 ### Method: covers(other) {#covers_other_11}
@@ -301,7 +301,7 @@ Bepaalt of deze geometrie een opgegeven geometrie dekt.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword=\"true\" /> als deze geometrie "ruimtelijk dekt" een andere geometrie. <see langword=\"false\" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially covers\" een andere geometrie is. <see langword=\"false\" /> anders. |
 
 
 ### Method: crosses(other) {#crosses_other_12}
@@ -323,7 +323,7 @@ Bepaalt of deze geometrie en een opgegeven geometrie elkaar kruisen.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword=\"true\" /> als deze geometrie "ruimtelijk kruist" een andere geometrie. <see langword=\"false\" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially crosses\" een andere geometrie is. <see langword=\"false\" /> anders. |
 
 
 ### Method: difference(other) {#difference_other_13}
@@ -333,7 +333,7 @@ Bepaalt of deze geometrie en een opgegeven geometrie elkaar kruisen.
  difference(other) 
 ```
 
-Trek een opgegeven geometrie af van deze geometrie.
+Trekt een opgegeven geometrie af van deze geometrie.
 
 **Parameters:**
 
@@ -345,7 +345,7 @@ Trek een opgegeven geometrie af van deze geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een verschil weergeeft tussen deze geometrie en een argument. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in deze geometrie maar niet aanwezig in een argument. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een verschil weergeeft tussen deze geometrie en een argument. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in deze geometrie maar niet in een argument. |
 
 
 ### Method: disjoint(other) {#disjoint_other_14}
@@ -367,7 +367,7 @@ Bepaalt of deze geometrie losstaat van een opgegeven geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "ruimtelijk gescheiden" is van een andere geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"ruimtelijk gescheiden\" is van een andere geometrie. <see langword=\"false\" /> anders. |
 
 
 ### Method: from_binary(wkb)  [static] {#from_binary_wkb_15}
@@ -473,7 +473,7 @@ Berekent de oppervlakte van deze geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| double | De oppervlakte van deze geometrie.<br/>            Som van de oppervlakten van de elementen van deze geometrie als deze geometrie een [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/) is. |
+| double | Het oppervlak van deze geometrie.<br/>            Som van de oppervlakten van de elementen van deze geometrie als deze geometrie een [GeometryCollection](/psd/python-net/aspose.gis.geometries/geometrycollection/) is. |
 
 
 ### Method: get_buffer(distance, quadrant_segments) {#get_buffer_distance_quadrant_segments_20}
@@ -490,13 +490,13 @@ Berekent een buffergebied rond deze geometrie.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | afstand | double | De breedte van de bufferzone. |
-| quadrant_segments | int | Aantal segmenten dat wordt gebruikt om een boog van 90 graden te benaderen.<br/>            Hoe groter dit aantal, hoe beter de benadering van de krommen.<br/>            Standaard is 30. |
+| quadrant_segments | int | Aantal segmenten dat wordt gebruikt om een kromming van 90 graden te benaderen.<br/>            Hoe groter dit aantal, hoe beter de benadering van de krommen.<br/>            Standaard is 30. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die alle punten weergeeft die zich binnen een gespecificeerde afstand van<br/>            deze geometrie bevinden.<br/>            Het type resultaat is ofwel [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/), [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) of [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die alle punten weergeeft die binnen een gespecificeerde afstand van<br/>            deze geometrie liggen.<br/>            Het type resultaat is ofwel [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/), [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) of [IMultiPolygon](/psd/python-net/aspose.gis.geometries/imultipolygon/). |
 
 
 ### Method: get_centroid() {#get_centroid__21}
@@ -528,7 +528,7 @@ Berekent de convexe omhulling van deze geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die de convexe omhulling van deze geometrie weergeeft.<br/>            Als deze geometrie geen punten heeft, is het resultaat [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Als deze geometrie slechts één punt heeft, is het resultaat dat punt.<br/>            Als deze geometrie slechts twee punten heeft, is het resultaat een [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) met die punten.<br/>            Als deze geometrie drie of meer punten heeft, is het resultaat een [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) dat een convexe<br/>            omhulling rond alle punten van de geometrieën vertegenwoordigt. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een convexe omhulling van deze geometrie weergeeft.<br/>            Als deze geometrie geen punten heeft, is het resultaat [Geometry.null](/psd/python-net/aspose.gis.geometries/geometry/).<br/>            Als deze geometrie slechts één punt heeft, is het resultaat dat punt.<br/>            Als deze geometrie slechts twee punten heeft, is het resultaat een [ILineString](/psd/python-net/aspose.gis.geometries/ilinestring/) met de punten.<br/>            Als deze geometrie drie of meer punten heeft, is het resultaat een [ILinearRing](/psd/python-net/aspose.gis.geometries/ilinearring/) dat een convexe<br/>            omhulling rond alle punten van de geometrieën weergeeft. |
 
 
 ### Method: get_distance_to(other) {#get_distance_to_other_23}
@@ -642,7 +642,7 @@ Bepaalt of deze geometrie een opgegeven extent intersecteert.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie het gebied kruist; <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie het gebied kruist; <see langword=\"false\" /> anders. |
 
 
 ### Method: intersects(other) {#intersects_other_29}
@@ -664,7 +664,7 @@ Bepaalt of deze geometrie en een opgegeven geometrie elkaar intersecteren.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "spatially intersects" een andere geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially intersects\" een andere geometrie. <see langword=\"false\" /> anders. |
 
 
 ### Method: overlaps(other) {#overlaps_other_30}
@@ -686,7 +686,7 @@ Bepaalt of deze geometrie overlapt met een opgegeven geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "spatially overlaps" een andere geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially overlaps\" een andere geometrie. <see langword=\"false\" /> anders. |
 
 
 ### Method: relate(other, intersection_pattern_matrix) {#relate_other_intersection_pattern_matrix_31}
@@ -703,13 +703,13 @@ Bepaalt of de DE-9IM-intersectiematrix van deze geometrie en een opgegeven geome
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie. |
-| intersection_pattern_matrix | string | Een patroon om mee te vergelijken.<br/>            Dit moet een tekenreeks zijn met een lengte van 9.<br/>            Elk teken van de reeks vertegenwoordigt de verwachte dimensie van een intersectie:<br/>            <ul><br/>            <li>teken 0 - tussen de interieurs van de geometrieën.</li><br/>            <li>teken 1 - tussen het interieur van deze geometrie en de grens van een andere geometrie.</li><br/>            <li>teken 2 - tussen het interieur van deze geometrie en de buitenkant van een andere geometrie.</li><br/>            <li>teken 3 - tussen de grens van deze geometrie en het interieur van een andere geometrie.</li><br/>            <li>teken 4 - tussen de grenzen van de geometrieën.</li><br/>            <li>teken 5 - tussen de grens van deze geometrie en de buitenkant van een andere geometrie.</li><br/>            <li>teken 6 - tussen de buitenkant van deze geometrie en het interieur van een andere geometrie.</li><br/>            <li>teken 7 - tussen de buitenkant van deze geometrie en de grens van een andere geometrie.</li><br/>            <li>teken 8 - tussen de buitenkanten van de geometrieën.</li><br/>            </ul><br/>            Mogelijke waarden voor elk teken zijn:<br/>            <ul><br/>            <li>* - elke waarde;</li><br/>            <li>F - geen intersectie;</li><br/>            <li>T - elke intersectie;</li><br/>            <li>0 - puntintersectie (bijv. gedeeld punt);</li><br/>            <li>1 - lijnintersectie (bijv. gedeeld lijnsegment);</li><br/>            <li>2 - gebiedsintersectie (bijv. gedeeld deel van polygoon);</li><br/>            </ul><br/>            Bijvoorbeeld, een intersectiepatroon "F0*******" betekent dat er geen intersectie mag zijn tussen de interieurs van de geometrieën en dat intersectie tussen de grenzen van de geometrieën een punt moet zijn.<br/>            Zie de OpenGIS Simple Features Specification voor meer details over het intersectiematrixpatroon. |
+| intersection_pattern_matrix | string | Een patroon om mee te vergelijken.<br/>            Dit moet een tekenreeks zijn met een lengte van 9.<br/>            Elk teken van de reeks vertegenwoordigt de verwachte dimensie van een intersectie:<br/>            <ul><br/>            <li>teken 0 - tussen de interieurs van de geometrieën.</li><br/>            <li>teken 1 - tussen het interieur van deze geometrie en de rand van een andere geometrie.</li><br/>            <li>teken 2 - tussen het interieur van deze geometrie en de buitenkant van een andere geometrie.</li><br/>            <li>teken 3 - tussen de rand van deze geometrie en het interieur van een andere geometrie.</li><br/>            <li>teken 4 - tussen de randen van de geometrieën.</li><br/>            <li>teken 5 - tussen de rand van deze geometrie en de buitenkant van een andere geometrie.</li><br/>            <li>teken 6 - tussen de buitenkant van deze geometrie en het interieur van een andere geometrie.</li><br/>            <li>teken 7 - tussen de buitenkant van deze geometrie en de rand van een andere geometrie.</li><br/>            <li>teken 8 - tussen de buitenkanten van de geometrieën.</li><br/>            </ul><br/>            Mogelijke waarden voor elk teken zijn:<br/>            <ul><br/>            <li>* - elke waarde;</li><br/>            <li>F - geen intersectie;</li><br/>            <li>T - elke intersectie;</li><br/>            <li>0 - puntintersectie (bijv. gedeeld punt);</li><br/>            <li>1 - lijnintersectie (bijv. gedeeld lijnsegment);</li><br/>            <li>2 - gebiedsintersectie (bijv. gedeeld deel van een polygoon);</li><br/>            </ul><br/>            Bijvoorbeeld, een intersectiepatroon \"F0*******\" betekent dat er geen intersectie mag zijn tussen de interieurs van de geometrieën en dat intersectie tussen de randen van de geometrieën een punt moet zijn.<br/>            Zie de OpenGIS Simple Features Specification voor meer details over het intersectiematrixpatroon. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze intersectiematrix overeenkomt met het patroon; <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze intersectiematrix overeenkomt met het patroon; <see langword=\"false\" /> anders. |
 
 
 ### Method: replace_polygons_by_lines() {#replace_polygons_by_lines__32}
@@ -735,7 +735,7 @@ Haalt polygonen op die als lijnen van deze geometrie worden weergegeven.
  round_m(digits) 
 ```
 
-Rondt de M-coördinaat af naar een opgegeven aantal decimale cijfers.
+Rondt de M-coördinaat af op een opgegeven aantal decimale cijfers.
 
 **Parameters:**
 
@@ -750,7 +750,7 @@ Rondt de M-coördinaat af naar een opgegeven aantal decimale cijfers.
  round_xy(digits) 
 ```
 
-Rondt de X- en Y-coördinaten af naar een opgegeven aantal decimale cijfers.
+Rondt de X- en Y-coördinaten af op een opgegeven aantal decimale cijfers.
 
 **Parameters:**
 
@@ -765,7 +765,7 @@ Rondt de X- en Y-coördinaten af naar een opgegeven aantal decimale cijfers.
  round_z(digits) 
 ```
 
-Rondt de Z-coördinaat af naar een opgegeven aantal decimale cijfers.
+Rondt de Z-coördinaat af op een opgegeven aantal decimale cijfers.
 
 **Parameters:**
 
@@ -792,7 +792,7 @@ Bepaalt of deze geometrie ruimtelijk een opgegeven geometrie bevat.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "spatially contains" een andere geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially contains\" een andere geometrie. <see langword=\"false\" /> anders. |
 
 
 ### Method: spatially_equals(other) {#spatially_equals_other_37}
@@ -814,7 +814,7 @@ Bepaalt of deze geometrie ruimtelijk gelijk is aan een opgegeven geometrie.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "spatially equals" aan de opgegeven geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially equals\" aan de opgegeven geometrie. <see langword=\"false\" /> anders. |
 
 
 ### Method: sym_difference(other) {#sym_difference_other_38}
@@ -824,19 +824,19 @@ Bepaalt of deze geometrie ruimtelijk gelijk is aan een opgegeven geometrie.
  sym_difference(other) 
 ```
 
-Bouwt een symmetrisch verschil tussen deze geometrie en een gespecificeerde geometrie.
+Bouwt een symmetrisch verschil tussen deze geometrie en een opgegeven geometrie.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie om de symmetrische verschil mee te berekenen. |
+| other | [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie om het symmetrisch verschil mee te berekenen. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een symmetrisch verschil van deze geometrie en een argument vertegenwoordigt. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in één van de geometrieën maar niet in beide. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een symmetrisch verschil van deze geometrie en een argument weergeeft. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in één van de geometrieën maar niet in beide. |
 
 
 ### Method: to_editable() {#to_editable__39}
@@ -862,13 +862,13 @@ Haalt een bewerkbare kopie van deze geometrie op.
  to_linear_geometry() 
 ```
 
-Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met de standaard <c>tolerance</c>.
+Haalt een benaderde of equivalente niet‑curve versie van deze geometrie op met de standaard <c>tolerance</c>.
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) die een benadering of equivalent is van deze <c>ISurface</c>.<br/>            Dit is het equivalent van <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float) met<br/>            standaard <c>tolerance</c>. De standaardwaarde van <c>tolerance</c> is afhankelijk van [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) van deze geometrie:<br/>            <ul><br/>            <li> Voor een geprojecteerd SRS is de tolerantie 0.001 meter (in SRS-eenheden) </li><br/>            <li> Voor een geografisch SRS is de tolerantie <c>1e-5</c> graden (in SRS-eenheden) </li><br/>            <li> Voor een onbekend SRS is de tolerantie <c>1e-5</c> </li><br/>            </ul><br/>            Voor meer details over welke transformaties worden toegepast, zie de specificatie van <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float). |
+| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) die benadert of gelijkwaardig is aan deze <c>ISurface</c>.<br/>            Dit is het equivalent van <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float) met<br/>            standaard <c>tolerance</c>. De standaardwaarde van <c>tolerance</c> is afhankelijk van [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/)<br/>            van deze geometrie:<br/>            <ul><br/>            <li> Voor geprojecteerde SRS is Tolerantie 0.001 meters (in SRS-eenheden) </li><br/>            <li> Voor geografische SRS is Tolerantie <c>1e-5</c> graden (in SRS-eenheden) </li><br/>            <li> Voor onbekende SRS is Tolerantie <c>1e-5</c> </li><br/>            </ul><br/>            Voor meer details over welke transformaties worden toegepast, raadpleeg de specificatie van <DOM Element: class at 0x2a1793609d0>.ISurface.to_linear_geometry()(float). |
 
 
 ### Method: to_linear_geometry(tolerance) {#to_linear_geometry_tolerance_41}
@@ -878,19 +878,19 @@ Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met
  to_linear_geometry(tolerance) 
 ```
 
-Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met de opgegeven <c>tolerance</c>.
+Haalt een benaderde of equivalente niet‑curve versie van deze geometrie op met de opgegeven <c>tolerance</c>.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| tolerantie | double | De <c>tolerance</c> die gebruikt moet worden. Het resultaat is gegarandeerd minder dan <c>tolerance</c> verwijderd van de<br/>             gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het per‑kwadrant maximum overschrijdt,<br/>             momenteel gelijk aan 10000 punten. |
+| tolerantie | double | De <c>tolerance</c> die gebruikt moet worden. Het resultaat is gegarandeerd minder dan <c>tolerance</c> verwijderd van de<br/>             gebogen geometrie, tenzij het aantal punten dat nodig is om de geometrie te lineariseren het per‑kwadrant‑maximum overschrijdt,<br/>             momenteel gelijk aan 10000 punten. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) die een benadering of equivalent is van deze <c>ISurface</c>:<br/>             <ul><br/>             Als dit object zelf een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) is, is het resultaat equivalent aan dit object<br/>             Als dit object geen [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) is, wordt het gelineariseerd en wordt een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) gecreëerd<br/>            </ul> |
+| [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon) | Een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) die benadert of gelijkwaardig is aan deze <c>ISurface</c>:<br/>             <ul><br/>             Als dit object zelf een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) is, is het resultaat gelijk aan dit object<br/>             Als dit object geen [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) is, wordt het gelineariseerd en wordt een [IPolygon](/psd/python-net/aspose.gis.geometries/ipolygon/) gemaakt<br/>            </ul> |
 
 
 ### Method: to_svg(extent) {#to_svg_extent_42}
@@ -900,13 +900,13 @@ Haalt een benaderende of equivalente niet-curve versie van deze geometrie op met
  to_svg(extent) 
 ```
 
-Zet deze geometrie om naar een Svg-representatie.
+Zet deze geometrie om naar een Svg‑representatie.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| extent | [Extent](/psd/python-net/aspose.gis/extent) | Omvang voor het vertalen van deze geometrie naar Svg |
+| extent | [Extent](/psd/python-net/aspose.gis/extent) | Extent voor het vertalen van deze geometrie naar Svg |
 
 **Returns**
 
@@ -922,7 +922,7 @@ Zet deze geometrie om naar een Svg-representatie.
  touches(other) 
 ```
 
-Bepaalt of deze geometrie en een gespecificeerde geometrie elkaar raken.
+Bepaalt of deze geometrie en een opgegeven geometrie elkaar raken.
 
 **Parameters:**
 
@@ -934,7 +934,7 @@ Bepaalt of deze geometrie en een gespecificeerde geometrie elkaar raken.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "spatially touches" een andere geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially touches\" een andere geometrie. <see langword=\"false\" /> anders. |
 
 
 ### Method: union(other) {#union_other_44}
@@ -944,7 +944,7 @@ Bepaalt of deze geometrie en een gespecificeerde geometrie elkaar raken.
  union(other) 
 ```
 
-Voegt deze geometrie en een gespecificeerde geometrie samen.
+Voegt deze geometrie en een opgegeven geometrie samen.
 
 **Parameters:**
 
@@ -956,7 +956,7 @@ Voegt deze geometrie en een gespecificeerde geometrie samen.
 
 | Type | Beschrijving |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een unie van deze geometrie en een argument vertegenwoordigt. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in deze geometrie of in een argument. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een unie van deze geometrie en een argument weergeeft. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in deze geometrie of in een argument. |
 
 
 ### Method: union(other) {#union_other_45}
@@ -966,7 +966,7 @@ Voegt deze geometrie en een gespecificeerde geometrie samen.
  union(other) 
 ```
 
-Voegt deze geometrie en een gespecificeerde geometrie samen.
+Voegt deze geometrie en een opgegeven geometrie samen.
 
 **Parameters:**
 
@@ -978,7 +978,7 @@ Voegt deze geometrie en een gespecificeerde geometrie samen.
 
 | Type | Beschrijving |
 | :- | :- |
-| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een unie van deze geometrie en een argument vertegenwoordigt. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in deze geometrie of in een argument. |
+| [IGeometry](/psd/python-net/aspose.gis.geometries/igeometry) | Een geometrie die een unie van deze geometrie en een argument weergeeft. De resulterende geometrie bevat<br/>            een puntenset die aanwezig is in deze geometrie of in een argument. |
 
 
 ### Method: within(extent) {#within_extent_46}
@@ -988,7 +988,7 @@ Voegt deze geometrie en een gespecificeerde geometrie samen.
  within(extent) 
 ```
 
-Bepaalt of deze geometrie zich binnen een gespecificeerde omvang bevindt.
+Bepaalt of deze geometrie zich binnen een opgegeven extent bevindt.
 
 **Parameters:**
 
@@ -1000,7 +1000,7 @@ Bepaalt of deze geometrie zich binnen een gespecificeerde omvang bevindt.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie binnen het gebied ligt; <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie binnen de extent ligt; <see langword=\"false\" /> anders. |
 
 
 ### Method: within(other) {#within_other_47}
@@ -1010,7 +1010,7 @@ Bepaalt of deze geometrie zich binnen een gespecificeerde omvang bevindt.
  within(other) 
 ```
 
-Bepaalt of deze geometrie zich binnen een gespecificeerde geometrie bevindt.
+Bepaalt of deze geometrie zich binnen een opgegeven geometrie bevindt.
 
 **Parameters:**
 
@@ -1022,6 +1022,6 @@ Bepaalt of deze geometrie zich binnen een gespecificeerde geometrie bevindt.
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als deze geometrie "spatially within" een andere geometrie. <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als deze geometrie \"spatially within\" een andere geometrie is. <see langword=\"false\" /> anders. |
 
 

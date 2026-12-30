@@ -20,7 +20,7 @@ url: /nl/python-net/aspose.gis.common.formats.xml/xmlqualifiednamespace/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| prefix | string | r/w |  |
+| voorvoegsel | string | r/w |  |
 | uri | string | r/w |  |
 
 

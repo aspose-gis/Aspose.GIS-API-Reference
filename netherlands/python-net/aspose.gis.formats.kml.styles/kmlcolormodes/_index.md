@@ -5,7 +5,7 @@ weight: 120
 url: /nl/python-net/aspose.gis.formats.kml.styles/kmlcolormodes/
 ---
 
-Specificeert de kleurmodus voor een grafisch element.
+Specificeert de kleermodus voor een grafisch element.
 
 **Module:** [aspose.gis.formats.kml.styles](/psd/python-net/aspose.gis.formats.kml.styles/)
 
@@ -16,5 +16,5 @@ Specificeert de kleurmodus voor een grafisch element.
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| NORMAL | Geeft een enkele kleurwaarde op. |
+| NORMAL | Geeft een enkele kleurwaarde aan. |
 | RANDOM | Geeft aan een willekeurige kleurwaarde te gebruiken. |

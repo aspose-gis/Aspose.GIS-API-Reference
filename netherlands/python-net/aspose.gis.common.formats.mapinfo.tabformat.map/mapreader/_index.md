@@ -18,8 +18,8 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [MapReader(path, encoding)](#MapReader_path_encoding_1) | Initialiseert een nieuw exemplaar van de MapReader-klasse |
-| [MapReader(path, encoding)](#MapReader_path_encoding_2) | Initialiseert een nieuw exemplaar van de MapReader-klasse |
+| [MapReader(path, encoding)](#MapReader_path_encoding_1) | Initialiseert een nieuw exemplaar van de MapReader klasse |
+| [MapReader(path, encoding)](#MapReader_path_encoding_2) | Initialiseert een nieuw exemplaar van de MapReader klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -34,7 +34,7 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.tabformat.map/mapreader/
  MapReader(path, encoding) 
 ```
 
-Initialiseert een nieuw exemplaar van de MapReader-klasse
+Initialiseert een nieuw exemplaar van de MapReader klasse
 
 **Parameters:**
 
@@ -50,7 +50,7 @@ Initialiseert een nieuw exemplaar van de MapReader-klasse
  MapReader(path, encoding) 
 ```
 
-Initialiseert een nieuw exemplaar van de MapReader-klasse
+Initialiseert een nieuw exemplaar van de MapReader klasse
 
 **Parameters:**
 

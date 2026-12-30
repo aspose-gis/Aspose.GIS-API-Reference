@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Initialiseert een nieuwe instantie van de RuleBasedSymbolizer klasse |
+| [RuleBasedSymbolizer()](#RuleBasedSymbolizer__1) | Initialiseert een nieuw exemplaar van de RuleBasedSymbolizer klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -27,7 +27,7 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
 | **Name** | **Beschrijving** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Voegt een regel toe. |
-| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Voegt een symbolizer toe die wordt toegepast op features die niet overeenkomen met een filterregel. |
+| [add_else_rule(symbolizer)](#add_else_rule_symbolizer_2) | Voegt een symbolizer toe die wordt toegepast op features die niet aan enige filterregel voldoen. |
 
 
 ### Constructor: RuleBasedSymbolizer() {#RuleBasedSymbolizer__1}
@@ -37,7 +37,7 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/rulebasedsymbolizer/
  RuleBasedSymbolizer() 
 ```
 
-Initialiseert een nieuwe instantie van de RuleBasedSymbolizer klasse
+Initialiseert een nieuw exemplaar van de RuleBasedSymbolizer klasse
 
 ### Method: add(rule) {#add_rule_1}
 
@@ -61,7 +61,7 @@ Voegt een regel toe.
  add_else_rule(symbolizer) 
 ```
 
-Voegt een symbolizer toe die wordt toegepast op features die niet overeenkomen met een filterregel.
+Voegt een symbolizer toe die wordt toegepast op features die niet aan enige filterregel voldoen.
 
 **Parameters:**
 

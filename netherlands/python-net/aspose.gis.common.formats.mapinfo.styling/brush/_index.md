@@ -21,9 +21,9 @@ url: /nl/python-net/aspose.gis.common.formats.mapinfo.styling/brush/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| back_color | Nullable<Color> | r |  |
+| achtergrond_kleur | Nullable<Color> | r |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) | r |    |
-| pattern | int | r |  |
+| patroon | int | r |  |
 
 
 ### Constructor: Brush() {#Brush__1}
@@ -48,7 +48,7 @@ Initialiseert een nieuw exemplaar van de Brush-klasse
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| pattern | int |  |
+| patroon | int |  |
 | fore_color | [Color](/psd/python-net/aspose.gis.common.formats.mapinfo.styling/color) |  |
-| back_color | Nullable<Color> |  |
+| achtergrond_kleur | Nullable<Color> |  |
 

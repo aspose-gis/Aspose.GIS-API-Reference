@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.spatialreferencing/localdatum/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | Maak een nieuw exemplaar. |
+| [LocalDatum(name, datum_type, identifier)](#LocalDatum_name_datum_type_identifier_1) | Maak een nieuwe instantie. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
@@ -35,13 +35,13 @@ url: /nl/python-net/aspose.gis.spatialreferencing/localdatum/
  LocalDatum(name, datum_type, identifier) 
 ```
 
-Maak een nieuw exemplaar.
+Maak een nieuwe instantie.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| naam | string | naam van datum. |
-| datum_type | int | geheel getal dat het type datum weergeeft. |
-| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | identificatie van datum. |
+| naam | string | naam van het datum. |
+| datum_type | int | geheel getal, dat het type van het datum aangeeft. |
+| identifier | [Identifier](/psd/python-net/aspose.gis.spatialreferencing/identifier) | identifier van datum. |
 

@@ -1,5 +1,5 @@
 ---
-title: "AbstractPath Klasse"
+title: "AbstractPath-klasse"
 type: docs
 weight: 10
 url: /nl/python-net/aspose.gis/abstractpath/
@@ -16,20 +16,20 @@ url: /nl/python-net/aspose.gis/abstractpath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| locatie | string | r | Haalt een tekenreeksrepresentatie op van de locatie van dit <c>AbstractPath</c>. |
+| location | string | r | Haalt een tekenreeksrepresentatie op van de locatie van deze <c>AbstractPath</c>. |
 | separator | char | r | Haalt een scheidingsteken op dat wordt gebruikt om directory-niveaus van de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) tekenreeks te scheiden. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
 | [combine(location)](#combine_location_1) | Combineert dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) met opgegeven padcomponenten. |
 | delete() | Verwijdert een bestand waar dit pad naar verwijst. |
-| [from_local_path(path)](#from_local_path_path_2) | Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) aan die een locatie op het lokale bestandssysteem vertegenwoordigt. |
-| [from_stream(stream)](#from_stream_stream_3) | Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) aan vanuit een stream. |
+| [from_local_path(path)](#from_local_path_path_2) | Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) die een locatie op het lokale bestandssysteem vertegenwoordigt. |
+| [from_stream(stream)](#from_stream_stream_3) | Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) van een stream. |
 | [get_extension()](#get_extension__4) | Retourneert de extensie van dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 | [get_file_name()](#get_file_name__5) | Retourneert de bestandsnaam en extensie van dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 | [get_file_name_without_extension()](#get_file_name_without_extension__6) | Retourneert de bestandsnaam van dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) zonder de extensie. |
 | [is_file()](#is_file__7) | Haalt een waarde op die aangeeft of dit pad naar een bestaand bestand wijst dat geopend kan worden voor lezen. |
-| [list_directory()](#list_directory__8) | Retourneert paden die zich binnen dit <c>AbstractPath</c> bevinden, als het een map is. |
+| [list_directory()](#list_directory__8) | Retourneert paden die zich binnen deze <c>AbstractPath</c> bevinden, als het een map is. |
 | [open(access)](#open_access_9) | Opent dit <c>AbstractPath</c> als een bestand. |
 | [with_extension(new_extension)](#with_extension_new_extension_10) | Retourneert een nieuw [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) met de bestandsextensie gewijzigd naar de opgegeven waarde. |
 
@@ -47,13 +47,13 @@ Combineert dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) met opge
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| location | string | Een padcomponent om aan deze [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) toe te voegen. |
+| location | string | Een padcomponent om toe te voegen aan dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/). |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Een nieuw [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dat wijst naar een [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) die een combinatie is van de locaties van deze [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) en<br/>            het argument. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Een nieuw [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) dat wijst naar een [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) die een combinatie is van de locaties van dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) en<br/>            het argument. |
 
 
 ### Method: from_local_path(path)  [static] {#from_local_path_path_2}
@@ -63,19 +63,19 @@ Combineert dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) met opge
  from_local_path(path) 
 ```
 
-Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) aan die een locatie op het lokale bestandssysteem vertegenwoordigt.
+Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) die een locatie op het lokale bestandssysteem vertegenwoordigt.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| pad | string | Een pad op het lokale bestandssysteem, bijvoorbeeld <c>"C:\\file.shp"</c> of <c>"D:\\directory\\"</c>. |
+| pad | string | Een pad op het lokale bestandssysteem, zoals <c>"C:\\file.shp"</c> of <c>"D:\\directory\\"</c>. |
 
 **Returns**
 
 | Type | Beschrijving |
 | :- | :- |
-| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) die de locatie vertegenwoordigt die gedefinieerd is door de <paramref name="path" />. |
+| [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) die de locatie weergeeft die gedefinieerd wordt door de <paramref name="path" />. |
 
 
 ### Method: from_stream(stream)  [static] {#from_stream_stream_3}
@@ -85,13 +85,13 @@ Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) aan die een l
  from_stream(stream) 
 ```
 
-Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) aan vanuit een stream.
+Maakt een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) van een stream.
 
 **Parameters:**
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| stream | _io.BufferedRandom | Een stream om een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) van te maken. <c>Aspose.GIS</c> verwijdert de stream niet. |
+| stream | _io.BufferedRandom | Een stream om een [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) van te maken. <c>Aspose.GIS</c> maakt de stream niet vrij. |
 
 **Returns**
 
@@ -113,7 +113,7 @@ Retourneert de extensie van dit [AbstractPath](/psd/python-net/aspose.gis/abstra
 
 | Type | Beschrijving |
 | :- | :- |
-| string | De extensie van deze [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (inclusief de punt ".") of<br/>            een lege string als de [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) geen extensie heeft. |
+| string | De extensie van dit [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) (inclusief de punt ".") of<br/>            een lege tekenreeks als de [AbstractPath](/psd/python-net/aspose.gis/abstractpath/) geen extensie heeft. |
 
 
 ### Method: get_file_name() {#get_file_name__5}
@@ -129,7 +129,7 @@ Retourneert de bestandsnaam en extensie van dit [AbstractPath](/psd/python-net/a
 
 | Type | Beschrijving |
 | :- | :- |
-| string | De tekens na het laatste [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) teken in de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). Als het<br/>            laatste teken het [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) teken is, wordt een lege string geretourneerd. Als er geen<br/>            [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tekens in de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) zijn, wordt de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) zelf<br/>            geretourneerd. |
+| string | De tekens na het laatste [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) teken in de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/). Als het<br/>            laatste teken het [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) teken is, wordt een lege tekenreeks geretourneerd. Als er geen<br/>            [AbstractPath.separator](/psd/python-net/aspose.gis/abstractpath/) tekens in de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) zijn, wordt de [AbstractPath.location](/psd/python-net/aspose.gis/abstractpath/) zelf<br/>            geretourneerd. |
 
 
 ### Method: get_file_name_without_extension() {#get_file_name_without_extension__6}
@@ -145,7 +145,7 @@ Retourneert de bestandsnaam van dit [AbstractPath](/psd/python-net/aspose.gis/ab
 
 | Type | Beschrijving |
 | :- | :- |
-| string | De string die wordt geretourneerd door [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) minus de laatste punt en alle daaropvolgende tekens. |
+| string | De tekenreeks die wordt geretourneerd door [AbstractPath.get_file_name()](/psd/python-net/aspose.gis/abstractpath/) minus de laatste punt en alle daaropvolgende tekens. |
 
 
 ### Method: is_file() {#is_file__7}
@@ -161,7 +161,7 @@ Haalt een waarde op die aangeeft of dit pad naar een bestaand bestand wijst dat 
 
 | Type | Beschrijving |
 | :- | :- |
-| bool | <see langword="true" /> als locatie naar een bestand wijst; <see langword="false" /> anders. |
+| bool | <see langword=\"true\" /> als locatie naar een bestand wijst; <see langword=\"false\" /> anders. |
 
 
 ### Method: list_directory() {#list_directory__8}
@@ -171,7 +171,7 @@ Haalt een waarde op die aangeeft of dit pad naar een bestaand bestand wijst dat 
  list_directory() 
 ```
 
-Retourneert paden die zich binnen dit <c>AbstractPath</c> bevinden, als het een map is.
+Retourneert paden die zich binnen deze <c>AbstractPath</c> bevinden, als het een map is.
 
 **Returns**
 

@@ -11,4 +11,4 @@ url: /nl/python-net/aspose.gis.geotools.extensions/
 ## **Classes**
 | **Klasse** | **Beschrijving** |
 | :- | :- |
-| [VectorLayerExtention](/psd/python-net/aspose.gis.geotools.extensions/vectorlayerextention/) | Vectorlaagextensie. |
+| [VectorLayerExtention](/psd/python-net/aspose.gis.geotools.extensions/vectorlayerextention/) | Vectorlaaguitbreiding. |

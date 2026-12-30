@@ -16,6 +16,6 @@ De variant van Well-Known Binary
 ## **Members**
 | **Lidnaam** | **Beschrijving** |
 | :- | :- |
-| EXTENDED_POST_GIS | Uitgebreide Well-Known Binary-variant ontworpen door PostGIS die de Spatial Reference System identifier (EPSG code) exporteert. |
-| ISO | Well-Known Binary conform aan ISO‑standaard "SQL Multimedia and application packages - Part 3: Spatial" en<br/>            Simple Feature Access-specificatie, versie 1.2. |
-| SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Binary conform aan de Simple Feature Access-specificatie, versie 1.1. |
+| EXTENDED_POST_GIS | Uitgebreide Well-Known Binary-variant ontworpen door PostGIS die de Spatial Reference System-identificatie (EPSG-code) exporteert. |
+| ISO | Well-Known Binary conform aan ISO-standaard "SQL Multimedia and application packages - Part 3: Spatial" en<br/>            Simple Feature Access-specificatie, versie 1.2. |
+| SIMPLE_FEATURE_ACCESS_OUTDATED | Well-Known Binary in overeenstemming met de Simple Feature Access-specificatie, versie 1.1. |

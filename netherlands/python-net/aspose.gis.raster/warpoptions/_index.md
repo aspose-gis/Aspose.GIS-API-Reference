@@ -16,17 +16,17 @@ url: /nl/python-net/aspose.gis.raster/warpoptions/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [WarpOptions()](#WarpOptions__1) | Initialiseert een nieuwe instantie van de WarpOptions klasse |
+| [WarpOptions()](#WarpOptions__1) | Initialiseert een nieuwe instantie van de WarpOptions-klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | cell_height | double | r/w | Specificeert een nieuwe hoogte van de rastercel (in doel-georeferentie-eenheden).<br/>            Als de waarde is ingesteld op 0, wordt de [WarpOptions.cell_height](/psd/python-net/aspose.gis.raster/warpoptions/) automatisch berekend. De standaardwaarde is "0". |
 | cell_width | double | r/w | Specificeert een nieuwe breedte van de rastercel (in doel-georeferentie-eenheden).<br/>            Als de waarde is ingesteld op 0, wordt de [WarpOptions.cell_width](/psd/python-net/aspose.gis.raster/warpoptions/) automatisch berekend. De standaardwaarde is "0". |
-| default_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert een waarde voor een bron-ruimtelijke referentie als deze ontbreekt. |
-| hoogte | int | r/w | Specificeert de uitvoer rasterhoogte in pixels en kolommen.<br/>            Als de waarde is ingesteld op 0, wordt de hoogte automatisch berekend. De standaardwaarde is "0". |
-| target_extent | [Extent](/psd/python-net/aspose.gis/extent) | r/w | Specificeert de grenzen van de rasterlaag om te transformeren.<br/>            Als ingesteld op <see langword="null" />, wordt de omvang berekend tijdens het transformeren om alle cellen van het raster op te nemen. |
-| target_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert de doel-ruimtelijke referentie.<br/>            Als ingesteld op <see langword="null" />, wordt de standaard- of bron-ruimtelijke referentie gebruikt. |
-| width | int | r/w | Specificeert de uitvoer rasterbreedte in pixels en kolommen.<br/>            Als de waarde is ingesteld op 0, wordt de breedte automatisch berekend. De standaardwaarde is "0". |
+| default_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert een waarde voor een bron-spatial reference als deze ontbreekt. |
+| hoogte | int | r/w | Specificeert de uitvoerrasterhoogte in pixels en kolommen.<br/>            Als de waarde is ingesteld op 0, wordt de hoogte automatisch berekend. De standaardwaarde is "0". |
+| target_extent | [Extent](/psd/python-net/aspose.gis/extent) | r/w | Specificeert de grenzen van de rasterlaag die moet worden vervormd.<br/>            Als ingesteld op <see langword="null" />, wordt de extent berekend tijdens het warpen om alle cellen van de raster op te nemen. |
+| target_spatial_reference_system | [SpatialReferenceSystem](/psd/python-net/aspose.gis.spatialreferencing/spatialreferencesystem/) | r/w | Specificeert de doel-spatial reference.<br/>            Als ingesteld op <see langword="null" />, wordt de standaard- of bron-spatial reference gebruikt. |
+| width | int | r/w | Specificeert de uitvoerrasterbreedte in pixels en kolommen.<br/>            Als de waarde is ingesteld op 0, wordt de breedte automatisch berekend. De standaardwaarde is "0". |
 
 
 ### Constructor: WarpOptions() {#WarpOptions__1}
@@ -36,5 +36,5 @@ url: /nl/python-net/aspose.gis.raster/warpoptions/
  WarpOptions() 
 ```
 
-Initialiseert een nieuwe instantie van de WarpOptions klasse
+Initialiseert een nieuwe instantie van de WarpOptions-klasse
 

@@ -1,5 +1,5 @@
 ---
-title: "PenStyle enumeratie"
+title: "PenStyle Enumeratie"
 type: docs
 weight: 240
 url: /nl/python-net/aspose.gis.painting/penstyle/

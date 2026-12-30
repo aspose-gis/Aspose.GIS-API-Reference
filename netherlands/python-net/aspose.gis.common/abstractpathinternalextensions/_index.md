@@ -1,5 +1,5 @@
 ---
-title: "AbstractPathInternalExtensions-klasse"
+title: "AbstractPathInternalExtensions Klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.common/abstractpathinternalextensions/
@@ -33,7 +33,7 @@ url: /nl/python-net/aspose.gis.common/abstractpathinternalextensions/
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | path | [AbstractPathInternal](/psd/python-net/aspose.gis.common/abstractpathinternal) |  |
-| aangemaakt | Boolean |  |
+| gemaakt | Boolean |  |
 
 **Returns**
 

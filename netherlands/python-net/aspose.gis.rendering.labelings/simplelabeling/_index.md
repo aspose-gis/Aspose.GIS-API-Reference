@@ -1,5 +1,5 @@
 ---
-title: "SimpleLabeling Klasse"
+title: "SimpleLabeling klasse"
 type: docs
 weight: 80
 url: /nl/python-net/aspose.gis.rendering.labelings/simplelabeling/
@@ -25,16 +25,16 @@ url: /nl/python-net/aspose.gis.rendering.labelings/simplelabeling/
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | font_color | System.Drawing.Color | r/w | Bepaalt de kleur van de tekst. |
-| font_family | string | r/w | Lettertypefamilie om tekst weer te geven. De standaard is een systeemafhankelijke waarde. |
+| font_family | string | r/w | Lettertypefamilie die gebruikt wordt om tekst weer te geven. De standaardwaarde is systeemafhankelijk. |
 | font_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Grootte van de tekst. |
-| font_style | [FontStyle](/psd/python-net/aspose.gis.rendering.labelings/fontstyle) | r/w | Stijl toe te passen op tekst. |
-| halo_color | System.Drawing.Color | r/w | Kleur van de halo (stroke) rond de tekst. |
-| halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Grootte van de halo (stroke) rond de tekst. |
-| label_attribute | string | r/w | Attribuutnaam die gebruikt wordt als bron voor labels. Genegeerd als [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) is ingesteld.<br/>            Ofwel [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) of [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) moet ingesteld zijn vóór het renderen;<br/>            InvalidOperationException wordt anders gegooid. |
+| font_style | [FontStyle](/psd/python-net/aspose.gis.rendering.labelings/fontstyle) | r/w | Stijl die op de tekst wordt toegepast. |
+| halo_color | System.Drawing.Color | r/w | Kleur van de halo (omlijning) rond de tekst. |
+| halo_size | [Measurement](/psd/python-net/aspose.gis.rendering/measurement) | r/w | Grootte van de halo (omlijning) rond de tekst. |
+| label_attribute | string | r/w | Attribuutnaam die gebruikt wordt als bron voor labels. Genegeerd als [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) is ingesteld.<br/>            Ofwel [SimpleLabeling.label_attribute](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) of [None](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling/) moet vóór het renderen worden ingesteld;<br/>            InvalidOperationException wordt anders gegooid. |
 | multipart_mode | [MultipartMode](/psd/python-net/aspose.gis.rendering.labelings/multipartmode) | r/w | Specificeert het rendergedrag voor multipart-geometrieën. Standaard is [MultipartMode.ALL](/psd/python-net/aspose.gis.rendering.labelings/multipartmode/). |
 | null [static] | [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling) | r | Haalt een exemplaar op van [NullLabeling](/psd/python-net/aspose.gis.rendering.labelings/nulllabeling/). |
-| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Labelplaatsing geeft aan hoe labels relatief ten opzichte van de geometrieën van een feature worden geplaatst. |
-| prioriteit | int | r/w | Geeft de prioriteit van dit label aan voor het geval het overlapt met een ander label. Het label met een lagere prioriteit wordt niet gerenderd.<br/>            Standaard is 1000. |
+| placement | [LabelPlacement](/psd/python-net/aspose.gis.rendering.labelings/labelplacement) | r/w | Labelplaatsing specificeert hoe labels relatief ten opzichte van de geometrieën van een feature worden geplaatst. |
+| priority | int | r/w | Geeft de prioriteit van dit label aan voor het geval het overlapt met een ander label. Het label met een lagere prioriteit wordt niet gerenderd.<br/>            Standaard is 1000. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -63,7 +63,7 @@ Initialiseert een nieuw exemplaar van de [SimpleLabeling](/psd/python-net/aspose
 
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
-| label_attribute | string | Attribuutnaam die gebruikt wordt als bron voor labels. |
+| label_attribute | string | Attribuutnaam om te gebruiken als bron van labels. |
 
 ### Constructor: SimpleLabeling(other) {#SimpleLabeling_other_3}
 
@@ -93,6 +93,6 @@ Kloont deze instantie.
 
 | Type | Beschrijving |
 | :- | :- |
-| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Een kloon van dit exemplaar. |
+| [SimpleLabeling](/psd/python-net/aspose.gis.rendering.labelings/simplelabeling) | Een kloon van deze instantie. |
 
 

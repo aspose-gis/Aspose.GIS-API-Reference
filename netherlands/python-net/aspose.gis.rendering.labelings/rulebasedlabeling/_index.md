@@ -27,7 +27,7 @@ url: /nl/python-net/aspose.gis.rendering.labelings/rulebasedlabeling/
 | **Name** | **Beschrijving** |
 | :- | :- |
 | [add(rule)](#add_rule_1) | Voegt een regel toe. |
-| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Voegt een labeling toe die wordt toegepast op features die niet overeenkomen met een filterregel. |
+| [add_else_rule(labeling)](#add_else_rule_labeling_2) | Voegt een labeling toe die wordt toegepast op objecten die niet voldoen aan een filterregel. |
 
 
 ### Constructor: RuleBasedLabeling() {#RuleBasedLabeling__1}
@@ -61,7 +61,7 @@ Voegt een regel toe.
  add_else_rule(labeling) 
 ```
 
-Voegt een labeling toe die wordt toegepast op features die niet overeenkomen met een filterregel.
+Voegt een labeling toe die wordt toegepast op objecten die niet voldoen aan een filterregel.
 
 **Parameters:**
 

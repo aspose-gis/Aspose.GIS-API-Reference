@@ -22,7 +22,7 @@ url: /nl/python-net/aspose.gis.rendering.colorizers/bandcolor/
 | :- | :- | :- | :- |
 | band_index | int | r/w | Specificeert de index van de band. Nummering begint bij 0. |
 | max | double | r/w | Specificeert de maximale waarde. |
-| min | double | r/w | Specificeert de minimale waarde. |
+| min | double | r/w | Specificeert de minimumwaarde. |
 
 
 ### Constructor: BandColor() {#BandColor__1}

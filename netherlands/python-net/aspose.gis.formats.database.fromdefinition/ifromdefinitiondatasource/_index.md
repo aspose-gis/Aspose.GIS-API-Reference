@@ -1,5 +1,5 @@
 ---
-title: "IFromDefinitionDataSource klasse"
+title: "IFromDefinitionDataSource‑klasse"
 type: docs
 weight: 20
 url: /nl/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitiondatasource/
@@ -16,7 +16,7 @@ url: /nl/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [get_empty_layer()](#get_empty_layer__1) | Staat toe een lege laag te maken. Dit kan handig zijn bij het toevoegen van een nieuw record aan de database.<br/>            Maar later kan de laag worden gebruikt om nieuw toegevoegde records te bewerken. |
+| [get_empty_layer()](#get_empty_layer__1) | Staat toe een lege laag te maken. Dit kan nuttig zijn bij het alleen toevoegen van een nieuw record aan de database.<br/>            Maar later kan de laag worden gebruikt om nieuw toegevoegde records te bewerken. |
 
 
 ### Method: get_empty_layer() {#get_empty_layer__1}
@@ -26,7 +26,7 @@ url: /nl/python-net/aspose.gis.formats.database.fromdefinition/ifromdefinitionda
  get_empty_layer() 
 ```
 
-Staat toe een lege laag te maken. Dit kan handig zijn bij het toevoegen van een nieuw record aan de database.<br/>            Maar later kan de laag worden gebruikt om nieuw toegevoegde records te bewerken.
+Staat toe een lege laag te maken. Dit kan nuttig zijn bij het alleen toevoegen van een nieuw record aan de database.<br/>            Maar later kan de laag worden gebruikt om nieuw toegevoegde records te bewerken.
 
 **Returns**
 

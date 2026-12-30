@@ -18,7 +18,7 @@ url: /nl/python-net/aspose.gis.formats.esriascii/esriasciidriver/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
-| can_open_layers | bool | r | Krijgt een waarde die aangeeft of deze driver rasterlagen kan openen. |
+| can_open_layers | bool | r | Krijgt een waarde die aangeeft of deze stuurprogramma rasterlagen kan openen. |
 ## **Methods**
 | **Name** | **Beschrijving** |
 | :- | :- |
@@ -88,7 +88,7 @@ Opent de laag voor lezen.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pad naar het bestand. |
-| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Driver-specifieke opties. |
+| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
@@ -111,7 +111,7 @@ Opent de laag voor lezen.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | pad | string | Pad naar het bestand. |
-| options | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions) | Driver-specifieke opties. |
+| options | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
@@ -134,7 +134,7 @@ Opent de laag voor lezen.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | path | [AbstractPath](/psd/python-net/aspose.gis/abstractpath) | Pad naar het bestand. |
-| options | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions) | Driver-specifieke opties. |
+| options | [EsriAsciiOptions](/psd/python-net/aspose.gis.formats.esriascii/esriasciioptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 
@@ -157,7 +157,7 @@ Opent de laag voor lezen.
 | Parameter | Type | Beschrijving |
 | :- | :- | :- |
 | pad | string | Pad naar het bestand. |
-| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Driver-specifieke opties. |
+| options | [RasterDriverOptions](/psd/python-net/aspose.gis/rasterdriveroptions) | Stuurprogramma-specifieke opties. |
 
 **Returns**
 

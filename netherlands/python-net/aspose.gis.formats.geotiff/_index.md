@@ -12,4 +12,4 @@ url: /nl/python-net/aspose.gis.formats.geotiff/
 | **Klasse** | **Beschrijving** |
 | :- | :- |
 | [GeoTiffDriver](/psd/python-net/aspose.gis.formats.geotiff/geotiffdriver/) | Een driver voor de Geo TIFF-raster. |
-| [GeoTiffOptions](/psd/python-net/aspose.gis.formats.geotiff/geotiffoptions/) | Driverspecifieke opties voor GeoTiff-indeling. |
+| [GeoTiffOptions](/psd/python-net/aspose.gis.formats.geotiff/geotiffoptions/) | Driverspecifieke opties voor GeoTiff-formaat. |

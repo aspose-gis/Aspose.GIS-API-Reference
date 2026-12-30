@@ -41,6 +41,6 @@ Maak een instantie van [RasterRect](/psd/python-net/aspose.gis.raster/rasterrect
 | :- | :- | :- |
 | x | int | Het x-coördinaat van de linkerbovenhoek (startkolom). Nummering begint bij 0. |
 | y | int | Het y-coördinaat van de linkerbovenhoek (startrij). Nummering begint bij 0. |
-| width | int | De waarde voor de breedte (aantal kolommen). |
-| hoogte | int | De waarde voor de hoogte (aantal rijen). |
+| width | int | De waarde voor breedte (aantal kolommen). |
+| hoogte | int | De waarde voor hoogte (aantal rijen). |
 

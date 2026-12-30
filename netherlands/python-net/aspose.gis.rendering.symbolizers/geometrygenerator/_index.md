@@ -18,12 +18,12 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
 ## **Constructors**
 | **Name** | **Beschrijving** |
 | :- | :- |
-| [GeometryGenerator()](#GeometryGenerator__1) | Initialiseert een nieuw exemplaar van de GeometryGenerator-klasse |
+| [GeometryGenerator()](#GeometryGenerator__1) | Initialiseert een nieuw exemplaar van de GeometryGenerator klasse |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Beschrijving** |
 | :- | :- | :- | :- |
 | null [static] | [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer) | r | De [NullVectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/nullvectorsymbolizer/) tekent niets en slaat effectief het renderen van een geometrie waarop het wordt toegepast over. |
-| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer die op de gewijzigde geometrie moet worden toegepast.<br/>            Standaard is <see langword=\"NullVectorSymbolizer\" />. |
+| symbolizer | [VectorSymbolizer](/psd/python-net/aspose.gis.rendering.symbolizers/vectorsymbolizer) | r/w | Specificeert een symbolizer die moet worden toegepast op de gewijzigde geometrie.<br/>            Standaard is <see langword=\"NullVectorSymbolizer\" />. |
 
 
 ### Constructor: GeometryGenerator() {#GeometryGenerator__1}
@@ -33,5 +33,5 @@ url: /nl/python-net/aspose.gis.rendering.symbolizers/geometrygenerator/
  GeometryGenerator() 
 ```
 
-Initialiseert een nieuw exemplaar van de GeometryGenerator-klasse
+Initialiseert een nieuw exemplaar van de GeometryGenerator klasse
 
